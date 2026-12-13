@@ -1,9 +1,10 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="light dark">
+<script>document.documentElement.dataset.theme=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";</script>
 <link rel="icon" href="data:,">
 <title>Rosetta Cloud — serviços equivalentes na AWS e na Azure</title>
 <meta name="author" content="Hélio Andrade">
@@ -1251,6 +1252,209 @@ footer .version-btn{font-size:12.5px}
   .grafo-tools input[type="search"]{min-width:0;flex-basis:100%}
 }
 @media print{.grafo-tools,.grafo-ctl,.grafo-hint{display:none}}
+
+/* ================= tema claro / escuro (topo) + atalhos da página inicial ================= */
+:root{color-scheme:light dark}
+html[data-theme="light"]{color-scheme:light}
+html[data-theme="dark"]{color-scheme:dark}
+.theme-switch{display:flex;border:1.5px solid var(--ink);border-radius:11px;overflow:hidden;
+  background:var(--card);box-shadow:2.5px 2.5px 0 var(--ink);flex:none}
+.theme-switch button{border:0;background:transparent;padding:8px 12px;
+  font-family:"IBM Plex Mono",monospace;font-size:12.5px;font-weight:700;color:var(--muted);
+  min-height:40px;display:inline-flex;align-items:center;gap:6px}
+.theme-switch button svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.9;
+  stroke-linecap:round;stroke-linejoin:round;flex:none}
+.theme-switch button[aria-pressed="true"]{background:var(--green);color:var(--ink)}
+@media (max-width:620px){
+  .theme-switch button{padding:8px 10px}
+  .theme-switch .th-label{display:none}
+}
+.hm-quick{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
+.hm-quick-card{text-align:left;border:1.5px solid var(--ink);border-radius:16px;padding:18px;
+  box-shadow:3px 3px 0 var(--ink);color:var(--ink);display:flex;flex-direction:column;
+  position:relative;overflow:hidden}
+.hm-quick-card.cache{background:var(--amber)}
+.hm-quick-card.grafo{background:var(--lav)}
+.hm-quick-card:hover{box-shadow:4px 4px 0 var(--ink)}
+.hm-quick-card .pill{align-self:flex-start;background:var(--card)}
+.hm-quick-card b{display:block;font-size:20px;letter-spacing:-.015em;margin:13px 0 6px;
+  line-height:1.3;padding-right:54px}
+.hm-quick-card .desc{font-family:"IBM Plex Mono",monospace;font-size:12.8px;line-height:1.7;
+  color:inherit;opacity:.82}
+.hm-quick-card .go{margin-top:auto;padding-top:14px;font-weight:800;font-size:14.5px}
+.hm-quick-card .q-ico{position:absolute;right:14px;top:14px;width:44px;height:44px;
+  border:1.5px solid var(--ink);border-radius:12px;background:var(--card);
+  display:grid;place-items:center}
+.hm-quick-card .q-ico svg{width:26px;height:26px;stroke:var(--ink);fill:none;stroke-width:1.7;
+  stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:680px){.hm-quick{grid-template-columns:1fr}}
+
+/* ---------- modo escuro: mesma identidade, papel virado ---------- */
+html[data-theme="dark"]{
+  --paper:#151913; --paper2:#22281e; --card:#1d231b; --ink:#ede8d8; --muted:#a9b09c;
+  --line:#39412f; --teal:#35b598; --teal-dark:#63d6ba; --aws:#f58a3c; --aws-bg:#38240f;
+  --azure:#5ea9ec; --azure-bg:#14273d; --dark:#0d100c;
+  --green:#40682a; --green-deep:#93d168; --lav:#3c3763; --pink:#613832; --amber:#5f4a1a;
+}
+html[data-theme="dark"] .topbar{background:rgba(21,25,19,.94)}
+html[data-theme="dark"] .subnav{background:rgba(34,40,30,.65)}
+html[data-theme="dark"] #sidebar{background:#1a2017}
+html[data-theme="dark"] .side-course-head .folder-ico path{fill:var(--ink)}
+html[data-theme="dark"] .side-lessons{border-left-color:#39412f}
+html[data-theme="dark"] .side-track-label{border-top-color:#39412f}
+html[data-theme="dark"] .side-lessons button{color:#c9cfba}
+html[data-theme="dark"] .canvas,
+html[data-theme="dark"] .sd-canvas,
+html[data-theme="dark"] .grafo-stage{background:
+  repeating-linear-gradient(30deg,rgba(237,232,216,.06) 0 1px,transparent 1px 26px),
+  repeating-linear-gradient(-30deg,rgba(237,232,216,.06) 0 1px,transparent 1px 26px),
+  #191f16}
+html[data-theme="dark"] .module-item:hover,
+html[data-theme="dark"] .area-card:hover,
+html[data-theme="dark"] .hm-btn.ghost:hover,
+html[data-theme="dark"] .hm-path:hover,
+html[data-theme="dark"] .hm-index-row:hover,
+html[data-theme="dark"] .hm-author .links a.ghost:hover,
+html[data-theme="dark"] .cl-close:hover,
+html[data-theme="dark"] .grafo-ctl button:hover,
+html[data-theme="dark"] .grafo-panel .gp-actions a:hover,
+html[data-theme="dark"] .grafo-panel .gp-actions button:hover{background:#262e20}
+html[data-theme="dark"] .picker button[aria-pressed="true"],
+html[data-theme="dark"] .sd-metric.flash,
+html[data-theme="dark"] .sd-node .ico,
+html[data-theme="dark"] .sd-node.good,
+html[data-theme="dark"] .side-author a:hover,
+html[data-theme="dark"] #side-lang-menu button:hover{background:#26351f}
+html[data-theme="dark"] .hero-anim-btn:hover,
+html[data-theme="dark"] .navrow .next:hover,
+html[data-theme="dark"] .anim-controls .play:hover,
+html[data-theme="dark"] .quiz-foot .next:hover,
+html[data-theme="dark"] .hm-btn.primary:hover,
+html[data-theme="dark"] .hm-author .links a:hover,
+html[data-theme="dark"] .grafo-panel .gp-actions .primary:hover{background:#4c7a33}
+html[data-theme="dark"] .hero-sd-btn:hover{background:#4a4378}
+html[data-theme="dark"] .app-row.on,
+html[data-theme="dark"] .anim-lb,
+html[data-theme="dark"] .opts button{background:var(--card)}
+html[data-theme="dark"] .app-row.on .dot,
+html[data-theme="dark"] .anim-use-row .n{background:#1e352c}
+html[data-theme="dark"] .anim-cluster{background:#20261d}
+html[data-theme="dark"] .anim-panel.aws .anim-cluster{border-color:#5a3a1a}
+html[data-theme="dark"] .anim-panel.azure .anim-cluster{border-color:#274a6e}
+html[data-theme="dark"] .anim-pod{background:#1e2f24}
+html[data-theme="dark"] .anim-pod.dead,
+html[data-theme="dark"] .sd-node.dead,
+html[data-theme="dark"] .opts button.wrong{background:#3d2320}
+html[data-theme="dark"] .anim-pod.dead .pod-top,
+html[data-theme="dark"] .sd-node.dead b,
+html[data-theme="dark"] .sd-node.dead .state,
+html[data-theme="dark"] .anim-event.warn{color:#f0a49c}
+html[data-theme="dark"] .anim-event.warn{background:#3d2320}
+html[data-theme="dark"] .anim-pod.creating,
+html[data-theme="dark"] .anim-pod.hot,
+html[data-theme="dark"] .sd-node.hot{background:#38300f}
+html[data-theme="dark"] .anim-event{background:#1e352c}
+html[data-theme="dark"] .anim-event.hot{color:#f5a35c}
+html[data-theme="dark"] .anim-chips button.done{border-color:#2f5c4a}
+html[data-theme="dark"] .opts button.right{background:#1e352c}
+html[data-theme="dark"] .eq-table tbody tr:hover{background:#232a1e}
+html[data-theme="dark"] .step-card p,
+html[data-theme="dark"] .anim-caption>p,
+html[data-theme="dark"] .quiz-why,
+html[data-theme="dark"] .hm-why .txt p,
+html[data-theme="dark"] .cl-entry li,
+html[data-theme="dark"] .grafo-panel .gp-what{color:#d5dac6}
+html[data-theme="dark"] .sd-lessons button,
+html[data-theme="dark"] .learn-card li,
+html[data-theme="dark"] .planta-note li,
+html[data-theme="dark"] .grafo-panel .gp-legend span{color:#c9cfba}
+html[data-theme="dark"] .cloud.aws .tag,
+html[data-theme="dark"] .anim-panel.aws .tag,
+html[data-theme="dark"] .anim-note.aws>b,
+html[data-theme="dark"] .sd-note.aws>b,
+html[data-theme="dark"] .pb-svc.aws small,
+html[data-theme="dark"] .cloud.aws .official-link,
+html[data-theme="dark"] .ref-tag.aws,
+html[data-theme="dark"] .hm-dict-row .svc.a,
+html[data-theme="dark"] .map-row .svc.a,
+html[data-theme="dark"] .eq-table td.svc.a,
+html[data-theme="dark"] .eq-table thead th.aws-h,
+html[data-theme="dark"] .sd-node .svc .a,
+html[data-theme="dark"] .grafo-panel .gp-tag.aws{color:#f5a35c}
+html[data-theme="dark"] .cloud.azure .tag,
+html[data-theme="dark"] .anim-panel.azure .tag,
+html[data-theme="dark"] .anim-note.azure>b,
+html[data-theme="dark"] .sd-note.azure>b,
+html[data-theme="dark"] .pb-svc.azure small,
+html[data-theme="dark"] .cloud.azure .official-link,
+html[data-theme="dark"] .ref-tag.azure,
+html[data-theme="dark"] .hm-dict-row .svc.z,
+html[data-theme="dark"] .map-row .svc.z,
+html[data-theme="dark"] .eq-table td.svc.z,
+html[data-theme="dark"] .eq-table thead th.azure-h,
+html[data-theme="dark"] .sd-node .svc .z,
+html[data-theme="dark"] .grafo-panel .gp-tag.azure{color:#7db9ec}
+html[data-theme="dark"] .hm-hero h1 .g,
+html[data-theme="dark"] .hm-dict-row .svc.g,
+html[data-theme="dark"] .map-row .svc.g{color:#5fce8f}
+html[data-theme="dark"] .ref-tag.gcp,
+html[data-theme="dark"] .grafo-panel .gp-tag.gcp{background:#17301f;color:#5fce8f}
+html[data-theme="dark"] .ref-tag.blog{background:#2e2140;color:#c9a7eb}
+html[data-theme="dark"] .ref-tag.oss{background:#1e352c}
+html[data-theme="dark"] .ref-tag.insp{background:#38300f;color:#e8c36a}
+html[data-theme="dark"] .ref-tag.livro{background:#38260f;color:#f0b269}
+html[data-theme="dark"] .module.bonus,
+html[data-theme="dark"] .hm-bonus{background:#262145}
+html[data-theme="dark"] .module.ai,
+html[data-theme="dark"] .planta-folder.ai{background:#33202c}
+html[data-theme="dark"] .module.oss{background:#1c2f28}
+html[data-theme="dark"] .module.obs{background:#332b16}
+html[data-theme="dark"] .hm-bonus p{color:#c6c0e0}
+html[data-theme="dark"] .hm-quote small{color:#d8c58f}
+html[data-theme="dark"] .sd-node.hot .state{color:#e8c36a}
+html[data-theme="dark"] .sd-node.good .state{color:#cdeeb4}
+html[data-theme="dark"] .gcp-soon,
+html[data-theme="dark"] .pb-svc.gcp{border-color:#4a5240}
+html[data-theme="dark"] .track-head.bonus{border-top-color:#4a5240}
+html[data-theme="dark"] .hm-dict-row,
+html[data-theme="dark"] .hm-dict-foot,
+html[data-theme="dark"] .hm-stat,
+html[data-theme="dark"] .cl-entry,
+html[data-theme="dark"] .cl-entry::before{border-color:#39412f}
+html[data-theme="dark"] .phone-bar i{background:#4a5240}
+html[data-theme="dark"] .grafo-stage .edge{stroke:#5a6148}
+html[data-theme="dark"] .grafo-stage .edge.cat{stroke:#454d38}
+html[data-theme="dark"] .grafo-stage .node text{fill:#d8dcc9;stroke:#191f16}
+html[data-theme="dark"] .grafo-stage .node.cat text{fill:#22271f;stroke:rgba(237,232,216,.55)}
+html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
+@media print{
+  html[data-theme="dark"]{--paper:#fff;--paper2:#eee;--card:#fff;--ink:#22271f;
+    --muted:#555;--line:#ccc;color-scheme:light}
+  html[data-theme="dark"] body{background:#fff}
+}
+
+/* pastas de conceitos do bônus de system design */
+.sd-folders-head{margin:30px 0 4px}
+.sd-folders-head h2{font-size:clamp(24px,3.2vw,34px);letter-spacing:-.03em;margin:0 0 8px;font-weight:900}
+.sd-folders-head p{font-family:"IBM Plex Mono",monospace;font-size:13.8px;line-height:1.75;
+  color:var(--muted);margin:0;max-width:72ch}
+.sd-folders{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 6px}
+.sd-folder-card{border:1.5px solid var(--line);border-radius:16px;background:var(--card);
+  padding:14px 16px 16px}
+.sd-folder-head{display:flex;align-items:center;gap:9px;margin-bottom:11px}
+.sd-folder-head .folder{width:20px;height:16px;border-radius:4px;border:1.5px solid var(--ink);flex:none}
+.sd-folder-head b{font-size:15.5px;letter-spacing:-.01em;line-height:1.25}
+.sd-folder-head .count{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted)}
+.sd-folder-lessons{display:flex;flex-wrap:wrap;gap:7px}
+.sd-folder-lessons button{border:1.5px solid var(--line);background:var(--card);border-radius:16px;
+  padding:7px 12px;font-weight:700;font-size:13px;color:var(--muted);min-height:38px;
+  display:inline-flex;gap:6px;align-items:center;text-align:left}
+.sd-folder-lessons button:hover{border-color:var(--ink);color:var(--ink)}
+.sd-folder-lessons button[aria-current="true"]{background:var(--green);color:var(--ink);
+  border-color:var(--ink);box-shadow:2px 2px 0 var(--ink)}
+.sd-folder-lessons .done-mark{color:var(--green-deep);font-weight:900}
+@media (max-width:1080px){.sd-folders{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.sd-folders{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -1271,7 +1475,7 @@ footer .version-btn{font-size:12.5px}
   </div>
   <div id="side-tree" aria-label="Módulos e lições"></div>
   <button class="side-progress" id="side-progress" type="button">
-    <span id="side-progress-label">PROGRESSO</span><b id="side-progress-count">0 / 27</b><span aria-hidden="true">›</span>
+    <span id="side-progress-label">PROGRESSO</span><b id="side-progress-count">0 / 33</b><span aria-hidden="true">›</span>
   </button>
   <div class="side-author">
     <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">
@@ -1284,7 +1488,7 @@ footer .version-btn{font-size:12.5px}
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.3 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.4 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
   <div class="side-lang-wrap">
     <div id="side-lang-menu" hidden role="menu" aria-label="Idioma / Language / Idioma">
       <button type="button" data-lang="pt" role="menuitemradio" aria-checked="true"><span>Português (Brasil)</span><span class="lang-check">✓</span></button>
@@ -1310,6 +1514,10 @@ footer .version-btn{font-size:12.5px}
       <button type="button" id="lang-en" aria-pressed="false">EN</button>
       <button type="button" id="lang-es" aria-pressed="false">ES</button>
     </div>
+    <div class="theme-switch" id="theme-switch" role="group" aria-label="Tema: claro ou escuro">
+      <button type="button" id="theme-light" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M18.7 5.3l-1.8 1.8M7.1 16.9l-1.8 1.8"/></svg><span class="th-label" id="theme-light-label">Claro</span></button>
+      <button type="button" id="theme-dark" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11z"/></svg><span class="th-label" id="theme-dark-label">Escuro</span></button>
+    </div>
   </div>
   <div class="subnav"><div class="subnav-in" id="subnav" aria-label="Dentro desta área"></div></div>
 </header>
@@ -1326,6 +1534,7 @@ footer .version-btn{font-size:12.5px}
         <div class="hm-ctas">
           <button class="hm-btn primary" type="button" data-go-view="curso"><span id="hm-cta1">Começar pelas equivalências</span><span aria-hidden="true">→</span></button>
           <button class="hm-btn ghost" type="button" data-go-view="mapa"><span id="hm-cta2">Ver o mapa das três nuvens</span><span aria-hidden="true">→</span></button>
+          <button class="hm-btn ghost" type="button" data-go-view="grafo"><span id="hm-cta3">Mapa mental em grafo</span><span aria-hidden="true">→</span></button>
         </div>
       </div>
       <div class="hm-dict" aria-label="Exemplos de serviços equivalentes nas três nuvens">
@@ -1360,15 +1569,37 @@ footer .version-btn{font-size:12.5px}
           <span class="svc z"><a class="svc-link" href="https://azure.microsoft.com/en-us/products/ai-services/openai-service" target="_blank" rel="noopener" aria-label="Azure OpenAI">Azure OpenAI<span class="ext" aria-hidden="true">↗</span></a><small>IA generativa</small></span><span class="arr">⇄</span>
           <span class="svc g"><a class="svc-link" href="https://cloud.google.com/vertex-ai" target="_blank" rel="noopener" aria-label="Google Vertex AI">Google Vertex AI<span class="ext" aria-hidden="true">↗</span></a><small>IA generativa</small></span>
         </div>
+        <div class="hm-dict-row">
+          <span class="svc a"><a class="svc-link" href="https://aws.amazon.com/elasticache/" target="_blank" rel="noopener" aria-label="AWS ElastiCache">AWS ElastiCache<span class="ext" aria-hidden="true">↗</span></a><small>cache · Redis</small></span><span class="arr">⇄</span>
+          <span class="svc z"><a class="svc-link" href="https://azure.microsoft.com/en-us/products/cache" target="_blank" rel="noopener" aria-label="Azure Cache for Redis">Azure Cache for Redis<span class="ext" aria-hidden="true">↗</span></a><small>cache · Redis</small></span><span class="arr">⇄</span>
+          <span class="svc g"><a class="svc-link" href="https://cloud.google.com/memorystore" target="_blank" rel="noopener" aria-label="Google Memorystore">Google Memorystore<span class="ext" aria-hidden="true">↗</span></a><small>cache · Redis</small></span>
+        </div>
         <p class="hm-dict-foot" id="hm-dict-foot">Como a Pedra de Roseta, que trazia o mesmo texto em três escritas: aqui, o mesmo sistema aparece em três “dialetos” de nuvem — e um ajuda a decifrar o outro. Nome com <b>↗</b> abre a página oficial do serviço na própria nuvem.</p>
       </div>
+    </div>
+
+    <div class="hm-quick" aria-label="Atalhos diretos">
+      <button class="hm-quick-card cache" id="hm-quick-cache" type="button">
+        <span class="q-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2.5 4.5 13.5H11L9.5 21.5 19 10h-6.5z"/></svg></span>
+        <span class="pill" id="hm-q1-tag">Cache · Redis / Valkey</span>
+        <b id="hm-q1-t">Cache, tipo Redis</b>
+        <span class="desc" id="hm-q1-d">AWS ElastiCache ⇄ Azure Cache for Redis ⇄ Google Memorystore: a resposta pronta guardada em memória, sem bater no banco a cada visita — com TTL, sessão e ranking.</span>
+        <span class="go" id="hm-q1-go">Abrir a lição de cache →</span>
+      </button>
+      <button class="hm-quick-card grafo" type="button" data-go-view="grafo">
+        <span class="q-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="5.5" cy="6" r="2.6"/><circle cx="18.5" cy="5" r="2.6"/><circle cx="12" cy="12.5" r="3"/><circle cx="5" cy="19" r="2.6"/><circle cx="19" cy="18.5" r="2.6"/><path d="M7.6 7.3 9.8 10M16.2 6.4 14.3 9.8M9.7 14.3 7 17M14.4 14.2l2.4 2.2M8.1 6h7.8"/></svg></span>
+        <span class="pill" id="hm-q2-tag">Mapa mental · grafo</span>
+        <b id="hm-q2-t">O mapa mental das equivalências</b>
+        <span class="desc" id="hm-q2-d">As 53 equivalências como um grafo estilo Obsidian: arraste os nós, dê zoom, busque um nome e clique num serviço para ver os equivalentes dele nas três nuvens.</span>
+        <span class="go" id="hm-q2-go">Abrir o mapa mental →</span>
+      </button>
     </div>
 
     <div class="hm-stats" aria-label="O projeto em números">
       <div class="hm-stat"><b>20 + 1</b><span id="hm-s1">lições de serviços equivalentes AWS ⇄ Azure — incluindo IA, open source e observabilidade — mais a animação AWS EKS ⇄ Azure AKS ao vivo</span></div>
       <div class="hm-stat"><b>53</b><span id="hm-s2">serviços principais no mapa das três nuvens, com busca por qualquer nome</span></div>
       <div class="hm-stat"><b>12</b><span id="hm-s3">plantas de arquitetura — 9 de sistema e 3 com IA, como o assistente com RAG — bloco a bloco</span></div>
-      <div class="hm-stat"><b>6</b><span id="hm-s4">lições bônus de system design usando esses mesmos serviços</span></div>
+      <div class="hm-stat"><b>12</b><span id="hm-s4">lições bônus de system design, em pastas por conceito, usando esses mesmos serviços</span></div>
     </div>
 
     <div class="hm-sec">
@@ -1439,7 +1670,7 @@ footer .version-btn{font-size:12.5px}
         <button class="hm-index-row" type="button" data-go-area="aprender">
           <span class="nm" id="hm-i1-n">Aprender</span>
           <span class="ds" id="hm-i1-d">A trilha principal: 20 lições de serviços equivalentes AWS ⇄ Azure — com pastas próprias de IA, open source e observabilidade — e a animação AWS EKS ⇄ Azure AKS. De bônus, system design aplicado.</span>
-          <span class="pill green ct" id="hm-i1-c">27 lições</span><span class="ar" aria-hidden="true">→</span>
+          <span class="pill green ct" id="hm-i1-c">33 lições</span><span class="ar" aria-hidden="true">→</span>
         </button>
         <button class="hm-index-row" type="button" data-go-area="pratica">
           <span class="nm" id="hm-i2-n">Prática</span>
@@ -1463,7 +1694,7 @@ footer .version-btn{font-size:12.5px}
       <div>
         <span class="pill lav" id="hm-bonus-tag">Bônus · aplicação</span>
         <h2 id="hm-bonus-title">E o system design? É o bônus.</h2>
-        <p id="hm-bonus-text">O coração do Rosetta Cloud é a <b>equivalência entre serviços</b>. O system design entra depois, como aplicação: seis lições animadas — cache, fila, CDN, réplicas, balanceamento — mostrando como esses mesmos blocos se combinam num sistema de verdade, montado com os serviços da AWS e com os da Azure. Primeiro o dicionário, depois a literatura.</p>
+        <p id="hm-bonus-text">O coração do Rosetta Cloud é a <b>equivalência entre serviços</b>. O system design entra depois, como aplicação: doze lições animadas em pastas por conceito — balanceamento, cache, mensageria, armazenamento, resiliência, segurança — mostrando como esses mesmos blocos se combinam num sistema de verdade, montado com os serviços da AWS e com os da Azure. Primeiro o dicionário, depois a literatura.</p>
       </div>
       <button class="hm-btn ghost" type="button" data-go-view="systemdesign"><span id="hm-bonus-btn">Ver a trilha bônus</span><span aria-hidden="true">→</span></button>
     </div>
@@ -1490,7 +1721,7 @@ footer .version-btn{font-size:12.5px}
         <p>O Rosetta Cloud é um <b>tradutor entre nuvens</b>: cada serviço da <b>AWS</b> ao lado do equivalente na <b>Azure</b> — AWS EKS ⇄ Azure AKS, AWS S3 ⇄ Azure Blob Storage, AWS Lambda ⇄ Azure Functions e, em pastas separadas, os serviços de IA — AWS Bedrock ⇄ Azure OpenAI —, o open source gerenciado e a observabilidade — em lições animadas, com mapa, tabela e quiz para fixar os pares. Quem já conhece uma nuvem reconhece o bloco na outra; quem está começando aprende o conceito uma vez e os dois nomes de quebra. E, de <b>bônus</b>, uma trilha de system design mostra como combinar esses blocos num sistema de verdade.</p>
       </div>
       <div class="course-side">
-        <div class="prog-row"><span>SEU PROGRESSO</span><b id="course-progress-count">0 / 27</b></div>
+        <div class="prog-row"><span>SEU PROGRESSO</span><b id="course-progress-count">0 / 33</b></div>
         <div class="prog-track"><div class="prog-fill" id="course-progress-fill"></div></div>
         <button class="hero-anim-btn" id="course-continue" type="button" style="margin-top:0"><span id="course-continue-label">Começar: AWS EKS ⇄ Azure AKS — Kubernetes gerenciado</span><span>→</span></button>
         <button class="hero-sd-btn" id="course-map-btn" type="button"><span>Ver o mapa das três nuvens</span><span>→</span></button>
@@ -1615,11 +1846,17 @@ footer .version-btn{font-size:12.5px}
 
   <!-- ============ SYSTEM DESIGN ============ -->
   <section class="view" id="view-systemdesign">
+    <div class="sd-folders-head">
+      <span class="pill lav" id="sd-folders-tag">Bônus · system design</span>
+      <h2 id="sd-folders-title">Pastas de conceitos</h2>
+      <p id="sd-folders-sub">Doze lições animadas, organizadas por conceito. Escolha uma pasta e uma lição — cada conceito mostra qual serviço faz o papel na AWS e na Azure.</p>
+    </div>
+    <div class="sd-folders" id="sd-folders" aria-label="Pastas de conceitos de system design"></div>
     <div class="sd-grid">
       <aside class="sd-side" aria-label="Trilha bônus de system design">
         <div class="sd-side-head"><b>Curso</b><span id="sd-side-count"></span></div>
         <div id="sd-sidebar"></div>
-        <div class="sd-progress"><span>PROGRESSO</span><b id="sd-progress">0 / 6</b></div>
+        <div class="sd-progress"><span>PROGRESSO</span><b id="sd-progress">0 / 12</b></div>
       </aside>
 
       <div class="sd-main">
@@ -1646,7 +1883,7 @@ footer .version-btn{font-size:12.5px}
           <div class="sd-legend">
             <span><i class="lr"></i>requisição</span>
             <span><i class="lres"></i>resposta</span>
-            <span>em cada bloco: <b style="color:#a44a08">AWS</b> ⇄ <b style="color:#0a4d87">Azure</b></span>
+            <span>em cada bloco: <b style="color:var(--aws)">AWS</b> ⇄ <b style="color:var(--azure)">Azure</b></span>
           </div>
         </div>
 
@@ -1948,7 +2185,7 @@ footer .version-btn{font-size:12.5px}
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, dois nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button></span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.3 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.4 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a></span>
   </footer>
 </main>
@@ -2286,7 +2523,7 @@ var LESSONS=[
    body:"<p>O <b>Azure Cache for Redis</b> é o Redis gerenciado da Microsoft: mesmos comandos, mesmo protocolo, com clustering e, nos planos mais altos, <b>persistência e replicação geográfica</b>.</p><p>Sua biblioteca cliente nem sabe que trocou de nuvem: muda o endpoint e a chave de acesso.</p>",
    cli:"<span class='cm'># criar o cache Redis</span>\n<span class='cz'>az redis create</span> \\\n  --resource-group rg-loja --name loja-cache \\\n  --location brazilsouth --sku Basic --vm-size c0"},
   {kind:"Comparação",scene:"both",title:"Mesmo protocolo, licença em movimento",
-   body:"<p>Redis mudou de licença em 2024 e a comunidade criou o <b>Valkey</b>, hoje o padrão em vários serviços gerenciados. Na prática, comandos e clientes são compatíveis — mas vale saber qual motor está por baixo do nome.</p><p>Nos dois lados, a decisão que importa é <b>o que pode ficar em cache e por quanto tempo</b> (TTL): preço e estoque velhos em cache viram reclamação. No Google Cloud, o papel é do <b>Memorystore</b>.</p>",
+   body:"<p>Redis mudou de licença em 2024 e a comunidade criou o <b>Valkey</b>, hoje o padrão em vários serviços gerenciados. Na prática, comandos e clientes são compatíveis — mas vale saber qual motor está por baixo do nome.</p><p>Nos dois lados, a decisão que importa é <b>o que pode ficar em cache e por quanto tempo</b> (TTL): preço e estoque velhos em cache viram reclamação. No Google Cloud, o papel é do <b>Memorystore</b>.</p><p>E o outro clássico, o <b>Memcached</b>? O <b>AWS ElastiCache</b> e o <b>Google Memorystore</b> também o oferecem gerenciado; na Azure não há Memcached gerenciado — lá, o caminho é o próprio <b>Azure Cache for Redis</b>.</p>",
    cli:"<span class='cm'># guardar com prazo de validade</span>\nredis-cli SET produto:123 \"…\" EX 60"},
   {kind:"Na prática",scene:"live",title:"Cache é decisão, não só velocidade",
    body:"<p>Com cache, o banco respira e a página abre instantânea. Sem TTL e invalidação pensados, o cliente vê preço que já mudou.</p><p>Guarde o par: <b>AWS ElastiCache ⇄ Azure Cache for Redis</b> — o Redis/Valkey de sempre, operado pela nuvem.</p>",
@@ -2752,13 +2989,24 @@ var MODULES=[
    {type:"lesson",i:16,title:"AWS CloudWatch Logs ⇄ Azure Monitor Logs — logs centralizados",meta:"Observabilidade ⇄ · 5 passos"},
    {type:"lesson",i:17,title:"AWS X-Ray ⇄ Azure Application Insights — traces com OpenTelemetry",meta:"Observabilidade ⇄ · 5 passos"},
    {type:"lesson",i:18,title:"AWS CloudWatch Alarms ⇄ Azure Monitor Alerts — alertas e incidentes",meta:"Observabilidade ⇄ · 5 passos"}]},
- {name:"System design aplicado",color:"#e4def8",bonus:true,desc:"depois dos blocos, o sistema: como combiná-los para aguentar escala, distância e falha",items:[
-   {type:"sd",i:0,title:"Como uma requisição viaja",meta:"Bônus · 8 min"},
+ {name:"Bônus · Fundamentos",color:"#d9b380",bonus:true,desc:"system design aplicado: como uma requisição viaja, antes de qualquer otimização",items:[
+   {type:"sd",i:0,title:"Como uma requisição viaja",meta:"Bônus · 8 min"}]},
+ {name:"Bônus · Escala e balanceamento",color:"#7fb069",bonus:true,desc:"balanceamento de carga, cache e CDN: atender mais gente sem um servidor maior",items:[
    {type:"sd",i:1,title:"Balanceamento de carga",meta:"Bônus · 7 min"},
    {type:"sd",i:2,title:"Cache: não pergunte duas vezes",meta:"Bônus · 8 min"},
-   {type:"sd",i:5,title:"CDN: conteúdo perto do usuário",meta:"Bônus · 7 min"},
+   {type:"sd",i:5,title:"CDN: conteúdo perto do usuário",meta:"Bônus · 7 min"}]},
+ {name:"Bônus · Armazenamento e dados",color:"#8b7fd4",bonus:true,desc:"réplicas de leitura e sharding: quando o banco vira o gargalo",items:[
    {type:"sd",i:3,title:"Réplicas de leitura",meta:"Bônus · 8 min"},
-   {type:"sd",i:4,title:"Filas: desacoplar para não cair",meta:"Bônus · 8 min"}]}
+   {type:"sd",i:6,title:"Sharding: partir para caber",meta:"Bônus · 8 min"}]},
+ {name:"Bônus · Mensageria e comunicação",color:"#e08a4c",bonus:true,desc:"filas e pub/sub: desacoplar quem pede de quem faz",items:[
+   {type:"sd",i:4,title:"Filas: desacoplar para não cair",meta:"Bônus · 8 min"},
+   {type:"sd",i:7,title:"Pub/Sub: um fato, muitos ouvintes",meta:"Bônus · 7 min"}]},
+ {name:"Bônus · Resiliência",color:"#5b8fd6",bonus:true,desc:"circuit breaker, retries e rate limiting: falhar pequeno e proteger a porta",items:[
+   {type:"sd",i:8,title:"Circuit breaker: falhar rápido",meta:"Bônus · 8 min"},
+   {type:"sd",i:9,title:"Rate limiting: proteger a porta",meta:"Bônus · 7 min"}]},
+ {name:"Bônus · Segurança",color:"#e08aa0",bonus:true,desc:"autenticação, WAF e segredos: quem entra, quem ataca e onde mora a senha",items:[
+   {type:"sd",i:10,title:"Autenticação: quem é você?",meta:"Bônus · 8 min"},
+   {type:"sd",i:11,title:"WAF e segredos: a muralha e o cofre",meta:"Bônus · 8 min"}]}
 ];
 function courseItemDone(it){
   if(it.type==="sd")return !!sd.done[it.i];
@@ -2776,8 +3024,8 @@ function renderCourse(){
     var m=locModule(mi);
     var trackHead=mi===0
       ?'<div class="track-head"><h2>'+t("Trilha principal · equivalências AWS ⇄ Azure","Main track · AWS ⇄ Azure equivalences")+'</h2><p>'+t("O coração do Rosetta Cloud: um bloco de cada vez, com o nome que ele tem em cada nuvem — e onde a analogia quebra.","The heart of Rosetta Cloud: one block at a time, with the name it has in each cloud — and where the analogy breaks.")+'</p></div>'
-      :m0.bonus
-      ?'<div class="track-head bonus"><h2><span class="pill lav">'+t("BÔNUS","BONUS")+'</span> '+t("System design, usando esses serviços","System design, using these services")+'</h2><p>'+t("Você já sabe os nomes. Agora veja os blocos trabalhando juntos num sistema de verdade — o mesmo desenho, montado com os serviços da AWS e com os da Azure.","You already know the names. Now watch the blocks work together in a real system — the same design, built with AWS services and with Azure services.")+'</p></div>'
+      :(m0.bonus&&(mi===0||!MODULES[mi-1].bonus))
+      ?'<div class="track-head bonus"><h2><span class="pill lav">'+t("BÔNUS","BONUS")+'</span> '+t("System design, usando esses serviços","System design, using these services")+'</h2><p>'+t("Você já sabe os nomes. Agora veja os blocos trabalhando juntos, em pastas por conceito: escala e balanceamento, armazenamento, mensageria, resiliência e segurança — o mesmo desenho, montado com os serviços da AWS e com os da Azure.","You already know the names. Now watch the blocks work together, in folders by concept: scale and load balancing, storage, messaging, resilience and security — the same design, built with AWS services and with Azure services.")+'</p></div>'
       :"";
     var mDone=m.items.filter(courseItemDone).length;
     total+=m.items.length;done+=mDone;
@@ -3930,14 +4178,19 @@ var SD_ICONS={
  queue:'<rect x="3.5" y="5" width="17" height="4.6" rx="1.4"/><rect x="3.5" y="11.2" width="17" height="4.6" rx="1.4" opacity=".55"/><rect x="3.5" y="17.4" width="17" height="3.4" rx="1.4" opacity=".3"/>',
  edge:'<circle cx="12" cy="12" r="3"/><circle cx="4.5" cy="5" r="1.9"/><circle cx="19.5" cy="5" r="1.9"/><circle cx="4.5" cy="19" r="1.9"/><circle cx="19.5" cy="19" r="1.9"/><path d="M6 6.2l3.6 3.6M18 6.2l-3.6 3.6M6 17.8l3.6-3.6M18 17.8l-3.6-3.6"/>',
  box:'<path d="M4 8l8-4.5L20 8v8l-8 4.5L4 16z"/><path d="M4 8l8 4.5L20 8M12 12.5V20"/>',
- gear:'<circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/>'
+ gear:'<circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/>',
+ shield:'<path d="M12 3l7 2.6v5.6c0 4.6-3 7.9-7 9.8-4-1.9-7-5.2-7-9.8V5.6z"/><path d="M9 11.6l2.2 2.2L15.4 9.6"/>',
+ key:'<circle cx="8" cy="15.5" r="4.5"/><path d="M11.3 12.2 20 3.5M16.5 7l3 3M13.8 9.7l2.4 2.4"/>',
+ broadcast:'<circle cx="12" cy="12" r="2.2"/><path d="M8.6 8.6a4.8 4.8 0 0 0 0 6.8M15.4 8.6a4.8 4.8 0 0 1 0 6.8M6.2 6.2a8.2 8.2 0 0 0 0 11.6M17.8 6.2a8.2 8.2 0 0 1 0 11.6"/>',
+ breaker:'<rect x="3.5" y="8" width="17" height="8" rx="4"/><circle cx="8" cy="12" r="2.6"/><path d="M14.5 12h3.5"/>'
 };
 var SD_GROUPS=[
  {name:"Fundamentos",color:"#d9b380"},
- {name:"Escala",color:"#7fb069"},
- {name:"Armazenamento",color:"#8b7fd4"},
- {name:"Comunicação",color:"#e08a4c"},
- {name:"Confiabilidade",color:"#5b8fd6"}
+ {name:"Escala e balanceamento",color:"#7fb069"},
+ {name:"Armazenamento e dados",color:"#8b7fd4"},
+ {name:"Mensageria e comunicação",color:"#e08a4c"},
+ {name:"Resiliência",color:"#5b8fd6"},
+ {name:"Segurança",color:"#e08aa0"}
 ];
 var SD=[
 {
@@ -4219,8 +4472,238 @@ var SD=[
    st:{usp:"good",ulis:"good",edge:"good"},
    fl:[["usp","edge","req"],["ulis","edge","req"]],m:["40 ms","55 ms","96%"]}
  ]
+},
+{
+ group:2,title:"Sharding: partir para caber",mins:8,level:"Intermediário",
+ sub:"Quando um banco só não aguenta a escrita, a saída é partir os dados entre vários — cada um dono de um pedaço.",
+ learn:["Por que réplica não resolve escrita","Chave de partição: a decisão que importa","Hot partition: quando um pedaço ferve","Consulta que atravessa shards custa caro"],
+ metrics:["Escritas/s","Maior shard","Latência p99"],
+ nodes:[
+  {id:"app",icon:"server",label:"Servidor da loja",aws:"EC2 / EKS",azure:"VM / AKS",x:13,y:50},
+  {id:"router",icon:"gear",label:"Roteador pela chave",aws:"DynamoDB (automático)",azure:"Cosmos DB (automático)",x:43,y:50},
+  {id:"s1",icon:"db",label:"Shard A · clientes A–M",aws:"partição",azure:"partição",x:79,y:16},
+  {id:"s2",icon:"db",label:"Shard B · clientes N–Z",aws:"partição",azure:"partição",x:79,y:50},
+  {id:"s3",icon:"db",label:"Shard C · novos clientes",aws:"partição",azure:"partição",x:79,y:84}
+ ],
+ edges:[["app","router"],["router","s1"],["router","s2"],["router","s3"]],
+ steps:[
+  {k:"Problema",short:"Escrita demais",t:"Um banco, escrita demais",
+   b:"<p>Os pedidos cresceram e o primário está a <b>100% de CPU só escrevendo</b>. Réplica de leitura não ajuda: ela copia a escrita, não divide.</p><p>Quando o gargalo é escrita, ou o banco cresce (vertical) ou os dados se partem (horizontal).</p>",
+   st:{app:"on",router:"dim",s1:{s:"hot",label:"▲ escrita no limite"},s2:"dim",s3:"dim"},
+   fl:[["app","s1","req"]],m:["18 mil","100%","480 ms"]},
+  {k:"Conceito",short:"Partir os dados",t:"Cada shard, um pedaço dos dados",
+   b:"<p><b>Sharding</b> (particionamento) divide os dados entre vários bancos: clientes A–M num shard, N–Z em outro. Cada escrita vai para <b>um shard só</b> — e a capacidade total é a soma deles.</p><p>Um roteador olha a <b>chave</b> de cada registro e decide o destino.</p>",
+   aws:"O <b>DynamoDB</b> já nasce particionado pela chave. No relacional, sharding é manual — ou via <b>Aurora Limitless</b>.",
+   az:"O <b>Cosmos DB</b> particiona pela <i>partition key</i>. No relacional: <b>Azure SQL</b> com elastic scale ou Citus no PostgreSQL.",
+   st:{router:"on",s1:"on",s2:"on"},
+   fl:[["app","router","req"],["router","s1","req"],["router","s2","req"]],m:["18 mil","52%","120 ms"]},
+  {k:"Conceito",short:"A chave decide",t:"A chave de partição decide tudo",
+   b:"<p>Chave boa <b>espalha</b>: <code>cliente_id</code> distribui os pedidos por todos os shards. Chave ruim <b>concentra</b>: particionar por país manda 90% do tráfego para o shard “Brasil”.</p><p>É a <b>hot partition</b>: um pedaço fervendo enquanto os outros dormem.</p>",
+   key:"Escolher a chave de partição é escolher o futuro do sistema: trocar depois significa migrar os dados todos.",
+   st:{s2:{s:"hot",label:"▲ hot partition"}},
+   fl:[["app","router","req"],["router","s2","req"]],m:["18 mil","97%","390 ms"]},
+  {k:"Conceito",short:"Atravessar shards",t:"Consulta que atravessa shards custa caro",
+   b:"<p>“Total de vendas do dia” precisa perguntar a <b>todos os shards</b> e somar as respostas (<i>scatter-gather</i>). JOIN entre shards, então, nem existe.</p><p>Por isso o modelo de dados se desenha para a consulta importante <b>caber num shard só</b>.</p>",
+   st:{s1:"on",s2:"on",s3:"on"},
+   fl:[["router","s1","req"],["router","s2","req"],["router","s3","req"],["s1","router","res"],["s3","router","res"]],
+   m:["18 mil","55%","210 ms"]},
+  {k:"Comparação",short:"Último degrau",t:"Sharding é o último degrau",
+   b:"<p>Antes dele: índice, cache, réplica, banco maior. Sharding cobra <b>complexidade para sempre</b> — backup, consulta e rebalanceamento viram seu problema.</p><p>O par que já nasce particionado: <b>AWS DynamoDB ⇄ Azure Cosmos DB</b>. Nos dois, a decisão que fica é a chave.</p>",
+   key:"Réplica escala leitura; sharding escala escrita. Confundir os dois é o erro clássico de entrevista — e de produção.",
+   st:{app:"good",router:"good",s1:"good",s2:"good",s3:"good"},
+   fl:[["app","router","req"],["router","s1","req"],["router","s3","req"]],m:["18 mil","54%","110 ms"]}
+ ]
+},
+{
+ group:3,title:"Pub/Sub: um fato, muitos ouvintes",mins:7,level:"Intermediário",
+ sub:"Fila entrega para um trabalhador. Pub/sub avisa todo mundo que se importa — sem o emissor conhecer ninguém.",
+ learn:["Fila × pub/sub: um × muitos","Tópico e assinatura","Evento não é comando","Assinante lento não trava os outros"],
+ metrics:["Eventos/s","Assinantes","Atraso maior"],
+ nodes:[
+  {id:"pedidos",icon:"server",label:"Serviço de pedidos",aws:"EKS / Lambda",azure:"AKS / Functions",x:13,y:50},
+  {id:"topico",icon:"broadcast",label:"Tópico: pedido criado",aws:"SNS / EventBridge",azure:"Service Bus / Event Grid",x:44,y:50},
+  {id:"email",icon:"gear",label:"E-mail de confirmação",aws:"Lambda + SES",azure:"Function + Communication",x:80,y:12},
+  {id:"estoque",icon:"box",label:"Baixa de estoque",aws:"Lambda",azure:"Function",x:80,y:37},
+  {id:"fiscal",icon:"gear",label:"Nota fiscal",aws:"Lambda",azure:"Function",x:80,y:62},
+  {id:"dados",icon:"db",label:"Analytics",aws:"Kinesis / S3",azure:"Event Hubs / Data Lake",x:80,y:87}
+ ],
+ edges:[["pedidos","topico"],["topico","email"],["topico","estoque"],["topico","fiscal"],["topico","dados"]],
+ steps:[
+  {k:"Problema",short:"E agora?",t:"Pedido criado — e agora?",
+   b:"<p>Fechou o pedido, a loja precisa: mandar e-mail, baixar estoque, emitir nota e alimentar o analytics. Chamar um por um <b>acopla tudo</b>: o mais lento trava o checkout.</p><p>E cada sistema novo que aparece vira mais uma chamada para manter.</p>",
+   st:{pedidos:"on",topico:"dim",email:"dim",estoque:"dim",fiscal:"dim",dados:"dim"},
+   fl:[["pedidos","email","req"]],m:["300","4","8 s"]},
+  {k:"Conceito",short:"Publique o fato",t:"Publique o fato e siga a vida",
+   b:"<p>Em vez de chamar cada um, o serviço de pedidos <b>publica um evento</b> — “pedido criado” — num <b>tópico</b>, e responde ao cliente.</p><p>Quem se importa com o fato <b>assina</b> o tópico. O emissor não conhece nenhum ouvinte.</p>",
+   aws:"Na AWS: <b>SNS</b> para tópicos, <b>EventBridge</b> para barramento de eventos com regras de roteamento.",
+   az:"Na Azure: <b>Service Bus</b> (tópico + assinaturas) e <b>Event Grid</b> para eventos do sistema e da aplicação.",
+   st:{topico:"on"},fl:[["pedidos","topico","req"]],m:["300","4","—"]},
+  {k:"Conceito",short:"Cópia para cada um",t:"Cada assinante recebe sua cópia",
+   b:"<p>Aqui está a diferença para a fila: na fila, <b>um</b> trabalhador consome a mensagem. No pub/sub, <b>cada assinatura recebe uma cópia</b> do evento, na sua própria fila, no seu ritmo.</p>",
+   st:{email:"on",estoque:"on",fiscal:"on",dados:"on"},
+   fl:[["topico","email","req"],["topico","estoque","req"],["topico","fiscal","req"],["topico","dados","req"]],
+   m:["300","4","0,6 s"]},
+  {k:"Conceito",short:"Lento não trava",t:"Assinante lento não trava ninguém",
+   b:"<p>O analytics caiu? Os eventos <b>acumulam na assinatura dele</b> e são processados quando ele voltar. E-mail, estoque e nota nem percebem.</p><p>É o desacoplamento da fila, multiplicado por todos os ouvintes.</p>",
+   st:{dados:{s:"dead",label:"✗ fora do ar — acumulando"},email:{s:"good",label:"✓ seguindo normal"}},
+   fl:[["topico","email","req"],["topico","estoque","req"],["topico","fiscal","req"]],m:["300","4","12 min"]},
+  {k:"Comparação",short:"Evento × comando",t:"Evento não é comando",
+   b:"<p>Evento é um <b>fato no passado</b>: “pedido criado”. Comando é um <b>pedido</b>: “envie o e-mail”. Pub/sub distribui fatos; fila distribui tarefas.</p><p>O par: <b>AWS SNS/EventBridge ⇄ Azure Service Bus/Event Grid</b> — muda a etiqueta, o desenho é o mesmo.</p>",
+   key:"Quando um fato interessa a muitos, pub/sub. Quando uma tarefa precisa de um dono, fila. Sistemas reais usam os dois juntos.",
+   st:{pedidos:"good",topico:"good",email:"good",estoque:"good",fiscal:"good",dados:"on"},
+   fl:[["pedidos","topico","req"],["topico","fiscal","req"]],m:["300","4","0,5 s"]}
+ ]
+},
+{
+ group:4,title:"Circuit breaker: falhar rápido",mins:8,level:"Intermediário",
+ sub:"Quando um serviço vizinho cai, insistir piora tudo. Timeout, retry com calma e um disjuntor que abre o circuito.",
+ learn:["Timeout: não esperar para sempre","Retry com backoff e jitter","O disjuntor: fechado, aberto, meio-aberto","Fallback: degradar sem cair"],
+ metrics:["Latência","Erros","Chamadas ao pagamento"],
+ nodes:[
+  {id:"loja",icon:"server",label:"Loja (checkout)",aws:"EKS",azure:"AKS",x:13,y:50},
+  {id:"breaker",icon:"breaker",label:"Circuit breaker",aws:"na aplicação",azure:"na aplicação / APIM",x:44,y:50},
+  {id:"pag",icon:"gear",label:"Serviço de pagamento",aws:"API externa",azure:"API externa",x:79,y:26},
+  {id:"fallback",icon:"queue",label:"Fallback: fila de pedidos",aws:"SQS",azure:"Service Bus",x:79,y:76}
+ ],
+ edges:[["loja","breaker"],["breaker","pag"],["loja","fallback"]],
+ steps:[
+  {k:"Problema",short:"Cascata",t:"O vizinho caiu e levou você junto",
+   b:"<p>O serviço de pagamento ficou lento: 30 segundos por resposta. Cada checkout <b>fica preso esperando</b>, as threads acabam e a loja inteira trava — por culpa de um vizinho.</p><p>Isso é <b>falha em cascata</b>: o problema de um vira o problema de todos.</p>",
+   st:{loja:{s:"hot",label:"▲ threads presas"},breaker:"dim",pag:{s:"dead",label:"✗ lento / fora do ar"},fallback:"dim"},
+   fl:[["loja","pag","req"]],m:["12 s","38%","todas"]},
+  {k:"Conceito",short:"Timeout",t:"Primeiro: timeout em tudo",
+   b:"<p>Toda chamada para outro serviço tem um <b>prazo</b>: 2 segundos e desiste. Sem timeout, você não tem um sistema — tem uma esperança.</p><p>O timeout transforma “travar para sempre” em “errar rápido e decidir o que fazer”.</p>",
+   st:{breaker:"on",pag:{s:"dead",label:"✗ lento / fora do ar"}},
+   fl:[["loja","breaker","req"],["breaker","pag","req"]],m:["2 s","21%","todas"]},
+  {k:"Conceito",short:"Retry com calma",t:"Retry sim, mas com backoff",
+   b:"<p>Erro transitório merece <b>tentar de novo</b> — com espera crescente (<i>backoff</i>) e um sorteio no tempo (<i>jitter</i>), para mil clientes não voltarem juntos.</p><p>Retry sem calma é um ataque DDoS contra você mesmo. E só repita o que é <b>idempotente</b>: cobrar duas vezes, não.</p>",
+   aws:"Os SDKs da AWS já fazem retry com backoff — o cuidado é não somar o retry do SDK com o da sua aplicação.",
+   az:"Idem nos SDKs da Azure; no <b>API Management</b>, políticas de retry ficam na porta de entrada.",
+   st:{breaker:"on"},fl:[["breaker","pag","req"]],m:["1,4 s","9%","3× por pedido"]},
+  {k:"Conceito",short:"Disjuntor abre",t:"O disjuntor abre o circuito",
+   b:"<p>Se os erros passam do limite, o <b>circuit breaker</b> abre: as chamadas <b>falham na hora</b>, sem tocar no pagamento. Ele ganha fôlego para se recuperar.</p><p>Depois de um tempo, o disjuntor fica <b>meio-aberto</b>: deixa passar um teste. Passou, fecha; falhou, abre de novo.</p>",
+   st:{breaker:{s:"hot",label:"circuito aberto"},pag:"dim"},
+   fl:[["loja","breaker","req"]],m:["180 ms","4%","quase zero"]},
+  {k:"Na prática",short:"Degradar",t:"Degradar, não cair",
+   b:"<p>Com o circuito aberto, o pedido entra numa <b>fila</b> e o cliente vê “processando o pagamento” — em vez de uma tela de erro.</p><p>O desenho é o mesmo nas nuvens: o disjuntor mora na aplicação (bibliotecas como Resilience4j/Polly), e a fila é <b>AWS SQS ⇄ Azure Service Bus</b>.</p>",
+   key:"Resiliência não é nunca falhar: é falhar pequeno, rápido e sozinho — sem arrastar o sistema inteiro.",
+   st:{loja:"good",fallback:{s:"good",label:"✓ pedidos guardados na fila"}},
+   fl:[["loja","fallback","req"]],m:["160 ms","0,5%","só testes"]}
+ ]
+},
+{
+ group:4,title:"Rate limiting: proteger a porta",mins:7,level:"Intermediário",
+ sub:"Pico legítimo, robô abusivo ou cliente com bug: limitar a taxa protege o sistema — e a conta da nuvem.",
+ learn:["Limite por cliente, IP e chave de API","Token bucket: rajada com teto","429: recusar com educação","Limite também é proteção de custo"],
+ metrics:["Requisições","Recusadas (429)","Latência"],
+ nodes:[
+  {id:"clientes",icon:"user",label:"Clientes e robôs",aws:"internet",azure:"internet",x:11,y:50},
+  {id:"porta",icon:"shield",label:"Porta de entrada",aws:"API Gateway / WAF",azure:"APIM / Front Door",x:41,y:50},
+  {id:"app",icon:"server",label:"Servidor da loja",aws:"EC2 / EKS",azure:"VM / AKS",x:71,y:26},
+  {id:"db",icon:"db",label:"Banco de dados",aws:"RDS",azure:"Azure SQL",x:71,y:76}
+ ],
+ edges:[["clientes","porta"],["porta","app"],["app","db"]],
+ steps:[
+  {k:"Problema",short:"Flood",t:"Um cliente, um milhão de chamadas",
+   b:"<p>Uma integração com bug entrou em loop e um robô está raspando os preços. Juntos: <b>9.000 requisições por segundo</b> — e os clientes de verdade ficam sem resposta.</p><p>Sem limite, o mais barulhento decide a latência de todo mundo.</p>",
+   st:{clientes:{s:"hot",label:"▲ flood"},porta:"dim",app:{s:"hot",label:"▲ saturado"},db:"on"},
+   fl:[["clientes","app","req"]],m:["9.000/s","—","1,8 s"]},
+  {k:"Conceito",short:"Token bucket",t:"O balde de fichas",
+   b:"<p>O algoritmo clássico é o <b>token bucket</b>: cada cliente tem um balde que enche a X fichas por segundo; cada chamada gasta uma. Rajada curta passa; flood, não.</p><p>O limite mora na <b>porta de entrada</b>, antes de gastar CPU da aplicação.</p>",
+   aws:"Na AWS: <b>API Gateway</b> (usage plans por chave) e regras de taxa no <b>AWS WAF</b>.",
+   az:"Na Azure: políticas de <i>rate-limit</i> no <b>API Management</b> e regras no WAF do <b>Front Door</b>.",
+   st:{porta:"on"},fl:[["clientes","porta","req"],["porta","app","req"]],m:["9.000/s","começando","900 ms"]},
+  {k:"Conceito",short:"429",t:"Recusar com educação: 429",
+   b:"<p>Acima do limite, a porta responde <b>429 Too Many Requests</b> com um <code>Retry-After</code>: “volte em 2 segundos”. Cliente bom espera; abusivo fica contido.</p><p>Recusar rápido e barato é melhor que aceitar e cair para todos.</p>",
+   st:{porta:{s:"good",label:"✓ 429 para o excesso"}},
+   fl:[["clientes","porta","req"]],m:["9.000/s","62%","140 ms"]},
+  {k:"Conceito",short:"Limite por quem?",t:"Limite por quem?",
+   b:"<p>Por <b>chave de API</b> é o justo (cada cliente, seu teto — e seu plano). Por <b>IP</b> contém robô. <b>Global</b> protege o backend de qualquer pico.</p><p>Na prática, os três juntos: o global é o teto da casa, os outros dividem os quartos.</p>",
+   key:"Rate limiting é justiça operacional: nenhum cliente — nem o seu próprio bug — pode gastar a capacidade de todos.",
+   st:{app:"good"},fl:[["porta","app","req"],["app","db","req"]],m:["3.400/s","58%","95 ms"]},
+  {k:"Comparação",short:"Design, não castigo",t:"Limite é design, não castigo",
+   b:"<p>Além de proteger a latência, o limite protege a <b>conta</b>: na nuvem, tráfego abusivo vira fatura. Combine com cache (menos chamadas) e fila (pico vira espera).</p><p>O par: <b>AWS API Gateway + WAF ⇄ Azure API Management + Front Door</b>.</p>",
+   st:{clientes:"good",porta:"good",app:"good",db:"good"},
+   fl:[["clientes","porta","req"],["porta","app","req"]],m:["3.400/s","55%","90 ms"]}
+ ]
+},
+{
+ group:5,title:"Autenticação: quem é você?",mins:8,level:"Intermediário",
+ sub:"Login, token e permissão: provar quem você é sem guardar senha — e decidir o que você pode fazer.",
+ learn:["Autenticação × autorização","Token JWT: o crachá assinado","Nunca guarde a senha","Login social e MFA sem reinventar"],
+ metrics:["Logins/s","Chamadas com token","Senhas no seu banco"],
+ nodes:[
+  {id:"user",icon:"user",label:"Cliente",aws:"navegador / app",azure:"navegador / app",x:11,y:50},
+  {id:"idp",icon:"key",label:"Provedor de identidade",aws:"Cognito",azure:"Entra External ID",x:43,y:20},
+  {id:"api",icon:"server",label:"API da loja",aws:"EKS / Lambda",azure:"AKS / Functions",x:43,y:80},
+  {id:"dados",icon:"db",label:"Dados e pedidos",aws:"RDS / DynamoDB",azure:"Azure SQL / Cosmos DB",x:79,y:80}
+ ],
+ edges:[["user","idp"],["user","api"],["api","dados"]],
+ steps:[
+  {k:"Problema",short:"Senha em casa",t:"Senha no seu banco é um alvo",
+   b:"<p>Guardar senha — mesmo com hash — significa cuidar de vazamento, recuperação, MFA, login social e ataque de força bruta. <b>Para sempre.</b></p><p>E senha vazada da sua loja é testada em todos os outros sites do cliente.</p>",
+   st:{user:"on",idp:"dim",api:"on",dados:{s:"hot",label:"▲ senhas guardadas aqui"}},
+   fl:[["user","api","req"],["api","dados","req"]],m:["120","—","todas"]},
+  {k:"Conceito",short:"Delegue o login",t:"Delegue o login a quem sabe fazer",
+   b:"<p>Um <b>provedor de identidade</b> cuida de senha, MFA, login com Google/Apple e recuperação de conta. Sua loja só recebe a identidade pronta.</p><p>É o padrão <b>OAuth 2.0 / OpenID Connect</b> — o mesmo protocolo nas duas nuvens.</p>",
+   aws:"Na AWS: <b>Cognito</b> (user pools) para clientes da loja; <b>IAM Identity Center</b> para funcionários.",
+   az:"Na Azure: <b>Entra External ID</b> (o antigo Azure AD B2C) para clientes; <b>Entra ID</b> para funcionários.",
+   st:{idp:"on"},fl:[["user","idp","req"],["idp","user","res"]],m:["120","—","zero"]},
+  {k:"Conceito",short:"O token",t:"O token é o crachá",
+   b:"<p>Depois do login, o cliente recebe um <b>token JWT assinado</b> e de vida curta. A cada chamada, a API confere a <b>assinatura</b> — sem telefonar para o provedor.</p><p>É assim que a autenticação escala: verificar assinatura é barato; consultar sessão, não.</p>",
+   st:{api:"on"},fl:[["user","api","req"],["api","user","res"]],m:["120","4.000/s","zero"]},
+  {k:"Conceito",short:"Autorização",t:"Autenticação não é autorização",
+   b:"<p><b>Autenticação</b>: quem você é. <b>Autorização</b>: o que você pode fazer. O token carrega <i>claims</i> e papéis — cliente vê os pedidos dele; admin vê tudo.</p><p>E a conferência é sempre <b>no servidor</b>: esconder o botão na tela não é segurança.</p>",
+   key:"Quem é você, o provedor responde. O que você pode, a sua aplicação decide — a cada requisição.",
+   st:{dados:"on"},fl:[["api","dados","req"],["dados","api","res"]],m:["120","4.000/s","zero"]},
+  {k:"Comparação",short:"Mesmo padrão",t:"Mesmo padrão, duas etiquetas",
+   b:"<p><b>AWS Cognito ⇄ Azure Entra External ID</b>: os dois falam OAuth2/OIDC, os dois têm MFA e login social. Trocar de nuvem aqui é trocar o emissor do token, não o desenho.</p><p>Sua loja nunca mais guarda senha — e dorme melhor por isso.</p>",
+   st:{user:"good",idp:"good",api:"good",dados:"good"},
+   fl:[["user","idp","req"],["user","api","req"]],m:["120","4.000/s","zero"]}
+ ]
+},
+{
+ group:5,title:"WAF e segredos: a muralha e o cofre",mins:8,level:"Intermediário",
+ sub:"Ataque na borda e senha no código são os dois jeitos clássicos de vazar. Um se barra na porta; o outro mora num cofre.",
+ learn:["WAF: filtrar ataque conhecido na borda","DDoS: absorver a enchente","Segredo fora do código, com rotação","Menor privilégio: permissão mínima"],
+ metrics:["Ataques barrados","Tráfego legítimo","Segredos no código"],
+ nodes:[
+  {id:"net",icon:"globe",label:"Internet (e atacantes)",aws:"internet",azure:"internet",x:11,y:50},
+  {id:"waf",icon:"shield",label:"WAF + anti-DDoS",aws:"AWS WAF + Shield",azure:"Azure WAF + DDoS Protection",x:41,y:50},
+  {id:"app",icon:"server",label:"Servidor da loja",aws:"EC2 / EKS",azure:"VM / AKS",x:71,y:26},
+  {id:"cofre",icon:"key",label:"Cofre de segredos",aws:"Secrets Manager / KMS",azure:"Key Vault",x:71,y:78}
+ ],
+ edges:[["net","waf"],["waf","app"],["app","cofre"]],
+ steps:[
+  {k:"Problema",short:"Apanhando",t:"A loja apanhando na porta",
+   b:"<p>SQL injection, XSS, robô testando senhas vazadas, flood de requisições: a internet é um bairro perigoso, e sua aplicação gasta CPU <b>respondendo a ataque</b>.</p><p>Pior: a senha do banco está num arquivo do repositório. Se vazar, acabou.</p>",
+   st:{net:{s:"hot",label:"▲ ataques"},waf:"dim",app:{s:"hot",label:"▲ gastando CPU com ataque"},cofre:"dim"},
+   fl:[["net","app","req"]],m:["—","71%","3 achados"]},
+  {k:"Conceito",short:"WAF na borda",t:"O WAF filtra na borda",
+   b:"<p>Um <b>WAF</b> (Web Application Firewall) inspeciona cada requisição e barra padrões conhecidos de ataque — injeção, XSS, robôs — <b>antes</b> de chegar na aplicação.</p><p>Regras gerenciadas cuidam do conhecido; você adiciona as suas (e o rate limiting da lição anterior).</p>",
+   aws:"Na AWS: <b>AWS WAF</b> na frente de CloudFront, ALB ou API Gateway, com regras gerenciadas da própria AWS.",
+   az:"Na Azure: <b>Azure WAF</b> no Front Door ou no Application Gateway, com conjuntos de regras OWASP.",
+   st:{waf:"on"},fl:[["net","waf","req"]],m:["18 mil/dia","96%","3 achados"]},
+  {k:"Conceito",short:"DDoS",t:"DDoS se absorve, não se vence",
+   b:"<p>Contra uma enchente volumétrica, seu servidor não tem chance: é preciso uma <b>rede maior que o ataque</b> para absorver o flood na borda global.</p><p>É exatamente o que a nuvem vende aqui: capacidade elástica também para apanhar.</p>",
+   aws:"Na AWS: <b>Shield</b> — o Standard já vem ligado; o Advanced adiciona resposta dedicada e proteção de custo.",
+   az:"Na Azure: <b>DDoS Protection</b> na rede virtual, com mitigação automática e relatórios de ataque.",
+   st:{waf:{s:"good",label:"✓ enchente absorvida na borda"}},
+   fl:[["net","waf","req"],["waf","app","req"]],m:["2,1 M","99%","3 achados"]},
+  {k:"Conceito",short:"O cofre",t:"Segredo mora no cofre",
+   b:"<p>Senha de banco, chave de API e certificado moram num <b>cofre</b>: a aplicação busca em tempo de execução, o cofre <b>rotaciona</b> sozinho e registra cada acesso.</p><p>Segredo no código ou no Git não é segredo: é vazamento esperando data.</p>",
+   aws:"Na AWS: <b>Secrets Manager</b> guarda e rotaciona; <b>KMS</b> cuida das chaves de criptografia.",
+   az:"Na Azure: <b>Key Vault</b> guarda segredos, chaves e certificados num lugar só.",
+   st:{cofre:"on"},fl:[["app","cofre","req"],["cofre","app","res"]],m:["18 mil/dia","99%","zero"]},
+  {k:"Comparação",short:"Menor privilégio",t:"Menor privilégio fecha o cerco",
+   b:"<p>Cada serviço só acessa <b>o que precisa</b>: a loja lê o segredo dela, não o de todo mundo. Se uma chave vazar, o estrago é pequeno.</p><p>O desenho completo: <b>AWS WAF + Shield + Secrets Manager ⇄ Azure WAF + DDoS Protection + Key Vault</b>, com <b>IAM ⇄ RBAC</b> decidindo quem pode o quê.</p>",
+   key:"Segurança em camadas: a muralha barra o ataque, o cofre guarda o segredo e o menor privilégio limita o dano.",
+   st:{net:"good",waf:"good",app:"good",cofre:"good"},
+   fl:[["net","waf","req"],["waf","app","req"],["app","cofre","req"]],m:["18 mil/dia","99,5%","zero"]}
+ ]
 }
 ];
+var SD_ORDER=[0,1,2,5,3,6,4,7,8,9,10,11];
 var sd={lesson:0,step:0,playing:false,finished:false,started:false,elapsed:0,
   raf:0,lastTs:0,packets:[],spawnAcc:0,done:{}};
 var SD_DUR=6800;
@@ -4252,6 +4735,28 @@ function renderSdSidebar(){
       var first=SD.findIndex(function(l){return l.group===+b.dataset.group});
       if(first>=0)openSdLesson(first,true);
     });
+  });
+  /* faixa de pastas visível na tela do bônus */
+  $("sd-folders-tag").textContent=t("Bônus · system design","Bonus · system design");
+  $("sd-folders-title").textContent=t("Pastas de conceitos","Concept folders");
+  $("sd-folders-sub").textContent=t(
+    "Doze lições animadas, organizadas por conceito. Escolha uma pasta e uma lição — cada conceito mostra qual serviço faz o papel na AWS e na Azure.",
+    "Twelve animated lessons, organized by concept. Pick a folder and a lesson — each concept shows which service plays the role on AWS and on Azure.");
+  $("sd-folders").innerHTML=SD_GROUPS.map(function(g,gi){
+    var items=SD_ORDER.filter(function(i){return SD[i].group===gi});
+    if(!items.length)return "";
+    var doneIn=items.filter(function(i){return sd.done[i]}).length;
+    return '<div class="sd-folder-card"><div class="sd-folder-head">'+
+      '<span class="folder" style="background:'+g.color+'"></span><b>'+esc(locSdGroup(gi))+'</b>'+
+      '<span class="count">'+doneIn+"/"+items.length+'</span></div>'+
+      '<div class="sd-folder-lessons">'+items.map(function(i){
+        return '<button type="button" data-sd-folder-lesson="'+i+'" aria-current="'+(i===sd.lesson)+'">'+
+          (sd.done[i]?'<span class="done-mark" aria-hidden="true">✓</span>':"")+
+          '<span>'+esc(locSd(i).title)+'</span></button>';
+      }).join("")+'</div></div>';
+  }).join("");
+  $("sd-folders").querySelectorAll("[data-sd-folder-lesson]").forEach(function(b){
+    b.addEventListener("click",function(){openSdLesson(+b.dataset.sdFolderLesson,true)});
   });
 }
 function buildSdStage(){
@@ -4353,8 +4858,8 @@ function renderSdStep(){
   $("sd-steps").querySelectorAll("button").forEach(function(b,i){
     b.className=i<sd.step?"done":i===sd.step?"now":"";
   });
-  $("sd-back").disabled=sd.step===0&&sd.lesson===0;
-  var lastStep=sd.step===l.steps.length-1,lastLesson=sd.lesson===SD.length-1;
+  $("sd-back").disabled=sd.step===0&&SD_ORDER.indexOf(sd.lesson)===0;
+  var lastStep=sd.step===l.steps.length-1,lastLesson=SD_ORDER.indexOf(sd.lesson)===SD_ORDER.length-1;
   $("sd-next-label").textContent=!lastStep?t("Próximo: ","Next: ")+l.steps[sd.step+1].short
     :!lastLesson?t("Próxima lição","Next lesson"):t("Voltar ao início da trilha bônus","Back to the start of the bonus track");
   $("sd-pause").textContent=sd.finished?t("▶ Repetir lição","▶ Replay lesson"):sd.playing?t("❚❚ Pausar","❚❚ Pause"):t("▶ Continuar","▶ Continue");
@@ -4461,14 +4966,14 @@ function initSd(){
     if(sd.step<l.steps.length-1){goSdStep(sd.step+1)}
     else{
       sd.done[sd.lesson]=1;
-      if(sd.lesson<SD.length-1)openSdLesson(sd.lesson+1,sd.playing);
-      else openSdLesson(0,sd.playing);
+      var pos=SD_ORDER.indexOf(sd.lesson);
+      openSdLesson(SD_ORDER[(pos+1)%SD_ORDER.length],sd.playing);
     }
   });
   $("sd-back").addEventListener("click",function(){
     if(sd.step>0)goSdStep(sd.step-1);
-    else if(sd.lesson>0){
-      openSdLesson(sd.lesson-1,false);
+    else if(SD_ORDER.indexOf(sd.lesson)>0){
+      openSdLesson(SD_ORDER[SD_ORDER.indexOf(sd.lesson)-1],false);
       goSdStep(sdLesson().steps.length-1);
     }
   });
@@ -4496,7 +5001,10 @@ var T_ES={
 "O coração do Rosetta Cloud: um bloco de cada vez, com o nome que ele tem em cada nuvem — e onde a analogia quebra.":"El corazón de Rosetta Cloud: un bloque a la vez, con el nombre que tiene en cada nube — y dónde se rompe la analogía.",
 "BÔNUS":"BONUS",
 "System design, usando esses serviços":"System design, usando esos servicios",
-"Você já sabe os nomes. Agora veja os blocos trabalhando juntos num sistema de verdade — o mesmo desenho, montado com os serviços da AWS e com os da Azure.":"Ya conoces los nombres. Ahora mira los bloques trabajando juntos en un sistema de verdad — el mismo diseño, armado con los servicios de AWS y con los de Azure.",
+"Você já sabe os nomes. Agora veja os blocos trabalhando juntos, em pastas por conceito: escala e balanceamento, armazenamento, mensageria, resiliência e segurança — o mesmo desenho, montado com os serviços da AWS e com os da Azure.":"Ya conoces los nombres. Ahora mira los bloques trabajando juntos, en carpetas por concepto: escala y balanceo, almacenamiento, mensajería, resiliencia y seguridad — el mismo diseño, armado con los servicios de AWS y con los de Azure.",
+"Bônus · system design":"Bonus · system design",
+"Pastas de conceitos":"Carpetas de conceptos",
+"Doze lições animadas, organizadas por conceito. Escolha uma pasta e uma lição — cada conceito mostra qual serviço faz o papel na AWS e na Azure.":"Doce lecciones animadas, organizadas por concepto. Elige una carpeta y una lección — cada concepto muestra qué servicio cumple el papel en AWS y en Azure.",
 "Continuar: ":"Continuar: ",
 "Começar: ":"Empezar: ",
 "Tudo feito — rever do início":"Todo hecho — repasar desde el inicio",
@@ -4583,7 +5091,7 @@ var T_ES={
 "Com IA":"Con IA",
 "arquiteturas clássicas, bloco a bloco":"arquitecturas clásicas, bloque a bloque",
 "o modelo entra no desenho: RAG, agente e documentos":"el modelo entra en el diseño: RAG, agente y documentos",
-"versão 2.3 · Changelog":"versión 2.3 · Changelog",
+"versão 2.4 · Changelog":"versión 2.4 · Changelog",
 "Mapa mental das equivalências":"Mapa mental de las equivalencias",
 "As <b>53 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e clique num serviço para ver só a vizinhança dele — é o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista.":"Las <b>53 equivalencias</b> como un grafo, al estilo de Obsidian: cada <b>servicio</b> es un nodo coloreado por su nube, cada <b>categoría</b> es un nodo más grande, y las líneas conectan a quienes hacen el mismo trabajo. <b>Arrastra</b> los nodos, haz <b>zoom</b>, <b>busca</b> un nombre y haz clic en un servicio para ver solo su vecindario — es el diccionario entero de una vez, para ver el dibujo, no solo la lista.",
 "<b>Como ler o desenho:</b> serviço que aparece em <b>duas categorias</b> (o AWS ElastiCache, por exemplo, é banco de dados e open source) vira um nó só, com duas linhas tracejadas — é o grafo mostrando que a fronteira entre categorias é borrada. E onde uma nuvem <b>não tem equivalente nativo</b>, o nó simplesmente não existe: a ausência também é informação.":"<b>Cómo leer el dibujo:</b> un servicio que aparece en <b>dos categorías</b> (AWS ElastiCache, por ejemplo, es base de datos y open source) se convierte en un solo nodo, con dos líneas punteadas — es el grafo mostrando que la frontera entre categorías es borrosa. Y donde una nube <b>no tiene equivalente nativo</b>, el nodo simplemente no existe: la ausencia también es información.",
@@ -4662,13 +5170,24 @@ var MODULES_EN=[
    ["AWS CloudWatch Logs ⇄ Azure Monitor Logs — centralized logs","Observability ⇄ · 5 steps"],
    ["AWS X-Ray ⇄ Azure Application Insights — traces with OpenTelemetry","Observability ⇄ · 5 steps"],
    ["AWS CloudWatch Alarms ⇄ Azure Monitor Alerts — alerts and incidents","Observability ⇄ · 5 steps"]]},
- {name:"Applied system design",desc:"after the blocks, the system: how to combine them to survive scale, distance and failure",items:[
-   ["How a request travels","Bonus · 8 min"],
+ {name:"Bonus · Fundamentals",desc:"applied system design: how a request travels, before any optimization",items:[
+   ["How a request travels","Bonus · 8 min"]]},
+ {name:"Bonus · Scale and load balancing",desc:"load balancing, cache and CDN: serve more people without a bigger server",items:[
    ["Load balancing","Bonus · 7 min"],
    ["Cache: do not ask twice","Bonus · 8 min"],
-   ["CDN: content close to the user","Bonus · 7 min"],
+   ["CDN: content close to the user","Bonus · 7 min"]]},
+ {name:"Bonus · Storage and data",desc:"read replicas and sharding: when the database becomes the bottleneck",items:[
    ["Read replicas","Bonus · 8 min"],
-   ["Queues: decouple so you do not fall","Bonus · 8 min"]]}
+   ["Sharding: split to fit","Bonus · 8 min"]]},
+ {name:"Bonus · Messaging and communication",desc:"queues and pub/sub: decouple who asks from who does",items:[
+   ["Queues: decouple so you do not fall","Bonus · 8 min"],
+   ["Pub/Sub: one fact, many listeners","Bonus · 7 min"]]},
+ {name:"Bonus · Resilience",desc:"circuit breaker, retries and rate limiting: fail small and guard the door",items:[
+   ["Circuit breaker: fail fast","Bonus · 8 min"],
+   ["Rate limiting: guard the door","Bonus · 7 min"]]},
+ {name:"Bonus · Security",desc:"authentication, WAF and secrets: who gets in, who attacks and where the password lives",items:[
+   ["Authentication: who are you?","Bonus · 8 min"],
+   ["WAF and secrets: the wall and the vault","Bonus · 8 min"]]}
 ];
 var MODULES_ES=[
  {name:"01. Ejecutar la aplicación",desc:"dónde vive el código: contenedores, máquina virtual y funciones serverless",items:[
@@ -4698,13 +5217,24 @@ var MODULES_ES=[
    ["AWS CloudWatch Logs ⇄ Azure Monitor Logs — logs centralizados","Observabilidad ⇄ · 5 pasos"],
    ["AWS X-Ray ⇄ Azure Application Insights — traces con OpenTelemetry","Observabilidad ⇄ · 5 pasos"],
    ["AWS CloudWatch Alarms ⇄ Azure Monitor Alerts — alertas e incidentes","Observabilidad ⇄ · 5 pasos"]]},
- {name:"System design aplicado",desc:"después de los bloques, el sistema: cómo combinarlos para aguantar escala, distancia y fallas",items:[
-   ["Cómo viaja una solicitud","Bonus · 8 min"],
+ {name:"Bonus · Fundamentos",desc:"system design aplicado: cómo viaja una solicitud, antes de cualquier optimización",items:[
+   ["Cómo viaja una solicitud","Bonus · 8 min"]]},
+ {name:"Bonus · Escala y balanceo",desc:"balanceo de carga, caché y CDN: atender a más gente sin un servidor más grande",items:[
    ["Balanceo de carga","Bonus · 7 min"],
    ["Caché: no preguntes dos veces","Bonus · 8 min"],
-   ["CDN: contenido cerca del usuario","Bonus · 7 min"],
+   ["CDN: contenido cerca del usuario","Bonus · 7 min"]]},
+ {name:"Bonus · Almacenamiento y datos",desc:"réplicas de lectura y sharding: cuando la base se vuelve el cuello de botella",items:[
    ["Réplicas de lectura","Bonus · 8 min"],
-   ["Colas: desacoplar para no caer","Bonus · 8 min"]]}
+   ["Sharding: partir para caber","Bonus · 8 min"]]},
+ {name:"Bonus · Mensajería y comunicación",desc:"colas y pub/sub: desacoplar quien pide de quien hace",items:[
+   ["Colas: desacoplar para no caer","Bonus · 8 min"],
+   ["Pub/Sub: un hecho, muchos oyentes","Bonus · 7 min"]]},
+ {name:"Bonus · Resiliencia",desc:"circuit breaker, reintentos y rate limiting: fallar pequeño y proteger la puerta",items:[
+   ["Circuit breaker: fallar rápido","Bonus · 8 min"],
+   ["Rate limiting: proteger la puerta","Bonus · 7 min"]]},
+ {name:"Bonus · Seguridad",desc:"autenticación, WAF y secretos: quién entra, quién ataca y dónde vive la contraseña",items:[
+   ["Autenticación: ¿quién eres?","Bonus · 8 min"],
+   ["WAF y secretos: la muralla y la bóveda","Bonus · 8 min"]]}
 ];
 function locModule(mi){
   var m=MODULES[mi];
@@ -5360,7 +5890,7 @@ var LESSONS_EN=[
   ["Azure","On Azure: Azure Cache for Redis",
    "<p><b>Azure Cache for Redis</b> is Microsoft’s managed Redis: same commands, same protocol, with clustering and, on higher tiers, <b>persistence and geo-replication</b>.</p><p>Your client library does not even know it switched clouds: the endpoint and access key change.</p>"],
   ["Comparison","Same protocol, license in motion",
-   "<p>Redis changed its license in 2024 and the community created <b>Valkey</b>, now the default in several managed services. In practice, commands and clients are compatible — but it is worth knowing which engine sits under the name.</p><p>On both sides, the decision that matters is <b>what may be cached and for how long</b> (TTL): stale prices and inventory in cache become complaints. On Google Cloud, the role belongs to <b>Memorystore</b>.</p>"],
+   "<p>Redis changed its license in 2024 and the community created <b>Valkey</b>, now the default in several managed services. In practice, commands and clients are compatible — but it is worth knowing which engine sits under the name.</p><p>On both sides, the decision that matters is <b>what may be cached and for how long</b> (TTL): stale prices and inventory in cache become complaints. On Google Cloud, the role belongs to <b>Memorystore</b>.</p><p>And the other classic, <b>Memcached</b>? <b>AWS ElastiCache</b> and <b>Google Memorystore</b> offer it managed too; Azure has no managed Memcached — there, the path is <b>Azure Cache for Redis</b> itself.</p>"],
   ["In practice","Cache is a decision, not just speed",
    "<p>With cache, the database breathes and the page opens instantly. Without thoughtful TTL and invalidation, customers see prices that already changed.</p><p>Keep the pair: <b>AWS ElastiCache ⇄ Azure Cache for Redis</b> — the usual Redis/Valkey, operated by the cloud.</p>"]]},
 {cat:"Open source",title:"Managed Apache Kafka",appT:"Store events",appS:"clicks, orders and payments in a stream",
@@ -5662,7 +6192,7 @@ var LESSONS_ES=[
   ["Azure","En Azure: Azure Cache for Redis",
    "<p><b>Azure Cache for Redis</b> es el Redis gestionado de Microsoft: mismos comandos, mismo protocolo, con clustering y, en planes altos, <b>persistencia y replicación geográfica</b>.</p><p>Tu biblioteca cliente ni sabe que cambió de nube: cambia el endpoint y la clave de acceso.</p>"],
   ["Comparación","El mismo protocolo, licencia en movimiento",
-   "<p>Redis cambió de licencia en 2024 y la comunidad creó <b>Valkey</b>, hoy el estándar en varios servicios gestionados. En la práctica, comandos y clientes son compatibles — pero vale saber qué motor está bajo el nombre.</p><p>De los dos lados, la decisión que importa es <b>qué puede quedar en caché y por cuánto tiempo</b> (TTL): precio e inventario viejos en caché se vuelven reclamo. En Google Cloud, el papel es de <b>Memorystore</b>.</p>"],
+   "<p>Redis cambió de licencia en 2024 y la comunidad creó <b>Valkey</b>, hoy el estándar en varios servicios gestionados. En la práctica, comandos y clientes son compatibles — pero vale saber qué motor está bajo el nombre.</p><p>De los dos lados, la decisión que importa es <b>qué puede quedar en caché y por cuánto tiempo</b> (TTL): precio e inventario viejos en caché se vuelven reclamo. En Google Cloud, el papel es de <b>Memorystore</b>.</p><p>¿Y el otro clásico, <b>Memcached</b>? <b>AWS ElastiCache</b> y <b>Google Memorystore</b> también lo ofrecen gestionado; en Azure no hay Memcached gestionado — ahí, el camino es el propio <b>Azure Cache for Redis</b>.</p>"],
   ["En la práctica","La caché es decisión, no solo velocidad",
    "<p>Con caché, la base respira y la página abre al instante. Sin TTL e invalidación pensados, el cliente ve un precio que ya cambió.</p><p>Guarda el par: <b>AWS ElastiCache ⇄ Azure Cache for Redis</b> — el Redis/Valkey de siempre, operado por la nube.</p>"]]},
 {cat:"Open source",title:"Apache Kafka gestionado",appT:"Eventos de la tienda",appS:"clic, pedido y pago en flujo",
@@ -5769,7 +6299,7 @@ function locLesson(i){
     })};
 }
 
-var SD_GROUPS_EN=["Fundamentals","Scale","Storage","Communication","Reliability"];
+var SD_GROUPS_EN=["Fundamentals","Scale and load balancing","Storage and data","Messaging and communication","Resilience","Security"];
 function locSdGroup(gi){return lang==="pt"?SD_GROUPS[gi].name:(lang==="es"?SD_GROUPS_ES:SD_GROUPS_EN)[gi]}
 var SD_EN=[
 {title:"How a request travels",level:"Beginner",
@@ -5965,9 +6495,166 @@ var SD_EN=[
   ["In practice","Invalidation","Changed the banner? Invalidate",
    "<p>New content under the same name stays stuck in the copies until the TTL expires. Ways out: <b>invalidate</b> the path on the CDN or <b>version the name</b> (<code>banner.v2.jpg</code>) — the second is the favorite of those who have suffered.</p><p><b>AWS CloudFront ⇄ Azure Front Door</b>: the label changes, the map is the same.</p>",
    "Lesson 1 showed where the time goes. The CDN attacks the distance slice — the only one no bigger server can fix.",null,null]],
- state:{0:{app:"▲ serving everything"},3:{edge:"✓ serving from copies"}}}
+ state:{0:{app:"▲ serving everything"},3:{edge:"✓ serving from copies"}}},
+{title:"Sharding: split to fit",level:"Intermediate",
+ sub:"When one database cannot handle the writes, the way out is splitting the data across several — each owning a piece.",
+ learn:["Why replicas do not fix writes","Partition key: the decision that matters","Hot partition: when one piece boils","Queries crossing shards cost dearly"],
+ metrics:["Writes/s","Busiest shard","p99 latency"],
+ nodes:{app:["Store server","EC2 / EKS","VM / AKS"],router:["Key router","DynamoDB (automatic)","Cosmos DB (automatic)"],
+   s1:["Shard A · customers A–M","partition","partition"],s2:["Shard B · customers N–Z","partition","partition"],
+   s3:["Shard C · new customers","partition","partition"]},
+ steps:[
+  ["Problem","Too many writes","One database, too many writes",
+   "<p>Orders grew and the primary sits at <b>100% CPU just writing</b>. A read replica does not help: it copies the writes, it does not split them.</p><p>When the bottleneck is writing, either the database grows (vertical) or the data splits (horizontal).</p>",
+   null,null,null],
+  ["Concept","Split the data","Each shard, a piece of the data",
+   "<p><b>Sharding</b> (partitioning) splits the data across several databases: customers A–M on one shard, N–Z on another. Each write goes to <b>one shard only</b> — and total capacity is their sum.</p><p>A router looks at each record’s <b>key</b> and decides the destination.</p>",
+   null,
+   "<b>DynamoDB</b> is born partitioned by key. In relational land, sharding is manual — or via <b>Aurora Limitless</b>.",
+   "<b>Cosmos DB</b> partitions by the <i>partition key</i>. In relational land: <b>Azure SQL</b> elastic scale or Citus on PostgreSQL."],
+  ["Concept","The key decides","The partition key decides everything",
+   "<p>A good key <b>spreads</b>: <code>customer_id</code> distributes orders across all shards. A bad key <b>concentrates</b>: partitioning by country sends 90% of traffic to the “Brazil” shard.</p><p>That is the <b>hot partition</b>: one piece boiling while the others sleep.</p>",
+   "Choosing the partition key is choosing the system’s future: changing it later means migrating all the data.",null,null],
+  ["Concept","Crossing shards","Queries crossing shards cost dearly",
+   "<p>“Total sales today” must ask <b>every shard</b> and add up the answers (<i>scatter-gather</i>). JOINs across shards simply do not exist.</p><p>That is why the data model is designed so the important query <b>fits in one shard</b>.</p>",
+   null,null,null],
+  ["Comparison","Last rung","Sharding is the last rung",
+   "<p>Before it: indexes, cache, replicas, a bigger database. Sharding charges <b>complexity forever</b> — backups, queries and rebalancing become your problem.</p><p>The pair born partitioned: <b>AWS DynamoDB ⇄ Azure Cosmos DB</b>. In both, the decision that stays is the key.</p>",
+   "Replicas scale reads; sharding scales writes. Confusing the two is the classic interview mistake — and production one.",null,null]],
+ state:{0:{s1:"▲ writes at the limit"},2:{s2:"▲ hot partition"}}},
+{title:"Pub/Sub: one fact, many listeners",level:"Intermediate",
+ sub:"A queue delivers to one worker. Pub/sub tells everyone who cares — without the sender knowing anyone.",
+ learn:["Queue × pub/sub: one × many","Topic and subscription","An event is not a command","A slow subscriber blocks nobody"],
+ metrics:["Events/s","Subscribers","Worst lag"],
+ nodes:{pedidos:["Orders service","EKS / Lambda","AKS / Functions"],topico:["Topic: order created","SNS / EventBridge","Service Bus / Event Grid"],
+   email:["Confirmation email","Lambda + SES","Function + Communication"],estoque:["Inventory decrement","Lambda","Function"],
+   fiscal:["Invoice","Lambda","Function"],dados:["Analytics","Kinesis / S3","Event Hubs / Data Lake"]},
+ steps:[
+  ["Problem","Now what?","Order created — now what?",
+   "<p>Checkout done, the store must: send email, decrement inventory, issue an invoice and feed analytics. Calling each one <b>couples everything</b>: the slowest blocks checkout.</p><p>And every new system becomes one more call to maintain.</p>",
+   null,null,null],
+  ["Concept","Publish the fact","Publish the fact and move on",
+   "<p>Instead of calling each one, the orders service <b>publishes an event</b> — “order created” — to a <b>topic</b>, and answers the customer.</p><p>Whoever cares about the fact <b>subscribes</b> to the topic. The sender knows none of the listeners.</p>",
+   null,
+   "On AWS: <b>SNS</b> for topics, <b>EventBridge</b> for an event bus with routing rules.",
+   "On Azure: <b>Service Bus</b> (topic + subscriptions) and <b>Event Grid</b> for system and application events."],
+  ["Concept","A copy for each","Each subscriber gets its copy",
+   "<p>Here is the difference from a queue: in a queue, <b>one</b> worker consumes the message. In pub/sub, <b>each subscription gets a copy</b> of the event, in its own queue, at its own pace.</p>",
+   null,null,null],
+  ["Concept","Slow blocks nobody","A slow subscriber blocks nobody",
+   "<p>Analytics went down? Events <b>pile up in its subscription</b> and are processed when it returns. Email, inventory and invoice never notice.</p><p>It is the queue’s decoupling, multiplied by every listener.</p>",
+   null,null,null],
+  ["Comparison","Event × command","An event is not a command",
+   "<p>An event is a <b>fact in the past</b>: “order created”. A command is a <b>request</b>: “send the email”. Pub/sub distributes facts; queues distribute tasks.</p><p>The pair: <b>AWS SNS/EventBridge ⇄ Azure Service Bus/Event Grid</b> — the label changes, the design is the same.</p>",
+   "When a fact matters to many, pub/sub. When a task needs an owner, a queue. Real systems use both together.",null,null]],
+ state:{3:{dados:"✗ down — piling up",email:"✓ carrying on as normal"}}},
+{title:"Circuit breaker: fail fast",level:"Intermediate",
+ sub:"When a neighboring service falls, insisting makes it worse. Timeout, calm retries and a breaker that opens the circuit.",
+ learn:["Timeout: never wait forever","Retry with backoff and jitter","The breaker: closed, open, half-open","Fallback: degrade, do not fall"],
+ metrics:["Latency","Errors","Calls to payments"],
+ nodes:{loja:["Store (checkout)","EKS","AKS"],breaker:["Circuit breaker","in the application","in the application / APIM"],
+   pag:["Payment service","external API","external API"],fallback:["Fallback: order queue","SQS","Service Bus"]},
+ steps:[
+  ["Problem","Cascade","The neighbor fell and took you along",
+   "<p>The payment service got slow: 30 seconds per answer. Every checkout <b>sits waiting</b>, threads run out and the whole store stalls — because of a neighbor.</p><p>That is <b>cascading failure</b>: one’s problem becomes everyone’s.</p>",
+   null,null,null],
+  ["Concept","Timeout","First: a timeout on everything",
+   "<p>Every call to another service has a <b>deadline</b>: 2 seconds and give up. Without a timeout, you do not have a system — you have a hope.</p><p>The timeout turns “stall forever” into “fail fast and decide what to do”.</p>",
+   null,null,null],
+  ["Concept","Calm retries","Retry yes, but with backoff",
+   "<p>A transient error deserves <b>another try</b> — with growing waits (<i>backoff</i>) and a random shake (<i>jitter</i>), so a thousand clients do not return together.</p><p>Retry without calm is a DDoS against yourself. And only repeat what is <b>idempotent</b>: charging twice, no.</p>",
+   null,
+   "AWS SDKs already retry with backoff — the care is not stacking the SDK’s retry with your application’s.",
+   "Same in Azure SDKs; in <b>API Management</b>, retry policies live at the front door."],
+  ["Concept","Breaker opens","The breaker opens the circuit",
+   "<p>If errors pass the limit, the <b>circuit breaker</b> opens: calls <b>fail instantly</b>, without touching payments. It gets room to recover.</p><p>After a while, the breaker goes <b>half-open</b>: it lets one test through. Passed, it closes; failed, it opens again.</p>",
+   null,null,null],
+  ["In practice","Degrade","Degrade, do not fall",
+   "<p>With the circuit open, the order goes into a <b>queue</b> and the customer sees “processing your payment” — instead of an error screen.</p><p>The design is the same in both clouds: the breaker lives in the application (libraries like Resilience4j/Polly), and the queue is <b>AWS SQS ⇄ Azure Service Bus</b>.</p>",
+   "Resilience is not never failing: it is failing small, fast and alone — without dragging the whole system.",null,null]],
+ state:{0:{loja:"▲ threads stuck",pag:"✗ slow / down"},1:{pag:"✗ slow / down"},
+   3:{breaker:"circuit open"},4:{fallback:"✓ orders kept in the queue"}}},
+{title:"Rate limiting: guard the door",level:"Intermediate",
+ sub:"A legitimate peak, an abusive bot or a buggy client: limiting the rate protects the system — and the cloud bill.",
+ learn:["Limit by client, IP and API key","Token bucket: burst with a ceiling","429: refuse politely","Limits also protect your budget"],
+ metrics:["Requests","Refused (429)","Latency"],
+ nodes:{clientes:["Customers and bots","internet","internet"],porta:["Front door","API Gateway / WAF","APIM / Front Door"],
+   app:["Store server","EC2 / EKS","VM / AKS"],db:["Database","RDS","Azure SQL"]},
+ steps:[
+  ["Problem","Flood","One client, a million calls",
+   "<p>A buggy integration went into a loop and a bot is scraping prices. Together: <b>9,000 requests per second</b> — and real customers get no answer.</p><p>Without a limit, the loudest one sets everyone’s latency.</p>",
+   null,null,null],
+  ["Concept","Token bucket","The bucket of tokens",
+   "<p>The classic algorithm is the <b>token bucket</b>: each client has a bucket refilling at X tokens per second; each call spends one. A short burst passes; a flood does not.</p><p>The limit lives at the <b>front door</b>, before spending application CPU.</p>",
+   null,
+   "On AWS: <b>API Gateway</b> (usage plans per key) and rate-based rules in <b>AWS WAF</b>.",
+   "On Azure: <i>rate-limit</i> policies in <b>API Management</b> and rules in the <b>Front Door</b> WAF."],
+  ["Concept","429","Refuse politely: 429",
+   "<p>Above the limit, the door answers <b>429 Too Many Requests</b> with a <code>Retry-After</code>: “come back in 2 seconds”. Good clients wait; abusive ones stay contained.</p><p>Refusing fast and cheap beats accepting and falling for everyone.</p>",
+   null,null,null],
+  ["Concept","Limit whom?","Limit whom?",
+   "<p>By <b>API key</b> is the fair one (each client, its ceiling — and its plan). By <b>IP</b> contains bots. <b>Global</b> protects the backend from any peak.</p><p>In practice, all three together: the global one is the house ceiling, the others split the rooms.</p>",
+   "Rate limiting is operational fairness: no client — not even your own bug — may spend everyone’s capacity.",null,null],
+  ["Comparison","Design, not punishment","A limit is design, not punishment",
+   "<p>Besides protecting latency, the limit protects the <b>bill</b>: in the cloud, abusive traffic becomes an invoice. Combine with cache (fewer calls) and a queue (peaks become waits).</p><p>The pair: <b>AWS API Gateway + WAF ⇄ Azure API Management + Front Door</b>.</p>",
+   null,null,null]],
+ state:{0:{clientes:"▲ flood",app:"▲ saturated"},2:{porta:"✓ 429 for the excess"}}},
+{title:"Authentication: who are you?",level:"Intermediate",
+ sub:"Login, token and permission: prove who you are without storing passwords — and decide what you may do.",
+ learn:["Authentication × authorization","JWT token: the signed badge","Never store the password","Social login and MFA without reinventing"],
+ metrics:["Logins/s","Calls with token","Passwords in your database"],
+ nodes:{user:["Customer","browser / app","browser / app"],idp:["Identity provider","Cognito","Entra External ID"],
+   api:["Store API","EKS / Lambda","AKS / Functions"],dados:["Data and orders","RDS / DynamoDB","Azure SQL / Cosmos DB"]},
+ steps:[
+  ["Problem","Passwords at home","A password in your database is a target",
+   "<p>Storing passwords — even hashed — means owning leaks, recovery, MFA, social login and brute-force attacks. <b>Forever.</b></p><p>And a password leaked from your store gets tested on every other site the customer uses.</p>",
+   null,null,null],
+  ["Concept","Delegate login","Delegate login to whoever does it well",
+   "<p>An <b>identity provider</b> handles passwords, MFA, Google/Apple login and account recovery. Your store just receives the ready-made identity.</p><p>It is the <b>OAuth 2.0 / OpenID Connect</b> standard — the same protocol in both clouds.</p>",
+   null,
+   "On AWS: <b>Cognito</b> (user pools) for store customers; <b>IAM Identity Center</b> for employees.",
+   "On Azure: <b>Entra External ID</b> (the former Azure AD B2C) for customers; <b>Entra ID</b> for employees."],
+  ["Concept","The token","The token is the badge",
+   "<p>After login, the customer gets a <b>signed JWT token</b> with a short life. On each call, the API checks the <b>signature</b> — without phoning the provider.</p><p>That is how authentication scales: verifying a signature is cheap; looking up sessions is not.</p>",
+   null,null,null],
+  ["Concept","Authorization","Authentication is not authorization",
+   "<p><b>Authentication</b>: who you are. <b>Authorization</b>: what you may do. The token carries <i>claims</i> and roles — a customer sees their orders; an admin sees everything.</p><p>And the check is always <b>on the server</b>: hiding the button on screen is not security.</p>",
+   "Who you are, the provider answers. What you may do, your application decides — on every request.",null,null],
+  ["Comparison","Same standard","Same standard, two labels",
+   "<p><b>AWS Cognito ⇄ Azure Entra External ID</b>: both speak OAuth2/OIDC, both have MFA and social login. Switching clouds here means switching the token issuer, not the design.</p><p>Your store never stores a password again — and sleeps better for it.</p>",
+   null,null,null]],
+ state:{0:{dados:"▲ passwords stored here"}}},
+{title:"WAF and secrets: the wall and the vault",level:"Intermediate",
+ sub:"Attacks at the edge and passwords in code are the two classic ways to leak. One is stopped at the door; the other lives in a vault.",
+ learn:["WAF: filter known attacks at the edge","DDoS: absorb the flood","Secrets out of code, with rotation","Least privilege: minimum permission"],
+ metrics:["Attacks blocked","Legitimate traffic","Secrets in code"],
+ nodes:{net:["Internet (and attackers)","internet","internet"],waf:["WAF + anti-DDoS","AWS WAF + Shield","Azure WAF + DDoS Protection"],
+   app:["Store server","EC2 / EKS","VM / AKS"],cofre:["Secrets vault","Secrets Manager / KMS","Key Vault"]},
+ steps:[
+  ["Problem","Taking hits","The store taking hits at the door",
+   "<p>SQL injection, XSS, bots testing leaked passwords, request floods: the internet is a rough neighborhood, and your application spends CPU <b>answering attacks</b>.</p><p>Worse: the database password sits in a repository file. If it leaks, it is over.</p>",
+   null,null,null],
+  ["Concept","WAF at the edge","The WAF filters at the edge",
+   "<p>A <b>WAF</b> (Web Application Firewall) inspects every request and blocks known attack patterns — injection, XSS, bots — <b>before</b> they reach the application.</p><p>Managed rules handle the known; you add yours (and the previous lesson’s rate limiting).</p>",
+   null,
+   "On AWS: <b>AWS WAF</b> in front of CloudFront, ALB or API Gateway, with AWS-managed rule sets.",
+   "On Azure: <b>Azure WAF</b> on Front Door or Application Gateway, with OWASP rule sets."],
+  ["Concept","DDoS","DDoS is absorbed, not beaten",
+   "<p>Against a volumetric flood, your server stands no chance: you need a <b>network bigger than the attack</b> to absorb the flood at the global edge.</p><p>That is exactly what the cloud sells here: elastic capacity, also for taking hits.</p>",
+   null,
+   "On AWS: <b>Shield</b> — Standard is already on; Advanced adds dedicated response and cost protection.",
+   "On Azure: <b>DDoS Protection</b> on the virtual network, with automatic mitigation and attack reports."],
+  ["Concept","The vault","Secrets live in the vault",
+   "<p>Database passwords, API keys and certificates live in a <b>vault</b>: the application fetches them at runtime, the vault <b>rotates</b> them on its own and logs every access.</p><p>A secret in code or in Git is not a secret: it is a leak waiting for a date.</p>",
+   null,
+   "On AWS: <b>Secrets Manager</b> stores and rotates; <b>KMS</b> handles the encryption keys.",
+   "On Azure: <b>Key Vault</b> keeps secrets, keys and certificates in one place."],
+  ["Comparison","Least privilege","Least privilege closes the ring",
+   "<p>Each service accesses only <b>what it needs</b>: the store reads its own secret, not everyone’s. If a key leaks, the damage is small.</p><p>The full design: <b>AWS WAF + Shield + Secrets Manager ⇄ Azure WAF + DDoS Protection + Key Vault</b>, with <b>IAM ⇄ RBAC</b> deciding who may do what.</p>",
+   "Layered security: the wall blocks the attack, the vault guards the secret and least privilege limits the damage.",null,null]],
+ state:{0:{net:"▲ attacks",app:"▲ spending CPU on attacks"},2:{waf:"✓ flood absorbed at the edge"}}}
 ];
-var SD_GROUPS_ES=["Fundamentos","Escala","Almacenamiento","Comunicación","Confiabilidad"];
+var SD_GROUPS_ES=["Fundamentos","Escala y balanceo","Almacenamiento y datos","Mensajería y comunicación","Resiliencia","Seguridad"];
 var SD_ES=[
 {title:"Cómo viaja una solicitud",level:"Principiante",
  sub:"Sigue una carga de página salto a salto — y descubre dónde va el tiempo de verdad, en AWS y en Azure.",
@@ -6162,7 +6849,164 @@ var SD_ES=[
   ["En la práctica","Invalidación","¿Cambiaste el banner? Invalida",
    "<p>Contenido nuevo con el mismo nombre queda pegado en las copias hasta que vence el TTL. Salidas: <b>invalidar</b> la ruta en la CDN o <b>versionar el nombre</b> (<code>banner.v2.jpg</code>) — la segunda es la favorita de quien ya sufrió.</p><p><b>AWS CloudFront ⇄ Azure Front Door</b>: cambia la etiqueta, el mapa es el mismo.</p>",
    "La lección 1 mostró dónde va el tiempo. La CDN ataca la rebanada de la distancia — la única que ningún servidor más grande puede arreglar.",null,null]],
- state:{0:{app:"▲ sirviendo todo"},3:{edge:"✓ sirviendo desde copias"}}}
+ state:{0:{app:"▲ sirviendo todo"},3:{edge:"✓ sirviendo desde copias"}}},
+{title:"Sharding: partir para caber",level:"Intermedio",
+ sub:"Cuando una sola base no aguanta la escritura, la salida es partir los datos entre varias — cada una dueña de un pedazo.",
+ learn:["Por qué la réplica no resuelve la escritura","Clave de partición: la decisión que importa","Hot partition: cuando un pedazo hierve","Consultar cruzando shards cuesta caro"],
+ metrics:["Escrituras/s","Shard más cargado","Latencia p99"],
+ nodes:{app:["Servidor de la tienda","EC2 / EKS","VM / AKS"],router:["Enrutador por la clave","DynamoDB (automático)","Cosmos DB (automático)"],
+   s1:["Shard A · clientes A–M","partición","partición"],s2:["Shard B · clientes N–Z","partición","partición"],
+   s3:["Shard C · clientes nuevos","partición","partición"]},
+ steps:[
+  ["Problema","Escritura de más","Una base, escritura de más",
+   "<p>Los pedidos crecieron y el primario está al <b>100% de CPU solo escribiendo</b>. La réplica de lectura no ayuda: copia la escritura, no la divide.</p><p>Cuando el cuello es la escritura, o la base crece (vertical) o los datos se parten (horizontal).</p>",
+   null,null,null],
+  ["Concepto","Partir los datos","Cada shard, un pedazo de los datos",
+   "<p>El <b>sharding</b> (particionamiento) divide los datos entre varias bases: clientes A–M en un shard, N–Z en otro. Cada escritura va a <b>un solo shard</b> — y la capacidad total es la suma.</p><p>Un enrutador mira la <b>clave</b> de cada registro y decide el destino.</p>",
+   null,
+   "<b>DynamoDB</b> ya nace particionado por la clave. En el mundo relacional, el sharding es manual — o vía <b>Aurora Limitless</b>.",
+   "<b>Cosmos DB</b> particiona por la <i>partition key</i>. En el relacional: <b>Azure SQL</b> con elastic scale o Citus en PostgreSQL."],
+  ["Concepto","La clave decide","La clave de partición decide todo",
+   "<p>Una clave buena <b>dispersa</b>: <code>cliente_id</code> reparte los pedidos entre todos los shards. Una mala <b>concentra</b>: particionar por país manda el 90% del tráfico al shard “Brasil”.</p><p>Es la <b>hot partition</b>: un pedazo hirviendo mientras los otros duermen.</p>",
+   "Elegir la clave de partición es elegir el futuro del sistema: cambiarla después significa migrar todos los datos.",null,null],
+  ["Concepto","Cruzar shards","Consultar cruzando shards cuesta caro",
+   "<p>“Total de ventas del día” tiene que preguntar a <b>todos los shards</b> y sumar las respuestas (<i>scatter-gather</i>). JOIN entre shards, directamente, no existe.</p><p>Por eso el modelo de datos se diseña para que la consulta importante <b>quepa en un solo shard</b>.</p>",
+   null,null,null],
+  ["Comparación","Último escalón","El sharding es el último escalón",
+   "<p>Antes: índice, caché, réplica, una base más grande. El sharding cobra <b>complejidad para siempre</b> — backup, consultas y rebalanceo pasan a ser tu problema.</p><p>La pareja que ya nace particionada: <b>AWS DynamoDB ⇄ Azure Cosmos DB</b>. En los dos, la decisión que queda es la clave.</p>",
+   "La réplica escala la lectura; el sharding escala la escritura. Confundirlos es el error clásico de entrevista — y de producción.",null,null]],
+ state:{0:{s1:"▲ escritura al límite"},2:{s2:"▲ hot partition"}}},
+{title:"Pub/Sub: un hecho, muchos oyentes",level:"Intermedio",
+ sub:"La cola entrega a un trabajador. Pub/sub avisa a todo el que se importa — sin que el emisor conozca a nadie.",
+ learn:["Cola × pub/sub: uno × muchos","Tema y suscripción","Un evento no es un comando","Un suscriptor lento no traba a nadie"],
+ metrics:["Eventos/s","Suscriptores","Atraso mayor"],
+ nodes:{pedidos:["Servicio de pedidos","EKS / Lambda","AKS / Functions"],topico:["Tema: pedido creado","SNS / EventBridge","Service Bus / Event Grid"],
+   email:["Correo de confirmación","Lambda + SES","Function + Communication"],estoque:["Baja de inventario","Lambda","Function"],
+   fiscal:["Factura","Lambda","Function"],dados:["Analytics","Kinesis / S3","Event Hubs / Data Lake"]},
+ steps:[
+  ["Problema","¿Y ahora?","Pedido creado — ¿y ahora?",
+   "<p>Cerrado el pedido, la tienda necesita: mandar el correo, bajar el inventario, emitir la factura y alimentar analytics. Llamar uno por uno <b>acopla todo</b>: el más lento traba el checkout.</p><p>Y cada sistema nuevo que aparece es una llamada más para mantener.</p>",
+   null,null,null],
+  ["Concepto","Publica el hecho","Publica el hecho y sigue tu vida",
+   "<p>En vez de llamar a cada uno, el servicio de pedidos <b>publica un evento</b> — “pedido creado” — en un <b>tema</b>, y responde al cliente.</p><p>Quien se importa por el hecho <b>se suscribe</b> al tema. El emisor no conoce a ningún oyente.</p>",
+   null,
+   "En AWS: <b>SNS</b> para temas, <b>EventBridge</b> para un bus de eventos con reglas de enrutamiento.",
+   "En Azure: <b>Service Bus</b> (tema + suscripciones) y <b>Event Grid</b> para eventos del sistema y de la aplicación."],
+  ["Concepto","Copia para cada uno","Cada suscriptor recibe su copia",
+   "<p>Aquí está la diferencia con la cola: en la cola, <b>un</b> trabajador consume el mensaje. En pub/sub, <b>cada suscripción recibe una copia</b> del evento, en su propia cola, a su ritmo.</p>",
+   null,null,null],
+  ["Concepto","Lento no traba","Un suscriptor lento no traba a nadie",
+   "<p>¿Analytics se cayó? Los eventos <b>se acumulan en su suscripción</b> y se procesan cuando vuelva. Correo, inventario y factura ni se enteran.</p><p>Es el desacoplamiento de la cola, multiplicado por todos los oyentes.</p>",
+   null,null,null],
+  ["Comparación","Evento × comando","Un evento no es un comando",
+   "<p>Un evento es un <b>hecho en pasado</b>: “pedido creado”. Un comando es un <b>pedido</b>: “envía el correo”. Pub/sub distribuye hechos; la cola distribuye tareas.</p><p>La pareja: <b>AWS SNS/EventBridge ⇄ Azure Service Bus/Event Grid</b> — cambia la etiqueta, el diseño es el mismo.</p>",
+   "Cuando un hecho importa a muchos, pub/sub. Cuando una tarea necesita un dueño, cola. Los sistemas reales usan los dos juntos.",null,null]],
+ state:{3:{dados:"✗ caído — acumulando",email:"✓ sigue normal"}}},
+{title:"Circuit breaker: fallar rápido",level:"Intermedio",
+ sub:"Cuando un servicio vecino se cae, insistir empeora todo. Timeout, reintentos con calma y un disyuntor que abre el circuito.",
+ learn:["Timeout: no esperar para siempre","Reintento con backoff y jitter","El disyuntor: cerrado, abierto, medio abierto","Fallback: degradar sin caer"],
+ metrics:["Latencia","Errores","Llamadas a pagos"],
+ nodes:{loja:["Tienda (checkout)","EKS","AKS"],breaker:["Circuit breaker","en la aplicación","en la aplicación / APIM"],
+   pag:["Servicio de pagos","API externa","API externa"],fallback:["Fallback: cola de pedidos","SQS","Service Bus"]},
+ steps:[
+  ["Problema","Cascada","El vecino se cayó y te llevó con él",
+   "<p>El servicio de pagos se puso lento: 30 segundos por respuesta. Cada checkout <b>queda preso esperando</b>, los hilos se acaban y la tienda entera se traba — por culpa de un vecino.</p><p>Es la <b>falla en cascada</b>: el problema de uno se vuelve el de todos.</p>",
+   null,null,null],
+  ["Concepto","Timeout","Primero: timeout en todo",
+   "<p>Toda llamada a otro servicio tiene un <b>plazo</b>: 2 segundos y se abandona. Sin timeout, no tienes un sistema — tienes una esperanza.</p><p>El timeout convierte “trabarse para siempre” en “fallar rápido y decidir qué hacer”.</p>",
+   null,null,null],
+  ["Concepto","Reintento con calma","Reintento sí, pero con backoff",
+   "<p>Un error transitorio merece <b>otro intento</b> — con espera creciente (<i>backoff</i>) y un sorteo en el tiempo (<i>jitter</i>), para que mil clientes no vuelvan juntos.</p><p>Reintentar sin calma es un DDoS contra ti mismo. Y solo repite lo <b>idempotente</b>: cobrar dos veces, no.</p>",
+   null,
+   "Los SDK de AWS ya reintentan con backoff — el cuidado es no sumar el reintento del SDK con el de tu aplicación.",
+   "Igual en los SDK de Azure; en <b>API Management</b>, las políticas de reintento viven en la puerta de entrada."],
+  ["Concepto","El disyuntor abre","El disyuntor abre el circuito",
+   "<p>Si los errores pasan el límite, el <b>circuit breaker</b> se abre: las llamadas <b>fallan al instante</b>, sin tocar pagos. Gana aire para recuperarse.</p><p>Después de un tiempo, el disyuntor queda <b>medio abierto</b>: deja pasar una prueba. Pasó, se cierra; falló, se abre otra vez.</p>",
+   null,null,null],
+  ["En la práctica","Degradar","Degradar, no caer",
+   "<p>Con el circuito abierto, el pedido entra en una <b>cola</b> y el cliente ve “procesando tu pago” — en vez de una pantalla de error.</p><p>El diseño es el mismo en las dos nubes: el disyuntor vive en la aplicación (bibliotecas como Resilience4j/Polly), y la cola es <b>AWS SQS ⇄ Azure Service Bus</b>.</p>",
+   "Resiliencia no es nunca fallar: es fallar pequeño, rápido y solo — sin arrastrar a todo el sistema.",null,null]],
+ state:{0:{loja:"▲ hilos presos",pag:"✗ lento / caído"},1:{pag:"✗ lento / caído"},
+   3:{breaker:"circuito abierto"},4:{fallback:"✓ pedidos guardados en la cola"}}},
+{title:"Rate limiting: proteger la puerta",level:"Intermedio",
+ sub:"Pico legítimo, robot abusivo o cliente con un bug: limitar la tasa protege el sistema — y la factura de la nube.",
+ learn:["Límite por cliente, IP y clave de API","Token bucket: ráfaga con techo","429: rechazar con educación","El límite también protege el presupuesto"],
+ metrics:["Solicitudes","Rechazadas (429)","Latencia"],
+ nodes:{clientes:["Clientes y robots","internet","internet"],porta:["Puerta de entrada","API Gateway / WAF","APIM / Front Door"],
+   app:["Servidor de la tienda","EC2 / EKS","VM / AKS"],db:["Base de datos","RDS","Azure SQL"]},
+ steps:[
+  ["Problema","Flood","Un cliente, un millón de llamadas",
+   "<p>Una integración con un bug entró en bucle y un robot está raspando los precios. Juntos: <b>9.000 solicitudes por segundo</b> — y los clientes de verdad se quedan sin respuesta.</p><p>Sin límite, el más ruidoso decide la latencia de todos.</p>",
+   null,null,null],
+  ["Concepto","Token bucket","El balde de fichas",
+   "<p>El algoritmo clásico es el <b>token bucket</b>: cada cliente tiene un balde que se llena a X fichas por segundo; cada llamada gasta una. Una ráfaga corta pasa; un flood, no.</p><p>El límite vive en la <b>puerta de entrada</b>, antes de gastar CPU de la aplicación.</p>",
+   null,
+   "En AWS: <b>API Gateway</b> (usage plans por clave) y reglas de tasa en <b>AWS WAF</b>.",
+   "En Azure: políticas de <i>rate-limit</i> en <b>API Management</b> y reglas en el WAF de <b>Front Door</b>."],
+  ["Concepto","429","Rechazar con educación: 429",
+   "<p>Sobre el límite, la puerta responde <b>429 Too Many Requests</b> con un <code>Retry-After</code>: “vuelve en 2 segundos”. El cliente bueno espera; el abusivo queda contenido.</p><p>Rechazar rápido y barato es mejor que aceptar y caer para todos.</p>",
+   null,null,null],
+  ["Concepto","¿Limitar a quién?","¿Limitar a quién?",
+   "<p>Por <b>clave de API</b> es lo justo (cada cliente, su techo — y su plan). Por <b>IP</b> contiene robots. <b>Global</b> protege el backend de cualquier pico.</p><p>En la práctica, los tres juntos: el global es el techo de la casa, los otros dividen los cuartos.</p>",
+   "El rate limiting es justicia operacional: ningún cliente — ni tu propio bug — puede gastar la capacidad de todos.",null,null],
+  ["Comparación","Diseño, no castigo","El límite es diseño, no castigo",
+   "<p>Además de proteger la latencia, el límite protege la <b>factura</b>: en la nube, el tráfico abusivo se vuelve cuenta. Combínalo con caché (menos llamadas) y cola (el pico se vuelve espera).</p><p>La pareja: <b>AWS API Gateway + WAF ⇄ Azure API Management + Front Door</b>.</p>",
+   null,null,null]],
+ state:{0:{clientes:"▲ flood",app:"▲ saturado"},2:{porta:"✓ 429 para el exceso"}}},
+{title:"Autenticación: ¿quién eres?",level:"Intermedio",
+ sub:"Login, token y permiso: probar quién eres sin guardar contraseñas — y decidir qué puedes hacer.",
+ learn:["Autenticación × autorización","Token JWT: la credencial firmada","Nunca guardes la contraseña","Login social y MFA sin reinventar"],
+ metrics:["Logins/s","Llamadas con token","Contraseñas en tu base"],
+ nodes:{user:["Cliente","navegador / app","navegador / app"],idp:["Proveedor de identidad","Cognito","Entra External ID"],
+   api:["API de la tienda","EKS / Lambda","AKS / Functions"],dados:["Datos y pedidos","RDS / DynamoDB","Azure SQL / Cosmos DB"]},
+ steps:[
+  ["Problema","Contraseñas en casa","Una contraseña en tu base es un blanco",
+   "<p>Guardar contraseñas — incluso con hash — significa cuidar filtraciones, recuperación, MFA, login social y fuerza bruta. <b>Para siempre.</b></p><p>Y una contraseña filtrada de tu tienda se prueba en todos los demás sitios del cliente.</p>",
+   null,null,null],
+  ["Concepto","Delega el login","Delega el login a quien sabe hacerlo",
+   "<p>Un <b>proveedor de identidad</b> cuida la contraseña, el MFA, el login con Google/Apple y la recuperación de cuenta. Tu tienda solo recibe la identidad lista.</p><p>Es el estándar <b>OAuth 2.0 / OpenID Connect</b> — el mismo protocolo en las dos nubes.</p>",
+   null,
+   "En AWS: <b>Cognito</b> (user pools) para clientes de la tienda; <b>IAM Identity Center</b> para empleados.",
+   "En Azure: <b>Entra External ID</b> (el antiguo Azure AD B2C) para clientes; <b>Entra ID</b> para empleados."],
+  ["Concepto","El token","El token es la credencial",
+   "<p>Después del login, el cliente recibe un <b>token JWT firmado</b> y de vida corta. En cada llamada, la API verifica la <b>firma</b> — sin llamar al proveedor.</p><p>Así escala la autenticación: verificar una firma es barato; consultar sesiones, no.</p>",
+   null,null,null],
+  ["Concepto","Autorización","Autenticación no es autorización",
+   "<p><b>Autenticación</b>: quién eres. <b>Autorización</b>: qué puedes hacer. El token lleva <i>claims</i> y roles — el cliente ve sus pedidos; el admin ve todo.</p><p>Y la verificación es siempre <b>en el servidor</b>: esconder el botón en la pantalla no es seguridad.</p>",
+   "Quién eres, lo responde el proveedor. Qué puedes hacer, lo decide tu aplicación — en cada solicitud.",null,null],
+  ["Comparación","Mismo estándar","Mismo estándar, dos etiquetas",
+   "<p><b>AWS Cognito ⇄ Azure Entra External ID</b>: los dos hablan OAuth2/OIDC, los dos tienen MFA y login social. Cambiar de nube aquí es cambiar el emisor del token, no el diseño.</p><p>Tu tienda nunca más guarda contraseñas — y duerme mejor por eso.</p>",
+   null,null,null]],
+ state:{0:{dados:"▲ contraseñas guardadas aquí"}}},
+{title:"WAF y secretos: la muralla y la bóveda",level:"Intermedio",
+ sub:"Ataques en el borde y contraseñas en el código son las dos formas clásicas de filtrar. Uno se detiene en la puerta; el otro vive en una bóveda.",
+ learn:["WAF: filtrar ataques conocidos en el borde","DDoS: absorber la inundación","Secretos fuera del código, con rotación","Menor privilegio: permiso mínimo"],
+ metrics:["Ataques detenidos","Tráfico legítimo","Secretos en el código"],
+ nodes:{net:["Internet (y atacantes)","internet","internet"],waf:["WAF + anti-DDoS","AWS WAF + Shield","Azure WAF + DDoS Protection"],
+   app:["Servidor de la tienda","EC2 / EKS","VM / AKS"],cofre:["Bóveda de secretos","Secrets Manager / KMS","Key Vault"]},
+ steps:[
+  ["Problema","Recibiendo golpes","La tienda recibiendo golpes en la puerta",
+   "<p>Inyección SQL, XSS, robots probando contraseñas filtradas, floods de solicitudes: internet es un barrio peligroso, y tu aplicación gasta CPU <b>respondiendo ataques</b>.</p><p>Peor: la contraseña de la base está en un archivo del repositorio. Si se filtra, se acabó.</p>",
+   null,null,null],
+  ["Concepto","WAF en el borde","El WAF filtra en el borde",
+   "<p>Un <b>WAF</b> (Web Application Firewall) inspecciona cada solicitud y detiene patrones conocidos de ataque — inyección, XSS, robots — <b>antes</b> de llegar a la aplicación.</p><p>Las reglas gestionadas cuidan lo conocido; tú agregas las tuyas (y el rate limiting de la lección anterior).</p>",
+   null,
+   "En AWS: <b>AWS WAF</b> frente a CloudFront, ALB o API Gateway, con conjuntos de reglas gestionados por AWS.",
+   "En Azure: <b>Azure WAF</b> en Front Door o Application Gateway, con conjuntos de reglas OWASP."],
+  ["Concepto","DDoS","El DDoS se absorbe, no se vence",
+   "<p>Contra una inundación volumétrica, tu servidor no tiene oportunidad: necesitas una <b>red más grande que el ataque</b> para absorber el flood en el borde global.</p><p>Es exactamente lo que vende la nube aquí: capacidad elástica, también para recibir golpes.</p>",
+   null,
+   "En AWS: <b>Shield</b> — el Standard ya viene activo; el Advanced suma respuesta dedicada y protección de costo.",
+   "En Azure: <b>DDoS Protection</b> en la red virtual, con mitigación automática e informes de ataque."],
+  ["Concepto","La bóveda","El secreto vive en la bóveda",
+   "<p>Contraseñas de base de datos, claves de API y certificados viven en una <b>bóveda</b>: la aplicación los busca en tiempo de ejecución, la bóveda los <b>rota</b> sola y registra cada acceso.</p><p>Un secreto en el código o en Git no es un secreto: es una filtración esperando fecha.</p>",
+   null,
+   "En AWS: <b>Secrets Manager</b> guarda y rota; <b>KMS</b> cuida las claves de cifrado.",
+   "En Azure: <b>Key Vault</b> guarda secretos, claves y certificados en un solo lugar."],
+  ["Comparación","Menor privilegio","El menor privilegio cierra el cerco",
+   "<p>Cada servicio accede solo a <b>lo que necesita</b>: la tienda lee su secreto, no el de todo el mundo. Si una clave se filtra, el daño es pequeño.</p><p>El diseño completo: <b>AWS WAF + Shield + Secrets Manager ⇄ Azure WAF + DDoS Protection + Key Vault</b>, con <b>IAM ⇄ RBAC</b> decidiendo quién puede qué.</p>",
+   "Seguridad en capas: la muralla detiene el ataque, la bóveda guarda el secreto y el menor privilegio limita el daño.",null,null]],
+ state:{0:{net:"▲ ataques",app:"▲ gastando CPU en ataques"},2:{waf:"✓ inundación absorbida en el borde"}}}
 ];
 function locSd(i){
   var l=SD[i];
@@ -6773,7 +7617,7 @@ var STATIC_EN=[
  ["#hm-s1",0,"equivalent-service lessons, AWS ⇄ Azure — including the AI, open source and observability folders — plus the live AWS EKS ⇄ Azure AKS animation"],
  ["#hm-s2",0,"main services in the three-cloud map, searchable by any name"],
  ["#hm-s3",0,"architecture blueprints — 9 system and 3 with AI, like the RAG assistant — block by block"],
- ["#hm-s4",0,"bonus system design lessons using those same services"],
+ ["#hm-s4",0,"bonus system design lessons, in folders by concept, using those same services"],
  ["#hm-why-title",0,"Why it exists"],
  ["#hm-why-p1",0,"The big clouds sell, deep down, <b>the same blocks</b>: a place to run the application, a place to store files, a database, a queue, a private network. What changes is the label — and the label is what stalls whoever switches clouds, joins a company with another stack or studies for a new certification."],
  ["#hm-why-p2",0,"Rosetta Cloud was born to attack exactly that friction. Instead of teaching each cloud in isolation, it teaches <b>by comparison</b>: the same problem, solved on both sides, step by step and animated — so the new name sticks to the concept you already have. And, honestly: each lesson also shows <b>where the analogy breaks</b>, because equivalent does not mean identical."],
@@ -6805,7 +7649,7 @@ var STATIC_EN=[
  ["#hm-index-sub",0,"Four areas, one natural order: learn the blocks, practice, see ready-made systems and look things up when doubt strikes."],
  ["#hm-i1-n",0,"Learn"],
  ["#hm-i1-d",0,"The main track: 20 equivalent-service lessons, AWS ⇄ Azure — with their own AI, open source and observability folders — and the AWS EKS ⇄ Azure AKS animation. Plus, as a bonus, applied system design."],
- ["#hm-i1-c",0,"27 lessons"],
+ ["#hm-i1-c",0,"33 lessons"],
  ["#hm-i2-n",0,"Practice"],
  ["#hm-i2-d",0,"Equivalence quiz and architecture challenges: given the store’s problem, which block solves it — and what is it called in each cloud?"],
  ["#hm-i2-c",0,"10 + 14 questions"],
@@ -6817,7 +7661,7 @@ var STATIC_EN=[
  ["#hm-i4-c",0,"quick lookup"],
  ["#hm-bonus-tag",0,"Bonus · application"],
  ["#hm-bonus-title",0,"And system design? That is the bonus."],
- ["#hm-bonus-text",0,"The heart of Rosetta Cloud is <b>equivalence between services</b>. System design comes after, as application: six animated lessons — cache, queue, CDN, replicas, load balancing — showing how those same blocks combine into a real system, built with AWS services and with Azure services. First the dictionary, then the literature."],
+ ["#hm-bonus-text",0,"The heart of Rosetta Cloud is <b>equivalence between services</b>. System design comes after, as application: twelve animated lessons in folders by concept — load balancing, cache, messaging, storage, resilience, security — showing how those same blocks combine into a real system, built with AWS services and with Azure services. First the dictionary, then the literature."],
  ["#hm-bonus-btn",0,"See the bonus track"],
  ["#hm-author-tag",0,"Who made it"],
  ["#hm-author-text",0,"A personal study project, built in public: the code is open on GitHub and the site grows with every new cloud, lesson and translation. If it helps you cross from one cloud to another, it has fulfilled its purpose."],
@@ -6845,7 +7689,7 @@ var STATIC_EN=[
  ["#sd-replay",0,"↻ Replay"],
  [".sd-legend > span",0,"<i class=\"lr\"></i>request"],
  [".sd-legend > span",1,"<i class=\"lres\"></i>response"],
- [".sd-legend > span",2,"in each block: <b style=\"color:#a44a08\">AWS</b> ⇄ <b style=\"color:#0a4d87\">Azure</b>"],
+ [".sd-legend > span",2,"in each block: <b style=\"color:var(--aws)\">AWS</b> ⇄ <b style=\"color:var(--azure)\">Azure</b>"],
  [".sd-timeline-head b",0,"IN THIS LESSON"],
  ["#sd-back",0,"← Back"],[".sd-rail .keys",0,"← → step · space pauses"],
  [".keyidea small",0,"✦ KEY IDEA"],[".learn-card h3",0,"YOU WILL LEARN"],
@@ -6896,7 +7740,7 @@ var STATIC_EN=[
  ["#view-cheat .sec-head p",0,"Everyday commands in both dialects. Notice the pattern: <b>aws &lt;service&gt; &lt;verb&gt;</b> on one side, <b>az &lt;service&gt; &lt;verb&gt;</b> on the other."],
  ["footer > span",0,"Made for learning by comparing: same concept, two names."],
  ["footer > span",1,"Inspired by <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References, blogs and official sources →</button>"],
- ["#app-version",0,"Rosetta Cloud · version 2.3 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · version 2.4 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"A name with <b>↗</b> opens the <b>official page of the service</b> in its own cloud, in a new tab. Official docs, blogs and comparisons live in <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References →</button> · Prefer to see the shape? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mind map graph →</button>"],
  ["#table-link-hint",0,"A name with <b>↗</b> opens the <b>official page of the service</b> on AWS or Azure, in a new tab."],
  ["#view-referencias .sec-head h2",0,"References"],
@@ -6920,7 +7764,7 @@ var STATIC_ES=[
  ["#hm-s1",0,"lecciones de servicios equivalentes AWS ⇄ Azure — incluyendo las carpetas de IA, open source y observabilidad — más la animación AWS EKS ⇄ Azure AKS en vivo"],
  ["#hm-s2",0,"servicios principales en el mapa de las tres nubes, con búsqueda por cualquier nombre"],
  ["#hm-s3",0,"planos de arquitectura — 9 de sistema y 3 con IA, como el asistente con RAG — bloque a bloque"],
- ["#hm-s4",0,"lecciones bonus de system design usando esos mismos servicios"],
+ ["#hm-s4",0,"lecciones bonus de system design, en carpetas por concepto, usando esos mismos servicios"],
  ["#hm-why-title",0,"Por qué existe"],
  ["#hm-why-p1",0,"Las grandes nubes venden, en el fondo, <b>los mismos bloques</b>: un lugar para correr la aplicación, uno para guardar archivos, una base de datos, una cola, una red privada. Lo que cambia es la etiqueta — y la etiqueta es lo que traba a quien cambia de nube, entra a una empresa con otro stack o estudia para una certificación nueva."],
  ["#hm-why-p2",0,"Rosetta Cloud nació para atacar exactamente esa fricción. En vez de enseñar cada nube aislada, enseña <b>por comparación</b>: el mismo problema, resuelto de los dos lados, paso a paso y con animación — para que el nombre nuevo se pegue al concepto que ya tienes. Y, con honestidad: cada lección muestra también <b>dónde se rompe la analogía</b>, porque equivalente no significa idéntico."],
@@ -6952,7 +7796,7 @@ var STATIC_ES=[
  ["#hm-index-sub",0,"Cuatro áreas, un orden natural: aprender los bloques, practicar, ver sistemas listos y consultar cuando aparece la duda."],
  ["#hm-i1-n",0,"Aprender"],
  ["#hm-i1-d",0,"La ruta principal: 20 lecciones de servicios equivalentes AWS ⇄ Azure — con carpetas propias de IA, open source y observabilidad — y la animación AWS EKS ⇄ Azure AKS. Y, de bonus, system design aplicado."],
- ["#hm-i1-c",0,"27 lecciones"],
+ ["#hm-i1-c",0,"33 lecciones"],
  ["#hm-i2-n",0,"Práctica"],
  ["#hm-i2-d",0,"Quiz de equivalencias y desafíos de arquitectura: dado el problema de la tienda, ¿qué bloque lo resuelve — y cómo se llama en cada nube?"],
  ["#hm-i2-c",0,"10 + 14 preguntas"],
@@ -6964,7 +7808,7 @@ var STATIC_ES=[
  ["#hm-i4-c",0,"consulta rápida"],
  ["#hm-bonus-tag",0,"Bonus · aplicación"],
  ["#hm-bonus-title",0,"¿Y el system design? Es el bonus."],
- ["#hm-bonus-text",0,"El corazón de Rosetta Cloud es la <b>equivalencia entre servicios</b>. El system design entra después, como aplicación: seis lecciones animadas — caché, cola, CDN, réplicas, balanceo — mostrando cómo esos mismos bloques se combinan en un sistema de verdad, armado con los servicios de AWS y con los de Azure. Primero el diccionario, después la literatura."],
+ ["#hm-bonus-text",0,"El corazón de Rosetta Cloud es la <b>equivalencia entre servicios</b>. El system design entra después, como aplicación: doce lecciones animadas en carpetas por concepto — balanceo, caché, mensajería, almacenamiento, resiliencia, seguridad — mostrando cómo esos mismos bloques se combinan en un sistema de verdad, armado con los servicios de AWS y con los de Azure. Primero el diccionario, después la literatura."],
  ["#hm-bonus-btn",0,"Ver la ruta bonus"],
  ["#hm-author-tag",0,"Quién lo hizo"],
  ["#hm-author-text",0,"Proyecto personal de estudios, construido en público: el código es abierto en GitHub y el sitio evoluciona con cada nube, lección y traducción nueva. Si te ayuda a cruzar de una nube a otra, cumplió su propósito."],
@@ -6992,7 +7836,7 @@ var STATIC_ES=[
  ["#sd-replay",0,"↻ Repetir"],
  [".sd-legend > span",0,"<i class=\"lr\"></i>solicitud"],
  [".sd-legend > span",1,"<i class=\"lres\"></i>respuesta"],
- [".sd-legend > span",2,"en cada bloque: <b style=\"color:#a44a08\">AWS</b> ⇄ <b style=\"color:#0a4d87\">Azure</b>"],
+ [".sd-legend > span",2,"en cada bloque: <b style=\"color:var(--aws)\">AWS</b> ⇄ <b style=\"color:var(--azure)\">Azure</b>"],
  [".sd-timeline-head b",0,"EN ESTA LECCIÓN"],
  ["#sd-back",0,"← Volver"],[".sd-rail .keys",0,"← → paso · espacio pausa"],
  [".keyidea small",0,"✦ IDEA CLAVE"],[".learn-card h3",0,"VAS A APRENDER"],
@@ -7043,7 +7887,7 @@ var STATIC_ES=[
  ["#view-cheat .sec-head p",0,"Los comandos del día a día en los dos dialectos. Fíjate en el patrón: <b>aws &lt;servicio&gt; &lt;verbo&gt;</b> de un lado, <b>az &lt;servicio&gt; &lt;verbo&gt;</b> del otro."],
  ["footer > span",0,"Hecho para estudiar comparando: mismo concepto, dos nombres."],
  ["footer > span",1,"Inspirado en <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias, blogs y fuentes oficiales →</button>"],
- ["#app-version",0,"Rosetta Cloud · versión 2.3 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · versión 2.4 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"Un nombre con <b>↗</b> abre la <b>página oficial del servicio</b> en su propia nube, en una pestaña nueva. La documentación, los blogs y los comparativos oficiales están en <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias →</button> · ¿Prefieres ver el dibujo? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mapa mental en grafo →</button>"],
  ["#table-link-hint",0,"Un nombre con <b>↗</b> abre la <b>página oficial del servicio</b> en AWS o en Azure, en una pestaña nueva."],
  ["#view-referencias .sec-head h2",0,"Referencias"],
@@ -7137,7 +7981,7 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.3 · Changelog","version 2.3 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.4 · Changelog","version 2.4 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   $("side-lang-label").textContent=lang==="en"?"English":lang==="es"?"Español":"Português";
@@ -7152,7 +7996,7 @@ function renderSidebar(){
   $("side-tree").innerHTML=MODULES.map(function(m0,mi){
     var m=locModule(mi);
     var mDone=m0.items.filter(courseItemDone).length;
-    return (m0.bonus?'<div class="side-track-label">'+t("Bônus · aplicação","Bonus · application")+'</div>':"")+
+    return ((m0.bonus&&(mi===0||!MODULES[mi-1].bonus))?'<div class="side-track-label">'+t("Bônus · system design","Bonus · system design")+'</div>':"")+
       '<div class="side-folder'+(openFolders[mi]?" open":"")+'">'+
       '<button type="button" data-folder="'+mi+'" aria-expanded="'+!!openFolders[mi]+'">'+
         '<span class="chev" aria-hidden="true">›</span>'+folderSvg(m0.color)+
@@ -7289,6 +8133,7 @@ function applyLang(next){
   renderSidebar();
   renderChangelog();
   renderGrafoLang();
+  renderChromeLang();
 }
 
 /* ================= mapa mental: grafo das equivalências =================
@@ -7897,6 +8742,24 @@ var CHANGELOG_TAGS={
   lancamento:{pt:"Lançamento",en:"Launch",es:"Lanzamiento"}
 };
 var CHANGELOG=[
+{v:"2.4",tag:"novo",
+ date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
+ title:{pt:"Modo claro e escuro, atalhos e pastas de system design",
+        en:"Light and dark mode, shortcuts and system-design folders",
+        es:"Modo claro y oscuro, atajos y carpetas de system design"},
+ items:{
+  pt:["<b>Claro ⇄ Escuro</b> na parte superior do site: o tema segue o sistema e o botão troca na hora, em todas as páginas — lições, plantas, mapa mental e changelog.",
+      "Atalhos na página inicial para o que estava escondido: o cartão <b>Cache, tipo Redis</b> abre a lição AWS ElastiCache ⇄ Azure Cache for Redis, e o cartão do <b>mapa mental</b> abre o grafo direto.",
+      "O cache entrou no <b>dicionário</b> da página inicial — AWS ElastiCache ⇄ Azure Cache for Redis ⇄ Google Memorystore — e a lição agora fala também do <b>Memcached</b>.",
+      "O bônus de system design virou <b>pastas por conceito</b> — Fundamentos, Escala e balanceamento, Armazenamento e dados, Mensageria e comunicação, Resiliência e Segurança — com <b>6 lições novas</b>: sharding, pub/sub, circuit breaker, rate limiting, autenticação e WAF/segredos. São 12 lições animadas."],
+  en:["<b>Light ⇄ Dark</b> at the top of the site: the theme follows your system and the toggle switches instantly, on every page — lessons, blueprints, mind map and changelog.",
+      "Home-page shortcuts for what was hiding: the <b>Cache, Redis-style</b> card opens the AWS ElastiCache ⇄ Azure Cache for Redis lesson, and the <b>mind map</b> card opens the graph directly.",
+      "Cache joined the home-page <b>dictionary</b> — AWS ElastiCache ⇄ Azure Cache for Redis ⇄ Google Memorystore — and the lesson now covers <b>Memcached</b> too.",
+      "The system-design bonus became <b>folders by concept</b> — Fundamentals, Scale and load balancing, Storage and data, Messaging and communication, Resilience and Security — with <b>6 new lessons</b>: sharding, pub/sub, circuit breaker, rate limiting, authentication and WAF/secrets. Twelve animated lessons in all."],
+  es:["<b>Claro ⇄ Oscuro</b> en la parte superior del sitio: el tema sigue tu sistema y el botón cambia al instante, en todas las páginas — lecciones, planos, mapa mental y changelog.",
+      "Atajos en la página inicial para lo que estaba escondido: la tarjeta <b>Caché, tipo Redis</b> abre la lección AWS ElastiCache ⇄ Azure Cache for Redis, y la tarjeta del <b>mapa mental</b> abre el grafo directo.",
+      "La caché entró en el <b>diccionario</b> de la página inicial — AWS ElastiCache ⇄ Azure Cache for Redis ⇄ Google Memorystore — y la lección ahora habla también de <b>Memcached</b>.",
+      "El bonus de system design se volvió <b>carpetas por concepto</b> — Fundamentos, Escala y balanceo, Almacenamiento y datos, Mensajería y comunicación, Resiliencia y Seguridad — con <b>6 lecciones nuevas</b>: sharding, pub/sub, circuit breaker, rate limiting, autenticación y WAF/secretos. Doce lecciones animadas en total."]}},
 {v:"2.3",tag:"novo",
  date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
  title:{pt:"Mapa mental em grafo, estilo Obsidian",
@@ -8065,11 +8928,62 @@ function initChangelog(){
   dlg.addEventListener("click",function(e){if(e.target===dlg)dlg.close()});
 }
 
+
+/* ================= tema claro / escuro + atalhos da página inicial ================= */
+var themeManual=false;
+function setTheme(mode){
+  document.documentElement.dataset.theme=mode;
+  $("theme-light").setAttribute("aria-pressed",mode==="light"?"true":"false");
+  $("theme-dark").setAttribute("aria-pressed",mode==="dark"?"true":"false");
+}
+function renderChromeLang(){
+  var L=lang;
+  $("theme-light-label").textContent=L==="en"?"Light":"Claro";
+  $("theme-dark-label").textContent=L==="en"?"Dark":L==="es"?"Oscuro":"Escuro";
+  $("theme-switch").setAttribute("aria-label",
+    L==="en"?"Theme: light or dark":L==="es"?"Tema: claro u oscuro":"Tema: claro ou escuro");
+  $("hm-cta3").textContent=
+    L==="en"?"Mind map graph":L==="es"?"Mapa mental en grafo":"Mapa mental em grafo";
+  $("hm-q1-tag").textContent="Cache · Redis / Valkey";
+  $("hm-q1-t").textContent=
+    L==="en"?"Cache, Redis-style":L==="es"?"Caché, tipo Redis":"Cache, tipo Redis";
+  $("hm-q1-d").textContent=
+    L==="en"?"AWS ElastiCache ⇄ Azure Cache for Redis ⇄ Google Memorystore: the ready answer kept in memory, without hitting the database on every visit — with TTL, sessions and rankings."
+    :L==="es"?"AWS ElastiCache ⇄ Azure Cache for Redis ⇄ Google Memorystore: la respuesta lista guardada en memoria, sin golpear la base de datos en cada visita — con TTL, sesión y rankings."
+    :"AWS ElastiCache ⇄ Azure Cache for Redis ⇄ Google Memorystore: a resposta pronta guardada em memória, sem bater no banco a cada visita — com TTL, sessão e ranking.";
+  $("hm-q1-go").textContent=
+    L==="en"?"Open the cache lesson →":L==="es"?"Abrir la lección de caché →":"Abrir a lição de cache →";
+  $("hm-q2-tag").textContent=
+    L==="en"?"Mind map · graph":L==="es"?"Mapa mental · grafo":"Mapa mental · grafo";
+  $("hm-q2-t").textContent=
+    L==="en"?"The equivalences mind map":L==="es"?"El mapa mental de las equivalencias":"O mapa mental das equivalências";
+  $("hm-q2-d").textContent=
+    L==="en"?"The 53 equivalences as an Obsidian-style graph: drag the nodes, zoom, search a name and click a service to see its equivalents across the three clouds."
+    :L==="es"?"Las 53 equivalencias como un grafo estilo Obsidian: arrastra los nodos, haz zoom, busca un nombre y haz clic en un servicio para ver sus equivalentes en las tres nubes."
+    :"As 53 equivalências como um grafo estilo Obsidian: arraste os nós, dê zoom, busque um nome e clique num serviço para ver os equivalentes dele nas três nuvens.";
+  $("hm-q2-go").textContent=
+    L==="en"?"Open the mind map →":L==="es"?"Abrir el mapa mental →":"Abrir o mapa mental →";
+}
+function initTheme(){
+  setTheme(document.documentElement.dataset.theme==="dark"?"dark":"light");
+  $("theme-light").addEventListener("click",function(){themeManual=true;setTheme("light")});
+  $("theme-dark").addEventListener("click",function(){themeManual=true;setTheme("dark")});
+  if(window.matchMedia){
+    var mq=window.matchMedia("(prefers-color-scheme: dark)");
+    var onSys=function(e){if(!themeManual)setTheme(e.matches?"dark":"light")};
+    if(mq.addEventListener)mq.addEventListener("change",onSys);
+  }
+  $("hm-quick-cache").addEventListener("click",function(){
+    openCourseItem({type:"lesson",i:13});
+  });
+  renderChromeLang();
+}
+
 /* ================= início ================= */
 captureStatic();
 renderLesson();renderChips();renderMap();renderTable();newQuiz();renderCheat();initAnim();initSd();
 renderDesafio();renderPlanta();renderRefs();initSidebar();initChangelog();renderChangelog();
-initGrafo();renderGrafoLang();
+initGrafo();renderGrafoLang();initTheme();
 activateItem("inicio",AREAS.inicio.items[0]);
 renderSidebar();
 </script>

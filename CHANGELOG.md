@@ -3,6 +3,13 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.4] — 2026-12-13
+
+### Added
+- Light ⇄ Dark theme selector in the top bar, applying across the whole site including the mind map and changelog.
+- Cache and the mind map highlighted on the homepage: "Cache, like Redis" opens the AWS ElastiCache ⇄ Azure Cache for Redis lesson (now covering Memcached too), and a top button opens the graph.
+- System-design bonus reorganized into concept folders — Fundamentals, Scale and load balancing, Storage and data, Messaging, Resilience, and Security — with 6 new animated lessons, 12 in total.
+
 ## [2.3] — 2026-12-13
 
 ### Added

@@ -1,6 +1,6 @@
 # Rosetta Cloud
 
-**Version 2.3** · **Versão 2.3** · [Changelog](CHANGELOG.md)
+**Version 2.4** · **Versão 2.4** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
@@ -162,6 +162,10 @@ Every service name marked with ↗ opens the official service page on its own cl
 ## Mind map
 
 An Obsidian-style interactive graph shows all 53 equivalences at once: 154 services as nodes colored by cloud (AWS orange, Azure blue, Google Cloud green), 15 category hubs, and 311 connections. Drag nodes, zoom, search a service, filter by cloud or category, and click a node to focus its neighborhood and open its equivalents, official page, and lesson.
+
+## Light / Dark theme and concept folders
+
+A Light ⇄ Dark selector sits in the top bar next to the language switcher and applies across lessons, blueprints, the mind map, and the changelog. Cache (AWS ElastiCache ⇄ Azure Cache for Redis ⇄ Google Memorystore) and the mind map are highlighted on the homepage. The system-design bonus is organized into concept folders — Fundamentals, Scale and load balancing, Storage and data, Messaging, Resilience, and Security — with 12 animated lessons.
 
 ## Roadmap
 
