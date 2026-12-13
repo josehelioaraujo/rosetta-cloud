@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.14.2] — 2026-12-13
+
+### Changed
+- Episode pages are now focused on watching and listening, with a cleaner public layout in PT-BR, EN, and ES.
+
 ## [2.14.1] — 2026-12-13
 
 ### Fixed
