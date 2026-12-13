@@ -1,6 +1,6 @@
 # Rosetta Cloud
 
-**Version 2.2** · **Versão 2.2** · [Changelog](CHANGELOG.md)
+**Version 2.3** · **Versão 2.3** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
@@ -158,6 +158,10 @@ Separate folders cover AI services (AWS Bedrock ⇄ Azure OpenAI, AWS SageMaker 
 ## Official links and references
 
 Every service name marked with ↗ opens the official service page on its own cloud — in the three-cloud map, the equivalence table, lessons, blueprints, and the quiz. A searchable **References** page collects 42 sources: official cross-cloud comparisons, documentation and architecture centers, official blogs, classic books, open-source documentation, and the projects that inspired the format.
+
+## Mind map
+
+An Obsidian-style interactive graph shows all 53 equivalences at once: 154 services as nodes colored by cloud (AWS orange, Azure blue, Google Cloud green), 15 category hubs, and 311 connections. Drag nodes, zoom, search a service, filter by cloud or category, and click a node to focus its neighborhood and open its equivalents, official page, and lesson.
 
 ## Roadmap
 

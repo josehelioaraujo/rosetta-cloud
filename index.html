@@ -7,7 +7,7 @@
 <link rel="icon" href="data:,">
 <title>Rosetta Cloud — serviços equivalentes na AWS e na Azure</title>
 <meta name="author" content="Hélio Andrade">
-<meta name="description" content="Rosetta Cloud: o tradutor entre nuvens. Aprenda os serviços equivalentes da AWS e da Azure lado a lado — AWS EKS ⇄ Azure AKS, AWS S3 ⇄ Azure Blob Storage, AWS Lambda ⇄ Azure Functions — com lições animadas, uma pasta de serviços de IA (AWS Bedrock ⇄ Azure OpenAI e mais), tabela e quiz — e o mapa com os principais serviços também do Google Cloud. De bônus, system design aplicado e blueprints de sistemas com IA.">
+<meta name="description" content="Rosetta Cloud: o tradutor entre nuvens. Aprenda os serviços equivalentes da AWS e da Azure lado a lado — AWS EKS ⇄ Azure AKS, AWS S3 ⇄ Azure Blob Storage, AWS Lambda ⇄ Azure Functions — com lições animadas, uma pasta de serviços de IA (AWS Bedrock ⇄ Azure OpenAI e mais), tabela, quiz e um mapa mental em grafo estilo Obsidian — e o mapa com os principais serviços também do Google Cloud. De bônus, system design aplicado e blueprints de sistemas com IA.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -1140,6 +1140,117 @@ footer .version-btn{font-size:12.5px}
   #changelog[open]{animation:cl-in .22s ease}
   @keyframes cl-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 }
+
+/* ================= mapa mental (grafo estilo Obsidian) ================= */
+.grafo-tools{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:20px 0 12px}
+.grafo-tools input[type="search"]{flex:1;min-width:210px;min-height:46px;border:1.5px solid var(--line);
+  border-radius:12px;padding:11px 15px;background:var(--card);font-size:15.5px;color:var(--ink)}
+.grafo-tools select{min-height:46px;border:1.5px solid var(--line);border-radius:12px;
+  padding:10px 12px;background:var(--card);font:inherit;font-size:14px;color:var(--ink);max-width:100%}
+.grafo-clouds{display:flex;gap:7px;flex-wrap:wrap}
+.grafo-clouds button{border:1.5px solid var(--ink);background:var(--card);border-radius:20px;
+  padding:8px 14px;font-family:"IBM Plex Mono",monospace;font-size:12.5px;font-weight:600;color:var(--ink);
+  display:inline-flex;align-items:center;gap:7px;min-height:40px}
+.grafo-clouds button i{width:11px;height:11px;border-radius:50%;border:1.5px solid var(--ink);flex:none}
+.grafo-clouds button[aria-pressed="true"]{box-shadow:2px 2px 0 var(--ink)}
+.grafo-clouds button[aria-pressed="false"]{opacity:.42;box-shadow:none}
+.grafo-clouds .gc-aws i{background:var(--aws)} .grafo-clouds .gc-azure i{background:var(--azure)}
+.grafo-clouds .gc-gcp i{background:#2f9e63}
+.grafo-grid{display:grid;grid-template-columns:minmax(0,1fr) 336px;gap:16px;align-items:start}
+.grafo-stage{position:relative;border:1.5px solid var(--ink);border-radius:20px;overflow:hidden;
+  box-shadow:4px 4px 0 var(--ink);height:min(74vh,660px);min-height:440px;
+  background:
+    radial-gradient(circle,rgba(107,111,96,.28) 1.1px,transparent 1.2px),
+    #f8f4e7;
+  background-size:26px 26px}
+.grafo-stage svg{position:absolute;inset:0;width:100%;height:100%;display:block;
+  touch-action:none;cursor:grab}
+.grafo-stage svg.panning{cursor:grabbing}
+.grafo-stage .edge{stroke:#b9b093;stroke-width:1.1;opacity:.5}
+.grafo-stage .edge.cat{stroke:#cfc7a8;stroke-dasharray:2.5 4;opacity:.55}
+.grafo-stage .edge.hot{stroke:var(--ink);stroke-width:2;opacity:.95}
+.grafo-stage .edge.dim{opacity:.06}
+.grafo-stage .node{cursor:pointer;outline:none}
+.grafo-stage .node circle{stroke:var(--ink);stroke-width:1.4}
+.grafo-stage .node text{font-family:"IBM Plex Mono",monospace;font-size:10.5px;fill:#39443e;
+  paint-order:stroke;stroke:#f8f4e7;stroke-width:3.5px;stroke-linejoin:round;pointer-events:none}
+.grafo-stage .node.cat text{font-size:12.5px;font-weight:700;fill:var(--ink)}
+.grafo-stage .node.dim{opacity:.13}
+.grafo-stage .node.sel circle{stroke-width:2.6}
+.grafo-stage .node .halo{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-dasharray:4 4;opacity:0}
+.grafo-stage .node.sel .halo,.grafo-stage .node:focus-visible .halo{opacity:.85}
+.grafo-stage.labels-off .node.svc text{opacity:0}
+.grafo-stage.labels-off .node.svc.hot text,.grafo-stage.labels-off .node.svc.sel text{opacity:1}
+.grafo-ctl{position:absolute;right:12px;bottom:12px;display:flex;gap:7px;z-index:3}
+.grafo-ctl button{width:42px;height:42px;border:1.5px solid var(--ink);background:var(--card);
+  border-radius:11px;box-shadow:2.5px 2.5px 0 var(--ink);font-size:17px;font-weight:800;
+  display:grid;place-items:center;color:var(--ink);padding:0}
+.grafo-ctl button:hover{background:#f7f3e4}
+.grafo-ctl button.wide{width:auto;padding:0 13px;font-family:"IBM Plex Mono",monospace;
+  font-size:12px;font-weight:600}
+.grafo-hint{position:absolute;left:12px;bottom:12px;z-index:3;background:rgba(255,253,244,.92);
+  border:1.5px solid var(--line);border-radius:11px;padding:7px 11px;
+  font-family:"IBM Plex Mono",monospace;font-size:11px;line-height:1.55;color:var(--muted);
+  max-width:min(340px,calc(100% - 190px))}
+.grafo-panel{background:var(--card);border:1.5px solid var(--ink);border-radius:18px;
+  box-shadow:4px 4px 0 var(--ink);padding:18px 19px;position:sticky;top:118px;
+  max-height:calc(100vh - 140px);overflow-y:auto}
+.grafo-panel .gp-tag{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:10.5px;
+  font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:3px 9px;border-radius:6px;
+  background:var(--paper2);color:var(--muted)}
+.grafo-panel .gp-tag.aws{background:var(--aws-bg);color:#a44a08}
+.grafo-panel .gp-tag.azure{background:var(--azure-bg);color:#0a4d87}
+.grafo-panel .gp-tag.gcp{background:#e6f4ea;color:#137333}
+.grafo-panel h3{margin:9px 0 3px;font-size:24px;letter-spacing:-.02em;line-height:1.12;font-weight:900}
+.grafo-panel .gp-sub{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted);line-height:1.6}
+.grafo-panel .gp-what{font-family:"IBM Plex Mono",monospace;font-size:13px;line-height:1.75;
+  color:#3a4034;margin:12px 0 0}
+.grafo-panel .gp-h{font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:700;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:18px 0 8px}
+.grafo-panel .gp-eq{display:flex;flex-wrap:wrap;gap:7px}
+.grafo-panel .gp-eq button{border:1.5px solid var(--ink);background:var(--card);border-radius:16px;
+  padding:7px 12px;font-size:13px;font-weight:700;color:var(--ink);min-height:38px;
+  display:inline-flex;align-items:center;gap:7px}
+.grafo-panel .gp-eq button i{width:9px;height:9px;border-radius:50%;border:1.5px solid var(--ink);flex:none}
+.grafo-panel .gp-eq button:hover{box-shadow:2px 2px 0 var(--ink)}
+.grafo-panel .gp-eq .i-aws{background:var(--aws)} .grafo-panel .gp-eq .i-azure{background:var(--azure)}
+.grafo-panel .gp-eq .i-gcp{background:#2f9e63} .grafo-panel .gp-eq .i-cat{background:var(--amber)}
+.grafo-panel .gp-none{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted);
+  border:1.5px dashed var(--line);border-radius:11px;padding:8px 11px;line-height:1.6}
+.grafo-panel .gp-actions{display:grid;gap:8px;margin-top:18px}
+.grafo-panel .gp-actions a,.grafo-panel .gp-actions button{display:flex;justify-content:space-between;
+  align-items:center;gap:8px;border:1.5px solid var(--ink);border-radius:12px;padding:11px 14px;
+  font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;color:var(--ink);
+  text-decoration:none;background:var(--card);text-align:left;min-height:44px}
+.grafo-panel .gp-actions .primary{background:var(--green);box-shadow:3px 3px 0 var(--ink)}
+.grafo-panel .gp-actions a:hover,.grafo-panel .gp-actions button:hover{background:#f7f3e4}
+.grafo-panel .gp-actions .primary:hover{background:#b7e295}
+.grafo-panel .gp-legend{display:grid;gap:8px;margin-top:6px}
+.grafo-panel .gp-legend span{display:flex;align-items:center;gap:9px;
+  font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:#3a4034}
+.grafo-panel .gp-legend i{width:13px;height:13px;border-radius:50%;border:1.5px solid var(--ink);flex:none}
+.grafo-depth{display:flex;gap:7px;align-items:center;margin-top:16px;flex-wrap:wrap}
+.grafo-depth span{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:700;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.grafo-depth button{border:1.5px solid var(--line);background:var(--card);border-radius:16px;
+  padding:6px 12px;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;
+  color:var(--muted);min-height:36px}
+.grafo-depth button[aria-pressed="true"]{background:var(--green);color:var(--ink);
+  border-color:var(--ink);box-shadow:2px 2px 0 var(--ink)}
+.grafo-panel .gp-clear{margin-top:14px;background:none;border:0;padding:4px 0;min-height:36px;
+  font-family:"IBM Plex Mono",monospace;font-size:12.5px;font-weight:700;color:var(--teal-dark);
+  text-decoration:underline;text-underline-offset:3px}
+@media (max-width:1080px){
+  .grafo-grid{grid-template-columns:minmax(0,1fr)}
+  .grafo-panel{position:static;max-height:none}
+  .grafo-stage{height:min(62vh,560px);min-height:400px}
+}
+@media (max-width:680px){
+  .grafo-stage{height:56vh;min-height:360px}
+  .grafo-hint{display:none}
+  .grafo-tools input[type="search"]{min-width:0;flex-basis:100%}
+}
+@media print{.grafo-tools,.grafo-ctl,.grafo-hint{display:none}}
 </style>
 </head>
 <body>
@@ -1173,7 +1284,7 @@ footer .version-btn{font-size:12.5px}
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.2 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.3 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
   <div class="side-lang-wrap">
     <div id="side-lang-menu" hidden role="menu" aria-label="Idioma / Language / Idioma">
       <button type="button" data-lang="pt" role="menuitemradio" aria-checked="true"><span>Português (Brasil)</span><span class="lang-check">✓</span></button>
@@ -1342,7 +1453,7 @@ footer .version-btn{font-size:12.5px}
         </button>
         <button class="hm-index-row" type="button" data-go-area="resumos">
           <span class="nm" id="hm-i4-n">Resumos</span>
-          <span class="ds" id="hm-i4-d">Para consultar no dia a dia: mapa dos principais serviços nas três nuvens, tabela completa de equivalências, cheat sheet dos comandos aws ⇄ az e referências oficiais, com blogs.</span>
+          <span class="ds" id="hm-i4-d">Para consultar no dia a dia: mapa dos principais serviços nas três nuvens, mapa mental em grafo estilo Obsidian, tabela completa de equivalências, cheat sheet dos comandos aws ⇄ az e referências oficiais, com blogs.</span>
           <span class="pill ct" id="hm-i4-c">consulta rápida</span><span class="ar" aria-hidden="true">→</span>
         </button>
       </div>
@@ -1719,13 +1830,44 @@ footer .version-btn{font-size:12.5px}
       <h2>Mapa das três nuvens</h2>
       <p>Os principais serviços da <b>AWS</b>, da <b>Azure</b> e do <b>Google Cloud</b>, lado a lado: o mesmo bloco, três nomes. Busque por qualquer um deles — <b>S3</b>, <b>GKE</b>, <b>Bedrock</b>, <b>fila</b>, <b>e-mail</b>, <b>login</b> — ou filtre pela categoria, incluindo <b>IA, open source, observabilidade, mensageria, comunicação, banco de dados e segurança</b>: os blocos que os desafios de system design mais pedem.</p>
     </div>
-    <p class="link-hint" id="map-link-hint">Nome com <b>↗</b> abre a <b>página oficial do serviço</b> na própria nuvem, numa aba nova. Documentação, blogs e comparativos oficiais ficam em <button type="button" class="hint-link" data-go-ref="referencias">Referências →</button></p>
+    <p class="link-hint" id="map-link-hint">Nome com <b>↗</b> abre a <b>página oficial do serviço</b> na própria nuvem, numa aba nova. Documentação, blogs e comparativos oficiais ficam em <button type="button" class="hint-link" data-go-ref="referencias">Referências →</button> · Prefere ver o desenho? <button type="button" class="hint-link" data-go-ref="grafo">Mapa mental em grafo →</button></p>
     <div class="searchrow">
       <input id="map-search" type="search" placeholder="Buscar serviço… ex.: bedrock, ses, cognito, fila, waf, banco" aria-label="Buscar serviço">
       <div class="chips" id="map-chips"></div>
     </div>
     <div class="map-table" id="map-table"></div>
     <div class="note"><b>Regra de bolso:</b> na AWS quase tudo tem nome de marca (S3, EC2, Lambda). Na Azure o nome costuma descrever a coisa (Blob Storage, Virtual Machines, Functions). E no Google Cloud quase tudo começa com <b>Cloud</b> (Cloud Storage, Cloud SQL, Cloud Run) — as exceções famosas são GKE, Firestore e Pub/Sub. Se você sabe o que o serviço <i>faz</i>, nas outras duas o nome geralmente entrega.</div>
+  </section>
+
+  <!-- ============ RESUMOS · MAPA MENTAL (GRAFO) ============ -->
+  <section class="view" id="view-grafo">
+    <div class="sec-head">
+      <h2 id="grafo-title">Mapa mental das equivalências</h2>
+      <p id="grafo-lead">As <b>53 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e clique num serviço para ver só a vizinhança dele — é o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista.</p>
+    </div>
+    <div class="grafo-tools">
+      <input id="grafo-search" type="search" placeholder="Buscar no grafo… ex.: s3, aks, fila, bedrock" aria-label="Buscar no grafo">
+      <select id="grafo-cat" aria-label="Categoria"></select>
+      <div class="grafo-clouds" id="grafo-clouds" role="group" aria-label="Nuvens visíveis">
+        <button type="button" class="gc-aws" data-cloud="aws" aria-pressed="true"><i aria-hidden="true"></i>AWS</button>
+        <button type="button" class="gc-azure" data-cloud="azure" aria-pressed="true"><i aria-hidden="true"></i>Azure</button>
+        <button type="button" class="gc-gcp" data-cloud="gcp" aria-pressed="true"><i aria-hidden="true"></i>Google Cloud</button>
+      </div>
+    </div>
+    <div class="grafo-grid">
+      <div class="grafo-stage" id="grafo-stage">
+        <svg id="grafo-svg" role="group" aria-label="Grafo interativo das equivalências entre AWS, Azure e Google Cloud"></svg>
+        <div class="grafo-hint" id="grafo-hint">arrastar nó ou fundo · roda do mouse / pinça = zoom · clique num nó = focar · clique no fundo = limpar</div>
+        <div class="grafo-ctl">
+          <button type="button" id="grafo-reorg" class="wide">reorganizar</button>
+          <button type="button" id="grafo-zoom-out" aria-label="Diminuir zoom">−</button>
+          <button type="button" id="grafo-zoom-in" aria-label="Aumentar zoom">+</button>
+          <button type="button" id="grafo-fit" aria-label="Centralizar o grafo">⌂</button>
+        </div>
+      </div>
+      <aside class="grafo-panel" id="grafo-panel" aria-live="polite"></aside>
+    </div>
+    <div class="note" id="grafo-note"><b>Como ler o desenho:</b> serviço que aparece em <b>duas categorias</b> (o AWS ElastiCache, por exemplo, é banco de dados e open source) vira um nó só, com duas linhas tracejadas — é o grafo mostrando que a fronteira entre categorias é borrada. E onde uma nuvem <b>não tem equivalente nativo</b>, o nó simplesmente não existe: a ausência também é informação.</div>
   </section>
 
   <!-- ============ TABELA ============ -->
@@ -1806,7 +1948,7 @@ footer .version-btn{font-size:12.5px}
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, dois nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button></span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.2 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.3 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a></span>
   </footer>
 </main>
@@ -2514,6 +2656,7 @@ var AREAS={
     {view:"plantas",label:"Documentos inteligentes",blueprint:11,group:"ia"}]},
   resumos:{label:"Resumos",items:[
     {view:"mapa",label:"Mapa das 3 nuvens"},
+    {view:"grafo",label:"Mapa mental"},
     {view:"tabela",label:"Tabela completa"},
     {view:"cheat",label:"Cheat sheet CLI"},
     {view:"referencias",label:"Referências"}]}
@@ -2556,6 +2699,7 @@ function activateItem(areaKey,item){
   if(item.view==="systemdesign"){enterSd()}else{pauseSd()}
   if(item.view==="curso")renderCourse();
   if(item.view==="referencias")renderRefs();
+  if(item.view==="grafo"){enterGrafo()}else{pauseGrafo()}
   renderSidebar();
   window.scrollTo({top:0,behavior:"smooth"});
 }
@@ -4439,7 +4583,38 @@ var T_ES={
 "Com IA":"Con IA",
 "arquiteturas clássicas, bloco a bloco":"arquitecturas clásicas, bloque a bloque",
 "o modelo entra no desenho: RAG, agente e documentos":"el modelo entra en el diseño: RAG, agente y documentos",
-"versão 2.2 · Changelog":"versión 2.2 · Changelog"
+"versão 2.3 · Changelog":"versión 2.3 · Changelog",
+"Mapa mental das equivalências":"Mapa mental de las equivalencias",
+"As <b>53 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e clique num serviço para ver só a vizinhança dele — é o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista.":"Las <b>53 equivalencias</b> como un grafo, al estilo de Obsidian: cada <b>servicio</b> es un nodo coloreado por su nube, cada <b>categoría</b> es un nodo más grande, y las líneas conectan a quienes hacen el mismo trabajo. <b>Arrastra</b> los nodos, haz <b>zoom</b>, <b>busca</b> un nombre y haz clic en un servicio para ver solo su vecindario — es el diccionario entero de una vez, para ver el dibujo, no solo la lista.",
+"<b>Como ler o desenho:</b> serviço que aparece em <b>duas categorias</b> (o AWS ElastiCache, por exemplo, é banco de dados e open source) vira um nó só, com duas linhas tracejadas — é o grafo mostrando que a fronteira entre categorias é borrada. E onde uma nuvem <b>não tem equivalente nativo</b>, o nó simplesmente não existe: a ausência também é informação.":"<b>Cómo leer el dibujo:</b> un servicio que aparece en <b>dos categorías</b> (AWS ElastiCache, por ejemplo, es base de datos y open source) se convierte en un solo nodo, con dos líneas punteadas — es el grafo mostrando que la frontera entre categorías es borrosa. Y donde una nube <b>no tiene equivalente nativo</b>, el nodo simplemente no existe: la ausencia también es información.",
+"arrastar nó ou fundo · roda do mouse / pinça = zoom · clique num nó = focar · clique no fundo = limpar":"arrastra un nodo o el fondo · rueda del mouse / pellizco = zoom · clic en un nodo = enfocar · clic en el fondo = limpiar",
+"Buscar no grafo… ex.: s3, aks, fila, bedrock":"Busca en el grafo… ej. s3, aks, cola, bedrock",
+"Buscar no grafo":"Buscar en el grafo",
+"Nuvens visíveis":"Nubes visibles",
+"Grafo interativo das equivalências entre AWS, Azure e Google Cloud":"Grafo interactivo de las equivalencias entre AWS, Azure y Google Cloud",
+"reorganizar":"reorganizar",
+"Diminuir zoom":"Alejar",
+"Aumentar zoom":"Acercar",
+"Centralizar o grafo":"Centrar el grafo",
+"Todas as categorias":"Todas las categorías",
+"O grafo inteiro":"El grafo entero",
+"equivalências":"equivalencias",
+"serviços":"servicios",
+"categorias":"categorías",
+"três nuvens":"tres nubes",
+"Cada linha cheia liga serviços que fazem o mesmo trabalho em nuvens diferentes. Clique num nó para focar na vizinhança dele e ver os equivalentes, a página oficial e a lição.":"Cada línea continua conecta servicios que hacen el mismo trabajo en nubes diferentes. Haz clic en un nodo para enfocar su vecindario y ver los equivalentes, la página oficial y la lección.",
+"Legenda":"Leyenda",
+"categoria (nó maior)":"categoría (nodo más grande)",
+"Atalhos":"Atajos",
+"serviços nesta categoria":"servicios en esta categoría",
+"Serviços":"Servicios",
+"Aparece em":"Aparece en",
+"equivalências do mapa.":"equivalencias del mapa.",
+"Equivalentes":"Equivalentes",
+"Sem equivalente nativo":"Sin equivalente nativo",
+"Profundidade":"Profundidad",
+"tudo":"todo",
+"limpar foco ✕":"limpiar foco ✕"
 };
 
 var AREAS_EN={
@@ -4447,14 +4622,14 @@ var AREAS_EN={
   aprender:{label:"Learn",items:["Course","Equivalent services","AWS EKS ⇄ Azure AKS animation","Bonus: System Design"]},
   pratica:{label:"Practice",items:["Equivalence quiz","Architecture challenges"]},
   plantas:{label:"Blueprints",items:["E-commerce","Real-time chat","Video streaming","Payment system","Vacation rentals","Social feed","Rides & delivery","Ticket sales","Car rentals","AI assistant with RAG","AI agent support","Smart documents"]},
-  resumos:{label:"Cheat sheets",items:["3-cloud map","Full table","CLI cheat sheet","References"]}
+  resumos:{label:"Cheat sheets",items:["3-cloud map","Mind map","Full table","CLI cheat sheet","References"]}
 };
 var AREAS_ES={
   inicio:{label:"Inicio",items:["El proyecto"]},
   aprender:{label:"Aprender",items:["Curso","Servicios equivalentes","Animación AWS EKS ⇄ Azure AKS","Bonus: System Design"]},
   pratica:{label:"Práctica",items:["Quiz de equivalencias","Desafíos de arquitectura"]},
   plantas:{label:"Planos",items:["E-commerce","Chat en tiempo real","Streaming de video","Sistema de pagos","Alquiler por temporada","Feed de red social","Viajes y entregas","Venta de entradas","Alquiler de autos","Asistente de IA con RAG","Atención con agente de IA","Documentos inteligentes"]},
-  resumos:{label:"Resúmenes",items:["Mapa de las 3 nubes","Tabla completa","Cheat sheet CLI","Referencias"]}
+  resumos:{label:"Resúmenes",items:["Mapa de las 3 nubes","Mapa mental","Tabla completa","Cheat sheet CLI","Referencias"]}
 };
 function areaLabel(k){return lang==="en"?AREAS_EN[k].label:lang==="es"?AREAS_ES[k].label:AREAS[k].label}
 function areaItemLabel(k,i){return lang==="en"?AREAS_EN[k].items[i]:lang==="es"?AREAS_ES[k].items[i]:AREAS[k].items[i].label}
@@ -6638,7 +6813,7 @@ var STATIC_EN=[
  ["#hm-i3-d",0,"Ready-made architectures in two folders: system blueprints — e-commerce, payments, tickets, car rentals — and AI blueprints, like the RAG assistant. Read block by block, with each cloud’s service at every step."],
  ["#hm-i3-c",0,"12 systems"],
  ["#hm-i4-n",0,"Cheat sheets"],
- ["#hm-i4-d",0,"For everyday lookup: map of the main services across the three clouds, full equivalence table, the aws ⇄ az command cheat sheet and official references, blogs included."],
+ ["#hm-i4-d",0,"For everyday lookup: map of the main services across the three clouds, Obsidian-style mind map graph, full equivalence table, the aws ⇄ az command cheat sheet and official references, blogs included."],
  ["#hm-i4-c",0,"quick lookup"],
  ["#hm-bonus-tag",0,"Bonus · application"],
  ["#hm-bonus-title",0,"And system design? That is the bonus."],
@@ -6721,8 +6896,8 @@ var STATIC_EN=[
  ["#view-cheat .sec-head p",0,"Everyday commands in both dialects. Notice the pattern: <b>aws &lt;service&gt; &lt;verb&gt;</b> on one side, <b>az &lt;service&gt; &lt;verb&gt;</b> on the other."],
  ["footer > span",0,"Made for learning by comparing: same concept, two names."],
  ["footer > span",1,"Inspired by <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References, blogs and official sources →</button>"],
- ["#app-version",0,"Rosetta Cloud · version 2.2 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
- ["#map-link-hint",0,"A name with <b>↗</b> opens the <b>official page of the service</b> in its own cloud, in a new tab. Official docs, blogs and comparisons live in <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References →</button>"],
+ ["#app-version",0,"Rosetta Cloud · version 2.3 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#map-link-hint",0,"A name with <b>↗</b> opens the <b>official page of the service</b> in its own cloud, in a new tab. Official docs, blogs and comparisons live in <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References →</button> · Prefer to see the shape? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mind map graph →</button>"],
  ["#table-link-hint",0,"A name with <b>↗</b> opens the <b>official page of the service</b> on AWS or Azure, in a new tab."],
  ["#view-referencias .sec-head h2",0,"References"],
  ["#view-referencias .sec-head p",0,"The sources behind Rosetta Cloud: official cross-cloud comparisons, documentation and architecture centers from <b>AWS</b>, <b>Azure</b> and <b>Google Cloud</b>, the <b>blogs</b> where each service is announced and explained, and the docs of the <b>open source</b> projects that run the same in any cloud. Everything opens in a new tab."],
@@ -6785,7 +6960,7 @@ var STATIC_ES=[
  ["#hm-i3-d",0,"Arquitecturas listas en dos carpetas: planos de sistema — e-commerce, pagos, entradas, alquiler de autos — y planos con IA, como el asistente con RAG. Leídas bloque a bloque, con el servicio de cada nube en cada etapa."],
  ["#hm-i3-c",0,"12 sistemas"],
  ["#hm-i4-n",0,"Resúmenes"],
- ["#hm-i4-d",0,"Para consultar en el día a día: mapa de los servicios principales en las tres nubes, tabla completa de equivalencias, cheat sheet de los comandos aws ⇄ az y referencias oficiales, con blogs."],
+ ["#hm-i4-d",0,"Para consultar en el día a día: mapa de los servicios principales en las tres nubes, mapa mental en grafo estilo Obsidian, tabla completa de equivalencias, cheat sheet de los comandos aws ⇄ az y referencias oficiales, con blogs."],
  ["#hm-i4-c",0,"consulta rápida"],
  ["#hm-bonus-tag",0,"Bonus · aplicación"],
  ["#hm-bonus-title",0,"¿Y el system design? Es el bonus."],
@@ -6868,8 +7043,8 @@ var STATIC_ES=[
  ["#view-cheat .sec-head p",0,"Los comandos del día a día en los dos dialectos. Fíjate en el patrón: <b>aws &lt;servicio&gt; &lt;verbo&gt;</b> de un lado, <b>az &lt;servicio&gt; &lt;verbo&gt;</b> del otro."],
  ["footer > span",0,"Hecho para estudiar comparando: mismo concepto, dos nombres."],
  ["footer > span",1,"Inspirado en <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias, blogs y fuentes oficiales →</button>"],
- ["#app-version",0,"Rosetta Cloud · versión 2.2 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
- ["#map-link-hint",0,"Un nombre con <b>↗</b> abre la <b>página oficial del servicio</b> en su propia nube, en una pestaña nueva. La documentación, los blogs y los comparativos oficiales están en <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias →</button>"],
+ ["#app-version",0,"Rosetta Cloud · versión 2.3 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#map-link-hint",0,"Un nombre con <b>↗</b> abre la <b>página oficial del servicio</b> en su propia nube, en una pestaña nueva. La documentación, los blogs y los comparativos oficiales están en <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias →</button> · ¿Prefieres ver el dibujo? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mapa mental en grafo →</button>"],
  ["#table-link-hint",0,"Un nombre con <b>↗</b> abre la <b>página oficial del servicio</b> en AWS o en Azure, en una pestaña nueva."],
  ["#view-referencias .sec-head h2",0,"Referencias"],
  ["#view-referencias .sec-head p",0,"Las fuentes detrás de Rosetta Cloud: comparativos oficiales entre nubes, documentación y centros de arquitectura de <b>AWS</b>, <b>Azure</b> y <b>Google Cloud</b>, los <b>blogs</b> donde cada servicio se anuncia y se explica, y la documentación de los proyectos <b>open source</b> que funcionan igual en cualquier nube. Todo se abre en una pestaña nueva."],
@@ -6962,7 +7137,7 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.2 · Changelog","version 2.2 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.3 · Changelog","version 2.3 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   $("side-lang-label").textContent=lang==="en"?"English":lang==="es"?"Español":"Português";
@@ -7113,6 +7288,605 @@ function applyLang(next){
   renderQuiz();
   renderSidebar();
   renderChangelog();
+  renderGrafoLang();
+}
+
+/* ================= mapa mental: grafo das equivalências =================
+   Nós = serviços (cor da nuvem) + categorias (nós maiores).
+   Linhas cheias ligam equivalentes; tracejadas ligam serviço à categoria.
+   Simulação de forças própria, sem biblioteca: repulsão + molas + gravidade. */
+var GRAFO_CLOUD_COLOR={aws:"#e86a17",azure:"#0f6cbd",gcp:"#2f9e63"};
+var GRAFO_CAT_COLORS=["#c9ecae","#e4def8","#fbeecd","#f7ddd6","#d7ecf7","#fde8d7",
+  "#e2f2ec","#f3e8f7","#e8f3d7","#fdeeda","#dde8f7","#f7e3ee","#e6f4ea","#efe9d8","#e3e0f5"];
+var GRAFO={built:false,nodes:[],edges:[],byId:{},adj:{},sel:null,hover:null,depth:1,
+  clouds:{aws:true,azure:true,gcp:true},view:{x:0,y:0,k:1},alpha:0,raf:0,running:false,
+  searchQ:"",interacted:false,pointers:{},drag:null,pan:null,pinch:null,tween:0};
+var GRAFO_REDUCED=window.matchMedia&&
+  window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+function buildGrafo(){
+  var cats=[],catIndex={};
+  MAP.forEach(function(m){
+    if(catIndex[m.cat]==null){catIndex[m.cat]=cats.length;cats.push(m.cat)}
+  });
+  GRAFO.cats=cats;
+  cats.forEach(function(c,i){
+    var n={id:"cat:"+c,kind:"cat",cat:c,name:c,r:13,mass:3.2,x:0,y:0,vx:0,vy:0,rows:[]};
+    GRAFO.nodes.push(n);GRAFO.byId[n.id]=n;GRAFO.adj[n.id]={};
+  });
+  var edgeSeen={};
+  function addEdge(a,b,kind){
+    var key=a<b?a+"|"+b:b+"|"+a;
+    if(edgeSeen[key])return;edgeSeen[key]=1;
+    GRAFO.edges.push({a:a,b:b,kind:kind});
+    GRAFO.adj[a][b]=1;GRAFO.adj[b][a]=1;
+  }
+  function svcNode(cloud,name,row){
+    if(!name||name==="—")return null;
+    var id=cloud+":"+name,n=GRAFO.byId[id];
+    if(!n){
+      n={id:id,kind:"svc",cloud:cloud,name:name,r:6,mass:1,x:0,y:0,vx:0,vy:0,rows:[]};
+      GRAFO.nodes.push(n);GRAFO.byId[id]=n;GRAFO.adj[id]={};
+    }
+    if(n.rows.indexOf(row)<0)n.rows.push(row);
+    return n;
+  }
+  MAP.forEach(function(m,ri){
+    var a=svcNode("aws",m.aws,ri),z=svcNode("azure",m.azure,ri),g=svcNode("gcp",m.gcp,ri);
+    [a,z,g].forEach(function(n){if(n)addEdge("cat:"+m.cat,n.id,"cat")});
+    if(a&&z)addEdge(a.id,z.id,"eq");
+    if(a&&g)addEdge(a.id,g.id,"eq");
+    if(z&&g)addEdge(z.id,g.id,"eq");
+    GRAFO.byId["cat:"+m.cat].rows.push(ri);
+  });
+  GRAFO.nodes.forEach(function(n){
+    var deg=Object.keys(GRAFO.adj[n.id]).length;
+    if(n.kind==="svc")n.r=5.2+Math.min(deg,9)*0.62;
+  });
+  /* elementos SVG */
+  var svg=$("grafo-svg"),NS="http://www.w3.org/2000/svg";
+  function el(tag,attrs,parent){
+    var e=document.createElementNS(NS,tag);
+    for(var k in attrs)e.setAttribute(k,attrs[k]);
+    parent.appendChild(e);return e;
+  }
+  GRAFO.root=el("g",{},svg);
+  GRAFO.edgeLayer=el("g",{},GRAFO.root);
+  GRAFO.nodeLayer=el("g",{},GRAFO.root);
+  GRAFO.edges.forEach(function(e){
+    e.el=el("line",{class:"edge "+e.kind},GRAFO.edgeLayer);
+  });
+  GRAFO.nodes.forEach(function(n){
+    var g=el("g",{class:"node "+n.kind,tabindex:"0",role:"button"},GRAFO.nodeLayer);
+    el("circle",{class:"halo",r:n.r+6},g);
+    var fill=n.kind==="cat"
+      ?GRAFO_CAT_COLORS[catIndex[n.cat]%GRAFO_CAT_COLORS.length]
+      :GRAFO_CLOUD_COLOR[n.cloud];
+    el("circle",{r:n.r,fill:fill},g);
+    var tx=el("text",{"text-anchor":"middle",y:n.r+13},g);
+    tx.textContent=n.name;
+    n.el=g;n.labelEl=tx;
+    g.addEventListener("pointerdown",function(ev){grafoNodeDown(ev,n)});
+    g.addEventListener("mouseenter",function(){GRAFO.hover=n.id;refreshGrafoState()});
+    g.addEventListener("mouseleave",function(){
+      if(GRAFO.hover===n.id){GRAFO.hover=null;refreshGrafoState()}
+    });
+    g.addEventListener("focus",function(){GRAFO.hover=n.id;refreshGrafoState()});
+    g.addEventListener("blur",function(){
+      if(GRAFO.hover===n.id){GRAFO.hover=null;refreshGrafoState()}
+    });
+    g.addEventListener("keydown",function(ev){
+      if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();selectGrafoNode(n.id,false)}
+    });
+  });
+  seedGrafo();
+  for(var i=0;i<400;i++)tickGrafo(0.9);
+  GRAFO.built=true;
+  renderGrafoLang();
+  drawGrafo();
+}
+function seedGrafo(){
+  var cats=GRAFO.cats;
+  cats.forEach(function(c,i){
+    var n=GRAFO.byId["cat:"+c],ang=(i/cats.length)*Math.PI*2-Math.PI/2;
+    n.x=Math.cos(ang)*560;n.y=Math.sin(ang)*400;n.vx=0;n.vy=0;
+  });
+  GRAFO.nodes.forEach(function(n){
+    if(n.kind!=="svc")return;
+    var c=GRAFO.byId["cat:"+MAP[n.rows[0]].cat];
+    var ang=Math.random()*Math.PI*2,dist=60+Math.random()*90;
+    n.x=c.x+Math.cos(ang)*dist;n.y=c.y+Math.sin(ang)*dist;n.vx=0;n.vy=0;
+  });
+}
+function tickGrafo(alpha){
+  var nodes=GRAFO.nodes,i,j,a,b,dx,dy,d2,d,f;
+  for(i=0;i<nodes.length;i++){
+    a=nodes[i];
+    for(j=i+1;j<nodes.length;j++){
+      b=nodes[j];
+      dx=a.x-b.x;dy=a.y-b.y;d2=dx*dx+dy*dy;
+      if(d2<1){dx=Math.random()-0.5;dy=Math.random()-0.5;d2=1}
+      if(d2>160000)continue;
+      d=Math.sqrt(d2);
+      f=(a.kind==="cat"&&b.kind==="cat"?26000:a.kind==="cat"||b.kind==="cat"?5200:3000)/d2*alpha;
+      if(f>2.4)f=2.4;
+      dx=dx/d*f;dy=dy/d*f;
+      a.vx+=dx/a.mass;a.vy+=dy/a.mass;
+      b.vx-=dx/b.mass;b.vy-=dy/b.mass;
+    }
+  }
+  GRAFO.edges.forEach(function(e){
+    var A=GRAFO.byId[e.a],B=GRAFO.byId[e.b];
+    var rest=e.kind==="cat"?128:88,k=e.kind==="cat"?0.028:0.05;
+    dx=B.x-A.x;dy=B.y-A.y;d=Math.sqrt(dx*dx+dy*dy)||1;
+    f=(d-rest)*k*alpha;
+    dx=dx/d*f;dy=dy/d*f;
+    A.vx+=dx/A.mass;A.vy+=dy/A.mass;
+    B.vx-=dx/B.mass;B.vy-=dy/B.mass;
+  });
+  nodes.forEach(function(n){
+    var grav=n.kind==="cat"?0.004:0.011;
+    n.vx+=(-n.x)*grav*alpha/n.mass;
+    n.vy+=(-n.y)*(grav+0.002)*alpha/n.mass;
+    if(n.fx!=null){n.x=n.fx;n.y=n.fy;n.vx=0;n.vy=0;return}
+    n.vx*=0.82;n.vy*=0.82;
+    var sp=Math.sqrt(n.vx*n.vx+n.vy*n.vy);
+    if(sp>14){n.vx=n.vx/sp*14;n.vy=n.vy/sp*14}
+    n.x+=n.vx;n.y+=n.vy;
+  });
+}
+function drawGrafo(){
+  var v=GRAFO.view;
+  GRAFO.root.setAttribute("transform",
+    "translate("+v.x+","+v.y+") scale("+v.k+")");
+  $("grafo-stage").classList.toggle("labels-off",v.k<0.7);
+  GRAFO.edges.forEach(function(e){
+    var A=GRAFO.byId[e.a],B=GRAFO.byId[e.b];
+    e.el.setAttribute("x1",A.x);e.el.setAttribute("y1",A.y);
+    e.el.setAttribute("x2",B.x);e.el.setAttribute("y2",B.y);
+  });
+  GRAFO.nodes.forEach(function(n){
+    n.el.setAttribute("transform","translate("+n.x+","+n.y+")");
+  });
+}
+function grafoFrame(){
+  if(!GRAFO.running)return;
+  if(GRAFO.alpha>0.004||GRAFO.drag){
+    tickGrafo(Math.max(GRAFO.alpha,0.12));
+    GRAFO.alpha*=0.985;
+    drawGrafo();
+  }
+  GRAFO.raf=requestAnimationFrame(grafoFrame);
+}
+function reheatGrafo(a){
+  if(GRAFO_REDUCED){
+    for(var i=0;i<60;i++)tickGrafo(0.5);
+    drawGrafo();return;
+  }
+  GRAFO.alpha=Math.max(GRAFO.alpha,a||0.5);
+}
+function enterGrafo(){
+  if(!GRAFO.built)buildGrafo();
+  GRAFO.running=true;
+  if(!GRAFO.fitted){fitGrafo(false);GRAFO.fitted=true}
+  cancelAnimationFrame(GRAFO.raf);
+  if(!GRAFO_REDUCED)GRAFO.raf=requestAnimationFrame(grafoFrame);
+  drawGrafo();
+}
+function pauseGrafo(){
+  GRAFO.running=false;
+  cancelAnimationFrame(GRAFO.raf);
+}
+function grafoVisible(n){
+  return n.kind==="cat"||GRAFO.clouds[n.cloud];
+}
+function refreshGrafoState(){
+  var focus=null;
+  if(GRAFO.sel){
+    focus={};focus[GRAFO.sel]=1;
+    var frontier=[GRAFO.sel];
+    for(var d=0;d<GRAFO.depth;d++){
+      var next=[];
+      frontier.forEach(function(id){
+        Object.keys(GRAFO.adj[id]).forEach(function(nb){
+          if(!focus[nb]){focus[nb]=1;next.push(nb)}
+        });
+      });
+      frontier=next;
+    }
+  }else if(GRAFO.hover){
+    focus={};focus[GRAFO.hover]=1;
+    Object.keys(GRAFO.adj[GRAFO.hover]).forEach(function(nb){focus[nb]=1});
+  }else if(GRAFO.searchQ){
+    focus={};
+    GRAFO.nodes.forEach(function(n){
+      if(grafoMatches(n)){focus[n.id]=1;
+        Object.keys(GRAFO.adj[n.id]).forEach(function(nb){focus[nb]=1})}
+    });
+  }
+  GRAFO.nodes.forEach(function(n){
+    var vis=grafoVisible(n);
+    n.el.style.display=vis?"":"none";
+    n.el.classList.toggle("dim",!!focus&&!focus[n.id]);
+    n.el.classList.toggle("hot",!!focus&&!!focus[n.id]);
+    n.el.classList.toggle("sel",GRAFO.sel===n.id);
+  });
+  GRAFO.edges.forEach(function(e){
+    var A=GRAFO.byId[e.a],B=GRAFO.byId[e.b];
+    var vis=grafoVisible(A)&&grafoVisible(B);
+    e.el.style.display=vis?"":"none";
+    var hot=!!focus&&focus[e.a]&&focus[e.b];
+    e.el.classList.toggle("hot",hot);
+    e.el.classList.toggle("dim",!!focus&&!hot);
+  });
+}
+function grafoMatches(n){
+  var q=GRAFO.searchQ;
+  if(!q)return false;
+  if(n.kind==="cat"){
+    return (n.cat+" "+mapCatLabel(n.cat)).toLowerCase().indexOf(q)>=0;
+  }
+  var parts=[n.name,SVC_CLOUD_LABEL[n.cloud]];
+  n.rows.forEach(function(ri){
+    var m=MAP[ri],loc=locMap(m);
+    parts.push(m.cat,loc.cat,m.what,loc.what,
+      m.awsSub,m.azureSub,m.gcpSub,loc.awsSub,loc.azureSub,loc.gcpSub);
+  });
+  return parts.join(" ").toLowerCase().indexOf(q)>=0;
+}
+function fitGrafo(animate){
+  var stage=$("grafo-stage"),w=stage.clientWidth,h=stage.clientHeight;
+  if(!w||!h)return;
+  var minX=1e9,minY=1e9,maxX=-1e9,maxY=-1e9;
+  GRAFO.nodes.forEach(function(n){
+    if(!grafoVisible(n))return;
+    minX=Math.min(minX,n.x-n.r-46);maxX=Math.max(maxX,n.x+n.r+46);
+    minY=Math.min(minY,n.y-n.r-30);maxY=Math.max(maxY,n.y+n.r+42);
+  });
+  var k=Math.min(w/(maxX-minX),h/(maxY-minY),1.1);
+  tweenGrafo(w/2-(minX+maxX)/2*k,h/2-(minY+maxY)/2*k,k,animate);
+}
+function centerGrafoNode(n){
+  var stage=$("grafo-stage"),w=stage.clientWidth,h=stage.clientHeight;
+  var k=Math.max(GRAFO.view.k,0.85);
+  tweenGrafo(w/2-n.x*k,h/2-n.y*k,k,true);
+}
+function tweenGrafo(x,y,k,animate){
+  cancelAnimationFrame(GRAFO.tween);
+  if(!animate||GRAFO_REDUCED){
+    GRAFO.view={x:x,y:y,k:k};drawGrafo();return;
+  }
+  var from={x:GRAFO.view.x,y:GRAFO.view.y,k:GRAFO.view.k},t0=performance.now();
+  function step(now){
+    var p=Math.min(1,(now-t0)/420),e=1-Math.pow(1-p,3);
+    GRAFO.view={x:from.x+(x-from.x)*e,y:from.y+(y-from.y)*e,k:from.k+(k-from.k)*e};
+    drawGrafo();
+    if(p<1)GRAFO.tween=requestAnimationFrame(step);
+  }
+  GRAFO.tween=requestAnimationFrame(step);
+}
+function selectGrafoNode(id,center){
+  GRAFO.sel=id;
+  if(id&&GRAFO.byId[id].kind==="cat")$("grafo-cat").value=GRAFO.byId[id].cat;
+  refreshGrafoState();
+  renderGrafoPanel();
+  if(id&&center)centerGrafoNode(GRAFO.byId[id]);
+}
+function grafoScreenToWorld(ev){
+  var rect=$("grafo-svg").getBoundingClientRect(),v=GRAFO.view;
+  return {x:(ev.clientX-rect.left-v.x)/v.k,y:(ev.clientY-rect.top-v.y)/v.k,
+          sx:ev.clientX-rect.left,sy:ev.clientY-rect.top};
+}
+function grafoNodeDown(ev,n){
+  ev.stopPropagation();
+  GRAFO.interacted=true;
+  var p=grafoScreenToWorld(ev);
+  GRAFO.pointers[ev.pointerId]={x:ev.clientX,y:ev.clientY};
+  GRAFO.drag={node:n,dx:n.x-p.x,dy:n.y-p.y,moved:0,
+    startX:ev.clientX,startY:ev.clientY,pointerId:ev.pointerId};
+  n.fx=n.x;n.fy=n.y;
+  $("grafo-svg").setPointerCapture(ev.pointerId);
+  reheatGrafo(0.35);
+}
+function initGrafo(){
+  var svg=$("grafo-svg");
+  svg.addEventListener("pointerdown",function(ev){
+    GRAFO.interacted=true;
+    GRAFO.pointers[ev.pointerId]={x:ev.clientX,y:ev.clientY};
+    var ids=Object.keys(GRAFO.pointers);
+    if(ids.length===2){
+      var a=GRAFO.pointers[ids[0]],b=GRAFO.pointers[ids[1]];
+      GRAFO.pinch={d:Math.hypot(a.x-b.x,a.y-b.y),k:GRAFO.view.k,
+        cx:(a.x+b.x)/2,cy:(a.y+b.y)/2,vx:GRAFO.view.x,vy:GRAFO.view.y};
+      GRAFO.pan=null;
+      if(GRAFO.drag){GRAFO.drag.node.fx=null;GRAFO.drag.node.fy=null;GRAFO.drag=null}
+      return;
+    }
+    GRAFO.pan={x:ev.clientX,y:ev.clientY,vx:GRAFO.view.x,vy:GRAFO.view.y,moved:0,
+      pointerId:ev.pointerId};
+    svg.setPointerCapture(ev.pointerId);
+    svg.classList.add("panning");
+  });
+  svg.addEventListener("pointermove",function(ev){
+    if(GRAFO.pointers[ev.pointerId])
+      GRAFO.pointers[ev.pointerId]={x:ev.clientX,y:ev.clientY};
+    if(GRAFO.pinch&&Object.keys(GRAFO.pointers).length>=2){
+      var ids=Object.keys(GRAFO.pointers);
+      var a=GRAFO.pointers[ids[0]],b=GRAFO.pointers[ids[1]];
+      var d=Math.hypot(a.x-b.x,a.y-b.y)||1;
+      var rect=svg.getBoundingClientRect();
+      var cx=(a.x+b.x)/2-rect.left,cy=(a.y+b.y)/2-rect.top;
+      var k=Math.max(0.22,Math.min(2.6,GRAFO.pinch.k*d/GRAFO.pinch.d));
+      var pcx=GRAFO.pinch.cx-rect.left,pcy=GRAFO.pinch.cy-rect.top;
+      GRAFO.view.k=k;
+      GRAFO.view.x=cx-(pcx-GRAFO.pinch.vx)*(k/GRAFO.pinch.k);
+      GRAFO.view.y=cy-(pcy-GRAFO.pinch.vy)*(k/GRAFO.pinch.k);
+      drawGrafo();return;
+    }
+    if(GRAFO.drag&&ev.pointerId===GRAFO.drag.pointerId){
+      var p=grafoScreenToWorld(ev),n=GRAFO.drag.node;
+      GRAFO.drag.moved=Math.max(GRAFO.drag.moved,
+        Math.hypot(ev.clientX-GRAFO.drag.startX,ev.clientY-GRAFO.drag.startY));
+      n.fx=p.x+GRAFO.drag.dx;n.fy=p.y+GRAFO.drag.dy;
+      n.x=n.fx;n.y=n.fy;
+      if(GRAFO_REDUCED){for(var i=0;i<8;i++)tickGrafo(0.4)}
+      else reheatGrafo(0.3);
+      drawGrafo();return;
+    }
+    if(GRAFO.pan&&ev.pointerId===GRAFO.pan.pointerId){
+      var dx=ev.clientX-GRAFO.pan.x,dy=ev.clientY-GRAFO.pan.y;
+      GRAFO.pan.moved=Math.max(GRAFO.pan.moved,Math.hypot(dx,dy));
+      GRAFO.view.x=GRAFO.pan.vx+dx;GRAFO.view.y=GRAFO.pan.vy+dy;
+      drawGrafo();
+    }
+  });
+  function endPointer(ev){
+    delete GRAFO.pointers[ev.pointerId];
+    if(Object.keys(GRAFO.pointers).length<2)GRAFO.pinch=null;
+    if(GRAFO.drag&&ev.pointerId===GRAFO.drag.pointerId){
+      var n=GRAFO.drag.node,moved=GRAFO.drag.moved;
+      n.fx=null;n.fy=null;GRAFO.drag=null;
+      reheatGrafo(0.25);
+      if(moved<5)selectGrafoNode(n.id,false);
+    }
+    if(GRAFO.pan&&ev.pointerId===GRAFO.pan.pointerId){
+      if(GRAFO.pan.moved<5&&GRAFO.sel)selectGrafoNode(null,false);
+      GRAFO.pan=null;
+      svg.classList.remove("panning");
+    }
+  }
+  svg.addEventListener("pointerup",endPointer);
+  svg.addEventListener("pointercancel",endPointer);
+  svg.addEventListener("wheel",function(ev){
+    ev.preventDefault();
+    GRAFO.interacted=true;
+    var rect=svg.getBoundingClientRect();
+    var sx=ev.clientX-rect.left,sy=ev.clientY-rect.top,v=GRAFO.view;
+    var k=Math.max(0.22,Math.min(2.6,v.k*Math.exp(-ev.deltaY*0.0014)));
+    v.x=sx-(sx-v.x)*(k/v.k);v.y=sy-(sy-v.y)*(k/v.k);v.k=k;
+    drawGrafo();
+  },{passive:false});
+  $("grafo-search").addEventListener("input",function(){
+    GRAFO.searchQ=this.value.trim().toLowerCase();
+    if(GRAFO.built)refreshGrafoState();
+  });
+  $("grafo-search").addEventListener("keydown",function(ev){
+    if(ev.key!=="Enter"||!GRAFO.built)return;
+    var q=this.value.trim().toLowerCase();
+    if(!q)return;
+    GRAFO.searchQ=q;
+    var best=null;
+    GRAFO.nodes.forEach(function(n){
+      if(!grafoVisible(n))return;
+      if(n.name.toLowerCase()===q)best=n;
+      else if(!best&&n.name.toLowerCase().indexOf(q)===0)best=n;
+      else if(!best&&grafoMatches(n))best=n;
+    });
+    if(best)selectGrafoNode(best.id,true);
+  });
+  $("grafo-cat").addEventListener("change",function(){
+    if(!GRAFO.built)return;
+    if(this.value==="Todas"){selectGrafoNode(null,false);fitGrafo(true)}
+    else selectGrafoNode("cat:"+this.value,true);
+  });
+  $("grafo-clouds").querySelectorAll("button").forEach(function(b){
+    b.addEventListener("click",function(){
+      var c=b.dataset.cloud;
+      GRAFO.clouds[c]=!GRAFO.clouds[c];
+      b.setAttribute("aria-pressed",GRAFO.clouds[c]?"true":"false");
+      if(GRAFO.sel&&!grafoVisible(GRAFO.byId[GRAFO.sel]))GRAFO.sel=null;
+      refreshGrafoState();renderGrafoPanel();
+    });
+  });
+  $("grafo-reorg").addEventListener("click",function(){
+    if(!GRAFO.built)return;
+    seedGrafo();
+    if(GRAFO_REDUCED){for(var i=0;i<280;i++)tickGrafo(0.9);drawGrafo()}
+    else reheatGrafo(0.9);
+    fitGrafo(true);
+  });
+  function zoomStep(f){
+    var stage=$("grafo-stage"),v=GRAFO.view;
+    var cx=stage.clientWidth/2,cy=stage.clientHeight/2;
+    var k=Math.max(0.22,Math.min(2.6,v.k*f));
+    tweenGrafo(cx-(cx-v.x)*(k/v.k),cy-(cy-v.y)*(k/v.k),k,true);
+  }
+  $("grafo-zoom-in").addEventListener("click",function(){zoomStep(1.3)});
+  $("grafo-zoom-out").addEventListener("click",function(){zoomStep(1/1.3)});
+  $("grafo-fit").addEventListener("click",function(){fitGrafo(true)});
+  $("grafo-panel").addEventListener("click",function(ev){
+    var b=ev.target.closest?ev.target.closest("button"):null;
+    if(!b)return;
+    if(b.dataset.gotoNode)selectGrafoNode(b.dataset.gotoNode,true);
+    else if(b.dataset.depth!=null){
+      GRAFO.depth=+b.dataset.depth;refreshGrafoState();renderGrafoPanel();
+    }
+    else if(b.dataset.grafoClear!=null)selectGrafoNode(null,false);
+    else if(b.dataset.grafoLesson!=null){
+      cur.lesson=+b.dataset.grafoLesson;cur.step=0;renderLesson();goView("aprender");
+    }
+  });
+  window.addEventListener("resize",function(){
+    if(GRAFO.built&&GRAFO.running&&!GRAFO.interacted)fitGrafo(false);
+  });
+}
+function grafoDepthHtml(){
+  return '<div class="grafo-depth"><span>'+t("Profundidade","Depth")+'</span>'+
+    [1,2,99].map(function(d){
+      return '<button type="button" data-depth="'+d+'" aria-pressed="'+
+        (GRAFO.depth===d)+'">'+(d===99?t("tudo","all"):d)+'</button>';
+    }).join("")+'</div>'+
+    '<button type="button" class="gp-clear" data-grafo-clear>'+
+    t("limpar foco ✕","clear focus ✕")+'</button>';
+}
+function grafoEqButton(id){
+  var n=GRAFO.byId[id];
+  var label=n.kind==="cat"?mapCatLabel(n.cat)
+    :SVC_CLOUD_LABEL[n.cloud]+" "+n.name;
+  var dot=n.kind==="cat"?"i-cat":"i-"+n.cloud;
+  return '<button type="button" data-goto-node="'+esc(id)+'">'+
+    '<i class="'+dot+'" aria-hidden="true"></i>'+esc(label)+'</button>';
+}
+function renderGrafoPanel(){
+  var panel=$("grafo-panel");
+  if(!GRAFO.built){panel.innerHTML="";return}
+  var svcCount=GRAFO.nodes.filter(function(n){return n.kind==="svc"}).length;
+  if(!GRAFO.sel){
+    panel.innerHTML=
+      '<span class="gp-tag">'+t("O grafo inteiro","The whole graph")+'</span>'+
+      '<h3>'+MAP.length+" "+t("equivalências","equivalences")+'</h3>'+
+      '<p class="gp-sub">'+svcCount+" "+t("serviços","services")+" · "+
+        GRAFO.cats.length+" "+t("categorias","categories")+" · "+
+        t("três nuvens","three clouds")+'</p>'+
+      '<p class="gp-what">'+
+        t("Cada linha cheia liga serviços que fazem o mesmo trabalho em nuvens diferentes. Clique num nó para focar na vizinhança dele e ver os equivalentes, a página oficial e a lição.",
+          "Each solid line connects services that do the same job in different clouds. Click a node to focus on its neighborhood and see the equivalents, the official page and the lesson.")+'</p>'+
+      '<p class="gp-h">'+t("Legenda","Legend")+'</p>'+
+      '<div class="gp-legend">'+
+      '<span><i style="background:#e86a17"></i>AWS</span>'+
+      '<span><i style="background:#0f6cbd"></i>Azure</span>'+
+      '<span><i style="background:#2f9e63"></i>Google Cloud</span>'+
+      '<span><i style="background:var(--amber)"></i>'+
+        t("categoria (nó maior)","category (bigger node)")+'</span>'+
+      '</div>'+
+      '<p class="gp-h">'+t("Atalhos","Shortcuts")+'</p>'+
+      '<div class="gp-eq">'+
+      ["aws:EKS","aws:S3","azure:AKS","gcp:GKE","aws:Bedrock","cat:IA"]
+        .filter(function(id){return GRAFO.byId[id]})
+        .map(grafoEqButton).join("")+
+      '</div>';
+    return;
+  }
+  var n=GRAFO.byId[GRAFO.sel];
+  if(n.kind==="cat"){
+    var inCat=GRAFO.nodes.filter(function(x){
+      return x.kind==="svc"&&GRAFO.adj[n.id][x.id]&&grafoVisible(x);
+    }).sort(function(a,b){
+      var order={aws:0,azure:1,gcp:2};
+      return order[a.cloud]-order[b.cloud]||a.name.localeCompare(b.name);
+    });
+    panel.innerHTML=
+      '<span class="gp-tag">'+t("Categoria","Category")+'</span>'+
+      '<h3>'+esc(mapCatLabel(n.cat))+'</h3>'+
+      '<p class="gp-sub">'+inCat.length+" "+
+        t("serviços nesta categoria","services in this category")+'</p>'+
+      '<p class="gp-h">'+t("Serviços","Services")+'</p>'+
+      '<div class="gp-eq">'+inCat.map(function(x){return grafoEqButton(x.id)}).join("")+'</div>'+
+      grafoDepthHtml();
+    return;
+  }
+  var firstRow=MAP[n.rows[0]],loc=locMap(firstRow);
+  var sub=n.cloud==="aws"?loc.awsSub:n.cloud==="azure"?loc.azureSub:loc.gcpSub;
+  var cats=[],eqIds=[],noneNotes=[],lesson=null;
+  n.rows.forEach(function(ri){
+    var m=MAP[ri],l=locMap(m);
+    if(cats.indexOf(m.cat)<0)cats.push(m.cat);
+    if(m.lesson!=null&&lesson==null)lesson=m.lesson;
+    [["aws",m.aws,l.awsSub],["azure",m.azure,l.azureSub],["gcp",m.gcp,l.gcpSub]]
+      .forEach(function(triple){
+        if(triple[0]===n.cloud)return;
+        if(triple[1]==="—"){
+          noneNotes.push(SVC_CLOUD_LABEL[triple[0]]+": "+triple[2]);
+        }else{
+          var id=triple[0]+":"+triple[1];
+          if(eqIds.indexOf(id)<0)eqIds.push(id);
+        }
+      });
+  });
+  var url=svcUrl(n.cloud,n.name);
+  panel.innerHTML=
+    '<span class="gp-tag '+n.cloud+'">'+SVC_CLOUD_LABEL[n.cloud]+'</span>'+
+    '<h3>'+esc(SVC_CLOUD_LABEL[n.cloud]+" "+n.name)+'</h3>'+
+    '<p class="gp-sub">'+esc(sub)+'</p>'+
+    '<p class="gp-what">'+esc(loc.what)+'</p>'+
+    (n.rows.length>1
+      ?'<p class="gp-what">'+t("Aparece em","Appears in")+" "+
+        n.rows.length+" "+t("equivalências do mapa.","equivalences on the map.")+'</p>'
+      :"")+
+    '<p class="gp-h">'+t("Equivalentes","Equivalents")+'</p>'+
+    '<div class="gp-eq">'+eqIds.map(grafoEqButton).join("")+'</div>'+
+    noneNotes.map(function(note){
+      return '<p class="gp-none" style="margin-top:9px"><b>'+
+        t("Sem equivalente nativo","No native equivalent")+'</b> — '+esc(note)+'</p>';
+    }).join("")+
+    '<p class="gp-h">'+t("Categoria","Category")+'</p>'+
+    '<div class="gp-eq">'+cats.map(function(c){return grafoEqButton("cat:"+c)}).join("")+'</div>'+
+    '<div class="gp-actions">'+
+    (lesson!=null
+      ?'<button type="button" class="primary" data-grafo-lesson="'+lesson+'"><span>'+
+        t("ver lição →","see lesson →")+'</span><span aria-hidden="true">⇄</span></button>'
+      :"")+
+    (url
+      ?'<a href="'+url+'" target="_blank" rel="noopener"><span>'+
+        t("página oficial","official page")+" · "+
+        esc(SVC_CLOUD_LABEL[n.cloud]+" "+n.name)+
+        '</span><span aria-hidden="true">↗</span></a>'
+      :"")+
+    '</div>'+
+    grafoDepthHtml();
+}
+function renderGrafoLang(){
+  $("grafo-title").textContent=t("Mapa mental das equivalências","Equivalence mind map");
+  $("grafo-lead").innerHTML=t(
+    "As <b>53 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e clique num serviço para ver só a vizinhança dele — é o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista.",
+    "The <b>53 equivalences</b> as a graph, Obsidian-style: each <b>service</b> is a node colored by its cloud, each <b>category</b> is a bigger node, and the lines connect whoever does the same job. <b>Drag</b> the nodes, <b>zoom</b> in, <b>search</b> a name and click a service to see only its neighborhood — the whole dictionary at once, so you see the shape, not just the list.");
+  $("grafo-note").innerHTML=t(
+    "<b>Como ler o desenho:</b> serviço que aparece em <b>duas categorias</b> (o AWS ElastiCache, por exemplo, é banco de dados e open source) vira um nó só, com duas linhas tracejadas — é o grafo mostrando que a fronteira entre categorias é borrada. E onde uma nuvem <b>não tem equivalente nativo</b>, o nó simplesmente não existe: a ausência também é informação.",
+    "<b>How to read the shape:</b> a service that shows up in <b>two categories</b> (AWS ElastiCache, for example, is both database and open source) becomes a single node with two dashed lines — the graph showing that category borders are blurry. And where a cloud has <b>no native equivalent</b>, the node simply does not exist: the absence is information too.");
+  $("grafo-hint").textContent=t(
+    "arrastar nó ou fundo · roda do mouse / pinça = zoom · clique num nó = focar · clique no fundo = limpar",
+    "drag a node or the background · mouse wheel / pinch = zoom · click a node = focus · click the background = clear");
+  var search=$("grafo-search");
+  search.placeholder=t("Buscar no grafo… ex.: s3, aks, fila, bedrock",
+    "Search the graph… e.g. s3, aks, queue, bedrock");
+  search.setAttribute("aria-label",t("Buscar no grafo","Search the graph"));
+  $("grafo-cat").setAttribute("aria-label",t("Categoria","Category"));
+  $("grafo-clouds").setAttribute("aria-label",t("Nuvens visíveis","Visible clouds"));
+  $("grafo-svg").setAttribute("aria-label",t(
+    "Grafo interativo das equivalências entre AWS, Azure e Google Cloud",
+    "Interactive graph of equivalences between AWS, Azure and Google Cloud"));
+  $("grafo-reorg").textContent=t("reorganizar","reshuffle");
+  $("grafo-zoom-out").setAttribute("aria-label",t("Diminuir zoom","Zoom out"));
+  $("grafo-zoom-in").setAttribute("aria-label",t("Aumentar zoom","Zoom in"));
+  $("grafo-fit").setAttribute("aria-label",t("Centralizar o grafo","Center the graph"));
+  if(GRAFO.built){
+    var sel=$("grafo-cat"),current=sel.value||"Todas";
+    sel.innerHTML='<option value="Todas">'+t("Todas as categorias","All categories")+'</option>'+
+      GRAFO.cats.map(function(c){
+        return '<option value="'+esc(c)+'">'+esc(mapCatLabel(c))+'</option>';
+      }).join("");
+    sel.value=current;
+    GRAFO.nodes.forEach(function(n){
+      if(n.kind==="cat"){
+        n.labelEl.textContent=mapCatLabel(n.cat);
+        n.el.setAttribute("aria-label",
+          t("Categoria","Category")+" "+mapCatLabel(n.cat));
+      }else{
+        n.el.setAttribute("aria-label",SVC_CLOUD_LABEL[n.cloud]+" "+n.name);
+      }
+    });
+    renderGrafoPanel();
+  }
 }
 
 /* ================= changelog: histórico de versões ================= */
@@ -7123,6 +7897,21 @@ var CHANGELOG_TAGS={
   lancamento:{pt:"Lançamento",en:"Launch",es:"Lanzamiento"}
 };
 var CHANGELOG=[
+{v:"2.3",tag:"novo",
+ date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
+ title:{pt:"Mapa mental em grafo, estilo Obsidian",
+        en:"Obsidian-style mind map graph",
+        es:"Mapa mental en grafo, estilo Obsidian"},
+ items:{
+  pt:["Nova página <b>Mapa mental</b> em Resumos: as <b>53 equivalências</b> como um grafo — serviço é nó colorido pela nuvem, categoria é nó maior, linha cheia liga equivalentes.",
+      "<b>Arraste</b> os nós, dê <b>zoom</b> com a roda ou a pinça, <b>busque</b> um nome, filtre por <b>nuvem e categoria</b> e clique num serviço para focar na vizinhança dele, com <b>profundidade</b> 1, 2 ou tudo.",
+      "O painel do nó mostra o que o serviço faz, os <b>equivalentes clicáveis</b>, a <b>página oficial</b> e a <b>lição</b> — e marca onde uma nuvem <b>não tem equivalente nativo</b>."],
+  en:["New <b>Mind map</b> page under Cheat sheets: the <b>53 equivalences</b> as a graph — a service is a node colored by its cloud, a category is a bigger node, a solid line connects equivalents.",
+      "<b>Drag</b> the nodes, <b>zoom</b> with the wheel or a pinch, <b>search</b> a name, filter by <b>cloud and category</b> and click a service to focus on its neighborhood, at <b>depth</b> 1, 2 or all.",
+      "The node panel shows what the service does, its <b>clickable equivalents</b>, the <b>official page</b> and the <b>lesson</b> — and flags where a cloud has <b>no native equivalent</b>."],
+  es:["Nueva página <b>Mapa mental</b> en Resúmenes: las <b>53 equivalencias</b> como un grafo — un servicio es un nodo coloreado por su nube, una categoría es un nodo más grande, una línea continua conecta equivalentes.",
+      "<b>Arrastra</b> los nodos, haz <b>zoom</b> con la rueda o el pellizco, <b>busca</b> un nombre, filtra por <b>nube y categoría</b> y haz clic en un servicio para enfocar su vecindario, con <b>profundidad</b> 1, 2 o todo.",
+      "El panel del nodo muestra qué hace el servicio, sus <b>equivalentes clicables</b>, la <b>página oficial</b> y la <b>lección</b> — y marca dónde una nube <b>no tiene equivalente nativo</b>."]}},
 {v:"2.2",tag:"novo",
  date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
  title:{pt:"Links oficiais e página de Referências",
@@ -7280,6 +8069,7 @@ function initChangelog(){
 captureStatic();
 renderLesson();renderChips();renderMap();renderTable();newQuiz();renderCheat();initAnim();initSd();
 renderDesafio();renderPlanta();renderRefs();initSidebar();initChangelog();renderChangelog();
+initGrafo();renderGrafoLang();
 activateItem("inicio",AREAS.inicio.items[0]);
 renderSidebar();
 </script>

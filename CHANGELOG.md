@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.3] — 2026-12-13
+
+### Added
+- Mind map: an Obsidian-style interactive graph of the 53 equivalences — 154 services as nodes colored by cloud, 15 category hubs, and 311 connections. Drag, zoom, search, filter by cloud and category, focus a service with depth 1, 2, or all, and open its equivalents, official page, and lesson from the side panel. In English, Português, and Español.
+
 ## [2.2] — 2026-12-13
 
 ### Added
