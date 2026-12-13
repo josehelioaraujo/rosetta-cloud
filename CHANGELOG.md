@@ -3,6 +3,12 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.16] — 2026-12-13
+
+### Added
+- **Arquitetura de software** bonus folder with eight animated lessons: layered architecture, Clean Architecture, Hexagonal, Onion, Vertical Slice, Modular Monolith, CQRS, and a which-one-to-use guide — definitions, where each shines and where it weighs, cross-linked by theme and indexed by global search, in PT-BR, EN, and ES.
+- Rosetta Cast special episode **T1·E6 — Vertical Slice**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES.
+
 ## [2.15.1] — 2026-12-13
 
 ### Added
