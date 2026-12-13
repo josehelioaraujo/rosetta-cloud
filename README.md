@@ -1,5 +1,7 @@
 # Rosetta Cloud
 
+**Version 2.0** · **Versão 2.0**
+
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
 > **Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)**
@@ -44,7 +46,7 @@ Highlights:
 ### Practice
 
 - A 10-question quiz on cloud service equivalents, with explanations.
-- Nine architecture challenges: given a scenario — including email deliverability, customer login, search, and WAF protection — pick the right building blocks in each cloud.
+- Fourteen architecture challenges: given a scenario — including email deliverability, customer login, search, and WAF protection — pick the right building blocks in each cloud.
 
 ### Blueprints
 
@@ -60,10 +62,16 @@ Ready-made architectures, block by block, in both clouds:
 - Ticket sales
 - Car rental
 
+### AI blueprints
+
+- AI assistant with RAG
+- Customer support with an AI agent
+- Intelligent document processing
+
 ### Reference
 
-- A searchable map of the main services across the three clouds: AWS ⇄ Azure ⇄ Google Cloud (35 equivalences).
-- A complete equivalence table (36 services) that can be filtered, copied as Markdown, and printed.
+- A searchable map of the main services across the three clouds: AWS ⇄ Azure ⇄ Google Cloud (53 equivalences).
+- A complete equivalence table (53 services) that can be filtered, copied as Markdown, and printed.
 - An `aws` / `az` CLI cheat sheet with copy buttons.
 
 ## Service equivalents at a glance
@@ -142,6 +150,10 @@ rosetta-cloud/
 └── README.md    # this file
 ```
 
+## AI, open source, and observability
+
+Separate folders cover AI services (AWS Bedrock ⇄ Azure OpenAI, AWS SageMaker ⇄ Azure Machine Learning, facial recognition, document intelligence, speech), open-source equivalents (PostgreSQL, Redis/Valkey, Kafka, Prometheus/Grafana), and observability (logs, traces with OpenTelemetry, alerts). Database engines — PostgreSQL, MySQL, and SQL Server — and a dedicated NoSQL lesson (AWS DynamoDB ⇄ Azure Cosmos DB) are included.
+
 ## Roadmap
 
 - [x] Equivalent cloud services as the main track, with system design as the bonus track
@@ -151,7 +163,7 @@ rosetta-cloud/
 - [x] EKS ⇄ AKS failure-and-scaling animation
 - [x] Course structure: Learn, Practice, Blueprints, Reference
 - [x] English / Português (Brasil) / Español language switcher
-- [x] Nine blueprints: e-commerce, chat, streaming, payments, vacation rentals, social feed, rides and deliveries, ticket sales, car rental
+- [x] Twelve blueprints: nine system blueprints (e-commerce, chat, streaming, payments, vacation rentals, social feed, rides and deliveries, ticket sales, car rental) and three AI blueprints (RAG assistant, AI support agent, intelligent documents)
 - [ ] Google Cloud animated lessons and blueprints (the service map already includes it)
 - [ ] More blueprints: URL shortener, ride-sharing, social feed
 - [ ] More system design lessons: sharding, consistent hashing, rate limiting, unique IDs at scale
@@ -192,9 +204,9 @@ O Google Cloud já aparece no mapa das três nuvens; as lições animadas dele s
 ## O que tem dentro
 
 - **Aprender** — trilha principal de serviços equivalentes (Rodar a aplicação, Guardar os dados, Conectar tudo) e trilha bônus de system design aplicado, com pastas na barra lateral, progresso e lições animadas passo a passo.
-- **Prática** — quiz com 10 perguntas e 9 desafios de arquitetura.
-- **Plantas** — nove arquiteturas prontas (e-commerce, chat em tempo real, streaming, sistema de pagamentos, aluguel por temporada tipo Airbnb, feed de rede social, corridas e entregas tipo Uber, venda de ingressos e aluguel de carros), bloco a bloco nas duas nuvens.
-- **Resumos** — mapa pesquisável dos principais serviços das três nuvens (AWS ⇄ Azure ⇄ Google Cloud), tabela completa com 36 equivalências e cheat sheet dos comandos `aws` e `az`.
+- **Prática** — quiz com 10 perguntas e 14 desafios de arquitetura.
+- **Plantas** — doze arquiteturas prontas: nove de sistema (e-commerce, chat em tempo real, streaming, pagamentos, aluguel por temporada, feed social, corridas e entregas, venda de ingressos e aluguel de carros) e três com IA (assistente com RAG, atendimento com agente e documentos inteligentes), bloco a bloco nas duas nuvens.
+- **Resumos** — mapa pesquisável dos principais serviços das três nuvens (AWS ⇄ Azure ⇄ Google Cloud), tabela completa com 53 equivalências e cheat sheet dos comandos `aws` e `az`.
 
 Destaques: lições de serviços equivalentes (EKS ⇄ AKS, EC2 ⇄ Azure VM, S3 ⇄ Blob Storage, Lambda ⇄ Azure Functions, RDS ⇄ Azure SQL, VPC ⇄ VNet), a animação do EKS ⇄ AKS mostrando falha de pod, recuperação automática e escala de 2 para 5 réplicas, e o bônus de system design com métricas ao vivo.
 
@@ -215,7 +227,7 @@ Depois abra `http://localhost:8000`. Não há build: é um único `index.html` c
 - [x] Lições animadas de system design com equivalências AWS ⇄ Azure
 - [x] Estrutura de curso: Aprender, Prática, Plantas e Resumos
 - [x] Seletor de idioma inglês / português (Brasil) / espanhol
-- [x] Nove plantas: e-commerce, chat, streaming, pagamentos, aluguel por temporada, feed social, corridas e entregas, venda de ingressos e aluguel de carros
+- [x] Doze plantas: nove de sistema e três com IA (assistente com RAG, atendimento com agente e documentos inteligentes), além de pastas de serviços de IA, open source e observabilidade
 - [ ] Lições animadas e plantas do Google Cloud (o mapa de serviços já inclui)
 - [ ] Novas plantas e novas lições (sharding, rate limiting, IDs únicos em escala)
 - [ ] Progresso salvo entre sessões
