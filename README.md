@@ -12,6 +12,10 @@ The same idea has a different name in every cloud. A Kubernetes cluster is **AWS
 
 Google Cloud is everywhere: every lesson carries its Google Cloud card next to AWS and Azure, and Google services appear in blueprints, the bonus track, the map, and the table. Where a cloud has no native equivalent, the site says so.
 
+![Rosetta Cloud tour](assets/tour.gif)
+
+*A quick tour — home, the three-cloud map, an animated lesson, the mind map, the videocast, and the architecture translator. Try it live at [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app) or watch the [MP4 version](assets/tour.mp4).*
+
 ## Why "Rosetta"?
 
 In 1799, near the town of Rashid (Rosetta) in Egypt, soldiers found a stone carved with the same decree in three scripts: hieroglyphs, Demotic, and Ancient Greek. Because the Greek could be read, scholars could finally compare the three versions side by side — and in 1822 Jean-François Champollion used that comparison to decipher the hieroglyphs, unlocking ancient Egyptian writing.
