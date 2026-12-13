@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.13] — 2026-12-13
+
+### Added
+- **Protocolos de comunicação** subfolder inside Sistemas Distribuídos e Microsserviços, with seven animated lessons: TCP, HTTP, WebSockets, webhooks, gRPC, and SSE — the concepts behind each protocol and where each one shines, cross-linked with related-by-theme links and indexed by global search, in PT-BR, EN, and ES.
+
 ## [2.12] — 2026-12-13
 
 ### Added
