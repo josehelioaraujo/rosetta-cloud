@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.6.1] — 2026-12-13
+
+### Fixed
+- Official service links are now visible: clickable service names are underlined with a circled ↗ badge in the map, table, lessons, blueprints, bonus, and homepage dictionary; lesson cards have a clear "official page" button per cloud.
+
 ## [2.6] — 2026-12-13
 
 ### Added

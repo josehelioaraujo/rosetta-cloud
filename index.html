@@ -1044,17 +1044,26 @@ button.brand{background:none;border:0;padding:4px 2px;color:var(--ink);text-alig
 
 
 /* ---------- links oficiais + referências ---------- */
-a.svc-link{color:inherit;text-decoration:none;border-radius:4px}
-a.svc-link .ext{font-size:.6em;font-weight:800;opacity:.65;margin-left:2px;vertical-align:.55em}
-a.svc-link:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
-a.svc-link:hover .ext{opacity:1}
+a.svc-link{color:inherit;cursor:pointer;border-radius:4px;
+  text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;
+  text-decoration-color:color-mix(in srgb,currentColor 60%,transparent)}
+a.svc-link .ext{display:inline-grid;place-items:center;width:1.35em;height:1.35em;
+  font-size:.68em;font-weight:900;line-height:1;margin-left:5px;vertical-align:.02em;
+  border:1.5px solid currentColor;border-radius:999px;
+  background:color-mix(in srgb,currentColor 12%,transparent)}
+a.svc-link:hover{text-decoration-color:currentColor}
+a.svc-link:hover .ext{background:color-mix(in srgb,currentColor 28%,transparent)}
 a.svc-link:focus-visible{outline:2.5px solid var(--teal);outline-offset:2px}
-.cloud .official-link{display:inline-block;margin-top:10px;font-family:"IBM Plex Mono",monospace;
-  font-size:11.5px;font-weight:700;text-decoration:none}
+.cloud .official-link{display:inline-flex;align-items:center;gap:6px;margin-top:12px;
+  font-family:"IBM Plex Mono",monospace;font-size:12.5px;font-weight:700;text-decoration:none;
+  border:1.5px solid currentColor;border-radius:999px;padding:8px 14px;min-height:38px;
+  background:var(--card)}
 .cloud.aws .official-link{color:#a44a08}.cloud.azure .official-link{color:#0a4d87}.cloud.gcp .official-link{color:#137333}
-.cloud .official-link:hover{text-decoration:underline;text-underline-offset:3px}
+.cloud .official-link:hover{text-decoration:underline;text-underline-offset:3px;box-shadow:2px 2px 0 currentColor}
 .pb-svc a.svc-link{font-weight:700}
-.link-hint{font-family:"IBM Plex Mono",monospace;font-size:12.8px;line-height:1.7;color:var(--muted);margin:12px 0 0}
+.link-hint{font-family:"IBM Plex Mono",monospace;font-size:13px;line-height:1.7;color:var(--ink);
+  margin:14px 0 0;border:1.5px solid var(--ink);border-radius:12px;background:var(--amber);
+  padding:11px 15px;box-shadow:3px 3px 0 var(--ink)}
 .link-hint b{color:var(--teal-dark)}
 .hint-link{background:none;border:0;padding:0;font:inherit;font-weight:700;color:var(--teal-dark);
   text-decoration:underline;text-underline-offset:3px;min-height:0}
@@ -1230,6 +1239,7 @@ footer .version-btn{font-size:12.5px}
   font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;color:var(--ink);
   text-decoration:none;background:var(--card);text-align:left;min-height:44px}
 .grafo-panel .gp-actions .primary{background:var(--green);box-shadow:3px 3px 0 var(--ink)}
+.grafo-panel .gp-actions a.gp-official{background:var(--amber);font-weight:700;box-shadow:3px 3px 0 var(--ink)}
 .grafo-panel .gp-actions a:hover,.grafo-panel .gp-actions button:hover{background:#f7f3e4}
 .grafo-panel .gp-actions .primary:hover{background:#b7e295}
 .grafo-panel .gp-legend{display:grid;gap:8px;margin-top:6px}
@@ -1525,7 +1535,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.6 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.6.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
   <div class="side-lang-wrap">
     <div id="side-lang-menu" hidden role="menu" aria-label="Idioma / Language / Idioma">
       <button type="button" data-lang="pt" role="menuitemradio" aria-checked="true"><span>Português (Brasil)</span><span class="lang-check">✓</span></button>
@@ -1612,7 +1622,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
           <span class="svc z"><a class="svc-link" href="https://azure.microsoft.com/en-us/products/cache" target="_blank" rel="noopener" aria-label="Azure Cache for Redis">Azure Cache for Redis<span class="ext" aria-hidden="true">↗</span></a><small>cache · Redis</small></span><span class="arr">⇄</span>
           <span class="svc g"><a class="svc-link" href="https://cloud.google.com/memorystore" target="_blank" rel="noopener" aria-label="Google Memorystore">Google Memorystore<span class="ext" aria-hidden="true">↗</span></a><small>cache · Redis</small></span>
         </div>
-        <p class="hm-dict-foot" id="hm-dict-foot">Como a Pedra de Roseta, que trazia o mesmo texto em três escritas: aqui, o mesmo sistema aparece em três “dialetos” de nuvem — e um ajuda a decifrar o outro. Nome com <b>↗</b> abre a página oficial do serviço na própria nuvem.</p>
+        <p class="hm-dict-foot" id="hm-dict-foot">Como a Pedra de Roseta, que trazia o mesmo texto em três escritas: aqui, o mesmo sistema aparece em três “dialetos” de nuvem — e um ajuda a decifrar o outro. Nome <b>sublinhado, com o selo ↗</b>, é link: clique e abre a página oficial do serviço na própria nuvem.</p>
       </div>
     </div>
 
@@ -2114,7 +2124,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
       <h2>Mapa das três nuvens</h2>
       <p>Os principais serviços da <b>AWS</b>, da <b>Azure</b> e do <b>Google Cloud</b>, lado a lado: o mesmo bloco, três nomes. Busque por qualquer um deles — <b>S3</b>, <b>GKE</b>, <b>Bedrock</b>, <b>fila</b>, <b>e-mail</b>, <b>login</b> — ou filtre pela categoria, incluindo <b>IA, open source, observabilidade, mensageria, comunicação, banco de dados e segurança</b>: os blocos que os desafios de system design mais pedem.</p>
     </div>
-    <p class="link-hint" id="map-link-hint">Nome com <b>↗</b> abre a <b>página oficial do serviço</b> na própria nuvem, numa aba nova. Documentação, blogs e comparativos oficiais ficam em <button type="button" class="hint-link" data-go-ref="referencias">Referências →</button> · Prefere ver o desenho? <button type="button" class="hint-link" data-go-ref="grafo">Mapa mental em grafo →</button></p>
+    <p class="link-hint" id="map-link-hint"><b>Clique no nome sublinhado do serviço</b>, com o selo <b>↗</b>: abre a <b>página oficial</b> dele na própria nuvem, numa aba nova. Documentação, blogs e comparativos oficiais ficam em <button type="button" class="hint-link" data-go-ref="referencias">Referências →</button> · Prefere ver o desenho? <button type="button" class="hint-link" data-go-ref="grafo">Mapa mental em grafo →</button></p>
     <div class="searchrow">
       <input id="map-search" type="search" placeholder="Buscar serviço… ex.: bedrock, ses, cognito, fila, waf, banco" aria-label="Buscar serviço">
       <div class="chips" id="map-chips"></div>
@@ -2160,7 +2170,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
       <h2>Tabela de serviços equivalentes</h2>
       <p>As equivalências aproximadas entre AWS e Azure, numa tabela só para consultar (e imprimir). O conceito é o mesmo dos dois lados — os detalhes de cada serviço é que mudam. Numa próxima etapa, o <b>Google Cloud</b> entra aqui como a terceira coluna.</p>
     </div>
-    <p class="link-hint" id="table-link-hint">Nome com <b>↗</b> abre a <b>página oficial do serviço</b> na AWS ou na Azure, numa aba nova.</p>
+    <p class="link-hint" id="table-link-hint"><b>Clique no nome sublinhado do serviço</b>, com o selo <b>↗</b>: abre a <b>página oficial</b> dele na AWS ou na Azure, numa aba nova.</p>
     <div class="table-tools">
       <input id="table-search" type="search" placeholder="Filtrar na tabela… ex.: fila, banco, kubernetes" aria-label="Filtrar na tabela">
       <span class="count" id="table-count"></span>
@@ -2232,7 +2242,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, três nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button></span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.6 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.6.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a></span>
   </footer>
 </main>
@@ -5177,6 +5187,7 @@ function t(pt,en){return lang==="en"?en:lang==="es"?(T_ES[pt]!=null?T_ES[pt]:en)
 /* espanhol: dicionário das strings t(pt,en) — chave é o texto em português */
 var T_ES={
 "página oficial":"página oficial",
+"O botão ↗ acima abre a página oficial do serviço na própria nuvem. No grafo, clicar num nó abre a página dele aqui no site — a lição, ou a linha dele no mapa.":"El botón ↗ de arriba abre la página oficial del servicio en su propia nube. En el grafo, hacer clic en un nodo abre su página aquí en el sitio: su lección, o su fila en el mapa.",
 "página oficial na AWS ↗":"página oficial en AWS ↗",
 "página oficial na Azure ↗":"página oficial en Azure ↗",
 "Trilha principal · equivalências AWS ⇄ Azure ⇄ Google Cloud":"Ruta principal · equivalencias AWS ⇄ Azure ⇄ Google Cloud",
@@ -5273,7 +5284,7 @@ var T_ES={
 "Com IA":"Con IA",
 "arquiteturas clássicas, bloco a bloco":"arquitecturas clásicas, bloque a bloque",
 "o modelo entra no desenho: RAG, agente e documentos":"el modelo entra en el diseño: RAG, agente y documentos",
-"versão 2.6 · Changelog":"versión 2.6 · Changelog",
+"versão 2.6.1 · Changelog":"versión 2.6.1 · Changelog",
 "Mapa mental das equivalências":"Mapa mental de las equivalencias",
 "As <b>53 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista.":"Las <b>53 equivalencias</b> como un grafo, al estilo de Obsidian: cada <b>servicio</b> es un nodo coloreado por su nube, cada <b>categoría</b> es un nodo más grande, y las líneas conectan a quienes hacen el mismo trabajo. <b>Arrastra</b> los nodos, haz <b>zoom</b>, <b>busca</b> un nombre y pasa el mouse sobre un servicio para ver su vecindario, y <b>haz clic en el nodo para ir directo a su página</b> — su lección, o su fila en el mapa de las 3 nubes. Es el diccionario entero de una vez, para ver el dibujo, no solo la lista.",
 "<b>Como ler o desenho:</b> serviço que aparece em <b>duas categorias</b> (o AWS ElastiCache, por exemplo, é banco de dados e open source) vira um nó só, com duas linhas tracejadas — é o grafo mostrando que a fronteira entre categorias é borrada. E onde uma nuvem <b>não tem equivalente nativo</b>, o nó simplesmente não existe: a ausência também é informação.":"<b>Cómo leer el dibujo:</b> un servicio que aparece en <b>dos categorías</b> (AWS ElastiCache, por ejemplo, es base de datos y open source) se convierte en un solo nodo, con dos líneas punteadas — es el grafo mostrando que la frontera entre categorías es borrosa. Y donde una nube <b>no tiene equivalente nativo</b>, el nodo simplemente no existe: la ausencia también es información.",
@@ -7847,7 +7858,7 @@ var STATIC_EN=[
  [".hm-dict-row .svc small",5,"objects"],[".hm-dict-row .svc small",9,"queue"],
  [".hm-dict-row .svc small",10,"queue"],[".hm-dict-row .svc small",11,"queue"],[".hm-dict-row .svc small",14,"no native equivalent"],
  [".hm-dict-row .svc small",15,"generative AI"],[".hm-dict-row .svc small",16,"generative AI"],[".hm-dict-row .svc small",17,"generative AI"],
- ["#hm-dict-foot",0,"Like the Rosetta Stone, which carried the same text in three scripts: here, the same system appears in three cloud “dialects” — and one helps you decipher the other. A name with <b>↗</b> opens the service’s official page in its own cloud."],
+ ["#hm-dict-foot",0,"Like the Rosetta Stone, which carried the same text in three scripts: here, the same system appears in three cloud “dialects” — and one helps you decipher the other. An <b>underlined name with the ↗ badge</b> is a link: click it to open the service’s official page in its own cloud."],
  ["#hm-s1",0,"equivalent-service lessons, AWS ⇄ Azure ⇄ Google Cloud — including the AI, open source and observability folders — plus the live AWS EKS ⇄ Azure AKS animation"],
  ["#hm-s2",0,"main services in the three-cloud map, searchable by any name"],
  ["#hm-s3",0,"architecture blueprints — 10 system and 3 with AI, like the RAG assistant — block by block"],
@@ -7974,9 +7985,9 @@ var STATIC_EN=[
  ["#view-cheat .sec-head p",0,"Everyday commands in both dialects. Notice the pattern: <b>aws &lt;service&gt; &lt;verb&gt;</b> on one side, <b>az &lt;service&gt; &lt;verb&gt;</b> on the other."],
  ["footer > span",0,"Made for learning by comparing: same concept, three names."],
  ["footer > span",1,"Inspired by <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References, blogs and official sources →</button>"],
- ["#app-version",0,"Rosetta Cloud · version 2.6 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
- ["#map-link-hint",0,"A name with <b>↗</b> opens the <b>official page of the service</b> in its own cloud, in a new tab. Official docs, blogs and comparisons live in <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References →</button> · Prefer to see the shape? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mind map graph →</button>"],
- ["#table-link-hint",0,"A name with <b>↗</b> opens the <b>official page of the service</b> on AWS or Azure, in a new tab."],
+ ["#app-version",0,"Rosetta Cloud · version 2.6.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#map-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> in its own cloud, in a new tab. Official docs, blogs and comparisons live in <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References →</button> · Prefer to see the shape? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mind map graph →</button>"],
+ ["#table-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> on AWS or Azure, in a new tab."],
  ["#view-referencias .sec-head h2",0,"References"],
  ["#view-referencias .sec-head p",0,"The sources behind Rosetta Cloud: official cross-cloud comparisons, documentation and architecture centers from <b>AWS</b>, <b>Azure</b> and <b>Google Cloud</b>, the <b>blogs</b> where each service is announced and explained, and the docs of the <b>open source</b> projects that run the same in any cloud. Everything opens in a new tab."],
  ["#ref-note",0,"<b>Rule of thumb:</b> to learn what a service <i>does</i>, its official page — the <b>↗</b> next to its name in the map, the table and the lessons — is enough. To learn <i>how to build</i> with it, go to the cloud’s architecture center and blog: that is where patterns and new releases show up first."]
@@ -7994,7 +8005,7 @@ var STATIC_ES=[
  [".hm-dict-row .svc small",5,"objetos"],[".hm-dict-row .svc small",9,"cola"],
  [".hm-dict-row .svc small",10,"cola"],[".hm-dict-row .svc small",11,"cola"],[".hm-dict-row .svc small",14,"sin equivalente nativo"],
  [".hm-dict-row .svc small",15,"IA generativa"],[".hm-dict-row .svc small",16,"IA generativa"],[".hm-dict-row .svc small",17,"IA generativa"],
- ["#hm-dict-foot",0,"Como la Piedra de Rosetta, que traía el mismo texto en tres escrituras: aquí, el mismo sistema aparece en tres “dialectos” de nube — y uno ayuda a descifrar el otro. Un nombre con <b>↗</b> abre la página oficial del servicio en su propia nube."],
+ ["#hm-dict-foot",0,"Como la Piedra de Rosetta, que traía el mismo texto en tres escrituras: aquí, el mismo sistema aparece en tres “dialectos” de nube — y uno ayuda a descifrar el otro. Un nombre <b>subrayado, con el sello ↗</b>, es un enlace: haz clic y abre la página oficial del servicio en su propia nube."],
  ["#hm-s1",0,"lecciones de servicios equivalentes AWS ⇄ Azure ⇄ Google Cloud — incluyendo las carpetas de IA, open source y observabilidad — más la animación AWS EKS ⇄ Azure AKS en vivo"],
  ["#hm-s2",0,"servicios principales en el mapa de las tres nubes, con búsqueda por cualquier nombre"],
  ["#hm-s3",0,"planos de arquitectura — 10 de sistema y 3 con IA, como el asistente con RAG — bloque a bloque"],
@@ -8121,9 +8132,9 @@ var STATIC_ES=[
  ["#view-cheat .sec-head p",0,"Los comandos del día a día en los dos dialectos. Fíjate en el patrón: <b>aws &lt;servicio&gt; &lt;verbo&gt;</b> de un lado, <b>az &lt;servicio&gt; &lt;verbo&gt;</b> del otro."],
  ["footer > span",0,"Hecho para estudiar comparando: mismo concepto, tres nombres."],
  ["footer > span",1,"Inspirado en <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias, blogs y fuentes oficiales →</button>"],
- ["#app-version",0,"Rosetta Cloud · versión 2.6 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
- ["#map-link-hint",0,"Un nombre con <b>↗</b> abre la <b>página oficial del servicio</b> en su propia nube, en una pestaña nueva. La documentación, los blogs y los comparativos oficiales están en <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias →</button> · ¿Prefieres ver el dibujo? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mapa mental en grafo →</button>"],
- ["#table-link-hint",0,"Un nombre con <b>↗</b> abre la <b>página oficial del servicio</b> en AWS o en Azure, en una pestaña nueva."],
+ ["#app-version",0,"Rosetta Cloud · versión 2.6.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#map-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en su propia nube, en una pestaña nueva. La documentación, los blogs y los comparativos oficiales están en <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias →</button> · ¿Prefieres ver el dibujo? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mapa mental en grafo →</button>"],
+ ["#table-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en AWS o en Azure, en una pestaña nueva."],
  ["#view-referencias .sec-head h2",0,"Referencias"],
  ["#view-referencias .sec-head p",0,"Las fuentes detrás de Rosetta Cloud: comparativos oficiales entre nubes, documentación y centros de arquitectura de <b>AWS</b>, <b>Azure</b> y <b>Google Cloud</b>, los <b>blogs</b> donde cada servicio se anuncia y se explica, y la documentación de los proyectos <b>open source</b> que funcionan igual en cualquier nube. Todo se abre en una pestaña nueva."],
  ["#ref-note",0,"<b>Regla práctica:</b> para saber qué <i>hace</i> un servicio, basta su página oficial — el <b>↗</b> junto a su nombre en el mapa, la tabla y las lecciones. Para saber <i>cómo construir</i> con él, ve al centro de arquitectura y al blog de la nube: ahí aparecen primero los patrones y las novedades."]
@@ -8215,7 +8226,7 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.6 · Changelog","version 2.6 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.6.1 · Changelog","version 2.6.1 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   $("side-lang-label").textContent=lang==="en"?"English":lang==="es"?"Español":"Português";
@@ -8976,15 +8987,15 @@ function renderGrafoPanel(){
         :t("ver no mapa das 3 nuvens →","see it on the three-cloud map →"))+
       '</span><span aria-hidden="true">⇄</span></button>'+
     (url
-      ?'<a href="'+url+'" target="_blank" rel="noopener"><span>'+
+      ?'<a class="gp-official" href="'+url+'" target="_blank" rel="noopener"><span>'+
         t("página oficial","official page")+" · "+
         esc(SVC_CLOUD_LABEL[n.cloud]+" "+n.name)+
         '</span><span aria-hidden="true">↗</span></a>'
       :"")+
     '</div>'+
     '<p class="gp-hint">'+
-      t("No grafo, clicar num nó abre a página dele direto — sem passar por aqui.",
-        "In the graph, clicking a node opens its page directly — no detour through here.")+'</p>'+
+      t("O botão ↗ acima abre a página oficial do serviço na própria nuvem. No grafo, clicar num nó abre a página dele aqui no site — a lição, ou a linha dele no mapa.",
+        "The ↗ button above opens the service’s official page in its own cloud. In the graph, clicking a node opens its page here on the site — its lesson, or its row on the map.")+'</p>'+
     grafoDepthHtml();
 }
 function renderGrafoLang(){
@@ -9043,6 +9054,18 @@ var CHANGELOG_TAGS={
   lancamento:{pt:"Lançamento",en:"Launch",es:"Lanzamiento"}
 };
 var CHANGELOG=[
+{v:"2.6.1",tag:"melhoria",
+ date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
+ title:{pt:"Links dos serviços, visíveis de verdade",
+        en:"Service links, actually visible",
+        es:"Enlaces de los servicios, visibles de verdad"},
+ items:{
+  pt:["Os links para a <b>página oficial</b> já existiam, mas estavam discretos demais. Agora todo nome de serviço clicável aparece <b>sublinhado, com um selo ↗</b> ao lado — no mapa das três nuvens, na tabela, nas lições, nos blueprints, no bônus e no dicionário da página inicial.",
+      "Nas <b>lições</b>, o link virou um <b>botão</b> em cada cartão de nuvem: “página oficial na AWS ↗”, “na Azure ↗”, “no Google Cloud ↗”. No <b>mapa mental</b>, o botão da página oficial ganhou destaque no painel do serviço — clicar no nó continua abrindo a página dele aqui no site."],
+  en:["The links to each <b>official page</b> already existed, but they were too discreet. Now every clickable service name shows up <b>underlined, with a ↗ badge</b> beside it — in the three-cloud map, the table, the lessons, the blueprints, the bonus and the home-page dictionary.",
+      "In the <b>lessons</b>, the link became a <b>button</b> on each cloud card: “official page on AWS ↗”, “on Azure ↗”, “on Google Cloud ↗”. In the <b>mind map</b>, the official-page button stands out in the service panel — clicking a node still opens its page here on the site."],
+  es:["Los enlaces a la <b>página oficial</b> ya existían, pero eran demasiado discretos. Ahora todo nombre de servicio clicable aparece <b>subrayado, con un sello ↗</b> al lado: en el mapa de las tres nubes, la tabla, las lecciones, los planos, el bonus y el diccionario de la página inicial.",
+      "En las <b>lecciones</b>, el enlace se convirtió en un <b>botón</b> en cada tarjeta de nube: “página oficial en AWS ↗”, “en Azure ↗”, “en Google Cloud ↗”. En el <b>mapa mental</b>, el botón de la página oficial se destaca en el panel del servicio; hacer clic en un nodo sigue abriendo su página aquí en el sitio."]}},
 {v:"2.6",tag:"conteudo",
  date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
  title:{pt:"Google Cloud dentro das pastas e lições",
