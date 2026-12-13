@@ -11093,7 +11093,7 @@ function pcEp(){return PODCAST_EPISODES[PC.ep]}
 function pcLoc(ep){return ep[lang]||ep.pt}
 function pcDur(ep){return ep.dur[lang]||ep.dur.pt}
 function pcAudioSrc(ep){return "assets/podcast/"+ep.slug+"-"+lang+".mp3"}
-function pcLoadAudio(a,ep){var url=pcAudioSrc(ep);fetch(url).then(function(r){if(r.ok){a.src=url;return}throw 0}).catch(function(){Promise.all([0,1,2,3].map(function(i){return fetch(url+".b64."+String(i).padStart(2,"0")).then(function(r){return r.ok?r.text():""})})).then(function(parts){var t=parts.join("");var bin=atob(t.trim()),bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);a.src=URL.createObjectURL(new Blob([bytes],{type:"audio/mpeg"}))})})}
+function pcLoadAudio(a,ep){var url=pcAudioSrc(ep);fetch(url).then(function(r){if(r.ok){a.src=url;return}throw 0}).catch(function(){Promise.all([0,1,2,3].map(function(i){return fetch(url+".b64."+String(i).padStart(2,"0")).then(function(r){return r.ok?r.text():""})})).then(function(parts){var t=parts.join("");var bin=atob(t.trim()),bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);a.src=URL.createObjectURL(new Blob([bytes],{type:"audio/mpeg"}));if(window.PC&&PC.started){a.playbackRate=PC.speed;a.play().catch(function(){})}})})}
 function pcFmt(s){
   s=Math.max(0,Math.round(s||0));
   return Math.floor(s/60)+":"+("0"+(s%60)).slice(-2);
@@ -11802,6 +11802,7 @@ function pcToggle(){
   PC.started=true;
   if(audio.paused){
     audio.playbackRate=PC.speed;
+    if(!audio.getAttribute("src"))pcLoadAudio(audio,pcEp());
     audio.play().catch(function(){});
   }else audio.pause();
   pcUpdateUI();
