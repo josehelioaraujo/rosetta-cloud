@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.15] — 2026-12-13
+
+### Changed
+- Rosetta Cast hosts renamed to **Rose and Peter**: Rose is inside **Rose**tta, and Peter comes from the Greek *petros* — stone. Together they are the Rosetta Stone, translating the clouds episode after episode — across the stage, captions, transcripts, and re-recorded audio in PT-BR, EN, and ES.
+
 ## [2.14.2] — 2026-12-13
 
 ### Changed

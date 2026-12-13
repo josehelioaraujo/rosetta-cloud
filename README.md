@@ -1,6 +1,6 @@
 # Rosetta Cloud
 
-**Version 2.14.2** · **Versão 2.14.2** · [Changelog](CHANGELOG.md)
+**Version 2.15** · **Versão 2.15** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
@@ -17,6 +17,8 @@ Google Cloud is everywhere: every lesson carries its Google Cloud card next to A
 In 1799, near the town of Rashid (Rosetta) in Egypt, soldiers found a stone carved with the same decree in three scripts: hieroglyphs, Demotic, and Ancient Greek. Because the Greek could be read, scholars could finally compare the three versions side by side — and in 1822 Jean-François Champollion used that comparison to decipher the hieroglyphs, unlocking ancient Egyptian writing.
 
 Rosetta Cloud is named after that stone. The same service exists in three "languages" — AWS, Azure, and Google Cloud — and the site places the three versions side by side so you can translate from one cloud to another: AWS EKS ⇄ Azure AKS ⇄ Google GKE, AWS S3 ⇄ Azure Blob Storage ⇄ Google Cloud Storage, and so on. You do not need to relearn the cloud. You just need to translate the names.
+
+Even the Rosetta Cast hosts carry the name: **Rose** is right there inside **Rose**tta, and **Peter** comes from the Greek *petros* — stone. **Rose + Peter, together, are the Rosetta Stone** — the two voices translating the clouds for you, episode after episode.
 
 ---
 
@@ -194,7 +196,7 @@ A **Sistemas Distribuídos e Microsserviços** folder adds nine animated lessons
 
 ## Rosetta Cast podcast
 
-A podcast mode organized by seasons. Season 1 is live with 5 episodes hosted by **Bia and Rafa** — messaging with Kafka, the food-delivery blueprint, cache with Redis, Kubernetes across the three clouds, and **Kafka or RabbitMQ?** (when to use each, framed for system design interviews) — recorded in PT-BR, English, and Español, with chapters, transcripts, playback speed, and MP3 download. Future seasons list upcoming topics, each with an "I want this episode" button, and a suggestion form opens a pre-filled GitHub issue.
+A podcast mode organized by seasons. Season 1 is live with 5 episodes hosted by **Rose and Peter** — messaging with Kafka, the food-delivery blueprint, cache with Redis, Kubernetes across the three clouds, and **Kafka or RabbitMQ?** (when to use each, framed for system design interviews) — recorded in PT-BR, English, and Español, with chapters, transcripts, playback speed, and MP3 download. Future seasons list upcoming topics, each with an "I want this episode" button, and a suggestion form opens a pre-filled GitHub issue.
 
 ## Videocast and YouTube kit
 
@@ -274,7 +276,9 @@ Em 1799, perto da cidade de Rashid (Roseta), no Egito, soldados encontraram uma 
 
 O Rosetta Cloud leva o nome dessa pedra. O mesmo serviço existe em três "línguas" — AWS, Azure e Google Cloud — e o site coloca as três versões lado a lado para você traduzir de uma nuvem para a outra: AWS EKS ⇄ Azure AKS ⇄ Google GKE, AWS S3 ⇄ Azure Blob Storage ⇄ Google Cloud Storage, e assim por diante. Você não precisa reaprender a nuvem. Só traduzir os nomes.
 
-A Temporada 1 do Rosetta Cast tem 5 episódios com **Bia e Rafa**, incluindo **Kafka ou RabbitMQ?** — quando usar cada um, no formato que cai em entrevista de system design.
+Até os apresentadores do Rosetta Cast carregam o nome: **Rose** está dentro de **Rose**tta, e **Peter** vem do grego *petros* — pedra. **Rose + Peter, juntos, são a Pedra de Roseta** — as duas vozes traduzindo as nuvens pra você, episódio após episódio.
+
+A Temporada 1 do Rosetta Cast tem 5 episódios com **Rose e Peter**, incluindo **Kafka ou RabbitMQ?** — quando usar cada um, no formato que cai em entrevista de system design.
 
 ## Como rodar
 
