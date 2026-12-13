@@ -8,7 +8,7 @@
 <link rel="icon" href="data:,">
 <title>Rosetta Cloud — serviços equivalentes na AWS, na Azure e no Google Cloud</title>
 <meta name="author" content="Hélio Andrade">
-<meta name="description" content="Rosetta Cloud: o tradutor entre nuvens. Aprenda os serviços equivalentes da AWS e da Azure lado a lado — AWS EKS ⇄ Azure AKS, AWS S3 ⇄ Azure Blob Storage, AWS Lambda ⇄ Azure Functions — com lições animadas, uma pasta de serviços de IA (AWS Bedrock ⇄ Azure OpenAI e mais), tabela, quiz e um mapa mental em grafo estilo Obsidian — e o mapa com os principais serviços também do Google Cloud. De bônus, system design aplicado e blueprints de sistemas com IA.">
+<meta name="description" content="Rosetta Cloud: o tradutor entre nuvens. Aprenda os serviços equivalentes da AWS, da Azure e do Google Cloud lado a lado — AWS EKS ⇄ Azure AKS ⇄ Google GKE, AWS S3 ⇄ Azure Blob Storage ⇄ Google Cloud Storage, AWS Lambda ⇄ Azure Functions ⇄ Google Cloud Run functions — com lições animadas, tabela completa das 57 equivalências nas três nuvens, quiz e um mapa mental em grafo estilo Obsidian. De bônus, system design aplicado e blueprints de sistemas com IA.">
 <link rel="canonical" href="https://rosetta-cloud.vercel.app/">
 <meta name="theme-color" content="#f4f0e2">
 <meta property="og:type" content="website">
@@ -380,23 +380,26 @@ section.view.on{display:block}
 .table-tools .copy{border:1.5px solid var(--ink);background:var(--dark);color:#fff;border-radius:12px;
   padding:11px 18px;font-weight:800;min-height:46px}
 .table-tools .count{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--muted)}
-.eq-table-wrap{background:var(--card);border:1.5px solid var(--line);border-radius:18px;overflow:hidden}
-table.eq-table{width:100%;border-collapse:collapse}
+.eq-table-wrap{background:var(--card);border:1.5px solid var(--line);border-radius:18px;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch}
+table.eq-table{width:100%;min-width:780px;border-collapse:collapse}
 .eq-table th,.eq-table td{text-align:left;padding:13px 18px;vertical-align:top}
 .eq-table thead th{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;
   text-transform:uppercase;color:var(--muted);background:var(--paper2);border-bottom:1.5px solid var(--line)}
 .eq-table thead th.aws-h{color:#a44a08;background:var(--aws-bg)}
 .eq-table thead th.azure-h{color:#0a4d87;background:var(--azure-bg)}
+.eq-table thead th.gcp-h{color:#137333;background:#e6f4ea}
 .eq-table tbody tr{border-top:1px solid var(--paper2)}
 .eq-table tbody tr:first-child{border-top:0}
 .eq-table tbody tr:hover{background:#fbf8ee}
-.eq-table td.cat{color:var(--muted);font-size:14.5px;line-height:1.4;width:24%}
-.eq-table td.svc{font-weight:800;font-size:16px;letter-spacing:-.01em;line-height:1.35;width:38%}
-.eq-table td.svc.a{color:#a44a08}.eq-table td.svc.z{color:#0a4d87}
-.eq-table td.svc .arrow{display:none}
+.eq-table td.cat{color:var(--muted);font-size:14.5px;line-height:1.4;width:17%}
+.eq-table td.svc{font-weight:800;font-size:16px;letter-spacing:-.01em;line-height:1.35;width:27.66%}
+.eq-table td.svc.a{color:#a44a08}.eq-table td.svc.z{color:#0a4d87}.eq-table td.svc.g{color:#137333}
+.eq-table td.svc small{display:block;margin-top:3px;font-size:12.5px;font-weight:600;line-height:1.45;color:var(--muted)}
+.eq-table .eq-none{font-size:18px;color:var(--muted)}
 .eq-empty{padding:34px;text-align:center;color:var(--muted)}
 @media print{
   .topbar,.table-tools,footer{display:none}
+  .eq-table-wrap{overflow:visible} table.eq-table{min-width:0}
   section.view{display:none!important}
   section.view.on{display:block!important}
 }
@@ -822,15 +825,10 @@ body{background:var(--paper)}
   .topbar-in{padding:10px 14px}
   .tabs{margin-left:0;width:100%}
   .tabs button{flex:1;padding:9px 4px;font-size:13px;line-height:1.25}
-  .eq-table thead{display:none}
-  .eq-table,.eq-table tbody,.eq-table tr,.eq-table td{display:block;width:100%}
-  .eq-table tbody tr{padding:12px 16px 14px}
-  .eq-table td{padding:0}
-  .eq-table td.cat{width:100%;font-family:"IBM Plex Mono",monospace;font-size:11px;
-    letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
-  .eq-table td.svc{width:100%;font-size:16.5px}
-  .eq-table td.svc.z{margin-top:3px}
-  .eq-table td.svc .arrow{display:inline;color:var(--muted);font-weight:600;margin-right:7px}
+  /* tabela das três nuvens: rola dentro do cartão, a página não anda de lado */
+  table.eq-table{min-width:720px}
+  .eq-table th,.eq-table td{padding:11px 14px}
+  .eq-table td.svc{font-size:15.5px}
   .picker{grid-template-columns:repeat(2,1fr)}
   .scene{grid-template-columns:1fr;padding:6px 14px 24px;gap:18px}
   .phone{max-width:330px}
@@ -950,6 +948,17 @@ button.brand{background:none;border:0;padding:4px 2px;color:var(--ink);text-alig
 .hm-hero{padding:38px 0 6px;display:grid;grid-template-columns:1.35fr .92fr;gap:36px;align-items:center}
 .hm-hero h1{font-size:clamp(36px,4.8vw,60px);line-height:1.02;letter-spacing:-.032em;margin:16px 0 16px;font-weight:900}
 .hm-hero h1 .a{color:var(--aws)} .hm-hero h1 .z{color:var(--azure)} .hm-hero h1 .g{color:#137333}
+.hm-kicker-row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.hm-version-badge{font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;
+  color:var(--muted);background:var(--card);border:1.5px solid var(--line);border-radius:999px;
+  padding:7px 12px;min-height:36px;display:inline-flex;align-items:center;gap:5px}
+.hm-version-badge:hover{border-color:var(--ink);color:var(--ink)}
+.hm-version-badge:focus-visible,.hm-feedback button:focus-visible{outline:2.5px solid var(--teal);outline-offset:2px}
+.hm-feedback{margin:12px 0 0}
+.hm-feedback button{background:none;border:0;padding:6px 2px;min-height:40px;text-align:left;
+  font-family:"IBM Plex Mono",monospace;font-size:13px;line-height:1.6;color:var(--muted)}
+.hm-feedback button b{color:var(--teal-dark);text-decoration:underline;text-underline-offset:3px}
+.hm-feedback button:hover{color:var(--ink)}
 .hm-lead{font-family:"IBM Plex Mono",monospace;font-size:15px;line-height:1.8;color:var(--muted);margin:0;max-width:60ch}
 .hm-lead b{color:var(--ink)}
 .hm-ctas{display:flex;gap:11px;flex-wrap:wrap;margin-top:24px}
@@ -1446,6 +1455,10 @@ html[data-theme="dark"] .cloud.azure .official-link,
 html[data-theme="dark"] .ref-tag.azure,
 html[data-theme="dark"] .hm-dict-row .svc.z,
 html[data-theme="dark"] .map-row .svc.z,
+html[data-theme="dark"] .eq-table td.svc.z,
+html[data-theme="dark"] .eq-table thead th.azure-h,
+html[data-theme="dark"] .eq-table td.svc.g{color:#5fce8f}
+html[data-theme="dark"] .eq-table thead th.gcp-h{background:#17301f;color:#5fce8f}
 html[data-theme="dark"] .eq-table td.svc.z,
 html[data-theme="dark"] .eq-table thead th.azure-h,
 html[data-theme="dark"] .sd-node .svc .z,
@@ -2847,7 +2860,7 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.14 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.14.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
   <div class="side-lang-wrap">
     <div id="side-lang-menu" hidden role="menu" aria-label="Idioma / Language / Idioma">
       <button type="button" data-lang="pt" role="menuitemradio" aria-checked="true"><span>Português (Brasil)</span><span class="lang-check">✓</span></button>
@@ -2903,7 +2916,10 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
     <div class="hm-search" id="hm-search"></div>
     <div class="hm-hero">
       <div>
-        <span class="pill green" id="hm-kicker">Um tradutor entre nuvens</span>
+        <div class="hm-kicker-row">
+          <span class="pill green" id="hm-kicker">Um tradutor entre nuvens</span>
+          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.14.1 · em evolução contínua <span aria-hidden="true">›</span></button>
+        </div>
         <h1 id="hm-title">Você não precisa reaprender a nuvem.<br>Só <span class="a">traduzir</span> <span class="z">os nomes</span>.</h1>
         <p class="hm-lead" id="hm-lead">O <b>Rosetta Cloud</b> é um projeto de estudos que coloca os serviços da <b>AWS</b>, da <b>Azure</b> e do <b>Google Cloud</b> lado a lado: o mesmo bloco de construção, com o nome que ele tem em cada nuvem. O propósito é simples — quem já conhece uma nuvem não deveria começar do zero na outra, e quem está começando deveria aprender o <b>conceito uma vez</b> e ganhar os outros nomes de quebra.</p>
         <div class="hm-ctas">
@@ -2913,6 +2929,7 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
           <button class="hm-btn cast-video" type="button" data-go-area="video"><span aria-hidden="true">▶</span><span id="hm-cta4">Assistir ao videocast</span></button>
           <button class="hm-btn cast-audio" type="button" data-go-area="audio"><span aria-hidden="true">🎧</span><span id="hm-cta5">Ouvir o podcast</span></button>
         </div>
+        <p class="hm-feedback"><button id="hm-feedback" type="button">Achou um erro ou quer um tema? <b>Sugira aqui</b> →</button></p>
       </div>
       <div class="hm-dict" aria-label="Exemplos de serviços equivalentes nas três nuvens">
         <div class="hm-dict-head"><span id="hm-dict-head"><b>O dicionário</b> · mesmo bloco, três nomes</span><span>⇄</span></div>
@@ -3565,24 +3582,24 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
   <section class="view" id="view-tabela">
     <div class="sec-head">
       <h2>Tabela de serviços equivalentes</h2>
-      <p>As equivalências aproximadas entre AWS e Azure, numa tabela só para consultar (e imprimir). O conceito é o mesmo dos dois lados — os detalhes de cada serviço é que mudam. Numa próxima etapa, o <b>Google Cloud</b> entra aqui como a terceira coluna.</p>
+      <p>As 57 equivalências aproximadas entre <b>AWS</b>, <b>Azure</b> e <b>Google Cloud</b>, numa tabela só para consultar (e imprimir). O conceito é o mesmo nas três nuvens — os detalhes de cada serviço é que mudam. Onde uma nuvem não tem equivalente nativo, a tabela mostra <b>—</b> em vez de forçar o par.</p>
     </div>
-    <p class="link-hint" id="table-link-hint"><b>Clique no nome sublinhado do serviço</b>, com o selo <b>↗</b>: abre a <b>página oficial</b> dele na AWS ou na Azure, numa aba nova.</p>
+    <p class="link-hint" id="table-link-hint"><b>Clique no nome sublinhado do serviço</b>, com o selo <b>↗</b>: abre a <b>página oficial</b> dele na AWS, na Azure ou no Google Cloud, numa aba nova.</p>
     <div class="table-tools">
-      <input id="table-search" type="search" placeholder="Filtrar na tabela… ex.: fila, banco, kubernetes" aria-label="Filtrar na tabela">
+      <input id="table-search" type="search" placeholder="Filtrar na tabela… ex.: gke, pub/sub, fila, kubernetes" aria-label="Filtrar na tabela">
       <span class="count" id="table-count"></span>
       <button class="copy" id="table-copy" type="button">Copiar tabela (Markdown)</button>
     </div>
     <div class="eq-table-wrap">
       <table class="eq-table">
         <thead>
-          <tr><th scope="col">Categoria</th><th scope="col" class="aws-h">AWS</th><th scope="col" class="azure-h">Azure</th></tr>
+          <tr><th scope="col">Categoria</th><th scope="col" class="aws-h">AWS</th><th scope="col" class="azure-h">Azure</th><th scope="col" class="gcp-h">Google Cloud</th></tr>
         </thead>
         <tbody id="eq-table-body"></tbody>
       </table>
-      <div class="eq-empty" id="eq-table-empty" hidden>Nada com esse nome na tabela. Tente “fila”, “banco” ou “rede”.</div>
+      <div class="eq-empty" id="eq-table-empty" hidden>Nada com esse nome na tabela. Tente “gke”, “pub/sub” ou “fila”.</div>
     </div>
-    <div class="note"><b>Equivalente não quer dizer idêntico.</b> Por exemplo, AWS RDS ⇄ Azure SQL Database só é par direto com o motor SQL Server; com PostgreSQL, o par é o Azure Database for PostgreSQL (a lição 5 explica). Use a tabela para reconhecer o bloco, e o <b>Mapa de serviços</b> para ver o que cada um faz.</div>
+    <div class="note"><b>Equivalente não quer dizer idêntico.</b> Por exemplo, AWS RDS ⇄ Azure SQL Database ⇄ Google Cloud SQL só é par direto com o motor SQL Server; com PostgreSQL, o par é o Azure Database for PostgreSQL e o Google Cloud SQL for PostgreSQL (a lição 5 explica). E o <b>—</b> é honesto: AWS SES não tem equivalente nativo no Google Cloud, e RabbitMQ gerenciado só existe como AWS Amazon MQ. Use a tabela para reconhecer o bloco, e o <b>Mapa de serviços</b> para ver o que cada um faz.</div>
   </section>
 
   <!-- ============ QUIZ ============ -->
@@ -3671,7 +3688,7 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, três nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button></span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.14 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.14.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a></span>
   </footer>
 </main>
@@ -4324,7 +4341,7 @@ var SVC_LINKS={
   "AlloyDB":"https://cloud.google.com/alloydb","Apigee":"https://cloud.google.com/apigee","Artifact Registry":"https://cloud.google.com/artifact-registry",
   "BigQuery":"https://cloud.google.com/bigquery","Cloud Armor":"https://cloud.google.com/armor","Cloud Audit Logs":"https://cloud.google.com/logging",
   "Cloud Build":"https://cloud.google.com/build","Cloud CDN":"https://cloud.google.com/cdn","Cloud DNS":"https://cloud.google.com/dns",
-  "Cloud IAM":"https://cloud.google.com/iam","Cloud KMS":"https://cloud.google.com/kms","Cloud Load Balancing":"https://cloud.google.com/load-balancing",
+  "Cloud IAM":"https://cloud.google.com/iam","Cloud IAM (condições)":"https://cloud.google.com/iam","Cloud KMS":"https://cloud.google.com/kms","Cloud Load Balancing":"https://cloud.google.com/load-balancing",
   "Cloud Logging":"https://cloud.google.com/logging","Cloud Monitoring":"https://cloud.google.com/monitoring","Cloud Monitoring Alerts":"https://cloud.google.com/monitoring",
   "Cloud Run":"https://cloud.google.com/run","Cloud Run functions":"https://cloud.google.com/functions","Cloud SQL":"https://cloud.google.com/sql",
   "Cloud SQL MySQL":"https://cloud.google.com/sql/mysql","Cloud SQL SQL Server":"https://cloud.google.com/sql/sqlserver","Cloud Spanner":"https://cloud.google.com/spanner",
@@ -5254,80 +5271,54 @@ function renderMap(){
 }
 $("map-search").addEventListener("input",renderMap);
 
-/* ================= tabela ================= */
-var TABLE=[
- ["Máquina virtual","EC2","Azure Virtual Machines"],
- ["Kubernetes","EKS","AKS"],
- ["Containers","ECS / Fargate","Azure Container Apps / ACI"],
- ["Registro de containers","ECR","ACR"],
- ["Funções serverless","Lambda","Azure Functions"],
- ["App web","Elastic Beanstalk","Azure App Service"],
- ["Armazenamento de objetos","S3","Blob Storage"],
- ["Arquivos compartilhados","EFS","Azure Files"],
- ["Disco da VM","EBS","Managed Disks"],
- ["Banco relacional","RDS","Azure SQL Database"],
- ["Banco NoSQL","DynamoDB","Cosmos DB"],
- ["Cache","ElastiCache","Azure Cache for Redis"],
- ["Rede virtual","VPC","VNet"],
- ["Balanceador de carga","ELB / ALB","Azure Load Balancer"],
- ["DNS","Route 53","Azure DNS"],
- ["CDN","CloudFront","Azure Front Door"],
- ["Identidade e acesso","IAM","Microsoft Entra ID + RBAC"],
- ["Segredos","Secrets Manager","Azure Key Vault"],
- ["Monitoramento","CloudWatch","Azure Monitor"],
- ["Fila de mensagens","SQS","Service Bus / Queue Storage"],
- ["Eventos","EventBridge","Event Grid"],
- ["Streaming de dados","Kinesis","Event Hubs"],
- ["Data warehouse","Redshift","Synapse Analytics"],
- ["ETL / integração","Glue","Data Factory"],
- ["Machine learning","SageMaker","Azure Machine Learning"],
- ["Infraestrutura como código","CloudFormation","Bicep / ARM"],
- ["Conexão dedicada","Direct Connect","ExpressRoute"],
- ["E-mail transacional","SES","Azure Communication Services"],
- ["Notificações push","SNS","Azure Notification Hubs"],
- ["Conexões em tempo real","API Gateway (WebSocket)","Azure Web PubSub"],
- ["Busca","OpenSearch","Azure AI Search"],
- ["Banco relacional distribuído","Aurora","Azure Cosmos DB for PostgreSQL"],
- ["Login de usuários","Cognito","Microsoft Entra External ID"],
- ["Firewall de aplicação (WAF)","WAF","Azure WAF"],
- ["Chaves de criptografia","KMS","Azure Key Vault (chaves)"],
- ["Detecção de ameaças","GuardDuty","Microsoft Defender for Cloud"],
- ["IA generativa","Bedrock","Azure OpenAI"],
- ["Visão computacional","Rekognition","Azure AI Vision"],
- ["Reconhecimento facial","Rekognition (rostos)","Azure AI Face"],
- ["Leitura de documentos","Textract","Azure AI Document Intelligence"],
- ["Fala e áudio","Transcribe + Polly","Azure AI Speech"],
- ["Linguagem (texto)","Comprehend","Azure AI Language"],
- ["Tradução","Translate","Azure AI Translator"],
- ["RAG / busca vetorial","Bedrock Knowledge Bases","Azure AI Search (vetores)"],
- ["PostgreSQL gerenciado","RDS PostgreSQL / Aurora","Azure Database for PostgreSQL"],
- ["Apache Kafka","MSK","Event Hubs (endpoint Kafka)"],
- ["Métricas (Prometheus)","Managed Prometheus","Azure Monitor Prometheus"],
- ["Painéis (Grafana)","Amazon Managed Grafana","Azure Managed Grafana"],
- ["Logs centralizados","CloudWatch Logs","Azure Monitor Logs"],
- ["Traces (OpenTelemetry)","X-Ray","Azure Application Insights"],
- ["Alertas","CloudWatch Alarms + SNS","Azure Monitor Alerts"],
- ["MySQL gerenciado","RDS MySQL / Aurora","Azure Database for MySQL"],
- ["SQL Server gerenciado","RDS SQL Server","Azure SQL Database"]
-];
+/* ================= tabela =================
+   Gerada da mesma fonte do Mapa (MAP): as 57 equivalências, três nuvens.
+   Se o mapa ganhar uma linha, a tabela ganha junto — sem lista paralela. */
+function tableNorm(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}
+function tableCloudPrefix(cloud,name){
+  var prefix=cloud==="gcp"?"Google":SVC_CLOUD_LABEL[cloud];
+  return name.indexOf(prefix)===0?"":prefix+" ";
+}
+function tableSvcName(cloud,name){return tableCloudPrefix(cloud,name)+name}
+function tableSvcCell(cloud,name,sub){
+  if(!name||name==="—"){
+    return '<span class="eq-none" aria-label="'+esc(t("sem equivalente nativo","no native equivalent"))+'">—</span>'+
+      (sub?'<small>'+esc(sub)+'</small>':"");
+  }
+  return esc(tableCloudPrefix(cloud,name))+svcLink(cloud,name);
+}
+function tableRows(){return MAP.map(function(m){return locMap(m)})}
 function renderTable(){
-  var q=$("table-search").value.trim().toLowerCase();
-  var rows=TABLE.filter(function(r){
-    return !q || (r.join(" ")+" "+tableCat(r)).toLowerCase().indexOf(q)>=0;
+  var q=tableNorm($("table-search").value.trim());
+  var rows=tableRows().filter(function(m){
+    if(!q)return true;
+    var hay=[m.cat,m.catPt,
+      tableSvcName("aws",m.aws),m.awsSub,
+      tableSvcName("azure",m.azure),m.azureSub,
+      tableSvcName("gcp",m.gcp),m.gcpSub,
+      m.what,m.whatPt].join(" ");
+    return tableNorm(hay).indexOf(q)>=0;
   });
-  $("eq-table-body").innerHTML=rows.map(function(r){
-    return '<tr><td class="cat">'+esc(tableCat(r))+'</td>'+
-      '<td class="svc a">'+svcLink("aws",r[1])+'</td>'+
-      '<td class="svc z"><span class="arrow" aria-hidden="true">⇄</span>'+svcLink("azure",r[2])+'</td></tr>';
+  $("eq-table-body").innerHTML=rows.map(function(m){
+    return '<tr><td class="cat">'+esc(m.cat)+'</td>'+
+      '<td class="svc a">'+tableSvcCell("aws",m.aws,m.awsSub)+'</td>'+
+      '<td class="svc z">'+tableSvcCell("azure",m.azure,m.azureSub)+'</td>'+
+      '<td class="svc g">'+tableSvcCell("gcp",m.gcp,m.gcpSub)+'</td></tr>';
   }).join("");
   $("eq-table-empty").hidden=rows.length>0;
-  $("table-count").textContent=rows.length+t(" de "," of ")+TABLE.length+t(" equivalências"," equivalences");
+  $("table-count").textContent=rows.length+t(" de "," of ")+MAP.length+t(" equivalências"," equivalences");
 }
 $("table-search").addEventListener("input",renderTable);
 $("table-copy").addEventListener("click",function(){
   var btn=this;
-  var md="| "+t("Categoria","Category")+" | AWS | Azure |\n|---|---|---|\n"+
-    TABLE.map(function(r){return "| "+[tableCat(r),r[1],r[2]].join(" | ")+" |"}).join("\n");
+  function cell(cloud,name,sub){
+    return (!name||name==="—")?"—"+(sub?" ("+sub+")":""):tableSvcName(cloud,name);
+  }
+  var md="| "+t("Categoria","Category")+" | AWS | Azure | Google Cloud |\n|---|---|---|---|\n"+
+    tableRows().map(function(m){
+      return "| "+[m.cat,cell("aws",m.aws,m.awsSub),cell("azure",m.azure,m.azureSub),
+        cell("gcp",m.gcp,m.gcpSub)].join(" | ")+" |";
+    }).join("\n");
   function done(){btn.textContent=t("Copiado ✓","Copied ✓");setTimeout(function(){btn.textContent=t("Copiar tabela (Markdown)","Copy table (Markdown)")},1800)}
   if(navigator.clipboard&&navigator.clipboard.writeText){
     navigator.clipboard.writeText(md).then(done,function(){fallback()});
@@ -7536,7 +7527,7 @@ var T_ES={
 "Com IA":"Con IA",
 "arquiteturas clássicas, bloco a bloco":"arquitecturas clásicas, bloque a bloque",
 "o modelo entra no desenho: RAG, agente e documentos":"el modelo entra en el diseño: RAG, agente y documentos",
-"versão 2.14 · Changelog":"versión 2.14 · Changelog",
+"versão 2.14.1 · Changelog":"versión 2.14.1 · Changelog",
 "Mapa mental das equivalências":"Mapa mental de las equivalencias",
 "As <b>57 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista.":"Las <b>57 equivalencias</b> como un grafo, al estilo de Obsidian: cada <b>servicio</b> es un nodo coloreado por su nube, cada <b>categoría</b> es un nodo más grande, y las líneas conectan a quienes hacen el mismo trabajo. <b>Arrastra</b> los nodos, haz <b>zoom</b>, <b>busca</b> un nombre y pasa el mouse sobre un servicio para ver su vecindario, y <b>haz clic en el nodo para ir directo a su página</b> — su lección, o su fila en el mapa de las 3 nubes. Es el diccionario entero de una vez, para ver el dibujo, no solo la lista.",
 "<b>Como ler o desenho:</b> serviço que aparece em <b>duas categorias</b> (o AWS ElastiCache, por exemplo, é banco de dados e open source) vira um nó só, com duas linhas tracejadas — é o grafo mostrando que a fronteira entre categorias é borrada. E onde uma nuvem <b>não tem equivalente nativo</b>, o nó simplesmente não existe: a ausência também é informação.":"<b>Cómo leer el dibujo:</b> un servicio que aparece en <b>dos categorías</b> (AWS ElastiCache, por ejemplo, es base de datos y open source) se convierte en un solo nodo, con dos líneas punteadas — es el grafo mostrando que la frontera entre categorías es borrosa. Y donde una nube <b>no tiene equivalente nativo</b>, el nodo simplemente no existe: la ausencia también es información.",
@@ -7867,9 +7858,9 @@ var MAP_EN=[
  ["Observability","+ SNS to notify","Azure Monitor Alerts + Action Groups","The rule that watches the signal and wakes the right person: errors, latency, a growing queue, an expiring certificate.","Google Cloud alerts"],
  ["Database","or Aurora MySQL","Azure Database for MySQL","Managed MySQL: the classic open web engine, with backups, replicas and failover handled by the cloud.","Google MySQL"],
  ["Database","SQL Server with license","SQL Server as a service","Managed SQL Server: on Azure it is the house engine; on AWS it runs on RDS, with the Microsoft license on the bill.","Google SQL Server"],
- ["Identity", "team SSO (formerly AWS SSO)", "team SSO and identity", "Google identity and SSO", "Single sign-on for the team and cloud access, with MFA and SAML/OIDC federation. Not the app customer's login (Cognito/Entra External ID)."],
- ["Identity", "fine-grained app authorization (Cedar)", "permissions with ABAC conditions", "permissions with conditions", "Deciding fine-grained permission — RBAC, ABAC and relation to the resource. Only AWS sells the ready application authorization engine; elsewhere you compose with RBAC/conditions or your own library."],
- ["Identity", "workload identity, temporary credentials", "managed workload identity", "workload identity federation", "The service proves who it is with no stored key: the cloud issues temporary credentials to the workload (pod, VM, function). Retires the standing key that leaks."]
+ ["Identity", "team SSO (formerly AWS SSO)", "team SSO and identity", "Single sign-on for the team and cloud access, with MFA and SAML/OIDC federation. Not the app customer's login (Cognito/Entra External ID).", "Google identity and SSO"],
+ ["Identity", "fine-grained app authorization (Cedar)", "permissions with ABAC conditions", "Deciding fine-grained permission — RBAC, ABAC and relation to the resource. Only AWS sells the ready application authorization engine; elsewhere you compose with RBAC/conditions or your own library.", "permissions with conditions"],
+ ["Identity", "workload identity, temporary credentials", "managed workload identity", "The service proves who it is with no stored key: the cloud issues temporary credentials to the workload (pod, VM, function). Retires the standing key that leaks.", "workload identity federation"]
 ];
 var MAP_CAT_ES={"Todas":"Todas","Containers":"Contenedores","Computação":"Cómputo",
   "Armazenamento":"Almacenamiento","Serverless":"Serverless","Banco de dados":"Base de datos",
@@ -7930,9 +7921,9 @@ var MAP_ES=[
  ["Observabilidad","+ SNS para avisar","Azure Monitor Alerts + Action Groups","La regla que vigila la señal y despierta a la persona correcta: error, latencia, cola creciendo, certificado venciendo.","alertas de Google Cloud"],
  ["Base de datos","o Aurora MySQL","Azure Database for MySQL","MySQL gestionado: el motor abierto clásico de la web, con copia, réplica y failover a cargo de la nube.","MySQL de Google"],
  ["Base de datos","SQL Server con licencia","SQL Server como servicio","SQL Server gestionado: en Azure es el motor de la casa; en AWS corre en RDS, con la licencia Microsoft en la factura.","SQL Server de Google"],
- ["Identidad", "SSO del equipo (ex-AWS SSO)", "SSO e identidad del equipo", "identidad y SSO de Google", "Inicio de sesión único del equipo y acceso a la nube, con MFA y federación SAML/OIDC. No confundir con el login del cliente de la app (Cognito/Entra External ID)."],
- ["Identidad", "autorización fina de la aplicación (Cedar)", "permisos con condiciones ABAC", "permisos con condiciones", "Decidir el permiso fino — RBAC, ABAC y relación con el recurso. Solo AWS vende el motor de autorización de aplicación listo; en las otras, se compone con RBAC/condiciones o librería propia."],
- ["Identidad", "identidad de la carga, credencial temporal", "identidad gestionada de la carga", "federación de identidad de la carga", "El servicio prueba quién es sin llave guardada: la nube emite credencial temporal para la carga (pod, VM, función). Jubila la llave parada que se filtra."]
+ ["Identidad", "SSO del equipo (ex-AWS SSO)", "SSO e identidad del equipo", "Inicio de sesión único del equipo y acceso a la nube, con MFA y federación SAML/OIDC. No confundir con el login del cliente de la app (Cognito/Entra External ID).", "identidad y SSO de Google"],
+ ["Identidad", "autorización fina de la aplicación (Cedar)", "permisos con condiciones ABAC", "Decidir el permiso fino — RBAC, ABAC y relación con el recurso. Solo AWS vende el motor de autorización de aplicación listo; en las otras, se compone con RBAC/condiciones o librería propia.", "permisos con condiciones"],
+ ["Identidad", "identidad de la carga, credencial temporal", "identidad gestionada de la carga", "El servicio prueba quién es sin llave guardada: la nube emite credencial temporal para la carga (pod, VM, función). Jubila la llave parada que se filtra.", "federación de identidad de la carga"]
 ];
 function locMap(m){
   var e=(lang==="es"?MAP_ES:MAP_EN)[MAP.indexOf(m)],en=lang!=="pt";
@@ -7941,33 +7932,12 @@ function locMap(m){
     what:en?e[3]:m.what,whatPt:m.what,lesson:m.lesson,idx:MAP.indexOf(m)};
 }
 
-var TABLE_EN=["Virtual machine","Kubernetes","Containers","Container registry",
-  "Serverless functions","Web app","Object storage","Shared files","VM disk",
-  "Relational database","NoSQL database","Cache","Virtual network","Load balancer",
-  "DNS","CDN","Identity and access","Secrets","Monitoring","Message queue",
-  "Events","Data streaming","Data warehouse","ETL / integration","Machine learning",
-  "Infrastructure as code","Dedicated connection","Transactional email","Push notifications",
-  "Real-time connections","Search","Distributed relational database","User login",
-  "Application firewall (WAF)","Encryption keys","Threat detection",
-  "Generative AI","Computer vision","Facial recognition","Document reading",
-  "Speech and audio","Language (text)","Translation","RAG / vector search","Managed PostgreSQL","Apache Kafka","Metrics (Prometheus)","Dashboards (Grafana)","Centralized logs","Traces (OpenTelemetry)","Alerts","Managed MySQL","Managed SQL Server"];
-var TABLE_ES=["Máquina virtual","Kubernetes","Contenedores","Registro de contenedores",
-  "Funciones serverless","Aplicación web","Almacenamiento de objetos","Archivos compartidos","Disco de VM",
-  "Base de datos relacional","Base de datos NoSQL","Caché","Red virtual","Balanceador de carga",
-  "DNS","CDN","Identidad y acceso","Secretos","Monitoreo","Cola de mensajes",
-  "Eventos","Streaming de datos","Data warehouse","ETL / integración","Machine learning",
-  "Infraestructura como código","Conexión dedicada","Correo transaccional","Notificaciones push",
-  "Conexiones en tiempo real","Búsqueda","Base relacional distribuida","Login de usuarios",
-  "Firewall de aplicación (WAF)","Claves de cifrado","Detección de amenazas",
-  "IA generativa","Visión por computadora","Reconocimiento facial","Lectura de documentos",
-  "Voz y audio","Lenguaje (texto)","Traducción","RAG / búsqueda vectorial","PostgreSQL gestionado","Apache Kafka","Métricas (Prometheus)","Paneles (Grafana)","Logs centralizados","Traces (OpenTelemetry)","Alertas","MySQL gestionado","SQL Server gestionado"];
 var CHEAT_ES=["Quién soy / dónde estoy","Kubernetes (AWS EKS ⇄ Azure AKS)","Máquina virtual (AWS EC2 ⇄ Azure VM)",
   "Objetos (AWS S3 ⇄ Azure Blob)","Funciones (AWS Lambda ⇄ Azure Functions)","El contenedor de todo",
   "Mensajería y correo (AWS SQS/SES ⇄ Azure Service Bus/Communication)",
   "Base de datos y búsqueda (AWS DynamoDB/OpenSearch ⇄ Azure Cosmos DB/AI Search)",
   "Seguridad (AWS Cognito/KMS ⇄ Azure Entra External ID/Key Vault)",
   "IA (AWS Bedrock/Rekognition ⇄ Azure OpenAI/AI Vision)","Open source (PostgreSQL/Redis/Kafka ⇄ Azure)","Observability (AWS CloudWatch/X-Ray ⇄ Azure Monitor)"];
-function tableCat(r){return lang==="pt"?r[0]:(lang==="es"?TABLE_ES:TABLE_EN)[TABLE.indexOf(r)]}
 
 var CHEAT_EN=["Who am I / where am I","Kubernetes (AWS EKS ⇄ Azure AKS)","Virtual machine (AWS EC2 ⇄ Azure VM)",
   "Objects (AWS S3 ⇄ Azure Blob)","Functions (AWS Lambda ⇄ Azure Functions)","The container of everything",
@@ -11051,6 +11021,8 @@ function locPlanta(i){
 var STATIC_EN=[
  ["#brand-text",0,"Rosetta <span class=\"hl\">Cloud</span>"],
  ["#hm-kicker",0,"A translator between clouds"],
+ ["#hm-version-badge",0,"v2.14.1 · continuously evolving <span aria-hidden=\"true\">›</span>"],
+ ["#hm-feedback",0,"Found a mistake or want a topic? <b>Suggest it here</b> →"],
  ["#hm-title",0,"You do not need to relearn the cloud.<br>Just <span class=\"a\">translate</span> <span class=\"z\">the names</span>."],
  ["#hm-lead",0,"<b>Rosetta Cloud</b> is a study project that puts <b>AWS</b>, <b>Azure</b> and <b>Google Cloud</b> services side by side: the same building block, with the name it has in each cloud. The purpose is simple — whoever already knows one cloud should not start from zero in another, and whoever is starting out should learn the <b>concept once</b> and get the other names for free."],
  ["#hm-cta1",0,"Start with the equivalences"],
@@ -11171,25 +11143,25 @@ var STATIC_EN=[
  ["#view-mapa .sec-head p",0,"The main <b>AWS</b>, <b>Azure</b> and <b>Google Cloud</b> services, side by side: the same block, three names. Search by any of them — <b>S3</b>, <b>GKE</b>, <b>Bedrock</b>, <b>queue</b>, <b>email</b>, <b>login</b> — or filter by category, including <b>AI, open source, observability, messaging, communication, database and security</b>: the blocks system design challenges ask for most."],
  ["#view-mapa .note",0,"<b>Rule of thumb:</b> on AWS almost everything has a brand name (S3, EC2, Lambda). On Azure the name usually describes the thing (Blob Storage, Virtual Machines, Functions). And on Google Cloud almost everything starts with <b>Cloud</b> (Cloud Storage, Cloud SQL, Cloud Run) — the famous exceptions are GKE, Firestore and Pub/Sub. If you know what the service <i>does</i>, in the other two the name usually gives it away."],
  ["#view-tabela .sec-head h2",0,"Equivalent services table"],
- ["#view-tabela .sec-head p",0,"The approximate equivalences between AWS and Azure, in one table to consult (and print). The concept is the same on both sides — each service’s details are what change. In a next step, <b>Google Cloud</b> joins here as the third column."],
+ ["#view-tabela .sec-head p",0,"The 57 approximate equivalences across <b>AWS</b>, <b>Azure</b> and <b>Google Cloud</b>, in one table to consult (and print). The concept is the same in all three clouds — each service’s details are what change. Where a cloud has no native equivalent, the table shows <b>—</b> instead of forcing the pair."],
  ["#table-copy",0,"Copy table (Markdown)"],
  [".eq-table thead th",0,"Category"],
- ["#eq-table-empty",0,"Nothing with that name in the table. Try “queue”, “database” or “network”."],
- ["#view-tabela .note",0,"<b>Equivalent does not mean identical.</b> For example, AWS RDS ⇄ Azure SQL Database is only a direct pair with the SQL Server engine; with PostgreSQL, the pair is Azure Database for PostgreSQL (lesson 5 explains). Use the table to recognize the block, and the <b>Service map</b> to see what each one does."],
+ ["#eq-table-empty",0,"Nothing with that name in the table. Try “gke”, “pub/sub” or “queue”."],
+ ["#view-tabela .note",0,"<b>Equivalent does not mean identical.</b> For example, AWS RDS ⇄ Azure SQL Database ⇄ Google Cloud SQL is only a direct pair with the SQL Server engine; with PostgreSQL, the pair is Azure Database for PostgreSQL and Google Cloud SQL for PostgreSQL (lesson 5 explains). And the <b>—</b> is honest: AWS SES has no native equivalent on Google Cloud, and managed RabbitMQ exists only as AWS Amazon MQ. Use the table to recognize the block, and the <b>Service map</b> to see what each one does."],
  ["#view-quiz .sec-head h2",0,"Quiz: what is the equivalent?"],
  ["#view-quiz .sec-head p",0,"Ten questions drawn from the map. Got one wrong? The explanation shows why — that is how the new name sticks."],
  ["#view-desafios .sec-head h2",0,"Architecture challenges"],
  ["#view-desafios .sec-head p",0,"Here knowing the name is not enough: given a <b>real problem</b> from the store, which block solves it — and what is it called in each cloud? Fourteen scenarios to apply the equivalences you learned."],
- ["#view-plantas .sec-head h2",0,"Blueprints: ready-made architectures, in both clouds"],
- ["#view-plantas .sec-head p",0,"The design is one; what changes is each block’s label. Blueprints live in <b>two folders</b>: the classic <b>system blueprints</b> and the <b>AI blueprints</b> — RAG assistant, agent support and smart documents. Pick a blueprint and read left to right: it is the path the request (or the file) takes. The dashed line is where <b>Google Cloud</b> joins in a next step."],
+ ["#view-plantas .sec-head h2",0,"Blueprints: ready-made architectures, in the three clouds"],
+ ["#view-plantas .sec-head p",0,"The design is one; what changes is each block’s label. Blueprints live in <b>two folders</b>: the classic <b>system blueprints</b> and the <b>AI blueprints</b> — RAG assistant, agent support and smart documents. Pick a blueprint and read left to right: it is the path the request (or the file) takes. Each block carries the <b>AWS</b>, <b>Azure</b> and <b>Google Cloud</b> service — and flags where a cloud has no native equivalent."],
  ["#view-plantas .note",0,"<b>How to use a blueprint:</b> do not copy block by block without thinking — copy the <b>decisions</b>. Each block exists because a problem showed up (distance, peak, failure). If your system does not have that problem yet, the block can wait."],
  ["#view-cheat .sec-head h2",0,"CLI cheat sheet"],
  ["#view-cheat .sec-head p",0,"Everyday commands in both dialects. Notice the pattern: <b>aws &lt;service&gt; &lt;verb&gt;</b> on one side, <b>az &lt;service&gt; &lt;verb&gt;</b> on the other."],
  ["footer > span",0,"Made for learning by comparing: same concept, three names."],
  ["footer > span",1,"Inspired by <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References, blogs and official sources →</button>"],
- ["#app-version",0,"Rosetta Cloud · version 2.14 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · version 2.14.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> in its own cloud, in a new tab. Official docs, blogs and comparisons live in <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References →</button> · Prefer to see the shape? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mind map graph →</button>"],
- ["#table-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> on AWS or Azure, in a new tab."],
+ ["#table-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> on AWS, Azure or Google Cloud, in a new tab."],
  ["#view-referencias .sec-head h2",0,"References"],
  ["#view-referencias .sec-head p",0,"The sources behind Rosetta Cloud: official cross-cloud comparisons, documentation and architecture centers from <b>AWS</b>, <b>Azure</b> and <b>Google Cloud</b>, the <b>blogs</b> where each service is announced and explained, and the docs of the <b>open source</b> projects that run the same in any cloud. Everything opens in a new tab."],
  ["#ref-note",0,"<b>Rule of thumb:</b> to learn what a service <i>does</i>, its official page — the <b>↗</b> next to its name in the map, the table and the lessons — is enough. To learn <i>how to build</i> with it, go to the cloud’s architecture center and blog: that is where patterns and new releases show up first."]
@@ -11198,6 +11170,8 @@ var STATIC_EN=[
 var STATIC_ES=[
  ["#brand-text",0,"Rosetta <span class=\"hl\">Cloud</span>"],
  ["#hm-kicker",0,"Un traductor entre nubes"],
+ ["#hm-version-badge",0,"v2.14.1 · en evolución continua <span aria-hidden=\"true\">›</span>"],
+ ["#hm-feedback",0,"¿Encontraste un error o quieres un tema? <b>Sugiérelo aquí</b> →"],
  ["#hm-title",0,"No necesitas reaprender la nube.<br>Solo <span class=\"a\">traducir</span> <span class=\"z\">los nombres</span>."],
  ["#hm-lead",0,"<b>Rosetta Cloud</b> es un proyecto de estudio que pone los servicios de <b>AWS</b>, <b>Azure</b> y <b>Google Cloud</b> lado a lado: el mismo bloque, con el nombre que tiene en cada nube. El propósito es simple — quien ya conoce una nube no debería empezar de cero en otra, y quien está empezando debería aprender el <b>concepto una vez</b> y llevarse los otros nombres de regalo."],
  ["#hm-cta1",0,"Empezar por las equivalencias"],
@@ -11318,37 +11292,37 @@ var STATIC_ES=[
  ["#view-mapa .sec-head p",0,"Los servicios principales de <b>AWS</b>, <b>Azure</b> y <b>Google Cloud</b>, lado a lado: el mismo bloque, tres nombres. Busca por cualquiera de ellos — <b>S3</b>, <b>GKE</b>, <b>Bedrock</b>, <b>cola</b>, <b>correo</b>, <b>login</b> — o filtra por categoría, incluyendo <b>IA, open source, observabilidad, mensajería, comunicación, base de datos y seguridad</b>: los bloques que más piden los desafíos de system design."],
  ["#view-mapa .note",0,"<b>Regla práctica:</b> en AWS casi todo tiene nombre de marca (S3, EC2, Lambda). En Azure el nombre suele describir la cosa (Blob Storage, Virtual Machines, Functions). Y en Google Cloud casi todo empieza con <b>Cloud</b> (Cloud Storage, Cloud SQL, Cloud Run) — las excepciones famosas son GKE, Firestore y Pub/Sub. Si sabes lo que el servicio <i>hace</i>, en las otras dos el nombre suele delatarlo."],
  ["#view-tabela .sec-head h2",0,"Tabla de servicios equivalentes"],
- ["#view-tabela .sec-head p",0,"Las equivalencias aproximadas entre AWS y Azure, en una tabla para consultar (e imprimir). El concepto es el mismo de los dos lados — los detalles de cada servicio son los que cambian. En un próximo paso, <b>Google Cloud</b> entra aquí como tercera columna."],
+ ["#view-tabela .sec-head p",0,"Las 57 equivalencias aproximadas entre <b>AWS</b>, <b>Azure</b> y <b>Google Cloud</b>, en una tabla para consultar (e imprimir). El concepto es el mismo en las tres nubes — los detalles de cada servicio son los que cambian. Donde una nube no tiene equivalente nativo, la tabla muestra <b>—</b> en vez de forzar el par."],
  ["#table-copy",0,"Copiar tabla (Markdown)"],
  [".eq-table thead th",0,"Categoría"],
- ["#eq-table-empty",0,"Nada con ese nombre en la tabla. Prueba “cola”, “base de datos” o “kubernetes”."],
- ["#view-tabela .note",0,"<b>Equivalente no significa idéntico.</b> Por ejemplo, AWS RDS ⇄ Azure SQL Database solo es par directo con el motor SQL Server; con PostgreSQL, el par es Azure Database for PostgreSQL (la lección 5 lo explica). Usa la tabla para reconocer el bloque, y el <b>Mapa de servicios</b> para ver qué hace cada uno."],
+ ["#eq-table-empty",0,"Nada con ese nombre en la tabla. Prueba “gke”, “pub/sub” o “cola”."],
+ ["#view-tabela .note",0,"<b>Equivalente no significa idéntico.</b> Por ejemplo, AWS RDS ⇄ Azure SQL Database ⇄ Google Cloud SQL solo es par directo con el motor SQL Server; con PostgreSQL, el par es Azure Database for PostgreSQL y Google Cloud SQL for PostgreSQL (la lección 5 lo explica). Y el <b>—</b> es honesto: AWS SES no tiene equivalente nativo en Google Cloud, y RabbitMQ gestionado solo existe como AWS Amazon MQ. Usa la tabla para reconocer el bloque, y el <b>Mapa de servicios</b> para ver qué hace cada uno."],
  ["#view-quiz .sec-head h2",0,"Quiz: ¿cuál es el equivalente?"],
  ["#view-quiz .sec-head p",0,"Diez preguntas sorteadas del mapa. ¿Fallaste una? La explicación muestra por qué — así se fija el nombre nuevo."],
  ["#view-desafios .sec-head h2",0,"Desafíos de arquitectura"],
  ["#view-desafios .sec-head p",0,"Aquí saber el nombre no basta: dado un <b>problema real</b> de la tienda, ¿qué bloque lo resuelve — y cómo se llama en cada nube? Catorce escenarios para aplicar las equivalencias que aprendiste."],
- ["#view-plantas .sec-head h2",0,"Planos: arquitecturas listas, en las dos nubes"],
- ["#view-plantas .sec-head p",0,"El diseño es uno; lo que cambia es la etiqueta de cada bloque. Los planos viven en <b>dos carpetas</b>: los <b>planos de sistema</b> clásicos y los <b>planos con IA</b> — asistente con RAG, atención con agente y documentos inteligentes. Elige el plano y lee de izquierda a derecha: es el camino que hace la solicitud (o el archivo). La línea punteada es donde <b>Google Cloud</b> entra en un próximo paso."],
+ ["#view-plantas .sec-head h2",0,"Planos: arquitecturas listas, en las tres nubes"],
+ ["#view-plantas .sec-head p",0,"El diseño es uno; lo que cambia es la etiqueta de cada bloque. Los planos viven en <b>dos carpetas</b>: los <b>planos de sistema</b> clásicos y los <b>planos con IA</b> — asistente con RAG, atención con agente y documentos inteligentes. Elige el plano y lee de izquierda a derecha: es el camino que hace la solicitud (o el archivo). Cada bloque trae el servicio de <b>AWS</b>, <b>Azure</b> y <b>Google Cloud</b> — y marca donde una nube no tiene equivalente nativo."],
  ["#view-plantas .note",0,"<b>Cómo usar un plano:</b> no copies bloque por bloque sin pensar — copia las <b>decisiones</b>. Cada bloque existe porque apareció un problema (distancia, pico, falla). Si tu sistema todavía no tiene ese problema, el bloque puede esperar."],
  ["#view-cheat .sec-head h2",0,"Cheat sheet de CLI"],
  ["#view-cheat .sec-head p",0,"Los comandos del día a día en los dos dialectos. Fíjate en el patrón: <b>aws &lt;servicio&gt; &lt;verbo&gt;</b> de un lado, <b>az &lt;servicio&gt; &lt;verbo&gt;</b> del otro."],
  ["footer > span",0,"Hecho para estudiar comparando: mismo concepto, tres nombres."],
  ["footer > span",1,"Inspirado en <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias, blogs y fuentes oficiales →</button>"],
- ["#app-version",0,"Rosetta Cloud · versión 2.14 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · versión 2.14.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en su propia nube, en una pestaña nueva. La documentación, los blogs y los comparativos oficiales están en <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias →</button> · ¿Prefieres ver el dibujo? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mapa mental en grafo →</button>"],
- ["#table-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en AWS o en Azure, en una pestaña nueva."],
+ ["#table-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en AWS, en Azure o en Google Cloud, en una pestaña nueva."],
  ["#view-referencias .sec-head h2",0,"Referencias"],
  ["#view-referencias .sec-head p",0,"Las fuentes detrás de Rosetta Cloud: comparativos oficiales entre nubes, documentación y centros de arquitectura de <b>AWS</b>, <b>Azure</b> y <b>Google Cloud</b>, los <b>blogs</b> donde cada servicio se anuncia y se explica, y la documentación de los proyectos <b>open source</b> que funcionan igual en cualquier nube. Todo se abre en una pestaña nueva."],
  ["#ref-note",0,"<b>Regla práctica:</b> para saber qué <i>hace</i> un servicio, basta su página oficial — el <b>↗</b> junto a su nombre en el mapa, la tabla y las lecciones. Para saber <i>cómo construir</i> con él, ve al centro de arquitectura y al blog de la nube: ahí aparecen primero los patrones y las novedades."]
 ];
 var STATIC_ATTRS_ES=[
  ["#map-search","placeholder","Busca un servicio… ej. bedrock, ses, cognito, cola, waf, base de datos"],
- ["#table-search","placeholder","Filtra la tabla… ej. cola, base de datos, kubernetes"],
+ ["#table-search","placeholder","Filtra la tabla… ej. gke, pub/sub, cola, kubernetes"],
  ["#ref-search","placeholder","Busca una referencia… ej. blog, kubernetes, arquitectura, comparativo"]
 ];
 var STATIC_ATTRS_EN=[
  ["#map-search","placeholder","Search a service… e.g. bedrock, ses, cognito, queue, waf, database"],
- ["#table-search","placeholder","Filter the table… e.g. queue, database, kubernetes"],
+ ["#table-search","placeholder","Filter the table… e.g. gke, pub/sub, queue, kubernetes"],
  ["#ref-search","placeholder","Search a reference… e.g. blog, kubernetes, architecture, comparison"]
 ];
 var staticCaptured=null;
@@ -11428,7 +11402,7 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.14 · Changelog","version 2.14 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.14.1 · Changelog","version 2.14.1 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   $("side-lang-label").textContent=lang==="en"?"English":lang==="es"?"Español":"Português";
@@ -12305,6 +12279,21 @@ var CHANGELOG_TAGS={
   lancamento:{pt:"Lançamento",en:"Launch",es:"Lanzamiento"}
 };
 var CHANGELOG=[
+{v:"2.14.1",tag:"melhoria",
+ date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
+ title:{pt:"Tabela completa nas três nuvens: AWS, Azure e Google Cloud",
+        en:"Full table across the three clouds: AWS, Azure and Google Cloud",
+        es:"Tabla completa en las tres nubes: AWS, Azure y Google Cloud"},
+ items:{
+  pt:["<b>A Tabela deixou de ser só AWS ⇄ Azure.</b> Agora ela é gerada da <b>mesma fonte do Mapa</b> — as <b>57 equivalências</b> — com colunas <b>Categoria | AWS | Azure | Google Cloud</b>, a nuvem antes do serviço (<b>AWS EKS ⇄ Azure AKS ⇄ Google GKE</b>) e o <b>link oficial sublinhado ↗</b> também nos serviços do Google.",
+      "Onde não há equivalente nativo, a tabela mostra <b>—</b> com o motivo: <b>RabbitMQ</b> gerenciado só como <b>AWS Amazon MQ</b> (Azure e Google sem RabbitMQ nativo) e <b>AWS SES</b> sem equivalente nativo no Google Cloud. A <b>busca filtra pelos nomes do Google</b> (tente <b>gke</b> ou <b>pub/sub</b>), o <b>Copiar tabela (Markdown)</b> copia as três nuvens e, no celular, a tabela rola <b>dentro do cartão</b> sem empurrar a página.",
+      "Na página inicial, um selo discreto <b>v2.14.1 · em evolução contínua</b> ao lado do título abre este changelog, e o convite <b>“Achou um erro ou quer um tema? Sugira aqui”</b> leva ao formulário de sugestões — que agora aceita <b>erro ou tema</b> e abre a issue pronta no GitHub (ou copia o texto)."],
+  en:["<b>The Table is no longer AWS ⇄ Azure only.</b> It is now generated from the <b>same source as the Map</b> — all <b>57 equivalences</b> — with <b>Category | AWS | Azure | Google Cloud</b> columns, the cloud before the service (<b>AWS EKS ⇄ Azure AKS ⇄ Google GKE</b>) and the <b>underlined official link ↗</b> on Google services too.",
+      "Where there is no native equivalent, the table shows <b>—</b> with the reason: managed <b>RabbitMQ</b> exists only as <b>AWS Amazon MQ</b> (Azure and Google have no native RabbitMQ) and <b>AWS SES</b> has no native equivalent on Google Cloud. <b>Search filters by Google names</b> (try <b>gke</b> or <b>pub/sub</b>), <b>Copy table (Markdown)</b> copies all three clouds and, on phones, the table scrolls <b>inside its card</b> without pushing the page sideways.",
+      "On the home page, a discreet <b>v2.14.1 · continuously evolving</b> badge next to the title opens this changelog, and the <b>“Found a mistake or want a topic? Suggest it here”</b> invite leads to the suggestion form — which now accepts a <b>mistake or a topic</b> and opens the ready-made GitHub issue (or copies the text)."],
+  es:["<b>La Tabla dejó de ser solo AWS ⇄ Azure.</b> Ahora se genera de la <b>misma fuente que el Mapa</b> — las <b>57 equivalencias</b> — con columnas <b>Categoría | AWS | Azure | Google Cloud</b>, la nube antes del servicio (<b>AWS EKS ⇄ Azure AKS ⇄ Google GKE</b>) y el <b>enlace oficial subrayado ↗</b> también en los servicios de Google.",
+      "Donde no hay equivalente nativo, la tabla muestra <b>—</b> con el motivo: <b>RabbitMQ</b> gestionado solo como <b>AWS Amazon MQ</b> (Azure y Google sin RabbitMQ nativo) y <b>AWS SES</b> sin equivalente nativo en Google Cloud. La <b>búsqueda filtra por los nombres de Google</b> (prueba <b>gke</b> o <b>pub/sub</b>), <b>Copiar tabla (Markdown)</b> copia las tres nubes y, en el celular, la tabla se desplaza <b>dentro de su tarjeta</b> sin empujar la página.",
+      "En la página inicial, un sello discreto <b>v2.14.1 · en evolución continua</b> junto al título abre este changelog, y la invitación <b>“¿Encontraste un error o quieres un tema? Sugiérelo aquí”</b> lleva al formulario de sugerencias, que ahora acepta <b>error o tema</b> y abre la issue lista en GitHub (o copia el texto)."]}},
 {v:"2.14",tag:"conteudo",
  date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
  title:{pt:"Pasta Autenticação e Autorização: JWT, OAuth, OIDC, RBAC e os serviços nas 3 nuvens",
@@ -12745,6 +12734,9 @@ function initChangelog(){
   function open(){renderChangelog();if(!dlg.open)dlg.showModal()}
   $("side-version").addEventListener("click",open);
   $("app-version").addEventListener("click",open);
+  var badge=$("hm-version-badge");if(badge)badge.addEventListener("click",open);
+  var fb=$("hm-feedback");
+  if(fb)fb.addEventListener("click",function(){pcSuggest("")});
   $("changelog-close").addEventListener("click",function(){dlg.close()});
   dlg.addEventListener("click",function(e){if(e.target===dlg)dlg.close()});
 }
@@ -14843,19 +14835,19 @@ function renderPodcast(){
     '<section class="pc-suggest" id="pc-suggest">'+
       '<div><span class="pill green">'+
         L3("Sugestões","Suggestions","Sugerencias")+'</span>'+
-        '<h2>'+L3("Que assunto você quer ouvir?","What topic do you want to hear?","¿Qué tema quieres escuchar?")+'</h2>'+
-        '<p>'+L3("Um serviço, um blueprint, uma dúvida de entrevista: conte o tema e por que ele merece um episódio. O botão abre uma <b>issue pronta no GitHub do projeto</b> — é lá que as sugestões são acompanhadas. Sem conta no GitHub? <b>Copie o texto</b> e mande por onde quiser.",
-                 "A service, a blueprint, an interview doubt: tell us the topic and why it deserves an episode. The button opens a <b>ready-made issue on the project GitHub</b> — that is where suggestions are tracked. No GitHub account? <b>Copy the text</b> and send it however you like.",
-                 "Un servicio, un plano, una duda de entrevista: cuenta el tema y por qué merece un episodio. El botón abre una <b>issue lista en el GitHub del proyecto</b>: ahí se siguen las sugerencias. ¿Sin cuenta de GitHub? <b>Copia el texto</b> y envíalo como quieras.")+'</p></div>'+
+        '<h2>'+L3("Achou um erro ou quer um tema?","Found a mistake or want a topic?","¿Encontraste un error o quieres un tema?")+'</h2>'+
+        '<p>'+L3("Um serviço, um blueprint, uma dúvida de entrevista — ou um erro que você achou numa lição: conte o tema (ou o erro) e por que ele merece entrar. O botão abre uma <b>issue pronta no GitHub do projeto</b> — é lá que as sugestões são acompanhadas. Sem conta no GitHub? <b>Copie o texto</b> e mande por onde quiser.",
+                 "A service, a blueprint, an interview doubt — or a mistake you found in a lesson: tell us the topic (or the mistake) and why it deserves to be in. The button opens a <b>ready-made issue on the project GitHub</b> — that is where suggestions are tracked. No GitHub account? <b>Copy the text</b> and send it however you like.",
+                 "Un servicio, un plano, una duda de entrevista — o un error que encontraste en una lección: cuenta el tema (o el error) y por qué merece entrar. El botón abre una <b>issue lista en el GitHub del proyecto</b>: ahí se siguen las sugerencias. ¿Sin cuenta de GitHub? <b>Copia el texto</b> y envíalo como quieras.")+'</p></div>'+
       '<form id="pc-suggest-form" novalidate>'+
-        '<label>'+L3("Assunto do episódio *","Episode topic *","Tema del episodio *")+
+        '<label>'+L3("Assunto ou erro *","Topic or mistake *","Tema o error *")+
           '<input id="pc-sug-topic" type="text" maxlength="120" placeholder="'+
           L3("Ex.: mensageria com filas, blueprint de pagamentos, RAG…",
              "E.g.: messaging with queues, payments blueprint, RAG…",
              "Ej.: mensajería con colas, plano de pagos, RAG…")+'"></label>'+
-        '<label>'+L3("Por que esse assunto? O que você quer entender?",
-                     "Why this topic? What do you want to understand?",
-                     "¿Por qué ese tema? ¿Qué quieres entender?")+
+        '<label>'+L3("Por que esse assunto — ou onde está o erro?",
+                     "Why this topic — or where is the mistake?",
+                     "¿Por qué ese tema, o dónde está el error?")+
           '<textarea id="pc-sug-why" rows="4" maxlength="1200" placeholder="'+
           L3("Ex.: trabalho com AWS SQS e vou migrar para Azure; queria ouvir onde a analogia quebra…",
              "E.g.: I work with AWS SQS and I am migrating to Azure; I want to hear where the analogy breaks…",
@@ -15041,7 +15033,7 @@ function pcSuggestionText(){
   var why=($("pc-sug-why").value||"").trim();
   var name=($("pc-sug-name").value||"").trim();
   var lines=[
-    L3("Assunto sugerido para o Rosetta Cast: ","Suggested topic for Rosetta Cast: ","Tema sugerido para Rosetta Cast: ")+topic];
+    L3("Sugestão para o Rosetta Cloud: ","Suggestion for Rosetta Cloud: ","Sugerencia para Rosetta Cloud: ")+topic];
   if(why)lines.push("",L3("Por que / o que quero entender:","Why / what I want to understand:","Por qué / qué quiero entender:"),why);
   if(name)lines.push("",L3("Sugerido por: ","Suggested by: ","Sugerido por: ")+name);
   lines.push("",L3("Idioma: ","Language: ","Idioma: ")+
@@ -15118,9 +15110,9 @@ function pcWire(){
     e.preventDefault();
     var s=pcSuggestionText(),msg=$("pc-sug-msg");
     if(!s.topic){
-      msg.textContent=L3("Escreva o assunto primeiro — é o único campo obrigatório.",
-        "Write the topic first — it is the only required field.",
-        "Escribe el tema primero: es el único campo obligatorio.");
+      msg.textContent=L3("Escreva o assunto ou o erro primeiro — é o único campo obrigatório.",
+        "Write the topic or the mistake first — it is the only required field.",
+        "Escribe el tema o el error primero: es el único campo obligatorio.");
       $("pc-sug-topic").focus();
       return;
     }
@@ -15128,16 +15120,16 @@ function pcWire(){
       "Opening GitHub with your suggestion ready…",
       "Abriendo GitHub con tu sugerencia lista…");
     var url="https://github.com/josehelioaraujo/rosetta-cloud/issues/new?title="+
-      encodeURIComponent("[Podcast] "+s.topic)+
+      encodeURIComponent("[Sugestão] "+s.topic)+
       "&body="+encodeURIComponent(s.text);
     window.open(url,"_blank","noopener");
   });
   $("pc-sug-copy").addEventListener("click",function(){
     var s=pcSuggestionText(),msg=$("pc-sug-msg");
     if(!s.topic){
-      msg.textContent=L3("Escreva o assunto primeiro — é o único campo obrigatório.",
-        "Write the topic first — it is the only required field.",
-        "Escribe el tema primero: es el único campo obligatorio.");
+      msg.textContent=L3("Escreva o assunto ou o erro primeiro — é o único campo obrigatório.",
+        "Write the topic or the mistake first — it is the only required field.",
+        "Escribe el tema o el error primero: es el único campo obligatorio.");
       $("pc-sug-topic").focus();
       return;
     }

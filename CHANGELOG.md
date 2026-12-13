@@ -3,6 +3,14 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.14.1] — 2026-12-13
+
+### Fixed
+- The equivalence **Tabela** now covers all three clouds — Categoria | AWS | Azure | Google Cloud — generated from the same source as the three-cloud map (57 equivalences), with honest "—" where there is no native equivalent, search across Google Cloud service names, and three-column Markdown copy, in PT-BR, EN, and ES.
+
+### Changed
+- Homepage badge: "v2.14.1 · em evolução contínua", linking to the changelog.
+
 ## [2.14] — 2026-12-13
 
 ### Added
