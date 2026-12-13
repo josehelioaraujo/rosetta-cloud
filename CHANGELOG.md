@@ -3,6 +3,16 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.11] — 2026-12-13
+
+### Added
+- **Arquitetura EDA** folder: choreography vs. orchestration (saga patterns), events vs. commands, transactional outbox, CDC, schema registry and versioned contracts, idempotency, DLQ/retry/replay, CQRS and event sourcing, and event observability — animated diagrams, three-cloud equivalents, and interview angles, all cross-linked.
+- **Cenários de uso** subfolder with seven real-world scenarios (e-commerce on Kafka, real-time chatbot on RabbitMQ, delivery tracking, payments, notifications, telemetry/IoT, streaming fraud detection), plus a "real scenarios" section on every Rosetta Cast episode, in audio and videocast.
+- Related-by-theme links across lessons, scenarios, blueprints, and episodes, and a big global search on the homepage with grouped results.
+
+### Fixed
+- Videocast diagram nodes are now truly responsive on phones: readable labels with minimum node height, no clipped icons or flattened boxes on iPhone portrait.
+
 ## [2.10.3] — 2026-12-13
 
 ### Fixed

@@ -1,6 +1,6 @@
 # Rosetta Cloud
 
-**Version 2.10.3** · **Versão 2.10.3** · [Changelog](CHANGELOG.md)
+**Version 2.11** · **Versão 2.11** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
@@ -181,6 +181,10 @@ Every lesson now carries the Google Cloud card next to AWS and Azure — Google 
 ## Architecture translator, search, and interview mode
 
 Paste or pick the services you use on one cloud and see the architecture translated to the other two, with official links, `aws`/`az`/`gcloud` commands, Markdown export, and a shareable link. Global search (Ctrl+K) finds lessons, services, blueprints, and references. Every lesson and page has a shareable hash link, and the site ships an Open Graph image for LinkedIn and WhatsApp. Interview mode is a timed multiple-choice simulator: 20 questions, 30 seconds each, score with level, mistake review linked to lessons, and a shareable result.
+
+## Event-driven architecture (EDA)
+
+A dedicated **Arquitetura EDA** folder covers event-driven architecture end to end: choreography vs. orchestration (saga patterns), events vs. commands, the transactional outbox, CDC, schema registry and versioned contracts, idempotency, DLQ/retry/replay, CQRS and event sourcing, and event observability — each lesson with an animated diagram, the equivalent services on the three clouds, and an interview angle. A **Cenários de uso** (use scenarios) subfolder grounds the concepts in seven real-world cases — e-commerce on Kafka, a real-time chatbot on RabbitMQ, delivery tracking, payments, notifications, telemetry/IoT, and streaming fraud detection. Every Rosetta Cast episode also carries a "real scenarios" section, and related-by-theme links connect lessons, scenarios, blueprints, and episodes. A big global search on the homepage returns grouped results across the whole site.
 
 ## Rosetta Cast podcast
 
