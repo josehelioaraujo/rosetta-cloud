@@ -213,6 +213,19 @@ Rosetta Cast also plays as a videocast: a NotebookLM-style Watch mode with a 16:
 - [ ] More system design lessons: sharding, consistent hashing, rate limiting, unique IDs at scale
 - [ ] Saved progress across sessions
 
+## Future features
+
+Planned directions, in roughly the order they add value. These are roadmap items, not promised dates:
+
+- **Q&A assistant** — a tutor inside the site that answers questions from the course content itself and cites the lesson each answer came from, so every reply points back to the material.
+- **Saved progress + spaced-repetition flashcards** — progress that persists across sessions, with flashcards that resurface equivalences right before you would forget them.
+- **Adaptive interview simulator with voice** — interview mode that adjusts difficulty to your answers and can be practiced out loud, like a real system design conversation.
+- **Cost comparator across clouds** — the same architecture priced on AWS, Azure, and Google Cloud, side by side.
+- **Architecture diagram export** — export blueprints and translator results as Mermaid or PNG to reuse in documents and interviews.
+- **Custom domain** — a dedicated domain for the project.
+- **YouTube channel** — Rosetta Cast episodes published as video, season by season.
+- **Community suggestions with voting** — topic suggestions from readers, voted on to decide what gets built next.
+
 ## Contributing
 
 Corrections, new lessons, and better equivalences are welcome. If you spot a service mapping that is misleading in practice, open an issue describing the scenario — the goal is accuracy for people who will run these systems in production.
@@ -283,3 +296,16 @@ Depois abra `http://localhost:8000`. Não há build: é um único `index.html` c
 - [ ] Lições animadas e plantas do Google Cloud (o mapa de serviços já inclui)
 - [ ] Novas plantas e novas lições (sharding, rate limiting, IDs únicos em escala)
 - [ ] Progresso salvo entre sessões
+
+## Funcionalidades futuras
+
+Direções planejadas, mais ou menos na ordem em que agregam valor. São itens de roadmap, sem data prometida:
+
+- **Assistente de perguntas e respostas** — um tutor dentro do site que responde a partir do próprio conteúdo do curso e cita a lição de onde veio cada resposta.
+- **Progresso salvo + flashcards de repetição espaçada** — progresso que persiste entre sessões, com flashcards que trazem as equivalências de volta bem antes de você esquecer.
+- **Simulador de entrevista adaptativo com voz** — modo entrevista que ajusta a dificuldade conforme suas respostas e pode ser treinado falando, como numa conversa real de system design.
+- **Comparador de custos entre nuvens** — a mesma arquitetura precificada na AWS, na Azure e no Google Cloud, lado a lado.
+- **Exportação de diagramas de arquitetura** — exportar plantas e resultados do tradutor como Mermaid ou PNG para reusar em documentos e entrevistas.
+- **Domínio próprio** — um domínio dedicado para o projeto.
+- **Canal no YouTube** — episódios do Rosetta Cast publicados em vídeo, temporada a temporada.
+- **Sugestões da comunidade com votação** — temas sugeridos pelos leitores, votados para decidir o que entra a seguir.
