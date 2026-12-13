@@ -2297,6 +2297,200 @@ html[data-theme="dark"] .pc-future-formats .ff-audio{color:#f0b269}
   .vc-caption{height:42px}
   .vc-avatar{width:27px;height:27px}
 }
+
+/* ================= v2.10.3: som garantido, controles que somem,
+   diagrama-herói no centro do palco (componentes tipo Mermaid) ================= */
+.vc-stage .vc-scene{flex:1;min-height:0;justify-content:center}
+.vc-stage .vc-diagram{flex:1;min-height:0;display:flex;flex-direction:column;
+  justify-content:center;gap:16px;margin:6px 0 10px;max-width:none;width:100%}
+.vc-stage .vc-lane{flex:1;min-height:0;align-items:stretch}
+.vc-stage .vc-lane-flow{align-items:stretch}
+.vc-stage .vc-dbox{flex-direction:column;gap:5px;justify-content:center;
+  padding:14px 10px;border-radius:16px;font-size:clamp(14px,1.6vw,19px)}
+.vc-dbox .vc-dico{display:grid;place-items:center;width:38px;height:38px;flex:none;
+  border-radius:11px;border:1.5px solid rgba(244,241,230,.45);
+  background:rgba(244,241,230,.08)}
+.vc-dbox .vc-dico svg{width:22px;height:22px;fill:none;stroke:currentColor;
+  stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.vc-dbox.now .vc-dico{border-color:rgba(28,36,32,.55);background:rgba(28,36,32,.12)}
+.vc-dbox .vc-dlabel{font-weight:850;line-height:1.22}
+.vc-dbox .vc-dsub{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:700;
+  letter-spacing:.03em;opacity:.78;line-height:1.3}
+.vc-stage .vc-darrow{position:relative;flex:none;width:40px;align-self:center;
+  height:22px;padding:0;display:block}
+.vc-darrow .vc-track{position:absolute;left:0;right:9px;top:50%;height:3px;
+  transform:translateY(-50%);border-radius:2px;
+  background:repeating-linear-gradient(90deg,rgba(244,241,230,.35) 0 6px,transparent 6px 12px)}
+.vc-darrow.on .vc-track{background:repeating-linear-gradient(90deg,var(--vc) 0 6px,transparent 6px 12px);
+  animation:vc-flow .55s linear infinite}
+@keyframes vc-flow{to{background-position:12px 0}}
+.vc-darrow b{position:absolute;right:-2px;top:50%;transform:translateY(-54%);
+  font-size:20px;line-height:1;color:rgba(244,241,230,.4)}
+.vc-darrow.on b{color:var(--vc)}
+.vc-darrow .vc-packet{position:absolute;top:50%;left:0;width:9px;height:9px;
+  margin-top:-4.5px;border-radius:50%;background:var(--vc);opacity:0;
+  box-shadow:0 0 0 3px rgba(244,241,230,.18)}
+.vc-darrow.on .vc-packet{opacity:1;animation:vc-packet 1.15s ease-in-out infinite}
+@keyframes vc-packet{0%{left:0;opacity:0}18%{opacity:1}82%{opacity:1}
+  100%{left:calc(100% - 14px);opacity:0}}
+.vc-stage .vc-step{display:block;text-align:center;font-size:14px;font-weight:800;
+  color:var(--vc);margin:2px 0 0;white-space:normal}
+.vc-stage .vc-bullets{display:none}
+.vc-stage .vc-bottom{flex:none}
+.vc-stage .vc-hosts-row{align-items:center;gap:12px}
+.vc-stage .vc-host{width:auto;flex-direction:row;gap:7px}
+.vc-stage .vc-avatar{width:38px;height:38px;font-size:15px}
+.vc-stage .vc-caption{min-height:58px}
+/* controles que somem */
+.vc-controls-wrap{overflow:hidden;max-height:150px;opacity:1;
+  transition:max-height .38s ease,opacity .3s ease}
+.vc-stage.ctl-hidden .vc-controls-wrap{max-height:0;opacity:0;pointer-events:none}
+.vc-ctl-toggle{position:absolute;top:10px;right:10px;z-index:8;
+  border:1.5px solid rgba(244,241,230,.55);background:rgba(20,26,22,.72);
+  color:#f4f1e6;border-radius:999px;padding:8px 14px;font-weight:800;font-size:12.5px;
+  font-family:"IBM Plex Mono",monospace;min-height:38px;cursor:pointer;
+  backdrop-filter:blur(3px)}
+.vc-ctl-toggle:hover{border-color:#f4f1e6}
+.vc-stage.ctl-hidden .vc-ctl-toggle{background:rgba(20,26,22,.45);opacity:.75}
+.vc-stage.ctl-hidden .vc-ctl-toggle:hover{opacity:1}
+/* botão grande de som */
+.vc-sound-alert{position:absolute;z-index:9;left:50%;top:44%;
+  transform:translate(-50%,-50%);border:2px solid #1c2420;cursor:pointer;
+  background:var(--vc);color:#1c2420;border-radius:999px;padding:18px 30px;
+  font-size:clamp(17px,3.4vw,24px);font-weight:900;letter-spacing:-.01em;
+  box-shadow:5px 5px 0 rgba(0,0,0,.55);white-space:nowrap;
+  animation:vc-pulse 1s ease-in-out infinite alternate}
+.vc-sound-alert[hidden]{display:none}
+#vc-sound[aria-pressed="true"]{background:#f4f1e6;color:#1c2420}
+@media (prefers-reduced-motion:reduce){
+  .vc-darrow.on .vc-track,.vc-darrow.on .vc-packet,.vc-sound-alert{animation:none}
+  .vc-controls-wrap{transition:none}
+}
+/* tela cheia: o palco ocupa a tela toda e o diagrama é o herói */
+.vc-stage:fullscreen{height:100dvh;width:100%;margin:0;padding:18px 22px 14px}
+.vc-stage:fullscreen .vc-scene h3{font-size:clamp(24px,4.4vmin,44px);margin-bottom:8px;
+  max-width:none}
+.vc-stage:fullscreen .vc-diagram{gap:20px}
+.vc-stage:fullscreen .vc-dbox{font-size:clamp(16px,2.6vmin,24px);border-radius:18px}
+.vc-stage:fullscreen .vc-dbox .vc-dico{width:52px;height:52px;border-radius:14px}
+.vc-stage:fullscreen .vc-dbox .vc-dico svg{width:30px;height:30px}
+.vc-stage:fullscreen .vc-dbox .vc-dsub{font-size:13px}
+.vc-stage:fullscreen .vc-lane-label{width:130px;font-size:14px}
+.vc-stage:fullscreen .vc-caption{min-height:64px}
+.vc-stage:fullscreen .vc-caption p{font-size:clamp(16px,2.6vmin,23px)}
+.vc-stage:fullscreen .vc-step{font-size:16px}
+/* tela cheia em pé (celular): trilhas viram colunas, fluxo de cima para baixo */
+@media (orientation:portrait){
+  .vc-stage:fullscreen{padding:14px 14px 12px}
+  .vc-stage:fullscreen .vc-top{display:flex}
+  .vc-stage:fullscreen .vc-scene h3{font-size:clamp(22px,6vw,34px);
+    white-space:normal;margin-bottom:10px}
+  .vc-stage:fullscreen .vc-diagram{flex-direction:row;gap:12px;align-items:stretch}
+  .vc-stage:fullscreen .vc-lane{flex:1;flex-direction:column;gap:8px;height:auto}
+  .vc-stage:fullscreen .vc-lane-label{width:auto;justify-content:center;
+    text-align:center;font-size:12px}
+  .vc-stage:fullscreen .vc-lane-flow{flex:1;flex-direction:column;min-height:0}
+  .vc-stage:fullscreen .vc-dbox{font-size:clamp(14px,4vw,19px);padding:10px 8px;
+    min-height:0}
+  .vc-stage:fullscreen .vc-dbox .vc-dico{width:42px;height:42px}
+  .vc-stage:fullscreen .vc-darrow{width:22px;height:34px;align-self:center}
+  .vc-stage:fullscreen .vc-darrow .vc-track{left:50%;right:auto;top:0;bottom:9px;
+    width:3px;height:auto;transform:translateX(-50%);
+    background:repeating-linear-gradient(180deg,rgba(244,241,230,.35) 0 6px,transparent 6px 12px)}
+  .vc-stage:fullscreen .vc-darrow.on .vc-track{
+    background:repeating-linear-gradient(180deg,var(--vc) 0 6px,transparent 6px 12px);
+    animation:vc-flow-v .55s linear infinite}
+  @keyframes vc-flow-v{to{background-position:0 12px}}
+  .vc-stage:fullscreen .vc-darrow b{right:auto;left:50%;top:auto;bottom:-4px;
+    transform:translateX(-50%) rotate(90deg)}
+  .vc-stage:fullscreen .vc-darrow .vc-packet{left:50%;top:0;margin:-4.5px 0 0 -4.5px}
+  .vc-stage:fullscreen .vc-darrow.on .vc-packet{animation:vc-packet-v 1.15s ease-in-out infinite}
+  @keyframes vc-packet-v{0%{top:0;opacity:0}18%{opacity:1}82%{opacity:1}
+    100%{top:calc(100% - 14px);opacity:0}}
+  .vc-stage:fullscreen .vc-caption{height:auto;min-height:62px}
+  .vc-stage:fullscreen .vc-caption p{font-size:16px;line-height:1.4}
+  .vc-stage:fullscreen .vc-host>span:last-child{display:inline}
+}
+/* celular (palco embutido 16:9): diagrama centrado, legenda legível */
+@media (max-width:680px){
+  .vc-stage .vc-diagram{gap:6px;margin:2px 0 4px}
+  .vc-stage .vc-lane{height:auto;flex:1}
+  .vc-stage .vc-dbox{font-size:clamp(10px,2.7vw,13px);padding:6px 4px;gap:3px;
+    border-radius:11px}
+  .vc-stage .vc-dbox .vc-dico{width:24px;height:24px;border-radius:7px}
+  .vc-stage .vc-dbox .vc-dico svg{width:15px;height:15px}
+  .vc-stage .vc-dbox .vc-dsub{display:none}
+  .vc-stage .vc-darrow{width:20px;height:16px}
+  .vc-stage .vc-darrow b{font-size:15px}
+  .vc-stage .vc-step{font-size:11.5px;margin-top:3px}
+  .vc-stage .vc-caption{height:auto;min-height:46px}
+  .vc-stage .vc-host{flex-direction:column;gap:2px}
+  .vc-ctl-toggle{top:6px;right:6px;padding:6px 11px;min-height:34px;font-size:11.5px}
+  .vc-controls{flex-wrap:wrap}
+  .vc-stage:fullscreen .vc-controls{flex-wrap:nowrap}
+  .vc-stage:fullscreen .vc-dbox .vc-dsub{display:block}
+  .vc-stage:fullscreen .vc-host{flex-direction:row}
+}
+
+/* v2.10.3 minimalismo: assistindo, só o palco e um menu */
+body[data-area="video"] .top-search,
+body[data-area="video"] .top-grafo,
+body[data-area="video"] .top-cast,
+body[data-area="video"] .top-share,
+body[data-area="video"] .lang-switch,
+body[data-area="video"] .theme-switch{display:none!important}
+body[data-area="video"] .topbar-in{padding:7px 12px;gap:10px;flex-wrap:nowrap}
+body[data-area="video"] .brand{font-size:15px;margin-right:auto}
+#view-podcast.is-video .pc-mode-bar{display:none}
+.vc-kit-toggle{display:inline-flex;align-items:center;gap:8px;margin-top:12px;
+  border:1.5px dashed var(--ink);background:transparent;color:var(--muted);
+  border-radius:999px;padding:9px 16px;font-weight:750;font-size:13px;
+  min-height:42px;cursor:pointer}
+.vc-kit-toggle:hover{color:var(--ink)}
+.vc-kit[hidden]{display:none}
+
+/* v2.10.3 palco embutido no celular: alto o bastante para o diagrama respirar */
+@media (max-width:680px){
+  .vc-stage{aspect-ratio:auto;height:min(74dvh,660px);min-height:440px}
+  .vc-stage .vc-scene h3{padding-right:112px}
+  .vc-stage .vc-dbox{font-size:clamp(11.5px,3.1vw,14.5px);padding:8px 5px;gap:5px}
+  .vc-stage .vc-dbox .vc-dico{width:32px;height:32px;border-radius:9px}
+  .vc-stage .vc-dbox .vc-dico svg{width:19px;height:19px}
+  .vc-stage .vc-lane-label{width:52px;font-size:9px}
+  .vc-stage .vc-step{font-size:12.5px}
+  .vc-stage .vc-caption p{font-size:13.5px}
+}
+@media (max-width:680px) and (max-height:700px){
+  .vc-stage{height:min(80dvh,660px);min-height:400px}
+}
+
+/* v2.10.3 celular em pé: trilhas em colunas também no palco embutido */
+@media (max-width:680px){
+  .vc-stage .vc-diagram{flex-direction:row;gap:10px;align-items:stretch}
+  .vc-stage .vc-lane{flex:1;flex-direction:column;gap:7px;height:auto}
+  .vc-stage .vc-lane-label{width:auto;justify-content:center;text-align:center;
+    font-size:10.5px}
+  .vc-stage .vc-lane-flow{flex:1;flex-direction:column;min-height:0}
+  .vc-stage .vc-dbox{font-size:clamp(12.5px,3.6vw,15.5px);padding:8px 6px;gap:4px;
+    min-height:0}
+  .vc-stage .vc-dbox .vc-dsub{display:block;font-size:10px}
+  .vc-stage .vc-darrow{width:20px;height:26px;align-self:center}
+  .vc-stage .vc-darrow .vc-track{left:50%;right:auto;top:0;bottom:8px;width:3px;
+    height:auto;transform:translateX(-50%);
+    background:repeating-linear-gradient(180deg,rgba(244,241,230,.35) 0 6px,transparent 6px 12px)}
+  .vc-stage .vc-darrow.on .vc-track{
+    background:repeating-linear-gradient(180deg,var(--vc) 0 6px,transparent 6px 12px);
+    animation:vc-flow-v .55s linear infinite}
+  .vc-stage .vc-darrow b{right:auto;left:50%;top:auto;bottom:-3px;font-size:16px;
+    transform:translateX(-50%) rotate(90deg)}
+  .vc-stage .vc-darrow .vc-packet{left:50%;top:0;margin:-4.5px 0 0 -4.5px}
+  .vc-stage .vc-darrow.on .vc-packet{animation:vc-packet-v 1.15s ease-in-out infinite}
+}
+
+@media (max-width:680px){
+  .vc-stage .vc-scene h3{white-space:normal;overflow:visible;text-overflow:clip;
+    font-size:17.5px;line-height:1.2}
+}
 </style>
 </head>
 <body>
@@ -2332,7 +2526,7 @@ html[data-theme="dark"] .pc-future-formats .ff-audio{color:#f0b269}
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.10.2 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.10.3 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
   <div class="side-lang-wrap">
     <div id="side-lang-menu" hidden role="menu" aria-label="Idioma / Language / Idioma">
       <button type="button" data-lang="pt" role="menuitemradio" aria-checked="true"><span>Português (Brasil)</span><span class="lang-check">✓</span></button>
@@ -3131,14 +3325,14 @@ html[data-theme="dark"] .pc-future-formats .ff-audio{color:#f0b269}
       <h2 id="pc-title">Rosetta Cast: um assunto por episódio</h2>
       <p id="pc-lead"></p>
     </div>
-    <audio id="pc-audio" preload="metadata"></audio>
+    <audio id="pc-audio" preload="metadata" playsinline></audio>
     <div id="podcast-app"></div>
   </section>
 
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, três nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button></span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.10.2 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.10.3 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a></span>
   </footer>
 </main>
@@ -6258,7 +6452,7 @@ var T_ES={
 "Com IA":"Con IA",
 "arquiteturas clássicas, bloco a bloco":"arquitecturas clásicas, bloque a bloque",
 "o modelo entra no desenho: RAG, agente e documentos":"el modelo entra en el diseño: RAG, agente y documentos",
-"versão 2.10.2 · Changelog":"versión 2.10.2 · Changelog",
+"versão 2.10.3 · Changelog":"versión 2.10.3 · Changelog",
 "Mapa mental das equivalências":"Mapa mental de las equivalencias",
 "As <b>54 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista.":"Las <b>54 equivalencias</b> como un grafo, al estilo de Obsidian: cada <b>servicio</b> es un nodo coloreado por su nube, cada <b>categoría</b> es un nodo más grande, y las líneas conectan a quienes hacen el mismo trabajo. <b>Arrastra</b> los nodos, haz <b>zoom</b>, <b>busca</b> un nombre y pasa el mouse sobre un servicio para ver su vecindario, y <b>haz clic en el nodo para ir directo a su página</b> — su lección, o su fila en el mapa de las 3 nubes. Es el diccionario entero de una vez, para ver el dibujo, no solo la lista.",
 "<b>Como ler o desenho:</b> serviço que aparece em <b>duas categorias</b> (o AWS ElastiCache, por exemplo, é banco de dados e open source) vira um nó só, com duas linhas tracejadas — é o grafo mostrando que a fronteira entre categorias é borrada. E onde uma nuvem <b>não tem equivalente nativo</b>, o nó simplesmente não existe: a ausência também é informação.":"<b>Cómo leer el dibujo:</b> un servicio que aparece en <b>dos categorías</b> (AWS ElastiCache, por ejemplo, es base de datos y open source) se convierte en un solo nodo, con dos líneas punteadas — es el grafo mostrando que la frontera entre categorías es borrosa. Y donde una nube <b>no tiene equivalente nativo</b>, el nodo simplemente no existe: la ausencia también es información.",
@@ -8965,7 +9159,7 @@ var STATIC_EN=[
  ["#view-cheat .sec-head p",0,"Everyday commands in both dialects. Notice the pattern: <b>aws &lt;service&gt; &lt;verb&gt;</b> on one side, <b>az &lt;service&gt; &lt;verb&gt;</b> on the other."],
  ["footer > span",0,"Made for learning by comparing: same concept, three names."],
  ["footer > span",1,"Inspired by <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References, blogs and official sources →</button>"],
- ["#app-version",0,"Rosetta Cloud · version 2.10.2 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · version 2.10.3 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> in its own cloud, in a new tab. Official docs, blogs and comparisons live in <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References →</button> · Prefer to see the shape? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mind map graph →</button>"],
  ["#table-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> on AWS or Azure, in a new tab."],
  ["#view-referencias .sec-head h2",0,"References"],
@@ -9112,7 +9306,7 @@ var STATIC_ES=[
  ["#view-cheat .sec-head p",0,"Los comandos del día a día en los dos dialectos. Fíjate en el patrón: <b>aws &lt;servicio&gt; &lt;verbo&gt;</b> de un lado, <b>az &lt;servicio&gt; &lt;verbo&gt;</b> del otro."],
  ["footer > span",0,"Hecho para estudiar comparando: mismo concepto, tres nombres."],
  ["footer > span",1,"Inspirado en <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias, blogs y fuentes oficiales →</button>"],
- ["#app-version",0,"Rosetta Cloud · versión 2.10.2 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · versión 2.10.3 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en su propia nube, en una pestaña nueva. La documentación, los blogs y los comparativos oficiales están en <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias →</button> · ¿Prefieres ver el dibujo? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mapa mental en grafo →</button>"],
  ["#table-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en AWS o en Azure, en una pestaña nueva."],
  ["#view-referencias .sec-head h2",0,"Referencias"],
@@ -9206,7 +9400,7 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.10.2 · Changelog","version 2.10.2 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.10.3 · Changelog","version 2.10.3 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   $("side-lang-label").textContent=lang==="en"?"English":lang==="es"?"Español":"Português";
@@ -10080,6 +10274,24 @@ var CHANGELOG_TAGS={
   lancamento:{pt:"Lançamento",en:"Launch",es:"Lanzamiento"}
 };
 var CHANGELOG=[
+{v:"2.10.3",tag:"melhoria",
+ date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
+ title:{pt:"Vídeo com som, diagrama no centro e tela limpa",
+        en:"Video with sound, diagram in the center, clean screen",
+        es:"Video con sonido, diagrama en el centro y pantalla limpia"},
+ items:{
+  pt:["<b>Som garantido no vídeo:</b> o play agora carrega o <b>arquivo físico do episódio</b> antes de tocar e nunca fica mudo sem você pedir. Se o celular segurar a reprodução, aparece um botão grande <b>🔊 Toque para ativar o som</b> no palco — um toque e a <b>Bia</b> e o <b>Rafa</b> falam. Nos controles há também o botão <b>🔊/🔇</b> para ligar e desligar o som.",
+      "<b>O diagrama virou o herói do palco:</b> grande, <b>no centro da tela</b>, com componentes tipo Mermaid — cada caixa com <b>ícone, nome e detalhe</b> — ligados por <b>setas com a informação viajando</b> (tracejado andando e pacotinho) no ritmo da narração. Em <b>tela cheia com o celular em pé</b>, as trilhas viram <b>colunas</b> e o fluxo desce de cima para baixo, enchendo a tela; a <b>legenda</b> fica legível logo abaixo do diagrama, com a Bia e o Rafa ao lado.",
+      "<b>Controles que somem:</b> a barra de baixo se esconde sozinha depois de alguns segundos tocando, para a tela ficar limpa. Toque no palco ou no botão <b>⌄ Controles</b> para trazer de volta — e o mesmo botão esconde na hora.",
+      "<b>Minimalismo ao assistir:</b> no vídeo, as fileiras de botões do topo (Buscar, Mapa mental, Vídeo, Áudio, idioma e tema) somem — fica só o <b>menu ☰</b>, que guarda Áudio, Vídeo e idioma. O <b>Kit YouTube</b> também saiu da tela de assistir: virou um botão discreto abaixo do palco que abre o kit só quando você quer publicar."],
+  en:["<b>Sound guaranteed in video:</b> play now loads the <b>episode's physical file</b> before starting and never stays muted unless you ask. If the phone holds playback back, a big <b>🔊 Tap to turn the sound on</b> button appears on stage — one tap and <b>Bia</b> and <b>Rafa</b> speak. The controls also gained a <b>🔊/🔇</b> sound toggle.",
+      "<b>The diagram is now the hero of the stage:</b> large, <b>centered on screen</b>, with Mermaid-like components — each box with an <b>icon, name and detail</b> — connected by <b>arrows with information traveling</b> (moving dashes and a little packet) in step with the narration. In <b>fullscreen with the phone upright</b>, the lanes become <b>columns</b> and the flow runs top to bottom, filling the screen; <b>captions</b> stay readable right below the diagram, with Bia and Rafa beside them.",
+      "<b>Controls that disappear:</b> the bottom bar hides itself after a few seconds of playing, keeping the screen clean. Tap the stage or the <b>⌄ Controls</b> button to bring it back — and the same button hides it at once.",
+      "<b>Minimalism while watching:</b> in video, the top rows of buttons (Search, Mind map, Video, Audio, language and theme) are gone — only the <b>☰ menu</b> remains, holding Audio, Video and language. The <b>YouTube kit</b> also left the watch screen: it is now a discreet button below the stage that opens the kit only when you want to publish."],
+  es:["<b>Sonido garantizado en el video:</b> el play ahora carga el <b>archivo físico del episodio</b> antes de reproducir y nunca queda mudo sin que lo pidas. Si el celular frena la reproducción, aparece un botón grande <b>🔊 Toca para activar el sonido</b> en el escenario: un toque y <b>Bia</b> y <b>Rafa</b> hablan. Los controles también ganaron el botón <b>🔊/🔇</b> de sonido.",
+      "<b>El diagrama es ahora el héroe del escenario:</b> grande, <b>en el centro de la pantalla</b>, con componentes tipo Mermaid — cada caja con <b>icono, nombre y detalle</b> — unidos por <b>flechas con la información viajando</b> (guiones en movimiento y un paquetito) al ritmo de la narración. En <b>pantalla completa con el celular vertical</b>, los tramos se vuelven <b>columnas</b> y el flujo baja de arriba abajo, llenando la pantalla; los <b>subtítulos</b> quedan legibles justo debajo del diagrama, con Bia y Rafa al lado.",
+      "<b>Controles que desaparecen:</b> la barra de abajo se esconde sola tras unos segundos de reproducción, para dejar la pantalla limpia. Toca el escenario o el botón <b>⌄ Controles</b> para traerla de vuelta, y el mismo botón la esconde al instante.",
+      "<b>Minimalismo al mirar:</b> en el video desaparecen las filas de botones de arriba (Buscar, Mapa mental, Video, Audio, idioma y tema): queda solo el <b>menú ☰</b>, que guarda Audio, Video e idioma. El <b>Kit YouTube</b> también salió de la pantalla de reproducción: ahora es un botón discreto debajo del escenario que abre el kit solo cuando quieres publicar."]}},
 {v:"2.10.2",tag:"melhoria",
  date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
  title:{pt:"O palco do vídeo, inteiro na tela do celular",
@@ -11424,14 +11636,14 @@ function renderEntrevista(){
    capítulos, transcrição, assuntos futuros e sugestões via GitHub. */
 var PODCAST_EPISODES=[{"slug": "mensageria-kafka", "color": "#e08a4c", "related": [["lesson", 14], ["sd", 4], ["sd", 7]], "dur": {"pt": 187, "en": 172, "es": 162}, "pt": {"tag": "Mensageria · Apache Kafka", "title": "Mensageria com Kafka: fila, pub/sub ou rio de eventos?", "desc": "Quando a fila comum não basta: o log que guarda e deixa reler, o asterisco do Event Hubs na Azure e as armadilhas de ordenação e duplicidade.", "chapters": [["Fila entrega e apaga; Kafka guarda", [["Bia", "Bem-vindo ao Rosetta Cast, o podcast do Rosetta Cloud. Eu sou a Bia, e hoje a gente trata de mensageria com Kafka, comigo o Rafa."], ["Rafa", "Oi, Bia. E a pergunta que abre o episódio é a clássica: se eu já tenho uma fila, para que eu preciso de Kafka?"], ["Bia", "Porque são bichos diferentes. A fila, como o AWS SQS ou o Azure Service Bus, guarda uma tarefa, entrega para um worker e apaga. O Kafka é um log: ele guarda o evento por dias ou semanas, e vários sistemas podem reler o mesmo passado, cada um no seu ritmo."]]], ["Tópico, partição e offset", [["Rafa", "Na prática: o produtor escreve num tópico, que é dividido em partições. Cada evento ganha um número, o offset, dentro da partição. E cada grupo de consumidores anda no seu próprio ritmo, marcando até onde já leu."], ["Bia", "É isso que permite o replay. Subiu um sistema novo de recomendação? Ele volta o offset para o começo e relê o histórico de pedidos, nascendo atualizado, sem pedir nada para quem produziu."], ["Rafa", "Antifraude, relatório e recomendação bebendo da mesma fonte, sem um atrapalhar o outro. Numa fila comum, quem pegou a mensagem tirou ela do caminho dos outros."]]], ["O mesmo rio, nas três nuvens", [["Bia", "Nas nuvens, o par é este: na AWS, o Amazon MSK, que é o Apache Kafka gerenciado. No Google Cloud, o Managed Service for Apache Kafka, também Kafka de verdade, operado pelo Google."], ["Rafa", "E na Azure vem o asterisco que o site faz questão de mostrar: o Azure Event Hubs expõe um endpoint compatível com o protocolo Kafka. Seu produtor conecta sem reescrever, mas por baixo é o serviço da Azure, com os limites dele. Compatibilidade de protocolo não é o Kafka aberto rodando."], ["Bia", "E quando a fila basta? Se é tarefa, um consumidor, entrega uma vez e some, fila é mais simples e mais barata. Kafka entra quando o evento tem valor depois de entregue."]]], ["As armadilhas", [["Rafa", "Três armadilhas para fechar. Primeira: ordenação só existe dentro da partição. Se a ordem dos pedidos de um cliente importa, a chave da partição tem que ser o cliente."], ["Bia", "Segunda: duplicidade acontece. Reentrega é normal, então o consumidor precisa ser idempotente, capaz de processar o mesmo evento duas vezes sem cobrar duas vezes."], ["Rafa", "Terceira: o evento é um contrato. Mudou o formato sem avisar, quebrou todo mundo que relê o passado. Schema versionado não é burocracia, é o que mantém o rio navegável."], ["Bia", "Resumo do episódio: fila entrega tarefa; Kafka guarda o rio. O par para guardar é AWS MSK, Azure Event Hubs com endpoint Kafka e Google Managed Kafka. A lição completa está aqui no site, na pasta de open source. Até o próximo episódio."]]]]}, "en": {"tag": "Messaging · Apache Kafka", "title": "Messaging with Kafka: queue, pub/sub or a river of events?", "desc": "When a plain queue is not enough: the log that keeps events and lets you replay them, the asterisk on Azure Event Hubs, and the ordering and duplication traps.", "chapters": [["A queue delivers and deletes; Kafka keeps", [["Bia", "Welcome to Rosetta Cast, the Rosetta Cloud podcast. I am Bia, and today we are talking about messaging with Kafka, with Rafa joining me."], ["Rafa", "Hi, Bia. And the question that opens the episode is the classic one: if I already have a queue, why do I need Kafka?"], ["Bia", "Because they are different animals. A queue, like AWS SQS or Azure Service Bus, holds a task, delivers it to one worker and deletes it. Kafka is a log: it keeps the event for days or weeks, and many systems can replay the same past, each at its own pace."]]], ["Topic, partition and offset", [["Rafa", "In practice: the producer writes to a topic, which is split into partitions. Each event gets a number, the offset, inside its partition. And each consumer group moves at its own pace, marking how far it has read."], ["Bia", "That is what makes replay possible. A new recommendation system just launched? It rewinds the offset to the beginning and rereads the order history, starting out up to date, without asking anything of the producer."], ["Rafa", "Fraud detection, reporting and recommendations drinking from the same source, without stepping on each other. In a plain queue, whoever took the message removed it from everyone else's path."]]], ["The same river, in the three clouds", [["Bia", "In the clouds, the pairing goes like this: on AWS, Amazon MSK, which is managed Apache Kafka. On Google Cloud, the Managed Service for Apache Kafka, also real Kafka, operated by Google."], ["Rafa", "And on Azure comes the asterisk this site insists on showing: Azure Event Hubs exposes an endpoint compatible with the Kafka protocol. Your producer connects without a rewrite, but underneath it is Azure's own service, with its own limits. Protocol compatibility is not open-source Kafka running."], ["Bia", "And when is a queue enough? If it is a task, one consumer, deliver once and disappear, a queue is simpler and cheaper. Kafka comes in when the event still has value after delivery."]]], ["The traps", [["Rafa", "Three traps to close. First: ordering only exists inside a partition. If the order of one customer's orders matters, the partition key has to be the customer."], ["Bia", "Second: duplicates happen. Redelivery is normal, so the consumer must be idempotent, able to process the same event twice without charging twice."], ["Rafa", "Third: the event is a contract. Change the format without warning and you break everyone who replays the past. A versioned schema is not bureaucracy; it is what keeps the river navigable."], ["Bia", "Episode summary: a queue delivers tasks; Kafka keeps the river. The pairing to remember is AWS MSK, Azure Event Hubs with its Kafka endpoint, and Google Managed Kafka. The full lesson is here on the site, in the open-source folder. See you in the next episode."]]]]}, "es": {"tag": "Mensajería · Apache Kafka", "title": "Mensajería con Kafka: ¿cola, pub/sub o río de eventos?", "desc": "Cuando la cola común no alcanza: el log que guarda y deja releer, el asterisco de Event Hubs en Azure y las trampas de orden y duplicidad.", "chapters": [["La cola entrega y borra; Kafka guarda", [["Bia", "Bienvenidos a Rosetta Cast, el podcast de Rosetta Cloud. Soy Bia, y hoy hablamos de mensajería con Kafka, conmigo está Rafa."], ["Rafa", "Hola, Bia. Y la pregunta que abre el episodio es la clásica: si ya tengo una cola, ¿para qué necesito Kafka?"], ["Bia", "Porque son animales distintos. La cola, como AWS SQS o Azure Service Bus, guarda una tarea, la entrega a un trabajador y la borra. Kafka es un log: guarda el evento por días o semanas, y varios sistemas pueden releer el mismo pasado, cada uno a su ritmo."]]], ["Tema, partición y offset", [["Rafa", "En la práctica: el productor escribe en un tema, dividido en particiones. Cada evento recibe un número, el offset, dentro de la partición. Y cada grupo de consumidores avanza a su ritmo, marcando hasta dónde ya leyó."], ["Bia", "Eso es lo que permite el replay. ¿Subió un sistema nuevo de recomendación? Vuelve el offset al principio y relee el historial de pedidos, naciendo actualizado, sin pedirle nada a quien produjo."], ["Rafa", "Antifraude, reportes y recomendación bebiendo de la misma fuente, sin estorbarse. En una cola común, quien tomó el mensaje lo sacó del camino de los demás."]]], ["El mismo río, en las tres nubes", [["Bia", "En las nubes, el par es este: en AWS, Amazon MSK, que es Apache Kafka gestionado. En Google Cloud, el Managed Service for Apache Kafka, también Kafka de verdad, operado por Google."], ["Rafa", "Y en Azure viene el asterisco que el sitio se empeña en mostrar: Azure Event Hubs expone un endpoint compatible con el protocolo Kafka. Tu productor conecta sin reescribir, pero por debajo es el servicio de Azure, con sus límites. Compatibilidad de protocolo no es el Kafka abierto corriendo."], ["Bia", "¿Y cuándo alcanza la cola? Si es una tarea, un consumidor, entrega una vez y desaparece, la cola es más simple y más barata. Kafka entra cuando el evento tiene valor después de entregado."]]], ["Las trampas", [["Rafa", "Tres trampas para cerrar. Primera: el orden solo existe dentro de la partición. Si importa el orden de los pedidos de un cliente, la clave de partición tiene que ser el cliente."], ["Bia", "Segunda: la duplicidad pasa. La reentrega es normal, así que el consumidor debe ser idempotente, capaz de procesar el mismo evento dos veces sin cobrar dos veces."], ["Rafa", "Tercera: el evento es un contrato. Cambias el formato sin avisar y rompes a todos los que releen el pasado. Un esquema versionado no es burocracia: es lo que mantiene el río navegable."], ["Bia", "Resumen del episodio: la cola entrega tareas; Kafka guarda el río. El par para guardar es AWS MSK, Azure Event Hubs con endpoint Kafka y Google Managed Kafka. La lección completa está aquí en el sitio, en la carpeta de open source. Hasta el próximo episodio."]]]]}}, {"slug": "blueprint-delivery", "color": "#e8a7c8", "related": [["planta", 7], ["lesson", 13], ["sd", 4]], "dur": {"pt": 199, "en": 178, "es": 175}, "pt": {"tag": "Blueprint · sistema", "title": "Blueprint de delivery, tipo iFood: do pedido à porta", "desc": "Três lados ao mesmo tempo — cliente, restaurante e entregador —, o pedido como máquina de estados e o pico da sexta à noite sem perder ninguém.", "chapters": [["Três lados, um pedido", [["Bia", "Rosetta Cast no ar. Hoje a gente abre um blueprint inteiro e conversa sobre ele: o delivery de comida, tipo iFood, do pedido até a porta. Comigo, o Rafa."], ["Rafa", "Esse desenho é traiçoeiro porque tem três lados ao mesmo tempo: o cliente com fome, o restaurante com a cozinha cheia e o entregador na rua. E no meio, o pedido, que muda de estado o tempo todo."], ["Bia", "Recebido, preparando, saiu para entrega, entregue. O pedido é uma máquina de estados, e cada transição é um fato que alguém precisa saber na hora: o cliente no aplicativo, o restaurante na tela, o entregador no celular."]]], ["O pico do almoço e da sexta à noite", [["Rafa", "O primeiro problema é o pico. Meio-dia e sexta à noite, todo mundo pede junto. Se cada pedido bater direto no banco e no restaurante, o sistema cai justamente na hora de faturar."], ["Bia", "Por isso entra a fila de pedidos: AWS SQS de um lado, Azure Service Bus do outro. O aplicativo aceita o pedido, responde na hora e a fila entrega para a cozinha no ritmo dela. Pedido aceito não se perde, mesmo se um servidor cair no meio."], ["Rafa", "E antes do pedido, a busca: restaurante perto de você, com cardápio. Foto de prato vem da CDN, e o cardápio, que muda pouco e é lido o tempo todo, mora no cache: AWS ElastiCache, Azure Cache for Redis, Google Memorystore."]]], ["Despacho, mapa e pagamento", [["Bia", "Pedido pronto, quem leva? O despacho procura o entregador perto e livre, usando a localização em tempo real. Isso pede conexão aberta, WebSocket, para o mapa do cliente se mexer sem ficar perguntando ao servidor a cada segundo."], ["Rafa", "E o pagamento tem a sua própria armadilha: o cliente toca duas vezes no botão, a rede falha no meio, e ninguém pode cobrar duas vezes nem deixar o cupom ser usado de novo. A palavra aqui é idempotência: a mesma tentativa, repetida, produz um efeito só."], ["Bia", "A cada mudança de estado, um push avisa o cliente: AWS SNS, Azure Notification Hubs. O silêncio é o que faz a pessoa cancelar o pedido e ligar para o restaurante."]]], ["Onde esse desenho quebra", [["Rafa", "Onde quebra? O restaurante aceita e não prepara, o entregador aceita e some, o cardápio em cache mostra um preço velho. Arquitetura boa não evita o mundo real; ela detecta rápido e tem um plano: timeout, reatribuição e invalidação de cache."], ["Bia", "O desenho é um só, e cada bloco tem três nomes: fila, cache, push, mapas e login dos três perfis. A planta completa, bloco a bloco nas três nuvens, está na área de Plantas aqui do site."], ["Rafa", "E repare: nenhum bloco entrou por moda. Cada um existe porque um problema apareceu: distância, pico ou falha. Se o seu sistema ainda não tem o problema, o bloco pode esperar."], ["Bia", "Fica a frase do episódio: em delivery, o sistema não entrega comida, entrega confiança nos estados do pedido. Até o próximo Rosetta Cast."]]]]}, "en": {"tag": "Blueprint · system", "title": "Food delivery blueprint, iFood-style: from order to door", "desc": "Three sides at once — customer, restaurant and courier — the order as a state machine, and the Friday-night peak without losing anyone.", "chapters": [["Three sides, one order", [["Bia", "Rosetta Cast is on. Today we open a whole blueprint and talk through it: food delivery, iFood-style, from the order to the door. With me, Rafa."], ["Rafa", "This design is tricky because it has three sides at the same time: the hungry customer, the restaurant with a full kitchen, and the courier on the street. And in the middle, the order, changing state all the time."], ["Bia", "Received, preparing, out for delivery, delivered. The order is a state machine, and each transition is a fact someone needs to know immediately: the customer in the app, the restaurant on its screen, the courier on their phone."]]], ["The lunch and Friday-night peak", [["Rafa", "The first problem is the peak. Noon and Friday night, everyone orders at once. If every order hits the database and the restaurant directly, the system falls exactly when it should be making money."], ["Bia", "That is why the order queue comes in: AWS SQS on one side, Azure Service Bus on the other. The app accepts the order, answers right away, and the queue delivers to the kitchen at its pace. An accepted order is never lost, even if a server dies in the middle."], ["Rafa", "And before the order, the search: restaurants near you, with menus. Dish photos come from the CDN, and the menu, which changes rarely and is read constantly, lives in the cache: AWS ElastiCache, Azure Cache for Redis, Google Memorystore."]]], ["Dispatch, map and payment", [["Bia", "Order ready, who takes it? Dispatch looks for the courier who is near and free, using real-time location. That calls for an open connection, WebSocket, so the customer's map moves without asking the server every second."], ["Rafa", "And payment has its own trap: the customer taps the button twice, the network fails halfway, and nobody can charge twice or let the coupon be used again. The word here is idempotency: the same attempt, repeated, produces a single effect."], ["Bia", "At every state change, a push tells the customer: AWS SNS, Azure Notification Hubs. Silence is what makes people cancel the order and call the restaurant."]]], ["Where this design breaks", [["Rafa", "Where does it break? The restaurant accepts and does not prepare, the courier accepts and vanishes, the cached menu shows an old price. Good architecture does not avoid the real world; it detects fast and has a plan: timeout, reassignment and cache invalidation."], ["Bia", "The design is one, and each block has three names: queue, cache, push, maps and login for the three profiles. The full blueprint, block by block across the three clouds, is in the Blueprints area here on the site."], ["Rafa", "And notice: no block got in by fashion. Each one exists because a problem showed up: distance, peak or failure. If your system does not have the problem yet, the block can wait."], ["Bia", "The line of the episode: in delivery, the system does not deliver food, it delivers trust in the order's states. See you on the next Rosetta Cast."]]]]}, "es": {"tag": "Plano · sistema", "title": "Plano de delivery, tipo iFood: del pedido a la puerta", "desc": "Tres lados al mismo tiempo — cliente, restaurante y repartidor —, el pedido como máquina de estados y el pico del viernes a la noche sin perder a nadie.", "chapters": [["Tres lados, un pedido", [["Bia", "Rosetta Cast al aire. Hoy abrimos un plano entero y conversamos sobre él: el delivery de comida, tipo iFood, del pedido hasta la puerta. Conmigo, Rafa."], ["Rafa", "Este diseño es traicionero porque tiene tres lados al mismo tiempo: el cliente con hambre, el restaurante con la cocina llena y el repartidor en la calle. Y en el medio, el pedido, que cambia de estado todo el tiempo."], ["Bia", "Recibido, preparando, salió para entrega, entregado. El pedido es una máquina de estados, y cada transición es un hecho que alguien necesita saber al instante: el cliente en la aplicación, el restaurante en su pantalla, el repartidor en el celular."]]], ["El pico del almuerzo y del viernes", [["Rafa", "El primer problema es el pico. Mediodía y viernes a la noche, todos piden juntos. Si cada pedido golpea directo la base de datos y el restaurante, el sistema cae justo a la hora de facturar."], ["Bia", "Por eso entra la cola de pedidos: AWS SQS de un lado, Azure Service Bus del otro. La aplicación acepta el pedido, responde al instante y la cola entrega a la cocina a su ritmo. Un pedido aceptado no se pierde, aunque un servidor caiga en el medio."], ["Rafa", "Y antes del pedido, la búsqueda: restaurantes cerca de ti, con menú. La foto del plato viene de la CDN, y el menú, que cambia poco y se lee todo el tiempo, vive en la caché: AWS ElastiCache, Azure Cache for Redis, Google Memorystore."]]], ["Despacho, mapa y pago", [["Bia", "Pedido listo, ¿quién lo lleva? El despacho busca al repartidor cerca y libre, usando la ubicación en tiempo real. Eso pide conexión abierta, WebSocket, para que el mapa del cliente se mueva sin preguntarle al servidor cada segundo."], ["Rafa", "Y el pago tiene su propia trampa: el cliente toca dos veces el botón, la red falla en el medio, y nadie puede cobrar dos veces ni dejar que el cupón se use de nuevo. La palabra aquí es idempotencia: el mismo intento, repetido, produce un solo efecto."], ["Bia", "En cada cambio de estado, un push avisa al cliente: AWS SNS, Azure Notification Hubs. El silencio es lo que hace que la persona cancele el pedido y llame al restaurante."]]], ["Dónde se rompe este diseño", [["Rafa", "¿Dónde se rompe? El restaurante acepta y no prepara, el repartidor acepta y desaparece, el menú en caché muestra un precio viejo. Una buena arquitectura no evita el mundo real; detecta rápido y tiene un plan: timeout, reasignación e invalidación de caché."], ["Bia", "El diseño es uno solo, y cada bloque tiene tres nombres: cola, caché, push, mapas y login de los tres perfiles. El plano completo, bloque a bloque en las tres nubes, está en el área de Planos aquí del sitio."], ["Rafa", "Y fíjate: ningún bloque entró por moda. Cada uno existe porque apareció un problema: distancia, pico o falla. Si tu sistema todavía no tiene el problema, el bloque puede esperar."], ["Bia", "Queda la frase del episodio: en delivery, el sistema no entrega comida, entrega confianza en los estados del pedido. Hasta el próximo Rosetta Cast."]]]]}}, {"slug": "cache-redis", "color": "#f2c879", "related": [["lesson", 13], ["sd", 2]], "dur": {"pt": 161, "en": 148, "es": 149}, "pt": {"tag": "Dados · cache", "title": "Cache, tipo Redis: rápido sem virar fonte da verdade", "desc": "Cache-aside, TTL e invalidação na prática — e por que AWS ElastiCache, Azure Cache for Redis e Google Memorystore são o mesmo bloco com três nomes.", "chapters": [["A mesma pergunta, mil vezes", [["Bia", "Bem-vindo ao Rosetta Cast. Hoje o assunto é cache, tipo Redis: a resposta pronta guardada em memória. Comigo, o Rafa."], ["Rafa", "O problema é simples de ver: a página do produto em promoção é a mesma para todo mundo, mas cada visita faz a mesma consulta no banco. O banco vira o gargalo respondendo a mesma pergunta mil vezes."], ["Bia", "O cache entra no meio: a primeira visita consulta o banco e guarda a resposta na memória. As próximas respondem em milissegundos, sem tocar no banco. Isso é o padrão cache-aside, o mais comum de todos."]]], ["TTL, invalidação e a manada", [["Rafa", "A pergunta difícil não é guardar, é esquecer. O preço mudou, e o cache continua mostrando o velho. Duas saídas: o TTL, um prazo de validade depois do qual a resposta expira sozinha, e a invalidação ativa, quando quem mudou o dado apaga a cópia."], ["Bia", "E tem a manada: a chave expira bem no pico, mil requisições percebem ao mesmo tempo e todas correm para o banco juntas. A defesa é deixar uma só recalcular, ou renovar antes de expirar."], ["Rafa", "Regra de bolso: dado que muda pouco, é lido muito e tolera alguns segundos de atraso é candidato a cache. Saldo de conta e estoque da última unidade, nem pensar."]]], ["Além do cache", [["Bia", "O Redis faz mais do que cache: sessão de login com expiração, ranking em tempo real, contador para rate limiting, fila simples. É uma estrutura de dados em memória, não só um armário de respostas."], ["Rafa", "Mas atenção ao limite: memória é cara e volátil. Cache não é fonte da verdade. Se o nó cair, o sistema tem que continuar de pé, só que mais lento, buscando no banco."], ["Bia", "Quem trata cache como banco descobre isso no pior dia: o da promoção, com o cache frio e todo mundo chegando junto."]]], ["O mesmo bloco, três nomes", [["Rafa", "Nas nuvens, o par é dos mais honestos do site: AWS ElastiCache, com Redis, Valkey ou Memcached; Azure Cache for Redis; e Google Memorystore. Mesmo protocolo, mesmos comandos, mesma conversa com a sua aplicação."], ["Bia", "O que muda é a operação: cluster, réplica, failover e preço. O conceito, você aprende uma vez e leva para qualquer nuvem."], ["Rafa", "Resumo: cache é a arte de não perguntar duas vezes, sabendo exatamente quando a resposta envelhece."], ["Bia", "A lição completa, com a cena animada do hit e do miss, está na pasta de open source aqui do site. Até o próximo episódio."]]]]}, "en": {"tag": "Data · cache", "title": "Cache, Redis-style: fast without becoming the source of truth", "desc": "Cache-aside, TTL and invalidation in practice — and why AWS ElastiCache, Azure Cache for Redis and Google Memorystore are the same block with three names.", "chapters": [["The same question, a thousand times", [["Bia", "Welcome to Rosetta Cast. Today's topic is cache, Redis-style: the ready answer kept in memory. With me, Rafa."], ["Rafa", "The problem is easy to see: the page of the product on sale is the same for everyone, but every visit runs the same query against the database. The database becomes the bottleneck answering the same question a thousand times."], ["Bia", "The cache steps in between: the first visit queries the database and keeps the answer in memory. The next ones answer in milliseconds, without touching the database. That is the cache-aside pattern, the most common of all."]]], ["TTL, invalidation and the stampede", [["Rafa", "The hard question is not storing, it is forgetting. The price changed, and the cache keeps showing the old one. Two ways out: the TTL, an expiration deadline after which the answer expires on its own, and active invalidation, when whoever changed the data deletes the copy."], ["Bia", "And there is the stampede: the key expires right at the peak, a thousand requests notice at the same time and all run to the database together. The defense is letting only one recompute, or refreshing before it expires."], ["Rafa", "Rule of thumb: data that changes rarely, is read a lot and tolerates a few seconds of staleness is a cache candidate. Account balance and last-unit stock, no way."]]], ["Beyond the cache", [["Bia", "Redis does more than cache: login sessions with expiration, real-time rankings, counters for rate limiting, simple queues. It is a data structure in memory, not just a cabinet of answers."], ["Rafa", "But mind the limit: memory is expensive and volatile. Cache is not the source of truth. If the node falls, the system must stay up, only slower, fetching from the database."], ["Bia", "Whoever treats cache as a database finds out on the worst day: sale day, with a cold cache and everyone arriving at once."]]], ["The same block, three names", [["Rafa", "In the clouds, this pairing is one of the most honest on the site: AWS ElastiCache, with Redis, Valkey or Memcached; Azure Cache for Redis; and Google Memorystore. Same protocol, same commands, same conversation with your application."], ["Bia", "What changes is operations: cluster, replicas, failover and price. The concept, you learn once and carry to any cloud."], ["Rafa", "Summary: caching is the art of not asking twice, while knowing exactly when the answer grows old."], ["Bia", "The full lesson, with the animated hit-and-miss scene, is in the open-source folder here on the site. See you in the next episode."]]]]}, "es": {"tag": "Datos · caché", "title": "Caché, tipo Redis: rápida sin volverse fuente de verdad", "desc": "Cache-aside, TTL e invalidación en la práctica, y por qué AWS ElastiCache, Azure Cache for Redis y Google Memorystore son el mismo bloque con tres nombres.", "chapters": [["La misma pregunta, mil veces", [["Bia", "Bienvenidos a Rosetta Cast. Hoy el tema es la caché, tipo Redis: la respuesta lista guardada en memoria. Conmigo, Rafa."], ["Rafa", "El problema es fácil de ver: la página del producto en promoción es la misma para todos, pero cada visita hace la misma consulta en la base de datos. La base se vuelve el cuello de botella respondiendo la misma pregunta mil veces."], ["Bia", "La caché entra en el medio: la primera visita consulta la base y guarda la respuesta en memoria. Las siguientes responden en milisegundos, sin tocar la base. Ese es el patrón cache-aside, el más común de todos."]]], ["TTL, invalidación y la manada", [["Rafa", "La pregunta difícil no es guardar, es olvidar. El precio cambió, y la caché sigue mostrando el viejo. Dos salidas: el TTL, un plazo de validez tras el cual la respuesta vence sola, y la invalidación activa, cuando quien cambió el dato borra la copia."], ["Bia", "Y está la manada: la clave vence justo en el pico, mil peticiones se dan cuenta al mismo tiempo y todas corren juntas a la base. La defensa es dejar que una sola recalcule, o renovar antes de que venza."], ["Rafa", "Regla práctica: dato que cambia poco, se lee mucho y tolera unos segundos de atraso es candidato a caché. Saldo de cuenta y stock de la última unidad, ni pensarlo."]]], ["Más allá de la caché", [["Bia", "Redis hace más que caché: sesión de login con expiración, ranking en tiempo real, contador para rate limiting, cola simple. Es una estructura de datos en memoria, no solo un armario de respuestas."], ["Rafa", "Pero atención al límite: la memoria es cara y volátil. La caché no es fuente de verdad. Si el nodo cae, el sistema tiene que seguir en pie, solo que más lento, buscando en la base."], ["Bia", "Quien trata la caché como base de datos lo descubre el peor día: el de la promoción, con la caché fría y todos llegando juntos."]]], ["El mismo bloque, tres nombres", [["Rafa", "En las nubes, este par es de los más honestos del sitio: AWS ElastiCache, con Redis, Valkey o Memcached; Azure Cache for Redis; y Google Memorystore. Mismo protocolo, mismos comandos, misma conversación con tu aplicación."], ["Bia", "Lo que cambia es la operación: clúster, réplicas, failover y precio. El concepto lo aprendes una vez y lo llevas a cualquier nube."], ["Rafa", "Resumen: la caché es el arte de no preguntar dos veces, sabiendo exactamente cuándo envejece la respuesta."], ["Bia", "La lección completa, con la escena animada del hit y el miss, está en la carpeta de open source aquí del sitio. Hasta el próximo episodio."]]]]}}, {"slug": "kubernetes-tres-nuvens", "color": "#7fb069", "related": [["lesson", 0], ["view", "animacao"]], "dur": {"pt": 162, "en": 151, "es": 148}, "pt": {"tag": "Computação · Kubernetes", "title": "Kubernetes nas três nuvens: AWS EKS, Azure AKS e Google GKE", "desc": "O pod cai às três da manhã e ninguém acorda: réplicas, autoscaling e o que muda — e o que não muda — entre os três Kubernetes gerenciados.", "chapters": [["Um pod cai, ninguém acorda", [["Bia", "Rosetta Cast no ar. Hoje: Kubernetes nas três nuvens, AWS EKS, Azure AKS e Google GKE. Comigo, o Rafa."], ["Rafa", "A cena clássica: às três da manhã, um container da sua loja morre. Sem Kubernetes, alguém acorda. Com ele, o sistema percebe que faltou uma réplica e sobe outra sozinho. É o self-healing."], ["Bia", "Você declara o estado desejado: quero cinco réplicas desta aplicação. O Kubernetes compara o desejo com a realidade o tempo todo e corrige a diferença. Publicar versão nova é o mesmo mecanismo: pods novos sobem, os antigos saem um a um, e o cliente nem percebe."]]], ["Escalar sem trocar de máquina", [["Rafa", "No pico, o autoscaler sobe mais pods; quando o tráfego cai, ele devolve. Mas atenção: pod não é máquina. Se faltar nó, o cluster precisa crescer também, e isso é outra engrenagem."], ["Bia", "E o detalhe que decide a fatura: requests e limits. Declarar quanto de CPU e memória cada pod precisa é o que permite empacotar bem os nós, sem um vizinho barulhento roubar o recurso do outro."], ["Rafa", "Kubernetes mal dimensionado é só uma máquina virtual cara com YAML em volta."]]], ["O que muda entre EKS, AKS e GKE", [["Bia", "O que é igual: o Kubernetes aberto, os mesmos manifestos, o mesmo kubectl. Sua aplicação não sabe em qual nuvem está."], ["Rafa", "O que muda é tudo em volta: identidade, rede, como o cluster conversa com o balanceador, o registro de imagens e os segredos. No Google GKE, o modo Autopilot cuida até dos nós por você. No AWS EKS e no Azure AKS, você escolhe quanto quer operar."], ["Bia", "É a lição do site em forma de episódio: equivalente é o papel, não a promessa de migração sem dor. O YAML viaja; a identidade e a rede, nem tanto."]]], ["Quando não usar", [["Rafa", "E quando não usar Kubernetes? Se é uma função que roda de vez em quando, serverless resolve sem cluster. Se é um container só, sem orquestração, os serviços de container gerenciado são mais simples."], ["Bia", "Kubernetes paga o custo dele quando há muitas aplicações, tráfego que oscila e um time que quer o mesmo modelo de operação em qualquer nuvem."], ["Rafa", "Resumo: EKS, AKS e GKE são o mesmo maestro com três uniformes. Aprenda o maestro uma vez."], ["Bia", "A animação do pod caindo e do tráfego explodindo, lado a lado nas nuvens, está aqui no site. Até o próximo Rosetta Cast."]]]]}, "en": {"tag": "Compute · Kubernetes", "title": "Kubernetes in the three clouds: AWS EKS, Azure AKS and Google GKE", "desc": "A pod falls at three in the morning and nobody wakes up: replicas, autoscaling, and what changes — and what does not — between the three managed Kubernetes services.", "chapters": [["A pod falls, nobody wakes up", [["Bia", "Rosetta Cast is on. Today: Kubernetes in the three clouds, AWS EKS, Azure AKS and Google GKE. With me, Rafa."], ["Rafa", "The classic scene: at three in the morning, one of your store's containers dies. Without Kubernetes, someone wakes up. With it, the system notices a replica is missing and starts another one on its own. That is self-healing."], ["Bia", "You declare the desired state: I want five replicas of this application. Kubernetes compares desire with reality all the time and fixes the difference. Publishing a new version is the same mechanism: new pods come up, old ones leave one by one, and the customer never notices."]]], ["Scaling without swapping machines", [["Rafa", "At the peak, the autoscaler adds more pods; when traffic drops, it gives them back. But careful: a pod is not a machine. If nodes run out, the cluster must grow too, and that is a different gear."], ["Bia", "And the detail that decides the bill: requests and limits. Declaring how much CPU and memory each pod needs is what lets you pack nodes well, without a noisy neighbor stealing resources from the others."], ["Rafa", "Poorly sized Kubernetes is just an expensive virtual machine with YAML around it."]]], ["What changes between EKS, AKS and GKE", [["Bia", "What stays the same: open-source Kubernetes, the same manifests, the same kubectl. Your application does not know which cloud it is on."], ["Rafa", "What changes is everything around it: identity, networking, how the cluster talks to the load balancer, the image registry and secrets. On Google GKE, Autopilot mode even takes care of the nodes for you. On AWS EKS and Azure AKS, you choose how much you want to operate."], ["Bia", "It is this site's lesson in episode form: equivalent means the same role, not a promise of painless migration. The YAML travels; identity and networking, not so much."]]], ["When not to use it", [["Rafa", "And when should you not use Kubernetes? If it is a function that runs now and then, serverless solves it without a cluster. If it is a single container, no orchestration, managed container services are simpler."], ["Bia", "Kubernetes pays for itself when there are many applications, traffic that swings, and a team that wants the same operating model in any cloud."], ["Rafa", "Summary: EKS, AKS and GKE are the same conductor in three uniforms. Learn the conductor once."], ["Bia", "The animation of the pod falling and traffic exploding, side by side across the clouds, is here on the site. See you on the next Rosetta Cast."]]]]}, "es": {"tag": "Cómputo · Kubernetes", "title": "Kubernetes en las tres nubes: AWS EKS, Azure AKS y Google GKE", "desc": "Un pod cae a las tres de la mañana y nadie se despierta: réplicas, autoescalado y qué cambia — y qué no — entre los tres Kubernetes gestionados.", "chapters": [["Un pod cae, nadie se despierta", [["Bia", "Rosetta Cast al aire. Hoy: Kubernetes en las tres nubes, AWS EKS, Azure AKS y Google GKE. Conmigo, Rafa."], ["Rafa", "La escena clásica: a las tres de la mañana, un contenedor de tu tienda muere. Sin Kubernetes, alguien se despierta. Con él, el sistema nota que falta una réplica y sube otra solo. Es el self-healing."], ["Bia", "Declaras el estado deseado: quiero cinco réplicas de esta aplicación. Kubernetes compara el deseo con la realidad todo el tiempo y corrige la diferencia. Publicar una versión nueva es el mismo mecanismo: los pods nuevos suben, los viejos salen uno a uno, y el cliente ni lo nota."]]], ["Escalar sin cambiar de máquina", [["Rafa", "En el pico, el autoescalador sube más pods; cuando el tráfico baja, los devuelve. Pero atención: un pod no es una máquina. Si faltan nodos, el clúster también tiene que crecer, y eso es otro engranaje."], ["Bia", "Y el detalle que decide la factura: requests y limits. Declarar cuánta CPU y memoria necesita cada pod es lo que permite empaquetar bien los nodos, sin que un vecino ruidoso le robe recursos a otro."], ["Rafa", "Un Kubernetes mal dimensionado es solo una máquina virtual cara con YAML alrededor."]]], ["Qué cambia entre EKS, AKS y GKE", [["Bia", "Lo que es igual: el Kubernetes abierto, los mismos manifiestos, el mismo kubectl. Tu aplicación no sabe en qué nube está."], ["Rafa", "Lo que cambia es todo alrededor: identidad, red, cómo el clúster habla con el balanceador, el registro de imágenes y los secretos. En Google GKE, el modo Autopilot cuida hasta los nodos por ti. En AWS EKS y Azure AKS, eliges cuánto quieres operar."], ["Bia", "Es la lección del sitio en forma de episodio: equivalente es el papel, no la promesa de migración sin dolor. El YAML viaja; la identidad y la red, no tanto."]]], ["Cuándo no usarlo", [["Rafa", "¿Y cuándo no usar Kubernetes? Si es una función que corre de vez en cuando, serverless lo resuelve sin clúster. Si es un solo contenedor, sin orquestación, los servicios de contenedores gestionados son más simples."], ["Bia", "Kubernetes paga su costo cuando hay muchas aplicaciones, tráfico que oscila y un equipo que quiere el mismo modelo de operación en cualquier nube."], ["Rafa", "Resumen: EKS, AKS y GKE son el mismo director de orquesta con tres uniformes. Aprende al director una vez."], ["Bia", "La animación del pod cayendo y el tráfico explotando, lado a lado en las nubes, está aquí en el sitio. Hasta el próximo Rosetta Cast."]]]]}}, {"slug": "kafka-ou-rabbitmq", "color": "#e86a5e", "related": [["lesson", 14], ["sd", 4], ["sd", 7]], "dur": {"pt": 174, "en": 162, "es": 157}, "pt": {"tag": "Mensageria · Kafka × RabbitMQ", "title": "Kafka ou RabbitMQ? A pergunta que cai na entrevista", "desc": "O log que guarda o fato contra o correio que roteia a tarefa: exchange e routing key, ack e dead-letter, replay — e a resposta pronta, com o trade-off dito em voz alta.", "chapters": [["A pergunta que cai na entrevista", [["Bia", "Bem-vindo ao Rosetta Cast, eu sou a Bia, e comigo o Rafa. Hoje a pergunta é a que cai na entrevista de system design: Kafka ou RabbitMQ?"], ["Rafa", "Oi, Bia. E a resposta boa não é um nome, é uma pergunta de volta: depois que a mensagem é entregue, ela ainda tem valor?"], ["Bia", "Se tem, é Kafka: um log que guarda o fato e deixa vários sistemas relerem o passado, cada um no seu ritmo. Se a mensagem é uma tarefa que se conclui e some, aí o RabbitMQ brilha."]]], ["Exchange, fila e routing key", [["Rafa", "O RabbitMQ é um correio inteligente. O produtor entrega para uma exchange, que usa a routing key para decidir em quais filas a mensagem cai: uma fila, várias, ou só quem combina com o padrão."], ["Bia", "E cada fila tem seu consumidor, que confirma com um ack quando termina. Deu erro? A mensagem volta, espera numa fila de retry ou cai na dead-letter para alguém investigar."], ["Rafa", "Prioridade, atraso programado, roteamento fino por tipo de pedido: esse é o superpoder dele. O Kafka roteia pouco; quem decide o que ler é o consumidor, pelo offset."]]], ["Quando cada um ganha", [["Bia", "Kafka ganha em evento e streaming: clique, pedido criado, pagamento aprovado, com replay para auditoria, relatório e um sistema novo nascendo atualizado. Volume alto e muitos leitores independentes também são o terreno dele."], ["Rafa", "RabbitMQ ganha em tarefa: enviar o e-mail, gerar o relatório, processar a imagem, com ack por mensagem e roteamento complexo. E costuma ser mais simples de operar num sistema menor."], ["Bia", "Os trade-offs: no Kafka, ordem só dentro da partição e operar broker pede cuidado. No RabbitMQ, entregou e confirmou, a mensagem some: sem replay, e fila gigante parada vira problema."]]], ["Nas três nuvens e a resposta pronta", [["Rafa", "Nas nuvens: a AWS tem o Amazon MQ, RabbitMQ gerenciado de verdade. Azure e Google não têm RabbitMQ nativo gerenciado: lá o papel é do Azure Service Bus e do Google Pub/Sub, ou você roda o RabbitMQ no AKS e no GKE."], ["Bia", "Para o Kafka, o par você já conhece: AWS MSK, Azure Event Hubs com endpoint Kafka e Google Managed Kafka."], ["Rafa", "E a resposta pronta para a entrevista: começo pelo destino da mensagem. Precisa reler o passado? Kafka. Precisa rotear e concluir tarefa? RabbitMQ. E fecho dizendo o trade-off que estou aceitando."], ["Bia", "Resumo: Kafka guarda o fato; RabbitMQ entrega a tarefa para o lugar certo. A cola com a comparação está logo abaixo do player. Até o próximo episódio."]]]]}, "en": {"tag": "Messaging · Kafka × RabbitMQ", "title": "Kafka or RabbitMQ? The question interviews love", "desc": "The log that keeps the fact versus the post office that routes the task: exchange and routing key, ack and dead-letter, replay — and the ready-made answer, trade-off said out loud.", "chapters": [["The question interviews love", [["Bia", "Welcome to Rosetta Cast, I am Bia, and with me is Rafa. Today the question is the one system design interviews love: Kafka or RabbitMQ?"], ["Rafa", "Hi, Bia. And the good answer is not a name, it is a question back: after the message is delivered, does it still have value?"], ["Bia", "If it does, it is Kafka: a log that keeps the fact and lets many systems reread the past, each at its own pace. If the message is a task that gets done and disappears, that is where RabbitMQ shines."]]], ["Exchange, queue and routing key", [["Rafa", "RabbitMQ is a smart post office. The producer hands the message to an exchange, which uses the routing key to decide which queues it lands in: one queue, many, or only whoever matches the pattern."], ["Bia", "And each queue has its consumer, which confirms with an ack when it finishes. Something failed? The message comes back, waits in a retry queue, or drops into the dead-letter queue for someone to investigate."], ["Rafa", "Priority, scheduled delay, fine-grained routing by order type: that is its superpower. Kafka routes very little; the consumer decides what to read, through the offset."]]], ["When each one wins", [["Bia", "Kafka wins on events and streaming: clicks, order created, payment approved, with replay for auditing, reporting and a new system born up to date. High volume and many independent readers are its home turf too."], ["Rafa", "RabbitMQ wins on tasks: send the email, generate the report, process the image, with an ack per message and complex routing. And it is usually simpler to operate in a smaller system."], ["Bia", "The trade-offs: in Kafka, ordering only exists inside a partition, and running brokers takes care. In RabbitMQ, delivered and confirmed means the message is gone: no replay, and a giant stuck queue becomes a problem."]]], ["In the three clouds, and the ready answer", [["Rafa", "In the clouds: AWS has Amazon MQ, real managed RabbitMQ. Azure and Google have no native managed RabbitMQ: there the role belongs to Azure Service Bus and Google Pub/Sub, or you run RabbitMQ yourself on AKS and GKE."], ["Bia", "For Kafka, you know the pair already: AWS MSK, Azure Event Hubs with a Kafka endpoint, and Google Managed Kafka."], ["Rafa", "And the ready-made interview answer: I start from the message's destination. Need to reread the past? Kafka. Need to route and complete a task? RabbitMQ. And I close by naming the trade-off I am accepting."], ["Bia", "In short: Kafka keeps the fact; RabbitMQ delivers the task to the right place. The comparison cheat sheet sits right below the player. See you in the next episode."]]]]}, "es": {"tag": "Mensajería · Kafka × RabbitMQ", "title": "¿Kafka o RabbitMQ? La pregunta que cae en la entrevista", "desc": "El log que guarda el hecho contra el correo que rutea la tarea: exchange y routing key, ack y dead-letter, replay — y la respuesta lista, con el trade-off dicho en voz alta.", "chapters": [["La pregunta que cae en la entrevista", [["Bia", "Bienvenido a Rosetta Cast, yo soy Bia, y conmigo está Rafa. Hoy la pregunta es la que cae en la entrevista de system design: ¿Kafka o RabbitMQ?"], ["Rafa", "Hola, Bia. Y la buena respuesta no es un nombre, es una pregunta de vuelta: después de entregar el mensaje, ¿todavía tiene valor?"], ["Bia", "Si lo tiene, es Kafka: un log que guarda el hecho y deja que varios sistemas relean el pasado, cada uno a su ritmo. Si el mensaje es una tarea que se concluye y desaparece, ahí brilla RabbitMQ."]]], ["Exchange, cola y routing key", [["Rafa", "RabbitMQ es un correo inteligente. El productor entrega el mensaje a un exchange, que usa la routing key para decidir en qué colas cae: una cola, varias, o solo quien coincide con el patrón."], ["Bia", "Y cada cola tiene su consumidor, que confirma con un ack cuando termina. ¿Hubo un error? El mensaje vuelve, espera en una cola de reintentos o cae en la dead-letter para que alguien lo investigue."], ["Rafa", "Prioridad, atraso programado, ruteo fino por tipo de pedido: ese es su superpoder. Kafka rutea poco; quien decide qué leer es el consumidor, por el offset."]]], ["Cuándo gana cada uno", [["Bia", "Kafka gana en eventos y streaming: clic, pedido creado, pago aprobado, con replay para auditoría, informes y un sistema nuevo que nace actualizado. El volumen alto y muchos lectores independientes también son su terreno."], ["Rafa", "RabbitMQ gana en tareas: enviar el correo, generar el informe, procesar la imagen, con ack por mensaje y ruteo complejo. Y suele ser más simple de operar en un sistema menor."], ["Bia", "Los trade-offs: en Kafka, el orden solo existe dentro de la partición, y operar brokers pide cuidado. En RabbitMQ, entregado y confirmado, el mensaje desaparece: sin replay, y una cola gigante parada se vuelve un problema."]]], ["En las tres nubes y la respuesta lista", [["Rafa", "En las nubes: AWS tiene Amazon MQ, RabbitMQ gestionado de verdad. Azure y Google no tienen RabbitMQ nativo gestionado: ahí el papel es de Azure Service Bus y Google Pub/Sub, o ejecutas RabbitMQ en AKS y en GKE."], ["Bia", "Para Kafka, la pareja ya la conoces: AWS MSK, Azure Event Hubs con endpoint Kafka y Google Managed Kafka."], ["Rafa", "Y la respuesta lista para la entrevista: empiezo por el destino del mensaje. ¿Hay que releer el pasado? Kafka. ¿Hay que rutear y concluir una tarea? RabbitMQ. Y cierro diciendo el trade-off que estoy aceptando."], ["Bia", "Resumen: Kafka guarda el hecho; RabbitMQ entrega la tarea al lugar correcto. La chuleta con la comparación está justo debajo del reproductor. Hasta el próximo episodio."]]]]}, "compare": {"pt": {"title": "Cola da entrevista: Kafka × RabbitMQ", "sub": "A decisão em uma frase, e a tabela para defender a escolha.", "cols": ["", "Apache Kafka", "RabbitMQ"], "rows": [["Modelo", "Log de eventos que guarda o fato", "Correio inteligente que roteia e entrega"], ["Depois da entrega", "O evento fica: dá para reler (replay)", "Ack confirma e a mensagem some"], ["Quem decide o destino", "O consumidor, pelo offset", "A exchange, pela routing key"], ["Ordem", "Só dentro da partição", "Na fila, com um consumidor por vez"], ["Brilha em", "Streaming, auditoria, muitos leitores independentes", "Tarefas, prioridade, retry e dead-letter"], ["Nas três nuvens", "AWS MSK · Azure Event Hubs (endpoint Kafka)* · Google Managed Kafka", "AWS Amazon MQ · Azure e Google sem RabbitMQ nativo: Service Bus e Pub/Sub fazem o papel"]], "answer": "Precisa reler o passado? Kafka. Precisa rotear e concluir a tarefa? RabbitMQ. E feche dizendo o trade-off que você está aceitando."}, "en": {"title": "Interview cheat sheet: Kafka × RabbitMQ", "sub": "The decision in one sentence, and the table to defend the choice.", "cols": ["", "Apache Kafka", "RabbitMQ"], "rows": [["Model", "An event log that keeps the fact", "A smart post office that routes and delivers"], ["After delivery", "The event stays: you can reread it (replay)", "The ack confirms and the message is gone"], ["Who decides the destination", "The consumer, through the offset", "The exchange, through the routing key"], ["Ordering", "Only inside a partition", "In the queue, with one consumer at a time"], ["Shines at", "Streaming, auditing, many independent readers", "Tasks, priority, retry and dead-letter"], ["In the three clouds", "AWS MSK · Azure Event Hubs (Kafka endpoint)* · Google Managed Kafka", "AWS Amazon MQ · Azure and Google have no native RabbitMQ: Service Bus and Pub/Sub play the role"]], "answer": "Need to reread the past? Kafka. Need to route and complete a task? RabbitMQ. And close by naming the trade-off you are accepting."}, "es": {"title": "Chuleta de la entrevista: Kafka × RabbitMQ", "sub": "La decisión en una frase, y la tabla para defender la elección.", "cols": ["", "Apache Kafka", "RabbitMQ"], "rows": [["Modelo", "Un log de eventos que guarda el hecho", "Un correo inteligente que rutea y entrega"], ["Después de la entrega", "El evento queda: se puede releer (replay)", "El ack confirma y el mensaje desaparece"], ["Quién decide el destino", "El consumidor, por el offset", "El exchange, por la routing key"], ["Orden", "Solo dentro de la partición", "En la cola, con un consumidor a la vez"], ["Brilla en", "Streaming, auditoría, muchos lectores independientes", "Tareas, prioridad, reintentos y dead-letter"], ["En las tres nubes", "AWS MSK · Azure Event Hubs (endpoint Kafka)* · Google Managed Kafka", "AWS Amazon MQ · Azure y Google sin RabbitMQ nativo: Service Bus y Pub/Sub hacen el papel"]], "answer": "¿Hay que releer el pasado? Kafka. ¿Hay que rutear y concluir la tarea? RabbitMQ. Y cierra diciendo el trade-off que estás aceptando."}}}];
 var PODCAST_FUTURE=[{"season": 2, "pt": {"tag": "Mensageria", "title": "Filas e pub/sub: desacoplar sem perder o pedido", "desc": "AWS SQS e SNS, Azure Service Bus e Event Grid, Google Pub/Sub: quando a tarefa espera na fila e quando o fato avisa todo mundo."}, "en": {"tag": "Messaging", "title": "Queues and pub/sub: decouple without losing the order", "desc": "AWS SQS and SNS, Azure Service Bus and Event Grid, Google Pub/Sub: when the task waits in line and when the fact notifies everyone."}, "es": {"tag": "Mensajería", "title": "Colas y pub/sub: desacoplar sin perder el pedido", "desc": "AWS SQS y SNS, Azure Service Bus y Event Grid, Google Pub/Sub: cuándo la tarea espera en la cola y cuándo el hecho avisa a todos."}}, {"season": 2, "pt": {"tag": "Blueprint · IA", "title": "Assistente de IA com RAG, sem alucinar a política da empresa", "desc": "O blueprint do assistente que responde com os seus documentos: fatiamento, busca vetorial, guardrails e onde Bedrock, Azure OpenAI e Vertex AI entram."}, "en": {"tag": "Blueprint · AI", "title": "AI assistant with RAG, without hallucinating company policy", "desc": "The blueprint of the assistant that answers from your documents: chunking, vector search, guardrails, and where Bedrock, Azure OpenAI and Vertex AI come in."}, "es": {"tag": "Plano · IA", "title": "Asistente de IA con RAG, sin alucinar la política de la empresa", "desc": "El plano del asistente que responde con tus documentos: troceo, búsqueda vectorial, guardrails y dónde entran Bedrock, Azure OpenAI y Vertex AI."}}, {"season": 2, "pt": {"tag": "Dados", "title": "SQL ou NoSQL? O banco certo para cada pergunta", "desc": "RDS e Azure SQL de um lado, DynamoDB, Cosmos DB e Firestore do outro: relação, escala e o preço de mudar de ideia depois."}, "en": {"tag": "Data", "title": "SQL or NoSQL? The right database for each question", "desc": "RDS and Azure SQL on one side, DynamoDB, Cosmos DB and Firestore on the other: relations, scale and the price of changing your mind later."}, "es": {"tag": "Datos", "title": "¿SQL o NoSQL? La base correcta para cada pregunta", "desc": "RDS y Azure SQL de un lado, DynamoDB, Cosmos DB y Firestore del otro: relaciones, escala y el precio de cambiar de idea después."}}, {"season": 2, "pt": {"tag": "Blueprint · sistema", "title": "Blueprint de pagamentos: cobrar uma vez, conciliar sempre", "desc": "Idempotência, fila de confirmação, antifraude e o livro-caixa que nunca pode divergir — nas três nuvens."}, "en": {"tag": "Blueprint · system", "title": "Payments blueprint: charge once, reconcile always", "desc": "Idempotency, confirmation queues, fraud checks and the ledger that can never diverge — across the three clouds."}, "es": {"tag": "Plano · sistema", "title": "Plano de pagos: cobrar una vez, conciliar siempre", "desc": "Idempotencia, cola de confirmación, antifraude y el libro mayor que nunca puede divergir, en las tres nubes."}}, {"season": 2, "pt": {"tag": "Observabilidade", "title": "Logs, traces e alertas: enxergar antes do cliente", "desc": "CloudWatch, Azure Monitor e Cloud Logging; X-Ray, Application Insights e Cloud Trace: a diferença entre dado e sinal."}, "en": {"tag": "Observability", "title": "Logs, traces and alerts: see it before the customer", "desc": "CloudWatch, Azure Monitor and Cloud Logging; X-Ray, Application Insights and Cloud Trace: the difference between data and signal."}, "es": {"tag": "Observabilidad", "title": "Logs, traces y alertas: ver antes que el cliente", "desc": "CloudWatch, Azure Monitor y Cloud Logging; X-Ray, Application Insights y Cloud Trace: la diferencia entre dato y señal."}}, {"season": 2, "pt": {"tag": "Segurança", "title": "Autenticação, WAF e segredos: a muralha e o cofre", "desc": "Quem entra, quem ataca e onde mora a senha: Cognito e Entra ID, WAF nas três nuvens e o cofre de segredos de cada uma."}, "en": {"tag": "Security", "title": "Authentication, WAF and secrets: the wall and the vault", "desc": "Who gets in, who attacks and where the password lives: Cognito and Entra ID, WAF in the three clouds and each one's secrets vault."}, "es": {"tag": "Seguridad", "title": "Autenticación, WAF y secretos: la muralla y la bóveda", "desc": "Quién entra, quién ataca y dónde vive la contraseña: Cognito y Entra ID, WAF en las tres nubes y la bóveda de secretos de cada una."}}, {"season": 3, "pt": {"tag": "Blueprint · sistema", "title": "Streaming de vídeo: do upload ao play em qualquer rede", "desc": "Transcodificação, CDN e o catálogo: CloudFront, Front Door e Media CDN servindo o mesmo filme."}, "en": {"tag": "Blueprint · system", "title": "Video streaming: from upload to play on any network", "desc": "Transcoding, CDN and the catalog: CloudFront, Front Door and Media CDN serving the same movie."}, "es": {"tag": "Plano · sistema", "title": "Streaming de video: de la subida al play en cualquier red", "desc": "Transcodificación, CDN y el catálogo: CloudFront, Front Door y Media CDN sirviendo la misma película."}}, {"season": 3, "pt": {"tag": "Resiliência", "title": "Circuit breaker e rate limiting: falhar pequeno", "desc": "Timeout, retry com backoff e a porta protegida: como um sistema degrada sem derrubar os vizinhos."}, "en": {"tag": "Resilience", "title": "Circuit breaker and rate limiting: fail small", "desc": "Timeout, retry with backoff and a protected door: how a system degrades without taking the neighbors down."}, "es": {"tag": "Resiliencia", "title": "Circuit breaker y rate limiting: fallar pequeño", "desc": "Timeout, reintento con backoff y la puerta protegida: cómo un sistema se degrada sin derribar a los vecinos."}}, {"season": 3, "pt": {"tag": "Computação", "title": "Serverless sem mito: Lambda, Functions e Cloud Run", "desc": "Quando a função que acorda, trabalha e dorme ganha do servidor ligado — e quando a conta surpreende."}, "en": {"tag": "Compute", "title": "Serverless without the myth: Lambda, Functions and Cloud Run", "desc": "When the function that wakes, works and sleeps beats the always-on server — and when the bill surprises you."}, "es": {"tag": "Cómputo", "title": "Serverless sin mito: Lambda, Functions y Cloud Run", "desc": "Cuándo la función que despierta, trabaja y duerme le gana al servidor encendido, y cuándo la factura sorprende."}}, {"season": 3, "pt": {"tag": "Rede", "title": "VPC, VNet e a rede privada onde tudo conversa", "desc": "Subnet pública e privada, firewall por recurso e o desenho que se repete em qualquer nuvem."}, "en": {"tag": "Networking", "title": "VPC, VNet and the private network where everything talks", "desc": "Public and private subnets, per-resource firewalls and the design that repeats in every cloud."}, "es": {"tag": "Red", "title": "VPC, VNet y la red privada donde todo conversa", "desc": "Subred pública y privada, firewall por recurso y el diseño que se repite en cualquier nube."}}, {"season": 3, "pt": {"tag": "Blueprint · IA", "title": "Atendimento com agente de IA: ferramenta, não oráculo", "desc": "O agente que consulta pedido, abre chamado e sabe a hora de chamar um humano."}, "en": {"tag": "Blueprint · AI", "title": "AI agent support: a tool, not an oracle", "desc": "The agent that checks orders, opens tickets and knows when to call a human."}, "es": {"tag": "Plano · IA", "title": "Atención con agente de IA: herramienta, no oráculo", "desc": "El agente que consulta pedidos, abre tickets y sabe cuándo llamar a un humano."}}, {"season": 3, "pt": {"tag": "Migração", "title": "Migrar de nuvem sem reescrever tudo", "desc": "O tradutor de arquitetura em conversa: o que viaja fácil, o que quebra e a ordem segura de atravessar."}, "en": {"tag": "Migration", "title": "Migrating clouds without rewriting everything", "desc": "The architecture translator as a conversation: what travels easily, what breaks and the safe order to cross over."}, "es": {"tag": "Migración", "title": "Migrar de nube sin reescribir todo", "desc": "El traductor de arquitectura en conversación: qué viaja fácil, qué se rompe y el orden seguro para cruzar."}}];
-var PC={ep:0,speed:1,showTx:false,started:false,mode:"video",captions:true,vcKey:"",loading:false,playFailed:false};
+var PC={ep:0,speed:1,showTx:false,started:false,mode:"video",captions:true,vcKey:"",loading:false,playFailed:false,muted:false,ctlHidden:false};
 function pcEp(){return PODCAST_EPISODES[PC.ep]}
 function pcLoc(ep){return ep[lang]||ep.pt}
 function pcDur(ep){return ep.dur[lang]||ep.dur.pt}
 function pcAudioSrc(ep){return "assets/podcast/"+ep.slug+"-"+lang+".mp3"}
 function pcKey(ep){return ep.slug+"-"+lang}
-function pcStatus(msg){var b=$("pc-play");if(!b)return;var el=$("pc-status");if(!el){el=document.createElement("div");el.id="pc-status";el.setAttribute("role","status");el.style.cssText="margin-top:8px;font-weight:700;text-align:center";b.parentNode.appendChild(el)}el.textContent=msg||""}
-function pcSetLoading(on){var b=$("pc-play");if(b){b.textContent=on?"…":"▶";b.setAttribute("aria-label",on?L3("Carregando áudio, aguarde…","Loading audio, please wait…","Cargando audio, espera…"):L3("Ouvir","Play","Escuchar"))}pcStatus(on?L3("Carregando áudio, aguarde…","Loading audio, please wait…","Cargando audio, espera…"):"")}
+function pcStatus(msg){var b=$("pc-play");if(!b)return;var el=$("pc-load-status");if(!el){el=document.createElement("div");el.id="pc-load-status";el.setAttribute("role","status");el.style.cssText="margin-top:8px;font-weight:700;text-align:center";b.parentNode.appendChild(el)}el.textContent=msg||""}
+function pcSetLoading(on){PC.loading=!!on;var el=$("pc-loading");if(el)el.hidden=!on;pcStatus(on?L3("Carregando áudio, aguarde…","Loading audio, please wait…","Cargando audio, espera…"):"");pcUpdateUI()}
 function pcFetchAudioBlob(ep){
   var url=pcAudioSrc(ep);
   return fetch(url).then(function(r){
@@ -11455,25 +11667,25 @@ function pcLoadParts(a,ep,key){
   pcSetLoading(true);
   return pcFetchAudioBlob(ep).then(function(blob){
     a.src=URL.createObjectURL(blob);PC.loadedKey=key;PC.loadingKey="";
-    a.playbackRate=PC.speed;pcSetLoading(false);
+    a.playbackRate=PC.speed;if(!PC.muted){a.muted=false;if(a.volume===0)a.volume=1;}else a.muted=true;pcSetLoading(false);
     var pr=a.play();
-    if(pr&&pr.catch)pr.catch(function(){pcStatus(L3("Áudio carregado. Toque no ▶ para ouvir.","Audio loaded. Tap ▶ to listen.","Audio cargado. Toca ▶ para escuchar."));pcUpdateUI()});
+    if(pr&&pr.catch)pr.catch(function(){PC.playFailed=true;pcStatus(L3("Áudio carregado. Toque no ▶ para ouvir.","Audio loaded. Tap ▶ to listen.","Audio cargado. Toca ▶ para escuchar."));pcUpdateUI()});
     pcUpdateUI();
   }).catch(function(){
-    PC.loadingKey="";PC.loadedKey="";pcSetLoading(false);
+    PC.loadingKey="";PC.loadedKey="";PC.playFailed=true;pcSetLoading(false);
     pcStatus(L3("Não consegui carregar o áudio. Toque no ▶ para tentar de novo.","Could not load the audio. Tap ▶ to retry.","No pude cargar el audio. Toca ▶ para reintentar."));
   });
 }
 function pcLoadAudio(a,ep,wantPlay){
   var key=pcKey(ep);
   if(PC.loadedKey===key&&a.getAttribute("src")){
-    if(wantPlay){a.playbackRate=PC.speed;a.play().catch(function(){pcUpdateUI()})}
+    if(wantPlay){a.playbackRate=PC.speed;if(!PC.muted){a.muted=false;if(a.volume===0)a.volume=1;}else a.muted=true;a.play().catch(function(){PC.playFailed=true;pcUpdateUI()})}
     return Promise.resolve();
   }
   if(PC.loadingKey===key)return PC.loadingPromise;
   PC.loadingKey=key;pcSetLoading(true);
   if(wantPlay){
-    a.src=pcAudioSrc(ep);PC.loadedKey=key;a.playbackRate=PC.speed;
+    a.src=pcAudioSrc(ep);PC.loadedKey=key;a.playbackRate=PC.speed;if(!PC.muted){a.muted=false;if(a.volume===0)a.volume=1;}else a.muted=true;
     var pr0=a.play();
     if(pr0&&pr0.then){pr0.then(function(){PC.loadingKey="";pcSetLoading(false);pcUpdateUI()}).catch(function(){PC.loadedKey="";pcLoadParts(a,ep,key)})}
     else{PC.loadingKey="";pcSetLoading(false)}
@@ -11722,15 +11934,75 @@ function vcLabel(v){
   if(!Array.isArray(v))return v;
   return v[lang==="en"?1:lang==="es"?2:0];
 }
+var VC_ICONS={
+  send:'<path d="M4 12h13M13 5l7 7-7 7"/>',
+  queue:'<path d="M4 7h16M4 12h16M4 17h10"/>',
+  log:'<rect x="5" y="4" width="14" height="16" rx="2"/><path d="M9 9h6M9 13h6M9 17h4"/>',
+  check:'<path d="m5 13 4 4L19 7"/>',
+  replay:'<path d="M4 5v6h6"/><path d="M4.5 11a8 8 0 1 1-1 5"/>',
+  bolt:'<path d="M13 3 5 13h5l-1 8 8-10h-5z"/>',
+  db:'<ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/>',
+  pod:'<path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/>',
+  scale:'<path d="M12 4v16M6 20h12M12 6 6 6m6 0 6 0"/><path d="M6 6l-2.5 6a3.5 3.5 0 0 0 5 0zM18 6l-2.5 6a3.5 3.5 0 0 0 5 0z"/>',
+  shield:'<path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="m9 12 2 2 4-4"/>',
+  mail:'<rect x="3" y="6" width="18" height="13" rx="2"/><path d="m4 7 8 6 8-6"/>',
+  search:'<circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/>',
+  money:'<circle cx="12" cy="12" r="8.5"/><path d="M12 7v10M15 9.2c-.6-1-1.7-1.4-3-1.4-1.7 0-3 .9-3 2.2 0 3 6 1.6 6 4 0 1.3-1.3 2.2-3 2.2-1.3 0-2.4-.5-3-1.4"/>',
+  clock:'<circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/>',
+  cloud:'<path d="M7 18a4.5 4.5 0 0 1-.6-9A6 6 0 0 1 18 10a4 4 0 0 1-1 8z"/>',
+  gear:'<circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/>',
+  eye:'<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/>',
+  doc:'<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/>',
+  chat:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/>',
+  pin:'<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/>',
+  cart:'<path d="M3 4h3l2.5 12h10L21 8H7"/><circle cx="10" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/>',
+  user:'<circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/>',
+  split:'<path d="M5 4v5a3 3 0 0 0 3 3h11M5 20v-5a3 3 0 0 1 3-3"/><path d="m15 8 4 4-4 4"/>',
+  box:'<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 10h16"/>'};
+function vcIconFor(label){
+  var t=(" "+label+" ").toLowerCase();
+  function has(){for(var i=0;i<arguments.length;i++)
+    if(t.indexOf(arguments[i])>=0)return true;return false}
+  if(has("replay","reler","relee","volta no tempo","back in time"))return "replay";
+  if(has("ack","confirma","confirm","conclui","done","ok","apaga","delete","borra","entrega feita"))return "check";
+  if(has("fila","queue","cola","tarefa","task","mensagem","message","mensaje"))return "queue";
+  if(has("log","offset","partiç","partition","partici","tópico","topic","tema","rio","stream","evento","event"))return "log";
+  if(has("cache","redis","hit","miss"))return "bolt";
+  if(has("banco","database","base de datos","sql","tabela","table","tabla","réplica","replica","leitura","read","lectura"))return "db";
+  if(has("pod","kubernetes","cluster","nó","node","nodo","container","deploy"))return "pod";
+  if(has("escala","scale","autoscal","tráfego","traffic","tráfico","balance","load"))return "scale";
+  if(has("seguran","security","seguridad","waf","identidade","identity","identidad","segredo","secret","auth","login"))return "shield";
+  if(has("e-mail","email","correo","spam","notifica","notify"))return "mail";
+  if(has("busca","search","búsqueda","índice","index","consulta","query"))return "search";
+  if(has("pagamento","payment","pago","fatura","bill","preço","price","precio","custo","cost","costo","cobran"))return "money";
+  if(has("tempo","time","tiempo","latência","latency","latencia","espera","wait","timeout","retry","tentativa"))return "clock";
+  if(has("aws","azure","google","nuvem","cloud","msk","event hubs","sqs","service bus","amazon","gke","eks","aks"))return "cloud";
+  if(has("worker","processa","process","executa","run","função","function","función","lambda"))return "gear";
+  if(has("auditoria","audit","observa","monitor","métrica","metric","log de"))return "eye";
+  if(has("documento","document","arquivo","file","archivo","blob","s3","storage","schema","contrato","contract"))return "doc";
+  if(has("chat","conversa","feed","social","coment"))return "chat";
+  if(has("mapa","map","local","location","ubicación","entrega","delivery","corrida","ride","viaje","viagem"))return "pin";
+  if(has("pedido","order","compra","loja","store","tienda","carrinho","cart","checkout"))return "cart";
+  if(has("cliente","client","usuário","user","usuario","produtor","producer","productor","app","quem"))return "user";
+  if(has("exchange","routing","roteia","route","rutea","chave","key","clave","pub/sub","fan"))return "split";
+  if(has("envia","send","envía","publica","publish","escreve","write","escribe"))return "send";
+  return "box";
+}
 function vcDiagramHTML(ep,ch){
   var d=vcDiagram(ep,ch);if(!d)return "";
   return d.lanes.map(function(lane,li){
     var boxes=lane[1].map(function(b,bi){
       var label=vcLabel(b);
-      var grow=Math.max(0.8,Math.min(2.2,0.7+label.length/10));
-      return (bi?'<span class="vc-darrow" data-darrow="'+li+":"+bi+'" aria-hidden="true">→</span>':"")+
+      var parts=label.split(/\s+=\s+|\s+·\s+|:\s+/);
+      var title=parts[0],sub=parts.slice(1).join(" · ");
+      var grow=Math.max(0.85,Math.min(2.1,0.75+title.length/11));
+      return (bi?'<span class="vc-darrow" data-darrow="'+li+":"+bi+'" aria-hidden="true">'+
+          '<i class="vc-track"></i><i class="vc-packet"></i><b>›</b></span>':"")+
         '<span class="vc-dbox" data-dbox="'+li+":"+bi+'" style="flex:'+grow+' 1 0">'+
-        esc(label)+"</span>";
+        '<span class="vc-dico" aria-hidden="true"><svg viewBox="0 0 24 24">'+
+        VC_ICONS[vcIconFor(label)]+"</svg></span>"+
+        '<span class="vc-dlabel">'+esc(title)+"</span>"+
+        (sub?'<span class="vc-dsub">'+esc(sub)+"</span>":"")+"</span>";
     }).join("");
     return '<div class="vc-lane" data-dlane="'+li+'">'+
       '<span class="vc-lane-label">'+esc(vcLabel(lane[0]))+"</span>"+
@@ -11801,6 +12073,11 @@ function vcStageHTML(ep,loc,times){
       L3("com legendas","with captions","con subtítulos")+'</span></button>'+
     '<div class="vc-loading" id="vc-loading" role="status" hidden>'+
       L3("Carregando vídeo, aguarde…","Loading video, please wait…","Cargando video, espera…")+'</div>'+
+    '<button type="button" class="vc-sound-alert" id="vc-sound-alert" hidden>'+
+      L3("🔊 Toque para ativar o som","🔊 Tap to turn the sound on","🔊 Toca para activar el sonido")+'</button>'+
+    '<button type="button" class="vc-ctl-toggle" id="vc-ctl-toggle" aria-expanded="true" aria-label="'+
+      esc(L3("Mostrar ou esconder os controles","Show or hide the controls","Mostrar u ocultar los controles"))+'">'+
+      L3("⌄ Controles","⌄ Controls","⌄ Controles")+'</button>'+
     '<div class="vc-top"><span class="vc-brand">ROSETTA <b>CAST</b> · '+
       L3("VIDEOCAST","VIDEOCAST","VIDEOCAST")+'</span>'+
       '<span class="vc-ep-tag">T1·E'+(PC.ep+1)+'</span>'+
@@ -11817,7 +12094,7 @@ function vcStageHTML(ep,loc,times){
         '<div class="vc-host rafa" id="vc-host-rafa"><span class="vc-avatar" aria-hidden="true">R</span><span>Rafa</span></div>'+
         '<div class="vc-caption'+(PC.captions?"":" off")+'" id="vc-caption" aria-live="off"><p id="vc-caption-text"></p></div>'+
       '</div>'+
-      '<div class="vc-controls">'+
+      '<div class="vc-controls-wrap"><div class="vc-controls">'+
         '<button type="button" class="vc-ctl" id="vc-back" aria-label="'+
           L3("Voltar 15 segundos","Back 15 seconds","Retroceder 15 segundos")+'">−15s</button>'+
         '<button type="button" class="vc-play" id="vc-play" aria-label="'+
@@ -11825,6 +12102,9 @@ function vcStageHTML(ep,loc,times){
         '<button type="button" class="vc-ctl" id="vc-fwd" aria-label="'+
           L3("Avançar 15 segundos","Forward 15 seconds","Avanzar 15 segundos")+'">+15s</button>'+
         '<span class="vc-time"><span id="vc-cur">0:00</span> / '+pcFmt(dur)+'</span>'+
+        '<button type="button" class="vc-ctl" id="vc-sound" aria-pressed="'+PC.muted+'" aria-label="'+
+          L3("Som ligado ou desligado","Sound on or off","Sonido encendido o apagado")+'">'+
+          (PC.muted?"🔇":"🔊")+'</button>'+
         '<button type="button" class="vc-ctl" id="vc-cc" aria-pressed="'+PC.captions+'" aria-label="'+
           L3("Legendas","Captions","Subtítulos")+'">CC</button>'+
         '<button type="button" class="vc-ctl" id="vc-full" aria-label="'+
@@ -11832,10 +12112,15 @@ function vcStageHTML(ep,loc,times){
           L3("Tela cheia","Fullscreen","Pantalla completa")+'</span></button>'+
       '</div>'+
       '<div class="vc-segs" role="group" aria-label="'+
-        L3("Capítulos do episódio","Episode chapters","Capítulos del episodio")+'">'+segs+'</div>'+
+        L3("Capítulos do episódio","Episode chapters","Capítulos del episodio")+'">'+segs+'</div></div>'+
     '</div>'+
   '</section>'+
-  vcKitHTML(ep,loc)+
+  '<button type="button" class="vc-kit-toggle" id="vc-kit-toggle" aria-expanded="false">'+
+    L3("Kit YouTube — título, descrição, legenda e capa para publicar",
+       "YouTube kit — title, description, captions and thumbnail to publish",
+       "Kit YouTube — título, descripción, subtítulos y portada para publicar")+
+    ' <span aria-hidden="true">⌄</span></button>'+
+  '<div id="vc-kit-wrap" hidden>'+vcKitHTML(ep,loc)+'</div>'+
   '</div>';
 }
 function vcKitHTML(ep,loc){
@@ -11902,6 +12187,21 @@ function vcUpdate(audio){
   }
   var vload=$("vc-loading");
   if(vload)vload.hidden=!(PC.loading&&big&&big.hidden);
+  /* som: se o celular segurou a reprodução ou o áudio está mudo sem
+     o usuário pedir, um botão grande pede o toque que liga o som */
+  var needSound=PC.started&&(PC.playFailed||
+    (playing&&!PC.muted&&(audio.muted||audio.volume===0)));
+  var salert=$("vc-sound-alert");
+  if(salert){salert.hidden=!needSound;
+    if(needSound&&big)big.hidden=true;}
+  var sbtn=$("vc-sound");
+  if(sbtn){sbtn.textContent=PC.muted?"🔇":"🔊";
+    sbtn.setAttribute("aria-pressed",PC.muted);
+    sbtn.setAttribute("aria-label",PC.muted
+      ?L3("Ligar o som","Turn sound on","Encender el sonido")
+      :L3("Desligar o som","Turn sound off","Apagar el sonido"));}
+  if(playing&&!PC.ctlHidden&&!window.__vcCtlTimer)vcCtlSchedule();
+  if(!playing&&PC.started&&PC.ctlHidden&&!PC.ctlManual)vcCtlShow(false);
   var turns=vcTurns(ep),turn=turns[0];
   turns.forEach(function(t){if(at>=t.at-0.3)turn=t});
   var ch=turn.ch,times=pcChapterTimes(ep);
@@ -12048,8 +12348,67 @@ function vcDownloadThumb(){
     if(b)vcDownload("rosetta-cast-"+ep.slug+"-"+lang+"-capa.png",b);
   },"image/png");
 }
+function vcCtlSet(hidden,manual){
+  PC.ctlHidden=hidden;PC.ctlManual=!!manual;
+  var stage=$("vc-stage");if(!stage)return;
+  stage.classList.toggle("ctl-hidden",hidden);
+  var tg=$("vc-ctl-toggle");
+  if(tg){tg.setAttribute("aria-expanded",!hidden);
+    tg.textContent=hidden
+      ?L3("⌃ Controles","⌃ Controls","⌃ Controles")
+      :L3("⌄ Controles","⌄ Controls","⌄ Controles");}
+}
+function vcCtlShow(manual){
+  if(window.__vcCtlTimer){clearTimeout(window.__vcCtlTimer);
+    window.__vcCtlTimer=null;}
+  vcCtlSet(false,manual);
+}
+function vcCtlSchedule(){
+  if(window.__vcCtlTimer)clearTimeout(window.__vcCtlTimer);
+  window.__vcCtlTimer=setTimeout(function(){
+    window.__vcCtlTimer=null;
+    var a=$("pc-audio");
+    if(a&&!a.paused&&!a.ended&&PC.mode==="video")vcCtlSet(true,false);
+  },3500);
+}
 function vcWire(audio){
   if(!$("vc-stage"))return;
+  var stage=$("vc-stage");
+  stage.classList.toggle("ctl-hidden",!!PC.ctlHidden);
+  var ctg=$("vc-ctl-toggle");
+  if(ctg)ctg.addEventListener("click",function(){
+    if(PC.ctlHidden){vcCtlShow(true);vcCtlSchedule();}
+    else vcCtlSet(true,true);
+  });
+  stage.addEventListener("click",function(e){
+    if(e.target.closest&&e.target.closest("button,a,input"))return;
+    if(PC.ctlHidden){vcCtlShow(true);vcCtlSchedule();}
+    else if(!audio.paused&&!audio.ended)vcCtlSet(true,true);
+  });
+  stage.querySelectorAll(".vc-controls button").forEach(function(b){
+    b.addEventListener("click",function(){
+      if(!audio.paused)vcCtlSchedule();
+    });
+  });
+  var sbtn=$("vc-sound");
+  if(sbtn)sbtn.addEventListener("click",function(){
+    PC.muted=!PC.muted;
+    audio.muted=PC.muted;
+    if(!PC.muted){audio.volume=1;
+      if(PC.started&&audio.paused)pcPlay(audio);}
+    pcUpdateUI();
+  });
+  var salert=$("vc-sound-alert");
+  if(salert)salert.addEventListener("click",function(){
+    PC.muted=false;audio.muted=false;audio.volume=1;
+    pcPlay(audio);pcMediaSession();
+  });
+  var kitTg=$("vc-kit-toggle");
+  if(kitTg)kitTg.addEventListener("click",function(){
+    var wrap=$("vc-kit-wrap");if(!wrap)return;
+    wrap.hidden=!wrap.hidden;
+    kitTg.setAttribute("aria-expanded",!wrap.hidden);
+  });
   $("vc-play").addEventListener("click",function(){pcToggle();pcMediaSession()});
   var big=$("vc-bigplay");
   if(big)big.addEventListener("click",function(){
@@ -12426,12 +12785,22 @@ function pcScrollTo(el,instant){
 function pcPlay(audio){
   if(!audio)return;
   PC.started=true;PC.playFailed=false;
+  /* o arquivo físico do episódio, sempre presente antes do play:
+     trocar de episódio limpa o src, e play sem src é vídeo sem som */
+  var src=pcAudioSrc(pcEp());
+  if((audio.getAttribute("src")||"").indexOf(src)<0&&PC.loadedKey!==pcKey(pcEp()))audio.src=src;
+  PC.loadedKey=pcKey(pcEp());
+  if(!PC.muted){audio.muted=false;if(audio.volume===0)audio.volume=1;}
+  else audio.muted=true;
   PC.loading=audio.readyState<3;
   audio.playbackRate=PC.speed;
   var pr=audio.play();
   if(pr&&pr.catch)pr.catch(function(){
-    PC.loading=false;PC.playFailed=true;pcUpdateUI();
+    PC.loading=false;
+    if(PC.fallbackKey!==pcKey(pcEp())){PC.fallbackKey=pcKey(pcEp());PC.loadedKey="";pcLoadParts(audio,pcEp(),pcKey(pcEp()));}
+    else{PC.playFailed=true;pcUpdateUI();}
   });
+  if(PC.mode==="video")vcCtlSchedule();
   pcUpdateUI();
 }
 function pcSyncAudio(autoplay){
@@ -12441,13 +12810,16 @@ function pcSyncAudio(autoplay){
   if(cur.indexOf(src)<0){
     var wasPlaying=!audio.paused&&PC.started;
     var at=audio.currentTime||0;
-    audio.src=src;PC.loadedKey=pcKey(pcEp());
+    audio.src=src;PC.loadedKey=pcKey(pcEp());PC.fallbackKey="";
     if(PC.started&&(wasPlaying||autoplay)){
       audio.addEventListener("loadedmetadata",function restore(){
         audio.removeEventListener("loadedmetadata",restore);
         if(at>0&&at<pcDur(pcEp())-2)audio.currentTime=at;
         audio.playbackRate=PC.speed;
-        audio.play().catch(function(){});
+        if(!PC.muted){audio.muted=false;if(audio.volume===0)audio.volume=1;}
+        audio.play().catch(function(){
+          PC.loading=false;PC.playFailed=true;pcUpdateUI();
+        });
       });
     }
   }
@@ -12480,7 +12852,7 @@ function pcUpdateUI(){
 function pcToggle(){
   var audio=$("pc-audio");if(!audio)return;
   PC.started=true;
-  if(audio.paused){if(PC.loadedKey!==pcKey(pcEp()))pcLoadAudio(audio,pcEp(),true);else pcPlay(audio)}
+  if(audio.paused)pcPlay(audio);
   else{audio.pause();PC.loading=false;pcUpdateUI()}
 }
 function selectEpisode(i,autoplay){
@@ -12495,7 +12867,9 @@ function selectEpisode(i,autoplay){
   if(typeof syncHash==="function")syncHash();
   if(autoplay){
     var a=$("pc-audio");
-    PC.loadedKey="";pcLoadAudio(a,pcEp(),true);
+    PC.loadedKey="";PC.fallbackKey="";
+    a.src=pcAudioSrc(pcEp());
+    pcPlay(a);
     pcMediaSession();
   }
 }
@@ -12506,7 +12880,7 @@ function openPodcast(i,autoplay,mode){
   if(autoplay&&PC.ep===i){
     PC.started=true;
     var a=$("pc-audio");
-    if(a&&a.paused){if(PC.loadedKey!==pcKey(pcEp()))pcLoadAudio(a,pcEp(),true);else pcPlay(a)}
+    if(a&&a.paused)pcPlay(a);
     pcMediaSession();
   }
 }
@@ -12651,6 +13025,9 @@ function initPodcast(){
   });
   ["playing","canplay"].forEach(function(ev){
     audio.addEventListener(ev,function(){
+      if(ev==="playing"&&!PC.muted){
+        audio.muted=false;if(audio.volume===0)audio.volume=1;
+      }
       PC.loading=false;PC.playFailed=false;pcUpdateUI();
     });
   });

@@ -3,6 +3,15 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.10.3] — 2026-12-13
+
+### Fixed
+- Videocast sound on mobile: the episode file is loaded before play and playback is forced unmuted at full volume inside the tap gesture, with a visible "tap to turn sound on" button if the phone holds audio back and a sound on/off toggle in the controls.
+
+### Changed
+- The chapter diagram is now the hero in the center of the stage — larger Mermaid-style components with animated arrows showing information flowing in and out, following the narration.
+- Cleaner watch screen: controls auto-hide while playing (tap the stage to bring them back, with a show/hide toggle), the top button rows are gone while watching, and the YouTube kit starts collapsed.
+
 ## [2.10.2] — 2026-12-13
 
 ### Fixed

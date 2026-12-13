@@ -1,6 +1,6 @@
 # Rosetta Cloud
 
-**Version 2.10.2** · **Versão 2.10.2** · [Changelog](CHANGELOG.md)
+**Version 2.10.3** · **Versão 2.10.3** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
