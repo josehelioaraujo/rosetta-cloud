@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.15.1] — 2026-12-13
+
+### Added
+- Author LinkedIn profile linked below the GitHub URL on the site (sidebar, home, and footer) and in the README.
+
 ## [2.15] — 2026-12-13
 
 ### Changed

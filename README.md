@@ -1,6 +1,6 @@
 # Rosetta Cloud
 
-**Version 2.15** · **Versão 2.15** · [Changelog](CHANGELOG.md)
+**Version 2.15.1** · **Versão 2.15.1** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
@@ -238,6 +238,7 @@ Corrections, new lessons, and better equivalences are welcome. If you spot a ser
 **Hélio Andrade** — Sr. Software Engineer working with .NET Core, C#, microservices, and Azure/AKS.
 
 - GitHub: [@josehelioaraujo](https://github.com/josehelioaraujo)
+- LinkedIn: [Hélio Andrade](https://www.linkedin.com/in/helio-andrade-b8b5517/)
 
 ## License
 
