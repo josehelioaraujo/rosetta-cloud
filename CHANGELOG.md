@@ -3,6 +3,12 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.9.1] — 2026-12-13
+
+### Fixed
+- Podcast and videocast are now separate areas (audio / video), each with its own permanent top button, sidebar list, homepage card, and direct link (#/audio/…, #/video/…; legacy #/podcast/… still works).
+- Opening an episode scrolls straight to the player/stage so audio and video are visible immediately.
+
 ## [2.9] — 2026-12-13
 
 ### Added
