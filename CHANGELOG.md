@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.5.1] — 2026-12-13
+
+### Fixed
+- The mind map is now visible: a permanent "Mind map" button in the top bar on mobile and desktop, a highlighted entry in the sidebar, and the page scrolls straight to the graph when opened, instead of leaving it below the fold on phones.
+
 ## [2.5] — 2026-12-13
 
 ### Added

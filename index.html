@@ -1289,6 +1289,26 @@ html[data-theme="dark"]{color-scheme:dark}
   stroke-linecap:round;stroke-linejoin:round}
 @media (max-width:680px){.hm-quick{grid-template-columns:1fr}}
 
+/* mapa mental sempre visível: botão no topo + item no menu lateral */
+.top-grafo{margin-left:auto;display:inline-flex;align-items:center;gap:8px;flex:none;
+  border:1.5px solid var(--ink);background:var(--lav);color:var(--ink);border-radius:11px;
+  box-shadow:2.5px 2.5px 0 var(--ink);padding:8px 14px;font-weight:800;font-size:14px;min-height:42px}
+.top-grafo svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.8;
+  stroke-linecap:round;stroke-linejoin:round;flex:none}
+.top-grafo:hover{box-shadow:3.5px 3.5px 0 var(--ink)}
+.top-grafo[aria-current="true"]{background:var(--green)}
+.side-lessons.side-resumos{display:grid}
+.side-lessons button.side-grafo{background:var(--lav);border-color:var(--ink);
+  box-shadow:2.5px 2.5px 0 var(--ink);font-weight:800;color:var(--ink)}
+.side-lessons button.side-grafo[aria-current="true"]{background:var(--green)}
+@media (max-width:620px){
+  .topbar-in{gap:8px}
+  .brand{font-size:15px;gap:6px}
+  .brand .mark{width:26px;height:26px}
+  .top-grafo{padding:7px 10px;font-size:13px;gap:6px}
+  .top-grafo svg{width:16px;height:16px}
+}
+
 /* ---------- modo escuro: mesma identidade, papel virado ---------- */
 html[data-theme="dark"]{
   --paper:#151913; --paper2:#22281e; --card:#1d231b; --ink:#ede8d8; --muted:#a9b09c;
@@ -1488,7 +1508,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.5 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.5.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
   <div class="side-lang-wrap">
     <div id="side-lang-menu" hidden role="menu" aria-label="Idioma / Language / Idioma">
       <button type="button" data-lang="pt" role="menuitemradio" aria-checked="true"><span>Português (Brasil)</span><span class="lang-check">✓</span></button>
@@ -1509,6 +1529,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
     <button class="brand" id="brand-home" type="button" aria-label="Rosetta Cloud — página inicial"><span class="mark">⇄</span> <span id="brand-text">Rosetta <span class="hl">Cloud</span></span></button>
+    <button class="top-grafo" id="top-grafo" type="button" data-go-view="grafo" aria-current="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="6" r="2.6"/><circle cx="18.5" cy="5" r="2.6"/><circle cx="12" cy="12.5" r="3"/><circle cx="5" cy="19" r="2.6"/><circle cx="19" cy="18.5" r="2.6"/><path d="M7.6 7.3 9.8 10M16.2 6.4 14.3 9.8M9.7 14.3 7 17M14.4 14.2l2.4 2.2M8.1 6h7.8"/></svg><span id="top-grafo-label">Mapa mental</span></button>
     <div class="lang-switch" role="group" aria-label="Idioma / Language / Idioma">
       <button type="button" id="lang-pt" aria-pressed="true">PT-BR</button>
       <button type="button" id="lang-en" aria-pressed="false">EN</button>
@@ -2082,7 +2103,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
       <h2 id="grafo-title">Mapa mental das equivalências</h2>
       <p id="grafo-lead">As <b>53 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e clique num serviço para ver só a vizinhança dele — é o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista.</p>
     </div>
-    <div class="grafo-tools">
+    <div class="grafo-tools" id="grafo-tools">
       <input id="grafo-search" type="search" placeholder="Buscar no grafo… ex.: s3, aks, fila, bedrock" aria-label="Buscar no grafo">
       <select id="grafo-cat" aria-label="Categoria"></select>
       <div class="grafo-clouds" id="grafo-clouds" role="group" aria-label="Nuvens visíveis">
@@ -2185,7 +2206,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, dois nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button></span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.5 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.5.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a></span>
   </footer>
 </main>
@@ -2939,7 +2960,23 @@ function activateItem(areaKey,item){
   if(item.view==="referencias")renderRefs();
   if(item.view==="grafo"){enterGrafo()}else{pauseGrafo()}
   renderSidebar();
-  window.scrollTo({top:0,behavior:"smooth"});
+  var topGrafo=$("top-grafo");
+  if(topGrafo)topGrafo.setAttribute("aria-current",item.view==="grafo"?"true":"false");
+  if(item.view==="grafo"){
+    /* o grafo aparece de cara: rola até a busca, com o desenho logo abaixo,
+       em vez de parar no título e deixar o grafo abaixo da dobra */
+    requestAnimationFrame(function(){
+      var tools=$("grafo-tools"),header=document.querySelector(".topbar");
+      if(!tools)return;
+      var y=tools.getBoundingClientRect().top+window.scrollY-
+        (header?header.offsetHeight:0)-10;
+      var reduced=window.matchMedia&&
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({top:Math.max(0,y),behavior:reduced?"auto":"smooth"});
+    });
+  }else{
+    window.scrollTo({top:0,behavior:"smooth"});
+  }
 }
 function goArea(areaKey){
   activateItem(areaKey,lastItemByArea[areaKey]||AREAS[areaKey].items[0]);
@@ -5107,7 +5144,7 @@ var T_ES={
 "Com IA":"Con IA",
 "arquiteturas clássicas, bloco a bloco":"arquitecturas clásicas, bloque a bloque",
 "o modelo entra no desenho: RAG, agente e documentos":"el modelo entra en el diseño: RAG, agente y documentos",
-"versão 2.5 · Changelog":"versión 2.5 · Changelog",
+"versão 2.5.1 · Changelog":"versión 2.5.1 · Changelog",
 "Mapa mental das equivalências":"Mapa mental de las equivalencias",
 "As <b>53 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e clique num serviço para ver só a vizinhança dele — é o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista.":"Las <b>53 equivalencias</b> como un grafo, al estilo de Obsidian: cada <b>servicio</b> es un nodo coloreado por su nube, cada <b>categoría</b> es un nodo más grande, y las líneas conectan a quienes hacen el mismo trabajo. <b>Arrastra</b> los nodos, haz <b>zoom</b>, <b>busca</b> un nombre y haz clic en un servicio para ver solo su vecindario — es el diccionario entero de una vez, para ver el dibujo, no solo la lista.",
 "<b>Como ler o desenho:</b> serviço que aparece em <b>duas categorias</b> (o AWS ElastiCache, por exemplo, é banco de dados e open source) vira um nó só, com duas linhas tracejadas — é o grafo mostrando que a fronteira entre categorias é borrada. E onde uma nuvem <b>não tem equivalente nativo</b>, o nó simplesmente não existe: a ausência também é informação.":"<b>Cómo leer el dibujo:</b> un servicio que aparece en <b>dos categorías</b> (AWS ElastiCache, por ejemplo, es base de datos y open source) se convierte en un solo nodo, con dos líneas punteadas — es el grafo mostrando que la frontera entre categorías es borrosa. Y donde una nube <b>no tiene equivalente nativo</b>, el nodo simplemente no existe: la ausencia también es información.",
@@ -7792,7 +7829,7 @@ var STATIC_EN=[
  ["#view-cheat .sec-head p",0,"Everyday commands in both dialects. Notice the pattern: <b>aws &lt;service&gt; &lt;verb&gt;</b> on one side, <b>az &lt;service&gt; &lt;verb&gt;</b> on the other."],
  ["footer > span",0,"Made for learning by comparing: same concept, two names."],
  ["footer > span",1,"Inspired by <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References, blogs and official sources →</button>"],
- ["#app-version",0,"Rosetta Cloud · version 2.5 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · version 2.5.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"A name with <b>↗</b> opens the <b>official page of the service</b> in its own cloud, in a new tab. Official docs, blogs and comparisons live in <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References →</button> · Prefer to see the shape? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mind map graph →</button>"],
  ["#table-link-hint",0,"A name with <b>↗</b> opens the <b>official page of the service</b> on AWS or Azure, in a new tab."],
  ["#view-referencias .sec-head h2",0,"References"],
@@ -7939,7 +7976,7 @@ var STATIC_ES=[
  ["#view-cheat .sec-head p",0,"Los comandos del día a día en los dos dialectos. Fíjate en el patrón: <b>aws &lt;servicio&gt; &lt;verbo&gt;</b> de un lado, <b>az &lt;servicio&gt; &lt;verbo&gt;</b> del otro."],
  ["footer > span",0,"Hecho para estudiar comparando: mismo concepto, dos nombres."],
  ["footer > span",1,"Inspirado en <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias, blogs y fuentes oficiales →</button>"],
- ["#app-version",0,"Rosetta Cloud · versión 2.5 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · versión 2.5.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"Un nombre con <b>↗</b> abre la <b>página oficial del servicio</b> en su propia nube, en una pestaña nueva. La documentación, los blogs y los comparativos oficiales están en <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias →</button> · ¿Prefieres ver el dibujo? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mapa mental en grafo →</button>"],
  ["#table-link-hint",0,"Un nombre con <b>↗</b> abre la <b>página oficial del servicio</b> en AWS o en Azure, en una pestaña nueva."],
  ["#view-referencias .sec-head h2",0,"Referencias"],
@@ -8033,7 +8070,7 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.5 · Changelog","version 2.5 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.5.1 · Changelog","version 2.5.1 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   $("side-lang-label").textContent=lang==="en"?"English":lang==="es"?"Español":"Português";
@@ -8082,6 +8119,26 @@ function renderSidebar(){
             FILE_SVG+'<span>'+esc(areaItemLabel("plantas",i))+'</span></button>';
         }).join("")+'</div></div>';
     }).join("");
+  /* resumos: mapa das 3 nuvens, mapa mental, tabela, cheat sheet, referências */
+  $("side-tree").innerHTML+=
+    '<div class="side-track-label">'+esc(areaLabel("resumos"))+'</div>'+
+    '<div class="side-lessons side-resumos">'+
+    AREAS.resumos.items.map(function(it,i){
+      var isActive=currentArea==="resumos"&&currentItem.view===it.view;
+      var ico=it.view==="grafo"
+        ?'<svg class="file-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="6" r="2.6"/><circle cx="18.5" cy="5" r="2.6"/><circle cx="12" cy="12.5" r="3"/><circle cx="5" cy="19" r="2.6"/><circle cx="19" cy="18.5" r="2.6"/><path d="M7.6 7.3 9.8 10M16.2 6.4 14.3 9.8M9.7 14.3 7 17M14.4 14.2l2.4 2.2M8.1 6h7.8"/></svg>'
+        :FILE_SVG;
+      return '<button type="button" data-side-view="'+i+'"'+
+        (it.view==="grafo"?' class="side-grafo"':'')+
+        ' aria-current="'+!!isActive+'">'+ico+
+        '<span>'+esc(areaItemLabel("resumos",i))+'</span></button>';
+    }).join("")+'</div>';
+  $("side-tree").querySelectorAll("[data-side-view]").forEach(function(b){
+    b.addEventListener("click",function(){
+      closeDrawer();
+      activateItem("resumos",AREAS.resumos.items[+b.dataset.sideView]);
+    });
+  });
   $("side-tree").querySelectorAll("[data-bp-folder]").forEach(function(b){
     b.addEventListener("click",function(){
       var g=b.dataset.bpFolder;
@@ -8794,6 +8851,18 @@ var CHANGELOG_TAGS={
   lancamento:{pt:"Lançamento",en:"Launch",es:"Lanzamiento"}
 };
 var CHANGELOG=[
+{v:"2.5.1",tag:"melhoria",
+ date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
+ title:{pt:"O mapa mental, visível de verdade",
+        en:"The mind map, actually visible",
+        es:"El mapa mental, visible de verdad"},
+ items:{
+  pt:["Botão <b>Mapa mental</b> permanente na parte superior do site e item em destaque no <b>menu lateral</b>, dentro de Resumos — antes ele só aparecia dentro da área Resumos e nos atalhos da página inicial.",
+      "Ao abrir, a página rola direto para a <b>busca e o grafo</b>: no celular, o desenho ficava abaixo da dobra, escondido atrás do título e dos filtros."],
+  en:["A permanent <b>Mind map</b> button at the top of the site and a highlighted item in the <b>sidebar</b>, under Cheat sheets — before, it only showed up inside that area and in the home-page shortcuts.",
+      "Opening it now scrolls straight to the <b>search and the graph</b>: on phones, the drawing sat below the fold, hidden behind the title and the filters."],
+  es:["Botón <b>Mapa mental</b> permanente en la parte superior del sitio e ítem destacado en el <b>menú lateral</b>, dentro de Resúmenes — antes solo aparecía dentro de esa área y en los atajos de la página inicial.",
+      "Al abrirlo, la página baja directo a la <b>búsqueda y el grafo</b>: en el celular, el dibujo quedaba debajo del pliegue, escondido tras el título y los filtros."]}},
 {v:"2.5",tag:"conteudo",
  date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
  title:{pt:"Blueprint de delivery de comida, tipo iFood",
@@ -9003,6 +9072,8 @@ function renderChromeLang(){
   $("theme-dark-label").textContent=L==="en"?"Dark":L==="es"?"Oscuro":"Escuro";
   $("theme-switch").setAttribute("aria-label",
     L==="en"?"Theme: light or dark":L==="es"?"Tema: claro u oscuro":"Tema: claro ou escuro");
+  $("top-grafo-label").textContent=
+    L==="en"?"Mind map":"Mapa mental";
   $("hm-cta3").textContent=
     L==="en"?"Mind map graph":L==="es"?"Mapa mental en grafo":"Mapa mental em grafo";
   $("hm-q1-tag").textContent="Cache · Redis / Valkey";
