@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.9.3] — 2026-12-13
+
+### Fixed
+- Rosetta Cast audio playback: the player pointed at a missing .mp3 and never reached the published audio parts, so play did nothing. Play/audio/video buttons now load the episode audio (with loading indicator) and start playing; MP3 download uses the loaded audio instead of the missing file.
+
 ## [2.9.2] — 2026-12-13
 
 ### Fixed
