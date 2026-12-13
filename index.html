@@ -1116,13 +1116,18 @@ button.brand{background:none;border:0;padding:4px 2px;color:var(--ink);text-alig
           <span class="svc z">Azure Service Bus<small>fila</small></span><span class="arr">⇄</span>
           <span class="svc g">Google Cloud Tasks<small>fila</small></span>
         </div>
+        <div class="hm-dict-row">
+          <span class="svc a">AWS SES<small>e-mail</small></span><span class="arr">⇄</span>
+          <span class="svc z">Azure Communication Services<small>e-mail</small></span><span class="arr">⇄</span>
+          <span class="svc g">Google —<small>sem equivalente nativo</small></span>
+        </div>
         <p class="hm-dict-foot" id="hm-dict-foot">Como a Pedra de Roseta, que trazia o mesmo texto em três escritas: aqui, o mesmo sistema aparece em três “dialetos” de nuvem — e um ajuda a decifrar o outro.</p>
       </div>
     </div>
 
     <div class="hm-stats" aria-label="O projeto em números">
       <div class="hm-stat"><b>6 + 1</b><span id="hm-s1">lições de serviços equivalentes AWS ⇄ Azure, mais a animação AWS EKS ⇄ Azure AKS ao vivo</span></div>
-      <div class="hm-stat"><b>25</b><span id="hm-s2">serviços principais no mapa das três nuvens, com busca por qualquer nome</span></div>
+      <div class="hm-stat"><b>35</b><span id="hm-s2">serviços principais no mapa das três nuvens, com busca por qualquer nome</span></div>
       <div class="hm-stat"><b>7</b><span id="hm-s3">plantas de arquitetura — e-commerce, pagamentos, aluguel por temporada e mais — bloco a bloco</span></div>
       <div class="hm-stat"><b>6</b><span id="hm-s4">lições bônus de system design usando esses mesmos serviços</span></div>
     </div>
@@ -1176,7 +1181,7 @@ button.brand{background:none;border:0;padding:4px 2px;color:var(--ink);text-alig
         <button class="hm-path" type="button" data-go-view="mapa">
           <span class="pill lav" id="hm-path2-tag">Já sei Azure</span>
           <b id="hm-path2-t">Traduzir para AWS e Google</b>
-          <span class="desc" id="hm-path2-d">Azure AKS, Azure Blob Storage e Azure Functions já são familiares? O mapa das três nuvens mostra os 25 principais serviços lado a lado, com busca pelo nome que você conhece.</span>
+          <span class="desc" id="hm-path2-d">Azure AKS, Azure Blob Storage e Azure Functions já são familiares? O mapa das três nuvens mostra os 35 principais serviços lado a lado, com busca pelo nome que você conhece.</span>
           <span class="go" id="hm-path2-go">Abrir o mapa das três nuvens →</span>
         </button>
         <button class="hm-path" type="button" data-go-view="curso">
@@ -1200,7 +1205,7 @@ button.brand{background:none;border:0;padding:4px 2px;color:var(--ink);text-alig
         <button class="hm-index-row" type="button" data-go-area="pratica">
           <span class="nm" id="hm-i2-n">Prática</span>
           <span class="ds" id="hm-i2-d">Quiz de equivalências e desafios de arquitetura: dado o problema da loja, qual bloco resolve — e como ele se chama em cada nuvem?</span>
-          <span class="pill lav ct" id="hm-i2-c">10 + 5 perguntas</span><span class="ar" aria-hidden="true">→</span>
+          <span class="pill lav ct" id="hm-i2-c">10 + 9 perguntas</span><span class="ar" aria-hidden="true">→</span>
         </button>
         <button class="hm-index-row" type="button" data-go-area="plantas">
           <span class="nm" id="hm-i3-n">Plantas</span>
@@ -1581,10 +1586,10 @@ button.brand{background:none;border:0;padding:4px 2px;color:var(--ink);text-alig
   <section class="view" id="view-mapa">
     <div class="sec-head">
       <h2>Mapa das três nuvens</h2>
-      <p>Os principais serviços da <b>AWS</b>, da <b>Azure</b> e do <b>Google Cloud</b>, lado a lado: o mesmo bloco, três nomes. Busque por qualquer um deles — <b>S3</b>, <b>GKE</b>, <b>fila</b>, <b>kubernetes</b> — ou filtre pela categoria.</p>
+      <p>Os principais serviços da <b>AWS</b>, da <b>Azure</b> e do <b>Google Cloud</b>, lado a lado: o mesmo bloco, três nomes. Busque por qualquer um deles — <b>S3</b>, <b>GKE</b>, <b>fila</b>, <b>e-mail</b>, <b>login</b> — ou filtre pela categoria, incluindo <b>mensageria, comunicação, banco de dados e segurança</b>: os blocos que os desafios de system design mais pedem.</p>
     </div>
     <div class="searchrow">
-      <input id="map-search" type="search" placeholder="Buscar serviço… ex.: lambda, blob, gke, rede" aria-label="Buscar serviço">
+      <input id="map-search" type="search" placeholder="Buscar serviço… ex.: ses, cognito, fila, waf, banco" aria-label="Buscar serviço">
       <div class="chips" id="map-chips"></div>
     </div>
     <div class="map-table" id="map-table"></div>
@@ -1627,7 +1632,7 @@ button.brand{background:none;border:0;padding:4px 2px;color:var(--ink);text-alig
   <section class="view" id="view-desafios">
     <div class="sec-head">
       <h2>Desafios de arquitetura</h2>
-      <p>Aqui não basta saber o nome: dado um <b>problema real</b> da loja, qual bloco resolve — e como ele se chama em cada nuvem? Cinco cenários para aplicar as equivalências que você aprendeu.</p>
+      <p>Aqui não basta saber o nome: dado um <b>problema real</b> da loja, qual bloco resolve — e como ele se chama em cada nuvem? Nove cenários para aplicar as equivalências que você aprendeu.</p>
     </div>
     <div class="quiz-card" id="desafio-card"></div>
   </section>
@@ -1815,6 +1820,9 @@ var MAP=[
  {cat:"Armazenamento",aws:"EFS",awsSub:"Elastic File System",azure:"Azure Files",azureSub:"compartilhamento SMB/NFS",gcp:"Filestore",gcpSub:"NFS gerenciado",what:"Pasta de rede compartilhada entre várias máquinas."},
  {cat:"Banco de dados",aws:"DynamoDB",awsSub:"NoSQL chave-valor",azure:"Cosmos DB",azureSub:"NoSQL multi-modelo",gcp:"Firestore",gcpSub:"NoSQL de documentos",what:"Banco NoSQL que escala horizontalmente com latência baixa."},
  {cat:"Banco de dados",aws:"ElastiCache",awsSub:"Redis gerenciado",azure:"Azure Cache for Redis",azureSub:"Redis gerenciado",gcp:"Memorystore",gcpSub:"Redis gerenciado",what:"Cache em memória para acelerar leituras repetidas."},
+ {cat:"Banco de dados",aws:"OpenSearch",awsSub:"busca e análise de texto",azure:"Azure AI Search",azureSub:"busca gerenciada",gcp:"Vertex AI Search",gcpSub:"busca gerenciada do Google",what:"Busca de verdade: texto livre, filtro por cidade, preço e data, e ranking — o que um LIKE no banco relacional não aguenta."},
+ {cat:"Banco de dados",aws:"Aurora",awsSub:"Postgres/MySQL distribuído",azure:"Azure Cosmos DB for PostgreSQL",azureSub:"Postgres distribuído",gcp:"Cloud Spanner",gcpSub:"SQL global distribuído",what:"Banco relacional que escala além de uma máquina só, para quando a réplica de leitura não basta."},
+ {cat:"Banco de dados",aws:"Redshift",awsSub:"data warehouse",azure:"Synapse Analytics",azureSub:"analytics e warehouse",gcp:"BigQuery",gcpSub:"warehouse serverless",what:"Analisar milhões de linhas para relatório e ranking, longe do banco que atende o cliente: consulta pesada não trava a loja."},
  {cat:"Rede",aws:"Route 53",awsSub:"DNS + registro de domínio",azure:"Azure DNS",azureSub:"hospedagem de DNS",gcp:"Cloud DNS",gcpSub:"hospedagem de DNS",what:"Traduz nome de domínio em endereço IP."},
  {cat:"Rede",aws:"CloudFront",awsSub:"CDN global",azure:"Front Door",azureSub:"CDN + balanceamento global",gcp:"Cloud CDN",gcpSub:"CDN global do Google",what:"Entrega conteúdo de um ponto perto do usuário."},
  {cat:"Rede",aws:"ALB",awsSub:"Application Load Balancer",azure:"Application Gateway",azureSub:"balanceador L7",gcp:"Cloud Load Balancing",gcpSub:"balanceador global L7",what:"Distribui o tráfego HTTP entre os servidores."},
@@ -1822,9 +1830,16 @@ var MAP=[
  {cat:"Mensageria",aws:"SQS",awsSub:"Simple Queue Service",azure:"Service Bus",azureSub:"filas e tópicos",gcp:"Cloud Tasks",gcpSub:"fila de tarefas com retry",what:"Fila de mensagens para desacoplar quem produz de quem consome."},
  {cat:"Mensageria",aws:"SNS / EventBridge",awsSub:"pub/sub e eventos",azure:"Event Grid",azureSub:"eventos pub/sub",gcp:"Eventarc",gcpSub:"roteamento de eventos",what:"Publicar um evento e avisar vários interessados de uma vez."},
  {cat:"Mensageria",aws:"Kinesis",awsSub:"streaming de dados",azure:"Event Hubs",azureSub:"ingestão de eventos",gcp:"Pub/Sub",gcpSub:"streaming de mensagens",what:"Receber milhões de eventos por segundo em fluxo contínuo."},
+ {cat:"Mensageria",aws:"API Gateway (WebSocket)",awsSub:"conexões em tempo real",azure:"Azure Web PubSub",azureSub:"WebSockets gerenciados",gcp:"—",gcpSub:"sem equivalente nativo: Cloud Run + Redis",what:"Segurar milhares de conexões abertas para chat, feed ao vivo e localização — sem o servidor da aplicação cuidar disso."},
+ {cat:"Comunicação",aws:"SES",awsSub:"Simple Email Service",azure:"Communication Services",azureSub:"e-mail transacional gerenciado",gcp:"—",gcpSub:"sem equivalente nativo: SendGrid (Marketplace)",what:"E-mail que o sistema manda sozinho: confirmação de pedido, recibo, recuperação de senha — com reputação e anti-spam cuidados."},
+ {cat:"Comunicação",aws:"SNS (push)",awsSub:"push para iOS e Android",azure:"Notification Hubs",azureSub:"push em escala",gcp:"Firebase Cloud Messaging",gcpSub:"push do Google/Firebase",what:"Notificação push no celular, mesmo com o app fechado: “seu motorista chegou”, “sua reserva foi confirmada”."},
  {cat:"DevOps",aws:"CloudFormation",awsSub:"infra como código (YAML/JSON)",azure:"Bicep / ARM",azureSub:"infra como código",gcp:"Terraform",gcpSub:"infra como código, recomendado pelo Google",what:"Descrever a infraestrutura num arquivo e criá-la com um comando."},
  {cat:"DevOps",aws:"CodePipeline",awsSub:"CI/CD da AWS",azure:"Azure Pipelines",azureSub:"CI/CD do Azure DevOps",gcp:"Cloud Build",gcpSub:"CI/CD do Google Cloud",what:"Build, teste e deploy automáticos a cada commit."},
  {cat:"Segurança",aws:"Secrets Manager",awsSub:"segredos e senhas",azure:"Key Vault",azureSub:"segredos, chaves e certificados",gcp:"Secret Manager",gcpSub:"segredos e senhas",what:"Guardar senhas e chaves fora do código, com acesso controlado."},
+ {cat:"Segurança",aws:"Cognito",awsSub:"login dos clientes do app",azure:"Entra External ID",azureSub:"login dos clientes (ex-Azure AD B2C)",gcp:"Firebase Authentication",gcpSub:"login do Firebase / Identity Platform",what:"Cadastro, login social, MFA e recuperação de senha de milhões de usuários — sem você guardar senha. Não confundir com IAM/Entra ID, que é a equipe e a infraestrutura."},
+ {cat:"Segurança",aws:"WAF",awsSub:"Web Application Firewall",azure:"Azure WAF",azureSub:"no Front Door / App Gateway",gcp:"Cloud Armor",gcpSub:"proteção na borda",what:"Bloquear na borda o ataque web conhecido: injeção de SQL, bots testando cartão, força bruta no login — antes de chegar na aplicação."},
+ {cat:"Segurança",aws:"KMS",awsSub:"Key Management Service",azure:"Key Vault (chaves)",azureSub:"chaves de criptografia",gcp:"Cloud KMS",gcpSub:"chaves de criptografia",what:"Criar e guardar as chaves que criptografam disco, banco e backup. Segredo (senha) é um cofre; chave de criptografia é outro trabalho."},
+ {cat:"Segurança",aws:"GuardDuty",awsSub:"detecção de ameaças",azure:"Defender for Cloud",azureSub:"Microsoft Defender for Cloud",gcp:"Security Command Center",gcpSub:"postura e ameaças",what:"Vigiar a conta e avisar o comportamento estranho: chave vazada, mineração de cripto, acesso de lugar impossível."},
  {cat:"Observabilidade",aws:"CloudWatch",awsSub:"métricas, logs e alarmes",azure:"Azure Monitor",azureSub:"métricas, logs e alertas",gcp:"Cloud Monitoring",gcpSub:"métricas, logs e alertas",what:"Enxergar o que está acontecendo e ser avisado quando quebra."},
  {cat:"Observabilidade",aws:"CloudTrail",awsSub:"auditoria de chamadas de API",azure:"Activity Log",azureSub:"auditoria de operações",gcp:"Cloud Audit Logs",gcpSub:"auditoria de operações",what:"Registro de quem fez o quê na conta, e quando."},
  {cat:"API",aws:"API Gateway",awsSub:"porta de entrada das APIs",azure:"API Management",azureSub:"gateway + portal de APIs",gcp:"Apigee",gcpSub:"gateway + portal de APIs",what:"Publicar APIs com autenticação, limite de uso e versão."}
@@ -1836,7 +1851,10 @@ var CHEAT=[
  {title:"Máquina virtual (AWS EC2 ⇄ Azure VM)",code:"<span class='cm'># listar</span>\n<span class='ca'>aws ec2 describe-instances</span> \\\n  --query 'Reservations[].Instances[].InstanceId'\n<span class='cz'>az vm list</span> --output table\n\n<span class='cm'># desligar (parar de pagar compute)</span>\n<span class='ca'>aws ec2 stop-instances</span> --instance-ids i-0abc\n<span class='cz'>az vm deallocate</span> --name vm-loja \\\n  --resource-group rg-loja"},
  {title:"Objetos (AWS S3 ⇄ Azure Blob)",code:"<span class='cm'># enviar um arquivo</span>\n<span class='ca'>aws s3 cp</span> foto.jpg s3://loja-fotos/\n<span class='cz'>az storage blob upload</span> \\\n  --account-name lojafotos \\\n  --container-name fotos --file foto.jpg\n\n<span class='cm'># baixar</span>\n<span class='ca'>aws s3 cp</span> s3://loja-fotos/foto.jpg .\n<span class='cz'>az storage blob download</span> …"},
  {title:"Funções (AWS Lambda ⇄ Azure Functions)",code:"<span class='cm'># listar funções</span>\n<span class='ca'>aws lambda list-functions</span>\n<span class='cz'>az functionapp list</span> --output table\n\n<span class='cm'># logs ao vivo</span>\n<span class='ca'>aws logs tail</span> /aws/lambda/confirma --follow\n<span class='cz'>az functionapp log tail</span> \\\n  --name confirma --resource-group rg-loja"},
- {title:"O contêiner de tudo",code:"<span class='cm'># AWS: conta + região organizam</span>\n<span class='ca'>aws configure set region</span> sa-east-1\n\n<span class='cm'># Azure: grupo de recursos é a “pasta”</span>\n<span class='cz'>az group create</span> --name rg-loja \\\n  --location brazilsouth\n<span class='cz'>az resource list</span> --resource-group rg-loja"}
+ {title:"O contêiner de tudo",code:"<span class='cm'># AWS: conta + região organizam</span>\n<span class='ca'>aws configure set region</span> sa-east-1\n\n<span class='cm'># Azure: grupo de recursos é a “pasta”</span>\n<span class='cz'>az group create</span> --name rg-loja \\\n  --location brazilsouth\n<span class='cz'>az resource list</span> --resource-group rg-loja"},
+ {title:"Mensageria e e-mail (AWS SQS/SES ⇄ Azure Service Bus/Communication)",code:"<span class='cm'># mandar uma mensagem para a fila</span>\n<span class='ca'>aws sqs send-message</span> \\\n  --queue-url &lt;url-da-fila&gt; \\\n  --message-body '{\"pedido\": 123}'\n<span class='cz'>az servicebus queue create</span> \\\n  --resource-group rg-loja \\\n  --namespace-name loja-bus --name pedidos\n\n<span class='cm'># e-mail transacional</span>\n<span class='ca'>aws ses send-email</span> \\\n  --from loja@exemplo.com \\\n  --destination ToAddresses=cliente@exemplo.com \\\n  --message Subject={Data=\"Pedido confirmado\"},Body={Text={Data=\"Obrigado!\"}}\n<span class='cm'># na Azure: Azure Communication Services (Email)</span>"},
+ {title:"Banco e busca (AWS DynamoDB/OpenSearch ⇄ Azure Cosmos DB/AI Search)",code:"<span class='cm'># listar tabelas NoSQL</span>\n<span class='ca'>aws dynamodb list-tables</span>\n<span class='cz'>az cosmosdb list</span> --output table\n\n<span class='cm'># listar serviços de busca</span>\n<span class='ca'>aws opensearch list-domain-names</span>\n<span class='cz'>az search service list</span> \\\n  --resource-group rg-loja --output table"},
+ {title:"Segurança (AWS Cognito/KMS ⇄ Azure Entra External ID/Key Vault)",code:"<span class='cm'># login dos clientes do app</span>\n<span class='ca'>aws cognito-idp list-user-pools</span> \\\n  --max-results 10\n<span class='cm'># na Azure: Microsoft Entra External ID</span>\n\n<span class='cm'># chaves e segredos</span>\n<span class='ca'>aws kms list-keys</span>\n<span class='cz'>az keyvault secret list</span> \\\n  --vault-name cofre-loja --output table"}
 ];
 
 /* ================= estado ================= */
@@ -2010,13 +2028,25 @@ var DESAFIOS=[
   answer:1,why:"É o trabalho do <b>Kubernetes</b>: ele mantém o número de réplicas prometido (self-healing) e o autoscaler sobe mais pods no pico. Veja a cena acontecendo na animação AWS EKS ⇄ Azure AKS, na trilha principal."},
  {mod:"02. Guardar os dados",q:"Os clientes enviam fotos de avaliações: milhões de arquivos, tamanhos variados, acessados por URL. Guardar isso no disco do servidor virou um problema. Qual bloco?",
   opts:["AWS EBS ⇄ Azure Managed Disks","AWS DynamoDB ⇄ Azure Cosmos DB","AWS S3 ⇄ Azure Blob Storage","AWS ElastiCache ⇄ Azure Cache for Redis"],
-  answer:2,why:"Arquivo guardado por chave e servido via HTTP é <b>armazenamento de objetos</b>: escala sem você pensar em disco, e cada foto ganha uma URL. Disco de VM (AWS EBS ⇄ Azure Managed Disks) é para o sistema de uma máquina, não para milhões de arquivos."}
+  answer:2,why:"Arquivo guardado por chave e servido via HTTP é <b>armazenamento de objetos</b>: escala sem você pensar em disco, e cada foto ganha uma URL. Disco de VM (AWS EBS ⇄ Azure Managed Disks) é para o sistema de uma máquina, não para milhões de arquivos."},
+ {mod:"Bônus · Comunicação",q:"A loja precisa mandar confirmação de pedido, recibo e “esqueci minha senha” para milhares de clientes — e hoje metade cai no spam porque sai do servidor da própria loja. Qual bloco resolve?",
+  opts:["AWS SQS ⇄ Azure Service Bus (fila)","AWS SES ⇄ Azure Communication Services (e-mail)","AWS SNS ⇄ Azure Notification Hubs (push)","AWS Route 53 ⇄ Azure DNS"],
+  answer:1,why:"E-mail transacional é um serviço próprio: <b>AWS SES ⇄ Azure Communication Services</b> cuida da reputação do domínio, da autenticação (SPF/DKIM) e da entrega. A fila guarda o trabalho de enviar; quem entrega o e-mail é esse bloco. No Google Cloud não há equivalente nativo — usa-se um parceiro como o SendGrid."},
+ {mod:"Segurança",q:"Milhões de clientes vão criar conta na loja, entrar com Google/Apple e ativar verificação em duas etapas. Você não quer guardar a senha de ninguém no seu banco. Qual bloco?",
+  opts:["AWS IAM ⇄ Microsoft Entra ID + RBAC","AWS Secrets Manager ⇄ Azure Key Vault","AWS Cognito ⇄ Microsoft Entra External ID","AWS WAF ⇄ Azure WAF"],
+  answer:2,why:"Login de <b>cliente</b> é <b>AWS Cognito ⇄ Microsoft Entra External ID</b> (o antigo Azure AD B2C): cadastro, login social, MFA e recuperação de senha prontos. AWS IAM ⇄ Entra ID é para a <b>equipe e a infraestrutura</b> — confundir os dois é o erro clássico."},
+ {mod:"Bônus · Escala",q:"No aluguel por temporada, buscar “apartamento perto da praia, até R$ 400, para 4 hóspedes, livre no feriado” com LIKE e JOIN no banco relacional ficou lento e não ordena por relevância. Qual bloco entra?",
+  opts:["AWS ElastiCache ⇄ Azure Cache for Redis","AWS DynamoDB ⇄ Azure Cosmos DB","AWS OpenSearch ⇄ Azure AI Search","AWS RDS ⇄ Azure SQL Database (réplica de leitura)"],
+  answer:2,why:"Busca com texto livre, filtro e ranking é trabalho de um <b>índice de busca</b>: <b>AWS OpenSearch ⇄ Azure AI Search</b>. O banco continua sendo a fonte da verdade da reserva; o índice é uma cópia feita para procurar rápido — e pode atrasar alguns segundos sem problema."},
+ {mod:"Segurança",q:"Bots estão testando cartões roubados no checkout e tentando injeção de SQL no login. Você quer barrar esse tráfego conhecido na borda, antes de ele chegar na aplicação. Qual bloco?",
+  opts:["AWS Security Group ⇄ Azure NSG","AWS WAF ⇄ Azure WAF","AWS GuardDuty ⇄ Microsoft Defender for Cloud","AWS KMS ⇄ Azure Key Vault (chaves)"],
+  answer:1,why:"O <b>WAF</b> (AWS WAF ⇄ Azure WAF, Google Cloud Armor) filtra a requisição web maliciosa na borda, com regras prontas e limite de taxa. Security Group/NSG só abre e fecha porta; GuardDuty/Defender <b>detecta e avisa</b> — quem bloqueia na hora é o WAF."}
 ];
 var desafio={i:0,score:0,answered:false};
 function renderDesafio(){
   var card=$("desafio-card");
   if(desafio.i>=DESAFIOS.length){
-    var msg=desafio.score>=4?t("Você já pensa como arquiteto nas duas nuvens.","You already think like an architect in both clouds."):desafio.score>=3?t("Bom caminho — as plantas mostram esses blocos trabalhando juntos.","Good progress — the blueprints show these blocks working together."):t("Sem problema: volte aos módulos e tente de novo.","No problem: go back to the modules and try again.");
+    var msg=desafio.score>=7?t("Você já pensa como arquiteto nas duas nuvens.","You already think like an architect in both clouds."):desafio.score>=5?t("Bom caminho — as plantas mostram esses blocos trabalhando juntos.","Good progress — the blueprints show these blocks working together."):t("Sem problema: volte aos módulos e tente de novo.","No problem: go back to the modules and try again.");
     card.innerHTML='<div class="quiz-meta"><span>'+t("FIM DOS DESAFIOS","END OF CHALLENGES")+'</span><span>'+desafio.score+' / '+DESAFIOS.length+'</span></div>'+
       '<h3>'+msg+'</h3><p class="quiz-why on">'+t("Você acertou","You got")+' <b>'+desafio.score+t(" de "," of ")+DESAFIOS.length+'</b>. '+t("O padrão é sempre o mesmo: primeiro o problema, depois o bloco — o nome na AWS e na Azure é só a etiqueta.","The pattern is always the same: first the problem, then the block — the AWS and Azure names are just labels.")+'</p>'+
       '<div class="quiz-foot"><button class="next" id="desafio-again">'+t("Tentar de novo","Try again")+'</button>'+
@@ -2061,10 +2091,12 @@ var PLANTAS=[
    {role:"CDN",what:"Fotos, CSS e JS servidos de perto do cliente.",aws:"CloudFront",azure:"Front Door"},
    {role:"Porta de entrada",what:"Distribui o tráfego entre as réplicas saudáveis.",aws:"ALB",azure:"Application Gateway"},
    {role:"Aplicação",what:"Site e APIs em containers, escalando no pico.",aws:"EKS",azure:"AKS"},
+   {role:"Login do cliente",what:"Conta, login social e MFA sem guardar senha.",aws:"Cognito",azure:"Entra External ID"},
    {role:"Cache",what:"Página do produto e sessão sem bater no banco.",aws:"ElastiCache (Redis)",azure:"Azure Cache for Redis"},
    {role:"Banco de dados",what:"Pedidos, clientes e estoque, com backup gerenciado.",aws:"RDS",azure:"Azure SQL Database"},
    {role:"Fila de pedidos",what:"Checkout responde na hora; o pagamento processa depois.",aws:"SQS",azure:"Service Bus"},
-   {role:"Trabalhador",what:"Confirma pagamento, baixa estoque, manda o e-mail.",aws:"Lambda",azure:"Azure Functions"},
+   {role:"Trabalhador",what:"Confirma pagamento, baixa estoque, prepara o aviso.",aws:"Lambda",azure:"Azure Functions"},
+   {role:"E-mail",what:"Confirmação do pedido e recibo, sem cair no spam.",aws:"SES",azure:"Communication Services"},
    {role:"Arquivos",what:"Fotos dos produtos e notas fiscais, por URL.",aws:"S3",azure:"Blob Storage"}],
   decisions:["A vitrine é leitura repetida: CDN + cache tiram quase tudo do banco.","O checkout nunca espera o pagamento: a fila guarda o pedido até ser processado.","Escalar é adicionar réplicas da aplicação — nenhum bloco guarda estado local."],
   watch:["Preço e estoque mudam: defina o que pode ficar em cache e por quanto tempo (TTL).","A fila precisa de tratamento para mensagem que sempre falha (dead-letter), senão ela trava o trabalhador.","Promoção de verdade testa o banco, não o site: réplicas de leitura entram aqui (trilha bônus)."]},
@@ -2076,7 +2108,8 @@ var PLANTAS=[
    {role:"Presença e cache",what:"Quem está online e o que foi lido, em memória.",aws:"ElastiCache (Redis)",azure:"Azure Cache for Redis"},
    {role:"Histórico",what:"Mensagens por conversa, leitura rápida por chave.",aws:"DynamoDB",azure:"Cosmos DB"},
    {role:"Eventos",what:"Avisa os outros serviços: notificação, moderação, busca.",aws:"EventBridge",azure:"Event Grid"},
-   {role:"Arquivos",what:"Áudios, fotos e anexos das conversas.",aws:"S3",azure:"Blob Storage"}],
+   {role:"Arquivos",what:"Áudios, fotos e anexos das conversas.",aws:"S3",azure:"Blob Storage"},
+   {role:"Push (offline)",what:"Quem está offline recebe o aviso no celular, com o app fechado.",aws:"SNS",azure:"Notification Hubs"}],
   decisions:["Conexão aberta é um recurso diferente de requisição: quem segura o WebSocket é um bloco só para isso.","Presença é dado efêmero e lido o tempo todo — mora no cache, não no banco.","O histórico é escrita intensa e leitura por conversa: banco NoSQL por chave, não tabela com JOIN."],
   watch:["Usuário offline precisa receber depois: a entrega vira fila + notificação push, não só WebSocket.","Ordem das mensagens importa: numere por conversa em vez de confiar no relógio.","Anexo grande não passa pelo chat: sobe direto para o armazenamento de objetos, com URL assinada."]},
  {name:"Streaming de vídeo",title:"Streaming de vídeo, do upload ao play",
@@ -2087,12 +2120,14 @@ var PLANTAS=[
    {role:"Transcodificação",what:"Trabalhadores geram as versões 360p, 720p, 1080p.",aws:"EKS (workers)",azure:"AKS (workers)"},
    {role:"Vídeos prontos",what:"Os pedaços do vídeo, guardados por chave.",aws:"S3",azure:"Blob Storage"},
    {role:"CDN",what:"Entrega os pedaços de um ponto perto de quem assiste.",aws:"CloudFront",azure:"Front Door"},
+   {role:"Login e assinatura",what:"Quem pode assistir o quê, sem guardar senha.",aws:"Cognito",azure:"Entra External ID"},
    {role:"Catálogo",what:"Título, duração e onde cada versão mora.",aws:"RDS / DynamoDB",azure:"Azure SQL / Cosmos DB"}],
   decisions:["Vídeo é arquivo, não dado de banco: o banco guarda só o catálogo e os endereços.","Transcodificar é trabalho pesado e demorado: fila + trabalhadores que escalam e depois somem.","Quem assiste nunca fala com a origem: a CDN entrega os pedaços e absorve o pico do lançamento."],
   watch:["Upload grande precisa de retomada (multipart), senão qualquer queda recomeça do zero.","Versão nova do mesmo vídeo pede nome novo ou invalidação na CDN (trilha bônus).","Custo mora na saída de dados: cache longo na borda é o que mantém a conta sob controle."]},
  {name:"Sistema de pagamentos",title:"Sistema de pagamentos que não cobra duas vezes",
   sub:"Cartão, Pix e boleto entrando pelo mesmo cano: a cobrança precisa ser rápida para o cliente e impossível de duplicar — mesmo com clique duplo, retry e queda no meio do caminho.",
   blocks:[
+   {role:"Proteção (WAF)",what:"Bots testando cartão e ataque web barrados na borda.",aws:"WAF",azure:"Azure WAF"},
    {role:"Porta de entrada",what:"Recebe a cobrança e valida quem está chamando.",aws:"API Gateway",azure:"API Management"},
    {role:"Idempotência",what:"A chave da cobrança é registrada antes de tudo: repetir o pedido devolve a mesma resposta, sem cobrar de novo.",aws:"DynamoDB",azure:"Cosmos DB"},
    {role:"Aplicação",what:"Orquestra a cobrança: cria a intenção, chama o provedor, guarda o estado.",aws:"EKS",azure:"AKS"},
@@ -2100,7 +2135,8 @@ var PLANTAS=[
    {role:"Webhooks",what:"O provedor avisa depois: aprovado, recusado, estornado. O aviso entra numa fila, não direto no banco.",aws:"SQS",azure:"Service Bus"},
    {role:"Livro-razão (ledger)",what:"Cada centavo que entra e sai fica registrado, sem apagar nada: é a fonte da verdade do dinheiro.",aws:"RDS",azure:"Azure SQL Database"},
    {role:"Trabalhador",what:"Concilia com o provedor, emite o recibo, avisa o cliente e tenta de novo o que falhou.",aws:"Lambda",azure:"Azure Functions"},
-   {role:"Cofre de segredos",what:"Chaves do provedor e certificados guardados, com rotação automática.",aws:"Secrets Manager",azure:"Key Vault"}],
+   {role:"Cofre de segredos",what:"Chaves do provedor e certificados guardados, com rotação automática.",aws:"Secrets Manager",azure:"Key Vault"},
+   {role:"Detecção de ameaças",what:"Chave vazada ou acesso estranho na conta vira alerta na hora.",aws:"GuardDuty",azure:"Defender for Cloud"}],
   decisions:["Cobrar é escrita que não pode repetir: a idempotência vem antes de qualquer outra otimização.","O estado final da cobrança chega por webhook, não pela resposta do clique — quem sabe o final é o provedor.","Saldo é derivado do livro-razão, nunca um número editável: a auditoria agradece."],
   watch:["Timeout não é recusa: se a resposta se perdeu, consulte o provedor antes de cobrar de novo.","Webhook chega duplicado e fora de ordem: processe pelo estado atual da cobrança, não pela ordem de chegada.","Dado de cartão não toca o seu servidor (PCI): tokenize no provedor e guarde só o token."]},
  {name:"Aluguel por temporada",title:"Aluguel por temporada, tipo Airbnb",
@@ -2109,9 +2145,11 @@ var PLANTAS=[
    {role:"CDN",what:"Fotos dos imóveis servidas de perto de quem está buscando.",aws:"CloudFront",azure:"Front Door"},
    {role:"Busca",what:"Filtro por cidade, preço, hóspedes e datas sobre milhões de anúncios.",aws:"OpenSearch",azure:"Azure AI Search"},
    {role:"Aplicação",what:"Anúncios, reservas e mensagens entre hóspede e anfitrião.",aws:"EKS",azure:"AKS"},
+   {role:"Login",what:"Hóspede e anfitrião entram com conta social e MFA.",aws:"Cognito",azure:"Entra External ID"},
    {role:"Cache",what:"Página do imóvel e calendário de disponibilidade sem bater no banco.",aws:"ElastiCache (Redis)",azure:"Azure Cache for Redis"},
    {role:"Banco de dados",what:"Reservas e pagamentos com transação: cada noite é de um hóspede só.",aws:"RDS",azure:"Azure SQL Database"},
-   {role:"Fila",what:"Confirmação da reserva, e-mail e avaliação pós-estadia acontecem depois.",aws:"SQS",azure:"Service Bus"},
+   {role:"Fila",what:"Confirmação da reserva e avaliação pós-estadia acontecem depois.",aws:"SQS",azure:"Service Bus"},
+   {role:"E-mail",what:"Confirmação da reserva e lembrete da viagem, sem cair no spam.",aws:"SES",azure:"Communication Services"},
    {role:"Arquivos",what:"Fotos originais dos imóveis, em vários tamanhos, por URL.",aws:"S3",azure:"Blob Storage"},
    {role:"Mapas e localização",what:"Endereço virando coordenada e busca por raio no mapa.",aws:"Location Service",azure:"Azure Maps"}],
   decisions:["Busca e reserva são sistemas diferentes: a busca tolera atraso de segundos; a reserva, não.","Disponibilidade é intervalo de datas, não um campo “livre/ocupado”: a consulta é sobreposição de períodos.","Foto é o produto: CDN e versões redimensionadas decidem se a página abre no 4G."],
@@ -2124,6 +2162,7 @@ var PLANTAS=[
    {role:"Distribuição (fan-out)",what:"Post novo é empurrado para o feed de cada seguidor, em segundo plano.",aws:"SNS → SQS",azure:"Event Grid → Service Bus"},
    {role:"Feed pronto (cache)",what:"A linha do tempo de cada usuário, montada e guardada em memória.",aws:"ElastiCache (Redis)",azure:"Azure Cache for Redis"},
    {role:"Banco de dados",what:"Usuários e posts, leitura rápida por chave.",aws:"DynamoDB",azure:"Cosmos DB"},
+   {role:"Busca",what:"Procurar pessoa, hashtag e post antigo sem varrer o banco.",aws:"OpenSearch",azure:"Azure AI Search"},
    {role:"Arquivos",what:"Fotos e vídeos dos posts, por URL.",aws:"S3",azure:"Blob Storage"},
    {role:"CDN",what:"Mídia servida de perto de quem está rolando a tela.",aws:"CloudFront",azure:"Front Door"},
    {role:"Notificações",what:"Curtida e comentário viram push sem travar quem postou.",aws:"SNS",azure:"Notification Hubs"}],
@@ -2138,7 +2177,8 @@ var PLANTAS=[
    {role:"Banco de dados",what:"Corridas, pagamentos e histórico, com transação no fechamento.",aws:"RDS",azure:"Azure SQL Database"},
    {role:"Eventos",what:"Corrida aceita, motorista chegou, viagem terminou: cada mudança avisa os outros serviços.",aws:"EventBridge",azure:"Event Grid"},
    {role:"Mapas e rotas",what:"Rota, tempo estimado e endereço virando coordenada.",aws:"Location Service",azure:"Azure Maps"},
-   {role:"Notificações",what:"“Seu motorista chegou” chega como push, mesmo com o app fechado.",aws:"SNS",azure:"Notification Hubs"}],
+   {role:"Notificações",what:"“Seu motorista chegou” chega como push, mesmo com o app fechado.",aws:"SNS",azure:"Notification Hubs"},
+   {role:"E-mail do recibo",what:"Recibo da corrida e nota, sem cair no spam.",aws:"SES",azure:"Communication Services"}],
   decisions:["Posição é dado que expira em segundos: mora em memória com índice geográfico, não no banco.","Parear é um leilão rápido: oferece ao motorista mais perto, espera poucos segundos, tenta o próximo.","Preço dinâmico é leitura de oferta e demanda por região — calculado fora do caminho da corrida."],
   watch:["GPS mente e atrasa: suavize a posição e tolere motorista “teleportando” no mapa.","Dois passageiros e um motorista: a aceitação precisa de trava — o primeiro clique vence.","Chuva multiplica pedidos numa região só: escale por região, não o sistema inteiro."]}
 ];
@@ -2320,7 +2360,7 @@ var TABLE=[
  ["DNS","Route 53","Azure DNS"],
  ["CDN","CloudFront","Azure Front Door"],
  ["Identidade e acesso","IAM","Microsoft Entra ID + RBAC"],
- ["Segredos e chaves","Secrets Manager / KMS","Key Vault"],
+ ["Segredos","Secrets Manager","Azure Key Vault"],
  ["Monitoramento","CloudWatch","Azure Monitor"],
  ["Fila de mensagens","SQS","Service Bus / Queue Storage"],
  ["Eventos","EventBridge","Event Grid"],
@@ -2329,7 +2369,16 @@ var TABLE=[
  ["ETL / integração","Glue","Data Factory"],
  ["Machine learning","SageMaker","Azure Machine Learning"],
  ["Infraestrutura como código","CloudFormation","Bicep / ARM"],
- ["Conexão dedicada","Direct Connect","ExpressRoute"]
+ ["Conexão dedicada","Direct Connect","ExpressRoute"],
+ ["E-mail transacional","SES","Azure Communication Services"],
+ ["Notificações push","SNS","Azure Notification Hubs"],
+ ["Conexões em tempo real","API Gateway (WebSocket)","Azure Web PubSub"],
+ ["Busca","OpenSearch","Azure AI Search"],
+ ["Banco relacional distribuído","Aurora","Azure Cosmos DB for PostgreSQL"],
+ ["Login de usuários","Cognito","Microsoft Entra External ID"],
+ ["Firewall de aplicação (WAF)","WAF","Azure WAF"],
+ ["Chaves de criptografia","KMS","Azure Key Vault (chaves)"],
+ ["Detecção de ameaças","GuardDuty","Microsoft Defender for Cloud"]
 ];
 function renderTable(){
   var q=$("table-search").value.trim().toLowerCase();
@@ -3421,7 +3470,7 @@ function courseItemTitle(it){
 var MAP_CAT_EN={"Todas":"All","Containers":"Containers","Computação":"Compute",
   "Armazenamento":"Storage","Serverless":"Serverless","Banco de dados":"Database",
   "Rede":"Network","Identidade":"Identity","Mensageria":"Messaging","DevOps":"DevOps",
-  "Segurança":"Security","Observabilidade":"Observability","API":"API"};
+  "Segurança":"Security","Observabilidade":"Observability","API":"API","Comunicação":"Communication"};
 function mapCatLabel(c){return lang==="en"?(MAP_CAT_EN[c]||c):lang==="es"?(MAP_CAT_ES[c]||c):c}
 var MAP_EN=[
  ["Containers","Elastic Kubernetes Service","Azure Kubernetes Service","Managed Kubernetes: the cloud runs the control plane.","Google Kubernetes Engine"],
@@ -3436,6 +3485,9 @@ var MAP_EN=[
  ["Storage","Elastic File System","SMB/NFS file share","Shared network folder across many machines.","managed NFS"],
  ["Database","key-value NoSQL","multi-model NoSQL","NoSQL database that scales horizontally with low latency.","document NoSQL"],
  ["Database","managed Redis","managed Redis","In-memory cache to speed up repeated reads.","managed Redis"],
+ ["Database","text search and analytics","managed search","Real search: free text, filters by city, price and date, and ranking — what a LIKE on the relational database cannot handle.","Google managed search"],
+ ["Database","distributed Postgres/MySQL","distributed Postgres","A relational database that scales beyond a single machine, for when read replicas are not enough.","globally distributed SQL"],
+ ["Database","data warehouse","analytics and warehouse","Analyze millions of rows for reports and ranking, away from the database serving customers: heavy queries do not freeze the store.","serverless warehouse"],
  ["Network","DNS + domain registration","DNS hosting","Turns a domain name into an IP address.","DNS hosting"],
  ["Network","global CDN","CDN + global load balancing","Serves content from a point close to the user.","Google global CDN"],
  ["Network","Application Load Balancer","L7 load balancer","Distributes HTTP traffic across servers.","global L7 load balancer"],
@@ -3443,9 +3495,16 @@ var MAP_EN=[
  ["Messaging","Simple Queue Service","queues and topics","Message queue to decouple producers from consumers.","task queue with retries"],
  ["Messaging","pub/sub and events","pub/sub events","Publish an event and notify many subscribers at once.","event routing"],
  ["Messaging","data streaming","event ingestion","Receive millions of events per second as a continuous stream.","message streaming"],
+ ["Messaging","real-time connections","managed WebSockets","Hold thousands of open connections for chat, live feeds and location — without the application server babysitting them.","no native equivalent: Cloud Run + Redis"],
+ ["Communication","Simple Email Service","managed transactional email","Email the system sends by itself: order confirmation, receipts, password reset — with reputation and anti-spam handled.","no native equivalent: SendGrid (Marketplace)"],
+ ["Communication","push for iOS and Android","push at scale","Push notifications on the phone, even with the app closed: “your driver has arrived”, “your booking is confirmed”.","Google/Firebase push"],
  ["DevOps","infrastructure as code (YAML/JSON)","infrastructure as code","Describe infrastructure in a file and create it with one command.","infrastructure as code, recommended by Google"],
  ["DevOps","AWS CI/CD","Azure DevOps CI/CD","Automatic build, test and deploy on every commit.","Google Cloud CI/CD"],
  ["Security","secrets and passwords","secrets, keys and certificates","Keep passwords and keys out of the code, with controlled access.","secrets and passwords"],
+ ["Security","your app customers’ login","customer login (formerly Azure AD B2C)","Sign-up, social login, MFA and password reset for millions of users — without you storing passwords. Not IAM/Entra ID, which is your team and infrastructure.","Firebase / Identity Platform login"],
+ ["Security","Web Application Firewall","on Front Door / App Gateway","Block known web attacks at the edge: SQL injection, bots testing cards, brute force on login — before they reach the application.","edge protection"],
+ ["Security","Key Management Service","encryption keys","Create and guard the keys that encrypt disks, databases and backups. A secret (password) is one vault; an encryption key is a different job.","encryption keys"],
+ ["Security","threat detection","Microsoft Defender for Cloud","Watch the account and flag strange behavior: leaked keys, crypto mining, access from an impossible place.","posture and threats"],
  ["Observability","metrics, logs and alarms","metrics, logs and alerts","See what is happening and get notified when it breaks.","metrics, logs and alerts"],
  ["Observability","API call auditing","operation auditing","A record of who did what in the account, and when.","operation auditing"],
  ["API","the front door for APIs","gateway + API portal","Publish APIs with authentication, rate limits and versioning.","gateway + API portal"]
@@ -3453,7 +3512,7 @@ var MAP_EN=[
 var MAP_CAT_ES={"Todas":"Todas","Containers":"Contenedores","Computação":"Cómputo",
   "Armazenamento":"Almacenamiento","Serverless":"Serverless","Banco de dados":"Base de datos",
   "Rede":"Red","Identidade":"Identidad","Mensageria":"Mensajería","DevOps":"DevOps",
-  "Segurança":"Seguridad","Observabilidade":"Observabilidad","API":"API"};
+  "Segurança":"Seguridad","Observabilidade":"Observabilidad","API":"API","Comunicação":"Comunicación"};
 var MAP_ES=[
  ["Contenedores","Elastic Kubernetes Service","Azure Kubernetes Service","Kubernetes gestionado: la nube opera el plano de control.","Google Kubernetes Engine"],
  ["Cómputo","Elastic Compute Cloud","Virtual Machines","Máquina virtual: eliges el tamaño y el sistema operativo, y te encargas de ella.","máquinas virtuales de Google"],
@@ -3467,6 +3526,9 @@ var MAP_ES=[
  ["Almacenamiento","Elastic File System","recurso compartido SMB/NFS","Carpeta de red compartida entre muchas máquinas.","NFS gestionado"],
  ["Base de datos","NoSQL clave-valor","NoSQL multimodelo","Base de datos NoSQL que escala horizontalmente con baja latencia.","NoSQL de documentos"],
  ["Base de datos","Redis gestionado","Redis gestionado","Caché en memoria para acelerar lecturas repetidas.","Redis gestionado"],
+ ["Base de datos","búsqueda y análisis de texto","búsqueda gestionada","Búsqueda de verdad: texto libre, filtros por ciudad, precio y fecha, y ranking — lo que un LIKE en la base relacional no aguanta.","búsqueda gestionada de Google"],
+ ["Base de datos","Postgres/MySQL distribuido","Postgres distribuido","Base relacional que escala más allá de una sola máquina, para cuando la réplica de lectura no basta.","SQL global distribuido"],
+ ["Base de datos","data warehouse","analytics y warehouse","Analizar millones de filas para informes y ranking, lejos de la base que atiende al cliente: la consulta pesada no traba la tienda.","warehouse serverless"],
  ["Red","DNS + registro de dominios","alojamiento DNS","Convierte un nombre de dominio en una dirección IP.","alojamiento DNS"],
  ["Red","CDN global","CDN + balanceo global","Sirve contenido desde un punto cercano al usuario.","CDN global de Google"],
  ["Red","Application Load Balancer","balanceador L7","Distribuye el tráfico HTTP entre servidores.","balanceador L7 global"],
@@ -3474,9 +3536,16 @@ var MAP_ES=[
  ["Mensajería","Simple Queue Service","colas y temas","Cola de mensajes para desacoplar productores de consumidores.","cola de tareas con reintentos"],
  ["Mensajería","pub/sub y eventos","eventos pub/sub","Publica un evento y avisa a muchos suscriptores a la vez.","enrutamiento de eventos"],
  ["Mensajería","streaming de datos","ingesta de eventos","Recibe millones de eventos por segundo como un flujo continuo.","streaming de mensajes"],
+ ["Mensajería","conexiones en tiempo real","WebSockets gestionados","Sostener miles de conexiones abiertas para chat, feed en vivo y ubicación — sin que el servidor de la aplicación cuide de eso.","sin equivalente nativo: Cloud Run + Redis"],
+ ["Comunicación","Simple Email Service","correo transaccional gestionado","Correo que el sistema envía solo: confirmación de pedido, recibo, recuperación de contraseña — con reputación y anti-spam cuidados.","sin equivalente nativo: SendGrid (Marketplace)"],
+ ["Comunicación","push para iOS y Android","push a escala","Notificación push en el celular, incluso con la app cerrada: “tu conductor llegó”, “tu reserva fue confirmada”.","push de Google/Firebase"],
  ["DevOps","infraestructura como código (YAML/JSON)","infraestructura como código","Describe la infraestructura en un archivo y créala con un comando.","infraestructura como código, recomendada por Google"],
  ["DevOps","CI/CD de AWS","CI/CD de Azure DevOps","Compilación, pruebas y despliegue automáticos en cada commit.","CI/CD de Google Cloud"],
  ["Seguridad","secretos y contraseñas","secretos, claves y certificados","Mantén contraseñas y claves fuera del código, con acceso controlado.","secretos y contraseñas"],
+ ["Seguridad","login de los clientes de tu app","login de clientes (ex-Azure AD B2C)","Registro, login social, MFA y recuperación de contraseña de millones de usuarios — sin guardar contraseñas. No confundir con IAM/Entra ID, que es el equipo y la infraestructura.","login de Firebase / Identity Platform"],
+ ["Seguridad","Web Application Firewall","en Front Door / App Gateway","Bloquear en el borde el ataque web conocido: inyección SQL, bots probando tarjetas, fuerza bruta en el login — antes de llegar a la aplicación.","protección en el borde"],
+ ["Seguridad","Key Management Service","claves de cifrado","Crear y guardar las claves que cifran disco, base y copias. Secreto (contraseña) es una bóveda; clave de cifrado es otro trabajo.","claves de cifrado"],
+ ["Seguridad","detección de amenazas","Microsoft Defender for Cloud","Vigilar la cuenta y avisar el comportamiento extraño: clave filtrada, minería de cripto, acceso desde un lugar imposible.","postura y amenazas"],
  ["Observabilidad","métricas, registros y alarmas","métricas, registros y alertas","Mira qué está pasando y recibe avisos cuando algo se rompe.","métricas, registros y alertas"],
  ["Observabilidad","auditoría de llamadas API","auditoría de operaciones","Registro de quién hizo qué en la cuenta, y cuándo.","auditoría de operaciones"],
  ["API","la puerta de entrada de las APIs","gateway + portal de APIs","Publica APIs con autenticación, límites de uso y versiones.","gateway + portal de APIs"]
@@ -3491,21 +3560,31 @@ function locMap(m){
 var TABLE_EN=["Virtual machine","Kubernetes","Containers","Container registry",
   "Serverless functions","Web app","Object storage","Shared files","VM disk",
   "Relational database","NoSQL database","Cache","Virtual network","Load balancer",
-  "DNS","CDN","Identity and access","Secrets and keys","Monitoring","Message queue",
+  "DNS","CDN","Identity and access","Secrets","Monitoring","Message queue",
   "Events","Data streaming","Data warehouse","ETL / integration","Machine learning",
-  "Infrastructure as code","Dedicated connection"];
+  "Infrastructure as code","Dedicated connection","Transactional email","Push notifications",
+  "Real-time connections","Search","Distributed relational database","User login",
+  "Application firewall (WAF)","Encryption keys","Threat detection"];
 var TABLE_ES=["Máquina virtual","Kubernetes","Contenedores","Registro de contenedores",
   "Funciones serverless","Aplicación web","Almacenamiento de objetos","Archivos compartidos","Disco de VM",
   "Base de datos relacional","Base de datos NoSQL","Caché","Red virtual","Balanceador de carga",
-  "DNS","CDN","Identidad y acceso","Secretos y claves","Monitoreo","Cola de mensajes",
+  "DNS","CDN","Identidad y acceso","Secretos","Monitoreo","Cola de mensajes",
   "Eventos","Streaming de datos","Data warehouse","ETL / integración","Machine learning",
-  "Infraestructura como código","Conexión dedicada"];
+  "Infraestructura como código","Conexión dedicada","Correo transaccional","Notificaciones push",
+  "Conexiones en tiempo real","Búsqueda","Base relacional distribuida","Login de usuarios",
+  "Firewall de aplicación (WAF)","Claves de cifrado","Detección de amenazas"];
 var CHEAT_ES=["Quién soy / dónde estoy","Kubernetes (AWS EKS ⇄ Azure AKS)","Máquina virtual (AWS EC2 ⇄ Azure VM)",
-  "Objetos (AWS S3 ⇄ Azure Blob)","Funciones (AWS Lambda ⇄ Azure Functions)","El contenedor de todo"];
+  "Objetos (AWS S3 ⇄ Azure Blob)","Funciones (AWS Lambda ⇄ Azure Functions)","El contenedor de todo",
+  "Mensajería y correo (AWS SQS/SES ⇄ Azure Service Bus/Communication)",
+  "Base de datos y búsqueda (AWS DynamoDB/OpenSearch ⇄ Azure Cosmos DB/AI Search)",
+  "Seguridad (AWS Cognito/KMS ⇄ Azure Entra External ID/Key Vault)"];
 function tableCat(r){return lang==="pt"?r[0]:(lang==="es"?TABLE_ES:TABLE_EN)[TABLE.indexOf(r)]}
 
 var CHEAT_EN=["Who am I / where am I","Kubernetes (AWS EKS ⇄ Azure AKS)","Virtual machine (AWS EC2 ⇄ Azure VM)",
-  "Objects (AWS S3 ⇄ Azure Blob)","Functions (AWS Lambda ⇄ Azure Functions)","The container of everything"];
+  "Objects (AWS S3 ⇄ Azure Blob)","Functions (AWS Lambda ⇄ Azure Functions)","The container of everything",
+  "Messaging and email (AWS SQS/SES ⇄ Azure Service Bus/Communication)",
+  "Database and search (AWS DynamoDB/OpenSearch ⇄ Azure Cosmos DB/AI Search)",
+  "Security (AWS Cognito/KMS ⇄ Azure Entra External ID/Key Vault)"];
 function cheatTitle(i){return lang==="pt"?CHEAT[i].title:(lang==="es"?CHEAT_ES:CHEAT_EN)[i]}
 
 /* comentários dos blocos de código */
@@ -3547,6 +3626,14 @@ var CLI_EN=[
  ["# trocar de conta/assinatura","# switch account/subscription"],
  ["# conectar o kubectl ao cluster","# connect kubectl to the cluster"],
  ["# depois disso, kubectl é igual","# after that, kubectl is the same"],
+ ["# mandar uma mensagem para a fila","# send a message to the queue"],
+ ["# e-mail transacional","# transactional email"],
+ ["# na Azure: Azure Communication Services (Email)","# on Azure: Azure Communication Services (Email)"],
+ ["# listar tabelas NoSQL","# list NoSQL tables"],
+ ["# listar serviços de busca","# list search services"],
+ ["# login dos clientes do app","# your app customers’ login"],
+ ["# na Azure: Microsoft Entra External ID","# on Azure: Microsoft Entra External ID"],
+ ["# chaves e segredos","# keys and secrets"],
  ["# listar","# list"],
  ["# desligar (parar de pagar compute)","# shut down (stop paying for compute)"],
  ["# enviar um arquivo","# upload a file"],
@@ -3594,6 +3681,14 @@ var CLI_ES=[
  ["# trocar de conta/assinatura","# cambiar de cuenta/suscripción"],
  ["# conectar o kubectl ao cluster","# conectar kubectl al clúster"],
  ["# depois disso, kubectl é igual","# después de eso, kubectl es igual"],
+ ["# mandar uma mensagem para a fila","# enviar un mensaje a la cola"],
+ ["# e-mail transacional","# correo transaccional"],
+ ["# na Azure: Azure Communication Services (Email)","# en Azure: Azure Communication Services (Email)"],
+ ["# listar tabelas NoSQL","# listar tablas NoSQL"],
+ ["# listar serviços de busca","# listar servicios de búsqueda"],
+ ["# login dos clientes do app","# login de los clientes de tu app"],
+ ["# na Azure: Microsoft Entra External ID","# en Azure: Microsoft Entra External ID"],
+ ["# chaves e segredos","# claves y secretos"],
  ["# listar","# listar"],
  ["# desligar (parar de pagar compute)","# apagar (dejar de pagar cómputo)"],
  ["# enviar um arquivo","# subir un archivo"],
@@ -4291,7 +4386,19 @@ var DESAFIOS_EN=[
   "That is <b>Kubernetes</b>’ job: it keeps the promised number of replicas (self-healing) and the autoscaler adds pods at the peak. Watch the scene in the AWS EKS ⇄ Azure AKS animation, in the main track."],
  ["02. Store the data","Customers upload review photos: millions of files, varied sizes, accessed by URL. Keeping that on the server disk became a problem. Which block?",
   ["AWS EBS ⇄ Azure Managed Disks","AWS DynamoDB ⇄ Azure Cosmos DB","AWS S3 ⇄ Azure Blob Storage","AWS ElastiCache ⇄ Azure Cache for Redis"],
-  "Files kept by key and served over HTTP mean <b>object storage</b>: it scales without you thinking about disks, and each photo gets a URL. A VM disk (AWS EBS ⇄ Azure Managed Disks) is for one machine’s system, not for millions of files."]
+  "Files kept by key and served over HTTP mean <b>object storage</b>: it scales without you thinking about disks, and each photo gets a URL. A VM disk (AWS EBS ⇄ Azure Managed Disks) is for one machine’s system, not for millions of files."],
+ ["Bonus · Communication","The store must send order confirmations, receipts and “forgot my password” emails to thousands of customers — and today half land in spam because they leave from the store’s own server. Which block fixes it?",
+  ["AWS SQS ⇄ Azure Service Bus (queue)","AWS SES ⇄ Azure Communication Services (email)","AWS SNS ⇄ Azure Notification Hubs (push)","AWS Route 53 ⇄ Azure DNS"],
+  "Transactional email is its own service: <b>AWS SES ⇄ Azure Communication Services</b> handles domain reputation, authentication (SPF/DKIM) and delivery. The queue holds the sending work; this block delivers the email. Google Cloud has no native equivalent — you use a partner like SendGrid."],
+ ["Security","Millions of customers will create store accounts, sign in with Google/Apple and turn on two-step verification. You do not want to store anyone’s password in your database. Which block?",
+  ["AWS IAM ⇄ Microsoft Entra ID + RBAC","AWS Secrets Manager ⇄ Azure Key Vault","AWS Cognito ⇄ Microsoft Entra External ID","AWS WAF ⇄ Azure WAF"],
+  "<b>Customer</b> login is <b>AWS Cognito ⇄ Microsoft Entra External ID</b> (formerly Azure AD B2C): sign-up, social login, MFA and password reset ready-made. AWS IAM ⇄ Entra ID is for your <b>team and infrastructure</b> — mixing the two up is the classic mistake."],
+ ["Bonus · Scale","In vacation rentals, searching “apartment near the beach, up to R$ 400, sleeps 4, free on the holiday” with LIKE and JOINs on the relational database got slow and does not rank by relevance. Which block comes in?",
+  ["AWS ElastiCache ⇄ Azure Cache for Redis","AWS DynamoDB ⇄ Azure Cosmos DB","AWS OpenSearch ⇄ Azure AI Search","AWS RDS ⇄ Azure SQL Database (read replica)"],
+  "Search with free text, filters and ranking is a <b>search index</b>’s job: <b>AWS OpenSearch ⇄ Azure AI Search</b>. The database stays the source of truth for bookings; the index is a copy built for fast searching — and it may lag a few seconds with no problem."],
+ ["Security","Bots are testing stolen cards at checkout and trying SQL injection on the login. You want to stop that known traffic at the edge, before it reaches the application. Which block?",
+  ["AWS Security Group ⇄ Azure NSG","AWS WAF ⇄ Azure WAF","AWS GuardDuty ⇄ Microsoft Defender for Cloud","AWS KMS ⇄ Azure Key Vault (keys)"],
+  "The <b>WAF</b> (AWS WAF ⇄ Azure WAF, Google Cloud Armor) filters malicious web requests at the edge, with ready-made rules and rate limits. Security Groups/NSGs only open and close ports; GuardDuty/Defender <b>detects and alerts</b> — the WAF is what blocks on the spot."]
 ];
 var DESAFIOS_ES=[
  ["Bonus · Escala","La tienda vende a todo el país, pero las fotos de productos cargan lento para quien está lejos del servidor — y el origen recibe el mismo archivo miles de veces. ¿Qué bloque lo arregla?",
@@ -4308,7 +4415,19 @@ var DESAFIOS_ES=[
   "Ese es el trabajo de <b>Kubernetes</b>: mantiene el número prometido de réplicas (self-healing) y el autoscaler agrega pods en el pico. Mira la escena en la animación AWS EKS ⇄ Azure AKS, en la ruta principal."],
  ["02. Guardar los datos","Los clientes suben fotos de reseñas: millones de archivos, tamaños variados, acceso por URL. Guardar eso en el disco del servidor se volvió un problema. ¿Qué bloque?",
   ["AWS EBS ⇄ Azure Managed Disks","AWS DynamoDB ⇄ Azure Cosmos DB","AWS S3 ⇄ Azure Blob Storage","AWS ElastiCache ⇄ Azure Cache for Redis"],
-  "Archivos guardados por clave y servidos por HTTP significan <b>almacenamiento de objetos</b>: escala sin que pienses en discos, y cada foto gana una URL. Un disco de VM (AWS EBS ⇄ Azure Managed Disks) es para el sistema de una máquina, no para millones de archivos."]
+  "Archivos guardados por clave y servidos por HTTP significan <b>almacenamiento de objetos</b>: escala sin que pienses en discos, y cada foto gana una URL. Un disco de VM (AWS EBS ⇄ Azure Managed Disks) es para el sistema de una máquina, no para millones de archivos."],
+ ["Bonus · Comunicación","La tienda debe enviar confirmación de pedido, recibo y “olvidé mi contraseña” a miles de clientes — y hoy la mitad cae en spam porque sale del servidor de la propia tienda. ¿Qué bloque lo arregla?",
+  ["AWS SQS ⇄ Azure Service Bus (cola)","AWS SES ⇄ Azure Communication Services (correo)","AWS SNS ⇄ Azure Notification Hubs (push)","AWS Route 53 ⇄ Azure DNS"],
+  "El correo transaccional es un servicio propio: <b>AWS SES ⇄ Azure Communication Services</b> cuida la reputación del dominio, la autenticación (SPF/DKIM) y la entrega. La cola guarda el trabajo de enviar; este bloque entrega el correo. En Google Cloud no hay equivalente nativo — se usa un socio como SendGrid."],
+ ["Seguridad","Millones de clientes van a crear cuenta en la tienda, entrar con Google/Apple y activar la verificación en dos pasos. No quieres guardar la contraseña de nadie en tu base. ¿Qué bloque?",
+  ["AWS IAM ⇄ Microsoft Entra ID + RBAC","AWS Secrets Manager ⇄ Azure Key Vault","AWS Cognito ⇄ Microsoft Entra External ID","AWS WAF ⇄ Azure WAF"],
+  "El login de <b>cliente</b> es <b>AWS Cognito ⇄ Microsoft Entra External ID</b> (el antiguo Azure AD B2C): registro, login social, MFA y recuperación de contraseña listos. AWS IAM ⇄ Entra ID es para el <b>equipo y la infraestructura</b> — confundirlos es el error clásico."],
+ ["Bonus · Escala","En el alquiler por temporada, buscar “apartamento cerca de la playa, hasta R$ 400, para 4 huéspedes, libre en el feriado” con LIKE y JOIN en la base relacional se volvió lento y no ordena por relevancia. ¿Qué bloque entra?",
+  ["AWS ElastiCache ⇄ Azure Cache for Redis","AWS DynamoDB ⇄ Azure Cosmos DB","AWS OpenSearch ⇄ Azure AI Search","AWS RDS ⇄ Azure SQL Database (réplica de lectura)"],
+  "La búsqueda con texto libre, filtro y ranking es trabajo de un <b>índice de búsqueda</b>: <b>AWS OpenSearch ⇄ Azure AI Search</b>. La base sigue siendo la fuente de verdad de la reserva; el índice es una copia hecha para buscar rápido — y puede atrasarse unos segundos sin problema."],
+ ["Seguridad","Bots están probando tarjetas robadas en el checkout e intentando inyección SQL en el login. Quieres frenar ese tráfico conocido en el borde, antes de que llegue a la aplicación. ¿Qué bloque?",
+  ["AWS Security Group ⇄ Azure NSG","AWS WAF ⇄ Azure WAF","AWS GuardDuty ⇄ Microsoft Defender for Cloud","AWS KMS ⇄ Azure Key Vault (claves)"],
+  "El <b>WAF</b> (AWS WAF ⇄ Azure WAF, Google Cloud Armor) filtra la solicitud web maliciosa en el borde, con reglas listas y límite de tasa. Security Group/NSG solo abre y cierra puertos; GuardDuty/Defender <b>detecta y avisa</b> — quien bloquea en el momento es el WAF."]
 ];
 function locDesafio(i){
   var d=DESAFIOS[i];
@@ -4323,10 +4442,12 @@ var PLANTAS_EN=[
   blocks:[["CDN","Photos, CSS and JS served close to the customer."],
    ["Front door","Spreads traffic across healthy replicas."],
    ["Application","Site and APIs in containers, scaling at the peak."],
+   ["Customer login","Account, social login and MFA without storing passwords."],
    ["Cache","Product page and session without hitting the database."],
    ["Database","Orders, customers and inventory, with managed backups."],
    ["Order queue","Checkout answers instantly; payment processes later."],
-   ["Worker","Confirms payment, decrements inventory, sends the email."],
+   ["Worker","Confirms payment, decrements inventory, prepares the notice."],
+   ["Email","Order confirmation and receipt, without landing in spam."],
    ["Files","Product photos and invoices, by URL."]],
   decisions:["The storefront is repeated reading: CDN + cache take almost everything off the database.",
    "Checkout never waits for payment: the queue holds the order until it is processed.",
@@ -4341,7 +4462,8 @@ var PLANTAS_EN=[
    ["Presence and cache","Who is online and what was read, in memory."],
    ["History","Messages per conversation, fast reads by key."],
    ["Events","Notifies other services: push, moderation, search."],
-   ["Files","Voice notes, photos and conversation attachments."]],
+   ["Files","Voice notes, photos and conversation attachments."],
+   ["Push (offline)","Whoever is offline gets the alert on their phone, app closed."]],
   decisions:["An open connection is a different resource from a request: whoever holds the WebSocket is a block just for that.",
    "Presence is ephemeral data read all the time — it lives in cache, not in the database.",
    "History is write-heavy and read by conversation: a key-based NoSQL database, not a table with JOINs."],
@@ -4355,6 +4477,7 @@ var PLANTAS_EN=[
    ["Transcoding","Workers generate the 360p, 720p, 1080p versions."],
    ["Ready videos","The video chunks, kept by key."],
    ["CDN","Serves chunks from a point close to the viewer."],
+   ["Login and subscription","Who may watch what, without storing passwords."],
    ["Catalog","Title, duration and where each version lives."]],
   decisions:["Video is a file, not database data: the database only keeps the catalog and the addresses.",
    "Transcoding is heavy, slow work: queue + workers that scale up and then disappear.",
@@ -4364,14 +4487,16 @@ var PLANTAS_EN=[
    "Cost lives in data egress: long edge caching is what keeps the bill under control."]},
  {title:"Payment system that never charges twice",
   sub:"Card, Pix and bank slip through the same pipe: charging must be fast for the customer and impossible to duplicate — even with double clicks, retries and a crash halfway through.",
-  blocks:[["Front door","Receives the charge and validates who is calling."],
+  blocks:[["Protection (WAF)","Bots testing cards and web attacks stopped at the edge."],
+   ["Front door","Receives the charge and validates who is calling."],
    ["Idempotency","The charge key is recorded before anything else: repeating the request returns the same answer, without charging again."],
    ["Application","Orchestrates the charge: creates the intent, calls the provider, keeps the state."],
    ["Payment provider","Who actually talks to the bank and the card — outside your cloud, the same in both."],
    ["Webhooks","The provider reports back later: approved, declined, refunded. The notice lands in a queue, not straight in the database."],
    ["Ledger","Every cent in and out is recorded, nothing is erased: it is the source of truth for money."],
    ["Worker","Reconciles with the provider, issues the receipt, notifies the customer and retries what failed."],
-   ["Secrets vault","Provider keys and certificates, stored with automatic rotation."]],
+   ["Secrets vault","Provider keys and certificates, stored with automatic rotation."],
+   ["Threat detection","A leaked key or strange account access becomes an alert right away."]],
   decisions:["Charging is a write that must not repeat: idempotency comes before any other optimization.",
    "The final state arrives by webhook, not from the click response — the provider is who knows the ending.",
    "Balance is derived from the ledger, never an editable number: auditing thanks you."],
@@ -4383,9 +4508,11 @@ var PLANTAS_EN=[
   blocks:[["CDN","Listing photos served close to whoever is searching."],
    ["Search","Filtering by city, price, guests and dates across millions of listings."],
    ["Application","Listings, bookings and guest–host messages."],
+   ["Login","Guests and hosts sign in with social accounts and MFA."],
    ["Cache","Listing page and availability calendar without hitting the database."],
    ["Database","Bookings and payments with transactions: each night belongs to one guest only."],
-   ["Queue","Booking confirmation, email and post-stay review happen later."],
+   ["Queue","Booking confirmation and post-stay review happen later."],
+   ["Email","Booking confirmation and trip reminder, without landing in spam."],
    ["Files","Original listing photos, in several sizes, by URL."],
    ["Maps and location","Addresses becoming coordinates and radius search on the map."]],
   decisions:["Search and booking are different systems: search tolerates a few seconds of delay; booking does not.",
@@ -4401,6 +4528,7 @@ var PLANTAS_EN=[
    ["Fan-out","A new post is pushed into every follower’s feed, in the background."],
    ["Ready feed (cache)","Each user’s timeline, assembled and kept in memory."],
    ["Database","Users and posts, fast reads by key."],
+   ["Search","Find people, hashtags and old posts without scanning the database."],
    ["Files","Post photos and videos, by URL."],
    ["CDN","Media served close to whoever is scrolling."],
    ["Notifications","Likes and comments become push without blocking whoever posted."]],
@@ -4418,7 +4546,8 @@ var PLANTAS_EN=[
    ["Database","Rides, payments and history, with a transaction at the end."],
    ["Events","Ride accepted, driver arrived, trip finished: each change notifies the other services."],
    ["Maps and routes","Route, estimated time and addresses becoming coordinates."],
-   ["Notifications","“Your driver has arrived” lands as push, even with the app closed."]],
+   ["Notifications","“Your driver has arrived” lands as push, even with the app closed."],
+   ["Receipt email","Ride receipt and invoice, without landing in spam."]],
   decisions:["Position is data that expires in seconds: it lives in memory with a geographic index, not in the database.",
    "Matching is a fast auction: offer to the nearest driver, wait a few seconds, try the next.",
    "Dynamic pricing reads supply and demand per region — computed outside the ride’s path."],
@@ -4432,10 +4561,12 @@ var PLANTAS_ES=[
   blocks:[["CDN","Fotos, CSS y JS servidos cerca del cliente."],
    ["Puerta de entrada","Reparte el tráfico entre las réplicas sanas."],
    ["Aplicación","Sitio y APIs en contenedores, escalando en el pico."],
+   ["Login del cliente","Cuenta, login social y MFA sin guardar contraseñas."],
    ["Caché","Página del producto y sesión sin golpear la base."],
    ["Base de datos","Pedidos, clientes e inventario, con copias gestionadas."],
    ["Cola de pedidos","El checkout responde al instante; el pago se procesa después."],
-   ["Worker","Confirma el pago, descuenta inventario, envía el correo."],
+   ["Worker","Confirma el pago, descuenta inventario, prepara el aviso."],
+   ["Correo","Confirmación del pedido y recibo, sin caer en spam."],
    ["Archivos","Fotos de productos y facturas, por URL."]],
   decisions:["La vitrina es lectura repetida: CDN + caché le quitan casi todo a la base.",
    "El checkout nunca espera el pago: la cola guarda el pedido hasta procesarlo.",
@@ -4450,7 +4581,8 @@ var PLANTAS_ES=[
    ["Presencia y caché","Quién está en línea y qué se leyó, en memoria."],
    ["Historial","Mensajes por conversación, lectura rápida por clave."],
    ["Eventos","Avisa a los otros servicios: notificaciones, moderación, búsqueda."],
-   ["Archivos","Audios, fotos y adjuntos de las conversaciones."]],
+   ["Archivos","Audios, fotos y adjuntos de las conversaciones."],
+   ["Push (offline)","Quien está offline recibe el aviso en el celular, con la app cerrada."]],
   decisions:["Una conexión abierta es un recurso distinto de una solicitud: quien sostiene el WebSocket es un bloque solo para eso.",
    "La presencia es dato efímero leído todo el tiempo — vive en la caché, no en la base.",
    "El historial es escritura intensa y lectura por conversación: base NoSQL por clave, no tabla con JOINs."],
@@ -4464,6 +4596,7 @@ var PLANTAS_ES=[
    ["Transcodificación","Workers generan las versiones 360p, 720p, 1080p."],
    ["Videos listos","Los pedazos del video, guardados por clave."],
    ["CDN","Entrega los pedazos desde un punto cercano a quien mira."],
+   ["Login y suscripción","Quién puede ver qué, sin guardar contraseñas."],
    ["Catálogo","Título, duración y dónde vive cada versión."]],
   decisions:["El video es archivo, no dato de base: la base guarda solo el catálogo y las direcciones.",
    "Transcodificar es trabajo pesado y lento: cola + workers que escalan y después desaparecen.",
@@ -4473,14 +4606,16 @@ var PLANTAS_ES=[
    "El costo vive en la salida de datos: caché larga en el borde es lo que mantiene la cuenta bajo control."]},
  {title:"Sistema de pagos que no cobra dos veces",
   sub:"Tarjeta, Pix y boleto entrando por el mismo tubo: cobrar debe ser rápido para el cliente e imposible de duplicar — incluso con doble clic, reintentos y caída a mitad de camino.",
-  blocks:[["Puerta de entrada","Recibe el cobro y valida quién está llamando."],
+  blocks:[["Protección (WAF)","Bots probando tarjetas y ataques web frenados en el borde."],
+   ["Puerta de entrada","Recibe el cobro y valida quién está llamando."],
    ["Idempotencia","La clave del cobro se registra antes que todo: repetir la solicitud devuelve la misma respuesta, sin cobrar de nuevo."],
    ["Aplicación","Orquesta el cobro: crea la intención, llama al proveedor, guarda el estado."],
    ["Proveedor de pago","Quien habla con el banco y la tarjeta de verdad — fuera de tu nube, igual en las dos."],
    ["Webhooks","El proveedor avisa después: aprobado, rechazado, reembolsado. El aviso entra en una cola, no directo en la base."],
    ["Libro mayor (ledger)","Cada centavo que entra y sale queda registrado, sin borrar nada: es la fuente de verdad del dinero."],
    ["Worker","Concilia con el proveedor, emite el recibo, avisa al cliente y reintenta lo que falló."],
-   ["Bóveda de secretos","Claves del proveedor y certificados guardados, con rotación automática."]],
+   ["Bóveda de secretos","Claves del proveedor y certificados guardados, con rotación automática."],
+   ["Detección de amenazas","Clave filtrada o acceso extraño en la cuenta se vuelve alerta al instante."]],
   decisions:["Cobrar es una escritura que no puede repetirse: la idempotencia va antes que cualquier otra optimización.",
    "El estado final del cobro llega por webhook, no por la respuesta del clic — quien sabe el final es el proveedor.",
    "El saldo se deriva del libro mayor, nunca es un número editable: la auditoría lo agradece."],
@@ -4492,9 +4627,11 @@ var PLANTAS_ES=[
   blocks:[["CDN","Fotos de los inmuebles servidas cerca de quien busca."],
    ["Búsqueda","Filtro por ciudad, precio, huéspedes y fechas sobre millones de anuncios."],
    ["Aplicación","Anuncios, reservas y mensajes entre huésped y anfitrión."],
+   ["Login","Huésped y anfitrión entran con cuenta social y MFA."],
    ["Caché","Página del inmueble y calendario de disponibilidad sin golpear la base."],
    ["Base de datos","Reservas y pagos con transacción: cada noche es de un solo huésped."],
-   ["Cola","Confirmación de la reserva, correo y reseña post-estadía pasan después."],
+   ["Cola","Confirmación de la reserva y reseña post-estadía pasan después."],
+   ["Correo","Confirmación de la reserva y recordatorio del viaje, sin caer en spam."],
    ["Archivos","Fotos originales de los inmuebles, en varios tamaños, por URL."],
    ["Mapas y ubicación","Dirección convertida en coordenada y búsqueda por radio en el mapa."]],
   decisions:["Búsqueda y reserva son sistemas distintos: la búsqueda tolera atraso de segundos; la reserva, no.",
@@ -4510,6 +4647,7 @@ var PLANTAS_ES=[
    ["Distribución (fan-out)","La publicación nueva se empuja al feed de cada seguidor, en segundo plano."],
    ["Feed listo (caché)","La línea de tiempo de cada usuario, armada y guardada en memoria."],
    ["Base de datos","Usuarios y publicaciones, lectura rápida por clave."],
+   ["Búsqueda","Buscar personas, hashtags y publicaciones viejas sin barrer la base."],
    ["Archivos","Fotos y videos de las publicaciones, por URL."],
    ["CDN","Medios servidos cerca de quien está deslizando la pantalla."],
    ["Notificaciones","Me gusta y comentario se vuelven push sin trabar a quien publicó."]],
@@ -4527,7 +4665,8 @@ var PLANTAS_ES=[
    ["Base de datos","Viajes, pagos e historial, con transacción en el cierre."],
    ["Eventos","Viaje aceptado, conductor llegó, viaje terminó: cada cambio avisa a los otros servicios."],
    ["Mapas y rutas","Ruta, tiempo estimado y dirección convertida en coordenada."],
-   ["Notificaciones","“Tu conductor llegó” llega como push, incluso con la app cerrada."]],
+   ["Notificaciones","“Tu conductor llegó” llega como push, incluso con la app cerrada."],
+   ["Correo del recibo","Recibo del viaje y factura, sin caer en spam."]],
   decisions:["La posición es un dato que vence en segundos: vive en memoria con índice geográfico, no en la base.",
    "Emparejar es una subasta rápida: ofrece al conductor más cercano, espera pocos segundos, intenta con el siguiente.",
    "El precio dinámico es lectura de oferta y demanda por región — calculado fuera del camino del viaje."],
@@ -4557,7 +4696,7 @@ var STATIC_EN=[
  ["#hm-dict-head",0,"<b>The dictionary</b> · same block, three names"],
  [".hm-dict-row .svc small",3,"objects"],[".hm-dict-row .svc small",4,"objects"],
  [".hm-dict-row .svc small",5,"objects"],[".hm-dict-row .svc small",9,"queue"],
- [".hm-dict-row .svc small",10,"queue"],[".hm-dict-row .svc small",11,"queue"],
+ [".hm-dict-row .svc small",10,"queue"],[".hm-dict-row .svc small",11,"queue"],[".hm-dict-row .svc small",14,"no native equivalent"],
  ["#hm-dict-foot",0,"Like the Rosetta Stone, which carried the same text in three scripts: here, the same system appears in three cloud “dialects” — and one helps you decipher the other."],
  ["#hm-s1",0,"equivalent-service lessons, AWS ⇄ Azure, plus the live AWS EKS ⇄ Azure AKS animation"],
  ["#hm-s2",0,"main services in the three-cloud map, searchable by any name"],
@@ -4584,7 +4723,7 @@ var STATIC_EN=[
  ["#hm-path1-go",0,"Go to the equivalence lessons →"],
  ["#hm-path2-tag",0,"I already know Azure"],
  ["#hm-path2-t",0,"Translate to AWS and Google"],
- ["#hm-path2-d",0,"Azure AKS, Azure Blob Storage and Azure Functions already feel familiar? The three-cloud map shows the 25 main services side by side, searchable by the name you know."],
+ ["#hm-path2-d",0,"Azure AKS, Azure Blob Storage and Azure Functions already feel familiar? The three-cloud map shows the 35 main services side by side, searchable by the name you know."],
  ["#hm-path2-go",0,"Open the three-cloud map →"],
  ["#hm-path3-tag",0,"I am starting out"],
  ["#hm-path3-t",0,"Learn the concept once"],
@@ -4597,7 +4736,7 @@ var STATIC_EN=[
  ["#hm-i1-c",0,"13 lessons"],
  ["#hm-i2-n",0,"Practice"],
  ["#hm-i2-d",0,"Equivalence quiz and architecture challenges: given the store’s problem, which block solves it — and what is it called in each cloud?"],
- ["#hm-i2-c",0,"10 + 5 questions"],
+ ["#hm-i2-c",0,"10 + 9 questions"],
  ["#hm-i3-n",0,"Blueprints"],
  ["#hm-i3-d",0,"Ready-made architectures — e-commerce, payments, Airbnb-style rentals, chat, streaming and more — read block by block, with each cloud’s service at every step."],
  ["#hm-i3-c",0,"7 systems"],
@@ -4666,7 +4805,7 @@ var STATIC_EN=[
  [".anim-yaml > p",0,"You apply it with <b>kubectl apply -f deployment.yaml</b> on both clusters, without changing a line. What changes between EKS and AKS is the edge: how the cluster is created, pod identity (<b>IAM</b> × <b>Entra ID</b>) and the load balancer — the core, which is Kubernetes, is the same."],
  ["#view-animacao .note",0,"<b>Scene summary:</b> you declare <b>how many replicas you want</b> and <b>how far it may scale</b>; Kubernetes handles the rest — on EKS and AKS, the same way. That is why learning one is learning almost all of the other."],
  ["#view-mapa .sec-head h2",0,"The three-cloud map"],
- ["#view-mapa .sec-head p",0,"The main <b>AWS</b>, <b>Azure</b> and <b>Google Cloud</b> services, side by side: the same block, three names. Search by any of them — <b>S3</b>, <b>GKE</b>, <b>queue</b>, <b>kubernetes</b> — or filter by category."],
+ ["#view-mapa .sec-head p",0,"The main <b>AWS</b>, <b>Azure</b> and <b>Google Cloud</b> services, side by side: the same block, three names. Search by any of them — <b>S3</b>, <b>GKE</b>, <b>queue</b>, <b>email</b>, <b>login</b> — or filter by category, including <b>messaging, communication, database and security</b>: the blocks system design challenges ask for most."],
  ["#view-mapa .note",0,"<b>Rule of thumb:</b> on AWS almost everything has a brand name (S3, EC2, Lambda). On Azure the name usually describes the thing (Blob Storage, Virtual Machines, Functions). And on Google Cloud almost everything starts with <b>Cloud</b> (Cloud Storage, Cloud SQL, Cloud Run) — the famous exceptions are GKE, Firestore and Pub/Sub. If you know what the service <i>does</i>, in the other two the name usually gives it away."],
  ["#view-tabela .sec-head h2",0,"Equivalent services table"],
  ["#view-tabela .sec-head p",0,"The approximate equivalences between AWS and Azure, in one table to consult (and print). The concept is the same on both sides — each service’s details are what change. In a next step, <b>Google Cloud</b> joins here as the third column."],
@@ -4677,7 +4816,7 @@ var STATIC_EN=[
  ["#view-quiz .sec-head h2",0,"Quiz: what is the equivalent?"],
  ["#view-quiz .sec-head p",0,"Ten questions drawn from the map. Got one wrong? The explanation shows why — that is how the new name sticks."],
  ["#view-desafios .sec-head h2",0,"Architecture challenges"],
- ["#view-desafios .sec-head p",0,"Here knowing the name is not enough: given a <b>real problem</b> from the store, which block solves it — and what is it called in each cloud? Five scenarios to apply the equivalences you learned."],
+ ["#view-desafios .sec-head p",0,"Here knowing the name is not enough: given a <b>real problem</b> from the store, which block solves it — and what is it called in each cloud? Nine scenarios to apply the equivalences you learned."],
  ["#view-plantas .sec-head h2",0,"Blueprints: ready-made architectures, in both clouds"],
  ["#view-plantas .sec-head p",0,"The design is one; what changes is each block’s label. Pick a blueprint and read left to right: it is the path the request (or the file) takes. The dashed line is where <b>Google Cloud</b> joins in a next step."],
  ["#view-plantas .note",0,"<b>How to use a blueprint:</b> do not copy block by block without thinking — copy the <b>decisions</b>. Each block exists because a problem showed up (distance, peak, failure). If your system does not have that problem yet, the block can wait."],
@@ -4697,7 +4836,7 @@ var STATIC_ES=[
  ["#hm-dict-head",0,"<b>El diccionario</b> · mismo bloque, tres nombres"],
  [".hm-dict-row .svc small",3,"objetos"],[".hm-dict-row .svc small",4,"objetos"],
  [".hm-dict-row .svc small",5,"objetos"],[".hm-dict-row .svc small",9,"cola"],
- [".hm-dict-row .svc small",10,"cola"],[".hm-dict-row .svc small",11,"cola"],
+ [".hm-dict-row .svc small",10,"cola"],[".hm-dict-row .svc small",11,"cola"],[".hm-dict-row .svc small",14,"sin equivalente nativo"],
  ["#hm-dict-foot",0,"Como la Piedra de Rosetta, que traía el mismo texto en tres escrituras: aquí, el mismo sistema aparece en tres “dialectos” de nube — y uno ayuda a descifrar el otro."],
  ["#hm-s1",0,"lecciones de servicios equivalentes AWS ⇄ Azure, más la animación AWS EKS ⇄ Azure AKS en vivo"],
  ["#hm-s2",0,"servicios principales en el mapa de las tres nubes, con búsqueda por cualquier nombre"],
@@ -4724,7 +4863,7 @@ var STATIC_ES=[
  ["#hm-path1-go",0,"Ir a las lecciones de equivalencias →"],
  ["#hm-path2-tag",0,"Ya sé Azure"],
  ["#hm-path2-t",0,"Traducir a AWS y Google"],
- ["#hm-path2-d",0,"¿Azure AKS, Azure Blob Storage y Azure Functions ya te suenan familiares? El mapa de las tres nubes muestra los 25 servicios principales lado a lado, con búsqueda por el nombre que conoces."],
+ ["#hm-path2-d",0,"¿Azure AKS, Azure Blob Storage y Azure Functions ya te suenan familiares? El mapa de las tres nubes muestra los 35 servicios principales lado a lado, con búsqueda por el nombre que conoces."],
  ["#hm-path2-go",0,"Abrir el mapa de las tres nubes →"],
  ["#hm-path3-tag",0,"Estoy empezando"],
  ["#hm-path3-t",0,"Aprender el concepto una vez"],
@@ -4737,7 +4876,7 @@ var STATIC_ES=[
  ["#hm-i1-c",0,"13 lecciones"],
  ["#hm-i2-n",0,"Práctica"],
  ["#hm-i2-d",0,"Quiz de equivalencias y desafíos de arquitectura: dado el problema de la tienda, ¿qué bloque lo resuelve — y cómo se llama en cada nube?"],
- ["#hm-i2-c",0,"10 + 5 preguntas"],
+ ["#hm-i2-c",0,"10 + 9 preguntas"],
  ["#hm-i3-n",0,"Planos"],
  ["#hm-i3-d",0,"Arquitecturas listas — e-commerce, pagos, alquiler tipo Airbnb, chat, streaming y más — leídas bloque a bloque, con el servicio de cada nube en cada etapa."],
  ["#hm-i3-c",0,"7 sistemas"],
@@ -4806,7 +4945,7 @@ var STATIC_ES=[
  [".anim-yaml > p",0,"Lo aplicas con <b>kubectl apply -f deployment.yaml</b> en los dos clústeres, sin cambiar una línea. Lo que cambia entre EKS y AKS es el borde: cómo se crea el clúster, la identidad del pod (<b>IAM</b> × <b>Entra ID</b>) y el balanceador — el núcleo, que es Kubernetes, es el mismo."],
  ["#view-animacao .note",0,"<b>Resumen de la escena:</b> declaras <b>cuántas réplicas quieres</b> y <b>hasta dónde puede escalar</b>; Kubernetes se encarga del resto — en EKS y AKS, de la misma manera. Por eso aprender uno es aprender casi todo el otro."],
  ["#view-mapa .sec-head h2",0,"El mapa de las tres nubes"],
- ["#view-mapa .sec-head p",0,"Los servicios principales de <b>AWS</b>, <b>Azure</b> y <b>Google Cloud</b>, lado a lado: el mismo bloque, tres nombres. Busca por cualquiera de ellos — <b>S3</b>, <b>GKE</b>, <b>cola</b>, <b>kubernetes</b> — o filtra por categoría."],
+ ["#view-mapa .sec-head p",0,"Los servicios principales de <b>AWS</b>, <b>Azure</b> y <b>Google Cloud</b>, lado a lado: el mismo bloque, tres nombres. Busca por cualquiera de ellos — <b>S3</b>, <b>GKE</b>, <b>cola</b>, <b>correo</b>, <b>login</b> — o filtra por categoría, incluyendo <b>mensajería, comunicación, base de datos y seguridad</b>: los bloques que más piden los desafíos de system design."],
  ["#view-mapa .note",0,"<b>Regla práctica:</b> en AWS casi todo tiene nombre de marca (S3, EC2, Lambda). En Azure el nombre suele describir la cosa (Blob Storage, Virtual Machines, Functions). Y en Google Cloud casi todo empieza con <b>Cloud</b> (Cloud Storage, Cloud SQL, Cloud Run) — las excepciones famosas son GKE, Firestore y Pub/Sub. Si sabes lo que el servicio <i>hace</i>, en las otras dos el nombre suele delatarlo."],
  ["#view-tabela .sec-head h2",0,"Tabla de servicios equivalentes"],
  ["#view-tabela .sec-head p",0,"Las equivalencias aproximadas entre AWS y Azure, en una tabla para consultar (e imprimir). El concepto es el mismo de los dos lados — los detalles de cada servicio son los que cambian. En un próximo paso, <b>Google Cloud</b> entra aquí como tercera columna."],
@@ -4817,7 +4956,7 @@ var STATIC_ES=[
  ["#view-quiz .sec-head h2",0,"Quiz: ¿cuál es el equivalente?"],
  ["#view-quiz .sec-head p",0,"Diez preguntas sorteadas del mapa. ¿Fallaste una? La explicación muestra por qué — así se fija el nombre nuevo."],
  ["#view-desafios .sec-head h2",0,"Desafíos de arquitectura"],
- ["#view-desafios .sec-head p",0,"Aquí saber el nombre no basta: dado un <b>problema real</b> de la tienda, ¿qué bloque lo resuelve — y cómo se llama en cada nube? Cinco escenarios para aplicar las equivalencias que aprendiste."],
+ ["#view-desafios .sec-head p",0,"Aquí saber el nombre no basta: dado un <b>problema real</b> de la tienda, ¿qué bloque lo resuelve — y cómo se llama en cada nube? Nueve escenarios para aplicar las equivalencias que aprendiste."],
  ["#view-plantas .sec-head h2",0,"Planos: arquitecturas listas, en las dos nubes"],
  ["#view-plantas .sec-head p",0,"El diseño es uno; lo que cambia es la etiqueta de cada bloque. Elige el plano y lee de izquierda a derecha: es el camino que hace la solicitud (o el archivo). La línea punteada es donde <b>Google Cloud</b> entra en un próximo paso."],
  ["#view-plantas .note",0,"<b>Cómo usar un plano:</b> no copies bloque por bloque sin pensar — copia las <b>decisiones</b>. Cada bloque existe porque apareció un problema (distancia, pico, falla). Si tu sistema todavía no tiene ese problema, el bloque puede esperar."],
@@ -4827,11 +4966,11 @@ var STATIC_ES=[
  ["footer > span",1,"Para profundizar: <a href=\"https://devopsity.com/blog/aws-vs-azure-a-detailed-comparison-of-container-deployment-strategies/\" target=\"_blank\" rel=\"noopener\">comparativo de contenedores AWS × Azure</a> · visual inspirado en <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a>"]
 ];
 var STATIC_ATTRS_ES=[
- ["#map-search","placeholder","Busca un servicio… ej. lambda, blob, gke, red"],
+ ["#map-search","placeholder","Busca un servicio… ej. ses, cognito, cola, waf, base de datos"],
  ["#table-search","placeholder","Filtra la tabla… ej. cola, base de datos, kubernetes"]
 ];
 var STATIC_ATTRS_EN=[
- ["#map-search","placeholder","Search a service… e.g. lambda, blob, gke, network"],
+ ["#map-search","placeholder","Search a service… e.g. ses, cognito, queue, waf, database"],
  ["#table-search","placeholder","Filter the table… e.g. queue, database, kubernetes"]
 ];
 var staticCaptured=null;

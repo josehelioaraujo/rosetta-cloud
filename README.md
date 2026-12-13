@@ -44,7 +44,7 @@ Highlights:
 ### Practice
 
 - A 10-question quiz on cloud service equivalents, with explanations.
-- Architecture challenges: given a scenario, pick the right building blocks in each cloud.
+- Nine architecture challenges: given a scenario — including email deliverability, customer login, search, and WAF protection — pick the right building blocks in each cloud.
 
 ### Blueprints
 
@@ -60,8 +60,8 @@ Ready-made architectures, block by block, in both clouds:
 
 ### Reference
 
-- A searchable map of the main services across the three clouds: AWS ⇄ Azure ⇄ Google Cloud (25 equivalences).
-- A complete equivalence table (27 services) that can be filtered, copied as Markdown, and printed.
+- A searchable map of the main services across the three clouds: AWS ⇄ Azure ⇄ Google Cloud (35 equivalences).
+- A complete equivalence table (36 services) that can be filtered, copied as Markdown, and printed.
 - An `aws` / `az` CLI cheat sheet with copy buttons.
 
 ## Service equivalents at a glance
@@ -91,6 +91,13 @@ Ready-made architectures, block by block, in both clouds:
 | Machine learning | SageMaker | Azure Machine Learning | Vertex AI |
 | Infrastructure as code | CloudFormation | Bicep / ARM | Infrastructure Manager / Terraform |
 | Dedicated connection | Direct Connect | ExpressRoute | Cloud Interconnect |
+
+| Email | SES | Azure Communication Services | _no native equivalent_ |
+| Push notifications | SNS | Notification Hubs | Firebase Cloud Messaging |
+| User login | Cognito | Entra External ID | Firebase Auth |
+| Search | OpenSearch | Azure AI Search | Vertex AI Search |
+| WAF | AWS WAF | Azure WAF | Cloud Armor |
+| Threat detection | GuardDuty | Defender for Cloud | Security Command Center |
 
 Equivalences are approximate: the concept is the same, but each cloud has its own limits, pricing, and operational model. The lessons call out the differences that matter in practice.
 
@@ -183,9 +190,9 @@ O Google Cloud já aparece no mapa das três nuvens; as lições animadas dele s
 ## O que tem dentro
 
 - **Aprender** — trilha principal de serviços equivalentes (Rodar a aplicação, Guardar os dados, Conectar tudo) e trilha bônus de system design aplicado, com pastas na barra lateral, progresso e lições animadas passo a passo.
-- **Prática** — quiz com 10 perguntas e desafios de arquitetura.
+- **Prática** — quiz com 10 perguntas e 9 desafios de arquitetura.
 - **Plantas** — sete arquiteturas prontas (e-commerce, chat em tempo real, streaming, sistema de pagamentos, aluguel por temporada tipo Airbnb, feed de rede social e corridas e entregas tipo Uber), bloco a bloco nas duas nuvens.
-- **Resumos** — mapa pesquisável dos principais serviços das três nuvens (AWS ⇄ Azure ⇄ Google Cloud), tabela completa com 27 equivalências e cheat sheet dos comandos `aws` e `az`.
+- **Resumos** — mapa pesquisável dos principais serviços das três nuvens (AWS ⇄ Azure ⇄ Google Cloud), tabela completa com 36 equivalências e cheat sheet dos comandos `aws` e `az`.
 
 Destaques: lições de serviços equivalentes (EKS ⇄ AKS, EC2 ⇄ Azure VM, S3 ⇄ Blob Storage, Lambda ⇄ Azure Functions, RDS ⇄ Azure SQL, VPC ⇄ VNet), a animação do EKS ⇄ AKS mostrando falha de pod, recuperação automática e escala de 2 para 5 réplicas, e o bônus de system design com métricas ao vivo.
 
