@@ -1993,6 +1993,57 @@ html[data-theme="dark"] .pc-tx b.pc-r{color:#f5a35c}
 @media print{.pc-mode-bar,.vc-wrap{display:none!important}}
 
 
+/* ================= v2.9.2: ícone de vídeo/áudio em cada assunto ================= */
+.pc-ep-actions{display:flex;flex-direction:column;gap:8px;flex:none}
+.pc-ep-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  border:1.5px solid var(--ink);color:var(--ink);border-radius:999px;
+  padding:10px 16px;font-weight:800;font-size:14px;min-height:46px;min-width:128px;
+  box-shadow:2.5px 2.5px 0 var(--ink);cursor:pointer}
+.pc-ep-btn svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.9;
+  stroke-linecap:round;stroke-linejoin:round;flex:none}
+.pc-ep-btn.video{background:var(--lav)}
+.pc-ep-btn.audio{background:var(--amber)}
+.pc-ep-btn:hover{box-shadow:3.5px 3.5px 0 var(--ink)}
+.pc-ep-btn:active{transform:translate(1.5px,1.5px);box-shadow:1px 1px 0 var(--ink)}
+.pc-ep-btn:focus-visible,.pc-ep-title:focus-visible{outline:3px solid var(--green-deep);outline-offset:2px}
+.pc-ep-btn.on{background:var(--green)}
+.pc-ep-title{background:none;border:0;padding:0;margin:0;color:inherit;font:inherit;
+  text-align:left;cursor:pointer}
+.pc-ep-title:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.pc-future-formats{display:flex;align-items:center;gap:7px;margin:0 0 12px;
+  font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:700;color:var(--muted)}
+.pc-future-formats svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.9;
+  stroke-linecap:round;stroke-linejoin:round;flex:none}
+.pc-future-formats .ff-video{color:#6a5acd}
+.pc-future-formats .ff-audio{color:#b06f14}
+html[data-theme="dark"] .pc-future-formats .ff-video{color:#b3a6f2}
+html[data-theme="dark"] .pc-future-formats .ff-audio{color:#f0b269}
+.pc-mode-bar button{display:inline-flex;align-items:center;gap:8px}
+.pc-mode-bar button svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.9;
+  stroke-linecap:round;stroke-linejoin:round;flex:none}
+.subnav button svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.9;
+  stroke-linecap:round;stroke-linejoin:round;vertical-align:-2.5px;margin-right:6px}
+.planta-cast{margin-left:auto}
+.planta-cast .pc-ep-actions{flex-direction:row;flex-wrap:wrap}
+.hm-cast{margin-top:34px}
+.hm-cast-head h2{margin:12px 0 6px;font-size:clamp(22px,3vw,30px);letter-spacing:-.025em}
+.hm-cast-head p{margin:0 0 16px;color:var(--muted);font-size:15px;line-height:1.6;max-width:72ch}
+.hm-cast-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hm-cast-card{display:flex;gap:14px;align-items:flex-start;background:var(--card);
+  border:1.5px solid var(--ink);border-radius:16px;padding:16px;box-shadow:3px 3px 0 var(--ink)}
+.hm-cast-card .pc-ep-main h3{margin:3px 0 5px;font-size:16.5px;letter-spacing:-.015em;line-height:1.3}
+.hm-cast-card .pc-ep-main p{margin:0 0 7px;color:var(--muted);font-size:13.5px;line-height:1.55}
+@media (max-width:860px){.hm-cast-grid{grid-template-columns:1fr}}
+@media (max-width:680px){
+  .pc-ep{flex-wrap:wrap}
+  .pc-ep-actions{flex-direction:row;width:100%}
+  .pc-ep-btn{flex:1;min-width:0;padding:11px 10px}
+  .hm-cast-card{flex-wrap:wrap}
+  .planta-cast{margin-left:0;width:100%}
+  .planta-cast .pc-ep-actions{width:100%}
+}
+@media print{.pc-ep-actions,.hm-cast{display:none!important}}
+
 </style>
 </head>
 <body>
@@ -2028,7 +2079,7 @@ html[data-theme="dark"] .pc-tx b.pc-r{color:#f5a35c}
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.9.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.9.2 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
   <div class="side-lang-wrap">
     <div id="side-lang-menu" hidden role="menu" aria-label="Idioma / Language / Idioma">
       <button type="button" data-lang="pt" role="menuitemradio" aria-checked="true"><span>Português (Brasil)</span><span class="lang-check">✓</span></button>
@@ -2168,6 +2219,15 @@ html[data-theme="dark"] .pc-tx b.pc-r{color:#f5a35c}
         <span class="desc" id="hm-q6-d">Os mesmos episódios, só em áudio, para ouvir no caminho: capítulos clicáveis, transcrição, velocidade, baixar o MP3 e sugestões de assuntos para as próximas temporadas.</span>
         <span class="go" id="hm-q6-go">🎧 Ouvir a Temporada 1 →</span>
       </button>
+    </div>
+
+    <div class="hm-cast" id="hm-cast">
+      <div class="hm-cast-head">
+        <span class="pill lav" id="hm-cast-tag">Rosetta Cast · Temporada 1 no ar</span>
+        <h2 id="hm-cast-title">Assuntos para assistir ou ouvir</h2>
+        <p id="hm-cast-sub">Cada assunto tem os dois ícones: toque em <b>Vídeo</b> para assistir com cenas e legendas, ou em <b>Áudio</b> para só ouvir. O episódio começa a tocar na hora, já no player.</p>
+      </div>
+      <div class="hm-cast-grid" id="hm-cast-grid"></div>
     </div>
 
     <div class="hm-stats" aria-label="O projeto em números">
@@ -2811,7 +2871,7 @@ html[data-theme="dark"] .pc-tx b.pc-r{color:#f5a35c}
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, três nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button></span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.9.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.9.2 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a></span>
   </footer>
 </main>
@@ -3568,7 +3628,8 @@ function renderSubnav(){
         lastGroup=it.group;
         head='<span class="subnav-group">'+blueprintGroupLabel(it.group)+'</span>';
       }
-      return head+'<button type="button" data-sub="'+i+'" aria-current="'+(it===currentItem)+'">'+areaItemLabel(currentArea,i)+'</button>';
+      return head+'<button type="button" data-sub="'+i+'" aria-current="'+(it===currentItem)+'">'+
+        (it.mode?pcIcon(it.mode):"")+areaItemLabel(currentArea,i)+'</button>';
     }).join("");
   $("subnav").querySelectorAll("[data-sub]").forEach(function(b){
     b.addEventListener("click",function(){activateItem(currentArea,area.items[+b.dataset.sub])});
@@ -3589,6 +3650,7 @@ function activateItem(areaKey,item){
   });
   if(item.view==="animacao"){enterAnim()}else{pauseAnim()}
   if(item.view==="systemdesign"){enterSd()}else{pauseSd()}
+  if(areaKey==="inicio"&&typeof renderHomeCast==="function")renderHomeCast();
   if(item.view==="curso")renderCourse();
   if(item.view==="referencias")renderRefs();
   if(item.view==="grafo"){enterGrafo()}else{pauseGrafo()}
@@ -4048,8 +4110,7 @@ function renderPlanta(){
     '</div>'+
     '<div class="planta-head"><div><h3>'+p.title+'</h3><p>'+p.sub+'</p></div>'+
       (plantaAtual===7
-        ?'<button type="button" class="planta-podcast" data-planta-podcast="1">▶ '+
-          L3("Ouvir o episódio deste blueprint","Hear this blueprint's episode","Escuchar el episodio de este plano")+'</button>'
+        ?'<div class="planta-cast">'+pcEpButtons(1,pcLoc(PODCAST_EPISODES[1]).title)+'</div>'
         :'<button type="button" class="planta-podcast" data-planta-suggest="'+
           esc(areaItemLabel("plantas",plantaAtual))+'">🎙 '+
           L3("Quero um episódio deste blueprint","I want an episode of this blueprint","Quiero un episodio de este plano")+'</button>')+
@@ -4068,8 +4129,7 @@ function renderPlanta(){
       '<article class="planta-note"><h4>'+t("ONDE ESSA PLANTA QUEBRA","WHERE THIS BLUEPRINT BREAKS")+'</h4><ul>'+
         p.watch.map(function(d){return "<li>"+d+"</li>"}).join("")+'</ul></article>'+
     '</div>';
-  var bpPod=$("planta-detail").querySelector("[data-planta-podcast]");
-  if(bpPod)bpPod.addEventListener("click",function(){openPodcast(1,true)});
+  pcWirePlayButtons($("planta-detail"));
   var bpSug=$("planta-detail").querySelector("[data-planta-suggest]");
   if(bpSug)bpSug.addEventListener("click",function(){
     pcSuggest(L3("Blueprint: ","Blueprint: ","Plano: ")+bpSug.dataset.plantaSuggest);
@@ -5917,7 +5977,7 @@ var T_ES={
 "Com IA":"Con IA",
 "arquiteturas clássicas, bloco a bloco":"arquitecturas clásicas, bloque a bloque",
 "o modelo entra no desenho: RAG, agente e documentos":"el modelo entra en el diseño: RAG, agente y documentos",
-"versão 2.9.1 · Changelog":"versión 2.9.1 · Changelog",
+"versão 2.9.2 · Changelog":"versión 2.9.2 · Changelog",
 "Mapa mental das equivalências":"Mapa mental de las equivalencias",
 "As <b>53 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista.":"Las <b>53 equivalencias</b> como un grafo, al estilo de Obsidian: cada <b>servicio</b> es un nodo coloreado por su nube, cada <b>categoría</b> es un nodo más grande, y las líneas conectan a quienes hacen el mismo trabajo. <b>Arrastra</b> los nodos, haz <b>zoom</b>, <b>busca</b> un nombre y pasa el mouse sobre un servicio para ver su vecindario, y <b>haz clic en el nodo para ir directo a su página</b> — su lección, o su fila en el mapa de las 3 nubes. Es el diccionario entero de una vez, para ver el dibujo, no solo la lista.",
 "<b>Como ler o desenho:</b> serviço que aparece em <b>duas categorias</b> (o AWS ElastiCache, por exemplo, é banco de dados e open source) vira um nó só, com duas linhas tracejadas — é o grafo mostrando que a fronteira entre categorias é borrada. E onde uma nuvem <b>não tem equivalente nativo</b>, o nó simplesmente não existe: a ausência também é informação.":"<b>Cómo leer el dibujo:</b> un servicio que aparece en <b>dos categorías</b> (AWS ElastiCache, por ejemplo, es base de datos y open source) se convierte en un solo nodo, con dos líneas punteadas — es el grafo mostrando que la frontera entre categorías es borrosa. Y donde una nube <b>no tiene equivalente nativo</b>, el nodo simplemente no existe: la ausencia también es información.",
@@ -8622,7 +8682,7 @@ var STATIC_EN=[
  ["#view-cheat .sec-head p",0,"Everyday commands in both dialects. Notice the pattern: <b>aws &lt;service&gt; &lt;verb&gt;</b> on one side, <b>az &lt;service&gt; &lt;verb&gt;</b> on the other."],
  ["footer > span",0,"Made for learning by comparing: same concept, three names."],
  ["footer > span",1,"Inspired by <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References, blogs and official sources →</button>"],
- ["#app-version",0,"Rosetta Cloud · version 2.9.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · version 2.9.2 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> in its own cloud, in a new tab. Official docs, blogs and comparisons live in <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References →</button> · Prefer to see the shape? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mind map graph →</button>"],
  ["#table-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> on AWS or Azure, in a new tab."],
  ["#view-referencias .sec-head h2",0,"References"],
@@ -8769,7 +8829,7 @@ var STATIC_ES=[
  ["#view-cheat .sec-head p",0,"Los comandos del día a día en los dos dialectos. Fíjate en el patrón: <b>aws &lt;servicio&gt; &lt;verbo&gt;</b> de un lado, <b>az &lt;servicio&gt; &lt;verbo&gt;</b> del otro."],
  ["footer > span",0,"Hecho para estudiar comparando: mismo concepto, tres nombres."],
  ["footer > span",1,"Inspirado en <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias, blogs y fuentes oficiales →</button>"],
- ["#app-version",0,"Rosetta Cloud · versión 2.9.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · versión 2.9.2 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en su propia nube, en una pestaña nueva. La documentación, los blogs y los comparativos oficiales están en <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias →</button> · ¿Prefieres ver el dibujo? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mapa mental en grafo →</button>"],
  ["#table-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en AWS o en Azure, en una pestaña nueva."],
  ["#view-referencias .sec-head h2",0,"Referencias"],
@@ -8863,7 +8923,7 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.9.1 · Changelog","version 2.9.1 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.9.2 · Changelog","version 2.9.2 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   $("side-lang-label").textContent=lang==="en"?"English":lang==="es"?"Español":"Português";
@@ -9737,6 +9797,18 @@ var CHANGELOG_TAGS={
   lancamento:{pt:"Lançamento",en:"Launch",es:"Lanzamiento"}
 };
 var CHANGELOG=[
+{v:"2.9.2",tag:"melhoria",
+ date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
+ title:{pt:"Ícone de vídeo e de áudio em cada assunto",
+        en:"A video and an audio icon on every topic",
+        es:"Icono de video y de audio en cada tema"},
+ items:{
+  pt:["Agora <b>cada assunto</b> do Rosetta Cast mostra os <b>dois ícones</b>, grandes e com nome: <b>Vídeo</b> (lilás, para assistir com cenas e legendas) e <b>Áudio</b> (âmbar, para só ouvir). Eles ficam no cartão de cada episódio, na <b>página inicial</b> — os 4 assuntos da Temporada 1, um a um —, dentro do <b>blueprint de delivery</b> e no menu de episódios. Tocar num ícone <b>abre o episódio naquele formato e já começa a tocar</b>, rolando direto até o palco ou o player; tocar de novo no mesmo ícone pausa. O <b>título do assunto</b> também é clicável.",
+      "Os assuntos das <b>Temporadas 2 e 3</b> ganharam os mesmos dois ícones, marcados como <b>“nos dois formatos, quando sair”</b> — para ficar claro que cada tema futuro nasce em vídeo e em áudio."],
+  en:["Now <b>every Rosetta Cast topic</b> shows <b>both icons</b>, big and labeled: <b>Video</b> (lilac, to watch with scenes and captions) and <b>Audio</b> (amber, to just listen). They sit on each episode card, on the <b>home page</b> — the 4 Season 1 topics, one by one — inside the <b>food delivery blueprint</b> and in the episode menu. Tapping an icon <b>opens the episode in that format and starts playing</b>, scrolling straight to the stage or the player; tapping the same icon again pauses. The <b>topic title</b> is clickable too.",
+      "The <b>Season 2 and 3</b> topics gained the same two icons, marked <b>“in both formats when it airs”</b> — so it is clear every future topic is born in video and audio."],
+  es:["Ahora <b>cada tema</b> de Rosetta Cast muestra los <b>dos iconos</b>, grandes y con nombre: <b>Video</b> (lila, para ver con escenas y subtítulos) y <b>Audio</b> (ámbar, para solo escuchar). Están en la tarjeta de cada episodio, en la <b>página inicial</b> — los 4 temas de la Temporada 1, uno a uno —, dentro del <b>plano de delivery</b> y en el menú de episodios. Tocar un icono <b>abre el episodio en ese formato y empieza a sonar</b>, desplazando directo hasta el escenario o el reproductor; tocar el mismo icono otra vez pausa. El <b>título del tema</b> también es clicable.",
+      "Los temas de las <b>Temporadas 2 y 3</b> ganaron los mismos dos iconos, marcados como <b>“en los dos formatos, cuando salga”</b>, para que quede claro que cada tema futuro nace en video y en audio."]}},
 {v:"2.9.1",tag:"melhoria",
  date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
  title:{pt:"Áudio e vídeo separados — e visíveis de cara",
@@ -11411,6 +11483,63 @@ function vcWire(audio){
   $("vc-thumb").addEventListener("click",vcDownloadThumb);
 }
 
+/* ---------- v2.9.2: ícone de vídeo/áudio em cada assunto ---------- */
+function pcIcon(mode){
+  return mode==="video"
+    ? '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10.5 9.5 5 2.5-5 2.5z" fill="currentColor" stroke="none"/></svg>'
+    : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l5 4V6l-5 4H4z"/><path d="M15.5 9.5a4 4 0 0 1 0 5M18 7a7.5 7.5 0 0 1 0 10"/></svg>';
+}
+function pcEpButtons(i,title){
+  var onVideo=(typeof PC!=="undefined"&&i===PC.ep&&PC.mode==="video"&&PC.started);
+  var onAudio=(typeof PC!=="undefined"&&i===PC.ep&&PC.mode==="audio"&&PC.started);
+  return '<div class="pc-ep-actions">'+
+    '<button type="button" class="pc-ep-btn video'+(onVideo?" on":"")+'" data-pc-play="'+i+':video"'+
+      (onVideo?' aria-current="true"':"")+' aria-label="'+
+      esc(L3("Assistir em vídeo: ","Watch in video: ","Ver en video: ")+title)+'">'+
+      pcIcon("video")+'<span>'+L3("Vídeo","Video","Video")+'</span></button>'+
+    '<button type="button" class="pc-ep-btn audio'+(onAudio?" on":"")+'" data-pc-play="'+i+':audio"'+
+      (onAudio?' aria-current="true"':"")+' aria-label="'+
+      esc(L3("Ouvir em áudio: ","Hear in audio: ","Escuchar en audio: ")+title)+'">'+
+      pcIcon("audio")+'<span>'+L3("Áudio","Audio","Audio")+'</span></button>'+
+  '</div>';
+}
+function pcPlayEpisode(i,mode){
+  /* já neste episódio e neste formato: o ícone vira play/pause */
+  if(i===PC.ep&&PC.mode===mode&&currentArea===mode){
+    pcToggle();pcMediaSession();
+    pcScrollTo(mode==="video"?document.querySelector(".vc-stage"):$("pc-now"));
+    return;
+  }
+  window.__pcNoScroll=true;
+  openPodcast(i,true,mode);
+  window.__pcNoScroll=false;
+  pcScrollTo(mode==="video"?document.querySelector(".vc-stage"):$("pc-now"));
+}
+function pcWirePlayButtons(root){
+  if(!root)return;
+  root.querySelectorAll("[data-pc-play]").forEach(function(b){
+    b.addEventListener("click",function(){
+      var parts=b.dataset.pcPlay.split(":");
+      pcPlayEpisode(+parts[0],parts[1]);
+    });
+  });
+}
+function renderHomeCast(){
+  var grid=$("hm-cast-grid");if(!grid)return;
+  grid.innerHTML=PODCAST_EPISODES.map(function(e,i){
+    var l=pcLoc(e);
+    return '<article class="hm-cast-card">'+
+      '<span class="pc-ep-num" style="background:'+e.color+'">T1·E'+(i+1)+'</span>'+
+      '<div class="pc-ep-main"><span class="pc-tag">'+esc(l.tag)+'</span>'+
+      '<h3><button type="button" class="pc-ep-title" data-pc-play="'+i+':video" aria-label="'+
+        esc(L3("Assistir em vídeo: ","Watch in video: ","Ver en video: ")+l.title)+'">'+
+        esc(l.title)+'</button></h3><p>'+esc(l.desc)+'</p>'+
+      '<span class="pc-ep-meta">'+pcFmt(pcDur(e))+' · Marina &amp; Rafa</span></div>'+
+      pcEpButtons(i,l.title)+'</article>';
+  }).join("");
+  pcWirePlayButtons(grid);
+}
+
 function renderPodcast(){
   var app=$("podcast-app");if(!app)return;
   var sugKeep=null;
@@ -11441,13 +11570,15 @@ function renderPodcast(){
     return '<article class="pc-ep'+(active?" active":"")+'">'+
       '<span class="pc-ep-num" style="background:'+e.color+'">T1·E'+(i+1)+'</span>'+
       '<div class="pc-ep-main"><span class="pc-tag">'+esc(l.tag)+'</span>'+
-      '<h3>'+esc(l.title)+'</h3><p>'+esc(l.desc)+'</p>'+
-      '<span class="pc-ep-meta">'+pcFmt(pcDur(e))+' · '+
-        (PC.mode==="video"?L3("com Marina e Rafa · em vídeo","with Marina and Rafa · in video","con Marina y Rafa · en video"):L3("com Marina e Rafa · em áudio","with Marina and Rafa · in audio","con Marina y Rafa · en audio"))+'</span></div>'+
-      '<button type="button" class="pc-ep-play" data-pc-ep="'+i+'" aria-label="'+
-        esc(L3("Ouvir episódio ","Play episode ","Escuchar episodio ")+(i+1)+": "+l.title)+'">'+
-        (active&&PC.started?'<span class="pc-eq" aria-hidden="true"><i></i><i></i><i></i></span>':"▶")+
-      '</button></article>';
+      '<h3><button type="button" class="pc-ep-title" data-pc-play="'+i+':'+PC.mode+'" aria-label="'+
+        esc((PC.mode==="video"
+          ?L3("Assistir em vídeo: ","Watch in video: ","Ver en video: ")
+          :L3("Ouvir em áudio: ","Hear in audio: ","Escuchar en audio: "))+l.title)+'">'+
+        esc(l.title)+'</button></h3><p>'+esc(l.desc)+'</p>'+
+      '<span class="pc-ep-meta">'+pcFmt(pcDur(e))+' · Marina &amp; Rafa'+
+        (active&&PC.started?' · <span class="pc-eq" aria-hidden="true"><i></i><i></i><i></i></span> '+
+          L3("tocando agora","playing now","sonando ahora"):"")+'</span></div>'+
+      pcEpButtons(i,l.title)+'</article>';
   }).join("");
   function futureSeason(season,title,sub,status){
     var cards=PODCAST_FUTURE.filter(function(f){return f.season===season}).map(function(f){
@@ -11456,6 +11587,9 @@ function renderPodcast(){
         '<span class="pc-tag">'+esc(l.tag)+'</span>'+
         '<span class="pill pc-status">'+status+'</span>'+
         '<h3>'+esc(l.title)+'</h3><p>'+esc(l.desc)+'</p>'+
+        '<span class="pc-future-formats"><span class="ff-video">'+pcIcon("video")+'</span>'+
+          L3("vídeo","video","video")+'<span class="ff-audio">'+pcIcon("audio")+'</span>'+
+          L3("áudio · quando sair, nos dois formatos","audio · in both formats when it airs","audio · en los dos formatos cuando salga")+'</span>'+
         '<button type="button" class="pc-want" data-pc-want="'+esc(l.title)+'">'+
           L3("Quero esse episódio →","I want this episode →","Quiero este episodio →")+
         '</button></article>';
@@ -11478,10 +11612,10 @@ function renderPodcast(){
     '<div class="pc-mode-bar" role="group" aria-label="'+
       L3("Ouvir ou assistir","Listen or watch","Escuchar o ver")+'">'+
       '<span class="pc-mode-label">'+L3("Você está em","You are in","Estás en")+'</span>'+
-      '<button type="button" data-pc-mode="video" aria-pressed="'+(PC.mode==="video")+'">▶ '+
-        L3("Vídeo · videocast","Video · videocast","Video · videocast")+'</button>'+
-      '<button type="button" data-pc-mode="audio" aria-pressed="'+(PC.mode==="audio")+'">🎧 '+
-        L3("Áudio · podcast","Audio · podcast","Audio · podcast")+'</button>'+
+      '<button type="button" data-pc-mode="video" aria-pressed="'+(PC.mode==="video")+'">'+pcIcon("video")+
+        L3("Assistir · vídeo","Watch · video","Ver · video")+'</button>'+
+      '<button type="button" data-pc-mode="audio" aria-pressed="'+(PC.mode==="audio")+'">'+pcIcon("audio")+
+        L3("Ouvir · áudio","Listen · audio","Escuchar · audio")+'</button>'+
     '</div>'+
     (PC.mode==="video"?vcStageHTML(ep,loc,times):"")+
     '<section class="pc-now" id="pc-now" aria-label="'+
@@ -11611,6 +11745,7 @@ function renderPodcast(){
   }
   pcWire();
   pcSyncAudio(false);
+  renderHomeCast();
 }
 function pcScrollTo(el){
   if(!el)return;
@@ -11776,15 +11911,7 @@ function pcWire(){
   $("pc-tx-toggle").addEventListener("click",function(){
     PC.showTx=!PC.showTx;renderPodcast();
   });
-  document.querySelectorAll("[data-pc-ep]").forEach(function(b){
-    b.addEventListener("click",function(){
-      var i=+b.dataset.pcEp;
-      if(i===PC.ep){pcToggle();pcMediaSession();return}
-      activateItem(pcArea(),AREAS[pcArea()].items[i]);
-      selectEpisode(i,true);
-      pcScrollTo($("pc-now"));
-    });
-  });
+  pcWirePlayButtons($("podcast-app"));
   document.querySelectorAll("[data-pc-ch]").forEach(function(b){
     b.addEventListener("click",function(){
       PC.started=true;
@@ -12151,6 +12278,12 @@ function renderFeaturesLang(){
     "The same episodes, audio only, for the commute: clickable chapters, transcripts, speed control, MP3 download and topic suggestions for the next seasons.",
     "Los mismos episodios, solo en audio, para escuchar en el camino: capítulos clicables, transcripción, velocidad, descargar el MP3 y sugerencias de temas para las próximas temporadas.");
   $("hm-q6-go").textContent=L3("🎧 Ouvir a Temporada 1 →","🎧 Hear Season 1 →","🎧 Escuchar la Temporada 1 →");
+  $("hm-cast-tag").textContent=L3("Rosetta Cast · Temporada 1 no ar","Rosetta Cast · Season 1 out now","Rosetta Cast · Temporada 1 al aire");
+  $("hm-cast-title").textContent=L3("Assuntos para assistir ou ouvir","Topics to watch or hear","Temas para ver o escuchar");
+  $("hm-cast-sub").innerHTML=L3(
+    "Cada assunto tem os dois ícones: toque em <b>Vídeo</b> para assistir com cenas e legendas, ou em <b>Áudio</b> para só ouvir. O episódio começa a tocar na hora, já no player.",
+    "Every topic carries both icons: tap <b>Video</b> to watch with scenes and captions, or <b>Audio</b> to just listen. The episode starts playing right away, in the player.",
+    "Cada tema tiene los dos iconos: toca <b>Video</b> para ver con escenas y subtítulos, o <b>Audio</b> para solo escuchar. El episodio empieza a sonar al instante, ya en el reproductor.");
   $("hm-i5-n").textContent=L3("▶ Videocast · vídeo","▶ Videocast · video","▶ Videocast · video");
   $("hm-i5-d").textContent=L3(
     "O Rosetta Cast em vídeo: a Marina e o Rafa num palco com cenas animadas e legendas, um assunto por episódio — mensageria com Kafka, blueprints inteiros, cache, Kubernetes — com kit pronto para o YouTube.",

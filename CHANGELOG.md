@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.9.2] — 2026-12-13
+
+### Fixed
+- Every Rosetta Cast topic now has large labeled Video and Audio icons on its episode card, on the homepage "topics to watch or listen" section, in the delivery blueprint, and in the episode menu. Tapping an icon opens the episode in that format and starts playing; episode titles are clickable too.
+
 ## [2.9.1] — 2026-12-13
 
 ### Fixed
