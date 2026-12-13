@@ -3,6 +3,12 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.10.1] — 2026-12-13
+
+### Fixed
+- The videocast is now impossible to miss on mobile: a big "Watch the new episode" banner on the homepage, the stage at the top of the first screen, a giant play button on the stage, and a visible "Loading video, please wait…" message while the episode loads.
+- Portuguese copy now says "worker" instead of "trabalhador", matching how the term is used in system-design interviews.
+
 ## [2.10] — 2026-12-13
 
 ### Added
