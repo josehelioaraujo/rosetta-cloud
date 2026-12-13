@@ -3,6 +3,12 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.6] — 2026-12-13
+
+### Added
+- Google Cloud in every folder and lesson: Google service card next to AWS and Azure with description, `gcloud` command, and official page; Google names in lesson titles, blueprint blocks, and the system-design bonus. Honest "no native equivalent" marking where it applies, such as email.
+- Mind map nodes now open their page on click: the lesson when one exists, otherwise the highlighted row in the three-cloud map; category nodes open the filtered map.
+
 ## [2.5.1] — 2026-12-13
 
 ### Fixed

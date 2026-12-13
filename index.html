@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <script>document.documentElement.dataset.theme=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";</script>
 <link rel="icon" href="data:,">
-<title>Rosetta Cloud — serviços equivalentes na AWS e na Azure</title>
+<title>Rosetta Cloud — serviços equivalentes na AWS, na Azure e no Google Cloud</title>
 <meta name="author" content="Hélio Andrade">
 <meta name="description" content="Rosetta Cloud: o tradutor entre nuvens. Aprenda os serviços equivalentes da AWS e da Azure lado a lado — AWS EKS ⇄ Azure AKS, AWS S3 ⇄ Azure Blob Storage, AWS Lambda ⇄ Azure Functions — com lições animadas, uma pasta de serviços de IA (AWS Bedrock ⇄ Azure OpenAI e mais), tabela, quiz e um mapa mental em grafo estilo Obsidian — e o mapa com os principais serviços também do Google Cloud. De bônus, system design aplicado e blueprints de sistemas com IA.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -59,7 +59,8 @@ button{min-height:40px;cursor:pointer}
 .picker button[aria-pressed="true"]{border-color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
 .picker .num{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted)}
 .picker .pair{font-weight:800;font-size:15.5px;letter-spacing:-.01em}
-.picker .pair .a{color:var(--aws)}.picker .pair .z{color:var(--azure)}
+.picker .pair .a{color:var(--aws)}.picker .pair .z{color:var(--azure)}.picker .pair .g{color:#137333}
+.mi-gcp{color:#137333;font-weight:800}
 .picker .cat{font-size:12.5px;color:var(--muted)}
 
 /* ---------- stage ---------- */
@@ -77,7 +78,7 @@ button{min-height:40px;cursor:pointer}
 .crumb b{letter-spacing:-.01em}
 .legend{margin-left:auto;display:flex;gap:14px;font-size:12.5px;color:var(--muted);font-weight:600}
 .legend i{width:10px;height:10px;border-radius:3px;display:inline-block;margin-right:5px;vertical-align:-1px}
-.legend .la{background:var(--aws)}.legend .lz{background:var(--azure)}
+.legend .la{background:var(--aws)}.legend .lz{background:var(--azure)}.legend .lg{background:#2f9e63}
 
 .scene{display:grid;grid-template-columns:250px 1fr;gap:8px;padding:10px 22px 30px;align-items:center}
 .zone-label{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.14em;color:var(--muted);
@@ -101,23 +102,25 @@ button{min-height:40px;cursor:pointer}
 .phone .status{margin:10px 16px 0;font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--muted)}
 
 /* cloud cards */
-.clouds{display:grid;grid-template-columns:1fr 54px 1fr;align-items:stretch}
+.clouds{display:grid;grid-template-columns:1fr 40px 1fr 40px 1fr;align-items:stretch}
 .cloud{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:16px 17px;
   opacity:.45;filter:saturate(.4);transform:translateY(4px);transition:all .45s ease;position:relative}
 .cloud.active{opacity:1;filter:none;transform:none}
 .cloud.aws.active{border-color:var(--aws);box-shadow:5px 5px 0 var(--aws)}
 .cloud.azure.active{border-color:var(--azure);box-shadow:5px 5px 0 var(--azure)}
+.cloud.gcp.active{border-color:#2f9e63;box-shadow:5px 5px 0 #2f9e63}
 .cloud .tag{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:600;
   letter-spacing:.12em;padding:3px 8px;border-radius:6px;text-transform:uppercase}
 .cloud.aws .tag{background:var(--aws-bg);color:#a44a08}
 .cloud.azure .tag{background:var(--azure-bg);color:#0a4d87}
-.cloud .name{font-size:clamp(30px,3.4vw,42px);font-weight:900;letter-spacing:-.03em;margin:8px 0 0;line-height:1}
-.cloud.aws .name{color:var(--aws)} .cloud.azure .name{color:var(--azure)}
+.cloud.gcp .tag{background:#e6f4ea;color:#137333}
+.cloud .name{font-size:clamp(23px,2.5vw,34px);font-weight:900;letter-spacing:-.03em;margin:8px 0 0;line-height:1.05;overflow-wrap:anywhere}
+.cloud.aws .name{color:var(--aws)} .cloud.azure .name{color:var(--azure)} .cloud.gcp .name{color:#137333}
 .cloud .full{font-weight:700;font-size:14.5px;margin:5px 0 10px}
 .cloud ul{margin:0;padding:0;list-style:none;display:grid;gap:7px}
 .cloud li{font-size:13.5px;line-height:1.4;color:var(--muted);padding-left:16px;position:relative}
 .cloud li::before{content:"";position:absolute;left:0;top:7px;width:7px;height:7px;border-radius:2px;background:var(--line)}
-.cloud.aws li::before{background:var(--aws)} .cloud.azure li::before{background:var(--azure)}
+.cloud.aws li::before{background:var(--aws)} .cloud.azure li::before{background:var(--azure)} .cloud.gcp li::before{background:#2f9e63}
 .cloud li b{color:var(--ink)}
 .eq{display:grid;place-items:center}
 .eq span{width:42px;height:42px;border-radius:50%;background:var(--card);border:2px solid var(--line);
@@ -348,6 +351,8 @@ section.view.on{display:block}
 .map-row .eqc{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--line);display:grid;
   place-items:center;font-weight:900;color:var(--muted);justify-self:center}
 .map-row .what{color:var(--muted);font-size:14px;line-height:1.45}
+.map-row{scroll-margin-top:96px}
+.map-row.hit{background:var(--amber);box-shadow:inset 0 0 0 2px var(--ink)}
 .map-empty{padding:34px;text-align:center;color:var(--muted)}
 
 /* tabela completa */
@@ -562,6 +567,7 @@ body{background:var(--paper)}
 .sd-node .svc{display:block;font-family:"IBM Plex Mono",monospace;font-size:10.3px;line-height:1.55;margin-top:4px}
 .sd-node .svc .a{color:#a44a08;font-weight:600}
 .sd-node .svc .z{color:#0a4d87;font-weight:600}
+.sd-node .svc .g{color:#137333;font-weight:600}
 .sd-node .state{display:none;font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:700;
   margin-top:5px;border-radius:12px;padding:2px 8px}
 .sd-node.dim{opacity:.38;filter:saturate(.3)}
@@ -763,8 +769,8 @@ body{background:var(--paper)}
 .pb-svc small{display:block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
 .pb-svc.aws{background:var(--aws-bg)} .pb-svc.aws small{color:#a44a08}
 .pb-svc.azure{background:var(--azure-bg)} .pb-svc.azure small{color:#0a4d87}
-.pb-svc.gcp{border:1.5px dashed #c9c2a8;color:var(--muted)}
-.pb-svc.gcp small{color:var(--muted)}
+.pb-svc.gcp{background:#e6f4ea}
+.pb-svc.gcp small{color:#137333}
 .planta-arrow{align-self:center;font-weight:900;color:var(--muted);font-size:18px;flex:none}
 .planta-notes{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
 .planta-note{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:18px 20px}
@@ -1045,7 +1051,7 @@ a.svc-link:hover .ext{opacity:1}
 a.svc-link:focus-visible{outline:2.5px solid var(--teal);outline-offset:2px}
 .cloud .official-link{display:inline-block;margin-top:10px;font-family:"IBM Plex Mono",monospace;
   font-size:11.5px;font-weight:700;text-decoration:none}
-.cloud.aws .official-link{color:#a44a08}.cloud.azure .official-link{color:#0a4d87}
+.cloud.aws .official-link{color:#a44a08}.cloud.azure .official-link{color:#0a4d87}.cloud.gcp .official-link{color:#137333}
 .cloud .official-link:hover{text-decoration:underline;text-underline-offset:3px}
 .pb-svc a.svc-link{font-weight:700}
 .link-hint{font-family:"IBM Plex Mono",monospace;font-size:12.8px;line-height:1.7;color:var(--muted);margin:12px 0 0}
@@ -1238,6 +1244,8 @@ footer .version-btn{font-size:12.5px}
   color:var(--muted);min-height:36px}
 .grafo-depth button[aria-pressed="true"]{background:var(--green);color:var(--ink);
   border-color:var(--ink);box-shadow:2px 2px 0 var(--ink)}
+.grafo-panel .gp-hint{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--muted);
+  line-height:1.6;margin:10px 0 0}
 .grafo-panel .gp-clear{margin-top:14px;background:none;border:0;padding:4px 0;min-height:36px;
   font-family:"IBM Plex Mono",monospace;font-size:12.5px;font-weight:700;color:var(--teal-dark);
   text-decoration:underline;text-underline-offset:3px}
@@ -1416,7 +1424,16 @@ html[data-theme="dark"] .sd-node .svc .z,
 html[data-theme="dark"] .grafo-panel .gp-tag.azure{color:#7db9ec}
 html[data-theme="dark"] .hm-hero h1 .g,
 html[data-theme="dark"] .hm-dict-row .svc.g,
-html[data-theme="dark"] .map-row .svc.g{color:#5fce8f}
+html[data-theme="dark"] .map-row .svc.g,
+html[data-theme="dark"] .cloud.gcp .name,
+html[data-theme="dark"] .cloud.gcp .tag,
+html[data-theme="dark"] .cloud.gcp .official-link,
+html[data-theme="dark"] .picker .pair .g,
+html[data-theme="dark"] .mi-gcp,
+html[data-theme="dark"] .sd-node .svc .g,
+html[data-theme="dark"] .pb-svc.gcp small{color:#5fce8f}
+html[data-theme="dark"] .cloud.gcp .tag,
+html[data-theme="dark"] .pb-svc.gcp{background:#17301f}
 html[data-theme="dark"] .ref-tag.gcp,
 html[data-theme="dark"] .grafo-panel .gp-tag.gcp{background:#17301f;color:#5fce8f}
 html[data-theme="dark"] .ref-tag.blog{background:#2e2140;color:#c9a7eb}
@@ -1508,7 +1525,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.5.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.6 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
   <div class="side-lang-wrap">
     <div id="side-lang-menu" hidden role="menu" aria-label="Idioma / Language / Idioma">
       <button type="button" data-lang="pt" role="menuitemradio" aria-checked="true"><span>Português (Brasil)</span><span class="lang-check">✓</span></button>
@@ -1617,7 +1634,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
     </div>
 
     <div class="hm-stats" aria-label="O projeto em números">
-      <div class="hm-stat"><b>20 + 1</b><span id="hm-s1">lições de serviços equivalentes AWS ⇄ Azure — incluindo IA, open source e observabilidade — mais a animação AWS EKS ⇄ Azure AKS ao vivo</span></div>
+      <div class="hm-stat"><b>20 + 1</b><span id="hm-s1">lições de serviços equivalentes AWS ⇄ Azure ⇄ Google Cloud — incluindo IA, open source e observabilidade — mais a animação AWS EKS ⇄ Azure AKS ao vivo</span></div>
       <div class="hm-stat"><b>53</b><span id="hm-s2">serviços principais no mapa das três nuvens, com busca por qualquer nome</span></div>
       <div class="hm-stat"><b>13</b><span id="hm-s3">plantas de arquitetura — 10 de sistema e 3 com IA, como o assistente com RAG — bloco a bloco</span></div>
       <div class="hm-stat"><b>12</b><span id="hm-s4">lições bônus de system design, em pastas por conceito, usando esses mesmos serviços</span></div>
@@ -1628,7 +1645,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
       <div class="hm-why">
         <div class="txt">
           <p id="hm-why-p1">As grandes nuvens vendem, no fundo, <b>os mesmos blocos</b>: um lugar para rodar a aplicação, um para guardar arquivos, um banco de dados, uma fila, uma rede privada. O que muda é a etiqueta — e é a etiqueta que trava quem troca de nuvem, entra numa empresa com outra stack ou estuda para uma certificação nova.</p>
-          <p id="hm-why-p2">O Rosetta Cloud nasceu para atacar exatamente esse atrito. Em vez de ensinar cada nuvem isolada, ele ensina <b>por comparação</b>: o mesmo problema, resolvido dos dois lados, passo a passo e com animação — para o nome novo grudar no conceito que você já tem. E, com honestidade: cada lição mostra também <b>onde a analogia quebra</b>, porque equivalente não quer dizer idêntico.</p>
+          <p id="hm-why-p2">O Rosetta Cloud nasceu para atacar exatamente esse atrito. Em vez de ensinar cada nuvem isolada, ele ensina <b>por comparação</b>: o mesmo problema, resolvido nas três nuvens, passo a passo e com animação — para o nome novo grudar no conceito que você já tem. E, com honestidade: cada lição mostra também <b>onde a analogia quebra</b>, porque equivalente não quer dizer idêntico.</p>
         </div>
         <div class="hm-quote">
           <p id="hm-quote">“Você sabe AWS S3. A vaga pede Azure. O problema não é a sua experiência — é o dicionário.”</p>
@@ -1648,13 +1665,13 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
         </div>
         <div class="hm-step">
           <span class="n">2</span>
-          <h3 id="hm-m2t">O mesmo problema, dos dois lados</h3>
-          <p id="hm-m2d">A cena é uma só — a mesma loja, o mesmo tráfego — rodando na <b>AWS</b> e na <b>Azure</b> ao mesmo tempo. Ver o pod cair e renascer no AWS EKS e no Azure AKS, lado a lado, vale mais que decorar duas definições separadas.</p>
+          <h3 id="hm-m2t">O mesmo problema, nas três nuvens</h3>
+          <p id="hm-m2d">A cena é uma só — a mesma loja, o mesmo tráfego — rodando na <b>AWS</b>, na <b>Azure</b> e no <b>Google Cloud</b> ao mesmo tempo. Ver o pod cair e renascer no AWS EKS, no Azure AKS e no Google GKE, lado a lado, vale mais que decorar três definições separadas.</p>
         </div>
         <div class="hm-step">
           <span class="n">3</span>
           <h3 id="hm-m3t">Onde a analogia quebra</h3>
-          <p id="hm-m3d">Equivalente não é idêntico: identidade, rede, preço e detalhes de operação mudam. Cada lição aponta essas diferenças e fecha com os <b>comandos reais</b> dos dois lados — <b>aws</b> ⇄ <b>az</b> — para a tradução sair da teoria.</p>
+          <p id="hm-m3d">Equivalente não é idêntico: identidade, rede, preço e detalhes de operação mudam. Cada lição aponta essas diferenças e fecha com os <b>comandos reais</b> das três nuvens — <b>aws</b> ⇄ <b>az</b> ⇄ <b>gcloud</b> — para a tradução sair da teoria.</p>
         </div>
       </div>
     </div>
@@ -1678,7 +1695,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
         <button class="hm-path" type="button" data-go-view="curso">
           <span class="pill green" id="hm-path3-tag">Estou começando</span>
           <b id="hm-path3-t">Aprender o conceito uma vez</b>
-          <span class="desc" id="hm-path3-d">Sem nuvem de estimação ainda? Siga a trilha guiada: cada bloco nasce de um problema real e já vem com os dois nomes, sem precisar escolher um lado.</span>
+          <span class="desc" id="hm-path3-d">Sem nuvem de estimação ainda? Siga a trilha guiada: cada bloco nasce de um problema real e já vem com os três nomes, sem precisar escolher um lado.</span>
           <span class="go" id="hm-path3-go">Seguir a trilha guiada →</span>
         </button>
       </div>
@@ -1690,7 +1707,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
       <div class="hm-index">
         <button class="hm-index-row" type="button" data-go-area="aprender">
           <span class="nm" id="hm-i1-n">Aprender</span>
-          <span class="ds" id="hm-i1-d">A trilha principal: 20 lições de serviços equivalentes AWS ⇄ Azure — com pastas próprias de IA, open source e observabilidade — e a animação AWS EKS ⇄ Azure AKS. De bônus, system design aplicado.</span>
+          <span class="ds" id="hm-i1-d">A trilha principal: 20 lições de serviços equivalentes AWS ⇄ Azure ⇄ Google Cloud — com pastas próprias de IA, open source e observabilidade — e a animação AWS EKS ⇄ Azure AKS. De bônus, system design aplicado.</span>
           <span class="pill green ct" id="hm-i1-c">33 lições</span><span class="ar" aria-hidden="true">→</span>
         </button>
         <button class="hm-index-row" type="button" data-go-area="pratica">
@@ -1705,7 +1722,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
         </button>
         <button class="hm-index-row" type="button" data-go-area="resumos">
           <span class="nm" id="hm-i4-n">Resumos</span>
-          <span class="ds" id="hm-i4-d">Para consultar no dia a dia: mapa dos principais serviços nas três nuvens, mapa mental em grafo estilo Obsidian, tabela completa de equivalências, cheat sheet dos comandos aws ⇄ az e referências oficiais, com blogs.</span>
+          <span class="ds" id="hm-i4-d">Para consultar no dia a dia: mapa dos principais serviços nas três nuvens, mapa mental em grafo estilo Obsidian, tabela completa de equivalências, cheat sheet dos comandos aws ⇄ az ⇄ gcloud e referências oficiais, com blogs.</span>
           <span class="pill ct" id="hm-i4-c">consulta rápida</span><span class="ar" aria-hidden="true">→</span>
         </button>
       </div>
@@ -1715,7 +1732,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
       <div>
         <span class="pill lav" id="hm-bonus-tag">Bônus · aplicação</span>
         <h2 id="hm-bonus-title">E o system design? É o bônus.</h2>
-        <p id="hm-bonus-text">O coração do Rosetta Cloud é a <b>equivalência entre serviços</b>. O system design entra depois, como aplicação: doze lições animadas em pastas por conceito — balanceamento, cache, mensageria, armazenamento, resiliência, segurança — mostrando como esses mesmos blocos se combinam num sistema de verdade, montado com os serviços da AWS e com os da Azure. Primeiro o dicionário, depois a literatura.</p>
+        <p id="hm-bonus-text">O coração do Rosetta Cloud é a <b>equivalência entre serviços</b>. O system design entra depois, como aplicação: doze lições animadas em pastas por conceito — balanceamento, cache, mensageria, armazenamento, resiliência, segurança — mostrando como esses mesmos blocos se combinam num sistema de verdade, montado com os serviços da AWS, da Azure e do Google Cloud. Primeiro o dicionário, depois a literatura.</p>
       </div>
       <button class="hm-btn ghost" type="button" data-go-view="systemdesign"><span id="hm-bonus-btn">Ver a trilha bônus</span><span aria-hidden="true">→</span></button>
     </div>
@@ -1739,7 +1756,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
     <div class="course-hero">
       <div>
         <h1>Mesma <span class="a">nuvem</span>,<br>outro <span class="z">nome</span>.</h1>
-        <p>O Rosetta Cloud é um <b>tradutor entre nuvens</b>: cada serviço da <b>AWS</b> ao lado do equivalente na <b>Azure</b> — AWS EKS ⇄ Azure AKS, AWS S3 ⇄ Azure Blob Storage, AWS Lambda ⇄ Azure Functions e, em pastas separadas, os serviços de IA — AWS Bedrock ⇄ Azure OpenAI —, o open source gerenciado e a observabilidade — em lições animadas, com mapa, tabela e quiz para fixar os pares. Quem já conhece uma nuvem reconhece o bloco na outra; quem está começando aprende o conceito uma vez e os dois nomes de quebra. E, de <b>bônus</b>, uma trilha de system design mostra como combinar esses blocos num sistema de verdade.</p>
+        <p>O Rosetta Cloud é um <b>tradutor entre nuvens</b>: cada serviço da <b>AWS</b> ao lado dos equivalentes na <b>Azure</b> e no <b>Google Cloud</b> — AWS EKS ⇄ Azure AKS ⇄ Google GKE, AWS S3 ⇄ Azure Blob Storage ⇄ Google Cloud Storage, AWS Lambda ⇄ Azure Functions ⇄ Google Cloud Run functions e, em pastas separadas, os serviços de IA — AWS Bedrock ⇄ Azure OpenAI ⇄ Google Vertex AI —, o open source gerenciado e a observabilidade — em lições animadas, com mapa, tabela e quiz para fixar os trios. Quem já conhece uma nuvem reconhece o bloco nas outras; quem está começando aprende o conceito uma vez e os três nomes de quebra. E, de <b>bônus</b>, uma trilha de system design mostra como combinar esses blocos num sistema de verdade.</p>
       </div>
       <div class="course-side">
         <div class="prog-row"><span>SEU PROGRESSO</span><b id="course-progress-count">0 / 33</b></div>
@@ -1748,7 +1765,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
         <button class="hero-sd-btn" id="course-map-btn" type="button"><span>Ver o mapa das três nuvens</span><span>→</span></button>
         <div class="gcp-soon" style="margin-top:14px">
           <span class="gcp-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-          <span><b>Google Cloud já entrou no mapa.</b> Em Resumos, os principais serviços aparecem nas três nuvens: AWS ⇄ Azure ⇄ Google Cloud. Nas lições e nas plantas, a comparação segue AWS ⇄ Azure por enquanto — a terceira coluna chega depois.</span>
+          <span><b>Google Cloud nas três frentes.</b> Nas lições, cada bloco tem o cartão das três nuvens; nas plantas, cada etapa traz AWS, Azure e Google Cloud; e em Resumos o mapa e o grafo ligam os três nomes.</span>
         </div>
       </div>
     </div>
@@ -1766,11 +1783,11 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
       </button>
       <button class="area-card" type="button" data-go-area="plantas">
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M3.5 9h17M9 9v11.5M9 15h11.5"/></svg>
-        <b>Plantas</b><span>Arquiteturas prontas em duas pastas: sistemas clássicos e sistemas com IA — bloco a bloco, nas duas nuvens.</span>
+        <b>Plantas</b><span>Arquiteturas prontas em duas pastas: sistemas clássicos e sistemas com IA — bloco a bloco, nas três nuvens.</span>
       </button>
       <button class="area-card" type="button" data-go-area="resumos">
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
-        <b>Resumos</b><span>Mapa dos principais serviços nas três nuvens, tabela completa de equivalências, cheat sheet dos comandos aws ⇄ az e referências oficiais, com blogs.</span>
+        <b>Resumos</b><span>Mapa dos principais serviços nas três nuvens, tabela completa de equivalências, cheat sheet dos comandos aws ⇄ az ⇄ gcloud e referências oficiais, com blogs.</span>
       </button>
     </div>
   </section>
@@ -1780,14 +1797,15 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
     <div class="hero">
       <div>
         <h1>Você já sabe <span class="a">AWS</span>?<br>Então já sabe metade da <span class="z">Azure</span>.</h1>
-        <p>As duas nuvens vendem os <b>mesmos blocos de construção</b> com nomes diferentes: Kubernetes gerenciado, máquina virtual, armazenamento de objetos, função serverless e, nas pastas próprias, IA generativa, open source gerenciado e observabilidade… Aqui cada lição mostra <b>o mesmo problema</b> sendo resolvido dos dois lados, passo a passo — igualzinho ao jeito que você aprendeu SQL: vendo a coisa acontecer. Quando os blocos estiverem familiares, a <b>trilha bônus de system design</b> mostra como combiná-los — cache, fila, réplica, CDN — usando esses mesmos serviços nas duas nuvens.</p>
+        <p>As três nuvens vendem os <b>mesmos blocos de construção</b> com nomes diferentes: Kubernetes gerenciado, máquina virtual, armazenamento de objetos, função serverless e, nas pastas próprias, IA generativa, open source gerenciado e observabilidade… Aqui cada lição mostra <b>o mesmo problema</b> sendo resolvido nas três nuvens, passo a passo — igualzinho ao jeito que você aprendeu SQL: vendo a coisa acontecer. Quando os blocos estiverem familiares, a <b>trilha bônus de system design</b> mostra como combiná-los — cache, fila, réplica, CDN — usando esses mesmos serviços nas três nuvens.</p>
       </div>
       <div class="hero-side">
         <div class="mono">
-          <span class="a">AWS EKS</span> ⇄ <span class="z">Azure AKS</span><br>
-          <span class="a">AWS EC2</span> ⇄ <span class="z">Azure VM</span> &nbsp;·&nbsp; <span class="a">AWS S3</span> ⇄ <span class="z">Azure Blob Storage</span><br>
-          <span class="a">AWS Lambda</span> ⇄ <span class="z">Azure Functions</span><br>
-          <span class="a">AWS Bedrock</span> ⇄ <span class="z">Azure OpenAI</span>
+          <span class="a">AWS EKS</span> ⇄ <span class="z">Azure AKS</span> ⇄ <span style="color:#137333">Google GKE</span><br>
+          <span class="a">AWS EC2</span> ⇄ <span class="z">Azure VM</span> ⇄ <span style="color:#137333">Google Compute Engine</span><br>
+          <span class="a">AWS S3</span> ⇄ <span class="z">Azure Blob Storage</span> ⇄ <span style="color:#137333">Google Cloud Storage</span><br>
+          <span class="a">AWS Lambda</span> ⇄ <span class="z">Azure Functions</span> ⇄ <span style="color:#137333">Google Cloud Run functions</span><br>
+          <span class="a">AWS Bedrock</span> ⇄ <span class="z">Azure OpenAI</span> ⇄ <span style="color:#137333">Google Vertex AI</span>
         </div>
         <small>20 lições passo a passo, incluindo IA, open source e observabilidade. Use os botões ou as setas ← → do teclado para avançar.</small>
         <button class="hero-anim-btn" id="hero-anim-btn" type="button"><span>▶ Ver a animação: AWS EKS ⇄ Azure AKS ao vivo</span><span>→</span></button>
@@ -1801,7 +1819,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
       <div class="canvas">
         <div class="canvas-head">
           <div class="crumb"><span class="n" id="crumb-num">01</span><span id="crumb-cat">Containers</span><span>›</span><b id="crumb-title">Kubernetes gerenciado</b></div>
-          <div class="legend"><span><i class="la"></i>AWS</span><span><i class="lz"></i>Azure</span></div>
+          <div class="legend"><span><i class="la"></i>AWS</span><span><i class="lz"></i>Azure</span><span><i class="lg"></i>Google Cloud</span></div>
         </div>
         <div class="scene">
           <div>
@@ -1815,7 +1833,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
             </div>
           </div>
           <div>
-            <p class="zone-label">O mesmo bloco, nas duas nuvens</p>
+            <p class="zone-label">O mesmo bloco, nas três nuvens</p>
             <div class="clouds">
               <article class="cloud aws" id="card-aws">
                 <span class="tag">AWS</span>
@@ -1831,6 +1849,14 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
                 <p class="full" id="azure-full"></p>
                 <ul id="azure-traits"></ul>
                 <a class="official-link" id="azure-official" href="https://azure.microsoft.com/en-us/products/kubernetes-service" target="_blank" rel="noopener"></a>
+              </article>
+              <div class="eq" id="eq2"><span>=</span></div>
+              <article class="cloud gcp" id="card-gcp">
+                <span class="tag">Google Cloud</span>
+                <div class="name" id="gcp-name">GKE</div>
+                <p class="full" id="gcp-full"></p>
+                <ul id="gcp-traits"></ul>
+                <a class="official-link" id="gcp-official" href="https://cloud.google.com/kubernetes-engine" target="_blank" rel="noopener"></a>
               </article>
               <div class="flow" id="flow">
                 <span id="flow-label">sem conexão ainda</span>
@@ -1856,13 +1882,13 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
         </article>
 
         <article class="cli">
-          <div class="cli-head">Na linha de comando <span>aws cli ⇄ azure cli</span></div>
+          <div class="cli-head">Na linha de comando <span>aws cli ⇄ azure cli ⇄ gcloud</span></div>
           <pre id="cli-code"></pre>
         </article>
       </div>
     </div>
 
-    <div class="note"><b>Equivalente não quer dizer idêntico.</b> EKS e AKS rodam o mesmo Kubernetes, mas rede, identidade e preço mudam nos detalhes. A ideia deste site é você reconhecer o bloco — depois cada lição aponta onde a analogia quebra.</div>
+    <div class="note"><b>Equivalente não quer dizer idêntico.</b> AWS EKS, Azure AKS e Google GKE rodam o mesmo Kubernetes, mas rede, identidade e preço mudam nos detalhes. A ideia deste site é você reconhecer o bloco nas três nuvens — depois cada lição aponta onde a analogia quebra.</div>
   </section>
 
   <!-- ============ SYSTEM DESIGN ============ -->
@@ -1870,7 +1896,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
     <div class="sd-folders-head">
       <span class="pill lav" id="sd-folders-tag">Bônus · system design</span>
       <h2 id="sd-folders-title">Pastas de conceitos</h2>
-      <p id="sd-folders-sub">Doze lições animadas, organizadas por conceito. Escolha uma pasta e uma lição — cada conceito mostra qual serviço faz o papel na AWS e na Azure.</p>
+      <p id="sd-folders-sub">Doze lições animadas, organizadas por conceito. Escolha uma pasta e uma lição — cada conceito mostra qual serviço faz o papel na AWS, na Azure e no Google Cloud.</p>
     </div>
     <div class="sd-folders" id="sd-folders" aria-label="Pastas de conceitos de system design"></div>
     <div class="sd-grid">
@@ -1904,7 +1930,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
           <div class="sd-legend">
             <span><i class="lr"></i>requisição</span>
             <span><i class="lres"></i>resposta</span>
-            <span>em cada bloco: <b style="color:var(--aws)">AWS</b> ⇄ <b style="color:var(--azure)">Azure</b></span>
+            <span>em cada bloco: <b style="color:var(--aws)">AWS</b> ⇄ <b style="color:var(--azure)">Azure</b> ⇄ <b style="color:#137333">Google Cloud</b></span>
           </div>
         </div>
 
@@ -1938,7 +1964,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
       </div>
     </div>
 
-    <div class="note" style="margin-top:22px"><b>Trilha bônus — como ler:</b> você já conhece os blocos da trilha principal; aqui cada lição combina vários deles num conceito de system design — cache, fila, réplica — e mostra qual serviço faz cada papel na AWS e na Azure. O conceito é o que fica; o nome do serviço é só a etiqueta que cada nuvem cola nele.</div>
+    <div class="note" style="margin-top:22px"><b>Trilha bônus — como ler:</b> você já conhece os blocos da trilha principal; aqui cada lição combina vários deles num conceito de system design — cache, fila, réplica — e mostra qual serviço faz cada papel na AWS, na Azure e no Google Cloud. O conceito é o que fica; o nome do serviço é só a etiqueta que cada nuvem cola nele.</div>
   </section>
 
   <!-- ============ ANIMAÇÃO AWS EKS ⇄ Azure AKS ============ -->
@@ -2101,7 +2127,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
   <section class="view" id="view-grafo">
     <div class="sec-head">
       <h2 id="grafo-title">Mapa mental das equivalências</h2>
-      <p id="grafo-lead">As <b>53 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e clique num serviço para ver só a vizinhança dele — é o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista.</p>
+      <p id="grafo-lead">As <b>53 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista.</p>
     </div>
     <div class="grafo-tools" id="grafo-tools">
       <input id="grafo-search" type="search" placeholder="Buscar no grafo… ex.: s3, aks, fila, bedrock" aria-label="Buscar no grafo">
@@ -2115,7 +2141,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
     <div class="grafo-grid">
       <div class="grafo-stage" id="grafo-stage">
         <svg id="grafo-svg" role="group" aria-label="Grafo interativo das equivalências entre AWS, Azure e Google Cloud"></svg>
-        <div class="grafo-hint" id="grafo-hint">arrastar nó ou fundo · roda do mouse / pinça = zoom · clique num nó = focar · clique no fundo = limpar</div>
+        <div class="grafo-hint" id="grafo-hint">arrastar nó ou fundo · roda do mouse / pinça = zoom · passe o mouse = ver a vizinhança · clique num nó = abrir a página dele · clique no fundo = limpar</div>
         <div class="grafo-ctl">
           <button type="button" id="grafo-reorg" class="wide">reorganizar</button>
           <button type="button" id="grafo-zoom-out" aria-label="Diminuir zoom">−</button>
@@ -2173,8 +2199,8 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
   <!-- ============ PLANTAS ============ -->
   <section class="view" id="view-plantas">
     <div class="sec-head">
-      <h2>Plantas: arquiteturas prontas, nas duas nuvens</h2>
-      <p>O desenho é um só; o que muda é a etiqueta de cada bloco. As plantas moram em <b>duas pastas</b>: os <b>blueprints de sistema</b> clássicos e os <b>blueprints com IA</b> — assistente com RAG, atendimento com agente e documentos inteligentes. Escolha a planta e leia da esquerda para a direita: é o caminho que a requisição (ou o arquivo) faz. A linha tracejada é onde o <b>Google Cloud</b> entra numa próxima etapa.</p>
+      <h2>Plantas: arquiteturas prontas, nas três nuvens</h2>
+      <p>O desenho é um só; o que muda é a etiqueta de cada bloco. As plantas moram em <b>duas pastas</b>: os <b>blueprints de sistema</b> clássicos e os <b>blueprints com IA</b> — assistente com RAG, atendimento com agente e documentos inteligentes. Escolha a planta e leia da esquerda para a direita: é o caminho que a requisição (ou o arquivo) faz. Cada bloco traz o serviço da <b>AWS</b>, da <b>Azure</b> e do <b>Google Cloud</b> — e marca onde uma nuvem não tem equivalente nativo.</p>
     </div>
     <div id="planta-detail" style="margin-top:22px"></div>
     <div class="note"><b>Como usar uma planta:</b> não copie bloco por bloco sem pensar — copie as <b>decisões</b>. Cada bloco existe porque um problema apareceu (distância, pico, falha). Se o seu sistema ainda não tem esse problema, o bloco pode esperar.</div>
@@ -2204,9 +2230,9 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
   </section>
 
   <footer>
-    <span>Feito para estudar comparando: mesmo conceito, dois nomes.</span>
+    <span>Feito para estudar comparando: mesmo conceito, três nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button></span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.5.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.6 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a></span>
   </footer>
 </main>
@@ -3009,7 +3035,7 @@ var MODULES=[
    {type:"lesson",i:2,title:"AWS S3 ⇄ Azure Blob Storage — armazenamento de objetos",meta:"Serviço ⇄ · 5 passos"},
    {type:"lesson",i:4,title:"AWS RDS ⇄ Azure SQL — banco relacional",meta:"Serviço ⇄ · 5 passos"},
    {type:"lesson",i:11,title:"AWS DynamoDB ⇄ Azure Cosmos DB — banco NoSQL",meta:"Serviço ⇄ · 5 passos"},
-   {type:"lesson",i:19,title:"PostgreSQL, MySQL e SQL Server nas duas nuvens",meta:"Banco ⇄ · 5 passos"}]},
+   {type:"lesson",i:19,title:"PostgreSQL, MySQL e SQL Server gerenciados",meta:"Banco ⇄ · 5 passos"}]},
  {name:"03. Conectar tudo",color:"#d9b380",desc:"a rede privada onde os blocos conversam",items:[
    {type:"lesson",i:5,title:"AWS VPC ⇄ Azure VNet — rede privada virtual",meta:"Serviço ⇄ · 5 passos"}]},
  {name:"04. Serviços de IA",color:"#e8a7c8",ai:true,desc:"pasta separada: modelo generativo, machine learning, visão, documentos e fala — o nome de cada nuvem",items:[
@@ -3061,9 +3087,9 @@ function renderCourse(){
   $("course-modules").innerHTML=MODULES.map(function(m0,mi){
     var m=locModule(mi);
     var trackHead=mi===0
-      ?'<div class="track-head"><h2>'+t("Trilha principal · equivalências AWS ⇄ Azure","Main track · AWS ⇄ Azure equivalences")+'</h2><p>'+t("O coração do Rosetta Cloud: um bloco de cada vez, com o nome que ele tem em cada nuvem — e onde a analogia quebra.","The heart of Rosetta Cloud: one block at a time, with the name it has in each cloud — and where the analogy breaks.")+'</p></div>'
+      ?'<div class="track-head"><h2>'+t("Trilha principal · equivalências AWS ⇄ Azure ⇄ Google Cloud","Main track · AWS ⇄ Azure ⇄ Google Cloud equivalences")+'</h2><p>'+t("O coração do Rosetta Cloud: um bloco de cada vez, com o nome que ele tem em cada nuvem — e onde a analogia quebra.","The heart of Rosetta Cloud: one block at a time, with the name it has in each cloud — and where the analogy breaks.")+'</p></div>'
       :(m0.bonus&&(mi===0||!MODULES[mi-1].bonus))
-      ?'<div class="track-head bonus"><h2><span class="pill lav">'+t("BÔNUS","BONUS")+'</span> '+t("System design, usando esses serviços","System design, using these services")+'</h2><p>'+t("Você já sabe os nomes. Agora veja os blocos trabalhando juntos, em pastas por conceito: escala e balanceamento, armazenamento, mensageria, resiliência e segurança — o mesmo desenho, montado com os serviços da AWS e com os da Azure.","You already know the names. Now watch the blocks work together, in folders by concept: scale and load balancing, storage, messaging, resilience and security — the same design, built with AWS services and with Azure services.")+'</p></div>'
+      ?'<div class="track-head bonus"><h2><span class="pill lav">'+t("BÔNUS","BONUS")+'</span> '+t("System design, usando esses serviços","System design, using these services")+'</h2><p>'+t("Você já sabe os nomes. Agora veja os blocos trabalhando juntos, em pastas por conceito: escala e balanceamento, armazenamento, mensageria, resiliência e segurança — o mesmo desenho, montado com os serviços da AWS, da Azure e do Google Cloud.","You already know the names. Now watch the blocks work together, in folders by concept: scale and load balancing, storage, messaging, resilience and security — the same design, built with AWS, Azure and Google Cloud services.")+'</p></div>'
       :"";
     var mDone=m.items.filter(courseItemDone).length;
     total+=m.items.length;done+=mDone;
@@ -3076,7 +3102,7 @@ function renderCourse(){
         var d=courseItemDone(it);
         return '<button type="button" class="module-item'+(d?" done":"")+'" data-module="'+mi+'" data-item="'+ii+'">'+
           '<span class="box">'+(d?"✓":"")+'</span>'+
-          '<span class="mi-title">'+esc(it.title)+'</span>'+
+          '<span class="mi-title">'+esc(it.type==="lesson"?titleWithGcp(it.title,it.i):it.title)+'</span>'+
           '<span class="mi-meta">'+it.meta+'</span>'+
           '<span class="mi-arrow" aria-hidden="true">→</span></button>';
       }).join("")+'</div></article>';
@@ -3144,7 +3170,7 @@ var desafio={i:0,score:0,answered:false};
 function renderDesafio(){
   var card=$("desafio-card");
   if(desafio.i>=DESAFIOS.length){
-    var msg=desafio.score>=11?t("Você já pensa como arquiteto nas duas nuvens.","You already think like an architect in both clouds."):desafio.score>=7?t("Bom caminho — as plantas mostram esses blocos trabalhando juntos.","Good progress — the blueprints show these blocks working together."):t("Sem problema: volte aos módulos e tente de novo.","No problem: go back to the modules and try again.");
+    var msg=desafio.score>=11?t("Você já pensa como arquiteto nas três nuvens.","You already think like an architect in all three clouds."):desafio.score>=7?t("Bom caminho — as plantas mostram esses blocos trabalhando juntos.","Good progress — the blueprints show these blocks working together."):t("Sem problema: volte aos módulos e tente de novo.","No problem: go back to the modules and try again.");
     card.innerHTML='<div class="quiz-meta"><span>'+t("FIM DOS DESAFIOS","END OF CHALLENGES")+'</span><span>'+desafio.score+' / '+DESAFIOS.length+'</span></div>'+
       '<h3>'+msg+'</h3><p class="quiz-why on">'+t("Você acertou","You got")+' <b>'+desafio.score+t(" de "," of ")+DESAFIOS.length+'</b>. '+t("O padrão é sempre o mesmo: primeiro o problema, depois o bloco — o nome na AWS e na Azure é só a etiqueta.","The pattern is always the same: first the problem, then the block — the AWS and Azure names are just labels.")+'</p>'+
       '<div class="quiz-foot"><button class="next" id="desafio-again">'+t("Tentar de novo","Try again")+'</button>'+
@@ -3399,7 +3425,7 @@ function renderPlanta(){
         '<b>'+b.role+'</b><p class="pb-what">'+b.what+'</p>'+
         '<div class="pb-svc aws"><small>AWS</small>'+svcLink("aws",b.aws)+'</div>'+
         '<div class="pb-svc azure"><small>Azure</small>'+svcLink("azure",b.azure)+'</div>'+
-        '<div class="pb-svc gcp"><small>Google Cloud</small>'+t("em breve","coming soon")+'</div></article>';
+        '<div class="pb-svc gcp"><small>Google Cloud</small>'+svcLink("gcp",gcpForBlock(b.aws))+'</div></article>';
     }).join("")+'</div>'+
     '<div class="planta-notes">'+
       '<article class="planta-note"><h4>'+t("AS DECISÕES POR TRÁS DO DESENHO","THE DECISIONS BEHIND THE DESIGN")+'</h4><ul>'+
@@ -3416,13 +3442,103 @@ function renderPlanta(){
   });
 }
 
+/* ================= Google Cloud nas pastas e lições =================
+   A terceira nuvem vem do MAP (linha da lição / nome do serviço),
+   para lição, pasta, blueprint e bônus falarem a mesma língua. */
+var LESSON_GCLOUD=[
+ "gcloud container clusters create loja",
+ "gcloud compute instances create vm-loja",
+ "gcloud storage cp foto.jpg gs://loja-fotos/",
+ "gcloud functions deploy confirma --runtime=nodejs20",
+ "gcloud sql instances create loja-db",
+ "gcloud compute networks create loja-vpc",
+ "gcloud ai models list --region=us-central1",
+ "gcloud ai custom-jobs create --region=us-central1",
+ "gcloud ml vision detect-labels foto.jpg",
+ "gcloud document-ai processors list --location=us",
+ "gcloud ml speech recognize audio.wav",
+ "gcloud firestore databases create --location=nam5",
+ "gcloud sql instances create loja-pg --database-version=POSTGRES_16",
+ "gcloud redis instances create loja-cache --region=us-central1",
+ "gcloud managed-kafka clusters create loja-kafka --location=us-central1",
+ "gcloud container clusters update loja --enable-managed-prometheus",
+ "gcloud logging read \"resource.type=k8s_container\" --limit=20",
+ "gcloud trace traces list",
+ "gcloud monitoring policies list",
+ "gcloud sql instances create loja-mysql --database-version=MYSQL_8_0"];
+function lessonGcpRow(i){
+  var row=null;
+  MAP.forEach(function(m){if(m.lesson===i&&!row)row=m});
+  return row?locMap(row):null;
+}
+function lessonGcpName(i){
+  if(i===7)return t("Vertex AI (treino)","Vertex AI (training)");
+  if(i===19)return "Cloud SQL (MySQL / SQL Server)";
+  var r=lessonGcpRow(i);
+  return r?r.gcp:null;
+}
+function gcpDisplay(name){
+  return name.indexOf("Google")===0?name:"Google "+name;
+}
+/* título da pasta com a terceira nuvem: "AWS EKS ⇄ Azure AKS ⇄ Google GKE — ..." */
+function titleWithGcp(title,i){
+  var name=lessonGcpName(i);
+  if(!name)return title;
+  var parts=title.split(" — ");
+  parts[0]=parts[0]+" ⇄ "+gcpDisplay(name);
+  return parts.join(" — ");
+}
+var GCP_EXTRAS={
+ "Location Service":"Google Maps Platform",
+ "Bedrock Guardrails":"Vertex AI (safety filters)",
+ "Bedrock (Agents)":"Vertex AI Agent Builder",
+ "EKS (workers)":"GKE (workers)","AKS (workers)":"GKE (workers)",
+ "ElastiCache (Redis)":"Memorystore (Redis)",
+ "EventBridge":"Eventarc","SNS":"Pub/Sub",
+ "Transcribe":"Speech-to-Text","Polly":"Text-to-Speech",
+ "ALB / NLB":"Cloud Load Balancing","NLB":"Cloud Load Balancing",
+ "API Gateway / WAF":"Apigee / Cloud Armor",
+ "AWS WAF + Shield":"Cloud Armor",
+ "EC2 / ALB":"Compute Engine / Cloud Load Balancing",
+ "EC2 / pod EKS":"Compute Engine / pod GKE",
+ "Lambda":"Cloud Run functions","Function":"Cloud Run functions",
+ "RDS (writer)":"Cloud SQL (writer)",
+ "RDS read replica":"Cloud SQL read replica",
+ "DynamoDB (automático)":"Firestore (auto)",
+ "Kinesis / S3":"Pub/Sub / Cloud Storage",
+ "Secrets Manager / KMS":"Secret Manager / Cloud KMS",
+ "aplicação":"app","app":"app","internet":"internet"};
+function gcpToken(tok){
+  var key=tok.trim();
+  if(GCP_EXTRAS[key])return GCP_EXTRAS[key];
+  if(key==="navegador")return t("navegador","browser");
+  if(key==="partição")return t("partição","partition");
+  if(key==="API externa")return t("API externa","external API");
+  if(key==="na aplicação")return t("na aplicação","in the app");
+  var found=null;
+  MAP.forEach(function(m){
+    if(!found&&(m.aws===key||m.azure===key))found=m.gcp;
+  });
+  if(found==="—")return t("— sem equivalente nativo","— no native equivalent");
+  return found||key;
+}
+/* equivalente Google de um bloco (blueprint / nó do bônus), pelo nome AWS */
+function gcpForBlock(awsName){
+  if(awsName==="Stripe / Adyen (externo)")
+    return t("Stripe / Adyen (externo)","Stripe / Adyen (external)");
+  if(GCP_EXTRAS[awsName])return GCP_EXTRAS[awsName];
+  return awsName.split(/(\s*(?:\+|\/|→)\s*)/).map(function(tok){
+    return /^(\s*(?:\+|\/|→)\s*)$/.test(tok)?tok:gcpToken(tok);
+  }).join("");
+}
+
 /* ================= lições ================= */
 function renderPicker(){
   $("picker").innerHTML=LESSONS.map(function(l0,i){
     var l=locLesson(i);
     return '<button data-lesson="'+i+'" aria-pressed="'+(i===cur.lesson)+'">'+
       '<span class="num">'+t("LIÇÃO","LESSON")+' '+(i+1<10?"0":"")+(i+1)+'</span>'+
-      '<span class="pair"><span class="a">AWS '+l.aws.name+'</span> ⇄ <span class="z">'+(l.azure.name.indexOf("Azure")===0?l.azure.name:"Azure "+l.azure.name)+'</span></span>'+
+      '<span class="pair"><span class="a">AWS '+l.aws.name+'</span> ⇄ <span class="z">'+(l.azure.name.indexOf("Azure")===0?l.azure.name:"Azure "+l.azure.name)+'</span> ⇄ <span class="g">'+esc(gcpDisplay(lessonGcpName(i)||""))+'</span></span>'+
       '<span class="cat">'+l.title+'</span></button>';
   }).join("");
   $("picker").querySelectorAll("button").forEach(function(b){
@@ -3446,7 +3562,7 @@ function renderLesson(){
     s.scene==="app" ? t("○ esperando a nuvem…","○ waiting for the cloud…") :
     s.scene==="aws" ? t("● rodando na AWS","● running on AWS") :
     s.scene==="azure" ? t("● rodando na Azure","● running on Azure") :
-    s.scene==="both" ? t("● funciona dos dois lados","● works on both sides") : t("● no ar, recebendo tráfego","● live, receiving traffic");
+    s.scene==="both" ? t("● funciona nas três nuvens","● works in all three clouds") : t("● no ar, recebendo tráfego","● live, receiving traffic");
   $("aws-name").innerHTML=svcLink("aws",l.aws.name); $("aws-full").textContent=l.aws.full;
   $("azure-name").innerHTML=svcLink("azure",l.azure.name); $("azure-full").textContent=l.azure.full;
   $("aws-official").href=svcUrl("aws",l.aws.name)||"https://aws.amazon.com/";
@@ -3455,9 +3571,20 @@ function renderLesson(){
   $("azure-official").textContent=t("página oficial na Azure ↗","official page on Azure ↗");
   $("aws-traits").innerHTML=l.aws.traits.map(function(t){return "<li>"+t+"</li>"}).join("");
   $("azure-traits").innerHTML=l.azure.traits.map(function(t){return "<li>"+t+"</li>"}).join("");
+  var gcpRow=lessonGcpRow(cur.lesson),gcpName=lessonGcpName(cur.lesson);
+  $("gcp-name").innerHTML=svcLink("gcp",gcpName||"");
+  $("gcp-full").textContent=gcpRow?gcpRow.gcpSub:"";
+  $("gcp-official").href=svcUrl("gcp",gcpName||"")||"https://cloud.google.com/";
+  $("gcp-official").textContent=t("página oficial no Google Cloud ↗","official page on Google Cloud ↗");
+  $("gcp-traits").innerHTML=
+    (gcpRow?"<li>"+esc(gcpRow.what)+"</li>":"")+
+    (LESSON_GCLOUD[cur.lesson]
+      ?"<li><b>gcloud</b> · <code>"+esc(LESSON_GCLOUD[cur.lesson])+"</code></li>":"");
   $("card-aws").classList.toggle("active",s.scene==="aws"||s.scene==="both"||s.scene==="live");
   $("card-azure").classList.toggle("active",s.scene==="azure"||s.scene==="both"||s.scene==="live");
+  $("card-gcp").classList.toggle("active",s.scene==="both"||s.scene==="live");
   $("eq").classList.toggle("on",s.scene==="both"||s.scene==="live");
+  $("eq2").classList.toggle("on",s.scene==="both"||s.scene==="live");
   $("flow").classList.toggle("live",s.scene==="live");
   $("flow-label").textContent =
     s.scene==="live" ? t("tráfego fluindo","traffic flowing") :
@@ -3477,7 +3604,7 @@ function renderLesson(){
   $("btn-back").disabled = cur.step===0 && cur.lesson===0;
   var lastStep=cur.step===l.steps.length-1, lastLesson=cur.lesson===LESSONS.length-1;
   $("next-label").textContent = !lastStep ? t("Próximo: ","Next: ")+l.steps[cur.step+1].title.split(":")[0].slice(0,34)
-    : !lastLesson ? t("Próxima lição: ","Next lesson: ")+"AWS "+LESSONS[cur.lesson+1].aws.name+" ⇄ "+(LESSONS[cur.lesson+1].azure.name.indexOf("Azure")===0?LESSONS[cur.lesson+1].azure.name:"Azure "+LESSONS[cur.lesson+1].azure.name)
+    : !lastLesson ? t("Próxima lição: ","Next lesson: ")+"AWS "+LESSONS[cur.lesson+1].aws.name+" ⇄ "+(LESSONS[cur.lesson+1].azure.name.indexOf("Azure")===0?LESSONS[cur.lesson+1].azure.name:"Azure "+LESSONS[cur.lesson+1].azure.name)+" ⇄ "+gcpDisplay(lessonGcpName(cur.lesson+1)||"")
     : t("Testar no quiz","Take the quiz");
   renderSidebar();
 }
@@ -3527,7 +3654,7 @@ function renderMap(){
     '<div class="map-row head"><span>'+t("Categoria","Category")+'</span><span>AWS</span><span></span><span>Azure</span><span></span><span>Google Cloud</span><span>'+t("O que faz","What it does")+'</span></div>'+
     rows.map(function(m){
       var link = m.lesson!=null ? ' <a href="#" data-lesson="'+m.lesson+'" style="color:var(--teal-dark);font-weight:800;white-space:nowrap">'+t("ver lição →","see lesson →")+'</a>' : "";
-      return '<div class="map-row"><span class="cat">'+m.cat+'</span>'+
+      return '<div class="map-row" data-map-row="'+m.idx+'"><span class="cat">'+m.cat+'</span>'+
         '<span class="svc a"><span class="cloud-tag">AWS</span>'+svcLink("aws",m.aws)+'<small>'+m.awsSub+'</small></span>'+
         '<span class="eqc eq1">=</span>'+
         '<span class="svc z"><span class="cloud-tag">Azure</span>'+svcLink("azure",m.azure)+'<small>'+m.azureSub+'</small></span>'+
@@ -4793,8 +4920,8 @@ function renderSdSidebar(){
   $("sd-folders-tag").textContent=t("Bônus · system design","Bonus · system design");
   $("sd-folders-title").textContent=t("Pastas de conceitos","Concept folders");
   $("sd-folders-sub").textContent=t(
-    "Doze lições animadas, organizadas por conceito. Escolha uma pasta e uma lição — cada conceito mostra qual serviço faz o papel na AWS e na Azure.",
-    "Twelve animated lessons, organized by concept. Pick a folder and a lesson — each concept shows which service plays the role on AWS and on Azure.");
+    "Doze lições animadas, organizadas por conceito. Escolha uma pasta e uma lição — cada conceito mostra qual serviço faz o papel na AWS, na Azure e no Google Cloud.",
+    "Twelve animated lessons, organized by concept. Pick a folder and a lesson — each concept shows which service plays the role on AWS, Azure and Google Cloud.");
   $("sd-folders").innerHTML=SD_GROUPS.map(function(g,gi){
     var items=SD_ORDER.filter(function(i){return SD[i].group===gi});
     if(!items.length)return "";
@@ -4825,11 +4952,13 @@ function buildSdStage(){
       '" vector-effect="non-scaling-stroke"/>';
   }).join("");
   $("sd-nodes").innerHTML=l.nodes.map(function(n){
+    var ptNode=SD[sd.lesson].nodes.filter(function(x){return x.id===n.id})[0];
     return '<div class="sd-node dim" data-node="'+n.id+'" style="left:'+n.x+"%;top:"+n.y+'%">'+
       '<div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">'+SD_ICONS[n.icon]+"</svg></div>"+
       "<b>"+esc(n.label)+"</b>"+
       '<span class="svc"><span class="a">AWS · '+svcLink("aws",n.aws)+'</span><br>'+
-      '<span class="z">Azure · '+svcLink("azure",n.azure)+"</span></span>"+
+      '<span class="z">Azure · '+svcLink("azure",n.azure)+'</span><br>'+
+      '<span class="g">Google · '+svcLink("gcp",gcpForBlock(ptNode?ptNode.aws:n.aws))+"</span></span>"+
       '<span class="state"></span></div>';
   }).join("");
   $("sd-steps").innerHTML=l.steps.map(function(s,i){
@@ -5050,18 +5179,18 @@ var T_ES={
 "página oficial":"página oficial",
 "página oficial na AWS ↗":"página oficial en AWS ↗",
 "página oficial na Azure ↗":"página oficial en Azure ↗",
-"Trilha principal · equivalências AWS ⇄ Azure":"Ruta principal · equivalencias AWS ⇄ Azure",
+"Trilha principal · equivalências AWS ⇄ Azure ⇄ Google Cloud":"Ruta principal · equivalencias AWS ⇄ Azure ⇄ Google Cloud",
 "O coração do Rosetta Cloud: um bloco de cada vez, com o nome que ele tem em cada nuvem — e onde a analogia quebra.":"El corazón de Rosetta Cloud: un bloque a la vez, con el nombre que tiene en cada nube — y dónde se rompe la analogía.",
 "BÔNUS":"BONUS",
 "System design, usando esses serviços":"System design, usando esos servicios",
-"Você já sabe os nomes. Agora veja os blocos trabalhando juntos, em pastas por conceito: escala e balanceamento, armazenamento, mensageria, resiliência e segurança — o mesmo desenho, montado com os serviços da AWS e com os da Azure.":"Ya conoces los nombres. Ahora mira los bloques trabajando juntos, en carpetas por concepto: escala y balanceo, almacenamiento, mensajería, resiliencia y seguridad — el mismo diseño, armado con los servicios de AWS y con los de Azure.",
+"Você já sabe os nomes. Agora veja os blocos trabalhando juntos, em pastas por conceito: escala e balanceamento, armazenamento, mensageria, resiliência e segurança — o mesmo desenho, montado com os serviços da AWS, da Azure e do Google Cloud.":"Ya conoces los nombres. Ahora mira los bloques trabajando juntos, en carpetas por concepto: escala y balanceo, almacenamiento, mensajería, resiliencia y seguridad — el mismo diseño, armado con los servicios de AWS, de Azure y de Google Cloud.",
 "Bônus · system design":"Bonus · system design",
 "Pastas de conceitos":"Carpetas de conceptos",
-"Doze lições animadas, organizadas por conceito. Escolha uma pasta e uma lição — cada conceito mostra qual serviço faz o papel na AWS e na Azure.":"Doce lecciones animadas, organizadas por concepto. Elige una carpeta y una lección — cada concepto muestra qué servicio cumple el papel en AWS y en Azure.",
+"Doze lições animadas, organizadas por conceito. Escolha uma pasta e uma lição — cada conceito mostra qual serviço faz o papel na AWS, na Azure e no Google Cloud.":"Doce lecciones animadas, organizadas por concepto. Elige una carpeta y una lección — cada concepto muestra qué servicio cumple el papel en AWS, en Azure y en Google Cloud.",
 "Continuar: ":"Continuar: ",
 "Começar: ":"Empezar: ",
 "Tudo feito — rever do início":"Todo hecho — repasar desde el inicio",
-"Você já pensa como arquiteto nas duas nuvens.":"Ya piensas como arquitecto en las dos nubes.",
+"Você já pensa como arquiteto nas três nuvens.":"Ya piensas como arquitecto en las tres nubes.",
 "Bom caminho — as plantas mostram esses blocos trabalhando juntos.":"Buen camino — los planos muestran esos bloques trabajando juntos.",
 "Sem problema: volte aos módulos e tente de novo.":"Sin problema: vuelve a los módulos e inténtalo de nuevo.",
 "FIM DOS DESAFIOS":"FIN DE LOS DESAFÍOS",
@@ -5085,7 +5214,7 @@ var T_ES={
 "○ esperando a nuvem…":"○ esperando la nube…",
 "● rodando na AWS":"● corriendo en AWS",
 "● rodando na Azure":"● corriendo en Azure",
-"● funciona dos dois lados":"● funciona de los dos lados",
+"● funciona nas três nuvens":"● funciona en las tres nubes",
 "● no ar, recebendo tráfego":"● en línea, recibiendo tráfico",
 "tráfego fluindo":"tráfico fluyendo",
 "mesmo conceito":"mismo concepto",
@@ -5144,11 +5273,11 @@ var T_ES={
 "Com IA":"Con IA",
 "arquiteturas clássicas, bloco a bloco":"arquitecturas clásicas, bloque a bloque",
 "o modelo entra no desenho: RAG, agente e documentos":"el modelo entra en el diseño: RAG, agente y documentos",
-"versão 2.5.1 · Changelog":"versión 2.5.1 · Changelog",
+"versão 2.6 · Changelog":"versión 2.6 · Changelog",
 "Mapa mental das equivalências":"Mapa mental de las equivalencias",
-"As <b>53 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e clique num serviço para ver só a vizinhança dele — é o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista.":"Las <b>53 equivalencias</b> como un grafo, al estilo de Obsidian: cada <b>servicio</b> es un nodo coloreado por su nube, cada <b>categoría</b> es un nodo más grande, y las líneas conectan a quienes hacen el mismo trabajo. <b>Arrastra</b> los nodos, haz <b>zoom</b>, <b>busca</b> un nombre y haz clic en un servicio para ver solo su vecindario — es el diccionario entero de una vez, para ver el dibujo, no solo la lista.",
+"As <b>53 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista.":"Las <b>53 equivalencias</b> como un grafo, al estilo de Obsidian: cada <b>servicio</b> es un nodo coloreado por su nube, cada <b>categoría</b> es un nodo más grande, y las líneas conectan a quienes hacen el mismo trabajo. <b>Arrastra</b> los nodos, haz <b>zoom</b>, <b>busca</b> un nombre y pasa el mouse sobre un servicio para ver su vecindario, y <b>haz clic en el nodo para ir directo a su página</b> — su lección, o su fila en el mapa de las 3 nubes. Es el diccionario entero de una vez, para ver el dibujo, no solo la lista.",
 "<b>Como ler o desenho:</b> serviço que aparece em <b>duas categorias</b> (o AWS ElastiCache, por exemplo, é banco de dados e open source) vira um nó só, com duas linhas tracejadas — é o grafo mostrando que a fronteira entre categorias é borrada. E onde uma nuvem <b>não tem equivalente nativo</b>, o nó simplesmente não existe: a ausência também é informação.":"<b>Cómo leer el dibujo:</b> un servicio que aparece en <b>dos categorías</b> (AWS ElastiCache, por ejemplo, es base de datos y open source) se convierte en un solo nodo, con dos líneas punteadas — es el grafo mostrando que la frontera entre categorías es borrosa. Y donde una nube <b>no tiene equivalente nativo</b>, el nodo simplemente no existe: la ausencia también es información.",
-"arrastar nó ou fundo · roda do mouse / pinça = zoom · clique num nó = focar · clique no fundo = limpar":"arrastra un nodo o el fondo · rueda del mouse / pellizco = zoom · clic en un nodo = enfocar · clic en el fondo = limpiar",
+"arrastar nó ou fundo · roda do mouse / pinça = zoom · passe o mouse = ver a vizinhança · clique num nó = abrir a página dele · clique no fundo = limpar":"arrastra un nodo o el fondo · rueda del mouse / pellizco = zoom · pasa el mouse = ver el vecindario · clic en un nodo = abrir su página · clic en el fondo = limpiar",
 "Buscar no grafo… ex.: s3, aks, fila, bedrock":"Busca en el grafo… ej. s3, aks, cola, bedrock",
 "Buscar no grafo":"Buscar en el grafo",
 "Nuvens visíveis":"Nubes visibles",
@@ -5163,7 +5292,7 @@ var T_ES={
 "serviços":"servicios",
 "categorias":"categorías",
 "três nuvens":"tres nubes",
-"Cada linha cheia liga serviços que fazem o mesmo trabalho em nuvens diferentes. Clique num nó para focar na vizinhança dele e ver os equivalentes, a página oficial e a lição.":"Cada línea continua conecta servicios que hacen el mismo trabajo en nubes diferentes. Haz clic en un nodo para enfocar su vecindario y ver los equivalentes, la página oficial y la lección.",
+"Cada linha cheia liga serviços que fazem o mesmo trabalho em nuvens diferentes. Passe o mouse num nó para ver a vizinhança dele — e clique no nó para abrir a página dele: a lição, ou a linha dele no mapa das 3 nuvens. Buscar um nome e apertar Enter foca o nó aqui, com os equivalentes e a página oficial.":"Cada línea continua conecta servicios que hacen el mismo trabajo en nubes diferentes. Pasa el mouse sobre un nodo para ver su vecindario — y haz clic en el nodo para abrir su página: su lección, o su fila en el mapa de las 3 nubes. Buscar un nombre y presionar Enter enfoca el nodo aquí, con sus equivalentes y la página oficial.",
 "Legenda":"Leyenda",
 "categoria (nó maior)":"categoría (nodo más grande)",
 "Atalhos":"Atajos",
@@ -5175,7 +5304,20 @@ var T_ES={
 "Sem equivalente nativo":"Sin equivalente nativo",
 "Profundidade":"Profundidad",
 "tudo":"todo",
-"limpar foco ✕":"limpiar foco ✕"
+"limpar foco ✕":"limpiar foco ✕",
+"abrir a lição dele →":"abrir su lección →",
+"ver no mapa das 3 nuvens →":"verlo en el mapa de las 3 nubes →",
+"ver a categoria no mapa →":"ver la categoría en el mapa →",
+"No grafo, clicar num nó abre a página dele direto — sem passar por aqui.":"En el grafo, hacer clic en un nodo abre su página directo — sin pasar por aquí.",
+"clique para abrir a página dele":"clic para abrir su página",
+"página oficial no Google Cloud ↗":"página oficial en Google Cloud ↗",
+"Vertex AI (treino)":"Vertex AI (entrenamiento)",
+"— sem equivalente nativo":"— sin equivalente nativo",
+"navegador":"navegador",
+"partição":"partición",
+"API externa":"API externa",
+"na aplicação":"en la aplicación",
+"Stripe / Adyen (externo)":"Stripe / Adyen (externo)"
 };
 
 var AREAS_EN={
@@ -5205,7 +5347,7 @@ var MODULES_EN=[
    ["AWS S3 ⇄ Azure Blob Storage — object storage","Service ⇄ · 5 steps"],
    ["AWS RDS ⇄ Azure SQL — relational database","Service ⇄ · 5 steps"],
    ["AWS DynamoDB ⇄ Azure Cosmos DB — NoSQL database","Service ⇄ · 5 steps"],
-   ["PostgreSQL, MySQL and SQL Server in both clouds","Database ⇄ · 5 steps"]]},
+   ["Managed PostgreSQL, MySQL and SQL Server","Database ⇄ · 5 steps"]]},
  {name:"03. Connect everything",desc:"the private network where the blocks talk to each other",items:[
    ["AWS VPC ⇄ Azure VNet — virtual private network","Service ⇄ · 5 steps"]]},
  {name:"04. AI services",desc:"its own folder: generative models, machine learning, vision, documents and speech — each cloud’s name",items:[
@@ -5252,7 +5394,7 @@ var MODULES_ES=[
    ["AWS S3 ⇄ Azure Blob Storage — almacenamiento de objetos","Servicio ⇄ · 5 pasos"],
    ["AWS RDS ⇄ Azure SQL — base de datos relacional","Servicio ⇄ · 5 pasos"],
    ["AWS DynamoDB ⇄ Azure Cosmos DB — base de datos NoSQL","Servicio ⇄ · 5 pasos"],
-   ["PostgreSQL, MySQL y SQL Server en las dos nubes","Base de datos ⇄ · 5 pasos"]]},
+   ["PostgreSQL, MySQL y SQL Server gestionados","Base de datos ⇄ · 5 pasos"]]},
  {name:"03. Conectar todo",desc:"la red privada donde los bloques hablan entre sí",items:[
    ["AWS VPC ⇄ Azure VNet — red privada virtual","Servicio ⇄ · 5 pasos"]]},
  {name:"04. Servicios de IA",desc:"carpeta separada: modelo generativo, machine learning, visión, documentos y voz — el nombre de cada nube",items:[
@@ -5300,7 +5442,10 @@ function locModule(mi){
 function courseItemTitle(it){
   for(var mi=0;mi<MODULES.length;mi++){
     var idx=MODULES[mi].items.indexOf(it);
-    if(idx>=0)return locModule(mi).items[idx].title;
+    if(idx>=0){
+      var title=locModule(mi).items[idx].title;
+      return it.type==="lesson"?titleWithGcp(title,it.i):title;
+    }
   }
   return it.title;
 }
@@ -5428,7 +5573,7 @@ function locMap(m){
   var e=(lang==="es"?MAP_ES:MAP_EN)[MAP.indexOf(m)],en=lang!=="pt";
   return {cat:en?e[0]:m.cat,catPt:m.cat,aws:m.aws,awsSub:en?e[1]:m.awsSub,
     azure:m.azure,azureSub:en?e[2]:m.azureSub,gcp:m.gcp,gcpSub:en?e[4]:m.gcpSub,
-    what:en?e[3]:m.what,whatPt:m.what,lesson:m.lesson};
+    what:en?e[3]:m.what,whatPt:m.what,lesson:m.lesson,idx:MAP.indexOf(m)};
 }
 
 var TABLE_EN=["Virtual machine","Kubernetes","Containers","Container registry",
@@ -7703,23 +7848,23 @@ var STATIC_EN=[
  [".hm-dict-row .svc small",10,"queue"],[".hm-dict-row .svc small",11,"queue"],[".hm-dict-row .svc small",14,"no native equivalent"],
  [".hm-dict-row .svc small",15,"generative AI"],[".hm-dict-row .svc small",16,"generative AI"],[".hm-dict-row .svc small",17,"generative AI"],
  ["#hm-dict-foot",0,"Like the Rosetta Stone, which carried the same text in three scripts: here, the same system appears in three cloud “dialects” — and one helps you decipher the other. A name with <b>↗</b> opens the service’s official page in its own cloud."],
- ["#hm-s1",0,"equivalent-service lessons, AWS ⇄ Azure — including the AI, open source and observability folders — plus the live AWS EKS ⇄ Azure AKS animation"],
+ ["#hm-s1",0,"equivalent-service lessons, AWS ⇄ Azure ⇄ Google Cloud — including the AI, open source and observability folders — plus the live AWS EKS ⇄ Azure AKS animation"],
  ["#hm-s2",0,"main services in the three-cloud map, searchable by any name"],
  ["#hm-s3",0,"architecture blueprints — 10 system and 3 with AI, like the RAG assistant — block by block"],
  ["#hm-s4",0,"bonus system design lessons, in folders by concept, using those same services"],
  ["#hm-why-title",0,"Why it exists"],
  ["#hm-why-p1",0,"The big clouds sell, deep down, <b>the same blocks</b>: a place to run the application, a place to store files, a database, a queue, a private network. What changes is the label — and the label is what stalls whoever switches clouds, joins a company with another stack or studies for a new certification."],
- ["#hm-why-p2",0,"Rosetta Cloud was born to attack exactly that friction. Instead of teaching each cloud in isolation, it teaches <b>by comparison</b>: the same problem, solved on both sides, step by step and animated — so the new name sticks to the concept you already have. And, honestly: each lesson also shows <b>where the analogy breaks</b>, because equivalent does not mean identical."],
+ ["#hm-why-p2",0,"Rosetta Cloud was born to attack exactly that friction. Instead of teaching each cloud in isolation, it teaches <b>by comparison</b>: the same problem, solved in all three clouds, step by step and animated — so the new name sticks to the concept you already have. And, honestly: each lesson also shows <b>where the analogy breaks</b>, because equivalent does not mean identical."],
  ["#hm-quote",0,"“You know AWS S3. The job asks for Azure. The problem is not your experience — it is the dictionary.”"],
  ["#hm-quote-by",0,"That dictionary is what this project wants to be: visual, direct and made to consult while you study."],
  ["#hm-method-title",0,"How it teaches"],
  ["#hm-method-sub",0,"Three ideas guide every lesson, from the first block to applied system design."],
  ["#hm-m1t",0,"The concept before the name"],
  ["#hm-m1d",0,"Each lesson starts from the <b>problem</b> — storing millions of photos, running containers without tending servers — and only then introduces who solves it in each cloud. Whoever understands the problem recognizes the block in any dialect."],
- ["#hm-m2t",0,"The same problem, on both sides"],
- ["#hm-m2d",0,"The scene is one — the same store, the same traffic — running on <b>AWS</b> and <b>Azure</b> at the same time. Watching the pod fall and be reborn on AWS EKS and Azure AKS, side by side, beats memorizing two separate definitions."],
+ ["#hm-m2t",0,"The same problem, in all three clouds"],
+ ["#hm-m2d",0,"The scene is one — the same store, the same traffic — running on <b>AWS</b>, <b>Azure</b> and <b>Google Cloud</b> at the same time. Watching the pod fall and be reborn on AWS EKS, Azure AKS and Google GKE, side by side, beats memorizing three separate definitions."],
  ["#hm-m3t",0,"Where the analogy breaks"],
- ["#hm-m3d",0,"Equivalent is not identical: identity, networking, price and operational details change. Each lesson points out those differences and closes with the <b>real commands</b> on both sides — <b>aws</b> ⇄ <b>az</b> — so the translation leaves theory behind."],
+ ["#hm-m3d",0,"Equivalent is not identical: identity, networking, price and operational details change. Each lesson points out those differences and closes with the <b>real commands</b> from all three clouds — <b>aws</b> ⇄ <b>az</b> ⇄ <b>gcloud</b> — so the translation leaves theory behind."],
  ["#hm-paths-title",0,"Where do you come in?"],
  ["#hm-paths-sub",0,"The project was designed for three different moments in a cloud student’s life. Pick yours:"],
  ["#hm-path1-tag",0,"I already know AWS"],
@@ -7732,12 +7877,12 @@ var STATIC_EN=[
  ["#hm-path2-go",0,"Open the three-cloud map →"],
  ["#hm-path3-tag",0,"I am starting out"],
  ["#hm-path3-t",0,"Learn the concept once"],
- ["#hm-path3-d",0,"No favorite cloud yet? Follow the guided track: each block is born from a real problem and already comes with both names, no need to pick a side."],
+ ["#hm-path3-d",0,"No favorite cloud yet? Follow the guided track: each block is born from a real problem and already comes with all three names, no need to pick a side."],
  ["#hm-path3-go",0,"Follow the guided track →"],
  ["#hm-index-title",0,"What is inside"],
  ["#hm-index-sub",0,"Four areas, one natural order: learn the blocks, practice, see ready-made systems and look things up when doubt strikes."],
  ["#hm-i1-n",0,"Learn"],
- ["#hm-i1-d",0,"The main track: 20 equivalent-service lessons, AWS ⇄ Azure — with their own AI, open source and observability folders — and the AWS EKS ⇄ Azure AKS animation. Plus, as a bonus, applied system design."],
+ ["#hm-i1-d",0,"The main track: 20 equivalent-service lessons, AWS ⇄ Azure ⇄ Google Cloud — with their own AI, open source and observability folders — and the AWS EKS ⇄ Azure AKS animation. Plus, as a bonus, applied system design."],
  ["#hm-i1-c",0,"33 lessons"],
  ["#hm-i2-n",0,"Practice"],
  ["#hm-i2-d",0,"Equivalence quiz and architecture challenges: given the store’s problem, which block solves it — and what is it called in each cloud?"],
@@ -7746,11 +7891,11 @@ var STATIC_EN=[
  ["#hm-i3-d",0,"Ready-made architectures in two folders: system blueprints — e-commerce, food delivery, payments, tickets, car rentals — and AI blueprints, like the RAG assistant. Read block by block, with each cloud’s service at every step."],
  ["#hm-i3-c",0,"13 systems"],
  ["#hm-i4-n",0,"Cheat sheets"],
- ["#hm-i4-d",0,"For everyday lookup: map of the main services across the three clouds, Obsidian-style mind map graph, full equivalence table, the aws ⇄ az command cheat sheet and official references, blogs included."],
+ ["#hm-i4-d",0,"For everyday lookup: map of the main services across the three clouds, Obsidian-style mind map graph, full equivalence table, the aws ⇄ az ⇄ gcloud command cheat sheet and official references, blogs included."],
  ["#hm-i4-c",0,"quick lookup"],
  ["#hm-bonus-tag",0,"Bonus · application"],
  ["#hm-bonus-title",0,"And system design? That is the bonus."],
- ["#hm-bonus-text",0,"The heart of Rosetta Cloud is <b>equivalence between services</b>. System design comes after, as application: twelve animated lessons in folders by concept — load balancing, cache, messaging, storage, resilience, security — showing how those same blocks combine into a real system, built with AWS services and with Azure services. First the dictionary, then the literature."],
+ ["#hm-bonus-text",0,"The heart of Rosetta Cloud is <b>equivalence between services</b>. System design comes after, as application: twelve animated lessons in folders by concept — load balancing, cache, messaging, storage, resilience, security — showing how those same blocks combine into a real system, built with AWS, Azure and Google Cloud services. First the dictionary, then the literature."],
  ["#hm-bonus-btn",0,"See the bonus track"],
  ["#hm-author-tag",0,"Who made it"],
  ["#hm-author-text",0,"A personal study project, built in public: the code is open on GitHub and the site grows with every new cloud, lesson and translation. If it helps you cross from one cloud to another, it has fulfilled its purpose."],
@@ -7759,20 +7904,20 @@ var STATIC_EN=[
  ["#view-curso .course-hero p",0,"Rosetta Cloud is a <b>translator between clouds</b>: each <b>AWS</b> service beside its <b>Azure</b> equivalent — AWS EKS ⇄ Azure AKS, AWS S3 ⇄ Azure Blob Storage, AWS Lambda ⇄ Azure Functions and, in their own folders, AI services — AWS Bedrock ⇄ Azure OpenAI —, managed open source and observability — in animated lessons, with a map, a table and a quiz to make the pairs stick. Whoever knows one cloud recognizes the block in the other; whoever is starting learns the concept once and both names for free. And, as a <b>bonus</b>, a system design track shows how to combine those blocks into a real system."],
  [".course-side .prog-row span",0,"YOUR PROGRESS"],
  ["#course-map-btn span",0,"See the three-cloud map"],
- [".gcp-soon > span:last-child",0,"<b>Google Cloud has joined the map.</b> In Cheat sheets, the main services now appear in all three clouds: AWS ⇄ Azure ⇄ Google Cloud. In the lessons and blueprints, the comparison is still AWS ⇄ Azure for now — the third column comes later."],
+ [".gcp-soon > span:last-child",0,"<b>Google Cloud on all three fronts.</b> In the lessons, every block has a card for each cloud; in the blueprints, every step shows AWS, Azure and Google Cloud; and in Cheat sheets the map and the graph connect all three names."],
  [".area-card b",0,"Learn"],[".area-card span",0,"The main track: 20 equivalent-service lessons — with AI, open source and observability folders — and the AWS EKS ⇄ Azure AKS animation. Plus, as a bonus, applied system design."],
  [".area-card b",1,"Practice"],[".area-card span",1,"Equivalence quiz and architecture challenges: given the problem, which block solves it?"],
- [".area-card b",2,"Blueprints"],[".area-card span",2,"Ready-made architectures in two folders: classic systems and systems with AI — block by block, in both clouds."],
- [".area-card b",3,"Cheat sheets"],[".area-card span",3,"Map of the main services across the three clouds, full equivalence table, the aws ⇄ az command cheat sheet and official references, blogs included."],
+ [".area-card b",2,"Blueprints"],[".area-card span",2,"Ready-made architectures in two folders: classic systems and systems with AI — block by block, in all three clouds."],
+ [".area-card b",3,"Cheat sheets"],[".area-card span",3,"Map of the main services across the three clouds, full equivalence table, the aws ⇄ az ⇄ gcloud command cheat sheet and official references, blogs included."],
  ["#view-aprender .hero h1",0,"You already know <span class=\"a\">AWS</span>?<br>Then you already know half of <span class=\"z\">Azure</span>."],
  ["#view-aprender .hero p",0,"Both clouds sell the <b>same building blocks</b> under different names: managed Kubernetes, virtual machine, object storage, serverless functions and, in their own folders, generative AI, managed open source and observability… Here each lesson shows <b>the same problem</b> solved on both sides, step by step — just like how you learned SQL: by watching it happen. Once the blocks feel familiar, the <b>bonus system design track</b> shows how to combine them — cache, queue, replica, CDN — using those same services in both clouds."],
  [".hero-side small",0,"20 step-by-step lessons, including AI, open source and observability. Use the buttons or the ← → arrow keys to move."],
  ["#hero-anim-btn span",0,"▶ Watch the animation: AWS EKS ⇄ Azure AKS live"],
  ["#hero-sd-btn span",0,"Bonus: system design with these services"],
- [".zone-label",0,"Your application"],[".zone-label",1,"The same block, in both clouds"],
+ [".zone-label",0,"Your application"],[".zone-label",1,"The same block, in all three clouds"],
  ["#flow > span:last-child",0,"traffic"],
  ["#btn-back",0,"← Back"],[".rail .keys",0,"← → also work"],
- [".cli-head",0,"On the command line <span>aws cli ⇄ azure cli</span>"],
+ [".cli-head",0,"On the command line <span>aws cli ⇄ azure cli ⇄ gcloud</span>"],
  ["#view-aprender .note",0,"<b>Equivalent does not mean identical.</b> EKS and AKS run the same Kubernetes, but networking, identity and price differ in the details. The idea of this site is for you to recognize the block — then each lesson points out where the analogy breaks."],
  [".sd-side-head b",0,"Course"],[".sd-progress span",0,"PROGRESS"],
  ["#sd-replay",0,"↻ Replay"],
@@ -7827,9 +7972,9 @@ var STATIC_EN=[
  ["#view-plantas .note",0,"<b>How to use a blueprint:</b> do not copy block by block without thinking — copy the <b>decisions</b>. Each block exists because a problem showed up (distance, peak, failure). If your system does not have that problem yet, the block can wait."],
  ["#view-cheat .sec-head h2",0,"CLI cheat sheet"],
  ["#view-cheat .sec-head p",0,"Everyday commands in both dialects. Notice the pattern: <b>aws &lt;service&gt; &lt;verb&gt;</b> on one side, <b>az &lt;service&gt; &lt;verb&gt;</b> on the other."],
- ["footer > span",0,"Made for learning by comparing: same concept, two names."],
+ ["footer > span",0,"Made for learning by comparing: same concept, three names."],
  ["footer > span",1,"Inspired by <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References, blogs and official sources →</button>"],
- ["#app-version",0,"Rosetta Cloud · version 2.5.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · version 2.6 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"A name with <b>↗</b> opens the <b>official page of the service</b> in its own cloud, in a new tab. Official docs, blogs and comparisons live in <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References →</button> · Prefer to see the shape? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mind map graph →</button>"],
  ["#table-link-hint",0,"A name with <b>↗</b> opens the <b>official page of the service</b> on AWS or Azure, in a new tab."],
  ["#view-referencias .sec-head h2",0,"References"],
@@ -7850,23 +7995,23 @@ var STATIC_ES=[
  [".hm-dict-row .svc small",10,"cola"],[".hm-dict-row .svc small",11,"cola"],[".hm-dict-row .svc small",14,"sin equivalente nativo"],
  [".hm-dict-row .svc small",15,"IA generativa"],[".hm-dict-row .svc small",16,"IA generativa"],[".hm-dict-row .svc small",17,"IA generativa"],
  ["#hm-dict-foot",0,"Como la Piedra de Rosetta, que traía el mismo texto en tres escrituras: aquí, el mismo sistema aparece en tres “dialectos” de nube — y uno ayuda a descifrar el otro. Un nombre con <b>↗</b> abre la página oficial del servicio en su propia nube."],
- ["#hm-s1",0,"lecciones de servicios equivalentes AWS ⇄ Azure — incluyendo las carpetas de IA, open source y observabilidad — más la animación AWS EKS ⇄ Azure AKS en vivo"],
+ ["#hm-s1",0,"lecciones de servicios equivalentes AWS ⇄ Azure ⇄ Google Cloud — incluyendo las carpetas de IA, open source y observabilidad — más la animación AWS EKS ⇄ Azure AKS en vivo"],
  ["#hm-s2",0,"servicios principales en el mapa de las tres nubes, con búsqueda por cualquier nombre"],
  ["#hm-s3",0,"planos de arquitectura — 10 de sistema y 3 con IA, como el asistente con RAG — bloque a bloque"],
  ["#hm-s4",0,"lecciones bonus de system design, en carpetas por concepto, usando esos mismos servicios"],
  ["#hm-why-title",0,"Por qué existe"],
  ["#hm-why-p1",0,"Las grandes nubes venden, en el fondo, <b>los mismos bloques</b>: un lugar para correr la aplicación, uno para guardar archivos, una base de datos, una cola, una red privada. Lo que cambia es la etiqueta — y la etiqueta es lo que traba a quien cambia de nube, entra a una empresa con otro stack o estudia para una certificación nueva."],
- ["#hm-why-p2",0,"Rosetta Cloud nació para atacar exactamente esa fricción. En vez de enseñar cada nube aislada, enseña <b>por comparación</b>: el mismo problema, resuelto de los dos lados, paso a paso y con animación — para que el nombre nuevo se pegue al concepto que ya tienes. Y, con honestidad: cada lección muestra también <b>dónde se rompe la analogía</b>, porque equivalente no significa idéntico."],
+ ["#hm-why-p2",0,"Rosetta Cloud nació para atacar exactamente esa fricción. En vez de enseñar cada nube aislada, enseña <b>por comparación</b>: el mismo problema, resuelto en las tres nubes, paso a paso y con animación — para que el nombre nuevo se pegue al concepto que ya tienes. Y, con honestidad: cada lección muestra también <b>dónde se rompe la analogía</b>, porque equivalente no significa idéntico."],
  ["#hm-quote",0,"“Sabes AWS S3. La vacante pide Azure. El problema no es tu experiencia — es el diccionario.”"],
  ["#hm-quote-by",0,"Ese diccionario es lo que el proyecto quiere ser: visual, directo y hecho para consultar mientras estudias."],
  ["#hm-method-title",0,"Cómo enseña"],
  ["#hm-method-sub",0,"Tres ideas guían cada lección, del primer bloque al system design aplicado."],
  ["#hm-m1t",0,"El concepto antes que el nombre"],
  ["#hm-m1d",0,"Cada lección parte del <b>problema</b> — guardar millones de fotos, correr contenedores sin cuidar servidores — y solo después presenta quién lo resuelve en cada nube. Quien entiende el problema reconoce el bloque en cualquier dialecto."],
- ["#hm-m2t",0,"El mismo problema, de los dos lados"],
- ["#hm-m2d",0,"La escena es una — la misma tienda, el mismo tráfico — corriendo en <b>AWS</b> y <b>Azure</b> al mismo tiempo. Ver el pod caer y renacer en AWS EKS y Azure AKS, lado a lado, gana a memorizar dos definiciones separadas."],
+ ["#hm-m2t",0,"El mismo problema, en las tres nubes"],
+ ["#hm-m2d",0,"La escena es una — la misma tienda, el mismo tráfico — corriendo en <b>AWS</b>, <b>Azure</b> y <b>Google Cloud</b> al mismo tiempo. Ver el pod caer y renacer en AWS EKS, Azure AKS y Google GKE, lado a lado, gana a memorizar tres definiciones separadas."],
  ["#hm-m3t",0,"Dónde se rompe la analogía"],
- ["#hm-m3d",0,"Equivalente no es idéntico: identidad, red, precio y detalles de operación cambian. Cada lección señala esas diferencias y cierra con los <b>comandos reales</b> de los dos lados — <b>aws</b> ⇄ <b>az</b> — para que la traducción salga de la teoría."],
+ ["#hm-m3d",0,"Equivalente no es idéntico: identidad, red, precio y detalles de operación cambian. Cada lección señala esas diferencias y cierra con los <b>comandos reales</b> de las tres nubes — <b>aws</b> ⇄ <b>az</b> ⇄ <b>gcloud</b> — para que la traducción salga de la teoría."],
  ["#hm-paths-title",0,"¿Por dónde entras?"],
  ["#hm-paths-sub",0,"El proyecto fue pensado para tres momentos distintos en la vida de quien estudia nube. Elige el tuyo:"],
  ["#hm-path1-tag",0,"Ya sé AWS"],
@@ -7879,12 +8024,12 @@ var STATIC_ES=[
  ["#hm-path2-go",0,"Abrir el mapa de las tres nubes →"],
  ["#hm-path3-tag",0,"Estoy empezando"],
  ["#hm-path3-t",0,"Aprender el concepto una vez"],
- ["#hm-path3-d",0,"¿Todavía sin nube favorita? Sigue la ruta guiada: cada bloque nace de un problema real y ya viene con los dos nombres, sin necesidad de elegir bando."],
+ ["#hm-path3-d",0,"¿Todavía sin nube favorita? Sigue la ruta guiada: cada bloque nace de un problema real y ya viene con los tres nombres, sin necesidad de elegir bando."],
  ["#hm-path3-go",0,"Seguir la ruta guiada →"],
  ["#hm-index-title",0,"Qué hay adentro"],
  ["#hm-index-sub",0,"Cuatro áreas, un orden natural: aprender los bloques, practicar, ver sistemas listos y consultar cuando aparece la duda."],
  ["#hm-i1-n",0,"Aprender"],
- ["#hm-i1-d",0,"La ruta principal: 20 lecciones de servicios equivalentes AWS ⇄ Azure — con carpetas propias de IA, open source y observabilidad — y la animación AWS EKS ⇄ Azure AKS. Y, de bonus, system design aplicado."],
+ ["#hm-i1-d",0,"La ruta principal: 20 lecciones de servicios equivalentes AWS ⇄ Azure ⇄ Google Cloud — con carpetas propias de IA, open source y observabilidad — y la animación AWS EKS ⇄ Azure AKS. Y, de bonus, system design aplicado."],
  ["#hm-i1-c",0,"33 lecciones"],
  ["#hm-i2-n",0,"Práctica"],
  ["#hm-i2-d",0,"Quiz de equivalencias y desafíos de arquitectura: dado el problema de la tienda, ¿qué bloque lo resuelve — y cómo se llama en cada nube?"],
@@ -7893,7 +8038,7 @@ var STATIC_ES=[
  ["#hm-i3-d",0,"Arquitecturas listas en dos carpetas: planos de sistema — e-commerce, delivery de comida, pagos, entradas, alquiler de autos — y planos con IA, como el asistente con RAG. Leídas bloque a bloque, con el servicio de cada nube en cada etapa."],
  ["#hm-i3-c",0,"13 sistemas"],
  ["#hm-i4-n",0,"Resúmenes"],
- ["#hm-i4-d",0,"Para consultar en el día a día: mapa de los servicios principales en las tres nubes, mapa mental en grafo estilo Obsidian, tabla completa de equivalencias, cheat sheet de los comandos aws ⇄ az y referencias oficiales, con blogs."],
+ ["#hm-i4-d",0,"Para consultar en el día a día: mapa de los servicios principales en las tres nubes, mapa mental en grafo estilo Obsidian, tabla completa de equivalencias, cheat sheet de los comandos aws ⇄ az ⇄ gcloud y referencias oficiales, con blogs."],
  ["#hm-i4-c",0,"consulta rápida"],
  ["#hm-bonus-tag",0,"Bonus · aplicación"],
  ["#hm-bonus-title",0,"¿Y el system design? Es el bonus."],
@@ -7906,20 +8051,20 @@ var STATIC_ES=[
  ["#view-curso .course-hero p",0,"Rosetta Cloud es un <b>traductor entre nubes</b>: cada servicio de <b>AWS</b> al lado del equivalente en <b>Azure</b> — AWS EKS ⇄ Azure AKS, AWS S3 ⇄ Azure Blob Storage, AWS Lambda ⇄ Azure Functions y, en carpetas separadas, los servicios de IA — AWS Bedrock ⇄ Azure OpenAI —, el open source gestionado y la observabilidad — en lecciones animadas, con mapa, tabla y quiz para fijar los pares. Quien ya conoce una nube reconoce el bloque en la otra; quien está empezando aprende el concepto una vez y los dos nombres de regalo. Y, de <b>bonus</b>, una ruta de system design muestra cómo combinar esos bloques en un sistema de verdad."],
  [".course-side .prog-row span",0,"TU PROGRESO"],
  ["#course-map-btn span",0,"Ver el mapa de las tres nubes"],
- [".gcp-soon > span:last-child",0,"<b>Google Cloud ya entró al mapa.</b> En Resúmenes, los servicios principales aparecen en las tres nubes: AWS ⇄ Azure ⇄ Google Cloud. En las lecciones y en los planos, la comparación sigue AWS ⇄ Azure por ahora — la tercera columna llega después."],
+ [".gcp-soon > span:last-child",0,"<b>Google Cloud en los tres frentes.</b> En las lecciones, cada bloque tiene la tarjeta de las tres nubes; en los planos, cada etapa trae AWS, Azure y Google Cloud; y en Resúmenes el mapa y el grafo conectan los tres nombres."],
  [".area-card b",0,"Aprender"],[".area-card span",0,"La ruta principal: 20 lecciones de servicios equivalentes — con carpetas de IA, open source y observabilidad — y la animación AWS EKS ⇄ Azure AKS. Y, de bonus, system design aplicado."],
  [".area-card b",1,"Práctica"],[".area-card span",1,"Quiz de equivalencias y desafíos de arquitectura: dado el problema, ¿qué bloque lo resuelve?"],
  [".area-card b",2,"Planos"],[".area-card span",2,"Arquitecturas listas en dos carpetas: sistemas clásicos y sistemas con IA — bloque a bloque, en las dos nubes."],
- [".area-card b",3,"Resúmenes"],[".area-card span",3,"Mapa de los servicios principales en las tres nubes, tabla completa de equivalencias, cheat sheet de los comandos aws ⇄ az y referencias oficiales, con blogs."],
+ [".area-card b",3,"Resúmenes"],[".area-card span",3,"Mapa de los servicios principales en las tres nubes, tabla completa de equivalencias, cheat sheet de los comandos aws ⇄ az ⇄ gcloud y referencias oficiales, con blogs."],
  ["#view-aprender .hero h1",0,"¿Ya sabes <span class=\"a\">AWS</span>?<br>Entonces ya sabes mitad de <span class=\"z\">Azure</span>."],
  ["#view-aprender .hero p",0,"Las dos nubes venden los <b>mismos bloques</b> con nombres distintos: Kubernetes gestionado, máquina virtual, almacenamiento de objetos, funciones serverless y, en carpetas propias, IA generativa, open source gestionado y observabilidad… Aquí cada lección muestra <b>el mismo problema</b> resuelto de los dos lados, paso a paso — igual que como aprendiste SQL: mirándolo pasar. Cuando los bloques ya suenen familiares, la <b>ruta bonus de system design</b> muestra cómo combinarlos — caché, cola, réplica, CDN — usando esos mismos servicios en las dos nubes."],
  [".hero-side small",0,"20 lecciones paso a paso, incluyendo IA, open source y observabilidad. Usa los botones o las flechas ← → para avanzar."],
  ["#hero-anim-btn span",0,"▶ Ver la animación: AWS EKS ⇄ Azure AKS en vivo"],
  ["#hero-sd-btn span",0,"Bonus: system design con estos servicios"],
- [".zone-label",0,"Tu aplicación"],[".zone-label",1,"El mismo bloque, en las dos nubes"],
+ [".zone-label",0,"Tu aplicación"],[".zone-label",1,"El mismo bloque, en las tres nubes"],
  ["#flow > span:last-child",0,"tráfico"],
  ["#btn-back",0,"← Volver"],[".rail .keys",0,"← → también funcionan"],
- [".cli-head",0,"En la línea de comandos <span>aws cli ⇄ azure cli</span>"],
+ [".cli-head",0,"En la línea de comandos <span>aws cli ⇄ azure cli ⇄ gcloud</span>"],
  ["#view-aprender .note",0,"<b>Equivalente no significa idéntico.</b> EKS y AKS corren el mismo Kubernetes, pero red, identidad y precio difieren en los detalles. La idea de este sitio es que reconozcas el bloque — después cada lección señala dónde se rompe la analogía."],
  [".sd-side-head b",0,"Curso"],[".sd-progress span",0,"PROGRESO"],
  ["#sd-replay",0,"↻ Repetir"],
@@ -7974,9 +8119,9 @@ var STATIC_ES=[
  ["#view-plantas .note",0,"<b>Cómo usar un plano:</b> no copies bloque por bloque sin pensar — copia las <b>decisiones</b>. Cada bloque existe porque apareció un problema (distancia, pico, falla). Si tu sistema todavía no tiene ese problema, el bloque puede esperar."],
  ["#view-cheat .sec-head h2",0,"Cheat sheet de CLI"],
  ["#view-cheat .sec-head p",0,"Los comandos del día a día en los dos dialectos. Fíjate en el patrón: <b>aws &lt;servicio&gt; &lt;verbo&gt;</b> de un lado, <b>az &lt;servicio&gt; &lt;verbo&gt;</b> del otro."],
- ["footer > span",0,"Hecho para estudiar comparando: mismo concepto, dos nombres."],
+ ["footer > span",0,"Hecho para estudiar comparando: mismo concepto, tres nombres."],
  ["footer > span",1,"Inspirado en <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias, blogs y fuentes oficiales →</button>"],
- ["#app-version",0,"Rosetta Cloud · versión 2.5.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · versión 2.6 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"Un nombre con <b>↗</b> abre la <b>página oficial del servicio</b> en su propia nube, en una pestaña nueva. La documentación, los blogs y los comparativos oficiales están en <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias →</button> · ¿Prefieres ver el dibujo? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mapa mental en grafo →</button>"],
  ["#table-link-hint",0,"Un nombre con <b>↗</b> abre la <b>página oficial del servicio</b> en AWS o en Azure, en una pestaña nueva."],
  ["#view-referencias .sec-head h2",0,"Referencias"],
@@ -8070,7 +8215,7 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.5.1 · Changelog","version 2.5.1 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.6 · Changelog","version 2.6 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   $("side-lang-label").textContent=lang==="en"?"English":lang==="es"?"Español":"Português";
@@ -8097,7 +8242,7 @@ function renderSidebar(){
         return '<button type="button" data-side-module="'+mi+'" data-side-item="'+ii+
           '" aria-current="'+!!isActive+'">'+
           (d?'<span class="done-mark" aria-hidden="true">✓</span>':FILE_SVG)+
-          '<span>'+esc(it.title)+'</span></button>';
+          '<span>'+esc(m0.items[ii].type==="lesson"?titleWithGcp(it.title,m0.items[ii].i):it.title)+'</span></button>';
       }).join("")+'</div></div>';
   }).join("");
   /* pastas de plantas: sistema × com IA */
@@ -8218,10 +8363,10 @@ function applyLang(next){
   sideSig="";
   document.documentElement.lang=lang==="en"?"en":lang==="es"?"es":"pt-BR";
   document.title=lang==="en"
-    ?"Rosetta Cloud — equivalent services on AWS and Azure"
+    ?"Rosetta Cloud — equivalent services on AWS, Azure and Google Cloud"
     :lang==="es"
-    ?"Rosetta Cloud — servicios equivalentes en AWS y Azure"
-    :"Rosetta Cloud — serviços equivalentes na AWS e na Azure";
+    ?"Rosetta Cloud — servicios equivalentes en AWS, Azure y Google Cloud"
+    :"Rosetta Cloud — serviços equivalentes na AWS, na Azure e no Google Cloud";
   applyStatic();
   renderSubnav();
   renderCourse();
@@ -8330,7 +8475,9 @@ function buildGrafo(){
       if(GRAFO.hover===n.id){GRAFO.hover=null;refreshGrafoState()}
     });
     g.addEventListener("keydown",function(ev){
-      if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();selectGrafoNode(n.id,false)}
+      if(ev.key==="Enter"||ev.key===" "){
+        ev.preventDefault();openGrafoNodePage(n.id);
+      }
     });
   });
   seedGrafo();
@@ -8526,6 +8673,38 @@ function selectGrafoNode(id,center){
   renderGrafoPanel();
   if(id&&center)centerGrafoNode(GRAFO.byId[id]);
 }
+function grafoNodeLesson(n){
+  var lesson=null;
+  n.rows.forEach(function(ri){
+    if(MAP[ri].lesson!=null&&lesson==null)lesson=MAP[ri].lesson;
+  });
+  return lesson;
+}
+/* a "página do nó": a lição dele, quando existe; senão a linha dele
+   no mapa das 3 nuvens, destacada; categoria abre o mapa filtrado */
+function openGrafoNodePage(id){
+  var n=GRAFO.byId[id];
+  if(!n)return;
+  if(n.kind==="cat"){
+    mapCat=n.cat;$("map-search").value="";
+    renderChips();renderMap();goView("mapa");return;
+  }
+  var lesson=grafoNodeLesson(n);
+  if(lesson!=null){
+    cur.lesson=lesson;cur.step=0;renderLesson();goView("aprender");return;
+  }
+  mapCat="Todas";$("map-search").value=n.name;
+  renderChips();renderMap();goView("mapa");
+  setTimeout(function(){
+    var row=document.querySelector(
+      '#map-table .map-row[data-map-row="'+n.rows[0]+'"]');
+    if(!row)return;
+    row.classList.add("hit");
+    row.scrollIntoView({block:"center",
+      behavior:GRAFO_REDUCED?"auto":"smooth"});
+    setTimeout(function(){row.classList.remove("hit")},2800);
+  },380);
+}
 function grafoScreenToWorld(ev){
   var rect=$("grafo-svg").getBoundingClientRect(),v=GRAFO.view;
   return {x:(ev.clientX-rect.left-v.x)/v.k,y:(ev.clientY-rect.top-v.y)/v.k,
@@ -8601,7 +8780,7 @@ function initGrafo(){
       var n=GRAFO.drag.node,moved=GRAFO.drag.moved;
       n.fx=null;n.fy=null;GRAFO.drag=null;
       reheatGrafo(0.25);
-      if(moved<5)selectGrafoNode(n.id,false);
+      if(moved<5)openGrafoNodePage(n.id);
     }
     if(GRAFO.pan&&ev.pointerId===GRAFO.pan.pointerId){
       if(GRAFO.pan.moved<5&&GRAFO.sel)selectGrafoNode(null,false);
@@ -8676,9 +8855,7 @@ function initGrafo(){
       GRAFO.depth=+b.dataset.depth;refreshGrafoState();renderGrafoPanel();
     }
     else if(b.dataset.grafoClear!=null)selectGrafoNode(null,false);
-    else if(b.dataset.grafoLesson!=null){
-      cur.lesson=+b.dataset.grafoLesson;cur.step=0;renderLesson();goView("aprender");
-    }
+    else if(b.dataset.grafoOpen)openGrafoNodePage(b.dataset.grafoOpen);
   });
   window.addEventListener("resize",function(){
     if(GRAFO.built&&GRAFO.running&&!GRAFO.interacted)fitGrafo(false);
@@ -8713,8 +8890,8 @@ function renderGrafoPanel(){
         GRAFO.cats.length+" "+t("categorias","categories")+" · "+
         t("três nuvens","three clouds")+'</p>'+
       '<p class="gp-what">'+
-        t("Cada linha cheia liga serviços que fazem o mesmo trabalho em nuvens diferentes. Clique num nó para focar na vizinhança dele e ver os equivalentes, a página oficial e a lição.",
-          "Each solid line connects services that do the same job in different clouds. Click a node to focus on its neighborhood and see the equivalents, the official page and the lesson.")+'</p>'+
+        t("Cada linha cheia liga serviços que fazem o mesmo trabalho em nuvens diferentes. Passe o mouse num nó para ver a vizinhança dele — e clique no nó para abrir a página dele: a lição, ou a linha dele no mapa das 3 nuvens. Buscar um nome e apertar Enter foca o nó aqui, com os equivalentes e a página oficial.",
+          "Each solid line connects services that do the same job in different clouds. Hover a node to see its neighborhood — and click the node to open its page: its lesson, or its row on the three-cloud map. Searching a name and pressing Enter focuses the node here, with its equivalents and official page.")+'</p>'+
       '<p class="gp-h">'+t("Legenda","Legend")+'</p>'+
       '<div class="gp-legend">'+
       '<span><i style="background:#e86a17"></i>AWS</span>'+
@@ -8746,6 +8923,13 @@ function renderGrafoPanel(){
         t("serviços nesta categoria","services in this category")+'</p>'+
       '<p class="gp-h">'+t("Serviços","Services")+'</p>'+
       '<div class="gp-eq">'+inCat.map(function(x){return grafoEqButton(x.id)}).join("")+'</div>'+
+      '<div class="gp-actions">'+
+      '<button type="button" class="primary" data-grafo-open="'+esc(n.id)+'"><span>'+
+        t("ver a categoria no mapa →","see this category on the map →")+
+        '</span><span aria-hidden="true">⇄</span></button></div>'+
+      '<p class="gp-hint">'+
+        t("No grafo, clicar num nó abre a página dele direto — sem passar por aqui.",
+          "In the graph, clicking a node opens its page directly — no detour through here.")+'</p>'+
       grafoDepthHtml();
     return;
   }
@@ -8786,10 +8970,11 @@ function renderGrafoPanel(){
     '<p class="gp-h">'+t("Categoria","Category")+'</p>'+
     '<div class="gp-eq">'+cats.map(function(c){return grafoEqButton("cat:"+c)}).join("")+'</div>'+
     '<div class="gp-actions">'+
-    (lesson!=null
-      ?'<button type="button" class="primary" data-grafo-lesson="'+lesson+'"><span>'+
-        t("ver lição →","see lesson →")+'</span><span aria-hidden="true">⇄</span></button>'
-      :"")+
+    '<button type="button" class="primary" data-grafo-open="'+esc(n.id)+'"><span>'+
+      (lesson!=null
+        ?t("abrir a lição dele →","open its lesson →")
+        :t("ver no mapa das 3 nuvens →","see it on the three-cloud map →"))+
+      '</span><span aria-hidden="true">⇄</span></button>'+
     (url
       ?'<a href="'+url+'" target="_blank" rel="noopener"><span>'+
         t("página oficial","official page")+" · "+
@@ -8797,19 +8982,22 @@ function renderGrafoPanel(){
         '</span><span aria-hidden="true">↗</span></a>'
       :"")+
     '</div>'+
+    '<p class="gp-hint">'+
+      t("No grafo, clicar num nó abre a página dele direto — sem passar por aqui.",
+        "In the graph, clicking a node opens its page directly — no detour through here.")+'</p>'+
     grafoDepthHtml();
 }
 function renderGrafoLang(){
   $("grafo-title").textContent=t("Mapa mental das equivalências","Equivalence mind map");
   $("grafo-lead").innerHTML=t(
-    "As <b>53 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e clique num serviço para ver só a vizinhança dele — é o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista.",
-    "The <b>53 equivalences</b> as a graph, Obsidian-style: each <b>service</b> is a node colored by its cloud, each <b>category</b> is a bigger node, and the lines connect whoever does the same job. <b>Drag</b> the nodes, <b>zoom</b> in, <b>search</b> a name and click a service to see only its neighborhood — the whole dictionary at once, so you see the shape, not just the list.");
+    "As <b>53 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista.",
+    "The <b>53 equivalences</b> as a graph, Obsidian-style: each <b>service</b> is a node colored by its cloud, each <b>category</b> is a bigger node, and the lines connect whoever does the same job. <b>Drag</b> the nodes, <b>zoom</b> in, <b>search</b> a name and hover a service to see its neighborhood, and <b>click the node to go straight to its page</b> — its lesson, or its row on the three-cloud map. It is the whole dictionary at once, so you see the shape, not just the list.");
   $("grafo-note").innerHTML=t(
     "<b>Como ler o desenho:</b> serviço que aparece em <b>duas categorias</b> (o AWS ElastiCache, por exemplo, é banco de dados e open source) vira um nó só, com duas linhas tracejadas — é o grafo mostrando que a fronteira entre categorias é borrada. E onde uma nuvem <b>não tem equivalente nativo</b>, o nó simplesmente não existe: a ausência também é informação.",
     "<b>How to read the shape:</b> a service that shows up in <b>two categories</b> (AWS ElastiCache, for example, is both database and open source) becomes a single node with two dashed lines — the graph showing that category borders are blurry. And where a cloud has <b>no native equivalent</b>, the node simply does not exist: the absence is information too.");
   $("grafo-hint").textContent=t(
-    "arrastar nó ou fundo · roda do mouse / pinça = zoom · clique num nó = focar · clique no fundo = limpar",
-    "drag a node or the background · mouse wheel / pinch = zoom · click a node = focus · click the background = clear");
+    "arrastar nó ou fundo · roda do mouse / pinça = zoom · passe o mouse = ver a vizinhança · clique num nó = abrir a página dele · clique no fundo = limpar",
+    "drag a node or the background · mouse wheel / pinch = zoom · hover = see the neighborhood · click a node = open its page · click the background = clear");
   var search=$("grafo-search");
   search.placeholder=t("Buscar no grafo… ex.: s3, aks, fila, bedrock",
     "Search the graph… e.g. s3, aks, queue, bedrock");
@@ -8834,9 +9022,13 @@ function renderGrafoLang(){
       if(n.kind==="cat"){
         n.labelEl.textContent=mapCatLabel(n.cat);
         n.el.setAttribute("aria-label",
-          t("Categoria","Category")+" "+mapCatLabel(n.cat));
+          t("Categoria","Category")+" "+mapCatLabel(n.cat)+" — "+
+          t("clique para abrir a página dele",
+            "click to open its page"));
       }else{
-        n.el.setAttribute("aria-label",SVC_CLOUD_LABEL[n.cloud]+" "+n.name);
+        n.el.setAttribute("aria-label",SVC_CLOUD_LABEL[n.cloud]+" "+n.name+" — "+
+          t("clique para abrir a página dele",
+            "click to open its page"));
       }
     });
     renderGrafoPanel();
@@ -8851,6 +9043,33 @@ var CHANGELOG_TAGS={
   lancamento:{pt:"Lançamento",en:"Launch",es:"Lanzamiento"}
 };
 var CHANGELOG=[
+{v:"2.6",tag:"conteudo",
+ date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
+ title:{pt:"Google Cloud dentro das pastas e lições",
+        en:"Google Cloud inside the folders and lessons",
+        es:"Google Cloud dentro de las carpetas y lecciones"},
+ items:{
+  pt:["As pastas não são mais só AWS ⇄ Azure: cada lição ganhou o <b>cartão do Google Cloud</b> ao lado dos outros dois — <b>Google GKE</b>, <b>Google Cloud Storage</b>, <b>Google Vertex AI</b>… — com o que o serviço faz, o comando <b>gcloud</b> e a página oficial.",
+      "O nome do Google entrou nos <b>títulos das pastas</b> e do seletor de lições: <b>AWS EKS ⇄ Azure AKS ⇄ Google GKE</b>.",
+      "Nos <b>blueprints</b>, saiu o “em breve”: cada bloco mostra o serviço das <b>três nuvens</b> — e marca onde não há equivalente nativo, como e-mail transacional no Google. Os nós do <b>bônus de system design</b> também ganharam a linha do Google."],
+  en:["The folders are no longer AWS ⇄ Azure only: every lesson gained the <b>Google Cloud card</b> beside the other two — <b>Google GKE</b>, <b>Google Cloud Storage</b>, <b>Google Vertex AI</b>… — with what the service does, the <b>gcloud</b> command and the official page.",
+      "The Google name joined the <b>folder titles</b> and the lesson picker: <b>AWS EKS ⇄ Azure AKS ⇄ Google GKE</b>.",
+      "In the <b>blueprints</b>, “coming soon” is gone: every block shows the service from <b>all three clouds</b> — and flags where there is no native equivalent, like transactional email on Google. The <b>system-design bonus</b> nodes gained the Google line too."],
+  es:["Las carpetas ya no son solo AWS ⇄ Azure: cada lección ganó la <b>tarjeta de Google Cloud</b> junto a las otras dos — <b>Google GKE</b>, <b>Google Cloud Storage</b>, <b>Google Vertex AI</b>… — con qué hace el servicio, el comando <b>gcloud</b> y la página oficial.",
+      "El nombre de Google entró en los <b>títulos de las carpetas</b> y del selector de lecciones: <b>AWS EKS ⇄ Azure AKS ⇄ Google GKE</b>.",
+      "En los <b>planos</b>, salió el “próximamente”: cada bloque muestra el servicio de las <b>tres nubes</b> — y marca dónde no hay equivalente nativo, como el correo transaccional en Google. Los nodos del <b>bonus de system design</b> también ganaron la línea de Google."]}},
+{v:"2.5.2",tag:"melhoria",
+ date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
+ title:{pt:"Do nó direto para a página dele",
+        en:"From the node straight to its page",
+        es:"Del nodo directo a su página"},
+ items:{
+  pt:["No <b>mapa mental</b>, clicar num nó abre a <b>página dele</b> direto: a <b>lição</b>, quando existe — AWS EKS leva à lição de Kubernetes — ou a <b>linha dele no mapa das 3 nuvens</b>, destacada, quando ainda não há lição.",
+      "O painel do nó ganhou o mesmo atalho como botão principal, para <b>todo serviço</b> — antes só quem tinha lição tinha botão. Nó de <b>categoria</b> abre o mapa filtrado por ela."],
+  en:["In the <b>mind map</b>, clicking a node opens <b>its page</b> directly: its <b>lesson</b> when one exists — AWS EKS leads to the Kubernetes lesson — or its <b>row on the three-cloud map</b>, highlighted, when there is no lesson yet.",
+      "The node panel got the same shortcut as its main button, for <b>every service</b> — before, only services with a lesson had a button. A <b>category</b> node opens the map filtered by it."],
+  es:["En el <b>mapa mental</b>, hacer clic en un nodo abre <b>su página</b> directo: su <b>lección</b>, cuando existe — AWS EKS lleva a la lección de Kubernetes — o su <b>fila en el mapa de las 3 nubes</b>, destacada, cuando aún no hay lección.",
+      "El panel del nodo ganó el mismo atajo como botón principal, para <b>todo servicio</b> — antes solo quien tenía lección tenía botón. Un nodo de <b>categoría</b> abre el mapa filtrado por ella."]}},
 {v:"2.5.1",tag:"melhoria",
  date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
  title:{pt:"O mapa mental, visível de verdade",

@@ -1,6 +1,6 @@
 # Rosetta Cloud
 
-**Version 2.5.1** · **Versão 2.5.1** · [Changelog](CHANGELOG.md)
+**Version 2.6** · **Versão 2.6** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
@@ -167,6 +167,10 @@ An Obsidian-style interactive graph shows all 53 equivalences at once: 154 servi
 ## Light / Dark theme and concept folders
 
 A Light ⇄ Dark selector sits in the top bar next to the language switcher and applies across lessons, blueprints, the mind map, and the changelog. Cache (AWS ElastiCache ⇄ Azure Cache for Redis ⇄ Google Memorystore) and the mind map are highlighted on the homepage. The system-design bonus is organized into concept folders — Fundamentals, Scale and load balancing, Storage and data, Messaging, Resilience, and Security — with 12 animated lessons.
+
+## Google Cloud everywhere
+
+Every lesson now carries the Google Cloud card next to AWS and Azure — Google GKE, Google Cloud Storage, Google Vertex AI — with the `gcloud` command and official page, and Google service names appear in folder and lesson titles, blueprint blocks, and the system-design bonus. Where Google Cloud has no native equivalent, the site says so. In the mind map, clicking a node goes straight to its page: the lesson when one exists, otherwise its highlighted row in the three-cloud map.
 
 ## Roadmap
 
