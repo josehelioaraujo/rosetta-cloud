@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.9.4] — 2026-12-13
+
+### Fixed
+- Player shows a visible "Loading audio, please wait…" message while an episode loads, plays straight from the episode file inside the tap gesture (mobile browsers block delayed autoplay), and if autoplay is held it tells the listener the audio is loaded and to tap play.
+
 ## [2.9.3] — 2026-12-13
 
 ### Fixed
