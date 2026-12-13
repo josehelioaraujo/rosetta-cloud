@@ -1128,7 +1128,7 @@ button.brand{background:none;border:0;padding:4px 2px;color:var(--ink);text-alig
     <div class="hm-stats" aria-label="O projeto em números">
       <div class="hm-stat"><b>6 + 1</b><span id="hm-s1">lições de serviços equivalentes AWS ⇄ Azure, mais a animação AWS EKS ⇄ Azure AKS ao vivo</span></div>
       <div class="hm-stat"><b>35</b><span id="hm-s2">serviços principais no mapa das três nuvens, com busca por qualquer nome</span></div>
-      <div class="hm-stat"><b>7</b><span id="hm-s3">plantas de arquitetura — e-commerce, pagamentos, aluguel por temporada e mais — bloco a bloco</span></div>
+      <div class="hm-stat"><b>9</b><span id="hm-s3">plantas de arquitetura — e-commerce, pagamentos, ingressos, aluguel de carros e mais — bloco a bloco</span></div>
       <div class="hm-stat"><b>6</b><span id="hm-s4">lições bônus de system design usando esses mesmos serviços</span></div>
     </div>
 
@@ -1209,8 +1209,8 @@ button.brand{background:none;border:0;padding:4px 2px;color:var(--ink);text-alig
         </button>
         <button class="hm-index-row" type="button" data-go-area="plantas">
           <span class="nm" id="hm-i3-n">Plantas</span>
-          <span class="ds" id="hm-i3-d">Arquiteturas prontas — e-commerce, pagamentos, aluguel tipo Airbnb, chat, streaming e mais — lidas bloco a bloco, com o serviço de cada nuvem em cada etapa.</span>
-          <span class="pill amber ct" id="hm-i3-c">7 sistemas</span><span class="ar" aria-hidden="true">→</span>
+          <span class="ds" id="hm-i3-d">Arquiteturas prontas — e-commerce, pagamentos, corridas tipo Uber, ingressos, aluguel de carros e mais — lidas bloco a bloco, com o serviço de cada nuvem em cada etapa.</span>
+          <span class="pill amber ct" id="hm-i3-c">9 sistemas</span><span class="ar" aria-hidden="true">→</span>
         </button>
         <button class="hm-index-row" type="button" data-go-area="resumos">
           <span class="nm" id="hm-i4-n">Resumos</span>
@@ -1275,7 +1275,7 @@ button.brand{background:none;border:0;padding:4px 2px;color:var(--ink);text-alig
       </button>
       <button class="area-card" type="button" data-go-area="plantas">
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M3.5 9h17M9 9v11.5M9 15h11.5"/></svg>
-        <b>Plantas</b><span>Arquiteturas prontas — e-commerce, pagamentos, aluguel, chat, streaming… — bloco a bloco, nas duas nuvens.</span>
+        <b>Plantas</b><span>Arquiteturas prontas — e-commerce, pagamentos, corridas, ingressos, aluguel de carros… — bloco a bloco, nas duas nuvens.</span>
       </button>
       <button class="area-card" type="button" data-go-area="resumos">
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
@@ -1887,7 +1887,9 @@ var AREAS={
     {view:"plantas",label:"Sistema de pagamentos",blueprint:3},
     {view:"plantas",label:"Aluguel por temporada",blueprint:4},
     {view:"plantas",label:"Feed de rede social",blueprint:5},
-    {view:"plantas",label:"Corridas e entregas",blueprint:6}]},
+    {view:"plantas",label:"Corridas e entregas",blueprint:6},
+    {view:"plantas",label:"Venda de ingressos",blueprint:7},
+    {view:"plantas",label:"Aluguel de carros",blueprint:8}]},
   resumos:{label:"Resumos",items:[
     {view:"mapa",label:"Mapa das 3 nuvens"},
     {view:"tabela",label:"Tabela completa"},
@@ -2180,7 +2182,37 @@ var PLANTAS=[
    {role:"Notificações",what:"“Seu motorista chegou” chega como push, mesmo com o app fechado.",aws:"SNS",azure:"Notification Hubs"},
    {role:"E-mail do recibo",what:"Recibo da corrida e nota, sem cair no spam.",aws:"SES",azure:"Communication Services"}],
   decisions:["Posição é dado que expira em segundos: mora em memória com índice geográfico, não no banco.","Parear é um leilão rápido: oferece ao motorista mais perto, espera poucos segundos, tenta o próximo.","Preço dinâmico é leitura de oferta e demanda por região — calculado fora do caminho da corrida."],
-  watch:["GPS mente e atrasa: suavize a posição e tolere motorista “teleportando” no mapa.","Dois passageiros e um motorista: a aceitação precisa de trava — o primeiro clique vence.","Chuva multiplica pedidos numa região só: escale por região, não o sistema inteiro."]}
+  watch:["GPS mente e atrasa: suavize a posição e tolere motorista “teleportando” no mapa.","Dois passageiros e um motorista: a aceitação precisa de trava — o primeiro clique vence.","Chuva multiplica pedidos numa região só: escale por região, não o sistema inteiro."]},
+ {name:"Venda de ingressos",title:"Venda de ingressos que aguenta a abertura das vendas",
+  sub:"Às 10h abre a venda e cem mil pessoas clicam no mesmo assento. O sistema precisa admitir a multidão sem cair, segurar o lugar de quem está pagando e garantir que cada cadeira seja vendida uma vez só.",
+  blocks:[
+   {role:"CDN",what:"Página do evento, mapa do estádio e fotos servidos de perto — a multidão lê sem tocar na aplicação.",aws:"CloudFront",azure:"Front Door"},
+   {role:"Proteção (WAF)",what:"Robôs de cambista e ataque na abertura barrados na borda.",aws:"WAF",azure:"Azure WAF"},
+   {role:"Sala de espera virtual",what:"A multidão entra em lotes, na ordem: quem chegou antes compra antes, sem derrubar o site.",aws:"API Gateway + ElastiCache",azure:"API Management + Azure Cache for Redis"},
+   {role:"Login",what:"Conta verificada e limite por pessoa: ingresso nominal começa aqui.",aws:"Cognito",azure:"Entra External ID"},
+   {role:"Aplicação",what:"Escolha do assento, pedido e o estado de cada compra.",aws:"EKS",azure:"AKS"},
+   {role:"Reserva temporária (hold)",what:"O assento fica segurado por minutos enquanto o cliente paga — e volta sozinho se o tempo acabar (TTL).",aws:"DynamoDB",azure:"Cosmos DB"},
+   {role:"Banco de dados",what:"Venda confirmada com trava de unicidade: o mesmo assento não entra duas vezes.",aws:"RDS",azure:"Azure SQL Database"},
+   {role:"Fila de pedidos",what:"Pagamento confirmado vira trabalho na fila; a tela do cliente não espera a emissão.",aws:"SQS",azure:"Service Bus"},
+   {role:"Trabalhador",what:"Emite o ingresso com QR assinado, libera hold vencido e prepara o aviso.",aws:"Lambda",azure:"Azure Functions"},
+   {role:"E-mail",what:"Ingresso, recibo e lembrete do show, sem cair no spam.",aws:"SES",azure:"Communication Services"}],
+  decisions:["A abertura das vendas é um pico anunciado: a sala de espera transforma avalanche em fila ordenada — admitir em lotes protege o banco, que é onde o assento se decide.","O assento tem três estados — livre, segurado, vendido. O hold com TTL separa “estou pagando” de “é meu”, sem travar a cadeira para sempre.","Ingresso é credencial, não imagem: QR assinado e nominal. Transferir gera um código novo e invalida o antigo, então print não vale duas vezes."],
+  watch:["Hold vence no meio do pagamento: antes de cobrar, confirme que o assento ainda é do cliente — cobrança aprovada sem assento vira estorno e revolta.","Fila justa não impede cambista com mil contas: limite por documento e WAF fazem a parte que a fila não faz.","Na portaria, a rede cai: a validação do QR assinado precisa funcionar offline e sincronizar depois, senão a fila do show para."]},
+ {name:"Aluguel de carros",title:"Aluguel de carros, da reserva à devolução",
+  sub:"Você reserva uma categoria numa agência, não um carro específico. Por trás: frota que muda de cidade, tarifa que muda por dia e uma conta que só fecha dias depois da devolução, quando chegam multa e pedágio.",
+  blocks:[
+   {role:"Porta de entrada",what:"Distribui o tráfego entre as réplicas saudáveis.",aws:"ALB",azure:"Application Gateway"},
+   {role:"Busca",what:"Cidade, data e categoria sobre todas as agências — leitura pesada, resposta rápida.",aws:"OpenSearch",azure:"Azure AI Search"},
+   {role:"Aplicação",what:"Reserva, contrato, retirada e devolução: o estado de cada aluguel.",aws:"EKS",azure:"AKS"},
+   {role:"Login do cliente",what:"Conta, CNH verificada e MFA sem guardar senha.",aws:"Cognito",azure:"Entra External ID"},
+   {role:"Disponibilidade e tarifa",what:"Quantos carros de cada categoria há em cada agência, e por quanto — sem bater no banco a cada busca.",aws:"ElastiCache (Redis)",azure:"Azure Cache for Redis"},
+   {role:"Banco de dados",what:"Reservas e frota com transação: a última unidade da categoria é de um cliente só.",aws:"RDS",azure:"Azure SQL Database"},
+   {role:"Mapas e localização",what:"Agência mais perto, devolução em outra cidade e a taxa de retorno.",aws:"Location Service",azure:"Azure Maps"},
+   {role:"Arquivos",what:"Fotos da vistoria na retirada e na devolução, contrato e CNH, por URL.",aws:"S3",azure:"Blob Storage"},
+   {role:"Fila pós-aluguel",what:"Multa, pedágio e dano chegam dias depois: entram na fila, não travam a devolução.",aws:"SQS",azure:"Service Bus"},
+   {role:"Trabalhador",what:"Fecha a fatura, libera a caução, cobra o pós-aluguel e avisa o cliente.",aws:"Lambda",azure:"Azure Functions"}],
+  decisions:["Reserva-se categoria + agência + período, não a placa: o carro concreto só é escolhido na retirada — é isso que permite remanejar a frota.","Disponibilidade é lugar × intervalo de datas: devolver em outra cidade move o inventário, e alguém precisa rebalancear a frota depois.","O aluguel não termina na devolução: multa e pedágio chegam depois, então contrato, caução e cobrança posterior fazem parte do desenho."],
+  watch:["Cache de disponibilidade mente por segundos: mostre pela busca, mas confirme na transação ao fechar — a última unidade não pode ir para dois.","Carro devolvido danificado, sujo ou em manutenção sai de circulação na hora: o estado da frota muda a disponibilidade em tempo real.","Tarifa muda entre a busca e o fechamento: trave o preço na reserva ou mostre até quando ele vale."]}
 ];
 var plantaAtual=0;
 function selectPlanta(i){
@@ -3400,14 +3432,14 @@ var AREAS_EN={
   inicio:{label:"Home",items:["The project"]},
   aprender:{label:"Learn",items:["Course","Equivalent services","AWS EKS ⇄ Azure AKS animation","Bonus: System Design"]},
   pratica:{label:"Practice",items:["Equivalence quiz","Architecture challenges"]},
-  plantas:{label:"Blueprints",items:["E-commerce","Real-time chat","Video streaming","Payment system","Vacation rentals","Social feed","Rides & delivery"]},
+  plantas:{label:"Blueprints",items:["E-commerce","Real-time chat","Video streaming","Payment system","Vacation rentals","Social feed","Rides & delivery","Ticket sales","Car rentals"]},
   resumos:{label:"Cheat sheets",items:["3-cloud map","Full table","CLI cheat sheet"]}
 };
 var AREAS_ES={
   inicio:{label:"Inicio",items:["El proyecto"]},
   aprender:{label:"Aprender",items:["Curso","Servicios equivalentes","Animación AWS EKS ⇄ Azure AKS","Bonus: System Design"]},
   pratica:{label:"Práctica",items:["Quiz de equivalencias","Desafíos de arquitectura"]},
-  plantas:{label:"Planos",items:["E-commerce","Chat en tiempo real","Streaming de video","Sistema de pagos","Alquiler por temporada","Feed de red social","Viajes y entregas"]},
+  plantas:{label:"Planos",items:["E-commerce","Chat en tiempo real","Streaming de video","Sistema de pagos","Alquiler por temporada","Feed de red social","Viajes y entregas","Venta de entradas","Alquiler de autos"]},
   resumos:{label:"Resúmenes",items:["Mapa de las 3 nubes","Tabla completa","Cheat sheet CLI"]}
 };
 function areaLabel(k){return lang==="en"?AREAS_EN[k].label:lang==="es"?AREAS_ES[k].label:AREAS[k].label}
@@ -4553,7 +4585,43 @@ var PLANTAS_EN=[
    "Dynamic pricing reads supply and demand per region — computed outside the ride’s path."],
   watch:["GPS lies and lags: smooth the position and tolerate drivers “teleporting” on the map.",
    "Two riders, one driver: acceptance needs a lock — the first tap wins.",
-   "Rain multiplies requests in one region only: scale per region, not the whole system."]}
+   "Rain multiplies requests in one region only: scale per region, not the whole system."]},
+ {title:"Ticket sales that survive the on-sale rush",
+  sub:"At 10 a.m. sales open and a hundred thousand people click the same seat. The system must admit the crowd without falling over, hold the seat of whoever is paying and guarantee each chair is sold exactly once.",
+  blocks:[["CDN","Event page, stadium map and photos served close by — the crowd reads without touching the application."],
+   ["Protection (WAF)","Scalper bots and on-sale attacks stopped at the edge."],
+   ["Virtual waiting room","The crowd is admitted in batches, in order: whoever arrived first buys first, without taking the site down."],
+   ["Login","Verified account and per-person limit: named tickets start here."],
+   ["Application","Seat choice, orders and the state of each purchase."],
+   ["Temporary hold","The seat is held for a few minutes while the customer pays — and returns on its own when time runs out (TTL)."],
+   ["Database","Confirmed sale with a uniqueness lock: the same seat never goes in twice."],
+   ["Order queue","Confirmed payment becomes a job in the queue; the customer’s screen does not wait for issuance."],
+   ["Worker","Issues the ticket with a signed QR, releases expired holds and prepares the notice."],
+   ["Email","Ticket, receipt and show reminder, without landing in spam."]],
+  decisions:["The on-sale is an announced peak: the waiting room turns an avalanche into an ordered queue — admitting in batches protects the database, which is where the seat is decided.",
+   "A seat has three states — free, held, sold. The TTL hold separates “I am paying” from “it is mine”, without locking the chair forever.",
+   "A ticket is a credential, not an image: signed, named QR. Transferring generates a new code and invalidates the old one, so a screenshot does not work twice."],
+  watch:["The hold expires mid-payment: before charging, confirm the seat still belongs to the customer — an approved charge with no seat becomes a refund and outrage.",
+   "A fair queue does not stop a scalper with a thousand accounts: per-document limits and the WAF do the part the queue cannot.",
+   "At the gate, the network drops: signed-QR validation must work offline and sync later, or the show queue stops."]},
+ {title:"Car rentals, from booking to return",
+  sub:"You book a category at a branch, not a specific car. Behind it: a fleet that moves between cities, rates that change by the day and a bill that only closes days after return, when fines and tolls arrive.",
+  blocks:[["Front door","Spreads traffic across healthy replicas."],
+   ["Search","City, date and category across every branch — heavy reading, fast answers."],
+   ["Application","Booking, contract, pickup and return: the state of each rental."],
+   ["Customer login","Account, verified driver’s license and MFA without storing passwords."],
+   ["Availability and pricing","How many cars of each category each branch has, and at what rate — without hitting the database on every search."],
+   ["Database","Bookings and fleet with transactions: the last unit of a category belongs to one customer only."],
+   ["Maps and location","Nearest branch, return in another city and the one-way fee."],
+   ["Files","Inspection photos at pickup and return, contract and license, by URL."],
+   ["Post-rental queue","Fines, tolls and damage arrive days later: they enter the queue, they do not block the return."],
+   ["Worker","Closes the invoice, releases the deposit, charges post-rental items and notifies the customer."]],
+  decisions:["You book category + branch + period, not a license plate: the concrete car is only chosen at pickup — that is what lets the fleet be reshuffled.",
+   "Availability is place × date range: returning in another city moves the inventory, and someone has to rebalance the fleet afterwards.",
+   "The rental does not end at return: fines and tolls arrive later, so contract, deposit and post-rental charging are part of the design."],
+  watch:["An availability cache lies for a few seconds: show it in search, but confirm in the transaction at checkout — the last unit cannot go to two people.",
+   "A car returned damaged, dirty or due for maintenance leaves circulation immediately: fleet state changes availability in real time.",
+   "Rates change between search and checkout: lock the price at booking or show how long it holds."]}
 ];
 var PLANTAS_ES=[
  {title:"E-commerce que aguanta la oferta",
@@ -4672,7 +4740,43 @@ var PLANTAS_ES=[
    "El precio dinámico es lectura de oferta y demanda por región — calculado fuera del camino del viaje."],
   watch:["El GPS miente y se atrasa: suaviza la posición y tolera conductores “teletransportándose” en el mapa.",
    "Dos pasajeros y un conductor: la aceptación necesita un bloqueo — el primer clic gana.",
-   "La lluvia multiplica pedidos en una sola región: escala por región, no todo el sistema."]}
+   "La lluvia multiplica pedidos en una sola región: escala por región, no todo el sistema."]},
+ {title:"Venta de entradas que aguanta la apertura de ventas",
+  sub:"A las 10 abre la venta y cien mil personas hacen clic en el mismo asiento. El sistema debe admitir a la multitud sin caerse, guardar el lugar de quien está pagando y garantizar que cada silla se venda una sola vez.",
+  blocks:[["CDN","Página del evento, mapa del estadio y fotos servidos de cerca — la multitud lee sin tocar la aplicación."],
+   ["Protección (WAF)","Robots de reventa y ataque en la apertura frenados en el borde."],
+   ["Sala de espera virtual","La multitud entra en lotes, en orden: quien llegó antes compra antes, sin tumbar el sitio."],
+   ["Login","Cuenta verificada y límite por persona: la entrada nominal empieza aquí."],
+   ["Aplicación","Elección del asiento, pedido y el estado de cada compra."],
+   ["Reserva temporal (hold)","El asiento queda guardado por minutos mientras el cliente paga — y vuelve solo si el tiempo se acaba (TTL)."],
+   ["Base de datos","Venta confirmada con bloqueo de unicidad: el mismo asiento no entra dos veces."],
+   ["Cola de pedidos","El pago confirmado se vuelve trabajo en la cola; la pantalla del cliente no espera la emisión."],
+   ["Worker","Emite la entrada con QR firmado, libera holds vencidos y prepara el aviso."],
+   ["Correo","Entrada, recibo y recordatorio del show, sin caer en spam."]],
+  decisions:["La apertura de ventas es un pico anunciado: la sala de espera convierte la avalancha en cola ordenada — admitir en lotes protege la base, que es donde se decide el asiento.",
+   "El asiento tiene tres estados — libre, guardado, vendido. El hold con TTL separa “estoy pagando” de “es mío”, sin bloquear la silla para siempre.",
+   "La entrada es credencial, no imagen: QR firmado y nominal. Transferir genera un código nuevo e invalida el anterior, así la captura no vale dos veces."],
+  watch:["El hold vence en medio del pago: antes de cobrar, confirma que el asiento sigue siendo del cliente — cobro aprobado sin asiento se vuelve reembolso e indignación.",
+   "La cola justa no impide al revendedor con mil cuentas: límite por documento y WAF hacen la parte que la cola no hace.",
+   "En la puerta, la red se cae: la validación del QR firmado debe funcionar offline y sincronizar después, o la fila del show se para."]},
+ {title:"Alquiler de autos, de la reserva a la devolución",
+  sub:"Reservas una categoría en una sucursal, no un auto específico. Detrás: flota que cambia de ciudad, tarifa que cambia por día y una cuenta que solo cierra días después de la devolución, cuando llegan multa y peaje.",
+  blocks:[["Puerta de entrada","Reparte el tráfico entre las réplicas sanas."],
+   ["Búsqueda","Ciudad, fecha y categoría sobre todas las sucursales — lectura pesada, respuesta rápida."],
+   ["Aplicación","Reserva, contrato, retiro y devolución: el estado de cada alquiler."],
+   ["Login del cliente","Cuenta, licencia verificada y MFA sin guardar contraseñas."],
+   ["Disponibilidad y tarifa","Cuántos autos de cada categoría hay en cada sucursal, y a qué precio — sin golpear la base en cada búsqueda."],
+   ["Base de datos","Reservas y flota con transacción: la última unidad de la categoría es de un solo cliente."],
+   ["Mapas y ubicación","Sucursal más cercana, devolución en otra ciudad y la tasa de retorno."],
+   ["Archivos","Fotos de la inspección al retirar y al devolver, contrato y licencia, por URL."],
+   ["Cola post-alquiler","Multa, peaje y daño llegan días después: entran en la cola, no traban la devolución."],
+   ["Worker","Cierra la factura, libera la caución, cobra el post-alquiler y avisa al cliente."]],
+  decisions:["Se reserva categoría + sucursal + periodo, no la placa: el auto concreto solo se elige al retirar — eso es lo que permite reacomodar la flota.",
+   "La disponibilidad es lugar × intervalo de fechas: devolver en otra ciudad mueve el inventario, y alguien debe rebalancear la flota después.",
+   "El alquiler no termina en la devolución: multa y peaje llegan después, así que contrato, caución y cobro posterior forman parte del diseño."],
+  watch:["La caché de disponibilidad miente por segundos: muéstrala en la búsqueda, pero confirma en la transacción al cerrar — la última unidad no puede ir para dos.",
+   "Auto devuelto dañado, sucio o en mantenimiento sale de circulación al instante: el estado de la flota cambia la disponibilidad en tiempo real.",
+   "La tarifa cambia entre la búsqueda y el cierre: bloquea el precio en la reserva o muestra hasta cuándo vale."]}
 ];
 function locPlanta(i){
   var p=PLANTAS[i];
@@ -4700,7 +4804,7 @@ var STATIC_EN=[
  ["#hm-dict-foot",0,"Like the Rosetta Stone, which carried the same text in three scripts: here, the same system appears in three cloud “dialects” — and one helps you decipher the other."],
  ["#hm-s1",0,"equivalent-service lessons, AWS ⇄ Azure, plus the live AWS EKS ⇄ Azure AKS animation"],
  ["#hm-s2",0,"main services in the three-cloud map, searchable by any name"],
- ["#hm-s3",0,"architecture blueprints — e-commerce, payments, vacation rentals and more — block by block"],
+ ["#hm-s3",0,"architecture blueprints — e-commerce, payments, tickets, car rentals and more — block by block"],
  ["#hm-s4",0,"bonus system design lessons using those same services"],
  ["#hm-why-title",0,"Why it exists"],
  ["#hm-why-p1",0,"The big clouds sell, deep down, <b>the same blocks</b>: a place to run the application, a place to store files, a database, a queue, a private network. What changes is the label — and the label is what stalls whoever switches clouds, joins a company with another stack or studies for a new certification."],
@@ -4738,8 +4842,8 @@ var STATIC_EN=[
  ["#hm-i2-d",0,"Equivalence quiz and architecture challenges: given the store’s problem, which block solves it — and what is it called in each cloud?"],
  ["#hm-i2-c",0,"10 + 9 questions"],
  ["#hm-i3-n",0,"Blueprints"],
- ["#hm-i3-d",0,"Ready-made architectures — e-commerce, payments, Airbnb-style rentals, chat, streaming and more — read block by block, with each cloud’s service at every step."],
- ["#hm-i3-c",0,"7 systems"],
+ ["#hm-i3-d",0,"Ready-made architectures — e-commerce, payments, Uber-style rides, tickets, car rentals and more — read block by block, with each cloud’s service at every step."],
+ ["#hm-i3-c",0,"9 systems"],
  ["#hm-i4-n",0,"Cheat sheets"],
  ["#hm-i4-d",0,"For everyday lookup: map of the main services across the three clouds, full equivalence table and the aws ⇄ az command cheat sheet."],
  ["#hm-i4-c",0,"quick lookup"],
@@ -4757,7 +4861,7 @@ var STATIC_EN=[
  [".gcp-soon > span:last-child",0,"<b>Google Cloud has joined the map.</b> In Cheat sheets, the main services now appear in all three clouds: AWS ⇄ Azure ⇄ Google Cloud. In the lessons and blueprints, the comparison is still AWS ⇄ Azure for now — the third column comes later."],
  [".area-card b",0,"Learn"],[".area-card span",0,"The main track: the 6 equivalent-service lessons and the AWS EKS ⇄ Azure AKS animation — plus, as a bonus, applied system design."],
  [".area-card b",1,"Practice"],[".area-card span",1,"Equivalence quiz and architecture challenges: given the problem, which block solves it?"],
- [".area-card b",2,"Blueprints"],[".area-card span",2,"Ready-made architectures — e-commerce, payments, rentals, chat, streaming… — block by block, in both clouds."],
+ [".area-card b",2,"Blueprints"],[".area-card span",2,"Ready-made architectures — e-commerce, payments, rides, tickets, car rentals… — block by block, in both clouds."],
  [".area-card b",3,"Cheat sheets"],[".area-card span",3,"Map of the main services across the three clouds, full equivalence table and the aws ⇄ az command cheat sheet."],
  ["#view-aprender .hero h1",0,"You already know <span class=\"a\">AWS</span>?<br>Then you already know half of <span class=\"z\">Azure</span>."],
  ["#view-aprender .hero p",0,"Both clouds sell the <b>same building blocks</b> under different names: managed Kubernetes, virtual machine, object storage, serverless functions… Here each lesson shows <b>the same problem</b> solved on both sides, step by step — just like how you learned SQL: by watching it happen. Once the blocks feel familiar, the <b>bonus system design track</b> shows how to combine them — cache, queue, replica, CDN — using those same services in both clouds."],
@@ -4840,7 +4944,7 @@ var STATIC_ES=[
  ["#hm-dict-foot",0,"Como la Piedra de Rosetta, que traía el mismo texto en tres escrituras: aquí, el mismo sistema aparece en tres “dialectos” de nube — y uno ayuda a descifrar el otro."],
  ["#hm-s1",0,"lecciones de servicios equivalentes AWS ⇄ Azure, más la animación AWS EKS ⇄ Azure AKS en vivo"],
  ["#hm-s2",0,"servicios principales en el mapa de las tres nubes, con búsqueda por cualquier nombre"],
- ["#hm-s3",0,"planos de arquitectura — e-commerce, pagos, alquiler por temporada y más — bloque a bloque"],
+ ["#hm-s3",0,"planos de arquitectura — e-commerce, pagos, entradas, alquiler de autos y más — bloque a bloque"],
  ["#hm-s4",0,"lecciones bonus de system design usando esos mismos servicios"],
  ["#hm-why-title",0,"Por qué existe"],
  ["#hm-why-p1",0,"Las grandes nubes venden, en el fondo, <b>los mismos bloques</b>: un lugar para correr la aplicación, uno para guardar archivos, una base de datos, una cola, una red privada. Lo que cambia es la etiqueta — y la etiqueta es lo que traba a quien cambia de nube, entra a una empresa con otro stack o estudia para una certificación nueva."],
@@ -4878,8 +4982,8 @@ var STATIC_ES=[
  ["#hm-i2-d",0,"Quiz de equivalencias y desafíos de arquitectura: dado el problema de la tienda, ¿qué bloque lo resuelve — y cómo se llama en cada nube?"],
  ["#hm-i2-c",0,"10 + 9 preguntas"],
  ["#hm-i3-n",0,"Planos"],
- ["#hm-i3-d",0,"Arquitecturas listas — e-commerce, pagos, alquiler tipo Airbnb, chat, streaming y más — leídas bloque a bloque, con el servicio de cada nube en cada etapa."],
- ["#hm-i3-c",0,"7 sistemas"],
+ ["#hm-i3-d",0,"Arquitecturas listas — e-commerce, pagos, viajes tipo Uber, entradas, alquiler de autos y más — leídas bloque a bloque, con el servicio de cada nube en cada etapa."],
+ ["#hm-i3-c",0,"9 sistemas"],
  ["#hm-i4-n",0,"Resúmenes"],
  ["#hm-i4-d",0,"Para consultar en el día a día: mapa de los servicios principales en las tres nubes, tabla completa de equivalencias y cheat sheet de los comandos aws ⇄ az."],
  ["#hm-i4-c",0,"consulta rápida"],
@@ -4897,7 +5001,7 @@ var STATIC_ES=[
  [".gcp-soon > span:last-child",0,"<b>Google Cloud ya entró al mapa.</b> En Resúmenes, los servicios principales aparecen en las tres nubes: AWS ⇄ Azure ⇄ Google Cloud. En las lecciones y en los planos, la comparación sigue AWS ⇄ Azure por ahora — la tercera columna llega después."],
  [".area-card b",0,"Aprender"],[".area-card span",0,"La ruta principal: las 6 lecciones de servicios equivalentes y la animación AWS EKS ⇄ Azure AKS — y, de bonus, system design aplicado."],
  [".area-card b",1,"Práctica"],[".area-card span",1,"Quiz de equivalencias y desafíos de arquitectura: dado el problema, ¿qué bloque lo resuelve?"],
- [".area-card b",2,"Planos"],[".area-card span",2,"Arquitecturas listas — e-commerce, pagos, alquiler, chat, streaming… — bloque a bloque, en las dos nubes."],
+ [".area-card b",2,"Planos"],[".area-card span",2,"Arquitecturas listas — e-commerce, pagos, viajes, entradas, alquiler de autos… — bloque a bloque, en las dos nubes."],
  [".area-card b",3,"Resúmenes"],[".area-card span",3,"Mapa de los servicios principales en las tres nubes, tabla completa de equivalencias y cheat sheet de los comandos aws ⇄ az."],
  ["#view-aprender .hero h1",0,"¿Ya sabes <span class=\"a\">AWS</span>?<br>Entonces ya sabes mitad de <span class=\"z\">Azure</span>."],
  ["#view-aprender .hero p",0,"Las dos nubes venden los <b>mismos bloques</b> con nombres distintos: Kubernetes gestionado, máquina virtual, almacenamiento de objetos, funciones serverless… Aquí cada lección muestra <b>el mismo problema</b> resuelto de los dos lados, paso a paso — igual que como aprendiste SQL: mirándolo pasar. Cuando los bloques ya suenen familiares, la <b>ruta bonus de system design</b> muestra cómo combinarlos — caché, cola, réplica, CDN — usando esos mismos servicios en las dos nubes."],
