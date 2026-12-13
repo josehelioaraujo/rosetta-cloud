@@ -1,0 +1,53 @@
+# Changelog
+
+All notable changes to Rosetta Cloud are documented here.
+Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
+
+## [2.1] — 2026-12-13
+
+### Added
+- Clickable changelog: the version number in the sidebar and footer opens the full version history, in English, Português, and Español.
+
+## [2.0] — 2026-12-13
+
+### Added
+- AI services folder: AWS Bedrock ⇄ Azure OpenAI, AWS SageMaker ⇄ Azure Machine Learning, facial recognition, document intelligence, and speech.
+- AI blueprints folder, separate from system blueprints: RAG assistant, AI support agent, and intelligent document processing.
+- Open-source folder: PostgreSQL, Redis/Valkey, Kafka, Prometheus/Grafana, and their managed equivalents.
+- Observability folder: logs, traces with OpenTelemetry, and alerts.
+- NoSQL lesson (AWS DynamoDB ⇄ Azure Cosmos DB) and explicit database engines: PostgreSQL, MySQL, and SQL Server.
+- Map and table grew to 53 equivalences; architecture challenges grew to 14.
+- Version number shown in the sidebar and footer.
+
+## [1.4] — 2026-12-13
+
+### Added
+- Ticket sales blueprint: virtual waiting room, anti-scalper WAF, seat holds with TTL, and signed QR tickets.
+- Car rental blueprint: category-based booking, one-way returns, inspection photos, and post-rental charges.
+- Blueprints grew from 7 to 9 systems.
+
+## [1.3] — 2026-12-13
+
+### Added
+- Messaging, email, database, and security services: AWS SES ⇄ Azure Communication Services, push notifications, WebSockets, search, distributed relational databases, data warehouse, user login, WAF, KMS, and threat detection.
+- Map grew to 35 services, table to 36 equivalences, and challenges to 9.
+
+## [1.2] — 2026-12-13
+
+### Added
+- Blueprints for payment systems, Airbnb-style vacation rentals, social media feed, and Uber-style rides and deliveries (7 total).
+- Spanish as a third language (PT-BR / EN / ES), covering the whole site.
+
+## [1.1] — 2026-12-13
+
+### Changed
+- Recentred the site on equivalent cloud services as the main track, with system design as the bonus/application track.
+- Project homepage explaining the purpose, with author signature and GitHub link.
+- Three-cloud service map: AWS ⇄ Azure ⇄ Google Cloud.
+- Cloud name before the service everywhere (AWS EKS ⇄ Azure AKS), without duplicating names that already carry the cloud.
+
+## [1.0] — 2026-12-13
+
+### Added
+- Launch: interactive AWS ⇄ Azure equivalence lessons, EKS ⇄ AKS animation, service map, equivalence table, quiz, architecture challenges, blueprints, and CLI cheat sheet.
+- Published on GitHub under the MIT License and deployed on Vercel at rosetta-cloud.vercel.app.

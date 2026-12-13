@@ -1034,6 +1034,65 @@ button.brand{background:none;border:0;padding:4px 2px;color:var(--ink);text-alig
   .hm-index-row .ct{margin-left:auto}
   .hm-ctas .hm-btn{flex:1;justify-content:center}
 }
+
+/* ================= changelog: histórico de versões ================= */
+.version-btn{background:none;border:0;padding:4px 6px;margin:-4px -6px;color:var(--muted);
+  font-family:"IBM Plex Mono",monospace;font-size:11.5px;border-radius:8px;text-align:left;
+  min-height:32px;display:inline-flex;align-items:center;gap:6px}
+.version-btn:hover{background:var(--paper2);color:var(--ink);text-decoration:underline;
+  text-underline-offset:3px}
+.version-btn .cl-arrow{font-weight:700;color:var(--teal-dark)}
+#side-version{margin:10px 4px 0}
+footer .version-btn{font-size:12.5px}
+#changelog{border:1.5px solid var(--ink);border-radius:18px;background:var(--paper);color:var(--ink);
+  width:min(700px,calc(100vw - 28px));max-height:min(88dvh,900px);padding:0;overflow:hidden;
+  box-shadow:6px 6px 0 var(--ink)}
+#changelog::backdrop{background:rgba(34,39,31,.5);backdrop-filter:blur(3px)}
+.cl-scroll{overflow-y:auto;max-height:min(88dvh,900px);
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.cl-head{position:sticky;top:0;z-index:2;background:var(--paper);padding:22px 26px 16px;
+  border-bottom:1.5px solid var(--line);display:flex;gap:16px;align-items:flex-start}
+.cl-head h2{margin:10px 0 6px;font-size:clamp(26px,4vw,34px);letter-spacing:-.03em;line-height:1.05}
+.cl-head p{margin:0;font-family:"IBM Plex Mono",monospace;font-size:13px;line-height:1.7;color:var(--muted)}
+.cl-close{margin-left:auto;flex:none;width:42px;height:42px;border:1.5px solid var(--ink);
+  background:var(--card);border-radius:11px;box-shadow:2.5px 2.5px 0 var(--ink);
+  font-size:16px;font-weight:800;display:grid;place-items:center;color:var(--ink)}
+.cl-close:hover{background:#f7f3e4}
+.cl-list{padding:8px 26px 26px}
+.cl-entry{position:relative;padding:20px 0 20px 30px;border-bottom:1.5px dashed #cfc7a8}
+.cl-entry:last-child{border-bottom:0}
+.cl-entry::before{content:"";position:absolute;left:7px;top:34px;bottom:-22px;
+  border-left:1.5px dashed #cfc7a8}
+.cl-entry:last-child::before{display:none}
+.cl-dot{position:absolute;left:0;top:24px;width:15px;height:15px;border-radius:50%;
+  border:1.5px solid var(--ink);background:var(--card)}
+.cl-entry.current .cl-dot{background:var(--green)}
+.cl-meta{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.cl-ver{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:14px;
+  background:var(--dark);color:#fff;border-radius:8px;padding:3px 10px}
+.cl-entry.current .cl-ver{background:var(--green);color:var(--ink);
+  border:1.5px solid var(--ink);box-shadow:2px 2px 0 var(--ink);padding:2px 9px}
+.cl-date{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--muted)}
+.cl-tag{font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:600;letter-spacing:.1em;
+  text-transform:uppercase;border:1.5px solid var(--ink);border-radius:20px;padding:2px 9px}
+.cl-tag.novo{background:var(--green)} .cl-tag.conteudo{background:var(--lav)}
+.cl-tag.melhoria{background:var(--amber)} .cl-tag.lancamento{background:var(--pink)}
+.cl-now{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;color:var(--teal-dark)}
+.cl-entry h3{margin:10px 0 8px;font-size:20px;letter-spacing:-.02em;line-height:1.25}
+.cl-entry ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.cl-entry li{font-size:14.5px;line-height:1.55;color:#39443e;padding-left:17px;position:relative}
+.cl-entry li::before{content:"";position:absolute;left:0;top:8px;width:7px;height:7px;
+  border-radius:2px;background:var(--teal)}
+.cl-entry li b{color:var(--ink)}
+@media (max-width:560px){
+  .cl-head{padding:18px 18px 14px}
+  .cl-list{padding:4px 18px 20px}
+  .cl-entry{padding-left:26px}
+}
+@media (prefers-reduced-motion:no-preference){
+  #changelog[open]{animation:cl-in .22s ease}
+  @keyframes cl-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+}
 </style>
 </head>
 <body>
@@ -1067,7 +1126,7 @@ button.brand{background:none;border:0;padding:4px 2px;color:var(--ink);text-alig
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <p id="side-version" style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--muted);margin:12px 4px 0">Rosetta Cloud · versão 2.0</p>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
   <div class="side-lang-wrap">
     <div id="side-lang-menu" hidden role="menu" aria-label="Idioma / Language / Idioma">
       <button type="button" data-lang="pt" role="menuitemradio" aria-checked="true"><span>Português (Brasil)</span><span class="lang-check">✓</span></button>
@@ -1682,10 +1741,24 @@ button.brand{background:none;border:0;padding:4px 2px;color:var(--ink);text-alig
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, dois nomes.</span>
     <span>Para aprofundar: <a href="https://devopsity.com/blog/aws-vs-azure-a-detailed-comparison-of-container-deployment-strategies/" target="_blank" rel="noopener">comparativo de containers AWS × Azure</a> · visual inspirado em <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a></span>
-    <span id="app-version">Rosetta Cloud · versão 2.0</span>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a></span>
   </footer>
 </main>
+
+<dialog id="changelog" aria-labelledby="changelog-title">
+  <div class="cl-scroll">
+    <div class="cl-head">
+      <div>
+        <span class="pill green" id="changelog-kicker">Histórico de versões</span>
+        <h2 id="changelog-title">Changelog</h2>
+        <p id="changelog-sub">O que entrou em cada versão do Rosetta Cloud, da mais nova para a primeira.</p>
+      </div>
+      <button class="cl-close" id="changelog-close" type="button" aria-label="Fechar changelog">✕</button>
+    </div>
+    <div class="cl-list" id="changelog-list"></div>
+  </div>
+</dialog>
 
 <script>
 "use strict";
@@ -3917,7 +3990,7 @@ var T_ES={
 "Com IA":"Con IA",
 "arquiteturas clássicas, bloco a bloco":"arquitecturas clásicas, bloque a bloque",
 "o modelo entra no desenho: RAG, agente e documentos":"el modelo entra en el diseño: RAG, agente y documentos",
-"versão 2.0":"versión 2.0"
+"versão 2.1 · Changelog":"versión 2.1 · Changelog"
 };
 
 var AREAS_EN={
@@ -6199,7 +6272,7 @@ var STATIC_EN=[
  ["#view-cheat .sec-head p",0,"Everyday commands in both dialects. Notice the pattern: <b>aws &lt;service&gt; &lt;verb&gt;</b> on one side, <b>az &lt;service&gt; &lt;verb&gt;</b> on the other."],
  ["footer > span",0,"Made for learning by comparing: same concept, two names."],
  ["footer > span",1,"To go deeper: <a href=\"https://devopsity.com/blog/aws-vs-azure-a-detailed-comparison-of-container-deployment-strategies/\" target=\"_blank\" rel=\"noopener\">AWS × Azure container comparison</a> · visuals inspired by <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a>"],
- ["#app-version",0,"Rosetta Cloud · version 2.0"]
+ ["#app-version",0,"Rosetta Cloud · version 2.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"]
 ];
 /* textos fijos del HTML en español: mismo orden que STATIC_EN */
 var STATIC_ES=[
@@ -6341,7 +6414,7 @@ var STATIC_ES=[
  ["#view-cheat .sec-head p",0,"Los comandos del día a día en los dos dialectos. Fíjate en el patrón: <b>aws &lt;servicio&gt; &lt;verbo&gt;</b> de un lado, <b>az &lt;servicio&gt; &lt;verbo&gt;</b> del otro."],
  ["footer > span",0,"Hecho para estudiar comparando: mismo concepto, dos nombres."],
  ["footer > span",1,"Para profundizar: <a href=\"https://devopsity.com/blog/aws-vs-azure-a-detailed-comparison-of-container-deployment-strategies/\" target=\"_blank\" rel=\"noopener\">comparativo de contenedores AWS × Azure</a> · visual inspirado en <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a>"],
- ["#app-version",0,"Rosetta Cloud · versión 2.0"]
+ ["#app-version",0,"Rosetta Cloud · versión 2.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"]
 ];
 var STATIC_ATTRS_ES=[
  ["#map-search","placeholder","Busca un servicio… ej. bedrock, ses, cognito, cola, waf, base de datos"],
@@ -6428,7 +6501,8 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").textContent="Rosetta Cloud · "+t("versão 2.0","version 2.0");
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.1 · Changelog","version 2.1 · Changelog")+
+    ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   $("side-lang-label").textContent=lang==="en"?"English":lang==="es"?"Español":"Português";
   $("lang-pt").setAttribute("aria-pressed",lang==="pt"?"true":"false");
@@ -6576,12 +6650,159 @@ function applyLang(next){
   renderSdStep();
   renderQuiz();
   renderSidebar();
+  renderChangelog();
+}
+
+/* ================= changelog: histórico de versões ================= */
+var CHANGELOG_TAGS={
+  novo:{pt:"Novo",en:"New",es:"Nuevo"},
+  conteudo:{pt:"Conteúdo",en:"Content",es:"Contenido"},
+  melhoria:{pt:"Melhoria",en:"Improvement",es:"Mejora"},
+  lancamento:{pt:"Lançamento",en:"Launch",es:"Lanzamiento"}
+};
+var CHANGELOG=[
+{v:"2.1",tag:"novo",
+ date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
+ title:{pt:"Changelog clicável",en:"Clickable changelog",es:"Changelog clicable"},
+ items:{
+  pt:["<b>Histórico de versões</b> ao clicar no número da versão, na barra lateral ou no rodapé.",
+      "Cada versão com <b>data, resumo e o que entrou</b> — nos três idiomas."],
+  en:["<b>Version history</b> when you click the version number, in the sidebar or the footer.",
+      "Each version with <b>date, summary and what shipped</b> — in all three languages."],
+  es:["<b>Historial de versiones</b> al hacer clic en el número de versión, en la barra lateral o en el pie.",
+      "Cada versión con <b>fecha, resumen y lo que entró</b> — en los tres idiomas."]}},
+{v:"2.0",tag:"conteudo",
+ date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
+ title:{pt:"IA, open source e observabilidade",
+        en:"AI, open source and observability",
+        es:"IA, open source y observabilidad"},
+ items:{
+  pt:["Pastas <b>Serviços de IA</b> — 5 lições: AWS Bedrock ⇄ Azure OpenAI, AWS SageMaker ⇄ Azure Machine Learning, reconhecimento facial, documentos e áudio — e <b>Blueprints com IA</b>: assistente com RAG, agente de atendimento e documentos inteligentes.",
+      "Pastas <b>Open Source</b> (PostgreSQL, Redis/Valkey, Kafka, Prometheus/Grafana) e <b>Observabilidade</b> (logs, traces com OpenTelemetry e alertas).",
+      "Lição <b>NoSQL</b> AWS DynamoDB ⇄ Azure Cosmos DB e os motores <b>PostgreSQL, MySQL e SQL Server</b> explícitos.",
+      "Mapa e tabela com <b>53 equivalências</b>, 14 desafios e o número de versão no site."],
+  en:["<b>AI services</b> folder — 5 lessons: AWS Bedrock ⇄ Azure OpenAI, AWS SageMaker ⇄ Azure Machine Learning, face recognition, documents and audio — and <b>AI blueprints</b>: RAG assistant, support agent and smart documents.",
+      "<b>Open source</b> folder (PostgreSQL, Redis/Valkey, Kafka, Prometheus/Grafana) and <b>Observability</b> (logs, traces with OpenTelemetry and alerts).",
+      "<b>NoSQL</b> lesson AWS DynamoDB ⇄ Azure Cosmos DB, with the <b>PostgreSQL, MySQL and SQL Server</b> engines spelled out.",
+      "Map and table up to <b>53 equivalences</b>, 14 challenges and the version number on the site."],
+  es:["Carpetas <b>Servicios de IA</b> — 5 lecciones: AWS Bedrock ⇄ Azure OpenAI, AWS SageMaker ⇄ Azure Machine Learning, reconocimiento facial, documentos y audio — y <b>Planos con IA</b>: asistente con RAG, agente de atención y documentos inteligentes.",
+      "Carpetas <b>Open Source</b> (PostgreSQL, Redis/Valkey, Kafka, Prometheus/Grafana) y <b>Observabilidad</b> (logs, traces con OpenTelemetry y alertas).",
+      "Lección <b>NoSQL</b> AWS DynamoDB ⇄ Azure Cosmos DB y los motores <b>PostgreSQL, MySQL y SQL Server</b> explícitos.",
+      "Mapa y tabla con <b>53 equivalencias</b>, 14 desafíos y el número de versión en el sitio."]}},
+{v:"1.5",tag:"conteudo",
+ date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
+ title:{pt:"9 blueprints de sistema",en:"9 system blueprints",es:"9 planos de sistema"},
+ items:{
+  pt:["<b>Venda de ingressos</b>: sala de espera virtual, reserva temporária de assento com expiração e ingresso com QR assinado.",
+      "<b>Aluguel de carros</b>: reserva por categoria e agência, devolução em outra cidade e preço dinâmico."],
+  en:["<b>Ticket sales</b>: virtual waiting room, temporary seat holds with expiry and signed-QR tickets.",
+      "<b>Car rentals</b>: booking by category and branch, return in another city and dynamic pricing."],
+  es:["<b>Venta de entradas</b>: sala de espera virtual, reserva temporal de asiento con expiración y entrada con QR firmado.",
+      "<b>Alquiler de autos</b>: reserva por categoría y agencia, devolución en otra ciudad y precio dinámico."]}},
+{v:"1.4",tag:"conteudo",
+ date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
+ title:{pt:"Mensageria, e-mail, dados e segurança",
+        en:"Messaging, email, data and security",
+        es:"Mensajería, correo, datos y seguridad"},
+ items:{
+  pt:["Mapa de <b>25 para 35 serviços</b>: e-mail (AWS SES ⇄ Azure Communication Services), push, WebSockets, busca, banco distribuído, data warehouse, login de usuários, WAF, KMS e detecção de ameaças.",
+      "Tabela com <b>36 equivalências</b>, 3 cards novos no cheat sheet, quiz atualizado e <b>4 desafios novos</b> — e os blueprints usando os serviços novos.",
+      "Onde o Google Cloud <b>não tem equivalente nativo</b> (e-mail), o site diz isso em vez de forçar o par."],
+  en:["Map from <b>25 to 35 services</b>: email (AWS SES ⇄ Azure Communication Services), push, WebSockets, search, distributed database, data warehouse, user login, WAF, KMS and threat detection.",
+      "Table with <b>36 equivalences</b>, 3 new cheat-sheet cards, updated quiz and <b>4 new challenges</b> — with blueprints using the new services.",
+      "Where Google Cloud has <b>no native equivalent</b> (email), the site says so instead of forcing the pair."],
+  es:["Mapa de <b>25 a 35 servicios</b>: correo (AWS SES ⇄ Azure Communication Services), push, WebSockets, búsqueda, base distribuida, data warehouse, login de usuarios, WAF, KMS y detección de amenazas.",
+      "Tabla con <b>36 equivalencias</b>, 3 tarjetas nuevas en el cheat sheet, quiz actualizado y <b>4 desafíos nuevos</b> — y los planos usando los servicios nuevos.",
+      "Donde Google Cloud <b>no tiene equivalente nativo</b> (correo), el sitio lo dice en vez de forzar el par."]}},
+{v:"1.3",tag:"conteudo",
+ date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
+ title:{pt:"7 blueprints e espanhol",en:"7 blueprints and Spanish",es:"7 planos y español"},
+ items:{
+  pt:["Blueprints de <b>pagamentos</b>, <b>aluguel por temporada</b> tipo Airbnb, <b>feed de rede social</b> e <b>corridas e entregas</b> tipo Uber.",
+      "<b>Espanhol</b> como terceiro idioma — o site inteiro em PT-BR, English e Español."],
+  en:["Blueprints for <b>payments</b>, Airbnb-style <b>vacation rentals</b>, <b>social feed</b> and Uber-style <b>rides &amp; delivery</b>.",
+      "<b>Spanish</b> as the third language — the whole site in PT-BR, English and Español."],
+  es:["Planos de <b>pagos</b>, <b>alquiler por temporada</b> tipo Airbnb, <b>feed de red social</b> y <b>viajes y entregas</b> tipo Uber.",
+      "<b>Español</b> como tercer idioma — todo el sitio en PT-BR, English y Español."]}},
+{v:"1.2",tag:"melhoria",
+ date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
+ title:{pt:"Página inicial, autoria e nomes completos",
+        en:"Home page, authorship and full names",
+        es:"Página inicial, autoría y nombres completos"},
+ items:{
+  pt:["Página inicial explicando <b>o projeto e o propósito</b>, com três caminhos de entrada e a autoria de <b>Hélio Andrade</b> com link do GitHub.",
+      "A nuvem antes do serviço em todo o site: <b>AWS EKS ⇄ Azure AKS ⇄ Google GKE</b>, sem confundir."],
+  en:["Home page explaining <b>the project and its purpose</b>, with three entry paths and authorship by <b>Hélio Andrade</b> with a GitHub link.",
+      "The cloud before the service across the site: <b>AWS EKS ⇄ Azure AKS ⇄ Google GKE</b>, no confusion."],
+  es:["Página inicial explicando <b>el proyecto y su propósito</b>, con tres caminos de entrada y la autoría de <b>Hélio Andrade</b> con enlace a GitHub.",
+      "La nube antes que el servicio en todo el sitio: <b>AWS EKS ⇄ Azure AKS ⇄ Google GKE</b>, sin confundir."]}},
+{v:"1.1",tag:"melhoria",
+ date:{pt:"12 dez 2026",en:"Dec 12, 2026",es:"12 dic 2026"},
+ title:{pt:"Estrutura de curso e bônus de system design",
+        en:"Course structure and system-design bonus",
+        es:"Estructura de curso y bonus de system design"},
+ items:{
+  pt:["Áreas <b>Aprender, Prática, Plantas e Resumos</b>, pastas de módulos na barra lateral e <b>PT-BR ⇄ English</b>.",
+      "Bônus de <b>system design</b> com 6 lições animadas, 3 blueprints (e-commerce, chat e streaming) e o mapa com o <b>Google Cloud</b>.",
+      "Animação <b>AWS EKS ⇄ Azure AKS</b>: a mesma loja nos dois clusters, em 5 cenas — pod caindo, recuperação e escala de 2 para 5 réplicas."],
+  en:["<b>Learn, Practice, Blueprints and Cheat sheets</b> areas, module folders in the sidebar and <b>PT-BR ⇄ English</b>.",
+      "<b>System design</b> bonus with 6 animated lessons, 3 blueprints (e-commerce, chat and streaming) and the map with <b>Google Cloud</b>.",
+      "<b>AWS EKS ⇄ Azure AKS</b> animation: the same store in both clusters, in 5 scenes — a pod falling, recovery and scaling from 2 to 5 replicas."],
+  es:["Áreas <b>Aprender, Práctica, Planos y Resúmenes</b>, carpetas de módulos en la barra lateral y <b>PT-BR ⇄ English</b>.",
+      "Bonus de <b>system design</b> con 6 lecciones animadas, 3 planos (e-commerce, chat y streaming) y el mapa con <b>Google Cloud</b>.",
+      "Animación <b>AWS EKS ⇄ Azure AKS</b>: la misma tienda en los dos clústeres, en 5 escenas — pod cayendo, recuperación y escala de 2 a 5 réplicas."]}},
+{v:"1.0",tag:"lancamento",
+ date:{pt:"12 dez 2026",en:"Dec 12, 2026",es:"12 dic 2026"},
+ title:{pt:"Primeira versão do Rosetta Cloud",
+        en:"First version of Rosetta Cloud",
+        es:"Primera versión de Rosetta Cloud"},
+ items:{
+  pt:["6 lições de equivalência: <b>AWS EKS ⇄ Azure AKS</b>, EC2 ⇄ VM, S3 ⇄ Blob Storage, Lambda ⇄ Functions, RDS ⇄ Azure SQL e VPC ⇄ VNet.",
+      "Mapa de <b>25 equivalências</b>, quiz de 10 perguntas e cheat sheet dos comandos <b>aws ⇄ az</b>.",
+      "Publicado no <b>GitHub</b> e no ar na <b>Vercel</b>."],
+  en:["6 equivalence lessons: <b>AWS EKS ⇄ Azure AKS</b>, EC2 ⇄ VM, S3 ⇄ Blob Storage, Lambda ⇄ Functions, RDS ⇄ Azure SQL and VPC ⇄ VNet.",
+      "Map of <b>25 equivalences</b>, a 10-question quiz and an <b>aws ⇄ az</b> command cheat sheet.",
+      "Published on <b>GitHub</b> and live on <b>Vercel</b>."],
+  es:["6 lecciones de equivalencia: <b>AWS EKS ⇄ Azure AKS</b>, EC2 ⇄ VM, S3 ⇄ Blob Storage, Lambda ⇄ Functions, RDS ⇄ Azure SQL y VPC ⇄ VNet.",
+      "Mapa de <b>25 equivalencias</b>, quiz de 10 preguntas y cheat sheet de comandos <b>aws ⇄ az</b>.",
+      "Publicado en <b>GitHub</b> y en línea en <b>Vercel</b>."]}}
+];
+function renderChangelog(){
+  var L=lang==="en"?"en":lang==="es"?"es":"pt";
+  $("changelog-kicker").textContent=
+    L==="en"?"Version history":L==="es"?"Historial de versiones":"Histórico de versões";
+  $("changelog-sub").textContent=
+    L==="en"?"What shipped in each Rosetta Cloud version, from the newest to the first.":
+    L==="es"?"Lo que entró en cada versión de Rosetta Cloud, de la más nueva a la primera.":
+    "O que entrou em cada versão do Rosetta Cloud, da mais nova para a primeira.";
+  $("changelog-close").setAttribute("aria-label",
+    L==="en"?"Close changelog":L==="es"?"Cerrar changelog":"Fechar changelog");
+  var now=L==="en"?"● current":L==="es"?"● actual":"● atual";
+  $("changelog-list").innerHTML=CHANGELOG.map(function(e,i){
+    return '<article class="cl-entry'+(i===0?" current":"")+'">'+
+      '<span class="cl-dot" aria-hidden="true"></span>'+
+      '<div class="cl-meta"><span class="cl-ver">v'+e.v+'</span>'+
+      '<span class="cl-date">'+e.date[L]+'</span>'+
+      '<span class="cl-tag '+e.tag+'">'+CHANGELOG_TAGS[e.tag][L]+'</span>'+
+      (i===0?'<span class="cl-now">'+now+'</span>':"")+'</div>'+
+      '<h3>'+e.title[L]+'</h3>'+
+      '<ul>'+e.items[L].map(function(it){return '<li>'+it+'</li>'}).join("")+'</ul>'+
+      '</article>';
+  }).join("");
+}
+function initChangelog(){
+  var dlg=$("changelog");
+  function open(){renderChangelog();if(!dlg.open)dlg.showModal()}
+  $("side-version").addEventListener("click",open);
+  $("app-version").addEventListener("click",open);
+  $("changelog-close").addEventListener("click",function(){dlg.close()});
+  dlg.addEventListener("click",function(e){if(e.target===dlg)dlg.close()});
 }
 
 /* ================= início ================= */
 captureStatic();
 renderLesson();renderChips();renderMap();renderTable();newQuiz();renderCheat();initAnim();initSd();
-renderDesafio();renderPlanta();initSidebar();
+renderDesafio();renderPlanta();initSidebar();initChangelog();renderChangelog();
 activateItem("inicio",AREAS.inicio.items[0]);
 renderSidebar();
 </script>

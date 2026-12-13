@@ -1,6 +1,6 @@
 # Rosetta Cloud
 
-**Version 2.0** · **Versão 2.0**
+**Version 2.1** · **Versão 2.1** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
@@ -147,6 +147,7 @@ The site is a static page, so it deploys anywhere. It is set up for **Vercel**:
 ```text
 rosetta-cloud/
 ├── index.html   # the entire site: course, animations, quiz, blueprints, reference
+├── CHANGELOG.md # version history
 └── README.md    # this file
 ```
 
