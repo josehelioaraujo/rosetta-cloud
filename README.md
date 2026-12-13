@@ -1,6 +1,6 @@
 # Rosetta Cloud
 
-**Version 2.9.4** · **Versão 2.9.4** · [Changelog](CHANGELOG.md)
+**Version 2.10** · **Versão 2.10** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
@@ -11,6 +11,12 @@
 The same idea has a different name in every cloud. A Kubernetes cluster is **EKS** on AWS and **AKS** on Azure. Object storage is **S3** in one and **Blob Storage** in the other. Rosetta Cloud shows the concept once, animates how it behaves, and maps it to the service you would actually use in each cloud.
 
 Google Cloud already appears in the three-cloud service map; its animated lessons are next.
+
+## Why "Rosetta"?
+
+In 1799, near the town of Rashid (Rosetta) in Egypt, soldiers found a stone carved with the same decree in three scripts: hieroglyphs, Demotic, and Ancient Greek. Because the Greek could be read, scholars could finally compare the three versions side by side — and in 1822 Jean-François Champollion used that comparison to decipher the hieroglyphs, unlocking ancient Egyptian writing.
+
+Rosetta Cloud is named after that stone. The same service exists in three "languages" — AWS, Azure, and Google Cloud — and the site places the three versions side by side so you can translate from one cloud to another: AWS EKS ⇄ Azure AKS ⇄ Google GKE, AWS S3 ⇄ Azure Blob Storage ⇄ Google Cloud Storage, and so on. You do not need to relearn the cloud. You just need to translate the names.
 
 ---
 
@@ -71,8 +77,8 @@ Ready-made architectures, block by block, in both clouds:
 
 ### Reference
 
-- A searchable map of the main services across the three clouds: AWS ⇄ Azure ⇄ Google Cloud (53 equivalences).
-- A complete equivalence table (53 services) that can be filtered, copied as Markdown, and printed.
+- A searchable map of the main services across the three clouds: AWS ⇄ Azure ⇄ Google Cloud (54 equivalences).
+- A complete equivalence table (54 services) that can be filtered, copied as Markdown, and printed.
 - An `aws` / `az` CLI cheat sheet with copy buttons.
 
 ## Service equivalents at a glance
@@ -162,7 +168,7 @@ Every service name marked with ↗ opens the official service page on its own cl
 
 ## Mind map
 
-An Obsidian-style interactive graph shows all 53 equivalences at once: 154 services as nodes colored by cloud (AWS orange, Azure blue, Google Cloud green), 15 category hubs, and 311 connections. Drag nodes, zoom, search a service, filter by cloud or category, and click a node to focus its neighborhood and open its equivalents, official page, and lesson.
+An Obsidian-style interactive graph shows all 54 equivalences at once: 154 services as nodes colored by cloud (AWS orange, Azure blue, Google Cloud green), 15 category hubs, and 311 connections. Drag nodes, zoom, search a service, filter by cloud or category, and click a node to focus its neighborhood and open its equivalents, official page, and lesson.
 
 ## Light / Dark theme and concept folders
 
@@ -178,7 +184,7 @@ Paste or pick the services you use on one cloud and see the architecture transla
 
 ## Rosetta Cast podcast
 
-A podcast mode organized by seasons. Season 1 is live with 4 episodes — messaging with Kafka, the food-delivery blueprint, cache with Redis, and Kubernetes across the three clouds — recorded in PT-BR, English, and Español, with chapters, transcripts, playback speed, and MP3 download. Future seasons list upcoming topics, each with an "I want this episode" button, and a suggestion form opens a pre-filled GitHub issue.
+A podcast mode organized by seasons. Season 1 is live with 5 episodes hosted by **Bia and Rafa** — messaging with Kafka, the food-delivery blueprint, cache with Redis, Kubernetes across the three clouds, and **Kafka or RabbitMQ?** (when to use each, framed for system design interviews) — recorded in PT-BR, English, and Español, with chapters, transcripts, playback speed, and MP3 download. Future seasons list upcoming topics, each with an "I want this episode" button, and a suggestion form opens a pre-filled GitHub issue.
 
 ## Videocast and YouTube kit
 
@@ -236,9 +242,17 @@ O Google Cloud já aparece no mapa das três nuvens; as lições animadas dele s
 - **Aprender** — trilha principal de serviços equivalentes (Rodar a aplicação, Guardar os dados, Conectar tudo) e trilha bônus de system design aplicado, com pastas na barra lateral, progresso e lições animadas passo a passo.
 - **Prática** — quiz com 10 perguntas e 14 desafios de arquitetura.
 - **Plantas** — treze arquiteturas prontas: dez de sistema (e-commerce, chat em tempo real, streaming, pagamentos, aluguel por temporada, feed social, corridas e entregas, venda de ingressos, aluguel de carros e delivery de comida) e três com IA (assistente com RAG, atendimento com agente e documentos inteligentes), bloco a bloco nas duas nuvens.
-- **Resumos** — mapa pesquisável dos principais serviços das três nuvens (AWS ⇄ Azure ⇄ Google Cloud), tabela completa com 53 equivalências e cheat sheet dos comandos `aws` e `az`.
+- **Resumos** — mapa pesquisável dos principais serviços das três nuvens (AWS ⇄ Azure ⇄ Google Cloud), tabela completa com 54 equivalências e cheat sheet dos comandos `aws` e `az`.
 
 Destaques: lições de serviços equivalentes (EKS ⇄ AKS, EC2 ⇄ Azure VM, S3 ⇄ Blob Storage, Lambda ⇄ Azure Functions, RDS ⇄ Azure SQL, VPC ⇄ VNet), a animação do EKS ⇄ AKS mostrando falha de pod, recuperação automática e escala de 2 para 5 réplicas, e o bônus de system design com métricas ao vivo.
+
+## Por que "Rosetta"?
+
+Em 1799, perto da cidade de Rashid (Roseta), no Egito, soldados encontraram uma pedra com o mesmo decreto gravado em três escritas: hieróglifos, demótico e grego antigo. Como o grego podia ser lido, foi possível comparar as três versões lado a lado — e em 1822 Jean-François Champollion usou essa comparação para decifrar os hieróglifos, destravando a escrita do Egito antigo.
+
+O Rosetta Cloud leva o nome dessa pedra. O mesmo serviço existe em três "línguas" — AWS, Azure e Google Cloud — e o site coloca as três versões lado a lado para você traduzir de uma nuvem para a outra: AWS EKS ⇄ Azure AKS ⇄ Google GKE, AWS S3 ⇄ Azure Blob Storage ⇄ Google Cloud Storage, e assim por diante. Você não precisa reaprender a nuvem. Só traduzir os nomes.
+
+A Temporada 1 do Rosetta Cast tem 5 episódios com **Bia e Rafa**, incluindo **Kafka ou RabbitMQ?** — quando usar cada um, no formato que cai em entrevista de system design.
 
 ## Como rodar
 

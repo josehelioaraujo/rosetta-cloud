@@ -3,6 +3,16 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.10] — 2026-12-13
+
+### Added
+- New Rosetta Cast episode T1·E5, "Kafka or RabbitMQ?": log vs. queue, replay, ordering, routing, dead-letter queues, managed equivalents on the three clouds, and a 30-second interview answer — in PT-BR, English, and Español, audio and videocast. Season 1 now has 5 episodes.
+- "Why Rosetta?" section on the homepage (and README): the Rosetta Stone found in Rashid in 1799, its three scripts, Champollion's decipherment in 1822, and the parallel with the three clouds.
+- Equivalence map and table grew to 54 (message queue: AWS SQS ⇄ Azure Service Bus ⇄ Google Pub/Sub).
+
+### Changed
+- Rosetta Cast hosts renamed to **Bia and Rafa** everywhere — stage, captions, transcripts, and re-recorded episode audio in the three languages.
+
 ## [2.9.4] — 2026-12-13
 
 ### Fixed
