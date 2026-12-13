@@ -1052,9 +1052,10 @@ button.brand{background:none;border:0;padding:4px 2px;color:var(--ink);text-alig
     </a>
   </div>
   <div class="side-lang-wrap">
-    <div id="side-lang-menu" hidden role="menu" aria-label="Idioma / Language">
+    <div id="side-lang-menu" hidden role="menu" aria-label="Idioma / Language / Idioma">
       <button type="button" data-lang="pt" role="menuitemradio" aria-checked="true"><span>Português (Brasil)</span><span class="lang-check">✓</span></button>
       <button type="button" data-lang="en" role="menuitemradio" aria-checked="false"><span>English</span><span class="lang-check"></span></button>
+      <button type="button" data-lang="es" role="menuitemradio" aria-checked="false"><span>Español</span><span class="lang-check"></span></button>
     </div>
     <button id="side-lang" type="button" aria-haspopup="menu" aria-expanded="false">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.9 5.2 3.9 8.5s-1.3 6.1-3.9 8.5c-2.6-2.4-3.9-5.2-3.9-8.5S9.4 5.9 12 3.5z"/></svg>
@@ -1070,9 +1071,10 @@ button.brand{background:none;border:0;padding:4px 2px;color:var(--ink);text-alig
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
     <button class="brand" id="brand-home" type="button" aria-label="Rosetta Cloud — página inicial"><span class="mark">⇄</span> <span id="brand-text">Rosetta <span class="hl">Cloud</span></span></button>
-    <div class="lang-switch" role="group" aria-label="Idioma / Language">
+    <div class="lang-switch" role="group" aria-label="Idioma / Language / Idioma">
       <button type="button" id="lang-pt" aria-pressed="true">PT-BR</button>
       <button type="button" id="lang-en" aria-pressed="false">EN</button>
+      <button type="button" id="lang-es" aria-pressed="false">ES</button>
     </div>
   </div>
   <div class="subnav"><div class="subnav-in" id="subnav" aria-label="Dentro desta área"></div></div>
@@ -1121,7 +1123,7 @@ button.brand{background:none;border:0;padding:4px 2px;color:var(--ink);text-alig
     <div class="hm-stats" aria-label="O projeto em números">
       <div class="hm-stat"><b>6 + 1</b><span id="hm-s1">lições de serviços equivalentes AWS ⇄ Azure, mais a animação AWS EKS ⇄ Azure AKS ao vivo</span></div>
       <div class="hm-stat"><b>25</b><span id="hm-s2">serviços principais no mapa das três nuvens, com busca por qualquer nome</span></div>
-      <div class="hm-stat"><b>3</b><span id="hm-s3">plantas de arquitetura — e-commerce, chat e streaming — bloco a bloco</span></div>
+      <div class="hm-stat"><b>7</b><span id="hm-s3">plantas de arquitetura — e-commerce, pagamentos, aluguel por temporada e mais — bloco a bloco</span></div>
       <div class="hm-stat"><b>6</b><span id="hm-s4">lições bônus de system design usando esses mesmos serviços</span></div>
     </div>
 
@@ -1202,8 +1204,8 @@ button.brand{background:none;border:0;padding:4px 2px;color:var(--ink);text-alig
         </button>
         <button class="hm-index-row" type="button" data-go-area="plantas">
           <span class="nm" id="hm-i3-n">Plantas</span>
-          <span class="ds" id="hm-i3-d">Arquiteturas prontas — e-commerce, chat em tempo real e streaming — lidas bloco a bloco, com o serviço de cada nuvem em cada etapa.</span>
-          <span class="pill amber ct" id="hm-i3-c">3 sistemas</span><span class="ar" aria-hidden="true">→</span>
+          <span class="ds" id="hm-i3-d">Arquiteturas prontas — e-commerce, pagamentos, aluguel tipo Airbnb, chat, streaming e mais — lidas bloco a bloco, com o serviço de cada nuvem em cada etapa.</span>
+          <span class="pill amber ct" id="hm-i3-c">7 sistemas</span><span class="ar" aria-hidden="true">→</span>
         </button>
         <button class="hm-index-row" type="button" data-go-area="resumos">
           <span class="nm" id="hm-i4-n">Resumos</span>
@@ -1268,7 +1270,7 @@ button.brand{background:none;border:0;padding:4px 2px;color:var(--ink);text-alig
       </button>
       <button class="area-card" type="button" data-go-area="plantas">
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M3.5 9h17M9 9v11.5M9 15h11.5"/></svg>
-        <b>Plantas</b><span>Arquiteturas prontas — e-commerce, chat, streaming — bloco a bloco, nas duas nuvens.</span>
+        <b>Plantas</b><span>Arquiteturas prontas — e-commerce, pagamentos, aluguel, chat, streaming… — bloco a bloco, nas duas nuvens.</span>
       </button>
       <button class="area-card" type="button" data-go-area="resumos">
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
@@ -1844,7 +1846,8 @@ function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
 function kindClass(k){
   return {"Problema":"k-problema","Conceito":"k-conceito","AWS":"k-aws","Azure":"k-azure",
     "Comparação":"k-comparacao","Na prática":"k-pratica","Problem":"k-problema",
-    "Concept":"k-conceito","Comparison":"k-comparacao","In practice":"k-pratica"}[k]||"k-conceito";
+    "Concept":"k-conceito","Comparison":"k-comparacao","In practice":"k-pratica",
+    "Concepto":"k-conceito","Comparación":"k-comparacao","En la práctica":"k-pratica"}[k]||"k-conceito";
 }
 
 /* ================= áreas: Aprender · Prática · Plantas · Resumos ================= */
@@ -1862,7 +1865,11 @@ var AREAS={
   plantas:{label:"Plantas",items:[
     {view:"plantas",label:"E-commerce",blueprint:0},
     {view:"plantas",label:"Chat em tempo real",blueprint:1},
-    {view:"plantas",label:"Streaming de vídeo",blueprint:2}]},
+    {view:"plantas",label:"Streaming de vídeo",blueprint:2},
+    {view:"plantas",label:"Sistema de pagamentos",blueprint:3},
+    {view:"plantas",label:"Aluguel por temporada",blueprint:4},
+    {view:"plantas",label:"Feed de rede social",blueprint:5},
+    {view:"plantas",label:"Corridas e entregas",blueprint:6}]},
   resumos:{label:"Resumos",items:[
     {view:"mapa",label:"Mapa das 3 nuvens"},
     {view:"tabela",label:"Tabela completa"},
@@ -2082,7 +2089,58 @@ var PLANTAS=[
    {role:"CDN",what:"Entrega os pedaços de um ponto perto de quem assiste.",aws:"CloudFront",azure:"Front Door"},
    {role:"Catálogo",what:"Título, duração e onde cada versão mora.",aws:"RDS / DynamoDB",azure:"Azure SQL / Cosmos DB"}],
   decisions:["Vídeo é arquivo, não dado de banco: o banco guarda só o catálogo e os endereços.","Transcodificar é trabalho pesado e demorado: fila + trabalhadores que escalam e depois somem.","Quem assiste nunca fala com a origem: a CDN entrega os pedaços e absorve o pico do lançamento."],
-  watch:["Upload grande precisa de retomada (multipart), senão qualquer queda recomeça do zero.","Versão nova do mesmo vídeo pede nome novo ou invalidação na CDN (trilha bônus).","Custo mora na saída de dados: cache longo na borda é o que mantém a conta sob controle."]}
+  watch:["Upload grande precisa de retomada (multipart), senão qualquer queda recomeça do zero.","Versão nova do mesmo vídeo pede nome novo ou invalidação na CDN (trilha bônus).","Custo mora na saída de dados: cache longo na borda é o que mantém a conta sob controle."]},
+ {name:"Sistema de pagamentos",title:"Sistema de pagamentos que não cobra duas vezes",
+  sub:"Cartão, Pix e boleto entrando pelo mesmo cano: a cobrança precisa ser rápida para o cliente e impossível de duplicar — mesmo com clique duplo, retry e queda no meio do caminho.",
+  blocks:[
+   {role:"Porta de entrada",what:"Recebe a cobrança e valida quem está chamando.",aws:"API Gateway",azure:"API Management"},
+   {role:"Idempotência",what:"A chave da cobrança é registrada antes de tudo: repetir o pedido devolve a mesma resposta, sem cobrar de novo.",aws:"DynamoDB",azure:"Cosmos DB"},
+   {role:"Aplicação",what:"Orquestra a cobrança: cria a intenção, chama o provedor, guarda o estado.",aws:"EKS",azure:"AKS"},
+   {role:"Provedor de pagamento",what:"Quem fala com o banco e o cartão de verdade — fora da sua nuvem, igual nas duas.",aws:"Stripe / Adyen (externo)",azure:"Stripe / Adyen (externo)"},
+   {role:"Webhooks",what:"O provedor avisa depois: aprovado, recusado, estornado. O aviso entra numa fila, não direto no banco.",aws:"SQS",azure:"Service Bus"},
+   {role:"Livro-razão (ledger)",what:"Cada centavo que entra e sai fica registrado, sem apagar nada: é a fonte da verdade do dinheiro.",aws:"RDS",azure:"Azure SQL Database"},
+   {role:"Trabalhador",what:"Concilia com o provedor, emite o recibo, avisa o cliente e tenta de novo o que falhou.",aws:"Lambda",azure:"Azure Functions"},
+   {role:"Cofre de segredos",what:"Chaves do provedor e certificados guardados, com rotação automática.",aws:"Secrets Manager",azure:"Key Vault"}],
+  decisions:["Cobrar é escrita que não pode repetir: a idempotência vem antes de qualquer outra otimização.","O estado final da cobrança chega por webhook, não pela resposta do clique — quem sabe o final é o provedor.","Saldo é derivado do livro-razão, nunca um número editável: a auditoria agradece."],
+  watch:["Timeout não é recusa: se a resposta se perdeu, consulte o provedor antes de cobrar de novo.","Webhook chega duplicado e fora de ordem: processe pelo estado atual da cobrança, não pela ordem de chegada.","Dado de cartão não toca o seu servidor (PCI): tokenize no provedor e guarde só o token."]},
+ {name:"Aluguel por temporada",title:"Aluguel por temporada, tipo Airbnb",
+  sub:"Buscar imóvel é leitura pesada com filtro geográfico; reservar é escrita que não pode vender a mesma noite duas vezes. Dois problemas opostos morando no mesmo sistema.",
+  blocks:[
+   {role:"CDN",what:"Fotos dos imóveis servidas de perto de quem está buscando.",aws:"CloudFront",azure:"Front Door"},
+   {role:"Busca",what:"Filtro por cidade, preço, hóspedes e datas sobre milhões de anúncios.",aws:"OpenSearch",azure:"Azure AI Search"},
+   {role:"Aplicação",what:"Anúncios, reservas e mensagens entre hóspede e anfitrião.",aws:"EKS",azure:"AKS"},
+   {role:"Cache",what:"Página do imóvel e calendário de disponibilidade sem bater no banco.",aws:"ElastiCache (Redis)",azure:"Azure Cache for Redis"},
+   {role:"Banco de dados",what:"Reservas e pagamentos com transação: cada noite é de um hóspede só.",aws:"RDS",azure:"Azure SQL Database"},
+   {role:"Fila",what:"Confirmação da reserva, e-mail e avaliação pós-estadia acontecem depois.",aws:"SQS",azure:"Service Bus"},
+   {role:"Arquivos",what:"Fotos originais dos imóveis, em vários tamanhos, por URL.",aws:"S3",azure:"Blob Storage"},
+   {role:"Mapas e localização",what:"Endereço virando coordenada e busca por raio no mapa.",aws:"Location Service",azure:"Azure Maps"}],
+  decisions:["Busca e reserva são sistemas diferentes: a busca tolera atraso de segundos; a reserva, não.","Disponibilidade é intervalo de datas, não um campo “livre/ocupado”: a consulta é sobreposição de períodos.","Foto é o produto: CDN e versões redimensionadas decidem se a página abre no 4G."],
+  watch:["Dois hóspedes clicando na última noite: a transação decide um vencedor e o outro recebe um “não deu” educado.","Calendário em cache mente: mostre a disponibilidade do cache, mas confirme no banco na hora de fechar.","Anfitrião sincroniza calendário externo (iCal): importação atrasada vira reserva dupla."]},
+ {name:"Feed de rede social",title:"Feed de rede social que abre instantâneo",
+  sub:"Postar é raro; ler é o tempo todo. O feed inverte o trabalho: prepara a linha do tempo de cada pessoa antes de ela abrir o aplicativo.",
+  blocks:[
+   {role:"Porta de entrada",what:"Distribui o tráfego entre as réplicas saudáveis.",aws:"ALB",azure:"Application Gateway"},
+   {role:"Aplicação",what:"Posts, curtidas, comentários e quem segue quem.",aws:"EKS",azure:"AKS"},
+   {role:"Distribuição (fan-out)",what:"Post novo é empurrado para o feed de cada seguidor, em segundo plano.",aws:"SNS → SQS",azure:"Event Grid → Service Bus"},
+   {role:"Feed pronto (cache)",what:"A linha do tempo de cada usuário, montada e guardada em memória.",aws:"ElastiCache (Redis)",azure:"Azure Cache for Redis"},
+   {role:"Banco de dados",what:"Usuários e posts, leitura rápida por chave.",aws:"DynamoDB",azure:"Cosmos DB"},
+   {role:"Arquivos",what:"Fotos e vídeos dos posts, por URL.",aws:"S3",azure:"Blob Storage"},
+   {role:"CDN",what:"Mídia servida de perto de quem está rolando a tela.",aws:"CloudFront",azure:"Front Door"},
+   {role:"Notificações",what:"Curtida e comentário viram push sem travar quem postou.",aws:"SNS",azure:"Notification Hubs"}],
+  decisions:["Ler é cem vezes mais frequente que postar: o trabalho pesado acontece na escrita (fan-out na escrita).","Com o feed pronto em cache, abrir o app é ler uma lista — não montar uma consulta.","Quem tem milhões de seguidores quebra o fan-out: para essas contas, o feed é montado na leitura (modelo híbrido)."],
+  watch:["Conta gigante posta e a fila explode: limite e priorize, ou o feed de todo mundo atrasa.","Apagar um post precisa apagar de todos os feeds — ou marcar como apagado e filtrar na leitura.","Ordem cronológica é simples; ranking por relevância é outro sistema inteiro."]},
+ {name:"Corridas e entregas",title:"Corridas e entregas, tipo Uber",
+  sub:"Tudo se move: o passageiro pede, o motorista próximo aceita, o mapa atualiza a cada poucos segundos. No fundo, é geografia em tempo real.",
+  blocks:[
+   {role:"Conexões",what:"Aplicativo do passageiro e do motorista conectados o tempo todo.",aws:"API Gateway (WebSocket)",azure:"Azure Web PubSub"},
+   {role:"Aplicação",what:"Preço, pareamento e o estado de cada corrida.",aws:"EKS",azure:"AKS"},
+   {role:"Localização em memória",what:"Posição de cada motorista com índice geográfico: quem está a 2 km daqui, agora.",aws:"ElastiCache (Redis)",azure:"Azure Cache for Redis"},
+   {role:"Banco de dados",what:"Corridas, pagamentos e histórico, com transação no fechamento.",aws:"RDS",azure:"Azure SQL Database"},
+   {role:"Eventos",what:"Corrida aceita, motorista chegou, viagem terminou: cada mudança avisa os outros serviços.",aws:"EventBridge",azure:"Event Grid"},
+   {role:"Mapas e rotas",what:"Rota, tempo estimado e endereço virando coordenada.",aws:"Location Service",azure:"Azure Maps"},
+   {role:"Notificações",what:"“Seu motorista chegou” chega como push, mesmo com o app fechado.",aws:"SNS",azure:"Notification Hubs"}],
+  decisions:["Posição é dado que expira em segundos: mora em memória com índice geográfico, não no banco.","Parear é um leilão rápido: oferece ao motorista mais perto, espera poucos segundos, tenta o próximo.","Preço dinâmico é leitura de oferta e demanda por região — calculado fora do caminho da corrida."],
+  watch:["GPS mente e atrasa: suavize a posição e tolere motorista “teleportando” no mapa.","Dois passageiros e um motorista: a aceitação precisa de trava — o primeiro clique vence.","Chuva multiplica pedidos numa região só: escale por região, não o sistema inteiro."]}
 ];
 var plantaAtual=0;
 function selectPlanta(i){
@@ -2092,6 +2150,10 @@ function selectPlanta(i){
 function renderPlanta(){
   var p=locPlanta(plantaAtual);
   $("planta-detail").innerHTML=
+    '<div class="planta-chips" style="margin-top:0" role="group" aria-label="'+t("Escolha a planta","Pick a blueprint")+'">'+
+      PLANTAS.map(function(_,i){
+        return '<button type="button" data-planta="'+i+'" aria-pressed="'+(i===plantaAtual)+'">'+areaItemLabel("plantas",i)+'</button>';
+      }).join("")+'</div>'+
     '<div class="planta-head"><div><h3>'+p.title+'</h3><p>'+p.sub+'</p></div></div>'+
     '<div class="planta-flow">'+p.blocks.map(function(b,i){
       return (i?'<span class="planta-arrow" aria-hidden="true">→</span>':"")+
@@ -2107,6 +2169,13 @@ function renderPlanta(){
       '<article class="planta-note"><h4>'+t("ONDE ESSA PLANTA QUEBRA","WHERE THIS BLUEPRINT BREAKS")+'</h4><ul>'+
         p.watch.map(function(d){return "<li>"+d+"</li>"}).join("")+'</ul></article>'+
     '</div>';
+  $("planta-detail").querySelectorAll("[data-planta]").forEach(function(b){
+    b.addEventListener("click",function(){
+      var i=+b.dataset.planta;
+      currentItem=AREAS.plantas.items[i];lastItemByArea.plantas=currentItem;
+      renderSubnav();selectPlanta(i);
+    });
+  });
 }
 
 /* ================= lições ================= */
@@ -2321,6 +2390,8 @@ function renderQuiz(){
   card.innerHTML='<div class="quiz-meta"><span>'+t("PERGUNTA","QUESTION")+' '+(quiz.i+1)+' / '+quiz.qs.length+'</span><span>'+t("acertos: ","correct: ")+quiz.score+'</span></div>'+
     '<h3>'+(lang==="en"
       ? "On "+(q.toAzure?'<span class="a">AWS</span>':'<span class="z">Azure</span>')+" it is "+from+".<br>What is the equivalent on "+to+"?"
+      : lang==="es"
+      ? "En "+(q.toAzure?'<span class="a">AWS</span>':'<span class="z">Azure</span>')+" es "+from+".<br>¿Cuál es el equivalente en "+to+"?"
       : "Na "+(q.toAzure?'<span class="a">AWS</span>':'<span class="z">Azure</span>')+" é "+from+".<br>Qual é o equivalente na "+to+"?")+'</h3>'+
     '<div class="opts">'+q.opts.map(function(o){
       return '<button data-opt="'+esc(o)+'">'+esc(o)+'<span class="mark"></span></button>';
@@ -3185,19 +3256,113 @@ function initSd(){
   });
 }
 
-/* ================= idioma: PT-BR ⇄ English ================= */
+/* ================= idioma: PT-BR ⇄ English ⇄ Español ================= */
 var lang="pt";
-function t(pt,en){return lang==="en"?en:pt}
+function t(pt,en){return lang==="en"?en:lang==="es"?(T_ES[pt]!=null?T_ES[pt]:en):pt}
+/* espanhol: dicionário das strings t(pt,en) — chave é o texto em português */
+var T_ES={
+"Trilha principal · equivalências AWS ⇄ Azure":"Ruta principal · equivalencias AWS ⇄ Azure",
+"O coração do Rosetta Cloud: um bloco de cada vez, com o nome que ele tem em cada nuvem — e onde a analogia quebra.":"El corazón de Rosetta Cloud: un bloque a la vez, con el nombre que tiene en cada nube — y dónde se rompe la analogía.",
+"BÔNUS":"BONUS",
+"System design, usando esses serviços":"System design, usando esos servicios",
+"Você já sabe os nomes. Agora veja os blocos trabalhando juntos num sistema de verdade — o mesmo desenho, montado com os serviços da AWS e com os da Azure.":"Ya conoces los nombres. Ahora mira los bloques trabajando juntos en un sistema de verdad — el mismo diseño, armado con los servicios de AWS y con los de Azure.",
+"Continuar: ":"Continuar: ",
+"Começar: ":"Empezar: ",
+"Tudo feito — rever do início":"Todo hecho — repasar desde el inicio",
+"Você já pensa como arquiteto nas duas nuvens.":"Ya piensas como arquitecto en las dos nubes.",
+"Bom caminho — as plantas mostram esses blocos trabalhando juntos.":"Buen camino — los planos muestran esos bloques trabajando juntos.",
+"Sem problema: volte aos módulos e tente de novo.":"Sin problema: vuelve a los módulos e inténtalo de nuevo.",
+"FIM DOS DESAFIOS":"FIN DE LOS DESAFÍOS",
+"Você acertou":"Acertaste",
+" de ":" de ",
+"O padrão é sempre o mesmo: primeiro o problema, depois o bloco — o nome na AWS e na Azure é só a etiqueta.":"El patrón es siempre el mismo: primero el problema, después el bloque — el nombre en AWS y en Azure es solo la etiqueta.",
+"Tentar de novo":"Intentar de nuevo",
+"Ver as plantas":"Ver los planos",
+"DESAFIO":"DESAFÍO",
+"acertos: ":"aciertos: ",
+"Ver resultado":"Ver resultado",
+"Próximo desafio":"Siguiente desafío",
+"<b>Isso.</b> ":"<b>Eso.</b> ",
+"<b>Quase.</b> ":"<b>Casi.</b> ",
+"Escolha a planta":"Elige el plano",
+"Bloco":"Bloque",
+"em breve":"pronto",
+"AS DECISÕES POR TRÁS DO DESENHO":"LAS DECISIONES DETRÁS DEL DISEÑO",
+"ONDE ESSA PLANTA QUEBRA":"DÓNDE SE ROMPE ESTE PLANO",
+"LIÇÃO":"LECCIÓN",
+"○ esperando a nuvem…":"○ esperando la nube…",
+"● rodando na AWS":"● corriendo en AWS",
+"● rodando na Azure":"● corriendo en Azure",
+"● funciona dos dois lados":"● funciona de los dos lados",
+"● no ar, recebendo tráfego":"● en línea, recibiendo tráfico",
+"tráfego fluindo":"tráfico fluyendo",
+"mesmo conceito":"mismo concepto",
+"sem conexão ainda":"sin conexión todavía",
+"Passo ":"Paso ",
+"Passo":"Paso",
+"Próximo: ":"Siguiente: ",
+"Próxima lição: ":"Siguiente lección: ",
+"Testar no quiz":"Probar en el quiz",
+"Nada com esse nome por aqui. Tente “fila”, “banco” ou “kubernetes”.":"Nada con ese nombre por aquí. Prueba “cola”, “base de datos” o “kubernetes”.",
+"Categoria":"Categoría",
+"O que faz":"Qué hace",
+"ver lição →":"ver lección →",
+" equivalências":" equivalencias",
+"Copiado ✓":"Copiado ✓",
+"Copiar tabela (Markdown)":"Copiar tabla (Markdown)",
+"Você já fala as duas línguas.":"Ya hablas los dos idiomas.",
+"Bom caminho — o mapa fixa o resto.":"Buen camino — el mapa fija el resto.",
+"Sem problema: volte às lições e tente de novo.":"Sin problema: vuelve a las lecciones e inténtalo de nuevo.",
+"FIM DO QUIZ":"FIN DEL QUIZ",
+"Cada par que você reconhece é um serviço a menos para decorar do zero na outra nuvem.":"Cada par que reconoces es un servicio menos para memorizar desde cero en la otra nube.",
+"Jogar de novo":"Jugar de nuevo",
+"Ver o mapa":"Ver el mapa",
+"PERGUNTA":"PREGUNTA",
+"Próxima pergunta":"Siguiente pregunta",
+"copiar":"copiar",
+"copiado ✓":"copiado ✓",
+"caiu ✗":"cayó ✗",
+"criando…":"creando…",
+"CPU alta ▲":"CPU alta ▲",
+"✓ fim da cena — 5 pods no ar":"✓ fin de la escena — 5 pods en línea",
+"↻ Assistir de novo":"↻ Ver de nuevo",
+"❚❚ Pausar":"❚❚ Pausar",
+"▶ Assistir":"▶ Ver",
+"CENA":"ESCENA",
+"Velocidade: ":"Velocidad: ",
+" lições":" lecciones",
+"Bônus · System design aplicado":"Bonus · System design aplicado",
+"Lição ":"Lección ",
+" passos":" pasos",
+"PASSO ":"PASO ",
+"Na AWS":"En AWS",
+"Na Azure":"En Azure",
+"Próxima lição":"Siguiente lección",
+"Voltar ao início da trilha bônus":"Volver al inicio de la ruta bonus",
+"▶ Repetir lição":"▶ Repetir lección",
+"▶ Continuar":"▶ Continuar",
+"Equivalências":"Equivalencias",
+"PROGRESSO":"PROGRESO",
+"Feito por":"Hecho por",
+"Bônus · aplicação":"Bonus · aplicación"
+};
 
 var AREAS_EN={
   inicio:{label:"Home",items:["The project"]},
   aprender:{label:"Learn",items:["Course","Equivalent services","AWS EKS ⇄ Azure AKS animation","Bonus: System Design"]},
   pratica:{label:"Practice",items:["Equivalence quiz","Architecture challenges"]},
-  plantas:{label:"Blueprints",items:["E-commerce","Real-time chat","Video streaming"]},
+  plantas:{label:"Blueprints",items:["E-commerce","Real-time chat","Video streaming","Payment system","Vacation rentals","Social feed","Rides & delivery"]},
   resumos:{label:"Cheat sheets",items:["3-cloud map","Full table","CLI cheat sheet"]}
 };
-function areaLabel(k){return lang==="en"?AREAS_EN[k].label:AREAS[k].label}
-function areaItemLabel(k,i){return lang==="en"?AREAS_EN[k].items[i]:AREAS[k].items[i].label}
+var AREAS_ES={
+  inicio:{label:"Inicio",items:["El proyecto"]},
+  aprender:{label:"Aprender",items:["Curso","Servicios equivalentes","Animación AWS EKS ⇄ Azure AKS","Bonus: System Design"]},
+  pratica:{label:"Práctica",items:["Quiz de equivalencias","Desafíos de arquitectura"]},
+  plantas:{label:"Planos",items:["E-commerce","Chat en tiempo real","Streaming de video","Sistema de pagos","Alquiler por temporada","Feed de red social","Viajes y entregas"]},
+  resumos:{label:"Resúmenes",items:["Mapa de las 3 nubes","Tabla completa","Cheat sheet CLI"]}
+};
+function areaLabel(k){return lang==="en"?AREAS_EN[k].label:lang==="es"?AREAS_ES[k].label:AREAS[k].label}
+function areaItemLabel(k,i){return lang==="en"?AREAS_EN[k].items[i]:lang==="es"?AREAS_ES[k].items[i]:AREAS[k].items[i].label}
 
 var MODULES_EN=[
  {name:"01. Run the application",desc:"where the code lives: containers, virtual machine and serverless functions",items:[
@@ -3218,10 +3383,29 @@ var MODULES_EN=[
    ["Read replicas","Bonus · 8 min"],
    ["Queues: decouple so you do not fall","Bonus · 8 min"]]}
 ];
+var MODULES_ES=[
+ {name:"01. Ejecutar la aplicación",desc:"dónde vive el código: contenedores, máquina virtual y funciones serverless",items:[
+   ["AWS EKS ⇄ Azure AKS — Kubernetes gestionado","Servicio ⇄ · 5 pasos"],
+   ["AWS EKS ⇄ Azure AKS en vivo: un pod cae, el tráfico explota","Animación · 5 escenas"],
+   ["AWS EC2 ⇄ Azure VM — máquina virtual","Servicio ⇄ · 5 pasos"],
+   ["AWS Lambda ⇄ Azure Functions — serverless","Servicio ⇄ · 5 pasos"]]},
+ {name:"02. Guardar los datos",desc:"archivos por clave y tablas relacionales, con el nombre de cada nube",items:[
+   ["AWS S3 ⇄ Azure Blob Storage — almacenamiento de objetos","Servicio ⇄ · 5 pasos"],
+   ["AWS RDS ⇄ Azure SQL — base de datos relacional","Servicio ⇄ · 5 pasos"]]},
+ {name:"03. Conectar todo",desc:"la red privada donde los bloques hablan entre sí",items:[
+   ["AWS VPC ⇄ Azure VNet — red privada virtual","Servicio ⇄ · 5 pasos"]]},
+ {name:"System design aplicado",desc:"después de los bloques, el sistema: cómo combinarlos para aguantar escala, distancia y fallas",items:[
+   ["Cómo viaja una solicitud","Bonus · 8 min"],
+   ["Balanceo de carga","Bonus · 7 min"],
+   ["Caché: no preguntes dos veces","Bonus · 8 min"],
+   ["CDN: contenido cerca del usuario","Bonus · 7 min"],
+   ["Réplicas de lectura","Bonus · 8 min"],
+   ["Colas: desacoplar para no caer","Bonus · 8 min"]]}
+];
 function locModule(mi){
   var m=MODULES[mi];
-  if(lang!=="en")return m;
-  var e=MODULES_EN[mi];
+  if(lang==="pt")return m;
+  var e=(lang==="es"?MODULES_ES:MODULES_EN)[mi];
   return {name:e.name,desc:e.desc,color:m.color,bonus:m.bonus,items:m.items.map(function(it,ii){
     return {type:it.type,i:it.i,title:e.items[ii][0],meta:e.items[ii][1]};
   })};
@@ -3238,7 +3422,7 @@ var MAP_CAT_EN={"Todas":"All","Containers":"Containers","Computação":"Compute"
   "Armazenamento":"Storage","Serverless":"Serverless","Banco de dados":"Database",
   "Rede":"Network","Identidade":"Identity","Mensageria":"Messaging","DevOps":"DevOps",
   "Segurança":"Security","Observabilidade":"Observability","API":"API"};
-function mapCatLabel(c){return lang==="en"?(MAP_CAT_EN[c]||c):c}
+function mapCatLabel(c){return lang==="en"?(MAP_CAT_EN[c]||c):lang==="es"?(MAP_CAT_ES[c]||c):c}
 var MAP_EN=[
  ["Containers","Elastic Kubernetes Service","Azure Kubernetes Service","Managed Kubernetes: the cloud runs the control plane.","Google Kubernetes Engine"],
  ["Compute","Elastic Compute Cloud","Virtual Machines","Virtual machine: you pick the size and the OS, and you take care of it.","Google virtual machines"],
@@ -3266,8 +3450,39 @@ var MAP_EN=[
  ["Observability","API call auditing","operation auditing","A record of who did what in the account, and when.","operation auditing"],
  ["API","the front door for APIs","gateway + API portal","Publish APIs with authentication, rate limits and versioning.","gateway + API portal"]
 ];
+var MAP_CAT_ES={"Todas":"Todas","Containers":"Contenedores","Computação":"Cómputo",
+  "Armazenamento":"Almacenamiento","Serverless":"Serverless","Banco de dados":"Base de datos",
+  "Rede":"Red","Identidade":"Identidad","Mensageria":"Mensajería","DevOps":"DevOps",
+  "Segurança":"Seguridad","Observabilidade":"Observabilidad","API":"API"};
+var MAP_ES=[
+ ["Contenedores","Elastic Kubernetes Service","Azure Kubernetes Service","Kubernetes gestionado: la nube opera el plano de control.","Google Kubernetes Engine"],
+ ["Cómputo","Elastic Compute Cloud","Virtual Machines","Máquina virtual: eliges el tamaño y el sistema operativo, y te encargas de ella.","máquinas virtuales de Google"],
+ ["Almacenamiento","Simple Storage Service","dentro de una cuenta de almacenamiento","Almacenamiento de objetos: archivos guardados por clave, por HTTP.","buckets de objetos"],
+ ["Serverless","funciones por eventos","funciones por triggers","Código que corre cuando ocurre un evento; pagas por ejecución.","funciones por eventos"],
+ ["Base de datos","Postgres, MySQL, SQL Server…","o Azure Database for PostgreSQL","Base de datos relacional gestionada: copias de seguridad y parches a cargo de la nube.","Postgres, MySQL, SQL Server"],
+ ["Red","Virtual Private Cloud","Virtual Network","Tu red privada en la nube: CIDR, subredes y reglas de acceso.","Virtual Private Cloud, una red global"],
+ ["Contenedores","contenedores sin Kubernetes","contenedores serverless","Ejecuta contenedores sin gestionar un clúster ni una máquina.","contenedores serverless"],
+ ["Contenedores","Elastic Container Registry","Azure Container Registry","Registro privado para tus imágenes de contenedores.","registro de imágenes y paquetes"],
+ ["Almacenamiento","Elastic Block Store","discos gestionados","El disco que conectas a una máquina virtual.","disco conectado a la VM"],
+ ["Almacenamiento","Elastic File System","recurso compartido SMB/NFS","Carpeta de red compartida entre muchas máquinas.","NFS gestionado"],
+ ["Base de datos","NoSQL clave-valor","NoSQL multimodelo","Base de datos NoSQL que escala horizontalmente con baja latencia.","NoSQL de documentos"],
+ ["Base de datos","Redis gestionado","Redis gestionado","Caché en memoria para acelerar lecturas repetidas.","Redis gestionado"],
+ ["Red","DNS + registro de dominios","alojamiento DNS","Convierte un nombre de dominio en una dirección IP.","alojamiento DNS"],
+ ["Red","CDN global","CDN + balanceo global","Sirve contenido desde un punto cercano al usuario.","CDN global de Google"],
+ ["Red","Application Load Balancer","balanceador L7","Distribuye el tráfico HTTP entre servidores.","balanceador L7 global"],
+ ["Identidad","usuarios, roles y políticas","identidad + permisos","Quién puede hacer qué. En Azure, identidad y permiso son piezas separadas.","cuentas de Google + permisos"],
+ ["Mensajería","Simple Queue Service","colas y temas","Cola de mensajes para desacoplar productores de consumidores.","cola de tareas con reintentos"],
+ ["Mensajería","pub/sub y eventos","eventos pub/sub","Publica un evento y avisa a muchos suscriptores a la vez.","enrutamiento de eventos"],
+ ["Mensajería","streaming de datos","ingesta de eventos","Recibe millones de eventos por segundo como un flujo continuo.","streaming de mensajes"],
+ ["DevOps","infraestructura como código (YAML/JSON)","infraestructura como código","Describe la infraestructura en un archivo y créala con un comando.","infraestructura como código, recomendada por Google"],
+ ["DevOps","CI/CD de AWS","CI/CD de Azure DevOps","Compilación, pruebas y despliegue automáticos en cada commit.","CI/CD de Google Cloud"],
+ ["Seguridad","secretos y contraseñas","secretos, claves y certificados","Mantén contraseñas y claves fuera del código, con acceso controlado.","secretos y contraseñas"],
+ ["Observabilidad","métricas, registros y alarmas","métricas, registros y alertas","Mira qué está pasando y recibe avisos cuando algo se rompe.","métricas, registros y alertas"],
+ ["Observabilidad","auditoría de llamadas API","auditoría de operaciones","Registro de quién hizo qué en la cuenta, y cuándo.","auditoría de operaciones"],
+ ["API","la puerta de entrada de las APIs","gateway + portal de APIs","Publica APIs con autenticación, límites de uso y versiones.","gateway + portal de APIs"]
+];
 function locMap(m){
-  var e=MAP_EN[MAP.indexOf(m)],en=lang==="en";
+  var e=(lang==="es"?MAP_ES:MAP_EN)[MAP.indexOf(m)],en=lang!=="pt";
   return {cat:en?e[0]:m.cat,catPt:m.cat,aws:m.aws,awsSub:en?e[1]:m.awsSub,
     azure:m.azure,azureSub:en?e[2]:m.azureSub,gcp:m.gcp,gcpSub:en?e[4]:m.gcpSub,
     what:en?e[3]:m.what,whatPt:m.what,lesson:m.lesson};
@@ -3279,11 +3494,19 @@ var TABLE_EN=["Virtual machine","Kubernetes","Containers","Container registry",
   "DNS","CDN","Identity and access","Secrets and keys","Monitoring","Message queue",
   "Events","Data streaming","Data warehouse","ETL / integration","Machine learning",
   "Infrastructure as code","Dedicated connection"];
-function tableCat(r){return lang==="en"?TABLE_EN[TABLE.indexOf(r)]:r[0]}
+var TABLE_ES=["Máquina virtual","Kubernetes","Contenedores","Registro de contenedores",
+  "Funciones serverless","Aplicación web","Almacenamiento de objetos","Archivos compartidos","Disco de VM",
+  "Base de datos relacional","Base de datos NoSQL","Caché","Red virtual","Balanceador de carga",
+  "DNS","CDN","Identidad y acceso","Secretos y claves","Monitoreo","Cola de mensajes",
+  "Eventos","Streaming de datos","Data warehouse","ETL / integración","Machine learning",
+  "Infraestructura como código","Conexión dedicada"];
+var CHEAT_ES=["Quién soy / dónde estoy","Kubernetes (AWS EKS ⇄ Azure AKS)","Máquina virtual (AWS EC2 ⇄ Azure VM)",
+  "Objetos (AWS S3 ⇄ Azure Blob)","Funciones (AWS Lambda ⇄ Azure Functions)","El contenedor de todo"];
+function tableCat(r){return lang==="pt"?r[0]:(lang==="es"?TABLE_ES:TABLE_EN)[TABLE.indexOf(r)]}
 
 var CHEAT_EN=["Who am I / where am I","Kubernetes (AWS EKS ⇄ Azure AKS)","Virtual machine (AWS EC2 ⇄ Azure VM)",
   "Objects (AWS S3 ⇄ Azure Blob)","Functions (AWS Lambda ⇄ Azure Functions)","The container of everything"];
-function cheatTitle(i){return lang==="en"?CHEAT_EN[i]:CHEAT[i].title}
+function cheatTitle(i){return lang==="pt"?CHEAT[i].title:(lang==="es"?CHEAT_ES:CHEAT_EN)[i]}
 
 /* comentários dos blocos de código */
 var CLI_EN=[
@@ -3333,10 +3556,57 @@ var CLI_EN=[
  ["# AWS: conta + região organizam","# AWS: account + region organize things"],
  ["# Azure: grupo de recursos é a “pasta”","# Azure: the resource group is the “folder”"]
 ];
+var CLI_ES=[
+ ["# o mesmo kubectl funciona nos dois:","# el mismo kubectl funciona en los dos:"],
+ ["# criar o cluster","# crear el clúster"],
+ ["# conectar o kubectl","# conectar kubectl"],
+ ["# listar clusters","# listar clústeres"],
+ ["# escalar os nodes","# escalar los nodos"],
+ ["# depois de criar, é SSH nos dois:","# después de crear, es SSH en los dos:"],
+ ["# subir uma máquina","# levantar una máquina"],
+ ["# listar máquinas","# listar máquinas"],
+ ["# desligar para não pagar à toa","# apagar para no pagar de más"],
+ ["# a ideia nos dois lados:","# la idea de los dos lados:"],
+ ["# criar bucket e enviar arquivo","# crear bucket y subir archivo"],
+ ["# conta, container e upload","# cuenta, contenedor y subida"],
+ ["# listar o conteúdo","# listar el contenido"],
+ ["# sincronizar uma pasta inteira","# sincronizar una carpeta entera"],
+ ["# a função, em pseudocódigo:","# la función, en pseudocódigo:"],
+ ["# criar a função","# crear la función"],
+ ["# criar o app de funções","# crear la app de funciones"],
+ ["# invocar na mão para testar","# invocar a mano para probar"],
+ ["# ver os logs","# ver los registros"],
+ ["-- o mesmo SQL dos dois lados:","-- el mismo SQL de los dos lados:"],
+ ["# criar um PostgreSQL gerenciado","# crear un PostgreSQL gestionado"],
+ ["# servidor + banco","# servidor + base de datos"],
+ ["# listar bancos","# listar bases de datos"],
+ ["# conectar continua igual:","# conectar sigue igual:"],
+ ["# o desenho, em palavras:","# el diseño, en palabras:"],
+ ["10.0.0.0/16   sua rede","10.0.0.0/16   tu red"],
+ ["pública  (site)","pública  (sitio)"],
+ ["privada  (banco)","privada  (base de datos)"],
+ ["# criar a rede","# crear la red"],
+ ["# e uma subnet dentro dela","# y una subred dentro de ella"],
+ ["# criar rede + subnet de uma vez","# crear red + subred de una vez"],
+ ["# listar redes","# listar redes"],
+ ["# conectar duas redes (peering)","# conectar dos redes (peering)"],
+ ["# identidade e conta atuais","# identidad y cuenta actuales"],
+ ["# trocar de conta/assinatura","# cambiar de cuenta/suscripción"],
+ ["# conectar o kubectl ao cluster","# conectar kubectl al clúster"],
+ ["# depois disso, kubectl é igual","# después de eso, kubectl es igual"],
+ ["# listar","# listar"],
+ ["# desligar (parar de pagar compute)","# apagar (dejar de pagar cómputo)"],
+ ["# enviar um arquivo","# subir un archivo"],
+ ["# baixar","# descargar"],
+ ["# listar funções","# listar funciones"],
+ ["# logs ao vivo","# registros en vivo"],
+ ["# AWS: conta + região organizam","# AWS: cuenta + región organizan"],
+ ["# Azure: grupo de recursos é a “pasta”","# Azure: el grupo de recursos es la “carpeta”"]
+];
 function cliEn(code){
-  if(lang!=="en")return code;
+  if(lang==="pt")return code;
   var out=code;
-  CLI_EN.forEach(function(pair){out=out.split(pair[0]).join(pair[1])});
+  (lang==="es"?CLI_ES:CLI_EN).forEach(function(pair){out=out.split(pair[0]).join(pair[1])});
   return out;
 }
 
@@ -3432,10 +3702,102 @@ var LESSONS_EN=[
   ["In practice","The map where everything lives",
    "<p>With the network designed, every piece from the previous lessons gets an address and a rule: site in the public subnet, database in the private one, Kubernetes in between.</p><p>Keep the pair: <b>AWS VPC ⇄ Azure VNet</b>. You finished the 6 lessons — now try the <b>Quiz</b> or explore the <b>Service map</b>.</p>"]]}
 ];
+var LESSONS_ES=[
+{cat:"Contenedores",title:"Kubernetes gestionado",appT:"Mi tienda",appS:"3 microservicios en contenedores",
+ rows:["api-pedidos","api-pagos","sitio (frontend)"],
+ awsTr:["<b>Plano de control</b> gestionado por AWS","Los nodos son <b>EC2</b> (o Fargate, serverless)","Identidad del pod vía <b>IAM</b> (IRSA / Pod Identity)"],
+ azTr:["<b>Plano de control</b> gestionado — y gratis","Los nodos son <b>VMs de Azure</b> en node pools","Identidad del pod vía <b>Microsoft Entra ID</b>"],
+ steps:[
+  ["Concepto","Tu tienda se volvió contenedores. ¿Y ahora?",
+   "<p>Empaquetaste la tienda en contenedores: pedidos, pagos y el sitio. Alguien todavía tiene que <b>orquestar</b> todo eso — levantar réplicas, reiniciar lo que cae, repartir el tráfico. Ese alguien es <b>Kubernetes</b>.</p><p>El problema: operar Kubernetes a mano (el <i>plano de control</i>) es un trabajo de tiempo completo. Ahí entran los servicios gestionados.</p>"],
+  ["AWS","En AWS: Amazon EKS",
+   "<p><b>EKS</b> opera el plano de control de Kubernetes por ti, repartido entre zonas de disponibilidad. Tú solo eliges dónde corren los pods: tus propias máquinas <b>EC2</b>, o <b>Fargate</b>, donde ni siquiera ves una máquina.</p><p>Cada pod recibe sus permisos de <b>IAM</b>, el sistema de identidad de AWS.</p>"],
+  ["Azure","En Azure: AKS",
+   "<p><b>AKS</b> hace el mismo trabajo — y el plano de control <b>no se cobra</b>: solo pagas las VMs de los nodos. Los nodos viven en <i>node pools</i> dentro de un <b>grupo de recursos</b>, la “carpeta” donde Azure organiza todo.</p><p>La identidad viene de <b>Microsoft Entra ID</b> (antes Azure AD).</p>"],
+  ["Comparación","El mismo Kubernetes, bordes distintos",
+   "<p>Tu <code>deployment.yaml</code>, los Services y los charts de Helm <b>se mudan casi sin cambios</b> de uno a otro. Lo que cambia es el borde: ingress, storage classes, identidad y cómo el clúster habla con el resto de la nube.</p><p>En otras palabras: aprender EKS ya es aprender el 80% de AKS — y viceversa.</p>"],
+  ["En la práctica","¿Cuál elegir?",
+   "<p>En la práctica, la elección rara vez es Kubernetes en sí: es <b>dónde ya vive el resto de tu empresa</b> — base de datos, red, identidad, contrato. El clúster es la parte portable de la historia.</p><p>Guarda el par: <b>AWS EKS ⇄ Azure AKS</b>. Siguiente lección: la máquina virtual debajo de todo.</p>"]]},
+{cat:"Cómputo",title:"Máquina virtual",appT:"Servidor de la tienda",appS:"necesita un Linux propio",
+ rows:["Ubuntu 24.04","2 vCPUs · 4 GB RAM","30 GB de disco"],
+ awsTr:["Tamaños por familia: <b>t3.micro</b>, <b>m6i.large</b>","Imagen de arranque = <b>AMI</b>","Disco = <b>EBS</b>; firewall = <b>Security Group</b>"],
+ azTr:["Tamaños por serie: <b>B2s</b>, <b>D4s_v5</b>","Imagen de arranque = <b>imagen del Marketplace</b>","Disco = <b>Managed Disk</b>; firewall = <b>NSG</b>"],
+ steps:[
+  ["Concepto","A veces solo quieres un servidor",
+   "<p>No todo es contenedores o serverless. A veces la tienda necesita <b>una máquina</b>: eliges CPU, memoria y sistema operativo, entras por SSH e instalas lo que quieras.</p><p>Esa es la <b>máquina virtual</b> — el bloque más antiguo y universal de la nube.</p>"],
+  ["AWS","En AWS: Amazon EC2",
+   "<p>En <b>EC2</b> eliges una <b>AMI</b> (la imagen del sistema) y un <b>tipo de instancia</b> como <code>t3.micro</code> — la letra es la familia, el número la generación y el sufijo el tamaño.</p><p>El disco es un volumen <b>EBS</b> separado de la máquina: puedes desconectarlo y moverlo.</p>"],
+  ["Azure","En Azure: Virtual Machines",
+   "<p>En Azure el servicio se llama literalmente <b>Virtual Machines</b>. Los tamaños vienen en series: <code>Standard_B2s</code> es la línea económica, <code>D4s_v5</code> es propósito general.</p><p>Toda VM vive en un <b>grupo de recursos</b> y su disco es un <b>Managed Disk</b> — el mismo concepto que EBS.</p>"],
+  ["Comparación","La misma máquina, vocabulario cambiado",
+   "<p>AWS AMI ⇄ imagen de Azure, AWS EBS ⇄ Azure Managed Disk, AWS Security Group ⇄ Azure NSG, par de claves ⇄ clave SSH. <b>Cada pieza tiene su gemela</b> del otro lado.</p><p>La diferencia que más muerde a quien migra: en Azure todo pertenece a un grupo de recursos; en AWS, la cuenta y la región son el contenedor.</p>"],
+  ["En la práctica","Cuándo usar una VM (y cuándo no)",
+   "<p>Una VM es la navaja suiza: corre cualquier cosa, pero <b>tú</b> parcheas el sistema, cuidas la seguridad y pagas aunque esté ociosa (salvo que la apagues).</p><p>Si la carga es solo “corre mi código cuando me llamen”, salta a la lección serverless. Guarda el par: <b>AWS EC2 ⇄ Azure VM</b>.</p>"]]},
+{cat:"Almacenamiento",title:"Almacenamiento de objetos",appT:"Fotos de productos",appS:"miles de imágenes y PDFs",
+ rows:["foto-silla.jpg","foto-mesa.jpg","factura.pdf"],
+ awsTr:["El contenedor se llama <b>bucket</b>","Clases: <b>Standard</b>, Infrequent Access, <b>Glacier</b>","Cada objeto tiene su propia <b>URL</b>"],
+ azTr:["Contenedor = <b>container</b> dentro de una <b>cuenta de almacenamiento</b>","Niveles: <b>Hot</b>, Cool, <b>Archive</b>","Cada blob tiene su propia <b>URL</b>"],
+ steps:[
+  ["Concepto","¿Dónde van las fotos de la tienda?",
+   "<p>Fotos, PDFs, copias de seguridad, videos: <b>archivos que guardas y recuperas enteros</b>, sin un disco de verdad de por medio. Eso es el <b>almacenamiento de objetos</b>: cada archivo se vuelve un objeto con una clave (su nombre), accesible por HTTP.</p><p>Es el servicio más usado en las dos nubes — y uno de los más baratos.</p>"],
+  ["AWS","En AWS: Amazon S3",
+   "<p>En <b>S3</b> creas un <b>bucket</b> (un nombre único en todo el mundo) y echas objetos dentro. No hay carpetas de verdad: <code>fotos/silla.jpg</code> es solo una clave con una barra.</p><p>Para archivos de acceso raro, las clases <b>Glacier</b> cuestan una fracción del precio.</p>"],
+  ["Azure","En Azure: Blob Storage",
+   "<p>En Azure hay dos niveles: primero una <b>cuenta de almacenamiento</b>, dentro de ella <b>containers</b>, y dentro de esos los <b>blobs</b> — los objetos.</p><p>Los niveles <b>Hot / Cool / Archive</b> hacen el papel de las clases de S3: cuanto más frío, más barato guardar y más caro recuperar.</p>"],
+  ["Comparación","Bucket ⇄ container, objeto ⇄ blob",
+   "<p>La traducción es casi palabra por palabra: <b>bucket ⇄ container</b>, <b>objeto ⇄ blob</b>, <b>clase ⇄ nivel</b>. El detalle es el nivel extra de Azure: la cuenta de almacenamiento agrupa blobs, colas y archivos bajo el mismo nombre y las mismas claves.</p>"],
+  ["En la práctica","El disco infinito de la tienda",
+   "<p>Con el sitio estático, las fotos y las copias en almacenamiento de objetos, la tienda gana un “disco” que <b>nunca se llena</b> y que cualquier servidor puede leer.</p><p>Guarda el par: <b>AWS S3 ⇄ Azure Blob Storage</b> — probablemente el par que más usarás en tu vida.</p>"]]},
+{cat:"Serverless",title:"Funciones serverless",appT:"¡Pedido nuevo!",appS:"alguien tiene que reaccionar a esto",
+ rows:["generar la miniatura de la foto","enviar el correo de confirmación","actualizar el inventario"],
+ awsTr:["Se dispara por <b>eventos</b>: S3, API Gateway, colas…","Límite de <b>15 minutos</b> por ejecución","Pagas por <b>solicitud + milisegundos</b>"],
+ azTr:["Se dispara por <b>triggers</b>: HTTP, Blob, colas…","Plan <b>Consumption</b>: pagas por ejecución","<b>Durable Functions</b> para flujos largos"],
+ steps:[
+  ["Concepto","Llegó un pedido. ¿Quién reacciona?",
+   "<p>Entró un pedido: generar miniatura, enviar correo, descontar inventario. Son <b>tareas cortas guiadas por eventos</b> — no vale la pena mantener un servidor encendido 24/7 esperando.</p><p>Serverless es exactamente eso: entregas <b>solo la función</b>, la nube la arranca, la corre y la apaga. Sin pedido, sin costo.</p>"],
+  ["AWS","En AWS: Lambda",
+   "<p><b>Lambda</b> es el servicio que inventó la categoría. Subes una función, la conectas a una fuente de eventos — un archivo nuevo en S3, una llamada de API Gateway, un mensaje en una cola — y listo.</p><p>Cada ejecución puede durar hasta <b>15 minutos</b> y pagas el tiempo exacto, en milisegundos.</p>"],
+  ["Azure","En Azure: Azure Functions",
+   "<p><b>Azure Functions</b> sigue el mismo guion con su propio vocabulario: lo que la dispara es el <b>trigger</b>, y las conexiones con otros servicios son <b>bindings</b> declarados en configuración.</p><p>En el plan <b>Consumption</b> pagas por ejecución; para flujos largos de varios pasos existen las <b>Durable Functions</b>.</p>"],
+  ["Comparación","Evento ⇄ trigger, la misma idea",
+   "<p>De los dos lados la función es <b>sin estado</b> (no guarda nada entre llamadas) y escala sola: 1 pedido, 1 ejecución; 10 mil pedidos, 10 mil ejecuciones en paralelo.</p><p>La diferencia práctica está en los <b>límites y el “cold start”</b> — el retraso de la primera llamada tras un periodo quieto.</p>"],
+  ["En la práctica","El pegamento entre servicios",
+   "<p>Las funciones son el <b>pegamento</b> de la arquitectura: conectan el almacenamiento con el correo, la cola con la base de datos, la subida con la miniatura — sin servidor que cuidar.</p><p>Guarda el par: <b>AWS Lambda ⇄ Azure Functions</b>.</p>"]]},
+{cat:"Base de datos",title:"Base de datos relacional gestionada",appT:"Pedidos y clientes",appS:"datos que piden tablas y JOINs",
+ rows:["clientes (id, nombre, correo)","pedidos (id, cliente_id, total)","ítems (pedido_id, producto)"],
+ awsTr:["Eliges el motor: <b>PostgreSQL, MySQL</b>, SQL Server…","Copias automáticas y <b>Multi-AZ</b> para alta disponibilidad","<b>Aurora</b> es la versión “turbo” propia de AWS"],
+ azTr:["Motor <b>SQL Server</b> como servicio, siempre actualizado","Para Postgres/MySQL: <b>Azure Database for PostgreSQL</b>","El cómputo escala <b>separado</b> del almacenamiento"],
+ steps:[
+  ["Concepto","Los datos de la tienda piden SQL",
+   "<p>Clientes, pedidos, ítems: datos con <b>relaciones</b>, consultados con JOINs — exactamente el SQL que estabas estudiando. Correr la base en una VM funciona, pero las copias, las actualizaciones y el failover se vuelven tu problema.</p><p>Una base <b>gestionada</b> significa que la nube se encarga de eso y tú solo usas la cadena de conexión.</p>"],
+  ["AWS","En AWS: Amazon RDS",
+   "<p><b>RDS</b> es un paraguas: eliges el motor — <b>PostgreSQL, MySQL, MariaDB, SQL Server, Oracle</b> — y AWS se encarga de copias, parches y la réplica en espera (<b>Multi-AZ</b>).</p><p><b>Aurora</b> es el motor propio de AWS, compatible con Postgres/MySQL y hecho para escalar más.</p>"],
+  ["Azure","En Azure: Azure SQL Database",
+   "<p>En Azure, la base relacional de la casa es <b>Azure SQL Database</b>: el motor SQL Server como servicio, siempre en la versión más nueva.</p><p>¿Prefieres PostgreSQL? El equivalente es <b>Azure Database for PostgreSQL</b> — el mismo papel que RDS con el motor Postgres.</p>"],
+  ["Comparación","Aquí la analogía tiene un asterisco",
+   "<p>AWS RDS ⇄ Azure SQL solo es un par perfecto si el motor es <b>SQL Server</b>. Si tu tienda corre PostgreSQL, el par correcto es <b>AWS RDS PostgreSQL ⇄ Azure Database for PostgreSQL</b>.</p><p>Lección general: la equivalencia es de <b>papel</b>, no de nombre. Pregunta siempre “¿qué motor, qué protocolo?”.</p>"],
+  ["En la práctica","Tú cuidas las tablas, la nube el resto",
+   "<p>Con una base gestionada, tu trabajo vuelve a ser <b>modelar tablas y escribir consultas</b> — el resto (copias, failover, parches a las 3 a.m.) es de la nube.</p><p>Guarda el par: <b>AWS RDS ⇄ Azure SQL / Azure Database for PostgreSQL</b>.</p>"]]},
+{cat:"Red",title:"Red privada virtual",appT:"Sistema interno",appS:"base escondida, sitio público",
+ rows:["sitio: puede ser público","api: solo el sitio llega","base de datos: nadie de fuera la ve"],
+ awsTr:["Defines el <b>CIDR</b> (ej. 10.0.0.0/16)","<b>Subredes</b> públicas y privadas por zona","Firewall por recurso: <b>Security Groups</b>"],
+ azTr:["Defines el <b>espacio de direcciones</b> (ej. 10.0.0.0/16)","<b>Subredes</b> dentro de la VNet, por región","Firewall por subred/recurso: <b>NSGs</b>"],
+ steps:[
+  ["Concepto","No todo puede estar expuesto",
+   "<p>El sitio de la tienda es público, pero la base de datos <b>debe ser invisible desde fuera</b>. Entonces diseñas una <b>red privada</b> dentro de la nube: tus propios rangos de IP, subredes separadas y reglas de quién habla con quién.</p><p>Es el cimiento sobre el que se construye todo lo demás — VM, Kubernetes, base de datos.</p>"],
+  ["AWS","En AWS: VPC",
+   "<p>La <b>VPC</b> es tu red aislada en una región. Dentro de ella, <b>subredes</b> públicas (con ruta a internet) y privadas (sin ella), repartidas entre zonas de disponibilidad.</p><p>El firewall es el <b>Security Group</b>: reglas pegadas a cada recurso, como “la base solo acepta el puerto 5432 viniendo de la API”.</p>"],
+  ["Azure","En Azure: VNet",
+   "<p>La <b>VNet</b> (Virtual Network) hace el mismo papel: tu propio espacio de direcciones, <b>subredes</b> dentro y recursos viviendo en ellas.</p><p>El firewall es el <b>NSG</b> (Network Security Group), que puede aplicar a una subred entera o a cada interfaz de red.</p>"],
+  ["Comparación","AWS VPC ⇄ Azure VNet, AWS Security Group ⇄ Azure NSG",
+   "<p>Los conceptos son los mismos de la red “de verdad”: CIDR, subred, ruta, firewall. Quien diseñó una VPC sabe diseñar una VNet.</p><p>La diferencia de acento: en AWS una subred nace atada a <b>una zona</b>; en Azure, la subred abarca la región y las zonas son elección del recurso.</p>"],
+  ["En la práctica","El mapa donde vive todo",
+   "<p>Con la red diseñada, cada pieza de las lecciones anteriores gana una dirección y una regla: sitio en la subred pública, base en la privada, Kubernetes en el medio.</p><p>Guarda el par: <b>AWS VPC ⇄ Azure VNet</b>. Terminaste las 6 lecciones — ahora prueba el <b>Quiz</b> o explora el <b>Mapa de servicios</b>.</p>"]]}
+];
 function locLesson(i){
   var l=LESSONS[i];
-  if(lang!=="en")return l;
-  var e=LESSONS_EN[i];
+  if(lang==="pt")return l;
+  var e=(lang==="es"?LESSONS_ES:LESSONS_EN)[i];
   return {cat:e.cat,title:e.title,concept:l.concept,
     app:{url:l.app.url,title:e.appT,sub:e.appS,rows:e.rows},
     aws:{name:l.aws.name,full:l.aws.full,traits:e.awsTr},
@@ -3446,7 +3808,7 @@ function locLesson(i){
 }
 
 var SD_GROUPS_EN=["Fundamentals","Scale","Storage","Communication","Reliability"];
-function locSdGroup(gi){return lang==="en"?SD_GROUPS_EN[gi]:SD_GROUPS[gi].name}
+function locSdGroup(gi){return lang==="pt"?SD_GROUPS[gi].name:(lang==="es"?SD_GROUPS_ES:SD_GROUPS_EN)[gi]}
 var SD_EN=[
 {title:"How a request travels",level:"Beginner",
  sub:"Follow one page load hop by hop — and find out where the time really goes, on AWS and on Azure.",
@@ -3643,10 +4005,207 @@ var SD_EN=[
    "Lesson 1 showed where the time goes. The CDN attacks the distance slice — the only one no bigger server can fix.",null,null]],
  state:{0:{app:"▲ serving everything"},3:{edge:"✓ serving from copies"}}}
 ];
+var SD_GROUPS_ES=["Fundamentos","Escala","Almacenamiento","Comunicación","Confiabilidad"];
+var SD_ES=[
+{title:"Cómo viaja una solicitud",level:"Principiante",
+ sub:"Sigue una carga de página salto a salto — y descubre dónde va el tiempo de verdad, en AWS y en Azure.",
+ learn:["Qué hace el DNS (y por qué se cachea)","Por qué conectar cuesta viajes de ida y vuelta","El camino: navegador → servidor → base de datos → vuelta","Dónde va el tiempo de carga de verdad"],
+ metrics:["DNS","Conexión","Servidor + base","Total"],
+ nodes:{user:["Tú","navegador","navegador"],dns:["DNS","Route 53","Azure DNS"],
+   lb:["Balanceador","ALB","Load Balancer"],app:["Servidor de la tienda","EC2 / EKS","VM / AKS"],
+   db:["Base de datos","RDS","Azure SQL"]},
+ steps:[
+  ["Problema","Pulsar Enter","“La tienda se siente lenta”",
+   "<p>Antes de acelerar nada, hay que saber <b>dónde va el tiempo</b>. Sigamos una sola carga de página.</p><p>Escribes <code>loja.app</code> y pulsas Enter. Un sexto de segundo después la página aparece. En el medio pasa mucho.</p>",
+   "Cada solicitud web es una conversación entre máquinas. Cada salto cuesta tiempo — y los costos se suman.",null,null],
+  ["Concepto","Buscar la dirección","Primero: convertir el nombre en dirección",
+   "<p>A las computadoras no les importan los nombres. El navegador pregunta al <b>DNS</b>: “¿cuál es la IP de <code>loja.app</code>?”</p><p>La respuesta se <b>cachea</b> por un tiempo (el TTL) — por eso la segunda visita se salta este paso.</p>",
+   null,
+   "Quien responde es <b>Route 53</b>, el DNS de AWS — que además hace health checks y manda a cada usuario a la región más sana.",
+   "Quien responde es <b>Azure DNS</b>. Para enrutamiento global inteligente, Azure usa <b>Traffic Manager</b> o Front Door."],
+  ["Concepto","Conectar","Conectar también cuesta viajes",
+   "<p>IP en mano, el navegador abre una conexión <b>TCP</b> y negocia el candado <b>TLS</b>. Cada negociación es un viaje de ida y vuelta por la red.</p><p>Cerca del servidor, cada viaje toma milisegundos. Lejos, la física cobra: la luz tiene velocidad, y el Atlántico es ancho.</p>",
+   "La latencia es distancia disfrazada. Por eso “poner el servidor cerca del usuario” aparece en toda lección de escala.",null,null],
+  ["Concepto","Solicitud","Ahora, por fin: “dame la página”",
+   "<p>La solicitud HTTP llega al <b>balanceador</b>, que elige un servidor sano de la tienda y reenvía la solicitud.</p><p>Nunca hablas con un servidor específico — hablas con la <b>puerta de entrada</b>. Quien esté detrás puede cambiar sin que lo notes.</p>",
+   null,
+   "En AWS, esa puerta es el <b>ALB</b> (Application Load Balancer), que entiende HTTP y enruta por ruta: <code>/api</code> por un lado, <code>/site</code> por otro.",
+   "En Azure, el <b>Azure Load Balancer</b> trabaja en la capa de red; para enrutar por ruta HTTP se usa el <b>Application Gateway</b>."],
+  ["Concepto","Buscar datos","El servidor pregunta a la base de datos",
+   "<p>Para armar la página, el servidor busca productos, precios e inventario en la <b>base de datos</b>. Aquí vive la mayor parte del tiempo — y de los problemas.</p><p>Una consulta mal escrita puede costar más que todos los viajes de red juntos.</p>",
+   null,
+   "La base gestionada es <b>RDS</b> (PostgreSQL, MySQL…): copias, parches y failover a cargo de AWS.",
+   "El equivalente es <b>Azure SQL Database</b> o <b>Azure Database for PostgreSQL</b>, con el mismo paquete de cuidados."],
+  ["Concepto","Respuesta","La respuesta viaja de vuelta",
+   "<p>HTML armado, regresa por el balanceador al navegador, que todavía busca CSS, JavaScript e imágenes — cada archivo una conversación nueva (ahora por la conexión abierta).</p><p>Total: <b>~170 ms</b>. Lo bastante rápido para sentirse instantáneo.</p>",
+   null,null,null],
+  ["En la práctica","Dónde duele","Dónde va el tiempo de verdad",
+   "<p>Mira el marcador: <b>servidor + base de datos</b> dominan, la <b>distancia</b> viene después, y el DNS casi desaparece tras el caché.</p><p>Las próximas lecciones atacan cada rebanada: balanceador y caché para el servidor, CDN para la distancia, colas y réplicas para la base.</p>",
+   "El diseño es el mismo en las dos nubes. Cambian las etiquetas: AWS Route 53 ⇄ Azure DNS, AWS ALB ⇄ Azure Load Balancer, AWS RDS ⇄ Azure SQL.",null,null]],
+ state:{}},
+{title:"Balanceo de carga",level:"Principiante",
+ sub:"Un solo servidor es un único punto de falla — y de lentitud. El balanceador convierte muchos servidores en una sola dirección.",
+ learn:["Por qué un servidor no escala","Cómo el balanceador reparte el tráfico","Health checks: dejar de enviar a quien cayó","Escalar horizontalmente sin cambiar la dirección"],
+ metrics:["Solicitudes","Latencia","Errores"],
+ nodes:{user:["Clientes","internet","internet"],lb:["Balanceador","ALB / NLB","LB / App Gateway"],
+   s1:["Servidor 1","EC2 / pod EKS","VM / pod AKS"],s2:["Servidor 2","EC2 / pod EKS","VM / pod AKS"],
+   s3:["Servidor 3","EC2 / pod EKS","VM / pod AKS"]},
+ steps:[
+  ["Problema","Solo uno","Todo en un único servidor",
+   "<p>La tienda nació en un único servidor. Funcionaba — hasta la oferta: <b>900 solicitudes por segundo</b> en un servidor que aguanta 300.</p><p>La cola crece, la latencia explota y, si cae, la tienda entera cae con él.</p>",
+   null,null,null],
+  ["Concepto","Entra el LB","Poner una puerta al frente",
+   "<p>El <b>balanceador</b> se vuelve la única dirección pública. Detrás de él colocas <b>varios servidores idénticos</b> — y el tráfico se divide entre ellos.</p><p>Eso es <b>escala horizontal</b>: en vez de un servidor más grande, más servidores iguales.</p>",
+   "Para escalar horizontalmente, el servidor no puede guardar estado en memoria local — cualquiera debe atender a cualquier cliente.",
+   "En AWS: <b>ALB</b> para HTTP, <b>NLB</b> para TCP puro y latencia mínima. Detrás: EC2 o pods de EKS.",
+   "En Azure: <b>Azure Load Balancer</b> para red, <b>Application Gateway</b> para HTTP. Detrás: VMs o pods de AKS."],
+  ["Concepto","Repartir","¿Cómo elige quién atiende?",
+   "<p>Algoritmos simples resuelven casi todo: <b>round robin</b> (uno por vez), <b>menos conexiones</b> o <b>menor latencia</b>.</p><p>Con 3 servidores, cada uno toma un tercio del tráfico — y la tienda aguanta el triple.</p>",
+   null,null,null],
+  ["Concepto","Health check","¿Y si un servidor cae?",
+   "<p>El balanceador pregunta cada pocos segundos: “¿estás vivo?” — el <b>health check</b>. Quien no responde sale de la rotación automáticamente.</p><p>El cliente nunca se entera: el tráfico va a los dos que quedan.</p>",
+   null,
+   "En el ALB, el health check es una ruta HTTP (ej. <code>/health</code>) por target group.",
+   "En Azure LB, es un <i>health probe</i> TCP/HTTP por backend pool. Misma idea, otro nombre."],
+  ["En la práctica","Autoscaling","Servidores que nacen y mueren solos",
+   "<p>Combinado con <b>autoscaling</b>, el número de servidores sigue al tráfico: sube en la oferta, baja de madrugada.</p><p>Ya viste esto pasar en la <b>Animación AWS EKS ⇄ Azure AKS</b> — ahí, los que escalan son los pods.</p>",
+   null,
+   "EC2: <b>Auto Scaling Group</b> detrás del ALB. EKS: HPA + Karpenter.",
+   "VMs: <b>Virtual Machine Scale Sets</b> detrás del LB. AKS: HPA + cluster autoscaler."],
+  ["Comparación","Resumen","Mismo concepto, dos etiquetas",
+   "<p><b>AWS ALB/NLB ⇄ Azure Load Balancer/App Gateway.</b> La diferencia práctica: en AWS el LB HTTP es el predeterminado; en Azure, el LB básico es de red y el HTTP vive en el Application Gateway.</p><p>El concepto que queda: <b>una puerta, muchos servidores, health check siempre</b>.</p>",
+   "Un balanceador arregla capacidad y falla de servidor. No arregla una base de datos lenta — para eso están las próximas lecciones.",null,null]],
+ state:{0:{s1:"▲ sobrecargado"},3:{s2:"✗ cayó — fuera de rotación"}}},
+{title:"Caché: no preguntes dos veces",level:"Intermedio",
+ sub:"La respuesta más rápida es la que ya tienes. La caché guarda resultados listos cerca de quien pregunta.",
+ learn:["Cache hit × cache miss","TTL: cuánto confiar en la copia","Invalidación: el problema difícil","Cuándo la caché se vuelve trampa (stampede)"],
+ metrics:["Cache hit","Latencia","Carga de la base"],
+ nodes:{user:["Clientes","internet","internet"],app:["Servidor de la tienda","EC2 / EKS","VM / AKS"],
+   cache:["Caché en memoria","ElastiCache (Redis)","Azure Cache for Redis"],db:["Base de datos","RDS","Azure SQL"]},
+ steps:[
+  ["Problema","Base hirviendo","Todos preguntan lo mismo",
+   "<p>“¿Qué productos están en oferta?” — 800 clientes por segundo hacen <b>la misma pregunta</b>, y la base recalcula la misma respuesta 800 veces.</p><p>La base hierve haciendo trabajo repetido.</p>",
+   null,null,null],
+  ["Concepto","Entra la caché","Guardar la respuesta lista",
+   "<p>Una <b>caché</b> es una memoria rápida (Redis) entre el servidor y la base. En la primera pregunta, busca en la base y <b>guarda una copia</b>.</p><p>En las siguientes, responde desde la memoria: microsegundos en vez de una consulta entera.</p>",
+   null,
+   "En AWS: <b>ElastiCache</b> (Redis o Memcached gestionado) — o <b>MemoryDB</b>, cuando la caché debe ser durable.",
+   "En Azure: <b>Azure Cache for Redis</b>. Es el mismo Redis de código abierto, gestionado de los dos lados."],
+  ["Concepto","Cache miss","Primera vez: cache miss",
+   "<p>¿No está en la caché? <b>Miss</b>: va a la base, responde al cliente y <b>guarda la copia</b> con un vencimiento, el <b>TTL</b> (ej. 60 segundos).</p><p>Este patrón se llama <i>cache-aside</i> — el más común de todos.</p>",
+   null,null,null],
+  ["Concepto","Cache hit","Después: cache hit, y la base respira",
+   "<p>Con la copia caliente, el <b>95% de las preguntas</b> nunca llega a la base. La latencia cae de 310 ms a <b>35 ms</b>.</p><p>Fíjate: no compramos una base más grande. Dejamos de hacer la misma pregunta.</p>",
+   "La caché cambia frescura por velocidad. La pregunta de diseño es siempre: “¿qué tan vieja puede ser esta respuesta?”",null,null],
+  ["Concepto","TTL e invalidación","¿Y cuando cambia el precio?",
+   "<p>Si el precio cambia en la base, la caché sigue mostrando el viejo hasta que <b>venza el TTL</b>. Entonces: TTL corto para precios, largo para la foto del producto.</p><p>O <b>invalidar al escribir</b>: cambió en la base, borra la clave de la caché. Fácil de decir, fácil olvidar un camino.</p>",
+   null,
+   "ElastiCache no invalida solo: tu aplicación borra la clave (o un evento vía Lambda lo hace).",
+   "Igual en Azure Cache for Redis: la invalidación es trabajo de la aplicación (o de una Azure Function)."],
+  ["En la práctica","La trampa","La trampa: todos fallan juntos",
+   "<p>Cuando vence la clave caliente, <b>800 solicitudes fallan al mismo tiempo</b> y chocan contra la base — el <i>cache stampede</i>.</p><p>Defensas: TTL con jitter, bloquear la regeneración a una sola solicitud, o servir la copia vieja mientras se renueva por detrás.</p>",
+   "AWS ElastiCache ⇄ Azure Cache for Redis: el Redis es el mismo; el diseño de la caché es tuyo, en las dos nubes.",null,null]],
+ state:{0:{db:"▲ CPU 94%"},3:{cache:"✓ respondiendo de memoria"},5:{db:"▲ ¡stampede!",cache:"clave vencida"}}},
+{title:"Réplicas de lectura",level:"Intermedio",
+ sub:"La mayoría de los sistemas lee mucho más de lo que escribe. Las réplicas dividen la lectura — pero cobran un precio: el atraso.",
+ learn:["Separar lecturas de escrituras","Atraso de replicación y consistencia eventual","Qué no arreglan las réplicas (escrituras)","Failover: cuando la réplica se vuelve primaria"],
+ metrics:["Lecturas/s","Atraso de réplica","CPU primaria"],
+ nodes:{app:["Servidor de la tienda","EC2 / EKS","VM / AKS"],prim:["Base primaria","RDS (writer)","Azure SQL (primary)"],
+   r1:["Réplica 1","RDS read replica","Azure SQL (read scale)"],r2:["Réplica 2","RDS read replica","Azure SQL (read scale)"]},
+ steps:[
+  ["Problema","Lecturas aplastan","Leer es el 95% del trabajo",
+   "<p>Por cada pedido cerrado (una escritura), la tienda hace <b>cientos de lecturas</b>: catálogo, búsqueda, reseñas. Todo en la misma base.</p><p>La primaria se satura — y las escrituras, que pagan las cuentas, esperan en la fila de lectura.</p>",
+   null,null,null],
+  ["Concepto","Entra la réplica","Copias que solo leen",
+   "<p>Una <b>réplica de lectura</b> es una copia de la base que recibe cada escritura de la primaria y sirve <b>solo lecturas</b>.</p><p>Agrega réplicas y la capacidad de lectura crece con ellas — sin tocar el código de escritura.</p>",
+   null,
+   "En <b>RDS</b>, las réplicas de lectura son instancias separadas (hasta 15 en Aurora), cada una con su propio endpoint.",
+   "En <b>Azure SQL</b>, el <i>read scale-out</i> usa réplicas del servicio; en PostgreSQL Flexible, réplicas de lectura dedicadas."],
+  ["Concepto","Dividir los flujos","Escrituras en un lugar, lecturas en muchos",
+   "<p>La aplicación ahora tiene dos caminos: <b>escrituras → primaria</b>, <b>lecturas → réplicas</b> (divididas entre ellas).</p><p>La primaria respira: queda CPU para lo que solo ella puede hacer.</p>",
+   "Las réplicas escalan lecturas. Si el cuello de botella es la escritura, el camino es otro: sharding, una cola o una base más grande.",null,null],
+  ["Concepto","El atraso","El precio: la copia se atrasa",
+   "<p>La replicación es <b>asíncrona</b>: el cliente cierra el pedido, recarga la página y… el pedido “desapareció” por medio segundo. Eso es el <b>atraso de replicación</b>.</p><p>Eso es <i>consistencia eventual</i>: todo converge, solo que no al instante.</p>",
+   null,
+   "RDS expone <i>ReplicaLag</i> en CloudWatch — ponle una alarma antes de que el cliente lo note.",
+   "Azure SQL muestra el atraso de réplica en el portal y en Azure Monitor. Misma métrica, otro panel."],
+  ["En la práctica","Leer de la primaria","Lecturas críticas van a la primaria",
+   "<p>Regla práctica: catálogo y búsqueda leen de réplicas; <b>“mis pedidos” justo después de comprar</b> lee de la primaria, donde la verdad es inmediata.</p><p>Tú eliges, pantalla por pantalla, entre velocidad y frescura.</p>",
+   null,null,null],
+  ["Comparación","Failover","¿Y si la primaria cae?",
+   "<p>Una réplica puede ser <b>promovida</b> a primaria. En modo Multi-AZ/HA, eso es automático y toma de segundos a pocos minutos.</p><p><b>AWS RDS Multi-AZ ⇄ Azure SQL zone-redundant</b>: la misma promesa — la base sobrevive a la caída de un datacenter.</p>",
+   "Réplica de lectura (escala) y réplica HA (supervivencia) son primas, no gemelas. Verifica cuál compraste.",null,null]],
+ state:{0:{prim:"▲ CPU 96%"},2:{prim:"✓ solo escrituras + replicación"},3:{r1:"atraso 2,1 s"},
+   5:{prim:"✗ primaria cayó",r1:"✓ promovida a primaria"}}},
+{title:"Colas: desacoplar para no caer",level:"Intermedio",
+ sub:"Cuando llega el pico, lo que espera en la fila es el trabajo — no el cliente. Las colas convierten una explosión en un flujo constante.",
+ learn:["Síncrono × asíncrono","Productor, cola y consumidor","Absorber picos sin perder pedidos","DLQ e idempotencia: fallar sin duplicar"],
+ metrics:["En la cola","Procesados","Respuesta del checkout"],
+ nodes:{user:["Clientes","internet","internet"],api:["API de la tienda","EC2 / Lambda","VM / Functions"],
+   fila:["Cola de pedidos","SQS","Service Bus"],w1:["Worker 1","Lambda / ECS","Functions / Container Apps"],
+   w2:["Worker 2","Lambda / ECS","Functions / Container Apps"],db:["Base de datos","RDS","Azure SQL"]},
+ steps:[
+  ["Problema","El pico tumba","Checkout síncrono en el pico",
+   "<p>Hoy, cerrar un pedido hace todo en el acto: cobrar, descontar inventario, emitir la factura, enviar el correo — <b>con el cliente esperando</b>.</p><p>Durante la oferta, cada paso se hace lento, los servidores se llenan y el checkout agota el tiempo. Pedido perdido.</p>",
+   null,null,null],
+  ["Concepto","Entra la cola","Separar aceptar de procesar",
+   "<p>Con una <b>cola</b> en el medio, la API solo hace lo esencial: validar, <b>escribir el pedido en la cola</b> y responder “¡recibido!” en milisegundos.</p><p>El trabajo pesado pasa después, al ritmo de quien lo procesa.</p>",
+   "Una cola es un amortiguador de tiempo: convierte un pico de 1 minuto en trabajo repartido en 10.",
+   "En AWS: <b>SQS</b> — una cola simple, barata y prácticamente infinita. Para eventos pub/sub, el par es SNS/EventBridge.",
+   "En Azure: <b>Service Bus</b> — una cola con sesiones, programación y DLQ nativa. La opción simple es Queue Storage."],
+  ["Concepto","Consumidores","Workers jalan a su propio ritmo",
+   "<p>Los <b>workers</b> leen mensajes de la cola uno por uno: cobran, descuentan inventario, escriben en la base. Si un worker cae, el mensaje <b>vuelve a la cola</b> y otro lo intenta.</p><p>Nada se pierde porque un proceso murió a mitad de camino.</p>",
+   null,
+   "Workers típicos: <b>Lambda</b> disparada por SQS (escala sola) o contenedores en ECS/EKS.",
+   "Workers típicos: <b>Azure Functions</b> con trigger de Service Bus, o Container Apps escalando por cola (KEDA)."],
+  ["Concepto","Pico absorbido","El pico se vuelve una cola más larga — y ya",
+   "<p>Llegan 2.000 pedidos en un minuto; los workers procesan 120/s. La cola <b>crece y luego se vacía</b>. El cliente ya recibió “pedido recibido” y se fue feliz.</p><p>¿Necesitas vaciar más rápido? <b>Más workers</b> — la cola es el termómetro del autoscaling.</p>",
+   null,null,null],
+  ["En la práctica","Fallas","Mensajes venenosos y duplicados",
+   "<p>Un pedido mal formado siempre falla: tras N intentos va a la <b>DLQ</b> (dead-letter queue) para que lo investigues — sin bloquear a los demás.</p><p>Y como toda cola puede entregar <b>dos veces</b>, el worker debe ser <i>idempotente</i>: nunca cobrar el mismo pedido dos veces.</p>",
+   null,
+   "SQS tiene DLQ nativa y colas FIFO cuando el orden importa. La idempotencia sigue siendo tu código.",
+   "Service Bus tiene DLQ nativa, sesiones para orden y detección de duplicados dentro de una ventana de tiempo."],
+  ["Comparación","Resumen","AWS SQS ⇄ Azure Service Bus",
+   "<p>Ambas guardan mensajes hasta que alguien los procese. <b>SQS</b> es la minimalista que escala sin pensar; <b>Service Bus</b> trae más funciones de mensajería empresarial.</p><p>El concepto que queda: <b>aceptar rápido, procesar a tu ritmo, fallar sin perder</b>.</p>",
+   "Una cola desacopla en el tiempo. Un balanceador desacopla en el espacio. Los sistemas grandes usan ambos.",null,null]],
+ state:{0:{api:"▲ timeouts"},3:{fila:"▲ 1.840 esperando"}}},
+{title:"CDN: contenido cerca del usuario",level:"Principiante",
+ sub:"La velocidad de la luz es el límite. Una CDN copia tu contenido a cientos de ciudades y responde desde la esquina.",
+ learn:["Origen × borde","Caché de borde: hit y miss","Qué va a la CDN (y qué no)","Invalidación cuando el contenido cambia"],
+ metrics:["Latencia São Paulo","Latencia Lisboa","Hit en el borde"],
+ nodes:{usp:["Usuario · São Paulo","internet","internet"],ulis:["Usuario · Lisboa","internet","internet"],
+   edge:["Borde","CloudFront","Azure Front Door"],origem:["Origen: archivos","S3","Blob Storage"],
+   app:["Origen: servidor","EC2 / ALB","VM / App Service"]},
+ steps:[
+  ["Problema","Todo desde lejos","Un servidor, dos continentes",
+   "<p>La tienda vive en un servidor en São Paulo. Para alguien en Lisboa, cada imagen cruza el Atlántico: <b>180 ms solo de viaje</b>, decenas de archivos por página.</p><p>No es que el servidor sea lento. Es la distancia.</p>",
+   null,null,null],
+  ["Concepto","Entra la CDN","Copias repartidas por el mapa",
+   "<p>Una <b>CDN</b> guarda copias de tu contenido en <b>puntos de presencia</b> por todo el mundo. Al usuario lo atiende la copia más cercana — el <b>borde</b>.</p><p>Tu servidor se vuelve el <b>origen</b>: la fuente de verdad, consultada solo cuando el borde no tiene copia.</p>",
+   null,
+   "En AWS: <b>CloudFront</b>, con cientos de ubicaciones de borde; el origen típico es un bucket <b>S3</b> o un ALB.",
+   "En Azure: <b>Azure Front Door</b> (CDN + balanceo global); el origen típico es <b>Blob Storage</b> o App Service."],
+  ["Concepto","Miss en el borde","Primera vez en Lisboa: miss",
+   "<p>El borde de Lisboa todavía no tiene la foto del producto: <b>miss</b>. La busca en el origen en São Paulo, sirve al usuario y <b>guarda la copia</b>.</p><p>Esa primera visita paga el precio de la distancia. Las siguientes, no.</p>",
+   null,null,null],
+  ["Concepto","Hit en el borde","Después: hit, y Lisboa se acerca",
+   "<p>Con la copia en el borde, Lisboa carga en <b>55 ms</b> — casi como São Paulo. Y el origen recibe solo una fracción del tráfico.</p><p>Es la misma caché de la lección anterior, solo que <b>geográfica</b>.</p>",
+   "Una CDN es caché con dirección: la copia vive cerca de quien pregunta.",null,null],
+  ["Concepto","Qué cachear","No todo va al borde",
+   "<p>Imágenes, CSS, JavaScript y videos: <b>caché larga</b>. Página de checkout y precios personalizados: <b>sin caché</b>, directo al origen.</p><p>Quien decide es el encabezado <code>Cache-Control</code> que envía tu aplicación.</p>",
+   null,
+   "En CloudFront, comportamientos por ruta (<code>/img/*</code> cachea, <code>/checkout/*</code> no) y funciones de borde (Lambda@Edge).",
+   "En Front Door, reglas por ruta hacen lo mismo; para lógica de borde, se integra con reglas y WAF."],
+  ["En la práctica","Invalidación","¿Cambiaste el banner? Invalida",
+   "<p>Contenido nuevo con el mismo nombre queda pegado en las copias hasta que vence el TTL. Salidas: <b>invalidar</b> la ruta en la CDN o <b>versionar el nombre</b> (<code>banner.v2.jpg</code>) — la segunda es la favorita de quien ya sufrió.</p><p><b>AWS CloudFront ⇄ Azure Front Door</b>: cambia la etiqueta, el mapa es el mismo.</p>",
+   "La lección 1 mostró dónde va el tiempo. La CDN ataca la rebanada de la distancia — la única que ningún servidor más grande puede arreglar.",null,null]],
+ state:{0:{app:"▲ sirviendo todo"},3:{edge:"✓ sirviendo desde copias"}}}
+];
 function locSd(i){
   var l=SD[i];
-  if(lang!=="en")return l;
-  var e=SD_EN[i];
+  if(lang==="pt")return l;
+  var e=(lang==="es"?SD_ES:SD_EN)[i];
   return {group:l.group,title:e.title,mins:l.mins,level:e.level,sub:e.sub,
     learn:e.learn,metrics:e.metrics,
     nodes:l.nodes.map(function(n){
@@ -3688,10 +4247,32 @@ var ANIM_EN=[
   "If the EC2 nodes run out of room, the EKS autoscaler adds machines to the node group. The EKS control plane is billed per cluster, per hour.",
   "If the VMs run out of room, the AKS autoscaler adds nodes to the node pool. The AKS control plane is not billed — you only pay for the VMs."]
 ];
+var ANIM_ES=[
+ ["Tráfico normal","● todo sano","1 · Tráfico normal: 2 réplicas repartiendo el trabajo",
+  "Los clientes visitan la tienda y el <b>balanceador</b> reparte cada solicitud entre los <b>2 pods</b> de api-pedidos. Si uno está ocupado, el otro atiende — nadie espera en la fila. Declaraste “quiero 2 réplicas” en el Deployment, y Kubernetes mantiene esa promesa.",
+  "El tráfico entra por el <b>ALB</b> (Application Load Balancer), creado desde el Ingress/Service del clúster EKS. Los pods corren en nodos <b>EC2</b> del node group — o en Fargate, sin máquina visible.",
+  "El tráfico entra por el <b>Azure Load Balancer</b>, creado desde el Service del clúster AKS. Los pods corren en <b>VMs</b> del node pool, dentro del grupo de recursos de la tienda."],
+ ["Un pod cae","⚠ pod-2 se cayó","2 · Un pod cae — y la tienda ni se entera",
+  "<b>pod-2</b> falló: un error de la app, sin memoria, lo que sea. El balanceador <b>deja de enviarle tráfico</b> al instante, y pod-1 sostiene todo solo por unos segundos. La latencia sube un poco, pero ningún cliente ve un error.",
+  "El <b>plano de control de EKS</b> (gestionado por AWS) se da cuenta: el Deployment quiere 2 réplicas, solo 1 está lista. Hora de actuar — sin que abras la consola.",
+  "El <b>plano de control de AKS</b> (gestionado por Microsoft, y gratis) nota lo mismo: deseadas 2, listas 1. La reacción es idéntica a EKS."],
+ ["Recuperación","↻ recreando pod…","3 · Recuperación automática: nace pod-3",
+  "Kubernetes crea un <b>pod nuevo</b> desde la misma imagen, espera a que pase la prueba de salud (<i>readiness probe</i>) y solo entonces el balanceador le envía tráfico otra vez. Eso es <b>self-healing</b>: el sistema se arregla solo, de madrugada, sin guardia.",
+  "pod-3 nace en un nodo <b>EC2</b> sano del node group. Si hubiera caído un nodo entero, el autoscaler del clúster (o Karpenter) levantaría otra máquina.",
+  "pod-3 nace en una <b>VM</b> sana del node pool. Si hubiera caído el nodo entero, el autoscaler del clúster AKS levantaría otra VM para reponer la capacidad."],
+ ["Pico de tráfico","▲ pico de tráfico","4 · Oferta en vivo: el tráfico se multiplica por 7",
+  "La tienda entró en oferta y las solicitudes saltan de <b>120 a 850 por segundo</b>. Los 2 pods trabajan al límite: CPU sobre 90% y la latencia se dispara. Esa es la señal que el <b>HPA</b> (Horizontal Pod Autoscaler) esperaba para escalar.",
+  "Las métricas de CPU vienen de <b>CloudWatch / Container Insights</b>, pero quien decide escalar es el HPA — Kubernetes puro, el mismo de los dos lados.",
+  "Las métricas vienen de <b>Azure Monitor</b>, pero la decisión de escalar pertenece al mismo HPA de Kubernetes. Cambia la fuente del gráfico, no la lógica."],
+ ["Escala 2 → 5","● escalado: 5 pods","5 · Escala de 2 a 5 — y la latencia vuelve a la normalidad",
+  "El HPA sube las réplicas y <b>3 pods nuevos</b> entran en la rotación. El mismo tráfico pico ahora se divide entre 5: CPU y latencia vuelven a la normalidad. Cuando termina la oferta, pasa lo contrario solo y la tienda vuelve a 2 pods — <b>solo pagas el pico mientras dura</b>.",
+  "Si los nodos EC2 se quedan sin espacio, el autoscaler de EKS agrega máquinas al node group. El plano de control de EKS se cobra por clúster, por hora.",
+  "Si las VMs se quedan sin espacio, el autoscaler de AKS agrega nodos al node pool. El plano de control de AKS no se cobra — solo pagas las VMs."]
+];
 function locAnimPhase(i){
   var ph=ANIM_PHASES[i];
-  if(lang!=="en")return ph;
-  var e=ANIM_EN[i];
+  if(lang==="pt")return ph;
+  var e=(lang==="es"?ANIM_ES:ANIM_EN)[i];
   return {short:e[0],dur:ph.dur,event:e[1],tone:ph.tone,title:e[2],desc:e[3],aws:e[4],azure:e[5]};
 }
 
@@ -3712,10 +4293,27 @@ var DESAFIOS_EN=[
   ["AWS EBS ⇄ Azure Managed Disks","AWS DynamoDB ⇄ Azure Cosmos DB","AWS S3 ⇄ Azure Blob Storage","AWS ElastiCache ⇄ Azure Cache for Redis"],
   "Files kept by key and served over HTTP mean <b>object storage</b>: it scales without you thinking about disks, and each photo gets a URL. A VM disk (AWS EBS ⇄ Azure Managed Disks) is for one machine’s system, not for millions of files."]
 ];
+var DESAFIOS_ES=[
+ ["Bonus · Escala","La tienda vende a todo el país, pero las fotos de productos cargan lento para quien está lejos del servidor — y el origen recibe el mismo archivo miles de veces. ¿Qué bloque lo arregla?",
+  ["AWS CloudFront ⇄ Azure Front Door (CDN)","AWS ElastiCache ⇄ Azure Cache for Redis","AWS SQS ⇄ Azure Service Bus (cola)","AWS RDS ⇄ Azure SQL Database"],
+  "La distancia se arregla con copias cerca del usuario: la <b>CDN</b> guarda las fotos en el borde y el origen casi no se toca. La caché en memoria ayudaría al servidor, pero no acorta el camino hasta el cliente."],
+ ["Bonus · Comunicación","En el checkout, confirmar el pago toma unos segundos. Si el cliente cierra la pestaña a mitad de camino, el pedido no puede perderse — ni la tienda puede congelarse esperando. ¿Qué bloque entra?",
+  ["AWS ALB ⇄ Azure Application Gateway","AWS SQS ⇄ Azure Service Bus (cola)","AWS EKS ⇄ Azure AKS (Kubernetes)","AWS Route 53 ⇄ Azure DNS"],
+  "La <b>cola</b> desacopla: el checkout registra el pedido y responde al instante; un worker procesa el pago después, a su ritmo. Si cae, el mensaje espera en la cola en vez de perderse."],
+ ["Bonus · Escala","La página del producto en oferta es la misma para todos, pero cada visita corre la misma consulta a la base — y la base ya está al límite. ¿Qué bloque la alivia primero?",
+  ["AWS VPC ⇄ Azure VNet (red privada)","AWS Lambda ⇄ Azure Functions","AWS ElastiCache ⇄ Azure Cache for Redis","AWS ECR ⇄ Azure ACR (registro de imágenes)"],
+  "Lecturas repetidas de la misma respuesta son el caso clásico de <b>caché</b>: la primera visita consulta la base, las siguientes responden de memoria en milisegundos. Una réplica de lectura también ayuda, pero la caché corta la consulta de raíz."],
+ ["01. Ejecutar la aplicación","api-pedidos corre en contenedores. A las 3 a.m. un contenedor muere; al día siguiente, una oferta multiplica el tráfico por siete. Quieres que ambos problemas se resuelvan solos. ¿Qué bloque?",
+  ["AWS S3 ⇄ Azure Blob Storage","AWS EKS ⇄ Azure AKS (Kubernetes gestionado)","AWS CloudFormation ⇄ Azure Bicep","AWS Secrets Manager ⇄ Azure Key Vault"],
+  "Ese es el trabajo de <b>Kubernetes</b>: mantiene el número prometido de réplicas (self-healing) y el autoscaler agrega pods en el pico. Mira la escena en la animación AWS EKS ⇄ Azure AKS, en la ruta principal."],
+ ["02. Guardar los datos","Los clientes suben fotos de reseñas: millones de archivos, tamaños variados, acceso por URL. Guardar eso en el disco del servidor se volvió un problema. ¿Qué bloque?",
+  ["AWS EBS ⇄ Azure Managed Disks","AWS DynamoDB ⇄ Azure Cosmos DB","AWS S3 ⇄ Azure Blob Storage","AWS ElastiCache ⇄ Azure Cache for Redis"],
+  "Archivos guardados por clave y servidos por HTTP significan <b>almacenamiento de objetos</b>: escala sin que pienses en discos, y cada foto gana una URL. Un disco de VM (AWS EBS ⇄ Azure Managed Disks) es para el sistema de una máquina, no para millones de archivos."]
+];
 function locDesafio(i){
   var d=DESAFIOS[i];
-  if(lang!=="en")return d;
-  var e=DESAFIOS_EN[i];
+  if(lang==="pt")return d;
+  var e=(lang==="es"?DESAFIOS_ES:DESAFIOS_EN)[i];
   return {mod:e[0],q:e[1],opts:e[2],answer:d.answer,why:e[3]};
 }
 
@@ -3763,12 +4361,184 @@ var PLANTAS_EN=[
    "Viewers never talk to the origin: the CDN serves the chunks and absorbs the launch peak."],
   watch:["Large uploads need resume (multipart), or any drop restarts from zero.",
    "A new version of the same video needs a new name or CDN invalidation (bonus track).",
-   "Cost lives in data egress: long edge caching is what keeps the bill under control."]}
+   "Cost lives in data egress: long edge caching is what keeps the bill under control."]},
+ {title:"Payment system that never charges twice",
+  sub:"Card, Pix and bank slip through the same pipe: charging must be fast for the customer and impossible to duplicate — even with double clicks, retries and a crash halfway through.",
+  blocks:[["Front door","Receives the charge and validates who is calling."],
+   ["Idempotency","The charge key is recorded before anything else: repeating the request returns the same answer, without charging again."],
+   ["Application","Orchestrates the charge: creates the intent, calls the provider, keeps the state."],
+   ["Payment provider","Who actually talks to the bank and the card — outside your cloud, the same in both."],
+   ["Webhooks","The provider reports back later: approved, declined, refunded. The notice lands in a queue, not straight in the database."],
+   ["Ledger","Every cent in and out is recorded, nothing is erased: it is the source of truth for money."],
+   ["Worker","Reconciles with the provider, issues the receipt, notifies the customer and retries what failed."],
+   ["Secrets vault","Provider keys and certificates, stored with automatic rotation."]],
+  decisions:["Charging is a write that must not repeat: idempotency comes before any other optimization.",
+   "The final state arrives by webhook, not from the click response — the provider is who knows the ending.",
+   "Balance is derived from the ledger, never an editable number: auditing thanks you."],
+  watch:["A timeout is not a decline: if the response got lost, ask the provider before charging again.",
+   "Webhooks arrive duplicated and out of order: process by the charge’s current state, not by arrival order.",
+   "Card data never touches your server (PCI): tokenize at the provider and keep only the token."]},
+ {title:"Vacation rentals, Airbnb-style",
+  sub:"Searching for a place is heavy reading with geographic filters; booking is a write that must not sell the same night twice. Two opposite problems living in one system.",
+  blocks:[["CDN","Listing photos served close to whoever is searching."],
+   ["Search","Filtering by city, price, guests and dates across millions of listings."],
+   ["Application","Listings, bookings and guest–host messages."],
+   ["Cache","Listing page and availability calendar without hitting the database."],
+   ["Database","Bookings and payments with transactions: each night belongs to one guest only."],
+   ["Queue","Booking confirmation, email and post-stay review happen later."],
+   ["Files","Original listing photos, in several sizes, by URL."],
+   ["Maps and location","Addresses becoming coordinates and radius search on the map."]],
+  decisions:["Search and booking are different systems: search tolerates a few seconds of delay; booking does not.",
+   "Availability is a date range, not a “free/taken” flag: the query is period overlap.",
+   "Photos are the product: CDN and resized versions decide whether the page opens on 4G."],
+  watch:["Two guests clicking the last night: the transaction picks a winner and the other gets a polite “no longer available”.",
+   "A cached calendar lies: show availability from cache, but confirm in the database at checkout.",
+   "Hosts sync external calendars (iCal): a delayed import becomes a double booking."]},
+ {title:"Social feed that opens instantly",
+  sub:"Posting is rare; reading is constant. The feed flips the work around: it prepares each person’s timeline before they open the app.",
+  blocks:[["Front door","Spreads traffic across healthy replicas."],
+   ["Application","Posts, likes, comments and who follows whom."],
+   ["Fan-out","A new post is pushed into every follower’s feed, in the background."],
+   ["Ready feed (cache)","Each user’s timeline, assembled and kept in memory."],
+   ["Database","Users and posts, fast reads by key."],
+   ["Files","Post photos and videos, by URL."],
+   ["CDN","Media served close to whoever is scrolling."],
+   ["Notifications","Likes and comments become push without blocking whoever posted."]],
+  decisions:["Reading is a hundred times more frequent than posting: the heavy work happens on write (fan-out on write).",
+   "With the feed ready in cache, opening the app means reading a list — not assembling a query.",
+   "Accounts with millions of followers break fan-out: for them, the feed is assembled on read (hybrid model)."],
+  watch:["A giant account posts and the queue explodes: cap and prioritize, or everyone’s feed lags.",
+   "Deleting a post must delete it from every feed — or mark it deleted and filter on read.",
+   "Chronological order is simple; relevance ranking is a whole other system."]},
+ {title:"Rides and delivery, Uber-style",
+  sub:"Everything moves: the rider requests, the nearby driver accepts, the map updates every few seconds. Underneath, it is real-time geography.",
+  blocks:[["Connections","Rider and driver apps connected at all times."],
+   ["Application","Pricing, matching and the state of each ride."],
+   ["Location in memory","Every driver’s position with a geographic index: who is within 2 km, right now."],
+   ["Database","Rides, payments and history, with a transaction at the end."],
+   ["Events","Ride accepted, driver arrived, trip finished: each change notifies the other services."],
+   ["Maps and routes","Route, estimated time and addresses becoming coordinates."],
+   ["Notifications","“Your driver has arrived” lands as push, even with the app closed."]],
+  decisions:["Position is data that expires in seconds: it lives in memory with a geographic index, not in the database.",
+   "Matching is a fast auction: offer to the nearest driver, wait a few seconds, try the next.",
+   "Dynamic pricing reads supply and demand per region — computed outside the ride’s path."],
+  watch:["GPS lies and lags: smooth the position and tolerate drivers “teleporting” on the map.",
+   "Two riders, one driver: acceptance needs a lock — the first tap wins.",
+   "Rain multiplies requests in one region only: scale per region, not the whole system."]}
+];
+var PLANTAS_ES=[
+ {title:"E-commerce que aguanta la oferta",
+  sub:"La tienda de los módulos, armada entera: vitrina rápida en cualquier ciudad, checkout que no pierde pedidos y fotos de producto sin pesar en el servidor.",
+  blocks:[["CDN","Fotos, CSS y JS servidos cerca del cliente."],
+   ["Puerta de entrada","Reparte el tráfico entre las réplicas sanas."],
+   ["Aplicación","Sitio y APIs en contenedores, escalando en el pico."],
+   ["Caché","Página del producto y sesión sin golpear la base."],
+   ["Base de datos","Pedidos, clientes e inventario, con copias gestionadas."],
+   ["Cola de pedidos","El checkout responde al instante; el pago se procesa después."],
+   ["Worker","Confirma el pago, descuenta inventario, envía el correo."],
+   ["Archivos","Fotos de productos y facturas, por URL."]],
+  decisions:["La vitrina es lectura repetida: CDN + caché le quitan casi todo a la base.",
+   "El checkout nunca espera el pago: la cola guarda el pedido hasta procesarlo.",
+   "Escalar es agregar réplicas de la aplicación — ningún bloque guarda estado local."],
+  watch:["Precio e inventario cambian: define qué puede cachearse y por cuánto tiempo (TTL).",
+   "La cola necesita manejo para el mensaje que siempre falla (dead-letter), o traba al worker.",
+   "Una oferta de verdad pone a prueba la base, no el sitio: aquí entran las réplicas de lectura (ruta bonus)."]},
+ {title:"Chat en tiempo real, sin perder mensajes",
+  sub:"Millones de conexiones abiertas a la vez, presencia (“está en línea”) e historial que debe sobrevivir a cualquier caída.",
+  blocks:[["Conexiones","Sostiene los WebSockets de todos los que están en línea."],
+   ["Aplicación","Entrega el mensaje a quien está en la conversación."],
+   ["Presencia y caché","Quién está en línea y qué se leyó, en memoria."],
+   ["Historial","Mensajes por conversación, lectura rápida por clave."],
+   ["Eventos","Avisa a los otros servicios: notificaciones, moderación, búsqueda."],
+   ["Archivos","Audios, fotos y adjuntos de las conversaciones."]],
+  decisions:["Una conexión abierta es un recurso distinto de una solicitud: quien sostiene el WebSocket es un bloque solo para eso.",
+   "La presencia es dato efímero leído todo el tiempo — vive en la caché, no en la base.",
+   "El historial es escritura intensa y lectura por conversación: base NoSQL por clave, no tabla con JOINs."],
+  watch:["El usuario desconectado debe recibir después: la entrega se vuelve cola + notificación push, no solo WebSocket.",
+   "El orden de los mensajes importa: numéralos por conversación en vez de confiar en el reloj.",
+   "Adjunto grande no pasa por el chat: sube directo al almacenamiento de objetos, con URL firmada."]},
+ {title:"Streaming de video, de la subida al play",
+  sub:"Un video entra pesado y sale en varios tamaños, listo para reproducirse en cualquier pantalla — sin que el servidor de origen se vuelva cuello de botella.",
+  blocks:[["Subida","El video original sube directo, sin pasar por la aplicación."],
+   ["Cola de procesamiento","Cada video nuevo se vuelve un trabajo en la cola."],
+   ["Transcodificación","Workers generan las versiones 360p, 720p, 1080p."],
+   ["Videos listos","Los pedazos del video, guardados por clave."],
+   ["CDN","Entrega los pedazos desde un punto cercano a quien mira."],
+   ["Catálogo","Título, duración y dónde vive cada versión."]],
+  decisions:["El video es archivo, no dato de base: la base guarda solo el catálogo y las direcciones.",
+   "Transcodificar es trabajo pesado y lento: cola + workers que escalan y después desaparecen.",
+   "Quien mira nunca habla con el origen: la CDN entrega los pedazos y absorbe el pico del estreno."],
+  watch:["La subida grande necesita reanudación (multipart), o cualquier caída reinicia desde cero.",
+   "Versión nueva del mismo video pide nombre nuevo o invalidación en la CDN (ruta bonus).",
+   "El costo vive en la salida de datos: caché larga en el borde es lo que mantiene la cuenta bajo control."]},
+ {title:"Sistema de pagos que no cobra dos veces",
+  sub:"Tarjeta, Pix y boleto entrando por el mismo tubo: cobrar debe ser rápido para el cliente e imposible de duplicar — incluso con doble clic, reintentos y caída a mitad de camino.",
+  blocks:[["Puerta de entrada","Recibe el cobro y valida quién está llamando."],
+   ["Idempotencia","La clave del cobro se registra antes que todo: repetir la solicitud devuelve la misma respuesta, sin cobrar de nuevo."],
+   ["Aplicación","Orquesta el cobro: crea la intención, llama al proveedor, guarda el estado."],
+   ["Proveedor de pago","Quien habla con el banco y la tarjeta de verdad — fuera de tu nube, igual en las dos."],
+   ["Webhooks","El proveedor avisa después: aprobado, rechazado, reembolsado. El aviso entra en una cola, no directo en la base."],
+   ["Libro mayor (ledger)","Cada centavo que entra y sale queda registrado, sin borrar nada: es la fuente de verdad del dinero."],
+   ["Worker","Concilia con el proveedor, emite el recibo, avisa al cliente y reintenta lo que falló."],
+   ["Bóveda de secretos","Claves del proveedor y certificados guardados, con rotación automática."]],
+  decisions:["Cobrar es una escritura que no puede repetirse: la idempotencia va antes que cualquier otra optimización.",
+   "El estado final del cobro llega por webhook, no por la respuesta del clic — quien sabe el final es el proveedor.",
+   "El saldo se deriva del libro mayor, nunca es un número editable: la auditoría lo agradece."],
+  watch:["Timeout no es rechazo: si la respuesta se perdió, consulta al proveedor antes de cobrar de nuevo.",
+   "El webhook llega duplicado y fuera de orden: procesa por el estado actual del cobro, no por el orden de llegada.",
+   "El dato de tarjeta no toca tu servidor (PCI): tokeniza en el proveedor y guarda solo el token."]},
+ {title:"Alquiler por temporada, tipo Airbnb",
+  sub:"Buscar inmueble es lectura pesada con filtro geográfico; reservar es escritura que no puede vender la misma noche dos veces. Dos problemas opuestos viviendo en el mismo sistema.",
+  blocks:[["CDN","Fotos de los inmuebles servidas cerca de quien busca."],
+   ["Búsqueda","Filtro por ciudad, precio, huéspedes y fechas sobre millones de anuncios."],
+   ["Aplicación","Anuncios, reservas y mensajes entre huésped y anfitrión."],
+   ["Caché","Página del inmueble y calendario de disponibilidad sin golpear la base."],
+   ["Base de datos","Reservas y pagos con transacción: cada noche es de un solo huésped."],
+   ["Cola","Confirmación de la reserva, correo y reseña post-estadía pasan después."],
+   ["Archivos","Fotos originales de los inmuebles, en varios tamaños, por URL."],
+   ["Mapas y ubicación","Dirección convertida en coordenada y búsqueda por radio en el mapa."]],
+  decisions:["Búsqueda y reserva son sistemas distintos: la búsqueda tolera atraso de segundos; la reserva, no.",
+   "La disponibilidad es intervalo de fechas, no un campo “libre/ocupado”: la consulta es solapamiento de periodos.",
+   "La foto es el producto: CDN y versiones redimensionadas deciden si la página abre en 4G."],
+  watch:["Dos huéspedes haciendo clic en la última noche: la transacción decide un ganador y el otro recibe un “ya no está” educado.",
+   "El calendario en caché miente: muestra la disponibilidad de la caché, pero confirma en la base al cerrar.",
+   "El anfitrión sincroniza calendario externo (iCal): una importación atrasada se vuelve reserva doble."]},
+ {title:"Feed de red social que abre al instante",
+  sub:"Publicar es raro; leer es todo el tiempo. El feed invierte el trabajo: prepara la línea de tiempo de cada persona antes de que abra la aplicación.",
+  blocks:[["Puerta de entrada","Reparte el tráfico entre las réplicas sanas."],
+   ["Aplicación","Publicaciones, me gusta, comentarios y quién sigue a quién."],
+   ["Distribución (fan-out)","La publicación nueva se empuja al feed de cada seguidor, en segundo plano."],
+   ["Feed listo (caché)","La línea de tiempo de cada usuario, armada y guardada en memoria."],
+   ["Base de datos","Usuarios y publicaciones, lectura rápida por clave."],
+   ["Archivos","Fotos y videos de las publicaciones, por URL."],
+   ["CDN","Medios servidos cerca de quien está deslizando la pantalla."],
+   ["Notificaciones","Me gusta y comentario se vuelven push sin trabar a quien publicó."]],
+  decisions:["Leer es cien veces más frecuente que publicar: el trabajo pesado pasa en la escritura (fan-out en la escritura).",
+   "Con el feed listo en caché, abrir la app es leer una lista — no armar una consulta.",
+   "Quien tiene millones de seguidores rompe el fan-out: para esas cuentas, el feed se arma en la lectura (modelo híbrido)."],
+  watch:["Una cuenta gigante publica y la cola explota: limita y prioriza, o el feed de todos se atrasa.",
+   "Borrar una publicación debe borrarla de todos los feeds — o marcarla borrada y filtrar en la lectura.",
+   "El orden cronológico es simple; el ranking por relevancia es otro sistema entero."]},
+ {title:"Viajes y entregas, tipo Uber",
+  sub:"Todo se mueve: el pasajero pide, el conductor cercano acepta, el mapa se actualiza cada pocos segundos. En el fondo, es geografía en tiempo real.",
+  blocks:[["Conexiones","Aplicación del pasajero y del conductor conectadas todo el tiempo."],
+   ["Aplicación","Precio, emparejamiento y el estado de cada viaje."],
+   ["Ubicación en memoria","Posición de cada conductor con índice geográfico: quién está a 2 km de aquí, ahora."],
+   ["Base de datos","Viajes, pagos e historial, con transacción en el cierre."],
+   ["Eventos","Viaje aceptado, conductor llegó, viaje terminó: cada cambio avisa a los otros servicios."],
+   ["Mapas y rutas","Ruta, tiempo estimado y dirección convertida en coordenada."],
+   ["Notificaciones","“Tu conductor llegó” llega como push, incluso con la app cerrada."]],
+  decisions:["La posición es un dato que vence en segundos: vive en memoria con índice geográfico, no en la base.",
+   "Emparejar es una subasta rápida: ofrece al conductor más cercano, espera pocos segundos, intenta con el siguiente.",
+   "El precio dinámico es lectura de oferta y demanda por región — calculado fuera del camino del viaje."],
+  watch:["El GPS miente y se atrasa: suaviza la posición y tolera conductores “teletransportándose” en el mapa.",
+   "Dos pasajeros y un conductor: la aceptación necesita un bloqueo — el primer clic gana.",
+   "La lluvia multiplica pedidos en una sola región: escala por región, no todo el sistema."]}
 ];
 function locPlanta(i){
   var p=PLANTAS[i];
-  if(lang!=="en")return p;
-  var e=PLANTAS_EN[i];
+  if(lang==="pt")return p;
+  var e=(lang==="es"?PLANTAS_ES:PLANTAS_EN)[i];
   return {name:p.name,title:e.title,sub:e.sub,
     blocks:p.blocks.map(function(b,j){
       return {role:e.blocks[j][0],what:e.blocks[j][1],aws:b.aws,azure:b.azure};
@@ -3791,7 +4561,7 @@ var STATIC_EN=[
  ["#hm-dict-foot",0,"Like the Rosetta Stone, which carried the same text in three scripts: here, the same system appears in three cloud “dialects” — and one helps you decipher the other."],
  ["#hm-s1",0,"equivalent-service lessons, AWS ⇄ Azure, plus the live AWS EKS ⇄ Azure AKS animation"],
  ["#hm-s2",0,"main services in the three-cloud map, searchable by any name"],
- ["#hm-s3",0,"architecture blueprints — e-commerce, chat and streaming — block by block"],
+ ["#hm-s3",0,"architecture blueprints — e-commerce, payments, vacation rentals and more — block by block"],
  ["#hm-s4",0,"bonus system design lessons using those same services"],
  ["#hm-why-title",0,"Why it exists"],
  ["#hm-why-p1",0,"The big clouds sell, deep down, <b>the same blocks</b>: a place to run the application, a place to store files, a database, a queue, a private network. What changes is the label — and the label is what stalls whoever switches clouds, joins a company with another stack or studies for a new certification."],
@@ -3829,8 +4599,8 @@ var STATIC_EN=[
  ["#hm-i2-d",0,"Equivalence quiz and architecture challenges: given the store’s problem, which block solves it — and what is it called in each cloud?"],
  ["#hm-i2-c",0,"10 + 5 questions"],
  ["#hm-i3-n",0,"Blueprints"],
- ["#hm-i3-d",0,"Ready-made architectures — e-commerce, real-time chat and streaming — read block by block, with each cloud’s service at every step."],
- ["#hm-i3-c",0,"3 systems"],
+ ["#hm-i3-d",0,"Ready-made architectures — e-commerce, payments, Airbnb-style rentals, chat, streaming and more — read block by block, with each cloud’s service at every step."],
+ ["#hm-i3-c",0,"7 systems"],
  ["#hm-i4-n",0,"Cheat sheets"],
  ["#hm-i4-d",0,"For everyday lookup: map of the main services across the three clouds, full equivalence table and the aws ⇄ az command cheat sheet."],
  ["#hm-i4-c",0,"quick lookup"],
@@ -3848,7 +4618,7 @@ var STATIC_EN=[
  [".gcp-soon > span:last-child",0,"<b>Google Cloud has joined the map.</b> In Cheat sheets, the main services now appear in all three clouds: AWS ⇄ Azure ⇄ Google Cloud. In the lessons and blueprints, the comparison is still AWS ⇄ Azure for now — the third column comes later."],
  [".area-card b",0,"Learn"],[".area-card span",0,"The main track: the 6 equivalent-service lessons and the AWS EKS ⇄ Azure AKS animation — plus, as a bonus, applied system design."],
  [".area-card b",1,"Practice"],[".area-card span",1,"Equivalence quiz and architecture challenges: given the problem, which block solves it?"],
- [".area-card b",2,"Blueprints"],[".area-card span",2,"Ready-made architectures — e-commerce, chat, streaming — block by block, in both clouds."],
+ [".area-card b",2,"Blueprints"],[".area-card span",2,"Ready-made architectures — e-commerce, payments, rentals, chat, streaming… — block by block, in both clouds."],
  [".area-card b",3,"Cheat sheets"],[".area-card span",3,"Map of the main services across the three clouds, full equivalence table and the aws ⇄ az command cheat sheet."],
  ["#view-aprender .hero h1",0,"You already know <span class=\"a\">AWS</span>?<br>Then you already know half of <span class=\"z\">Azure</span>."],
  ["#view-aprender .hero p",0,"Both clouds sell the <b>same building blocks</b> under different names: managed Kubernetes, virtual machine, object storage, serverless functions… Here each lesson shows <b>the same problem</b> solved on both sides, step by step — just like how you learned SQL: by watching it happen. Once the blocks feel familiar, the <b>bonus system design track</b> shows how to combine them — cache, queue, replica, CDN — using those same services in both clouds."],
@@ -3916,25 +4686,169 @@ var STATIC_EN=[
  ["footer > span",0,"Made for learning by comparing: same concept, two names."],
  ["footer > span",1,"To go deeper: <a href=\"https://devopsity.com/blog/aws-vs-azure-a-detailed-comparison-of-container-deployment-strategies/\" target=\"_blank\" rel=\"noopener\">AWS × Azure container comparison</a> · visuals inspired by <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a>"]
 ];
+/* textos fijos del HTML en español: mismo orden que STATIC_EN */
+var STATIC_ES=[
+ ["#brand-text",0,"Rosetta <span class=\"hl\">Cloud</span>"],
+ ["#hm-kicker",0,"Un traductor entre nubes"],
+ ["#hm-title",0,"No necesitas reaprender la nube.<br>Solo <span class=\"a\">traducir</span> <span class=\"z\">los nombres</span>."],
+ ["#hm-lead",0,"<b>Rosetta Cloud</b> es un proyecto de estudio que pone los servicios de <b>AWS</b>, <b>Azure</b> y <b>Google Cloud</b> lado a lado: el mismo bloque, con el nombre que tiene en cada nube. El propósito es simple — quien ya conoce una nube no debería empezar de cero en otra, y quien está empezando debería aprender el <b>concepto una vez</b> y llevarse los otros nombres de regalo."],
+ ["#hm-cta1",0,"Empezar por las equivalencias"],
+ ["#hm-cta2",0,"Ver el mapa de las tres nubes"],
+ ["#hm-dict-head",0,"<b>El diccionario</b> · mismo bloque, tres nombres"],
+ [".hm-dict-row .svc small",3,"objetos"],[".hm-dict-row .svc small",4,"objetos"],
+ [".hm-dict-row .svc small",5,"objetos"],[".hm-dict-row .svc small",9,"cola"],
+ [".hm-dict-row .svc small",10,"cola"],[".hm-dict-row .svc small",11,"cola"],
+ ["#hm-dict-foot",0,"Como la Piedra de Rosetta, que traía el mismo texto en tres escrituras: aquí, el mismo sistema aparece en tres “dialectos” de nube — y uno ayuda a descifrar el otro."],
+ ["#hm-s1",0,"lecciones de servicios equivalentes AWS ⇄ Azure, más la animación AWS EKS ⇄ Azure AKS en vivo"],
+ ["#hm-s2",0,"servicios principales en el mapa de las tres nubes, con búsqueda por cualquier nombre"],
+ ["#hm-s3",0,"planos de arquitectura — e-commerce, pagos, alquiler por temporada y más — bloque a bloque"],
+ ["#hm-s4",0,"lecciones bonus de system design usando esos mismos servicios"],
+ ["#hm-why-title",0,"Por qué existe"],
+ ["#hm-why-p1",0,"Las grandes nubes venden, en el fondo, <b>los mismos bloques</b>: un lugar para correr la aplicación, uno para guardar archivos, una base de datos, una cola, una red privada. Lo que cambia es la etiqueta — y la etiqueta es lo que traba a quien cambia de nube, entra a una empresa con otro stack o estudia para una certificación nueva."],
+ ["#hm-why-p2",0,"Rosetta Cloud nació para atacar exactamente esa fricción. En vez de enseñar cada nube aislada, enseña <b>por comparación</b>: el mismo problema, resuelto de los dos lados, paso a paso y con animación — para que el nombre nuevo se pegue al concepto que ya tienes. Y, con honestidad: cada lección muestra también <b>dónde se rompe la analogía</b>, porque equivalente no significa idéntico."],
+ ["#hm-quote",0,"“Sabes AWS S3. La vacante pide Azure. El problema no es tu experiencia — es el diccionario.”"],
+ ["#hm-quote-by",0,"Ese diccionario es lo que el proyecto quiere ser: visual, directo y hecho para consultar mientras estudias."],
+ ["#hm-method-title",0,"Cómo enseña"],
+ ["#hm-method-sub",0,"Tres ideas guían cada lección, del primer bloque al system design aplicado."],
+ ["#hm-m1t",0,"El concepto antes que el nombre"],
+ ["#hm-m1d",0,"Cada lección parte del <b>problema</b> — guardar millones de fotos, correr contenedores sin cuidar servidores — y solo después presenta quién lo resuelve en cada nube. Quien entiende el problema reconoce el bloque en cualquier dialecto."],
+ ["#hm-m2t",0,"El mismo problema, de los dos lados"],
+ ["#hm-m2d",0,"La escena es una — la misma tienda, el mismo tráfico — corriendo en <b>AWS</b> y <b>Azure</b> al mismo tiempo. Ver el pod caer y renacer en AWS EKS y Azure AKS, lado a lado, gana a memorizar dos definiciones separadas."],
+ ["#hm-m3t",0,"Dónde se rompe la analogía"],
+ ["#hm-m3d",0,"Equivalente no es idéntico: identidad, red, precio y detalles de operación cambian. Cada lección señala esas diferencias y cierra con los <b>comandos reales</b> de los dos lados — <b>aws</b> ⇄ <b>az</b> — para que la traducción salga de la teoría."],
+ ["#hm-paths-title",0,"¿Por dónde entras?"],
+ ["#hm-paths-sub",0,"El proyecto fue pensado para tres momentos distintos en la vida de quien estudia nube. Elige el tuyo:"],
+ ["#hm-path1-tag",0,"Ya sé AWS"],
+ ["#hm-path1-t",0,"Traducir a Azure"],
+ ["#hm-path1-d",0,"Ya usas AWS EKS, AWS S3 y AWS Lambda. Ve directo a las lecciones y descubre cómo se llama cada bloque — y qué cambia — del otro lado."],
+ ["#hm-path1-go",0,"Ir a las lecciones de equivalencias →"],
+ ["#hm-path2-tag",0,"Ya sé Azure"],
+ ["#hm-path2-t",0,"Traducir a AWS y Google"],
+ ["#hm-path2-d",0,"¿Azure AKS, Azure Blob Storage y Azure Functions ya te suenan familiares? El mapa de las tres nubes muestra los 25 servicios principales lado a lado, con búsqueda por el nombre que conoces."],
+ ["#hm-path2-go",0,"Abrir el mapa de las tres nubes →"],
+ ["#hm-path3-tag",0,"Estoy empezando"],
+ ["#hm-path3-t",0,"Aprender el concepto una vez"],
+ ["#hm-path3-d",0,"¿Todavía sin nube favorita? Sigue la ruta guiada: cada bloque nace de un problema real y ya viene con los dos nombres, sin necesidad de elegir bando."],
+ ["#hm-path3-go",0,"Seguir la ruta guiada →"],
+ ["#hm-index-title",0,"Qué hay adentro"],
+ ["#hm-index-sub",0,"Cuatro áreas, un orden natural: aprender los bloques, practicar, ver sistemas listos y consultar cuando aparece la duda."],
+ ["#hm-i1-n",0,"Aprender"],
+ ["#hm-i1-d",0,"La ruta principal: 6 lecciones de servicios equivalentes AWS ⇄ Azure y la animación AWS EKS ⇄ Azure AKS — y, de bonus, system design aplicado."],
+ ["#hm-i1-c",0,"13 lecciones"],
+ ["#hm-i2-n",0,"Práctica"],
+ ["#hm-i2-d",0,"Quiz de equivalencias y desafíos de arquitectura: dado el problema de la tienda, ¿qué bloque lo resuelve — y cómo se llama en cada nube?"],
+ ["#hm-i2-c",0,"10 + 5 preguntas"],
+ ["#hm-i3-n",0,"Planos"],
+ ["#hm-i3-d",0,"Arquitecturas listas — e-commerce, pagos, alquiler tipo Airbnb, chat, streaming y más — leídas bloque a bloque, con el servicio de cada nube en cada etapa."],
+ ["#hm-i3-c",0,"7 sistemas"],
+ ["#hm-i4-n",0,"Resúmenes"],
+ ["#hm-i4-d",0,"Para consultar en el día a día: mapa de los servicios principales en las tres nubes, tabla completa de equivalencias y cheat sheet de los comandos aws ⇄ az."],
+ ["#hm-i4-c",0,"consulta rápida"],
+ ["#hm-bonus-tag",0,"Bonus · aplicación"],
+ ["#hm-bonus-title",0,"¿Y el system design? Es el bonus."],
+ ["#hm-bonus-text",0,"El corazón de Rosetta Cloud es la <b>equivalencia entre servicios</b>. El system design entra después, como aplicación: seis lecciones animadas — caché, cola, CDN, réplicas, balanceo — mostrando cómo esos mismos bloques se combinan en un sistema de verdad, armado con los servicios de AWS y con los de Azure. Primero el diccionario, después la literatura."],
+ ["#hm-bonus-btn",0,"Ver la ruta bonus"],
+ ["#hm-author-tag",0,"Quién lo hizo"],
+ ["#hm-author-text",0,"Proyecto personal de estudios, construido en público: el código es abierto en GitHub y el sitio evoluciona con cada nube, lección y traducción nueva. Si te ayuda a cruzar de una nube a otra, cumplió su propósito."],
+ ["#hm-author-repo",0,"Código en GitHub"],
+ ["#view-curso .course-hero h1",0,"Misma <span class=\"a\">nube</span>,<br>otro <span class=\"z\">nombre</span>."],
+ ["#view-curso .course-hero p",0,"Rosetta Cloud es un <b>traductor entre nubes</b>: cada servicio de <b>AWS</b> al lado del equivalente en <b>Azure</b> — AWS EKS ⇄ Azure AKS, AWS S3 ⇄ Azure Blob Storage, AWS Lambda ⇄ Azure Functions — en lecciones animadas, con mapa, tabla y quiz para fijar los pares. Quien ya conoce una nube reconoce el bloque en la otra; quien está empezando aprende el concepto una vez y los dos nombres de regalo. Y, de <b>bonus</b>, una ruta de system design muestra cómo combinar esos bloques en un sistema de verdad."],
+ [".course-side .prog-row span",0,"TU PROGRESO"],
+ ["#course-map-btn span",0,"Ver el mapa de las tres nubes"],
+ [".gcp-soon > span:last-child",0,"<b>Google Cloud ya entró al mapa.</b> En Resúmenes, los servicios principales aparecen en las tres nubes: AWS ⇄ Azure ⇄ Google Cloud. En las lecciones y en los planos, la comparación sigue AWS ⇄ Azure por ahora — la tercera columna llega después."],
+ [".area-card b",0,"Aprender"],[".area-card span",0,"La ruta principal: las 6 lecciones de servicios equivalentes y la animación AWS EKS ⇄ Azure AKS — y, de bonus, system design aplicado."],
+ [".area-card b",1,"Práctica"],[".area-card span",1,"Quiz de equivalencias y desafíos de arquitectura: dado el problema, ¿qué bloque lo resuelve?"],
+ [".area-card b",2,"Planos"],[".area-card span",2,"Arquitecturas listas — e-commerce, pagos, alquiler, chat, streaming… — bloque a bloque, en las dos nubes."],
+ [".area-card b",3,"Resúmenes"],[".area-card span",3,"Mapa de los servicios principales en las tres nubes, tabla completa de equivalencias y cheat sheet de los comandos aws ⇄ az."],
+ ["#view-aprender .hero h1",0,"¿Ya sabes <span class=\"a\">AWS</span>?<br>Entonces ya sabes mitad de <span class=\"z\">Azure</span>."],
+ ["#view-aprender .hero p",0,"Las dos nubes venden los <b>mismos bloques</b> con nombres distintos: Kubernetes gestionado, máquina virtual, almacenamiento de objetos, funciones serverless… Aquí cada lección muestra <b>el mismo problema</b> resuelto de los dos lados, paso a paso — igual que como aprendiste SQL: mirándolo pasar. Cuando los bloques ya suenen familiares, la <b>ruta bonus de system design</b> muestra cómo combinarlos — caché, cola, réplica, CDN — usando esos mismos servicios en las dos nubes."],
+ [".hero-side small",0,"6 lecciones paso a paso. Usa los botones o las flechas ← → para avanzar."],
+ ["#hero-anim-btn span",0,"▶ Ver la animación: AWS EKS ⇄ Azure AKS en vivo"],
+ ["#hero-sd-btn span",0,"Bonus: system design con estos servicios"],
+ [".zone-label",0,"Tu aplicación"],[".zone-label",1,"El mismo bloque, en las dos nubes"],
+ ["#flow > span:last-child",0,"tráfico"],
+ ["#btn-back",0,"← Volver"],[".rail .keys",0,"← → también funcionan"],
+ [".cli-head",0,"En la línea de comandos <span>aws cli ⇄ azure cli</span>"],
+ ["#view-aprender .note",0,"<b>Equivalente no significa idéntico.</b> EKS y AKS corren el mismo Kubernetes, pero red, identidad y precio difieren en los detalles. La idea de este sitio es que reconozcas el bloque — después cada lección señala dónde se rompe la analogía."],
+ [".sd-side-head b",0,"Curso"],[".sd-progress span",0,"PROGRESO"],
+ ["#sd-replay",0,"↻ Repetir"],
+ [".sd-legend > span",0,"<i class=\"lr\"></i>solicitud"],
+ [".sd-legend > span",1,"<i class=\"lres\"></i>respuesta"],
+ [".sd-legend > span",2,"en cada bloque: <b style=\"color:#a44a08\">AWS</b> ⇄ <b style=\"color:#0a4d87\">Azure</b>"],
+ [".sd-timeline-head b",0,"EN ESTA LECCIÓN"],
+ ["#sd-back",0,"← Volver"],[".sd-rail .keys",0,"← → paso · espacio pausa"],
+ [".keyidea small",0,"✦ IDEA CLAVE"],[".learn-card h3",0,"VAS A APRENDER"],
+ ["#view-systemdesign .note",0,"<b>Ruta bonus — cómo leerla:</b> ya conoces los bloques de la ruta principal; aquí cada lección combina varios de ellos en un concepto de system design — caché, cola, réplica — y muestra qué servicio hace cada papel en AWS y en Azure. El concepto es lo que queda; el nombre del servicio es solo la etiqueta que cada nube le pega."],
+ ["#view-animacao .sec-head h2",0,"Un pod cae, el tráfico explota — y nadie despierta de madrugada"],
+ ["#view-animacao .sec-head p",0,"La misma tienda corriendo al mismo tiempo en <b>EKS (AWS)</b> y <b>AKS (Azure)</b>. Pulsa play y mira Kubernetes trabajando: repartiendo tráfico, reponiendo el pod caído y escalando de <b>2 a 5 réplicas</b> cuando la oferta despega. Fíjate: <b>la escena es idéntica de los dos lados</b> — solo cambian los nombres."],
+ ["#anim-prev",0,"← Anterior"],["#anim-next",0,"Siguiente →"],["#anim-restart",0,"↻ Reiniciar"],
+ ["#anim-speed",0,"Velocidad: 1×"],[".anim-controls .hint",0,"espacio = play/pausa · ← → = paso"],
+ [".anim-note b",0,"En AWS · EKS"],[".anim-note b",1,"En Azure · AKS"],
+ [".anim-user b",0,"Clientes"],[".anim-user b",1,"Clientes"],
+ [".anim-user small",0,"visitando<br>loja.app"],[".anim-user small",1,"visitando<br>loja.app"],
+ [".anim-cluster-head",0,"Clúster <b>EKS</b> · node group (EC2)<br>Deployment: api-pedidos"],
+ [".anim-cluster-head",1,"Clúster <b>AKS</b> · node pool (VMs)<br>Deployment: api-pedidos"],
+ [".anim-metric small",0,"Réplicas listas"],[".anim-metric small",1,"Solicitudes"],
+ [".anim-metric small",2,"Latencia"],[".anim-metric small",3,"CPU del pod"],
+ [".anim-metric small",4,"Réplicas listas"],[".anim-metric small",5,"Solicitudes"],
+ [".anim-metric small",6,"Latencia"],[".anim-metric small",7,"CPU del pod"],
+ [".anim-use-card h3",0,"Cómo se usa esto de verdad"],
+ [".anim-use-card > p",0,"Lo que acabas de ver es el día a día de cualquier sistema en Kubernetes — en AWS, en Azure o en tu laptop:"],
+ [".anim-use-row b",0,"Tienda en día de oferta"],
+ [".anim-use-row p",0,"El tráfico se multiplica, el HPA (autoscaler) crea réplicas solo y, cuando pasa el pico, vuelve a encogerse — no pagas 5 pods toda la noche."],
+ [".anim-use-row b",1,"Desplegar sin tumbar el sitio"],
+ [".anim-use-row p",1,"Publicar una versión nueva es el mismo mecanismo de la recuperación: pods nuevos suben, los viejos salen uno por uno, y el cliente ni se entera (<i>rolling update</i>)."],
+ [".anim-use-row b",2,"Una máquina que falla"],
+ [".anim-use-row p",2,"Si un nodo entero muere, sus pods renacen en otro nodo. El estado deseado (“quiero 2 réplicas”) es una promesa que Kubernetes hace cumplir todo el tiempo."],
+ [".anim-use-row b",3,"Muchos servicios, cada uno a su ritmo"],
+ [".anim-use-row p",3,"Pedidos, pagos y sitio son Deployments separados: en día de oferta, solo escala quien recibe el pico. El resto sigue pequeño y barato."],
+ [".anim-yaml-head",0,"El archivo que manda en la escena<small>el mismo en EKS y AKS</small>"],
+ [".anim-yaml > p",0,"Lo aplicas con <b>kubectl apply -f deployment.yaml</b> en los dos clústeres, sin cambiar una línea. Lo que cambia entre EKS y AKS es el borde: cómo se crea el clúster, la identidad del pod (<b>IAM</b> × <b>Entra ID</b>) y el balanceador — el núcleo, que es Kubernetes, es el mismo."],
+ ["#view-animacao .note",0,"<b>Resumen de la escena:</b> declaras <b>cuántas réplicas quieres</b> y <b>hasta dónde puede escalar</b>; Kubernetes se encarga del resto — en EKS y AKS, de la misma manera. Por eso aprender uno es aprender casi todo el otro."],
+ ["#view-mapa .sec-head h2",0,"El mapa de las tres nubes"],
+ ["#view-mapa .sec-head p",0,"Los servicios principales de <b>AWS</b>, <b>Azure</b> y <b>Google Cloud</b>, lado a lado: el mismo bloque, tres nombres. Busca por cualquiera de ellos — <b>S3</b>, <b>GKE</b>, <b>cola</b>, <b>kubernetes</b> — o filtra por categoría."],
+ ["#view-mapa .note",0,"<b>Regla práctica:</b> en AWS casi todo tiene nombre de marca (S3, EC2, Lambda). En Azure el nombre suele describir la cosa (Blob Storage, Virtual Machines, Functions). Y en Google Cloud casi todo empieza con <b>Cloud</b> (Cloud Storage, Cloud SQL, Cloud Run) — las excepciones famosas son GKE, Firestore y Pub/Sub. Si sabes lo que el servicio <i>hace</i>, en las otras dos el nombre suele delatarlo."],
+ ["#view-tabela .sec-head h2",0,"Tabla de servicios equivalentes"],
+ ["#view-tabela .sec-head p",0,"Las equivalencias aproximadas entre AWS y Azure, en una tabla para consultar (e imprimir). El concepto es el mismo de los dos lados — los detalles de cada servicio son los que cambian. En un próximo paso, <b>Google Cloud</b> entra aquí como tercera columna."],
+ ["#table-copy",0,"Copiar tabla (Markdown)"],
+ [".eq-table thead th",0,"Categoría"],
+ ["#eq-table-empty",0,"Nada con ese nombre en la tabla. Prueba “cola”, “base de datos” o “kubernetes”."],
+ ["#view-tabela .note",0,"<b>Equivalente no significa idéntico.</b> Por ejemplo, AWS RDS ⇄ Azure SQL Database solo es par directo con el motor SQL Server; con PostgreSQL, el par es Azure Database for PostgreSQL (la lección 5 lo explica). Usa la tabla para reconocer el bloque, y el <b>Mapa de servicios</b> para ver qué hace cada uno."],
+ ["#view-quiz .sec-head h2",0,"Quiz: ¿cuál es el equivalente?"],
+ ["#view-quiz .sec-head p",0,"Diez preguntas sorteadas del mapa. ¿Fallaste una? La explicación muestra por qué — así se fija el nombre nuevo."],
+ ["#view-desafios .sec-head h2",0,"Desafíos de arquitectura"],
+ ["#view-desafios .sec-head p",0,"Aquí saber el nombre no basta: dado un <b>problema real</b> de la tienda, ¿qué bloque lo resuelve — y cómo se llama en cada nube? Cinco escenarios para aplicar las equivalencias que aprendiste."],
+ ["#view-plantas .sec-head h2",0,"Planos: arquitecturas listas, en las dos nubes"],
+ ["#view-plantas .sec-head p",0,"El diseño es uno; lo que cambia es la etiqueta de cada bloque. Elige el plano y lee de izquierda a derecha: es el camino que hace la solicitud (o el archivo). La línea punteada es donde <b>Google Cloud</b> entra en un próximo paso."],
+ ["#view-plantas .note",0,"<b>Cómo usar un plano:</b> no copies bloque por bloque sin pensar — copia las <b>decisiones</b>. Cada bloque existe porque apareció un problema (distancia, pico, falla). Si tu sistema todavía no tiene ese problema, el bloque puede esperar."],
+ ["#view-cheat .sec-head h2",0,"Cheat sheet de CLI"],
+ ["#view-cheat .sec-head p",0,"Los comandos del día a día en los dos dialectos. Fíjate en el patrón: <b>aws &lt;servicio&gt; &lt;verbo&gt;</b> de un lado, <b>az &lt;servicio&gt; &lt;verbo&gt;</b> del otro."],
+ ["footer > span",0,"Hecho para estudiar comparando: mismo concepto, dos nombres."],
+ ["footer > span",1,"Para profundizar: <a href=\"https://devopsity.com/blog/aws-vs-azure-a-detailed-comparison-of-container-deployment-strategies/\" target=\"_blank\" rel=\"noopener\">comparativo de contenedores AWS × Azure</a> · visual inspirado en <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a>"]
+];
+var STATIC_ATTRS_ES=[
+ ["#map-search","placeholder","Busca un servicio… ej. lambda, blob, gke, red"],
+ ["#table-search","placeholder","Filtra la tabla… ej. cola, base de datos, kubernetes"]
+];
 var STATIC_ATTRS_EN=[
  ["#map-search","placeholder","Search a service… e.g. lambda, blob, gke, network"],
  ["#table-search","placeholder","Filter the table… e.g. queue, database, kubernetes"]
 ];
 var staticCaptured=null;
 function captureStatic(){
-  staticCaptured=STATIC_EN.map(function(entry){
+  staticCaptured=STATIC_EN.map(function(entry,i){
     var el=document.querySelectorAll(entry[0])[entry[1]];
-    return {el:el,html:el?el.innerHTML:null,en:entry[2]};
-  }).concat(STATIC_ATTRS_EN.map(function(entry){
+    return {el:el,html:el?el.innerHTML:null,en:entry[2],es:STATIC_ES[i][2]};
+  }).concat(STATIC_ATTRS_EN.map(function(entry,i){
     var el=document.querySelector(entry[0]);
-    return {el:el,attr:entry[1],html:el?el.getAttribute(entry[1]):null,en:entry[2]};
+    return {el:el,attr:entry[1],html:el?el.getAttribute(entry[1]):null,en:entry[2],es:STATIC_ATTRS_ES[i][2]};
   }));
 }
 function applyStatic(){
   if(!staticCaptured)captureStatic();
   staticCaptured.forEach(function(item){
     if(!item.el)return;
-    var value=lang==="en"?item.en:item.html;
+    var value=lang==="en"?item.en:lang==="es"?item.es:item.html;
     if(item.attr)item.el.setAttribute(item.attr,value);
     else item.el.innerHTML=value;
   });
@@ -3942,14 +4856,13 @@ function applyStatic(){
   var yaml=document.querySelector(".anim-yaml pre");
   if(yaml){
     if(!yaml.dataset.pt)yaml.dataset.pt=yaml.innerHTML;
-    yaml.innerHTML=lang==="en"
-      ? yaml.dataset.pt
-          .split("# deployment.yaml — “quero 2 réplicas”").join("# deployment.yaml — “I want 2 replicas”")
-          .split("# ← o estado desejado").join("# ← the desired state")
-          .split("# imagem do container").join("# container image")
-          .split("# hpa.yaml — “pode ir até 5 se a CPU apertar”").join("# hpa.yaml — “may go up to 5 if CPU gets tight”")
-          .split("# CPU média acima de 70%").join("# average CPU above 70%")
-      : yaml.dataset.pt;
+    yaml.innerHTML=lang==="pt" ? yaml.dataset.pt
+      : yaml.dataset.pt
+          .split("# deployment.yaml — “quero 2 réplicas”").join(lang==="es"?"# deployment.yaml — “quiero 2 réplicas”":"# deployment.yaml — “I want 2 replicas”")
+          .split("# ← o estado desejado").join(lang==="es"?"# ← el estado deseado":"# ← the desired state")
+          .split("# imagem do container").join(lang==="es"?"# imagen del contenedor":"# container image")
+          .split("# hpa.yaml — “pode ir até 5 se a CPU apertar”").join(lang==="es"?"# hpa.yaml — “puede subir a 5 si la CPU aprieta”":"# hpa.yaml — “may go up to 5 if CPU gets tight”")
+          .split("# CPU média acima de 70%").join(lang==="es"?"# CPU media sobre 70%":"# average CPU above 70%");
   }
 }
 
@@ -3998,9 +4911,10 @@ function renderSidebar(){
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
   $("side-progress-count").textContent=done+" / "+total;
-  $("side-lang-label").textContent=lang==="en"?"English":"Português";
+  $("side-lang-label").textContent=lang==="en"?"English":lang==="es"?"Español":"Português";
   $("lang-pt").setAttribute("aria-pressed",lang==="pt"?"true":"false");
   $("lang-en").setAttribute("aria-pressed",lang==="en"?"true":"false");
+  $("lang-es").setAttribute("aria-pressed",lang==="es"?"true":"false");
   document.querySelectorAll("#side-lang-menu button").forEach(function(b){
     var on=b.dataset.lang===lang;
     b.setAttribute("aria-checked",on?"true":"false");
@@ -4082,14 +4996,17 @@ function initSidebar(){
   });
   $("lang-pt").addEventListener("click",function(){applyLang("pt")});
   $("lang-en").addEventListener("click",function(){applyLang("en")});
+  $("lang-es").addEventListener("click",function(){applyLang("es")});
 }
 function applyLang(next){
   if(next===lang)return;
   lang=next;
   sideSig="";
-  document.documentElement.lang=lang==="en"?"en":"pt-BR";
+  document.documentElement.lang=lang==="en"?"en":lang==="es"?"es":"pt-BR";
   document.title=lang==="en"
     ?"Rosetta Cloud — equivalent services on AWS and Azure"
+    :lang==="es"
+    ?"Rosetta Cloud — servicios equivalentes en AWS y Azure"
     :"Rosetta Cloud — serviços equivalentes na AWS e na Azure";
   applyStatic();
   renderSubnav();

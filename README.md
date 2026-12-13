@@ -4,7 +4,7 @@
 >
 > **Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)**
 
-**Rosetta Cloud** is an interactive, bilingual (English / Português) course about **equivalent cloud services** on **AWS** and **Microsoft Azure**, with a map of the main services across AWS, Azure, and **Google Cloud** — side by side, step by step, with animated diagrams. System design is the bonus track: how those services come together to build a real system in each cloud.
+**Rosetta Cloud** is an interactive, trilingual (English / Português / Español) course about **equivalent cloud services** on **AWS** and **Microsoft Azure**, with a map of the main services across AWS, Azure, and **Google Cloud** — side by side, step by step, with animated diagrams. System design is the bonus track: how those services come together to build a real system in each cloud.
 
 The same idea has a different name in every cloud. A Kubernetes cluster is **EKS** on AWS and **AKS** on Azure. Object storage is **S3** in one and **Blob Storage** in the other. Rosetta Cloud shows the concept once, animates how it behaves, and maps it to the service you would actually use in each cloud.
 
@@ -53,6 +53,10 @@ Ready-made architectures, block by block, in both clouds:
 - E-commerce
 - Real-time chat
 - Video streaming
+- Payment system
+- Vacation rentals (Airbnb-style)
+- Social media feed
+- Rides and deliveries (Uber-style)
 
 ### Reference
 
@@ -92,7 +96,7 @@ Equivalences are approximate: the concept is the same, but each cloud has its ow
 
 ## Languages
 
-The full interface and course content are available in **English** and **Português (Brasil)**, switchable at any time from the sidebar.
+The full interface and course content are available in **English**, **Português (Brasil)**, and **Español**, switchable at any time from the sidebar.
 
 ## Tech stack
 
@@ -137,7 +141,8 @@ rosetta-cloud/
 - [x] Equivalent services lessons (EKS ⇄ AKS, EC2 ⇄ VM, S3 ⇄ Blob, Lambda ⇄ Functions, RDS ⇄ Azure SQL, VPC ⇄ VNet)
 - [x] EKS ⇄ AKS failure-and-scaling animation
 - [x] Course structure: Learn, Practice, Blueprints, Reference
-- [x] English / Português (Brasil) language switcher
+- [x] English / Português (Brasil) / Español language switcher
+- [x] Seven blueprints: e-commerce, chat, streaming, payments, vacation rentals, social feed, rides and deliveries
 - [ ] Google Cloud animated lessons and blueprints (the service map already includes it)
 - [ ] More blueprints: URL shortener, ride-sharing, social feed
 - [ ] More system design lessons: sharding, consistent hashing, rate limiting, unique IDs at scale
@@ -169,7 +174,7 @@ The step-by-step animated lesson format was inspired by interactive courses such
 >
 > **Site ao vivo: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)**
 
-O **Rosetta Cloud** é um curso interativo e bilíngue (inglês / português) sobre os **serviços equivalentes** da **AWS** e da **Microsoft Azure**, com um mapa dos principais serviços da AWS, da Azure e do **Google Cloud** — lado a lado, passo a passo, com diagramas animados. O system design é a trilha bônus: como esses serviços se juntam pra montar um sistema de verdade em cada nuvem.
+O **Rosetta Cloud** é um curso interativo e trilíngue (inglês / português / espanhol) sobre os **serviços equivalentes** da **AWS** e da **Microsoft Azure**, com um mapa dos principais serviços da AWS, da Azure e do **Google Cloud** — lado a lado, passo a passo, com diagramas animados. O system design é a trilha bônus: como esses serviços se juntam pra montar um sistema de verdade em cada nuvem.
 
 A mesma ideia tem um nome diferente em cada nuvem. Um cluster Kubernetes é **EKS** na AWS e **AKS** na Azure. Armazenamento de objetos é **S3** em uma e **Blob Storage** na outra. O Rosetta Cloud mostra o conceito uma vez, anima o comportamento dele e mapeia para o serviço que você realmente usaria em cada nuvem.
 
@@ -179,7 +184,7 @@ O Google Cloud já aparece no mapa das três nuvens; as lições animadas dele s
 
 - **Aprender** — trilha principal de serviços equivalentes (Rodar a aplicação, Guardar os dados, Conectar tudo) e trilha bônus de system design aplicado, com pastas na barra lateral, progresso e lições animadas passo a passo.
 - **Prática** — quiz com 10 perguntas e desafios de arquitetura.
-- **Plantas** — arquiteturas prontas de e-commerce, chat em tempo real e streaming, bloco a bloco nas duas nuvens.
+- **Plantas** — sete arquiteturas prontas (e-commerce, chat em tempo real, streaming, sistema de pagamentos, aluguel por temporada tipo Airbnb, feed de rede social e corridas e entregas tipo Uber), bloco a bloco nas duas nuvens.
 - **Resumos** — mapa pesquisável dos principais serviços das três nuvens (AWS ⇄ Azure ⇄ Google Cloud), tabela completa com 27 equivalências e cheat sheet dos comandos `aws` e `az`.
 
 Destaques: lições de serviços equivalentes (EKS ⇄ AKS, EC2 ⇄ Azure VM, S3 ⇄ Blob Storage, Lambda ⇄ Azure Functions, RDS ⇄ Azure SQL, VPC ⇄ VNet), a animação do EKS ⇄ AKS mostrando falha de pod, recuperação automática e escala de 2 para 5 réplicas, e o bônus de system design com métricas ao vivo.
@@ -200,7 +205,8 @@ Depois abra `http://localhost:8000`. Não há build: é um único `index.html` c
 - [x] Mapa dos principais serviços das três nuvens: AWS ⇄ Azure ⇄ Google Cloud
 - [x] Lições animadas de system design com equivalências AWS ⇄ Azure
 - [x] Estrutura de curso: Aprender, Prática, Plantas e Resumos
-- [x] Seletor de idioma inglês / português (Brasil)
+- [x] Seletor de idioma inglês / português (Brasil) / espanhol
+- [x] Sete plantas: e-commerce, chat, streaming, pagamentos, aluguel por temporada, feed social e corridas e entregas
 - [ ] Lições animadas e plantas do Google Cloud (o mapa de serviços já inclui)
 - [ ] Novas plantas e novas lições (sharding, rate limiting, IDs únicos em escala)
 - [ ] Progresso salvo entre sessões
