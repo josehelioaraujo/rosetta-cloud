@@ -1,6 +1,6 @@
 # Rosetta Cloud
 
-**Version 2.6.1** · **Versão 2.6.1** · [Changelog](CHANGELOG.md)
+**Version 2.7** · **Versão 2.7** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
@@ -171,6 +171,10 @@ A Light ⇄ Dark selector sits in the top bar next to the language switcher and 
 ## Google Cloud everywhere
 
 Every lesson now carries the Google Cloud card next to AWS and Azure — Google GKE, Google Cloud Storage, Google Vertex AI — with the `gcloud` command and official page, and Google service names appear in folder and lesson titles, blueprint blocks, and the system-design bonus. Where Google Cloud has no native equivalent, the site says so. In the mind map, clicking a node goes straight to its page: the lesson when one exists, otherwise its highlighted row in the three-cloud map.
+
+## Architecture translator, search, and interview mode
+
+Paste or pick the services you use on one cloud and see the architecture translated to the other two, with official links, `aws`/`az`/`gcloud` commands, Markdown export, and a shareable link. Global search (Ctrl+K) finds lessons, services, blueprints, and references. Every lesson and page has a shareable hash link, and the site ships an Open Graph image for LinkedIn and WhatsApp. Interview mode is a timed multiple-choice simulator: 20 questions, 30 seconds each, score with level, mistake review linked to lessons, and a shareable result.
 
 ## Roadmap
 

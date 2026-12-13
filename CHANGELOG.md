@@ -3,6 +3,14 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.7] — 2026-12-13
+
+### Added
+- Architecture translator: select or paste services from one cloud and see the architecture translated to the other two, with official links, commands, Markdown copy, and a shareable link.
+- Global search with Ctrl+K and a visible Search button, covering lessons, services, blueprints, and references.
+- Shareable hash links for every lesson, blueprint, and page, plus an Open Graph image (1200×630) for LinkedIn and WhatsApp.
+- Interview mode: 20 multiple-choice questions, 4 options, 30 seconds each, score with level, mistake review linked to lessons, and a shareable result card.
+
 ## [2.6.1] — 2026-12-13
 
 ### Fixed

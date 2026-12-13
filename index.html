@@ -9,6 +9,24 @@
 <title>Rosetta Cloud — serviços equivalentes na AWS, na Azure e no Google Cloud</title>
 <meta name="author" content="Hélio Andrade">
 <meta name="description" content="Rosetta Cloud: o tradutor entre nuvens. Aprenda os serviços equivalentes da AWS e da Azure lado a lado — AWS EKS ⇄ Azure AKS, AWS S3 ⇄ Azure Blob Storage, AWS Lambda ⇄ Azure Functions — com lições animadas, uma pasta de serviços de IA (AWS Bedrock ⇄ Azure OpenAI e mais), tabela, quiz e um mapa mental em grafo estilo Obsidian — e o mapa com os principais serviços também do Google Cloud. De bônus, system design aplicado e blueprints de sistemas com IA.">
+<link rel="canonical" href="https://rosetta-cloud.vercel.app/">
+<meta name="theme-color" content="#f4f0e2">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rosetta Cloud">
+<meta property="og:title" content="Rosetta Cloud — mesma nuvem, outro nome">
+<meta property="og:description" content="O tradutor entre nuvens: serviços equivalentes da AWS, da Azure e do Google Cloud lado a lado — AWS EKS ⇄ Azure AKS ⇄ Google GKE — com lições animadas, tradutor de arquitetura, mapa mental em grafo e modo entrevista cronometrado.">
+<meta property="og:url" content="https://rosetta-cloud.vercel.app/">
+<meta property="og:image" content="https://rosetta-cloud.vercel.app/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rosetta Cloud — AWS EKS ⇄ Azure AKS ⇄ Google GKE, o mesmo bloco com três nomes">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rosetta Cloud — mesma nuvem, outro nome">
+<meta name="twitter:description" content="Serviços equivalentes da AWS, da Azure e do Google Cloud lado a lado, com lições animadas, tradutor de arquitetura e modo entrevista.">
+<meta name="twitter:image" content="https://rosetta-cloud.vercel.app/assets/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -1502,6 +1520,199 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
 .sd-folder-lessons .done-mark{color:var(--green-deep);font-weight:900}
 @media (max-width:1080px){.sd-folders{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.sd-folders{grid-template-columns:1fr}}
+
+/* ================= v2.7: busca global, tradutor, entrevista, links ================= */
+.top-search{margin-left:auto;display:inline-flex;align-items:center;gap:8px;flex:none;
+  border:1.5px solid var(--ink);background:var(--card);color:var(--ink);border-radius:11px;
+  box-shadow:2.5px 2.5px 0 var(--ink);padding:8px 13px;font-weight:800;font-size:14px;min-height:42px}
+.top-search svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:2.1;stroke-linecap:round}
+.top-search kbd{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;color:var(--muted);
+  border:1.5px solid var(--line);border-bottom-width:2.5px;border-radius:6px;padding:1px 6px;background:var(--paper)}
+.top-search:hover{box-shadow:3.5px 3.5px 0 var(--ink)}
+.top-grafo{margin-left:0}
+.lang-switch{margin-left:0}
+.top-share{display:inline-grid;place-items:center;width:42px;height:42px;flex:none;
+  border:1.5px solid var(--ink);background:var(--card);color:var(--ink);border-radius:11px;
+  box-shadow:2.5px 2.5px 0 var(--ink);min-height:42px;padding:0}
+.top-share svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.top-share:hover{box-shadow:3.5px 3.5px 0 var(--ink)}
+.top-share.copied{background:var(--green)}
+@media (max-width:620px){
+  .top-search{padding:7px 10px;font-size:13px;gap:6px}
+  .top-search kbd{display:none}
+  .top-share{width:38px;height:38px;min-height:38px}
+}
+
+/* paleta de busca global (Ctrl+K) */
+#palette{border:1.5px solid var(--ink);border-radius:18px;background:var(--paper);color:var(--ink);
+  box-shadow:6px 6px 0 var(--ink);padding:0;width:min(680px,calc(100vw - 28px));
+  max-height:min(78vh,720px);overflow:hidden}
+#palette::backdrop{background:rgba(34,39,31,.5);backdrop-filter:blur(3px)}
+.pal-in{display:flex;flex-direction:column;max-height:min(78vh,720px)}
+.pal-head{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1.5px solid var(--line)}
+.pal-head svg{width:20px;height:20px;stroke:var(--muted);fill:none;stroke-width:2.1;stroke-linecap:round;flex:none}
+.pal-head input{flex:1;min-width:0;border:0;background:transparent;color:var(--ink);
+  font-size:17px;font-weight:700;outline:none;min-height:40px}
+.pal-head input::placeholder{color:var(--muted);font-weight:600}
+.pal-close{border:1.5px solid var(--line);background:var(--card);color:var(--muted);border-radius:9px;
+  font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:700;padding:6px 9px;min-height:36px;flex:none}
+.pal-list{overflow-y:auto;padding:8px}
+.pal-item{width:100%;display:flex;align-items:center;gap:11px;text-align:left;border:1.5px solid transparent;
+  background:transparent;color:var(--ink);border-radius:12px;padding:10px 12px;min-height:52px}
+.pal-item .pal-kind{flex:none;font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:700;
+  letter-spacing:.07em;text-transform:uppercase;border:1.5px solid var(--ink);border-radius:14px;
+  padding:3px 9px;background:var(--card);box-shadow:1.5px 1.5px 0 var(--ink);white-space:nowrap}
+.pal-item .pal-kind.k-licao{background:var(--green)}
+.pal-item .pal-kind.k-servico{background:var(--amber)}
+.pal-item .pal-kind.k-planta{background:var(--pink)}
+.pal-item .pal-kind.k-bonus{background:var(--lav)}
+.pal-item .pal-main{flex:1;min-width:0}
+.pal-item .pal-main b{display:block;font-size:15px;letter-spacing:-.01em;line-height:1.3}
+.pal-item .pal-main small{display:block;color:var(--muted);font-size:12.5px;line-height:1.4;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pal-item .pal-arrow{color:var(--muted);font-weight:800;flex:none}
+.pal-item.active{background:var(--card);border-color:var(--ink);box-shadow:2.5px 2.5px 0 var(--ink)}
+.pal-empty{padding:26px 18px;text-align:center;color:var(--muted);
+  font-family:"IBM Plex Mono",monospace;font-size:13.5px;line-height:1.7}
+.pal-foot{border-top:1.5px solid var(--line);padding:9px 16px;color:var(--muted);
+  font-family:"IBM Plex Mono",monospace;font-size:11.5px;display:flex;gap:16px;flex-wrap:wrap}
+@media (max-width:620px){.pal-item .pal-kind{display:none}.pal-foot{display:none}}
+
+/* cartões rápidos novos da página inicial */
+.hm-quick-card.tradutor{background:var(--green)}
+.hm-quick-card.entrevista{background:var(--pink)}
+
+/* ---------- tradutor de arquitetura ---------- */
+.tr-controls{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0 14px;align-items:start}
+.tr-panel{background:var(--card);border:1.5px solid var(--ink);border-radius:18px;
+  box-shadow:4px 4px 0 var(--ink);padding:18px}
+.tr-panel h3{margin:0 0 4px;font-size:18px;letter-spacing:-.02em}
+.tr-panel .tr-sub{margin:0 0 14px;color:var(--muted);font-family:"IBM Plex Mono",monospace;
+  font-size:12.8px;line-height:1.65}
+.tr-clouds{display:flex;border:1.5px solid var(--ink);border-radius:11px;overflow:hidden;
+  background:var(--paper);box-shadow:2.5px 2.5px 0 var(--ink);margin-bottom:14px}
+.tr-clouds button{flex:1;border:0;background:transparent;padding:10px 6px;font-weight:800;
+  font-size:13.5px;color:var(--muted);min-height:44px}
+.tr-clouds button[aria-pressed="true"]{color:var(--ink)}
+.tr-clouds button[data-cloud="aws"][aria-pressed="true"]{background:var(--aws-bg)}
+.tr-clouds button[data-cloud="azure"][aria-pressed="true"]{background:var(--azure-bg)}
+.tr-clouds button[data-cloud="gcp"][aria-pressed="true"]{background:#e6f4ea}
+html[data-theme="dark"] .tr-clouds button[data-cloud="gcp"][aria-pressed="true"]{background:#17301f}
+.tr-presets{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.tr-presets button{border:1.5px solid var(--line);background:var(--card);color:var(--ink);
+  border-radius:16px;padding:8px 13px;font-weight:700;font-size:13px;min-height:40px}
+.tr-presets button:hover{border-color:var(--ink)}
+.tr-panel textarea{width:100%;border:1.5px solid var(--line);border-radius:12px;background:var(--paper);
+  color:var(--ink);padding:12px 14px;font-family:"IBM Plex Mono",monospace;font-size:13.5px;
+  line-height:1.6;min-height:96px;resize:vertical}
+.tr-panel textarea:focus{outline:2px solid var(--green-deep);outline-offset:1px}
+.tr-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}
+.tr-btn{border:1.5px solid var(--ink);background:var(--green);color:var(--ink);border-radius:11px;
+  padding:11px 17px;font-weight:800;font-size:14px;box-shadow:3px 3px 0 var(--ink);
+  font-family:"IBM Plex Mono",monospace;min-height:46px}
+.tr-btn:hover{box-shadow:4px 4px 0 var(--ink)}
+.tr-btn.ghost{background:var(--card)}
+.tr-miss{margin-top:12px;background:var(--amber);border:1.5px solid var(--ink);border-radius:12px;
+  padding:11px 14px;font-family:"IBM Plex Mono",monospace;font-size:12.8px;line-height:1.65}
+.tr-picker{max-height:420px;overflow-y:auto;padding-right:2px}
+.tr-pick-group{margin-bottom:12px}
+.tr-pick-group>small{display:block;font-family:"IBM Plex Mono",monospace;font-size:10.5px;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 7px}
+.tr-pick-row{display:flex;flex-wrap:wrap;gap:7px}
+.tr-pick{border:1.5px solid var(--line);background:var(--paper);color:var(--ink);border-radius:16px;
+  padding:8px 13px;font-weight:700;font-size:13px;min-height:40px;display:inline-flex;gap:7px;align-items:center}
+.tr-pick:hover{border-color:var(--ink)}
+.tr-pick[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink);
+  box-shadow:2px 2px 0 var(--green-deep)}
+.tr-pick .dot{width:9px;height:9px;border-radius:3px;flex:none}
+.tr-pick .dot.aws{background:var(--aws)}.tr-pick .dot.azure{background:var(--azure)}.tr-pick .dot.gcp{background:#2f9e63}
+.tr-summary{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:22px 0 12px}
+.tr-summary h3{margin:0;font-size:clamp(20px,2.6vw,26px);letter-spacing:-.02em}
+.tr-summary .tr-count{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--muted)}
+.tr-summary .spacer{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.tr-result{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;align-items:start}
+.tr-col{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:16px}
+.tr-col.origin{border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink)}
+.tr-col-head{display:flex;align-items:center;gap:9px;margin-bottom:6px;flex-wrap:wrap}
+.tr-col-head .tag{font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:700;
+  letter-spacing:.12em;padding:3px 9px;border-radius:6px;text-transform:uppercase}
+.tr-col.aws .tag{background:var(--aws-bg);color:#a44a08}
+.tr-col.azure .tag{background:var(--azure-bg);color:#0a4d87}
+.tr-col.gcp .tag{background:#e6f4ea;color:#137333}
+html[data-theme="dark"] .tr-col.aws .tag{color:#f5a35c}
+html[data-theme="dark"] .tr-col.azure .tag{color:#7db9ec}
+html[data-theme="dark"] .tr-col.gcp .tag{background:#17301f;color:#5fce8f}
+.tr-col-head b{font-size:17px;letter-spacing:-.01em}
+.tr-col-head .origin-badge{font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:700;
+  background:var(--green);border:1.5px solid var(--ink);border-radius:12px;padding:2px 9px}
+.tr-col-head .copy-col{margin-left:auto;border:1.5px solid var(--line);background:var(--paper);
+  color:var(--ink);border-radius:9px;padding:6px 11px;font-weight:700;font-size:12px;min-height:36px}
+.tr-col-head .copy-col:hover{border-color:var(--ink)}
+.tr-item{border-top:1.5px dashed var(--line);padding:13px 0 4px}
+.tr-item:first-of-type{border-top:0}
+.tr-item .tr-cat{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--muted)}
+.tr-item .tr-name{font-size:17px;font-weight:900;letter-spacing:-.015em;line-height:1.25;margin:3px 0 2px}
+.tr-col.aws .tr-name{color:#a44a08}.tr-col.azure .tr-name{color:#0a4d87}.tr-col.gcp .tr-name{color:#137333}
+html[data-theme="dark"] .tr-col.aws .tr-name{color:#f5a35c}
+html[data-theme="dark"] .tr-col.azure .tr-name{color:#7db9ec}
+html[data-theme="dark"] .tr-col.gcp .tr-name{color:#5fce8f}
+.tr-item .tr-sub2{color:var(--muted);font-size:12.5px;font-weight:600;line-height:1.4}
+.tr-item .tr-what{color:var(--muted);font-size:13px;line-height:1.55;margin:7px 0 0}
+.tr-item code.cmd{display:block;margin-top:9px;background:var(--paper2);border:1.5px solid var(--line);
+  border-radius:10px;padding:9px 11px;font-family:"IBM Plex Mono",monospace;font-size:12px;
+  line-height:1.55;overflow-wrap:anywhere;color:var(--ink)}
+.tr-item .tr-lesson{display:inline-block;margin-top:8px;color:var(--teal-dark);font-weight:800;font-size:13px}
+.tr-none{margin-top:9px;background:var(--amber);border:1.5px solid var(--ink);border-radius:10px;
+  padding:9px 11px;font-family:"IBM Plex Mono",monospace;font-size:12.3px;line-height:1.6}
+.tr-empty{border:1.5px dashed var(--line);border-radius:18px;padding:30px 22px;text-align:center;
+  color:var(--muted);font-family:"IBM Plex Mono",monospace;font-size:13.5px;line-height:1.75;background:var(--card)}
+@media (max-width:1080px){.tr-result{grid-template-columns:1fr}.tr-controls{grid-template-columns:1fr}}
+
+/* ---------- modo entrevista ---------- */
+.iv-rules{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 4px}
+.iv-timer{display:flex;align-items:center;gap:12px;margin:14px 0 4px}
+.iv-timer .iv-track{flex:1;height:10px;border:1.5px solid var(--ink);border-radius:6px;
+  background:var(--paper2);overflow:hidden}
+.iv-timer .iv-fill{height:100%;width:100%;background:var(--green-deep);border-radius:4px;
+  transition:width .12s linear}
+.iv-timer.low .iv-fill{background:#c0392b}
+.iv-timer b{font-family:"IBM Plex Mono",monospace;font-size:17px;font-variant-numeric:tabular-nums;min-width:52px;text-align:right}
+.iv-timer.low b{color:#c0392b}
+.iv-type{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:700;letter-spacing:.09em;
+  text-transform:uppercase;color:var(--muted)}
+.quiz-card h3 .g{color:#137333}
+html[data-theme="dark"] .quiz-card h3 .g{color:#5fce8f}
+.opts button .opt-key{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:8px;
+  border:1.5px solid var(--line);font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;
+  margin-right:10px;vertical-align:-7px;color:var(--muted)}
+.iv-score-card{background:var(--dark);color:#f4f0e2;border:1.5px solid var(--ink);border-radius:18px;
+  box-shadow:5px 5px 0 var(--green-deep);padding:24px;margin:6px 0 18px;position:relative;overflow:hidden}
+.iv-score-card .iv-brand{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.1em;
+  text-transform:uppercase;color:#c9ecae}
+.iv-score-card .iv-big{font-size:clamp(44px,7vw,68px);font-weight:900;letter-spacing:-.035em;line-height:1;margin:10px 0 4px}
+.iv-score-card .iv-level{font-size:clamp(19px,2.6vw,24px);font-weight:800;color:#c9ecae}
+.iv-score-card .iv-meta2{font-family:"IBM Plex Mono",monospace;font-size:13px;color:#d8dcc9;margin-top:10px;line-height:1.7}
+.iv-share{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
+.iv-share a,.iv-share button{border:1.5px solid var(--ink);border-radius:11px;padding:11px 16px;
+  font-weight:800;font-size:14px;box-shadow:3px 3px 0 var(--ink);font-family:"IBM Plex Mono",monospace;
+  min-height:46px;display:inline-flex;align-items:center;text-decoration:none;color:var(--ink);background:var(--card)}
+.iv-share .iv-copy{background:var(--green)}
+.iv-share .iv-wa{background:#c9ecae}
+.iv-share .iv-li{background:var(--lav)}
+.iv-review{display:grid;gap:12px;margin-top:14px}
+.iv-rev{border:1.5px solid var(--line);border-radius:15px;background:var(--card);padding:16px 18px}
+.iv-rev .iv-rev-q{font-weight:800;font-size:15.5px;line-height:1.45;margin:0 0 9px}
+.iv-rev p{margin:0 0 7px;font-size:14px;line-height:1.6;color:var(--muted)}
+.iv-rev p b{color:var(--ink)}
+.iv-rev .bad{color:#c0392b;font-weight:800}
+.iv-rev .good{color:var(--green-deep);font-weight:800}
+.iv-rev .iv-rev-link{color:var(--teal-dark);font-weight:800;font-size:13.5px;background:none;border:0;
+  padding:4px 0;min-height:36px;text-align:left}
+.iv-rev .iv-rev-link:hover{text-decoration:underline}
+@media (prefers-reduced-motion:reduce){.iv-timer .iv-fill{transition:none}}
+@media print{.top-search,.top-share,#palette{display:none!important}}
+
 </style>
 </head>
 <body>
@@ -1535,7 +1746,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.6.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.7 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
   <div class="side-lang-wrap">
     <div id="side-lang-menu" hidden role="menu" aria-label="Idioma / Language / Idioma">
       <button type="button" data-lang="pt" role="menuitemradio" aria-checked="true"><span>Português (Brasil)</span><span class="lang-check">✓</span></button>
@@ -1556,7 +1767,9 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
     <button class="brand" id="brand-home" type="button" aria-label="Rosetta Cloud — página inicial"><span class="mark">⇄</span> <span id="brand-text">Rosetta <span class="hl">Cloud</span></span></button>
+    <button class="top-search" id="top-search" type="button" aria-label="Busca global (Ctrl+K)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.6-4.6"/></svg><span id="top-search-label">Buscar</span><kbd>Ctrl K</kbd></button>
     <button class="top-grafo" id="top-grafo" type="button" data-go-view="grafo" aria-current="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="6" r="2.6"/><circle cx="18.5" cy="5" r="2.6"/><circle cx="12" cy="12.5" r="3"/><circle cx="5" cy="19" r="2.6"/><circle cx="19" cy="18.5" r="2.6"/><path d="M7.6 7.3 9.8 10M16.2 6.4 14.3 9.8M9.7 14.3 7 17M14.4 14.2l2.4 2.2M8.1 6h7.8"/></svg><span id="top-grafo-label">Mapa mental</span></button>
+    <button class="top-share" id="top-share" type="button" aria-label="Copiar link desta página" title="Copiar link desta página"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7.1 0l2.4-2.4a5 5 0 1 0-7.1-7.1L11 5.9"/><path d="M14 10a5 5 0 0 0-7.1 0L4.5 12.4a5 5 0 1 0 7.1 7.1L13 18.1"/></svg></button>
     <div class="lang-switch" role="group" aria-label="Idioma / Language / Idioma">
       <button type="button" id="lang-pt" aria-pressed="true">PT-BR</button>
       <button type="button" id="lang-en" aria-pressed="false">EN</button>
@@ -1641,6 +1854,20 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
         <span class="desc" id="hm-q2-d">As 53 equivalências como um grafo estilo Obsidian: arraste os nós, dê zoom, busque um nome e clique num serviço para ver os equivalentes dele nas três nuvens.</span>
         <span class="go" id="hm-q2-go">Abrir o mapa mental →</span>
       </button>
+      <button class="hm-quick-card tradutor" type="button" data-go-view="tradutor">
+        <span class="q-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h13M13.5 3.5 17 7l-3.5 3.5"/><path d="M20 17H7M10.5 13.5 7 17l3.5 3.5"/></svg></span>
+        <span class="pill" id="hm-q3-tag">Ferramenta · tradução</span>
+        <b id="hm-q3-t">Tradutor de arquitetura</b>
+        <span class="desc" id="hm-q3-d">Cole os serviços da sua arquitetura — AWS EKS, AWS S3, AWS SQS, AWS RDS — e veja a mesma arquitetura na Azure e no Google Cloud, com link oficial e comando equivalente.</span>
+        <span class="go" id="hm-q3-go">Traduzir minha arquitetura →</span>
+      </button>
+      <button class="hm-quick-card entrevista" type="button" data-go-view="entrevista">
+        <span class="q-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9.5V13l2.6 1.8M9.5 2.5h5"/></svg></span>
+        <span class="pill" id="hm-q4-tag">Prática · simulado</span>
+        <b id="hm-q4-t">Modo entrevista</b>
+        <span class="desc" id="hm-q4-d">20 perguntas de múltipla escolha, 30 segundos cada: tradução direta, cenário, pegadinha e trade-off. Placar, nível e revisão dos erros no fim.</span>
+        <span class="go" id="hm-q4-go">Começar o simulado →</span>
+      </button>
     </div>
 
     <div class="hm-stats" aria-label="O projeto em números">
@@ -1722,7 +1949,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
         </button>
         <button class="hm-index-row" type="button" data-go-area="pratica">
           <span class="nm" id="hm-i2-n">Prática</span>
-          <span class="ds" id="hm-i2-d">Quiz de equivalências e desafios de arquitetura: dado o problema da loja, qual bloco resolve — e como ele se chama em cada nuvem?</span>
+          <span class="ds" id="hm-i2-d">Quiz de equivalências, desafios de arquitetura e o modo entrevista cronometrado: dado o problema da loja, qual bloco resolve — e como ele se chama em cada nuvem?</span>
           <span class="pill lav ct" id="hm-i2-c">10 + 14 perguntas</span><span class="ar" aria-hidden="true">→</span>
         </button>
         <button class="hm-index-row" type="button" data-go-area="plantas">
@@ -1732,7 +1959,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
         </button>
         <button class="hm-index-row" type="button" data-go-area="resumos">
           <span class="nm" id="hm-i4-n">Resumos</span>
-          <span class="ds" id="hm-i4-d">Para consultar no dia a dia: mapa dos principais serviços nas três nuvens, mapa mental em grafo estilo Obsidian, tabela completa de equivalências, cheat sheet dos comandos aws ⇄ az ⇄ gcloud e referências oficiais, com blogs.</span>
+          <span class="ds" id="hm-i4-d">Para consultar no dia a dia: mapa dos principais serviços nas três nuvens, mapa mental em grafo estilo Obsidian, tradutor de arquitetura, tabela completa de equivalências, cheat sheet dos comandos aws ⇄ az ⇄ gcloud e referências oficiais, com blogs.</span>
           <span class="pill ct" id="hm-i4-c">consulta rápida</span><span class="ar" aria-hidden="true">→</span>
         </button>
       </div>
@@ -2239,13 +2466,48 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
     <div class="note" id="ref-note"><b>Regra de bolso:</b> para saber o que um serviço <i>faz</i>, a página oficial — o <b>↗</b> ao lado do nome, no mapa, na tabela e nas lições — basta. Para saber <i>como montar</i> com ele, vá ao centro de arquitetura e ao blog da nuvem: é lá que os padrões e as novidades aparecem primeiro.</div>
   </section>
 
+  <!-- ============ PRÁTICA · MODO ENTREVISTA ============ -->
+  <section class="view" id="view-entrevista">
+    <div class="sec-head">
+      <span class="pill lav" id="iv-kicker">Prática · simulado cronometrado</span>
+      <h2 id="iv-title">Modo entrevista: traduza sob pressão</h2>
+      <p id="iv-lead">Como numa entrevista de cloud: <b>20 perguntas de múltipla escolha</b>, 4 alternativas, <b>30 segundos</b> para cada uma e sem voltar atrás. Tradução direta, cenário de arquitetura, pegadinha de equivalência e decisão com trade-off. No fim: placar, nível, revisão dos erros com link para a lição e um cartão para compartilhar.</p>
+    </div>
+    <div class="quiz-card" id="entrevista-card" style="margin-top:22px"></div>
+  </section>
+
+  <!-- ============ RESUMOS · TRADUTOR DE ARQUITETURA ============ -->
+  <section class="view" id="view-tradutor">
+    <div class="sec-head">
+      <span class="pill green" id="tr-kicker">Resumos · ferramenta</span>
+      <h2 id="tr-title">Tradutor de arquitetura</h2>
+      <p id="tr-lead">A promessa do Rosetta virando ferramenta: escolha a nuvem de origem, <b>selecione ou cole os serviços</b> que a sua arquitetura usa — por exemplo <b>AWS EKS, AWS S3, AWS SQS e AWS RDS</b> — e veja a mesma arquitetura traduzida para as outras duas nuvens, com <b>link oficial</b>, o que cada bloco faz e o <b>comando equivalente</b> em <b>aws</b>, <b>az</b> e <b>gcloud</b>.</p>
+    </div>
+    <div id="tradutor-app"></div>
+    <div class="note" id="tr-note"><b>Equivalente é o papel, não a promessa de migração sem dor:</b> rede, identidade, preço e detalhes de operação mudam — cada lição mostra onde a analogia quebra. E onde uma nuvem <b>não tem equivalente nativo</b>, o tradutor marca isso em vez de forçar o par.</div>
+  </section>
+
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, três nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button></span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.6.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.7 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a></span>
   </footer>
 </main>
+
+<dialog id="palette" aria-label="Busca global">
+  <div class="pal-in">
+    <div class="pal-head">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.6-4.6"/></svg>
+      <input id="palette-input" type="search" autocomplete="off"
+        placeholder="Buscar lição, serviço, planta, referência…"
+        aria-label="Buscar lição, serviço, planta, referência">
+      <button class="pal-close" id="palette-close" type="button">esc</button>
+    </div>
+    <div class="pal-list" id="palette-list" role="listbox" aria-label="Resultados da busca"></div>
+    <div class="pal-foot" id="palette-foot"></div>
+  </div>
+</dialog>
 
 <dialog id="changelog" aria-labelledby="changelog-title">
   <div class="cl-scroll">
@@ -2934,7 +3196,8 @@ var AREAS={
     {view:"systemdesign",label:"Bônus: System Design"}]},
   pratica:{label:"Prática",items:[
     {view:"quiz",label:"Quiz de equivalências"},
-    {view:"desafios",label:"Desafios de arquitetura"}]},
+    {view:"desafios",label:"Desafios de arquitetura"},
+    {view:"entrevista",label:"Modo entrevista"}]},
   plantas:{label:"Plantas",items:[
     {view:"plantas",label:"E-commerce",blueprint:0,group:"sistema"},
     {view:"plantas",label:"Chat em tempo real",blueprint:1,group:"sistema"},
@@ -2952,6 +3215,7 @@ var AREAS={
   resumos:{label:"Resumos",items:[
     {view:"mapa",label:"Mapa das 3 nuvens"},
     {view:"grafo",label:"Mapa mental"},
+    {view:"tradutor",label:"Tradutor de arquitetura"},
     {view:"tabela",label:"Tabela completa"},
     {view:"cheat",label:"Cheat sheet CLI"},
     {view:"referencias",label:"Referências"}]}
@@ -2995,6 +3259,9 @@ function activateItem(areaKey,item){
   if(item.view==="curso")renderCourse();
   if(item.view==="referencias")renderRefs();
   if(item.view==="grafo"){enterGrafo()}else{pauseGrafo()}
+  if(item.view!=="mapa")mapHighlightRow=null;
+  if(item.view==="tradutor"&&typeof renderTradutor==="function")renderTradutor();
+  if(item.view==="entrevista"&&typeof renderEntrevista==="function")renderEntrevista();
   renderSidebar();
   var topGrafo=$("top-grafo");
   if(topGrafo)topGrafo.setAttribute("aria-current",item.view==="grafo"?"true":"false");
@@ -3013,6 +3280,7 @@ function activateItem(areaKey,item){
   }else{
     window.scrollTo({top:0,behavior:"smooth"});
   }
+  if(typeof syncHash==="function")syncHash();
 }
 function goArea(areaKey){
   activateItem(areaKey,lastItemByArea[areaKey]||AREAS[areaKey].items[0]);
@@ -3407,6 +3675,7 @@ var plantaAtual=0;
 function selectPlanta(i){
   plantaAtual=i;
   renderPlanta();
+  if(currentArea==="plantas"&&typeof syncHash==="function")syncHash();
 }
 function renderPlanta(){
   var p=locPlanta(plantaAtual);
@@ -3617,6 +3886,7 @@ function renderLesson(){
     : !lastLesson ? t("Próxima lição: ","Next lesson: ")+"AWS "+LESSONS[cur.lesson+1].aws.name+" ⇄ "+(LESSONS[cur.lesson+1].azure.name.indexOf("Azure")===0?LESSONS[cur.lesson+1].azure.name:"Azure "+LESSONS[cur.lesson+1].azure.name)+" ⇄ "+gcpDisplay(lessonGcpName(cur.lesson+1)||"")
     : t("Testar no quiz","Take the quiz");
   renderSidebar();
+  if(currentItem&&currentItem.view==="aprender"&&typeof syncHash==="function")syncHash();
 }
 function next(){
   var l=LESSONS[cur.lesson];
@@ -5127,6 +5397,7 @@ function goSdStep(i){
 }
 function openSdLesson(i,autoplay){
   sd.lesson=i;sd.step=0;sd.elapsed=0;sd.finished=false;
+  if(currentItem&&currentItem.view==="systemdesign"&&typeof syncHash==="function")syncHash();
   clearSdPackets();
   buildSdStage();
   renderSdStep();
@@ -5284,7 +5555,7 @@ var T_ES={
 "Com IA":"Con IA",
 "arquiteturas clássicas, bloco a bloco":"arquitecturas clásicas, bloque a bloque",
 "o modelo entra no desenho: RAG, agente e documentos":"el modelo entra en el diseño: RAG, agente y documentos",
-"versão 2.6.1 · Changelog":"versión 2.6.1 · Changelog",
+"versão 2.7 · Changelog":"versión 2.7 · Changelog",
 "Mapa mental das equivalências":"Mapa mental de las equivalencias",
 "As <b>53 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista.":"Las <b>53 equivalencias</b> como un grafo, al estilo de Obsidian: cada <b>servicio</b> es un nodo coloreado por su nube, cada <b>categoría</b> es un nodo más grande, y las líneas conectan a quienes hacen el mismo trabajo. <b>Arrastra</b> los nodos, haz <b>zoom</b>, <b>busca</b> un nombre y pasa el mouse sobre un servicio para ver su vecindario, y <b>haz clic en el nodo para ir directo a su página</b> — su lección, o su fila en el mapa de las 3 nubes. Es el diccionario entero de una vez, para ver el dibujo, no solo la lista.",
 "<b>Como ler o desenho:</b> serviço que aparece em <b>duas categorias</b> (o AWS ElastiCache, por exemplo, é banco de dados e open source) vira um nó só, com duas linhas tracejadas — é o grafo mostrando que a fronteira entre categorias é borrada. E onde uma nuvem <b>não tem equivalente nativo</b>, o nó simplesmente não existe: a ausência também é informação.":"<b>Cómo leer el dibujo:</b> un servicio que aparece en <b>dos categorías</b> (AWS ElastiCache, por ejemplo, es base de datos y open source) se convierte en un solo nodo, con dos líneas punteadas — es el grafo mostrando que la frontera entre categorías es borrosa. Y donde una nube <b>no tiene equivalente nativo</b>, el nodo simplemente no existe: la ausencia también es información.",
@@ -5334,16 +5605,16 @@ var T_ES={
 var AREAS_EN={
   inicio:{label:"Home",items:["The project"]},
   aprender:{label:"Learn",items:["Course","Equivalent services","AWS EKS ⇄ Azure AKS animation","Bonus: System Design"]},
-  pratica:{label:"Practice",items:["Equivalence quiz","Architecture challenges"]},
+  pratica:{label:"Practice",items:["Equivalence quiz","Architecture challenges","Interview mode"]},
   plantas:{label:"Blueprints",items:["E-commerce","Real-time chat","Video streaming","Payment system","Vacation rentals","Social feed","Rides & delivery","Food delivery","Ticket sales","Car rentals","AI assistant with RAG","AI agent support","Smart documents"]},
-  resumos:{label:"Cheat sheets",items:["3-cloud map","Mind map","Full table","CLI cheat sheet","References"]}
+  resumos:{label:"Cheat sheets",items:["3-cloud map","Mind map","Architecture translator","Full table","CLI cheat sheet","References"]}
 };
 var AREAS_ES={
   inicio:{label:"Inicio",items:["El proyecto"]},
   aprender:{label:"Aprender",items:["Curso","Servicios equivalentes","Animación AWS EKS ⇄ Azure AKS","Bonus: System Design"]},
-  pratica:{label:"Práctica",items:["Quiz de equivalencias","Desafíos de arquitectura"]},
+  pratica:{label:"Práctica",items:["Quiz de equivalencias","Desafíos de arquitectura","Modo entrevista"]},
   plantas:{label:"Planos",items:["E-commerce","Chat en tiempo real","Streaming de video","Sistema de pagos","Alquiler por temporada","Feed de red social","Viajes y entregas","Delivery de comida","Venta de entradas","Alquiler de autos","Asistente de IA con RAG","Atención con agente de IA","Documentos inteligentes"]},
-  resumos:{label:"Resúmenes",items:["Mapa de las 3 nubes","Mapa mental","Tabla completa","Cheat sheet CLI","Referencias"]}
+  resumos:{label:"Resúmenes",items:["Mapa de las 3 nubes","Mapa mental","Traductor de arquitectura","Tabla completa","Cheat sheet CLI","Referencias"]}
 };
 function areaLabel(k){return lang==="en"?AREAS_EN[k].label:lang==="es"?AREAS_ES[k].label:AREAS[k].label}
 function areaItemLabel(k,i){return lang==="en"?AREAS_EN[k].items[i]:lang==="es"?AREAS_ES[k].items[i]:AREAS[k].items[i].label}
@@ -7896,13 +8167,13 @@ var STATIC_EN=[
  ["#hm-i1-d",0,"The main track: 20 equivalent-service lessons, AWS ⇄ Azure ⇄ Google Cloud — with their own AI, open source and observability folders — and the AWS EKS ⇄ Azure AKS animation. Plus, as a bonus, applied system design."],
  ["#hm-i1-c",0,"33 lessons"],
  ["#hm-i2-n",0,"Practice"],
- ["#hm-i2-d",0,"Equivalence quiz and architecture challenges: given the store’s problem, which block solves it — and what is it called in each cloud?"],
+ ["#hm-i2-d",0,"Equivalence quiz, architecture challenges and the timed interview mode: given the store’s problem, which block solves it — and what is it called in each cloud?"],
  ["#hm-i2-c",0,"10 + 14 questions"],
  ["#hm-i3-n",0,"Blueprints"],
  ["#hm-i3-d",0,"Ready-made architectures in two folders: system blueprints — e-commerce, food delivery, payments, tickets, car rentals — and AI blueprints, like the RAG assistant. Read block by block, with each cloud’s service at every step."],
  ["#hm-i3-c",0,"13 systems"],
  ["#hm-i4-n",0,"Cheat sheets"],
- ["#hm-i4-d",0,"For everyday lookup: map of the main services across the three clouds, Obsidian-style mind map graph, full equivalence table, the aws ⇄ az ⇄ gcloud command cheat sheet and official references, blogs included."],
+ ["#hm-i4-d",0,"For everyday lookup: map of the main services across the three clouds, Obsidian-style mind map graph, architecture translator, full equivalence table, the aws ⇄ az ⇄ gcloud command cheat sheet and official references, blogs included."],
  ["#hm-i4-c",0,"quick lookup"],
  ["#hm-bonus-tag",0,"Bonus · application"],
  ["#hm-bonus-title",0,"And system design? That is the bonus."],
@@ -7985,7 +8256,7 @@ var STATIC_EN=[
  ["#view-cheat .sec-head p",0,"Everyday commands in both dialects. Notice the pattern: <b>aws &lt;service&gt; &lt;verb&gt;</b> on one side, <b>az &lt;service&gt; &lt;verb&gt;</b> on the other."],
  ["footer > span",0,"Made for learning by comparing: same concept, three names."],
  ["footer > span",1,"Inspired by <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References, blogs and official sources →</button>"],
- ["#app-version",0,"Rosetta Cloud · version 2.6.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · version 2.7 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> in its own cloud, in a new tab. Official docs, blogs and comparisons live in <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References →</button> · Prefer to see the shape? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mind map graph →</button>"],
  ["#table-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> on AWS or Azure, in a new tab."],
  ["#view-referencias .sec-head h2",0,"References"],
@@ -8043,13 +8314,13 @@ var STATIC_ES=[
  ["#hm-i1-d",0,"La ruta principal: 20 lecciones de servicios equivalentes AWS ⇄ Azure ⇄ Google Cloud — con carpetas propias de IA, open source y observabilidad — y la animación AWS EKS ⇄ Azure AKS. Y, de bonus, system design aplicado."],
  ["#hm-i1-c",0,"33 lecciones"],
  ["#hm-i2-n",0,"Práctica"],
- ["#hm-i2-d",0,"Quiz de equivalencias y desafíos de arquitectura: dado el problema de la tienda, ¿qué bloque lo resuelve — y cómo se llama en cada nube?"],
+ ["#hm-i2-d",0,"Quiz de equivalencias, desafíos de arquitectura y el modo entrevista cronometrado: dado el problema de la tienda, ¿qué bloque lo resuelve — y cómo se llama en cada nube?"],
  ["#hm-i2-c",0,"10 + 14 preguntas"],
  ["#hm-i3-n",0,"Planos"],
  ["#hm-i3-d",0,"Arquitecturas listas en dos carpetas: planos de sistema — e-commerce, delivery de comida, pagos, entradas, alquiler de autos — y planos con IA, como el asistente con RAG. Leídas bloque a bloque, con el servicio de cada nube en cada etapa."],
  ["#hm-i3-c",0,"13 sistemas"],
  ["#hm-i4-n",0,"Resúmenes"],
- ["#hm-i4-d",0,"Para consultar en el día a día: mapa de los servicios principales en las tres nubes, mapa mental en grafo estilo Obsidian, tabla completa de equivalencias, cheat sheet de los comandos aws ⇄ az ⇄ gcloud y referencias oficiales, con blogs."],
+ ["#hm-i4-d",0,"Para consultar en el día a día: mapa de los servicios principales en las tres nubes, mapa mental en grafo estilo Obsidian, traductor de arquitectura, tabla completa de equivalencias, cheat sheet de los comandos aws ⇄ az ⇄ gcloud y referencias oficiales, con blogs."],
  ["#hm-i4-c",0,"consulta rápida"],
  ["#hm-bonus-tag",0,"Bonus · aplicación"],
  ["#hm-bonus-title",0,"¿Y el system design? Es el bonus."],
@@ -8132,7 +8403,7 @@ var STATIC_ES=[
  ["#view-cheat .sec-head p",0,"Los comandos del día a día en los dos dialectos. Fíjate en el patrón: <b>aws &lt;servicio&gt; &lt;verbo&gt;</b> de un lado, <b>az &lt;servicio&gt; &lt;verbo&gt;</b> del otro."],
  ["footer > span",0,"Hecho para estudiar comparando: mismo concepto, tres nombres."],
  ["footer > span",1,"Inspirado en <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias, blogs y fuentes oficiales →</button>"],
- ["#app-version",0,"Rosetta Cloud · versión 2.6.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · versión 2.7 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en su propia nube, en una pestaña nueva. La documentación, los blogs y los comparativos oficiales están en <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias →</button> · ¿Prefieres ver el dibujo? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mapa mental en grafo →</button>"],
  ["#table-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en AWS o en Azure, en una pestaña nueva."],
  ["#view-referencias .sec-head h2",0,"Referencias"],
@@ -8226,7 +8497,7 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.6.1 · Changelog","version 2.6.1 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.7 · Changelog","version 2.7 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   $("side-lang-label").textContent=lang==="en"?"English":lang==="es"?"Español":"Português";
@@ -8281,7 +8552,9 @@ function renderSidebar(){
     '<div class="side-lessons side-resumos">'+
     AREAS.resumos.items.map(function(it,i){
       var isActive=currentArea==="resumos"&&currentItem.view===it.view;
-      var ico=it.view==="grafo"
+      var ico=it.view==="tradutor"
+        ?'<svg class="file-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h13M13.5 3.5 17 7l-3.5 3.5"/><path d="M20 17H7M10.5 13.5 7 17l3.5 3.5"/></svg>'
+        :it.view==="grafo"
         ?'<svg class="file-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="6" r="2.6"/><circle cx="18.5" cy="5" r="2.6"/><circle cx="12" cy="12.5" r="3"/><circle cx="5" cy="19" r="2.6"/><circle cx="19" cy="18.5" r="2.6"/><path d="M7.6 7.3 9.8 10M16.2 6.4 14.3 9.8M9.7 14.3 7 17M14.4 14.2l2.4 2.2M8.1 6h7.8"/></svg>'
         :FILE_SVG;
       return '<button type="button" data-side-view="'+i+'"'+
@@ -8289,6 +8562,26 @@ function renderSidebar(){
         ' aria-current="'+!!isActive+'">'+ico+
         '<span>'+esc(areaItemLabel("resumos",i))+'</span></button>';
     }).join("")+'</div>';
+  /* prática: quiz, desafios e modo entrevista */
+  $("side-tree").innerHTML+=
+    '<div class="side-track-label">'+esc(areaLabel("pratica"))+'</div>'+
+    '<div class="side-lessons side-resumos">'+
+    AREAS.pratica.items.map(function(it,i){
+      var isActive=currentArea==="pratica"&&currentItem.view===it.view;
+      var ico=it.view==="entrevista"
+        ?'<svg class="file-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9.5V13l2.6 1.8M9.5 2.5h5"/></svg>'
+        :FILE_SVG;
+      return '<button type="button" data-side-pratica="'+i+'"'+
+        (it.view==="entrevista"?' class="side-grafo"':'')+
+        ' aria-current="'+!!isActive+'">'+ico+
+        '<span>'+esc(areaItemLabel("pratica",i))+'</span></button>';
+    }).join("")+'</div>';
+  $("side-tree").querySelectorAll("[data-side-pratica]").forEach(function(b){
+    b.addEventListener("click",function(){
+      closeDrawer();
+      activateItem("pratica",AREAS.pratica.items[+b.dataset.sidePratica]);
+    });
+  });
   $("side-tree").querySelectorAll("[data-side-view]").forEach(function(b){
     b.addEventListener("click",function(){
       closeDrawer();
@@ -8399,6 +8692,8 @@ function applyLang(next){
   renderChangelog();
   renderGrafoLang();
   renderChromeLang();
+  if(typeof renderFeaturesLang==="function")renderFeaturesLang();
+  if(typeof syncHash==="function")syncHash();
 }
 
 /* ================= mapa mental: grafo das equivalências =================
@@ -9054,7 +9349,25 @@ var CHANGELOG_TAGS={
   lancamento:{pt:"Lançamento",en:"Launch",es:"Lanzamiento"}
 };
 var CHANGELOG=[
-{v:"2.6.1",tag:"melhoria",
+{v:"2.7",tag:"novo",
+ date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
+ title:{pt:"Tradutor de arquitetura, busca global, links por lição e modo entrevista",
+        en:"Architecture translator, global search, per-lesson links and interview mode",
+        es:"Traductor de arquitectura, búsqueda global, enlaces por lección y modo entrevista"},
+ items:{
+  pt:["<b>Tradutor de arquitetura</b> em Resumos: selecione ou cole os serviços de uma nuvem — <b>AWS EKS, AWS S3, AWS SQS, AWS RDS</b> — e veja a mesma arquitetura traduzida para as outras duas, com <b>link oficial</b>, o que cada bloco faz e o <b>comando equivalente</b> em aws, az e gcloud. Dá para copiar a tradução em Markdown e o link dela.",
+      "<b>Busca global</b> com <b>Ctrl+K</b> (e botão Buscar no topo, visível no celular): lições, serviços, plantas, bônus e referências num lugar só — digite “redis”, “fila” ou “bedrock” e caia direto na página.",
+      "<b>Links compartilháveis por página</b>: cada lição, planta e tela tem endereço próprio no hash da URL — <b>#/licao/elasticache</b>, <b>#/planta/delivery-de-comida</b>, <b>#/entrevista</b> — com botão de copiar link no topo e imagem de compartilhamento (Open Graph) para LinkedIn e WhatsApp.",
+      "<b>Modo entrevista</b> em Prática: <b>20 perguntas de múltipla escolha</b>, 4 alternativas e <b>30 segundos</b> por pergunta — tradução direta, cenário, pegadinha e trade-off. Placar com nível, revisão dos erros com link para a lição e cartão compartilhável."],
+  en:["<b>Architecture translator</b> under Cheat sheets: select or paste one cloud’s services — <b>AWS EKS, AWS S3, AWS SQS, AWS RDS</b> — and see the same architecture translated to the other two, with the <b>official link</b>, what each block does and the <b>equivalent command</b> in aws, az and gcloud. Copy the translation as Markdown, or copy its link.",
+      "<b>Global search</b> with <b>Ctrl+K</b> (and a Search button at the top, visible on phones): lessons, services, blueprints, bonus and references in one place — type “redis”, “queue” or “bedrock” and land straight on the page.",
+      "<b>Shareable links per page</b>: every lesson, blueprint and screen has its own address in the URL hash — <b>#/licao/elasticache</b>, <b>#/planta/delivery-de-comida</b>, <b>#/entrevista</b> — with a copy-link button at the top and a sharing image (Open Graph) for LinkedIn and WhatsApp.",
+      "<b>Interview mode</b> under Practice: <b>20 multiple-choice questions</b>, 4 options and <b>30 seconds</b> per question — direct translation, scenarios, traps and trade-offs. Score with level, error review linking to the lessons and a shareable card."],
+  es:["<b>Traductor de arquitectura</b> en Resúmenes: selecciona o pega los servicios de una nube — <b>AWS EKS, AWS S3, AWS SQS, AWS RDS</b> — y mira la misma arquitectura traducida a las otras dos, con <b>enlace oficial</b>, qué hace cada bloque y el <b>comando equivalente</b> en aws, az y gcloud. Puedes copiar la traducción en Markdown y su enlace.",
+      "<b>Búsqueda global</b> con <b>Ctrl+K</b> (y botón Buscar arriba, visible en el celular): lecciones, servicios, planos, bonus y referencias en un solo lugar; escribe “redis”, “cola” o “bedrock” y cae directo en la página.",
+      "<b>Enlaces compartibles por página</b>: cada lección, plano y pantalla tiene dirección propia en el hash de la URL — <b>#/licao/elasticache</b>, <b>#/planta/delivery-de-comida</b>, <b>#/entrevista</b> — con botón de copiar enlace arriba e imagen de compartido (Open Graph) para LinkedIn y WhatsApp.",
+      "<b>Modo entrevista</b> en Práctica: <b>20 preguntas de opción múltiple</b>, 4 alternativas y <b>30 segundos</b> por pregunta: traducción directa, escenario, trampa y trade-off. Puntaje con nivel, revisión de errores con enlace a la lección y tarjeta compartible."]}},
+{v:"2.7",tag:"melhoria",
  date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
  title:{pt:"Links dos serviços, visíveis de verdade",
         en:"Service links, actually visible",
@@ -9353,6 +9666,1174 @@ function initTheme(){
   renderChromeLang();
 }
 
+
+/* ================= v2.7: links por página, busca global,
+   tradutor de arquitetura e modo entrevista ================= */
+var RC_BASE="https://rosetta-cloud.vercel.app/";
+function L3(pt,en,es){return lang==="en"?en:lang==="es"?es:pt}
+function rcNorm(s){
+  return String(s||"").toLowerCase().normalize("NFD")
+    .replace(/[\u0300-\u036f]/g,"").replace(/\s+/g," ").trim();
+}
+function rcSlug(s){
+  return rcNorm(s).replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
+}
+function rcCopy(text,btn,doneLabel){
+  function done(){
+    if(!btn)return;
+    var old=btn.textContent;
+    btn.textContent=doneLabel||L3("Copiado ✓","Copied ✓","Copiado ✓");
+    btn.classList.add("copied");
+    setTimeout(function(){btn.textContent=old;btn.classList.remove("copied")},1800);
+  }
+  function fallback(){
+    var ta=document.createElement("textarea");ta.value=text;
+    ta.style.position="fixed";ta.style.opacity="0";
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand("copy")}catch(e){}
+    document.body.removeChild(ta);done();
+  }
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done,fallback);
+  }else fallback();
+}
+
+/* ---------- rotas compartilháveis (hash na URL) ---------- */
+var SD_SLUGS=["requisicao","balanceamento","cache","replicas","filas","cdn",
+  "sharding","pubsub","circuit-breaker","rate-limiting","autenticacao","waf-segredos"];
+var routingReady=false,applyingRoute=false,lastRouteHash="",mapHighlightRow=null;
+function lessonSlug(i){return rcSlug(LESSONS[i].aws.name)}
+function currentRoute(){
+  var view=currentItem?currentItem.view:"inicio";
+  if(view==="inicio")return "#/";
+  if(view==="aprender"){
+    return "#/licao/"+lessonSlug(cur.lesson)+(cur.step>0?"/"+(cur.step+1):"");
+  }
+  if(view==="systemdesign")return "#/system-design/"+(SD_SLUGS[sd.lesson]||sd.lesson);
+  if(view==="plantas")return "#/planta/"+rcSlug(PLANTAS[plantaAtual].name);
+  if(view==="mapa"&&mapHighlightRow!=null&&MAP[mapHighlightRow]){
+    return "#/mapa/"+rcSlug(MAP[mapHighlightRow].aws);
+  }
+  if(view==="tradutor"&&typeof TR!=="undefined"&&TR.selected.length){
+    return "#/tradutor/"+TR.cloud+"/"+TR.selected.map(function(i){
+      return rcSlug(MAP[i].aws);
+    }).join(",");
+  }
+  return "#/"+view;
+}
+function routePagePart(h){
+  /* passo da lição não cria entrada nova no histórico */
+  return h.replace(/^#\/licao\/([^/]+)\/\d+$/,"#/licao/$1");
+}
+function syncHash(){
+  if(!routingReady||applyingRoute)return;
+  var h=currentRoute();
+  if(h===lastRouteHash)return;
+  var samePage=routePagePart(h)===routePagePart(lastRouteHash);
+  lastRouteHash=h;
+  try{
+    if(samePage)history.replaceState(null,"",h);
+    else history.pushState(null,"",h);
+  }catch(e){location.hash=h}
+}
+function openLessonAt(i,step){
+  cur.lesson=Math.max(0,Math.min(LESSONS.length-1,i));
+  cur.step=Math.max(0,Math.min(LESSONS[cur.lesson].steps.length-1,step||0));
+  renderLesson();goView("aprender");
+}
+function openMapRow(idx,highlight){
+  mapCat="Todas";$("map-search").value="";
+  renderChips();renderMap();
+  mapHighlightRow=idx;
+  goView("mapa");
+  if(highlight===false)return;
+  setTimeout(function(){
+    var row=document.querySelector(
+      '#map-table .map-row[data-map-row="'+idx+'"]');
+    if(!row)return;
+    row.classList.add("hit");
+    row.scrollIntoView({block:"center",
+      behavior:(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches)?"auto":"smooth"});
+    setTimeout(function(){row.classList.remove("hit")},3200);
+  },420);
+}
+function applyRoute(){
+  var raw=location.hash||"";
+  var qpos=raw.indexOf("?");
+  var query=qpos>=0?raw.slice(qpos+1):"";
+  var path=(qpos>=0?raw.slice(0,qpos):raw).replace(/^#\/?/,"");
+  var parts=path.split("/").filter(function(x){return x.length});
+  var wantLang=null;
+  query.split("&").forEach(function(kv){
+    var p=kv.split("=");
+    if(p[0]==="lang"&&["pt","en","es"].indexOf(p[1])>=0)wantLang=p[1];
+  });
+  applyingRoute=true;
+  try{
+    if(wantLang&&wantLang!==lang)applyLang(wantLang);
+    if(!parts.length){goView("inicio");return}
+    var head=parts[0];
+    if(head==="licao"||head==="lesson"||head==="leccion"){
+      var li=LESSONS.findIndex(function(l,i){return lessonSlug(i)===parts[1]});
+      if(li<0&&/^\d+$/.test(parts[1]||""))li=+parts[1]-1;
+      if(li>=0&&li<LESSONS.length){
+        openLessonAt(li,parts[2]?+parts[2]-1:0);return;
+      }
+      goView("aprender");return;
+    }
+    if(head==="system-design"||head==="bonus"){
+      var si=SD_SLUGS.indexOf(parts[1]);
+      if(si<0)si=SD.findIndex(function(l){return rcSlug(l.title)===parts[1]});
+      goView("systemdesign");
+      if(si>=0)openSdLesson(si,false);
+      return;
+    }
+    if(head==="planta"||head==="blueprint"||head==="plano"){
+      var pi=PLANTAS.findIndex(function(p){return rcSlug(p.name)===parts[1]});
+      if(pi>=0){activateItem("plantas",AREAS.plantas.items[pi]);return}
+      goView("plantas");return;
+    }
+    if(head==="mapa"||head==="map"){
+      if(parts[1]){
+        var mi=MAP.findIndex(function(m){return rcSlug(m.aws)===parts[1]});
+        if(mi>=0){openMapRow(mi);return}
+      }
+      mapHighlightRow=null;goView("mapa");return;
+    }
+    if(head==="tradutor"||head==="translator"){
+      goView("tradutor");
+      if(parts[1]&&["aws","azure","gcp"].indexOf(parts[1])>=0){
+        TR.cloud=parts[1];
+        if(parts[2]){
+          TR.selected=parts[2].split(",").map(function(slug){
+            return MAP.findIndex(function(m){return rcSlug(m.aws)===slug});
+          }).filter(function(i){return i>=0});
+        }
+        renderTradutor();
+      }
+      return;
+    }
+    var alias={"inicio":"inicio","home":"inicio","curso":"curso","course":"curso",
+      "aprender":"aprender","learn":"aprender","animacao":"animacao","animation":"animacao",
+      "grafo":"grafo","mapa-mental":"grafo","mind-map":"grafo","tabela":"tabela",
+      "table":"tabela","quiz":"quiz","desafios":"desafios","challenges":"desafios",
+      "entrevista":"entrevista","interview":"entrevista","cheat":"cheat",
+      "referencias":"referencias","references":"referencias","plantas":"plantas",
+      "blueprints":"plantas"};
+    if(alias[head]){goView(alias[head]);return}
+    goView("inicio");
+  }finally{
+    applyingRoute=false;
+    lastRouteHash=currentRoute();
+  }
+}
+function shareUrl(){
+  var h=currentRoute();
+  var url=RC_BASE+(h==="#/"?"":h);
+  if(lang!=="pt")url+=(h==="#/"?"#/":"")+"?lang="+lang;
+  return url;
+}
+
+/* ---------- tradutor de arquitetura ---------- */
+/* comando representativo de cada equivalência, nas três CLIs (índice = linha do MAP) */
+var TR_CMD=[
+ ["aws eks list-clusters","az aks list --output table","gcloud container clusters list"],
+ ["aws ec2 describe-instances","az vm list --output table","gcloud compute instances list"],
+ ["aws s3 ls","az storage account list --output table","gcloud storage ls"],
+ ["aws lambda list-functions","az functionapp list --output table","gcloud functions list"],
+ ["aws rds describe-db-instances","az sql db list --server <servidor> --resource-group <grupo>","gcloud sql instances list"],
+ ["aws ec2 describe-vpcs","az network vnet list --output table","gcloud compute networks list"],
+ ["aws ecs list-clusters","az containerapp list --output table","gcloud run services list"],
+ ["aws ecr describe-repositories","az acr list --output table","gcloud artifacts repositories list"],
+ ["aws ec2 describe-volumes","az disk list --output table","gcloud compute disks list"],
+ ["aws efs describe-file-systems","az storage share list --account-name <conta>","gcloud filestore instances list"],
+ ["aws dynamodb list-tables","az cosmosdb list --output table","gcloud firestore databases list"],
+ ["aws elasticache describe-cache-clusters","az redis list --output table","gcloud redis instances list"],
+ ["aws opensearch list-domain-names","az search service list --output table","gcloud services list --enabled | grep discoveryengine"],
+ ["aws rds describe-db-clusters","az cosmosdb postgres cluster list --resource-group <grupo>","gcloud spanner instances list"],
+ ["aws redshift describe-clusters","az synapse workspace list --output table","bq ls"],
+ ["aws route53 list-hosted-zones","az network dns zone list --output table","gcloud dns managed-zones list"],
+ ["aws cloudfront list-distributions","az afd profile list --output table","gcloud compute url-maps list"],
+ ["aws elbv2 describe-load-balancers","az network application-gateway list --output table","gcloud compute forwarding-rules list"],
+ ["aws iam list-users","az ad user list --output table","gcloud projects get-iam-policy <projeto>"],
+ ["aws sqs list-queues","az servicebus queue list --namespace-name <ns> --resource-group <grupo>","gcloud tasks queues list"],
+ ["aws events list-buses","az eventgrid topic list --output table","gcloud eventarc triggers list"],
+ ["aws kinesis list-streams","az eventhubs namespace list --output table","gcloud pubsub topics list"],
+ ["aws apigatewayv2 get-apis","az webpubsub list --output table","—"],
+ ["aws ses list-identities","az communication list --output table","—"],
+ ["aws sns list-topics","az notification-hub list --namespace-name <ns> --resource-group <grupo>","# Firebase Cloud Messaging (console do Firebase)"],
+ ["aws cloudformation list-stacks","az deployment group list --resource-group <grupo>","terraform plan"],
+ ["aws codepipeline list-pipelines","az pipelines list","gcloud builds list"],
+ ["aws secretsmanager list-secrets","az keyvault secret list --vault-name <cofre>","gcloud secrets list"],
+ ["aws cognito-idp list-user-pools --max-results 10","az ad user list --output table","# Firebase Authentication (console do Firebase)"],
+ ["aws wafv2 list-web-acls --scope REGIONAL","az network application-gateway waf-policy list --output table","gcloud compute security-policies list"],
+ ["aws kms list-keys","az keyvault key list --vault-name <cofre>","gcloud kms keyrings list --location global"],
+ ["aws guardduty list-detectors","az security assessment list","gcloud scc findings list organizations/<org> --source=-"],
+ ["aws cloudwatch list-metrics","az monitor metrics list-definitions --resource <id>","gcloud monitoring dashboards list"],
+ ["aws cloudtrail describe-trails","az monitor activity-log list --max-events 10","gcloud logging read \"logName:cloudaudit\" --limit=10"],
+ ["aws apigateway get-rest-apis","az apim list --output table","# Apigee: apigeecli organizations list"],
+ ["aws bedrock list-foundation-models","az cognitiveservices account list --output table","gcloud ai models list --region=us-central1"],
+ ["aws sagemaker list-endpoints","az ml workspace list","gcloud ai custom-jobs list --region=us-central1"],
+ ["aws rekognition detect-labels --image S3Object={Bucket=<bucket>,Name=foto.jpg}","az cognitiveservices account list --output table","gcloud ml vision detect-labels foto.jpg"],
+ ["aws rekognition detect-faces --image S3Object={Bucket=<bucket>,Name=foto.jpg}","az cognitiveservices account list --output table","gcloud ml vision detect-faces foto.jpg"],
+ ["aws textract analyze-document --document S3Object={Bucket=<bucket>,Name=nota.pdf}","az cognitiveservices account list --output table","gcloud document-ai processors list --location=us"],
+ ["aws transcribe list-transcription-jobs","az cognitiveservices account list --output table","gcloud ml speech recognize audio.wav"],
+ ["aws comprehend detect-sentiment --text \"adorei\" --language-code pt","az cognitiveservices account list --output table","gcloud ml language analyze-sentiment --content=\"adorei\""],
+ ["aws translate translate-text --text \"olá\" --source-language-code pt --target-language-code en","az cognitiveservices account list --output table","gcloud ml translate translate-text --content=\"olá\" --target-language=en"],
+ ["aws bedrock-agent list-knowledge-bases","az search service list --output table","# Vertex AI Search (console do Google Cloud)"],
+ ["aws rds describe-db-instances","az postgres flexible-server list --output table","gcloud sql instances list"],
+ ["aws elasticache describe-cache-clusters","az redis list --output table","gcloud redis instances list"],
+ ["aws kafka list-clusters","az eventhubs namespace list --output table","gcloud managed-kafka clusters list --location=us-central1"],
+ ["aws amp list-workspaces","az monitor account list --output table","gcloud container clusters update loja --enable-managed-prometheus"],
+ ["aws logs describe-log-groups","az monitor log-analytics workspace list --output table","gcloud logging read --limit=20"],
+ ["aws xray get-trace-summaries","az monitor app-insights component show --app <app> --resource-group <grupo>","gcloud trace traces list"],
+ ["aws cloudwatch describe-alarms","az monitor metrics alert list --output table","gcloud monitoring policies list"],
+ ["aws rds describe-db-instances","az mysql flexible-server list --output table","gcloud sql instances list"],
+ ["aws rds describe-db-instances","az sql db list --server <servidor> --resource-group <grupo>","gcloud sql instances list"]
+];
+var TR_CLOUDS=["aws","azure","gcp"];
+var TR={cloud:"aws",selected:[0,2,19,4],miss:[],paste:""};
+var TR_PRESETS=[
+ {id:"loja",rows:[0,2,4,45,19,16,28],
+  label:{pt:"Loja típica",en:"Typical store",es:"Tienda típica"}},
+ {id:"rag",rows:[35,43,2,3,27],
+  label:{pt:"Assistente com RAG",en:"RAG assistant",es:"Asistente con RAG"}},
+ {id:"dados",rows:[21,14,2,3,32],
+  label:{pt:"Pipeline de dados",en:"Data pipeline",es:"Pipeline de datos"}},
+ {id:"delivery",rows:[0,45,19,22,24,15],
+  label:{pt:"Delivery em tempo real",en:"Real-time delivery",es:"Delivery en tiempo real"}}
+];
+var TR_ALIAS={
+ "redis":45,"valkey":45,"memcached":45,"cache":45,"kubernetes":0,"k8s":0,
+ "postgres":44,"postgresql":44,"mysql":51,"sql server":52,"kafka":46,
+ "fila":19,"queue":19,"cola":19,"email":23,"e-mail":23,"correio":23,"correo":23,
+ "cdn":16,"dns":15,"waf":29,"login":28,"auth":28,"autenticacao":28,
+ "nosql":10,"bucket":2,"blob":2,"objetos":2,"objects":2,"vm":1,
+ "maquina virtual":1,"virtual machine":1,"serverless":3,"funcoes":3,
+ "functions":3,"funciones":3,"push":24,"websocket":22,"websockets":22,
+ "busca":12,"search":12,"vetores":43,"rag":43,"logs":48,"traces":49,
+ "alertas":50,"alerts":50,"segredos":27,"secrets":27,"secretos":27,
+ "balanceador":17,"load balancer":17,"rede privada":5,"vpc":5,"vnet":5
+};
+function trServiceName(cloud,row){
+  var name=row[cloud];
+  if(!name||name==="—")return null;
+  var prefix=SVC_CLOUD_LABEL[cloud];
+  if(cloud==="gcp")prefix="Google";
+  return name.indexOf(prefix)===0?name:prefix+" "+name;
+}
+function trFindRow(token){
+  var q=rcNorm(token).replace(/^(aws|azure|google cloud|google|amazon|microsoft)\s+/,"");
+  if(!q)return -1;
+  if(TR_ALIAS[q]!=null)return TR_ALIAS[q];
+  var best=-1,bestLen=0;
+  MAP.forEach(function(m,i){
+    [m.aws,m.azure,m.gcp].forEach(function(name){
+      if(!name||name==="—")return;
+      var n=rcNorm(name).replace(/^(aws|azure|google cloud|google|amazon|microsoft)\s+/,"");
+      if(n===q&&n.length>bestLen){best=i;bestLen=n.length}
+    });
+  });
+  if(best>=0)return best;
+  MAP.forEach(function(m,i){
+    [m.aws,m.azure,m.gcp].forEach(function(name){
+      if(!name||name==="—")return;
+      var n=rcNorm(name);
+      if(q.length>=3&&n.indexOf(q)>=0&&n.length>bestLen){best=i;bestLen=n.length}
+    });
+  });
+  return best;
+}
+function trParsePaste(text){
+  var tokens=String(text||"").split(/[\n,;]+/).map(function(x){return x.trim()})
+    .filter(function(x){return x.length});
+  /* "AWS EKS, AWS S3 e AWS SQS": separa também por " e "/" and "/" y " */
+  var expanded=[];
+  tokens.forEach(function(tok){
+    tok.split(/\s+(?:e|and|y)\s+/i).forEach(function(x){
+      if(x.trim())expanded.push(x.trim());
+    });
+  });
+  var found=[],miss=[];
+  expanded.forEach(function(tok){
+    var i=trFindRow(tok);
+    if(i>=0){if(found.indexOf(i)<0)found.push(i)}
+    else miss.push(tok);
+  });
+  return {found:found,miss:miss};
+}
+function trPickerRows(){
+  /* um botão por serviço da nuvem de origem; duplicatas (ElastiCache em
+     duas categorias) viram um só, preferindo a linha que tem lição */
+  var seen={},rows=[];
+  MAP.forEach(function(m,i){
+    var name=m[TR.cloud];
+    if(!name||name==="—")return;
+    var key=rcNorm(name);
+    if(seen[key]!=null){
+      if(MAP[seen[key]].lesson==null&&m.lesson!=null){
+        rows[rows.indexOf(seen[key])]=i;seen[key]=i;
+      }
+      return;
+    }
+    seen[key]=i;rows.push(i);
+  });
+  return rows;
+}
+function trMarkdown(){
+  var lines=["# Rosetta Cloud — "+L3("arquitetura traduzida","translated architecture","arquitectura traducida"),
+    "",L3("Origem","Source","Origen")+": "+SVC_CLOUD_LABEL[TR.cloud],"",
+    "| "+L3("Categoria","Category","Categoría")+" | AWS | Azure | Google Cloud |",
+    "|---|---|---|---|"];
+  TR.selected.forEach(function(i){
+    var m=locMap(MAP[i]);
+    lines.push("| "+m.cat+" | "+(trServiceName("aws",MAP[i])||"—")+" | "+
+      (trServiceName("azure",MAP[i])||"—")+" | "+
+      (trServiceName("gcp",MAP[i])||L3("sem equivalente nativo","no native equivalent","sin equivalente nativo"))+" |");
+  });
+  lines.push("",shareUrl());
+  return lines.join("\n");
+}
+function renderTradutor(){
+  var app=$("tradutor-app");
+  if(!app)return;
+  $("tr-kicker").textContent=L3("Resumos · ferramenta","Cheat sheets · tool","Resúmenes · herramienta");
+  $("tr-title").textContent=L3("Tradutor de arquitetura","Architecture translator","Traductor de arquitectura");
+  $("tr-lead").innerHTML=L3(
+    "A promessa do Rosetta virando ferramenta: escolha a nuvem de origem, <b>selecione ou cole os serviços</b> que a sua arquitetura usa — por exemplo <b>AWS EKS, AWS S3, AWS SQS e AWS RDS</b> — e veja a mesma arquitetura traduzida para as outras duas nuvens, com <b>link oficial</b>, o que cada bloco faz e o <b>comando equivalente</b> em <b>aws</b>, <b>az</b> e <b>gcloud</b>.",
+    "The Rosetta promise turned into a tool: pick the source cloud, <b>select or paste the services</b> your architecture uses — for example <b>AWS EKS, AWS S3, AWS SQS and AWS RDS</b> — and see the same architecture translated to the other two clouds, with the <b>official link</b>, what each block does and the <b>equivalent command</b> in <b>aws</b>, <b>az</b> and <b>gcloud</b>.",
+    "La promesa de Rosetta convertida en herramienta: elige la nube de origen, <b>selecciona o pega los servicios</b> que usa tu arquitectura — por ejemplo <b>AWS EKS, AWS S3, AWS SQS y AWS RDS</b> — y mira la misma arquitectura traducida a las otras dos nubes, con <b>enlace oficial</b>, qué hace cada bloque y el <b>comando equivalente</b> en <b>aws</b>, <b>az</b> y <b>gcloud</b>.");
+  $("tr-note").innerHTML=L3(
+    "<b>Equivalente é o papel, não a promessa de migração sem dor:</b> rede, identidade, preço e detalhes de operação mudam — cada lição mostra onde a analogia quebra. E onde uma nuvem <b>não tem equivalente nativo</b>, o tradutor marca isso em vez de forçar o par.",
+    "<b>Equivalent means the role, not a painless migration:</b> networking, identity, price and operational details change — each lesson shows where the analogy breaks. And where a cloud has <b>no native equivalent</b>, the translator flags it instead of forcing the pair.",
+    "<b>Equivalente es el papel, no la promesa de migrar sin dolor:</b> red, identidad, precio y detalles de operación cambian — cada lección muestra dónde se rompe la analogía. Y donde una nube <b>no tiene equivalente nativo</b>, el traductor lo marca en vez de forzar el par.");
+  var cats=[],byCat={};
+  trPickerRows().forEach(function(i){
+    var c=MAP[i].cat;
+    if(!byCat[c]){byCat[c]=[];cats.push(c)}
+    byCat[c].push(i);
+  });
+  cats.sort(function(a,b){
+    return MAP.findIndex(function(m){return m.cat===a})-
+           MAP.findIndex(function(m){return m.cat===b});
+  });
+  var picker=cats.map(function(c){
+    return '<div class="tr-pick-group"><small>'+esc(mapCatLabel(c))+'</small>'+
+      '<div class="tr-pick-row">'+byCat[c].map(function(i){
+        var on=TR.selected.indexOf(i)>=0;
+        return '<button type="button" class="tr-pick" data-tr-pick="'+i+
+          '" aria-pressed="'+on+'"><span class="dot '+TR.cloud+'" aria-hidden="true"></span>'+
+          esc(trServiceName(TR.cloud,MAP[i]))+'</button>';
+      }).join("")+'</div></div>';
+  }).join("");
+  var result;
+  if(!TR.selected.length){
+    result='<div class="tr-empty">'+L3(
+      "Nenhum serviço selecionado ainda.<br>Toque nos nomes ao lado, cole a sua lista ou comece por um exemplo — a tradução aparece aqui, nas três nuvens.",
+      "No service selected yet.<br>Tap the names, paste your list or start from an example — the translation shows up here, in all three clouds.",
+      "Ningún servicio seleccionado todavía.<br>Toca los nombres, pega tu lista o empieza por un ejemplo: la traducción aparece aquí, en las tres nubes.")+'</div>';
+  }else{
+    result='<div class="tr-result">'+TR_CLOUDS.map(function(cloud){
+      var cli=cloud==="aws"?"aws":cloud==="azure"?"az":"gcloud";
+      return '<article class="tr-col '+cloud+(cloud===TR.cloud?" origin":"")+'">'+
+        '<div class="tr-col-head"><span class="tag">'+SVC_CLOUD_LABEL[cloud]+'</span>'+
+        '<b>'+cli+'</b>'+
+        (cloud===TR.cloud?'<span class="origin-badge">'+L3("origem","source","origen")+'</span>':"")+
+        '<button type="button" class="copy-col" data-tr-copy-col="'+cloud+'">'+
+          L3("copiar comandos","copy commands","copiar comandos")+'</button></div>'+
+        TR.selected.map(function(i){
+          var m=locMap(MAP[i]),raw=MAP[i],name=trServiceName(cloud,raw);
+          var sub=cloud==="aws"?m.awsSub:cloud==="azure"?m.azureSub:m.gcpSub;
+          var cmd=TR_CMD[i]?TR_CMD[i][TR_CLOUDS.indexOf(cloud)]:"";
+          var head='<div class="tr-item"><span class="tr-cat">'+esc(m.cat)+'</span>';
+          if(!name){
+            return head+'<div class="tr-name">'+SVC_CLOUD_LABEL[cloud]+' —</div>'+
+              '<div class="tr-none">'+L3(
+                "Sem equivalente nativo nesta nuvem — a ausência também é informação: aqui entraria um serviço de terceiro ou outra peça do desenho.",
+                "No native equivalent in this cloud — the absence is information too: a third-party service or another piece of the design would go here.",
+                "Sin equivalente nativo en esta nube: la ausencia también es información; aquí entraría un servicio de terceros u otra pieza del diseño.")+
+              '</div><p class="tr-what">'+esc(m.what)+'</p></div>';
+          }
+          return head+'<div class="tr-name">'+svcLink(cloud,raw[cloud])+'</div>'+
+            '<div class="tr-sub2">'+esc(sub)+'</div>'+
+            '<p class="tr-what">'+esc(m.what)+'</p>'+
+            (cmd&&cmd!=="—"?'<code class="cmd">'+esc(cmd)+'</code>':"")+
+            (raw.lesson!=null
+              ?'<button type="button" class="tr-lesson" data-tr-lesson="'+raw.lesson+'">'+
+                L3("ver a lição deste bloco →","see this block’s lesson →","ver la lección de este bloque →")+'</button>'
+              :"")+
+            '</div>';
+        }).join("")+'</article>';
+    }).join("")+'</div>';
+  }
+  app.innerHTML=
+    '<div class="tr-controls">'+
+      '<div class="tr-panel"><h3>'+L3("1 · De qual nuvem você vem?","1 · Which cloud do you come from?","1 · ¿De qué nube vienes?")+'</h3>'+
+      '<p class="tr-sub">'+L3("A arquitetura de origem; as outras duas colunas são a tradução.",
+        "Your source architecture; the other two columns are the translation.",
+        "Tu arquitectura de origen; las otras dos columnas son la traducción.")+'</p>'+
+      '<div class="tr-clouds" role="group" aria-label="'+L3("Nuvem de origem","Source cloud","Nube de origen")+'">'+
+      TR_CLOUDS.map(function(c){
+        return '<button type="button" data-tr-cloud="'+c+'" aria-pressed="'+(TR.cloud===c)+'">'+
+          SVC_CLOUD_LABEL[c]+'</button>';
+      }).join("")+'</div>'+
+      '<div class="tr-presets">'+TR_PRESETS.map(function(p){
+        return '<button type="button" data-tr-preset="'+p.id+'">'+esc(p.label[lang]||p.label.pt)+'</button>';
+      }).join("")+'</div>'+
+      '<label for="tr-paste" style="font-weight:800;display:block;margin-bottom:8px">'+
+        L3("…ou cole a sua lista","…or paste your list","…o pega tu lista")+'</label>'+
+      '<textarea id="tr-paste" placeholder="'+L3(
+        "AWS EKS, AWS S3, AWS SQS, AWS RDS\num por linha ou separados por vírgula",
+        "AWS EKS, AWS S3, AWS SQS, AWS RDS\none per line or comma-separated",
+        "AWS EKS, AWS S3, AWS SQS, AWS RDS\nuno por línea o separados por coma")+'">'+esc(TR.paste)+'</textarea>'+
+      '<div class="tr-actions">'+
+        '<button type="button" class="tr-btn" id="tr-translate">'+L3("Traduzir a lista →","Translate the list →","Traducir la lista →")+'</button>'+
+        '<button type="button" class="tr-btn ghost" id="tr-clear">'+L3("Limpar","Clear","Limpiar")+'</button>'+
+      '</div>'+
+      (TR.miss.length?'<div class="tr-miss">'+L3(
+        "Não reconheci: ","I did not recognize: ","No reconocí: ")+
+        "<b>"+TR.miss.map(esc).join(", ")+"</b>. "+L3(
+        "Confira o nome ou toque no serviço na lista ao lado.",
+        "Check the name or tap the service in the list.",
+        "Revisa el nombre o toca el servicio en la lista.")+'</div>':"")+
+      '</div>'+
+      '<div class="tr-panel"><h3>'+L3("2 · Monte a arquitetura","2 · Build the architecture","2 · Arma la arquitectura")+'</h3>'+
+      '<p class="tr-sub">'+L3("Toque para adicionar ou tirar um bloco. A tradução abaixo muda na hora.",
+        "Tap to add or remove a block. The translation below updates instantly.",
+        "Toca para agregar o quitar un bloque. La traducción de abajo cambia al instante.")+'</p>'+
+      '<div class="tr-picker">'+picker+'</div></div>'+
+    '</div>'+
+    '<div class="tr-summary"><h3>'+L3("A mesma arquitetura, três nomes","The same architecture, three names","La misma arquitectura, tres nombres")+'</h3>'+
+    '<span class="tr-count">'+TR.selected.length+" "+L3(
+      TR.selected.length===1?"bloco":"blocos",
+      TR.selected.length===1?"block":"blocks",
+      TR.selected.length===1?"bloque":"bloques")+" · "+SVC_CLOUD_LABEL[TR.cloud]+" → "+
+      TR_CLOUDS.filter(function(c){return c!==TR.cloud})
+        .map(function(c){return SVC_CLOUD_LABEL[c]}).join(" + ")+'</span>'+
+    '<span class="spacer">'+
+      '<button type="button" class="tr-btn ghost" id="tr-copy-md">'+L3("Copiar tradução (Markdown)","Copy translation (Markdown)","Copiar traducción (Markdown)")+'</button>'+
+      '<button type="button" class="tr-btn ghost" id="tr-copy-link">'+L3("Copiar link desta tradução","Copy link to this translation","Copiar enlace de esta traducción")+'</button>'+
+    '</span></div>'+result;
+  app.querySelectorAll("[data-tr-cloud]").forEach(function(b){
+    b.addEventListener("click",function(){TR.cloud=b.dataset.trCloud;renderTradutor();syncHash()});
+  });
+  app.querySelectorAll("[data-tr-preset]").forEach(function(b){
+    b.addEventListener("click",function(){
+      var p=TR_PRESETS.filter(function(x){return x.id===b.dataset.trPreset})[0];
+      TR.selected=p.rows.slice();TR.miss=[];renderTradutor();syncHash();
+    });
+  });
+  app.querySelectorAll("[data-tr-pick]").forEach(function(b){
+    b.addEventListener("click",function(){
+      var i=+b.dataset.trPick,pos=TR.selected.indexOf(i);
+      if(pos>=0)TR.selected.splice(pos,1);else TR.selected.push(i);
+      renderTradutor();syncHash();
+    });
+  });
+  $("tr-translate").addEventListener("click",function(){
+    TR.paste=$("tr-paste").value;
+    var r=trParsePaste(TR.paste);
+    if(r.found.length)TR.selected=r.found;
+    TR.miss=r.miss;
+    renderTradutor();syncHash();
+  });
+  $("tr-clear").addEventListener("click",function(){
+    TR.selected=[];TR.miss=[];TR.paste="";renderTradutor();syncHash();
+  });
+  app.querySelectorAll("[data-tr-copy-col]").forEach(function(b){
+    b.addEventListener("click",function(){
+      var cloud=b.dataset.trCopyCol,ci=TR_CLOUDS.indexOf(cloud);
+      var text=TR.selected.map(function(i){
+        var name=trServiceName(cloud,MAP[i]);
+        var cmd=TR_CMD[i]?TR_CMD[i][ci]:"";
+        return "# "+(name||SVC_CLOUD_LABEL[cloud]+" — "+
+          L3("sem equivalente nativo","no native equivalent","sin equivalente nativo"))+
+          (cmd&&cmd!=="—"?"\n"+cmd:"");
+      }).join("\n\n");
+      rcCopy(text,b);
+    });
+  });
+  app.querySelectorAll("[data-tr-lesson]").forEach(function(b){
+    b.addEventListener("click",function(){openLessonAt(+b.dataset.trLesson,0)});
+  });
+  $("tr-copy-md").addEventListener("click",function(){rcCopy(trMarkdown(),this)});
+  $("tr-copy-link").addEventListener("click",function(){rcCopy(shareUrl(),this)});
+}
+
+/* ---------- modo entrevista: 20 perguntas, 30s cada ---------- */
+function ivq(type,review,q,opts,answer,why){
+  return {type:type,review:review,q:q,opts:opts,answer:answer,why:why};
+}
+var IV_QUESTIONS=[
+ ivq("traducao",{kind:"mapa",i:19},
+  {pt:"Sua empresa usa <b>AWS SQS</b>. O cliente exige Azure. Qual serviço entra no lugar?",
+   en:"Your company uses <b>AWS SQS</b>. The client demands Azure. Which service takes its place?",
+   es:"Tu empresa usa <b>AWS SQS</b>. El cliente exige Azure. ¿Qué servicio entra en su lugar?"},
+  {pt:["Azure Event Grid","Azure Service Bus","Azure Queue Storage","Azure Logic Apps"],
+   en:["Azure Event Grid","Azure Service Bus","Azure Queue Storage","Azure Logic Apps"],
+   es:["Azure Event Grid","Azure Service Bus","Azure Queue Storage","Azure Logic Apps"]},1,
+  {pt:"<b>AWS SQS ⇄ Azure Service Bus</b> é o par de mensageria empresarial: fila com tópicos, sessões e dead-letter. O Azure Event Grid é para <b>eventos</b> (algo aconteceu), não para fila de comandos; Queue Storage é a fila simples, sem os recursos do Service Bus.",
+   en:"<b>AWS SQS ⇄ Azure Service Bus</b> is the enterprise-messaging pair: queues with topics, sessions and dead-letter. Azure Event Grid is for <b>events</b> (something happened), not a command queue; Queue Storage is the simple queue, without Service Bus features.",
+   es:"<b>AWS SQS ⇄ Azure Service Bus</b> es el par de mensajería empresarial: cola con temas, sesiones y dead-letter. Azure Event Grid es para <b>eventos</b> (algo pasó), no para cola de comandos; Queue Storage es la cola simple, sin los recursos de Service Bus."}),
+ ivq("traducao",{kind:"licao",i:0},
+  {pt:"O cluster roda no <b>AWS EKS</b>. Qual é o equivalente no <b>Google Cloud</b>?",
+   en:"The cluster runs on <b>AWS EKS</b>. What is the equivalent on <b>Google Cloud</b>?",
+   es:"El clúster corre en <b>AWS EKS</b>. ¿Cuál es el equivalente en <b>Google Cloud</b>?"},
+  {pt:["Google Cloud Run","Google GKE","Google Compute Engine","Google App Engine"],
+   en:["Google Cloud Run","Google GKE","Google Compute Engine","Google App Engine"],
+   es:["Google Cloud Run","Google GKE","Google Compute Engine","Google App Engine"]},1,
+  {pt:"<b>AWS EKS ⇄ Azure AKS ⇄ Google GKE</b>: Kubernetes gerenciado nas três. Cloud Run roda containers sem cluster; Compute Engine é máquina virtual.",
+   en:"<b>AWS EKS ⇄ Azure AKS ⇄ Google GKE</b>: managed Kubernetes in all three. Cloud Run runs containers without a cluster; Compute Engine is a virtual machine.",
+   es:"<b>AWS EKS ⇄ Azure AKS ⇄ Google GKE</b>: Kubernetes gestionado en las tres. Cloud Run corre contenedores sin clúster; Compute Engine es máquina virtual."}),
+ ivq("traducao",{kind:"licao",i:2},
+  {pt:"Na Azure, as fotos ficam no <b>Azure Blob Storage</b>. Migrando para a AWS, elas vão para…",
+   en:"On Azure, the photos live in <b>Azure Blob Storage</b>. Moving to AWS, they go to…",
+   es:"En Azure, las fotos están en <b>Azure Blob Storage</b>. Al migrar a AWS, van a…"},
+  {pt:["AWS EBS","AWS EFS","AWS S3","AWS RDS"],
+   en:["AWS EBS","AWS EFS","AWS S3","AWS RDS"],
+   es:["AWS EBS","AWS EFS","AWS S3","AWS RDS"]},2,
+  {pt:"<b>AWS S3 ⇄ Azure Blob Storage ⇄ Google Cloud Storage</b>: objetos por chave, via HTTP. EBS é disco de VM e EFS é pasta de rede — nenhum dos dois é armazenamento de objetos.",
+   en:"<b>AWS S3 ⇄ Azure Blob Storage ⇄ Google Cloud Storage</b>: objects by key, over HTTP. EBS is a VM disk and EFS a network folder — neither is object storage.",
+   es:"<b>AWS S3 ⇄ Azure Blob Storage ⇄ Google Cloud Storage</b>: objetos por clave, vía HTTP. EBS es disco de VM y EFS carpeta de red; ninguno es almacenamiento de objetos."}),
+ ivq("traducao",{kind:"licao",i:6},
+  {pt:"O assistente usa <b>AWS Bedrock</b>. Na Azure, o modelo generativo equivalente é…",
+   en:"The assistant uses <b>AWS Bedrock</b>. On Azure, the equivalent generative model service is…",
+   es:"El asistente usa <b>AWS Bedrock</b>. En Azure, el servicio de modelo generativo equivalente es…"},
+  {pt:["Azure AI Vision","Azure OpenAI","Azure Machine Learning","Azure AI Search"],
+   en:["Azure AI Vision","Azure OpenAI","Azure Machine Learning","Azure AI Search"],
+   es:["Azure AI Vision","Azure OpenAI","Azure Machine Learning","Azure AI Search"]},1,
+  {pt:"<b>AWS Bedrock ⇄ Azure OpenAI ⇄ Google Vertex AI</b>. Azure Machine Learning é para treinar o seu modelo; AI Search é busca — os dois cercam o modelo, mas não são o modelo.",
+   en:"<b>AWS Bedrock ⇄ Azure OpenAI ⇄ Google Vertex AI</b>. Azure Machine Learning is for training your own model; AI Search is search — both surround the model, neither is the model.",
+   es:"<b>AWS Bedrock ⇄ Azure OpenAI ⇄ Google Vertex AI</b>. Azure Machine Learning es para entrenar tu modelo; AI Search es búsqueda: ambos rodean al modelo, ninguno es el modelo."}),
+ ivq("traducao",{kind:"licao",i:13},
+  {pt:"No Google Cloud, o cache Redis é o <b>Google Memorystore</b>. Na AWS, ele se chama…",
+   en:"On Google Cloud, the Redis cache is <b>Google Memorystore</b>. On AWS, it is called…",
+   es:"En Google Cloud, la caché Redis es <b>Google Memorystore</b>. En AWS se llama…"},
+  {pt:["AWS DynamoDB","AWS ElastiCache","AWS OpenSearch","AWS RDS"],
+   en:["AWS DynamoDB","AWS ElastiCache","AWS OpenSearch","AWS RDS"],
+   es:["AWS DynamoDB","AWS ElastiCache","AWS OpenSearch","AWS RDS"]},1,
+  {pt:"<b>AWS ElastiCache ⇄ Azure Cache for Redis ⇄ Google Memorystore</b>: o mesmo Redis/Valkey gerenciado. DynamoDB é banco NoSQL durável, não cache.",
+   en:"<b>AWS ElastiCache ⇄ Azure Cache for Redis ⇄ Google Memorystore</b>: the same managed Redis/Valkey. DynamoDB is a durable NoSQL database, not a cache.",
+   es:"<b>AWS ElastiCache ⇄ Azure Cache for Redis ⇄ Google Memorystore</b>: el mismo Redis/Valkey gestionado. DynamoDB es base NoSQL durable, no caché."}),
+ ivq("traducao",{kind:"licao",i:11},
+  {pt:"O app guarda sessões no <b>Google Firestore</b>. Qual é o par dele na Azure?",
+   en:"The app stores sessions in <b>Google Firestore</b>. What is its pair on Azure?",
+   es:"La app guarda sesiones en <b>Google Firestore</b>. ¿Cuál es su par en Azure?"},
+  {pt:["Azure SQL Database","Azure Cosmos DB","Azure Table Storage","Azure AI Search"],
+   en:["Azure SQL Database","Azure Cosmos DB","Azure Table Storage","Azure AI Search"],
+   es:["Azure SQL Database","Azure Cosmos DB","Azure Table Storage","Azure AI Search"]},1,
+  {pt:"<b>AWS DynamoDB ⇄ Azure Cosmos DB ⇄ Google Firestore</b>: NoSQL que escala horizontalmente. Azure SQL é relacional — outra família.",
+   en:"<b>AWS DynamoDB ⇄ Azure Cosmos DB ⇄ Google Firestore</b>: NoSQL that scales horizontally. Azure SQL is relational — a different family.",
+   es:"<b>AWS DynamoDB ⇄ Azure Cosmos DB ⇄ Google Firestore</b>: NoSQL que escala horizontalmente. Azure SQL es relacional, otra familia."}),
+ ivq("traducao",{kind:"licao",i:5},
+  {pt:"A rede privada na AWS é a <b>AWS VPC</b>. Na Azure, o mesmo desenho se chama…",
+   en:"The private network on AWS is the <b>AWS VPC</b>. On Azure, the same design is called…",
+   es:"La red privada en AWS es la <b>AWS VPC</b>. En Azure, el mismo diseño se llama…"},
+  {pt:["Azure VNet","Azure NSG","Azure Front Door","Azure Private Link"],
+   en:["Azure VNet","Azure NSG","Azure Front Door","Azure Private Link"],
+   es:["Azure VNet","Azure NSG","Azure Front Door","Azure Private Link"]},0,
+  {pt:"<b>AWS VPC ⇄ Azure VNet ⇄ Google VPC</b>. O NSG é o firewall dentro da rede (o par do Security Group), não a rede em si.",
+   en:"<b>AWS VPC ⇄ Azure VNet ⇄ Google VPC</b>. The NSG is the firewall inside the network (the Security Group’s pair), not the network itself.",
+   es:"<b>AWS VPC ⇄ Azure VNet ⇄ Google VPC</b>. El NSG es el firewall dentro de la red (el par del Security Group), no la red en sí."}),
+ ivq("traducao",{kind:"licao",i:3},
+  {pt:"A função roda no <b>AWS Lambda</b>. No Google Cloud, o equivalente direto é…",
+   en:"The function runs on <b>AWS Lambda</b>. On Google Cloud, the direct equivalent is…",
+   es:"La función corre en <b>AWS Lambda</b>. En Google Cloud, el equivalente directo es…"},
+  {pt:["Google Cloud Run","Google Cloud Run functions","Google GKE","Google Compute Engine"],
+   en:["Google Cloud Run","Google Cloud Run functions","Google GKE","Google Compute Engine"],
+   es:["Google Cloud Run","Google Cloud Run functions","Google GKE","Google Compute Engine"]},1,
+  {pt:"<b>AWS Lambda ⇄ Azure Functions ⇄ Google Cloud Run functions</b>: código por evento. O Google Cloud Run, sem “functions”, roda <b>containers</b> — é o par do AWS ECS/Fargate.",
+   en:"<b>AWS Lambda ⇄ Azure Functions ⇄ Google Cloud Run functions</b>: code per event. Google Cloud Run, without “functions”, runs <b>containers</b> — it pairs with AWS ECS/Fargate.",
+   es:"<b>AWS Lambda ⇄ Azure Functions ⇄ Google Cloud Run functions</b>: código por evento. Google Cloud Run, sin “functions”, corre <b>contenedores</b>: es el par de AWS ECS/Fargate."}),
+ ivq("cenario",{kind:"planta",i:7},
+  {pt:"Um delivery precisa mostrar o entregador no mapa <b>em tempo real</b>, com 50 mil usuários simultâneos. Qual combinação você monta na Azure?",
+   en:"A delivery app must show the courier on the map <b>in real time</b>, with 50 thousand simultaneous users. Which combination do you build on Azure?",
+   es:"Un delivery debe mostrar al repartidor en el mapa <b>en tiempo real</b>, con 50 mil usuarios simultáneos. ¿Qué combinación armas en Azure?"},
+  {pt:["Azure Web PubSub + Azure Maps","Azure Functions + e-mail a cada minuto","Azure Blob Storage + CDN","Azure SQL + consulta a cada minuto"],
+   en:["Azure Web PubSub + Azure Maps","Azure Functions + an email every minute","Azure Blob Storage + CDN","Azure SQL + a query every minute"],
+   es:["Azure Web PubSub + Azure Maps","Azure Functions + correo cada minuto","Azure Blob Storage + CDN","Azure SQL + consulta cada minuto"]},0,
+  {pt:"Tempo real pede <b>conexão aberta</b> (WebSocket): Azure Web PubSub empurra a posição, Azure Maps desenha rota e ETA. Consultar o banco a cada minuto é polling — chega atrasado e custa caro. É o bloco de rastreio do blueprint de delivery.",
+   en:"Real time needs an <b>open connection</b> (WebSocket): Azure Web PubSub pushes the position, Azure Maps draws route and ETA. Querying the database every minute is polling — late and expensive. It is the tracking block of the delivery blueprint.",
+   es:"Tiempo real pide <b>conexión abierta</b> (WebSocket): Azure Web PubSub empuja la posición, Azure Maps dibuja ruta y ETA. Consultar la base cada minuto es polling: llega tarde y cuesta caro. Es el bloque de rastreo del plano de delivery."}),
+ ivq("cenario",{kind:"licao",i:2},
+  {pt:"Os clientes enviam <b>milhões de fotos</b> de avaliações, acessadas por URL. Onde elas moram, em qualquer nuvem?",
+   en:"Customers upload <b>millions of review photos</b>, accessed by URL. Where do they live, in any cloud?",
+   es:"Los clientes suben <b>millones de fotos</b> de reseñas, accesibles por URL. ¿Dónde viven, en cualquier nube?"},
+  {pt:["No disco da máquina virtual","Em armazenamento de objetos (AWS S3 ⇄ Azure Blob Storage ⇄ Google Cloud Storage)","Numa tabela do banco relacional","No cache Redis"],
+   en:["On the virtual machine’s disk","In object storage (AWS S3 ⇄ Azure Blob Storage ⇄ Google Cloud Storage)","In a relational database table","In the Redis cache"],
+   es:["En el disco de la máquina virtual","En almacenamiento de objetos (AWS S3 ⇄ Azure Blob Storage ⇄ Google Cloud Storage)","En una tabla de la base relacional","En la caché Redis"]},1,
+  {pt:"Arquivo guardado por chave e servido via HTTP é <b>armazenamento de objetos</b>: escala sem pensar em disco e cada foto ganha uma URL. Disco de VM é para o sistema de uma máquina só.",
+   en:"Files stored by key and served over HTTP are <b>object storage</b>: it scales without thinking about disks and each photo gets a URL. A VM disk is for one machine’s system.",
+   es:"Archivo guardado por clave y servido vía HTTP es <b>almacenamiento de objetos</b>: escala sin pensar en disco y cada foto gana una URL. El disco de VM es para el sistema de una sola máquina."}),
+ ivq("cenario",{kind:"sd",i:4},
+  {pt:"No checkout, confirmar o pagamento demora segundos. Se o cliente fechar a aba, o pedido <b>não pode se perder</b> nem travar a loja. Qual bloco entra?",
+   en:"At checkout, confirming payment takes seconds. If the customer closes the tab, the order <b>must not be lost</b> nor stall the store. Which block goes in?",
+   es:"En el checkout, confirmar el pago tarda segundos. Si el cliente cierra la pestaña, el pedido <b>no puede perderse</b> ni trabar la tienda. ¿Qué bloque entra?"},
+  {pt:["Balanceador de carga","Fila de mensagens (AWS SQS ⇄ Azure Service Bus ⇄ Google Cloud Tasks)","CDN","Registro de containers"],
+   en:["Load balancer","Message queue (AWS SQS ⇄ Azure Service Bus ⇄ Google Cloud Tasks)","CDN","Container registry"],
+   es:["Balanceador de carga","Cola de mensajes (AWS SQS ⇄ Azure Service Bus ⇄ Google Cloud Tasks)","CDN","Registro de contenedores"]},1,
+  {pt:"A <b>fila</b> desacopla: o checkout registra o pedido e responde na hora; um trabalhador processa o pagamento depois. Se ele cair, a mensagem espera na fila em vez de se perder.",
+   en:"The <b>queue</b> decouples: checkout records the order and replies at once; a worker processes payment later. If it falls, the message waits in the queue instead of being lost.",
+   es:"La <b>cola</b> desacopla: el checkout registra el pedido y responde al instante; un trabajador procesa el pago después. Si cae, el mensaje espera en la cola en vez de perderse."}),
+ ivq("cenario",{kind:"sd",i:2},
+  {pt:"A página do produto em promoção é a mesma para todo mundo, mas cada visita faz <b>a mesma consulta</b> no banco, que já está no limite. Primeira jogada?",
+   en:"The sale product page is the same for everyone, but every visit runs <b>the same query</b> on a database already at its limit. First move?",
+   es:"La página del producto en promoción es la misma para todos, pero cada visita hace <b>la misma consulta</b> en una base ya al límite. ¿Primera jugada?"},
+  {pt:["Sharding do banco","Cache com Redis (AWS ElastiCache ⇄ Azure Cache for Redis ⇄ Google Memorystore)","Trocar de banco de dados","Mais réplicas de escrita"],
+   en:["Database sharding","Redis cache (AWS ElastiCache ⇄ Azure Cache for Redis ⇄ Google Memorystore)","Switch databases","More write replicas"],
+   es:["Sharding de la base","Caché con Redis (AWS ElastiCache ⇄ Azure Cache for Redis ⇄ Google Memorystore)","Cambiar de base de datos","Más réplicas de escritura"]},1,
+  {pt:"Leitura repetida da mesma resposta é o caso clássico de <b>cache</b>: a primeira visita consulta o banco, as seguintes respondem da memória. Sharding é cirurgia maior — só quando o cache não basta.",
+   en:"Repeated reads of the same answer are the classic <b>cache</b> case: the first visit queries the database, the rest answer from memory. Sharding is bigger surgery — only when cache is not enough.",
+   es:"Lectura repetida de la misma respuesta es el caso clásico de <b>caché</b>: la primera visita consulta la base, las siguientes responden de memoria. El sharding es cirugía mayor, solo cuando la caché no basta."}),
+ ivq("cenario",{kind:"mapa",i:28},
+  {pt:"A loja precisa de <b>login dos clientes</b> com cadastro, senha esquecida e login social — sem construir isso na mão. Qual bloco, nas três nuvens?",
+   en:"The store needs <b>customer login</b> with sign-up, password reset and social login — without building it by hand. Which block, in the three clouds?",
+   es:"La tienda necesita <b>login de clientes</b> con registro, contraseña olvidada y login social, sin construirlo a mano. ¿Qué bloque, en las tres nubes?"},
+  {pt:["AWS IAM ⇄ Azure Entra ID (funcionários)","AWS Cognito ⇄ Azure Entra External ID ⇄ Google Firebase Authentication","AWS WAF ⇄ Azure WAF","AWS KMS ⇄ Azure Key Vault"],
+   en:["AWS IAM ⇄ Azure Entra ID (employees)","AWS Cognito ⇄ Azure Entra External ID ⇄ Google Firebase Authentication","AWS WAF ⇄ Azure WAF","AWS KMS ⇄ Azure Key Vault"],
+   es:["AWS IAM ⇄ Azure Entra ID (empleados)","AWS Cognito ⇄ Azure Entra External ID ⇄ Google Firebase Authentication","AWS WAF ⇄ Azure WAF","AWS KMS ⇄ Azure Key Vault"]},1,
+  {pt:"Identidade tem duas portas: <b>funcionário</b> (AWS IAM ⇄ Azure Entra ID) e <b>cliente do app</b> (AWS Cognito ⇄ Azure Entra External ID ⇄ Firebase Authentication). Confundir as duas é erro clássico de entrevista.",
+   en:"Identity has two doors: <b>employees</b> (AWS IAM ⇄ Azure Entra ID) and <b>app customers</b> (AWS Cognito ⇄ Azure Entra External ID ⇄ Firebase Authentication). Mixing them up is a classic interview mistake.",
+   es:"La identidad tiene dos puertas: <b>empleados</b> (AWS IAM ⇄ Azure Entra ID) y <b>clientes de la app</b> (AWS Cognito ⇄ Azure Entra External ID ⇄ Firebase Authentication). Confundirlas es error clásico de entrevista."}),
+ ivq("cenario",{kind:"planta",i:10},
+  {pt:"Um assistente de IA precisa responder <b>com os documentos da empresa</b>, citando a fonte. Qual peça busca os trechos certos antes de o modelo responder?",
+   en:"An AI assistant must answer <b>from the company’s documents</b>, citing sources. Which piece finds the right passages before the model answers?",
+   es:"Un asistente de IA debe responder <b>con los documentos de la empresa</b>, citando la fuente. ¿Qué pieza busca los fragmentos correctos antes de que el modelo responda?"},
+  {pt:["Banco relacional com LIKE","Busca vetorial / RAG (AWS Bedrock Knowledge Bases ⇄ Azure AI Search ⇄ Google Vertex AI Search)","Fila de mensagens","CDN de documentos"],
+   en:["Relational database with LIKE","Vector search / RAG (AWS Bedrock Knowledge Bases ⇄ Azure AI Search ⇄ Google Vertex AI Search)","Message queue","Document CDN"],
+   es:["Base relacional con LIKE","Búsqueda vectorial / RAG (AWS Bedrock Knowledge Bases ⇄ Azure AI Search ⇄ Google Vertex AI Search)","Cola de mensajes","CDN de documentos"]},1,
+  {pt:"Isso é <b>RAG</b>: a busca vetorial acha os trechos pelo significado, o modelo responde só com base neles. Sem essa peça, o modelo inventa — com ela, ele cita.",
+   en:"That is <b>RAG</b>: vector search finds passages by meaning, the model answers only from them. Without this piece the model invents — with it, it cites.",
+   es:"Eso es <b>RAG</b>: la búsqueda vectorial halla fragmentos por significado y el modelo responde solo con base en ellos. Sin esta pieza el modelo inventa; con ella, cita."}),
+ ivq("pegadinha",{kind:"mapa",i:23},
+  {pt:"Qual destes <b>NÃO tem equivalente nativo</b> no Google Cloud?",
+   en:"Which of these has <b>no native equivalent</b> on Google Cloud?",
+   es:"¿Cuál de estos <b>no tiene equivalente nativo</b> en Google Cloud?"},
+  {pt:["Fila de mensagens","E-mail transacional tipo AWS SES","Kubernetes gerenciado","Cache Redis"],
+   en:["Message queue","Transactional email like AWS SES","Managed Kubernetes","Redis cache"],
+   es:["Cola de mensajes","Correo transaccional tipo AWS SES","Kubernetes gestionado","Caché Redis"]},1,
+  {pt:"<b>AWS SES ⇄ Azure Communication Services ⇄ Google —</b>: o Google não tem e-mail transacional nativo; entraria um serviço de terceiro. Saber onde a tradução quebra vale tanto quanto saber o par.",
+   en:"<b>AWS SES ⇄ Azure Communication Services ⇄ Google —</b>: Google has no native transactional email; a third-party service would go there. Knowing where the translation breaks is worth as much as knowing the pair.",
+   es:"<b>AWS SES ⇄ Azure Communication Services ⇄ Google —</b>: Google no tiene correo transaccional nativo; entraría un servicio de terceros. Saber dónde se rompe la traducción vale tanto como saber el par."}),
+ ivq("pegadinha",{kind:"licao",i:4},
+  {pt:"A loja usa <b>AWS RDS com PostgreSQL</b>. Qual é o par certo na Azure?",
+   en:"The store uses <b>AWS RDS with PostgreSQL</b>. What is the right pair on Azure?",
+   es:"La tienda usa <b>AWS RDS con PostgreSQL</b>. ¿Cuál es el par correcto en Azure?"},
+  {pt:["Azure SQL Database","Azure Database for PostgreSQL","Azure Cosmos DB","Azure Table Storage"],
+   en:["Azure SQL Database","Azure Database for PostgreSQL","Azure Cosmos DB","Azure Table Storage"],
+   es:["Azure SQL Database","Azure Database for PostgreSQL","Azure Cosmos DB","Azure Table Storage"]},1,
+  {pt:"AWS RDS ⇄ Azure SQL só é par direto com o motor <b>SQL Server</b>. Com PostgreSQL, o par é <b>Azure Database for PostgreSQL</b> — equivalência é de papel e de motor, não só de nome.",
+   en:"AWS RDS ⇄ Azure SQL is only a direct pair with the <b>SQL Server</b> engine. With PostgreSQL, the pair is <b>Azure Database for PostgreSQL</b> — equivalence is about role and engine, not just the name.",
+   es:"AWS RDS ⇄ Azure SQL solo es par directo con el motor <b>SQL Server</b>. Con PostgreSQL, el par es <b>Azure Database for PostgreSQL</b>: la equivalencia es de papel y de motor, no solo de nombre."}),
+ ivq("pegadinha",{kind:"sd",i:7},
+  {pt:"“Pedido confirmado” precisa avisar <b>estoque, e-mail e analytics</b> ao mesmo tempo, sem um saber do outro. Isso é trabalho de…",
+   en:"“Order confirmed” must notify <b>inventory, email and analytics</b> at once, none knowing about the others. That is a job for…",
+   es:"“Pedido confirmado” debe avisar a <b>stock, correo y analytics</b> a la vez, sin que uno sepa del otro. Eso es trabajo de…"},
+  {pt:["Fila ponto a ponto (um consumidor)","Pub/Sub de eventos (AWS EventBridge/SNS ⇄ Azure Event Grid ⇄ Google Eventarc)","Cache distribuído","Balanceador de carga"],
+   en:["Point-to-point queue (one consumer)","Event pub/sub (AWS EventBridge/SNS ⇄ Azure Event Grid ⇄ Google Eventarc)","Distributed cache","Load balancer"],
+   es:["Cola punto a punto (un consumidor)","Pub/Sub de eventos (AWS EventBridge/SNS ⇄ Azure Event Grid ⇄ Google Eventarc)","Caché distribuida","Balanceador de carga"]},1,
+  {pt:"Fila é <b>comando para um</b> trabalhador; evento é <b>fato para muitos</b> ouvintes. “Pedido confirmado” é um fato — pub/sub deixa cada sistema reagir no seu ritmo.",
+   en:"A queue is a <b>command for one</b> worker; an event is a <b>fact for many</b> listeners. “Order confirmed” is a fact — pub/sub lets each system react at its own pace.",
+   es:"La cola es <b>comando para un</b> trabajador; el evento es <b>hecho para muchos</b> oyentes. “Pedido confirmado” es un hecho: pub/sub deja que cada sistema reaccione a su ritmo."}),
+ ivq("tradeoff",{kind:"sd",i:3},
+  {pt:"Leitura pesada, escrita rara, dado que muda pouco — mas precisa estar <b>sempre atual</b> quando muda. O que você evita?",
+   en:"Heavy reads, rare writes, data that changes little — but must be <b>always fresh</b> when it changes. What do you avoid?",
+   es:"Lectura pesada, escritura rara, dato que cambia poco, pero debe estar <b>siempre actual</b> cuando cambia. ¿Qué evitas?"},
+  {pt:["Cache com TTL longo sem invalidação","Réplica de leitura","Índice no banco","CDN com invalidação"],
+   en:["Long-TTL cache without invalidation","Read replica","Database index","CDN with invalidation"],
+   es:["Caché con TTL largo sin invalidación","Réplica de lectura","Índice en la base","CDN con invalidación"]},0,
+  {pt:"Cache sem invalidação troca <b>velocidade por dado velho</b>. Se a frescura importa, ou invalida ao escrever, ou usa réplica de leitura — que replica a escrita em segundos.",
+   en:"Cache without invalidation trades <b>speed for stale data</b>. If freshness matters, either invalidate on write or use a read replica — which replicates writes in seconds.",
+   es:"Caché sin invalidación cambia <b>velocidad por dato viejo</b>. Si importa la frescura, o invalidas al escribir o usas réplica de lectura, que replica la escritura en segundos."}),
+ ivq("tradeoff",{kind:"sd",i:8},
+  {pt:"Um serviço externo que a loja chama começou a <b>demorar 30 segundos</b> e está prendendo todas as threads. Defesa imediata?",
+   en:"An external service the store calls started <b>taking 30 seconds</b> and is tying up every thread. Immediate defense?",
+   es:"Un servicio externo que la tienda llama empezó a <b>tardar 30 segundos</b> y está reteniendo todos los hilos. ¿Defensa inmediata?"},
+  {pt:["Retry infinito até responder","Timeout curto + circuit breaker","Aumentar o servidor","Cache da página inicial"],
+   en:["Infinite retries until it answers","Short timeout + circuit breaker","A bigger server","Cache the home page"],
+   es:["Reintento infinito hasta que responda","Timeout corto + circuit breaker","Un servidor más grande","Caché de la página inicial"]},1,
+  {pt:"Falha de um não pode virar falha de todos: <b>timeout</b> corta a espera e o <b>circuit breaker</b> para de chamar quem está caído, respondendo com um plano B. Retry infinito só piora o incêndio.",
+   en:"One failure must not become everyone’s failure: a <b>timeout</b> cuts the wait and the <b>circuit breaker</b> stops calling whoever is down, answering with a plan B. Infinite retries only feed the fire.",
+   es:"La falla de uno no puede volverse falla de todos: el <b>timeout</b> corta la espera y el <b>circuit breaker</b> deja de llamar a quien está caído, respondiendo con un plan B. El reintento infinito solo alimenta el incendio."}),
+ ivq("tradeoff",{kind:"sd",i:5},
+  {pt:"As fotos da loja carregam devagar para quem está <b>longe do servidor</b>, e a origem recebe o mesmo arquivo milhares de vezes. Qual bloco resolve?",
+   en:"Store photos load slowly for people <b>far from the server</b>, and the origin serves the same file thousands of times. Which block fixes it?",
+   es:"Las fotos de la tienda cargan lento para quien está <b>lejos del servidor</b>, y el origen sirve el mismo archivo miles de veces. ¿Qué bloque lo resuelve?"},
+  {pt:["AWS ElastiCache ⇄ Azure Cache for Redis","CDN (AWS CloudFront ⇄ Azure Front Door ⇄ Google Cloud CDN)","AWS SQS ⇄ Azure Service Bus","Um servidor maior na mesma região"],
+   en:["AWS ElastiCache ⇄ Azure Cache for Redis","CDN (AWS CloudFront ⇄ Azure Front Door ⇄ Google Cloud CDN)","AWS SQS ⇄ Azure Service Bus","A bigger server in the same region"],
+   es:["AWS ElastiCache ⇄ Azure Cache for Redis","CDN (AWS CloudFront ⇄ Azure Front Door ⇄ Google Cloud CDN)","AWS SQS ⇄ Azure Service Bus","Un servidor más grande en la misma región"]},1,
+  {pt:"Distância se resolve com <b>cópias perto do usuário</b>: a CDN guarda as fotos na borda e a origem quase não é acionada. Cache em memória ajuda o servidor, mas não encurta o caminho até o cliente.",
+   en:"Distance is fixed with <b>copies near the user</b>: the CDN keeps photos at the edge and the origin is barely touched. In-memory cache helps the server, but does not shorten the path to the customer.",
+   es:"La distancia se resuelve con <b>copias cerca del usuario</b>: la CDN guarda las fotos en el borde y el origen casi no se acciona. La caché en memoria ayuda al servidor, pero no acorta el camino hasta el cliente."})
+];
+var IV_TYPE={
+ traducao:{pt:"Tradução direta",en:"Direct translation",es:"Traducción directa"},
+ cenario:{pt:"Cenário de arquitetura",en:"Architecture scenario",es:"Escenario de arquitectura"},
+ pegadinha:{pt:"Pegadinha de equivalência",en:"Equivalence trap",es:"Trampa de equivalencia"},
+ tradeoff:{pt:"Decisão com trade-off",en:"Trade-off decision",es:"Decisión con trade-off"}
+};
+var IV={state:"idle",qs:[],i:0,score:0,answers:[],timer:0,left:30,startedAt:0,elapsed:0,answered:false};
+function ivLevel(score){
+  if(score>=18)return L3("Nível Arquiteto","Architect level","Nivel Arquitecto");
+  if(score>=14)return L3("Nível Sênior","Senior level","Nivel Senior");
+  if(score>=10)return L3("Nível Pleno","Mid-level","Nivel Pleno");
+  if(score>=6)return L3("Nível Júnior","Junior level","Nivel Junior");
+  return L3("Estudando o dicionário","Studying the dictionary","Estudiando el diccionario");
+}
+function ivFmtTime(ms){
+  var s=Math.round(ms/1000);
+  return Math.floor(s/60)+"min"+(s%60<10?"0":"")+(s%60)+"s";
+}
+function ivStopTimer(){if(IV.timer){clearInterval(IV.timer);IV.timer=0}}
+function ivStart(){
+  IV.qs=shuffle(IV_QUESTIONS).map(function(q){
+    var order=shuffle([0,1,2,3]);
+    return {q:q,order:order};
+  });
+  IV.i=0;IV.score=0;IV.answers=[];IV.elapsed=0;IV.state="playing";
+  renderEntrevista();
+}
+function ivAnswer(choice){
+  if(IV.state!=="playing"||IV.answered)return;
+  IV.answered=true;
+  ivStopTimer();
+  IV.elapsed+=Date.now()-IV.startedAt;
+  var cur=IV.qs[IV.i],right=choice===cur.q.answer;
+  if(right)IV.score++;
+  IV.answers.push({q:cur.q,choice:choice,right:right,timeout:choice==null});
+  renderEntrevista();
+}
+function ivNext(){
+  IV.i++;
+  if(IV.i>=IV.qs.length){IV.state="done";ivStopTimer()}
+  renderEntrevista();
+  var card=$("entrevista-card");
+  if(card)card.scrollIntoView({block:"start",behavior:"smooth"});
+}
+function ivReviewGo(review){
+  if(!review)return;
+  if(review.kind==="licao")openLessonAt(review.i,0);
+  else if(review.kind==="sd"){goView("systemdesign");openSdLesson(review.i,false)}
+  else if(review.kind==="planta")activateItem("plantas",AREAS.plantas.items[review.i]);
+  else if(review.kind==="mapa")openMapRow(review.i);
+}
+function ivShareText(){
+  return L3(
+    "Fiz "+IV.score+"/20 no Modo Entrevista do Rosetta Cloud — "+ivLevel(IV.score)+
+      " em "+ivFmtTime(IV.elapsed)+". Traduzir serviços entre AWS, Azure e Google Cloud sob pressão: ",
+    "I scored "+IV.score+"/20 in Rosetta Cloud’s Interview Mode — "+ivLevel(IV.score)+
+      " in "+ivFmtTime(IV.elapsed)+". Translating services between AWS, Azure and Google Cloud under pressure: ",
+    "Hice "+IV.score+"/20 en el Modo Entrevista de Rosetta Cloud — "+ivLevel(IV.score)+
+      " en "+ivFmtTime(IV.elapsed)+". Traducir servicios entre AWS, Azure y Google Cloud bajo presión: ")+
+    RC_BASE+"#/entrevista"+(lang!=="pt"?"?lang="+lang:"");
+}
+function renderEntrevista(){
+  var card=$("entrevista-card");
+  if(!card)return;
+  $("iv-kicker").textContent=L3("Prática · simulado cronometrado","Practice · timed mock interview","Práctica · simulado cronometrado");
+  $("iv-title").textContent=L3("Modo entrevista: traduza sob pressão","Interview mode: translate under pressure","Modo entrevista: traduce bajo presión");
+  $("iv-lead").innerHTML=L3(
+    "Como numa entrevista de cloud: <b>20 perguntas de múltipla escolha</b>, 4 alternativas, <b>30 segundos</b> para cada uma e sem voltar atrás. Tradução direta, cenário de arquitetura, pegadinha de equivalência e decisão com trade-off. No fim: placar, nível, revisão dos erros com link para a lição e um cartão para compartilhar.",
+    "Like a cloud job interview: <b>20 multiple-choice questions</b>, 4 options, <b>30 seconds</b> each and no going back. Direct translation, architecture scenarios, equivalence traps and trade-off decisions. At the end: score, level, an error review with links to the lessons and a card to share.",
+    "Como en una entrevista de cloud: <b>20 preguntas de opción múltiple</b>, 4 alternativas, <b>30 segundos</b> para cada una y sin volver atrás. Traducción directa, escenario de arquitectura, trampa de equivalencia y decisión con trade-off. Al final: puntaje, nivel, revisión de errores con enlace a la lección y una tarjeta para compartir.");
+  if(IV.state==="idle"){
+    card.innerHTML='<div class="quiz-meta"><span>'+L3("SIMULADO","MOCK INTERVIEW","SIMULADO")+'</span><span>20 × 30s</span></div>'+
+      '<h3>'+L3("Pronto para a entrevista?","Ready for the interview?","¿Listo para la entrevista?")+'</h3>'+
+      '<div class="iv-rules">'+
+      [L3("20 perguntas","20 questions","20 preguntas"),
+       L3("4 alternativas, 1 certa","4 options, 1 right","4 alternativas, 1 correcta"),
+       L3("30 segundos por pergunta","30 seconds per question","30 segundos por pregunta"),
+       L3("sem voltar atrás","no going back","sin volver atrás"),
+       L3("teclas 1–4 também respondem","keys 1–4 also answer","las teclas 1–4 también responden")]
+        .map(function(x){return '<span class="pill">'+esc(x)+'</span>'}).join("")+'</div>'+
+      '<p class="quiz-why on">'+L3(
+        "As alternativas erradas são serviços parecidos que você confundiria numa entrevista de verdade — tipo Azure Event Grid no lugar de Azure Service Bus. É errando nelas aqui que você não erra lá.",
+        "The wrong options are similar services you would mix up in a real interview — like Azure Event Grid instead of Azure Service Bus. Getting them wrong here is how you avoid it there.",
+        "Las alternativas incorrectas son servicios parecidos que confundirías en una entrevista de verdad, como Azure Event Grid en lugar de Azure Service Bus. Equivocarte aquí es la forma de no equivocarte allá.")+'</p>'+
+      '<div class="quiz-foot"><button class="next" id="iv-start">'+
+        L3("Começar o simulado →","Start the mock interview →","Empezar el simulado →")+'</button></div>';
+    $("iv-start").addEventListener("click",ivStart);
+    return;
+  }
+  if(IV.state==="done"){
+    var errors=IV.answers.filter(function(a){return !a.right});
+    var share=ivShareText();
+    card.innerHTML='<div class="quiz-meta"><span>'+L3("FIM DA ENTREVISTA","END OF INTERVIEW","FIN DE LA ENTREVISTA")+
+      '</span><span>'+IV.score+" / "+IV.qs.length+'</span></div>'+
+      '<div class="iv-score-card"><div class="iv-brand">Rosetta Cloud · '+
+        L3("Modo entrevista","Interview mode","Modo entrevista")+'</div>'+
+        '<div class="iv-big">'+IV.score+"/20</div>"+
+        '<div class="iv-level">'+esc(ivLevel(IV.score))+'</div>'+
+        '<div class="iv-meta2">'+L3("tempo total","total time","tiempo total")+": "+
+          ivFmtTime(IV.elapsed)+" · AWS ⇄ Azure ⇄ Google Cloud<br>"+
+          L3("Você já fala as três línguas — agora é manter o ritmo.",
+             "You already speak the three languages — now keep the pace.",
+             "Ya hablas las tres lenguas; ahora a mantener el ritmo.")+'</div></div>'+
+      '<div class="iv-share">'+
+        '<button type="button" class="iv-copy" id="iv-copy">'+L3("Copiar resultado","Copy result","Copiar resultado")+'</button>'+
+        '<a class="iv-wa" target="_blank" rel="noopener" href="https://wa.me/?text='+
+          encodeURIComponent(share)+'">WhatsApp ↗</a>'+
+        '<a class="iv-li" target="_blank" rel="noopener" href="https://www.linkedin.com/sharing/share-offsite/?url='+
+          encodeURIComponent(RC_BASE+"#/entrevista")+'">LinkedIn ↗</a>'+
+        '<button type="button" id="iv-again">'+L3("Jogar de novo","Play again","Jugar de nuevo")+'</button>'+
+      '</div>'+
+      '<h3 style="margin-top:26px">'+(errors.length
+        ? L3("Revisão dos erros ("+errors.length+")","Error review ("+errors.length+")","Revisión de errores ("+errors.length+")")
+        : L3("Sem erros. Entrevista perfeita.","No errors. A perfect interview.","Sin errores. Entrevista perfecta."))+'</h3>'+
+      (errors.length?'<div class="iv-review">'+errors.map(function(a,ei){
+        var q=a.q;
+        return '<article class="iv-rev"><span class="iv-type">'+
+          esc(IV_TYPE[q.type][lang]||IV_TYPE[q.type].pt)+'</span>'+
+          '<p class="iv-rev-q">'+q.q[lang]+'</p>'+
+          '<p><span class="bad">✗ '+(a.timeout
+            ? L3("O tempo acabou.","Time ran out.","Se acabó el tiempo.")
+            : L3("Você marcou: ","You picked: ","Marcaste: ")+esc(q.opts[lang][a.choice]))+'</span></p>'+
+          '<p><span class="good">✓ '+L3("Resposta: ","Answer: ","Respuesta: ")+
+            esc(q.opts[lang][q.answer])+'</span></p>'+
+          '<p>'+q.why[lang]+'</p>'+
+          '<button type="button" class="iv-rev-link" data-iv-review="'+ei+'">'+
+            L3("Revisar na lição →","Review in the lesson →","Revisar en la lección →")+'</button></article>';
+      }).join("")+'</div>':"");
+    $("iv-copy").addEventListener("click",function(){rcCopy(share,this)});
+    $("iv-again").addEventListener("click",ivStart);
+    card.querySelectorAll("[data-iv-review]").forEach(function(b){
+      b.addEventListener("click",function(){
+        ivReviewGo(errors[+b.dataset.ivReview].q.review);
+      });
+    });
+    return;
+  }
+  /* jogando */
+  var cur=IV.qs[IV.i],q=cur.q;
+  var lastAnswer=IV.answered?IV.answers[IV.answers.length-1]:null;
+  card.innerHTML='<div class="quiz-meta"><span>'+L3("PERGUNTA","QUESTION","PREGUNTA")+" "+
+      (IV.i+1)+" / "+IV.qs.length+'</span><span>'+L3("acertos: ","correct: ","aciertos: ")+IV.score+'</span></div>'+
+    '<div class="iv-timer" id="iv-timer"><div class="iv-track"><div class="iv-fill" id="iv-fill"></div></div>'+
+    '<b id="iv-secs">30s</b></div>'+
+    '<span class="iv-type">'+esc(IV_TYPE[q.type][lang]||IV_TYPE[q.type].pt)+'</span>'+
+    '<h3>'+q.q[lang]+'</h3>'+
+    '<div class="opts">'+cur.order.map(function(oi,pos){
+      var cls="";
+      if(IV.answered){
+        if(oi===q.answer)cls="right";
+        else if(lastAnswer&&oi===lastAnswer.choice)cls="wrong";
+      }
+      return '<button type="button" data-iv-opt="'+oi+'" class="'+cls+'"'+
+        (IV.answered?" disabled":"")+'><span class="opt-key">'+(pos+1)+'</span>'+
+        esc(q.opts[lang][oi])+'<span class="mark">'+
+        (IV.answered&&oi===q.answer?" ✓":IV.answered&&lastAnswer&&oi===lastAnswer.choice?" ✗":"")+
+        '</span></button>';
+    }).join("")+'</div>'+
+    (IV.answered
+      ? '<p class="quiz-why on">'+(lastAnswer.timeout
+          ? "<b>"+L3("O tempo acabou.","Time ran out.","Se acabó el tiempo.")+"</b> "
+          : lastAnswer.right?"<b>"+L3("Isso.","Exactly.","Eso.")+"</b> "
+          : "<b>"+L3("Quase.","Close.","Casi.")+"</b> ")+q.why[lang]+'</p>'+
+        '<div class="quiz-foot"><button class="next" id="iv-next">'+
+        (IV.i===IV.qs.length-1
+          ? L3("Ver o placar","See the score","Ver el puntaje")
+          : L3("Próxima pergunta","Next question","Siguiente pregunta"))+' →</button></div>'
+      : "");
+  card.querySelectorAll("[data-iv-opt]").forEach(function(b){
+    b.addEventListener("click",function(){ivAnswer(+b.dataset.ivOpt)});
+  });
+  if(IV.answered){
+    $("iv-fill").style.width=Math.max(0,IV.left/30*100)+"%";
+    $("iv-secs").textContent=Math.ceil(IV.left)+"s";
+    $("iv-next").addEventListener("click",ivNext);
+    $("iv-next").focus();
+  }else{
+    IV.left=IV.keepLeft!=null?IV.keepLeft:30;IV.keepLeft=null;
+    IV.startedAt=Date.now()-(30-IV.left)*1000;
+    ivStopTimer();
+    IV.timer=setInterval(function(){
+      IV.left=30-(Date.now()-IV.startedAt)/1000;
+      var fill=$("iv-fill"),secs=$("iv-secs"),box=$("iv-timer");
+      if(!fill){ivStopTimer();return}
+      fill.style.width=Math.max(0,IV.left/30*100)+"%";
+      secs.textContent=Math.max(0,Math.ceil(IV.left))+"s";
+      if(box)box.classList.toggle("low",IV.left<=8);
+      if(IV.left<=0){IV.left=0;ivAnswer(null)}
+    },100);
+  }
+}
+
+/* ---------- busca global (Ctrl+K) ---------- */
+var PAL={items:[],active:0};
+function palIndex(){
+  var items=[];
+  function add(kind,title,sub,keys,go){
+    items.push({kind:kind,title:title,sub:sub||"",
+      hay:rcNorm(title+" "+(sub||"")+" "+(keys||"")),go:go});
+  }
+  var K={
+    pagina:L3("Página","Page","Página"),licao:L3("Lição","Lesson","Lección"),
+    servico:L3("Serviço","Service","Servicio"),planta:L3("Planta","Blueprint","Plano"),
+    bonus:L3("Bônus","Bonus","Bonus"),ref:L3("Referência","Reference","Referencia")
+  };
+  add(K.pagina,L3("Tradutor de arquitetura","Architecture translator","Traductor de arquitectura"),
+    L3("Monte a arquitetura numa nuvem e veja nas outras duas","Build the architecture in one cloud, see it in the other two","Arma la arquitectura en una nube y mírala en las otras dos"),
+    "tradutor translator traduzir arquitetura migrar migration",
+    function(){goView("tradutor")});
+  add(K.pagina,L3("Modo entrevista","Interview mode","Modo entrevista"),
+    L3("20 perguntas, 30 segundos cada, placar no fim","20 questions, 30 seconds each, score at the end","20 preguntas, 30 segundos cada, puntaje al final"),
+    "entrevista interview simulado quiz cronometrado",
+    function(){goView("entrevista")});
+  add(K.pagina,L3("Mapa mental em grafo","Mind map graph","Mapa mental en grafo"),
+    L3("As 53 equivalências como um grafo estilo Obsidian","The 53 equivalences as an Obsidian-style graph","Las 53 equivalencias como un grafo estilo Obsidian"),
+    "grafo graph obsidian mapa mental",
+    function(){goView("grafo")});
+  add(K.pagina,L3("Mapa das três nuvens","Three-cloud map","Mapa de las tres nubes"),
+    L3("Os 53 serviços principais, lado a lado","The 53 main services, side by side","Los 53 servicios principales, lado a lado"),
+    "mapa map servicos services",
+    function(){mapHighlightRow=null;goView("mapa")});
+  add(K.pagina,L3("Curso e trilhas","Course and tracks","Curso y rutas"),
+    L3("Módulos, pastas e progresso","Modules, folders and progress","Módulos, carpetas y progreso"),
+    "curso course trilha modulos",
+    function(){goView("curso")});
+  add(K.pagina,L3("Quiz de equivalências","Equivalence quiz","Quiz de equivalencias"),
+    L3("Dez perguntas sorteadas do mapa","Ten questions drawn from the map","Diez preguntas sorteadas del mapa"),
+    "quiz perguntas questions",
+    function(){goView("quiz")});
+  add(K.pagina,L3("Desafios de arquitetura","Architecture challenges","Desafíos de arquitectura"),
+    L3("Dado o problema, qual bloco resolve?","Given the problem, which block solves it?","Dado el problema, ¿qué bloque lo resuelve?"),
+    "desafios challenges cenarios",
+    function(){goView("desafios")});
+  add(K.pagina,L3("Tabela completa de equivalências","Full equivalence table","Tabla completa de equivalencias"),
+    L3("Para consultar e imprimir","To consult and print","Para consultar e imprimir"),
+    "tabela table equivalencias",
+    function(){goView("tabela")});
+  add(K.pagina,"Cheat sheet CLI",
+    L3("Comandos aws ⇄ az ⇄ gcloud do dia a dia","Everyday aws ⇄ az ⇄ gcloud commands","Comandos aws ⇄ az ⇄ gcloud del día a día"),
+    "cheat comandos cli aws az gcloud terminal",
+    function(){goView("cheat")});
+  add(K.pagina,L3("Referências","References","Referencias"),
+    L3("Docs oficiais, blogs, livros e inspirações","Official docs, blogs, books and inspirations","Docs oficiales, blogs, libros e inspiraciones"),
+    "referencias references blogs livros books documentacao",
+    function(){goView("referencias")});
+  add(K.pagina,L3("Animação AWS EKS ⇄ Azure AKS ao vivo","Live AWS EKS ⇄ Azure AKS animation","Animación AWS EKS ⇄ Azure AKS en vivo"),
+    L3("Um pod cai, o tráfego explode, ninguém acorda","A pod falls, traffic explodes, nobody wakes up","Un pod cae, el tráfico explota, nadie se despierta"),
+    "animacao animation kubernetes pods",
+    function(){goView("animacao")});
+  LESSONS.forEach(function(l0,i){
+    var l=locLesson(i);
+    var gcp=lessonGcpName(i)||"";
+    add(K.licao,
+      "AWS "+l0.aws.name+" ⇄ "+(l0.azure.name.indexOf("Azure")===0?l0.azure.name:"Azure "+l0.azure.name)+
+        (gcp?" ⇄ "+gcpDisplay(gcp):""),
+      l.title+" · "+l.cat,
+      l0.aws.name+" "+l0.azure.name+" "+gcp+" "+l.title+" "+l0.title+" "+l.cat,
+      (function(idx){return function(){openLessonAt(idx,0)}})(i));
+  });
+  SD.forEach(function(l0,i){
+    var l=locSd(i);
+    add(K.bonus,l.title,
+      L3("System design","System design","System design")+" · "+locSdGroup(l0.group),
+      l0.title+" "+l.title+" system design "+locSdGroup(l0.group),
+      (function(idx){return function(){goView("systemdesign");openSdLesson(idx,false)}})(i));
+  });
+  PLANTAS.forEach(function(p0,i){
+    var p=locPlanta(i);
+    add(K.planta,areaItemLabel("plantas",i),p.title,
+      p0.name+" "+p0.title+" "+p.title+" blueprint planta",
+      (function(idx){return function(){
+        activateItem("plantas",AREAS.plantas.items[idx])}})(i));
+  });
+  MAP.forEach(function(m,i){
+    var lm=locMap(m);
+    add(K.servico,
+      [trServiceName("aws",m),trServiceName("azure",m),trServiceName("gcp",m)]
+        .filter(Boolean).join(" ⇄ "),
+      lm.cat+" · "+lm.what,
+      m.aws+" "+m.azure+" "+m.gcp+" "+m.cat+" "+lm.cat+" "+m.what+" "+lm.what,
+      (function(idx,row){return function(){
+        if(row.lesson!=null)openLessonAt(row.lesson,0);
+        else openMapRow(idx);
+      }})(i,m));
+  });
+  REFS.forEach(function(r){
+    add(K.ref,r.title,r.desc[lang]+" ↗",
+      r.title+" "+r.desc.pt+" "+r.desc.en+" "+r.label,
+      (function(url){return function(){window.open(url,"_blank","noopener")}})(r.url));
+  });
+  CHEAT.forEach(function(c,i){
+    add(K.pagina,"CLI · "+cheatTitle(i),
+      L3("Cheat sheet de comandos","Command cheat sheet","Cheat sheet de comandos"),
+      c.title+" "+cheatTitle(i)+" cli comando",
+      function(){goView("cheat")});
+  });
+  return items;
+}
+function palSearch(q){
+  var all=palIndex();
+  var query=rcNorm(q);
+  if(!query){
+    return all.slice(0,8);
+  }
+  var tokens=query.split(" ").filter(Boolean);
+  return all.map(function(it){
+    var score=0,title=rcNorm(it.title);
+    for(var t=0;t<tokens.length;t++){
+      var tok=tokens[t];
+      if(it.hay.indexOf(tok)<0)return null;
+      if(title.indexOf(tok)===0)score+=8;
+      else if(title.indexOf(tok)>=0)score+=5;
+      else score+=2;
+    }
+    if(title.indexOf(query)>=0)score+=6;
+    return {it:it,score:score};
+  }).filter(Boolean)
+    .sort(function(a,b){return b.score-a.score})
+    .slice(0,30)
+    .map(function(x){return x.it});
+}
+function palKindClass(kind){
+  var k=rcNorm(kind);
+  if(k.indexOf("licao")>=0||k.indexOf("lesson")>=0||k.indexOf("leccion")>=0)return "k-licao";
+  if(k.indexOf("servico")>=0||k.indexOf("service")>=0||k.indexOf("servicio")>=0)return "k-servico";
+  if(k.indexOf("planta")>=0||k.indexOf("blueprint")>=0||k.indexOf("plano")>=0)return "k-planta";
+  if(k.indexOf("bonus")>=0)return "k-bonus";
+  return "";
+}
+function renderPalette(){
+  var input=$("palette-input");
+  PAL.items=palSearch(input.value);
+  if(PAL.active>=PAL.items.length)PAL.active=Math.max(0,PAL.items.length-1);
+  var list=$("palette-list");
+  if(!PAL.items.length){
+    list.innerHTML='<div class="pal-empty">'+L3(
+      "Nada com esse nome por aqui.<br>Tente “redis”, “fila”, “bedrock” ou “delivery”.",
+      "Nothing with that name here.<br>Try “redis”, “queue”, “bedrock” or “delivery”.",
+      "Nada con ese nombre por aquí.<br>Prueba “redis”, “cola”, “bedrock” o “delivery”.")+'</div>';
+    return;
+  }
+  list.innerHTML=PAL.items.map(function(it,i){
+    return '<button type="button" class="pal-item'+(i===PAL.active?" active":"")+
+      '" data-pal="'+i+'" role="option" aria-selected="'+(i===PAL.active)+'">'+
+      '<span class="pal-kind '+palKindClass(it.kind)+'">'+esc(it.kind)+'</span>'+
+      '<span class="pal-main"><b>'+esc(it.title)+'</b>'+
+      (it.sub?'<small>'+esc(it.sub)+'</small>':"")+'</span>'+
+      '<span class="pal-arrow" aria-hidden="true">→</span></button>';
+  }).join("");
+  list.querySelectorAll("[data-pal]").forEach(function(b){
+    b.addEventListener("click",function(){palGo(+b.dataset.pal)});
+    b.addEventListener("mousemove",function(){
+      if(PAL.active!==+b.dataset.pal){PAL.active=+b.dataset.pal;renderPalette()}
+    });
+  });
+  var active=list.querySelector(".pal-item.active");
+  if(active)active.scrollIntoView({block:"nearest"});
+}
+function palGo(i){
+  var it=PAL.items[i];
+  if(!it)return;
+  var dlg=$("palette");
+  if(dlg.open)dlg.close();
+  it.go();
+}
+function openPalette(){
+  var dlg=$("palette");
+  var input=$("palette-input");
+  input.value="";PAL.active=0;
+  input.placeholder=L3(
+    "Buscar lição, serviço, planta, referência…",
+    "Search lessons, services, blueprints, references…",
+    "Buscar lección, servicio, plano, referencia…");
+  $("palette-foot").innerHTML="<span>↑↓ "+L3("navegar","navigate","navegar")+"</span>"+
+    "<span>↵ "+L3("abrir","open","abrir")+"</span>"+
+    "<span>esc "+L3("fechar","close","cerrar")+"</span>"+
+    "<span>Ctrl+K "+L3("busca global","global search","búsqueda global")+"</span>";
+  renderPalette();
+  if(!dlg.open)dlg.showModal();
+  setTimeout(function(){input.focus()},30);
+}
+function initPalette(){
+  var dlg=$("palette"),input=$("palette-input");
+  $("top-search").addEventListener("click",openPalette);
+  $("palette-close").addEventListener("click",function(){dlg.close()});
+  dlg.addEventListener("click",function(e){if(e.target===dlg)dlg.close()});
+  input.addEventListener("input",function(){PAL.active=0;renderPalette()});
+  dlg.addEventListener("keydown",function(e){
+    if(e.key==="ArrowDown"){
+      e.preventDefault();e.stopPropagation();
+      PAL.active=Math.min(PAL.items.length-1,PAL.active+1);renderPalette();
+    }else if(e.key==="ArrowUp"){
+      e.preventDefault();e.stopPropagation();
+      PAL.active=Math.max(0,PAL.active-1);renderPalette();
+    }else if(e.key==="Enter"){
+      e.preventDefault();e.stopPropagation();
+      palGo(PAL.active);
+    }
+  });
+  document.addEventListener("keydown",function(e){
+    if((e.ctrlKey||e.metaKey)&&String(e.key).toLowerCase()==="k"){
+      e.preventDefault();
+      if(dlg.open)dlg.close();else openPalette();
+      return;
+    }
+    /* modo entrevista: teclas 1–4 respondem */
+    if(currentItem&&currentItem.view==="entrevista"&&IV.state==="playing"&&!IV.answered){
+      var tag=(e.target&&e.target.tagName)||"";
+      if(tag==="INPUT"||tag==="TEXTAREA")return;
+      var n=parseInt(e.key,10);
+      if(n>=1&&n<=4){
+        var cur=IV.qs[IV.i];
+        if(cur)ivAnswer(cur.order[n-1]);
+      }
+    }
+  });
+}
+
+/* ---------- textos novos do topo e da página inicial ---------- */
+function renderFeaturesLang(){
+  $("top-search-label").textContent=L3("Buscar","Search","Buscar");
+  $("top-search").setAttribute("aria-label",
+    L3("Busca global (Ctrl+K)","Global search (Ctrl+K)","Búsqueda global (Ctrl+K)"));
+  $("top-share").setAttribute("aria-label",
+    L3("Copiar link desta página","Copy link to this page","Copiar enlace de esta página"));
+  $("top-share").title=L3("Copiar link desta página","Copy link to this page","Copiar enlace de esta página");
+  $("hm-q3-tag").textContent=L3("Ferramenta · tradução","Tool · translation","Herramienta · traducción");
+  $("hm-q3-t").textContent=L3("Tradutor de arquitetura","Architecture translator","Traductor de arquitectura");
+  $("hm-q3-d").textContent=L3(
+    "Cole os serviços da sua arquitetura — AWS EKS, AWS S3, AWS SQS, AWS RDS — e veja a mesma arquitetura na Azure e no Google Cloud, com link oficial e comando equivalente.",
+    "Paste your architecture’s services — AWS EKS, AWS S3, AWS SQS, AWS RDS — and see the same architecture on Azure and Google Cloud, with official links and equivalent commands.",
+    "Pega los servicios de tu arquitectura — AWS EKS, AWS S3, AWS SQS, AWS RDS — y mira la misma arquitectura en Azure y en Google Cloud, con enlace oficial y comando equivalente.");
+  $("hm-q3-go").textContent=L3("Traduzir minha arquitetura →","Translate my architecture →","Traducir mi arquitectura →");
+  $("hm-q4-tag").textContent=L3("Prática · simulado","Practice · mock interview","Práctica · simulado");
+  $("hm-q4-t").textContent=L3("Modo entrevista","Interview mode","Modo entrevista");
+  $("hm-q4-d").textContent=L3(
+    "20 perguntas de múltipla escolha, 30 segundos cada: tradução direta, cenário, pegadinha e trade-off. Placar, nível e revisão dos erros no fim.",
+    "20 multiple-choice questions, 30 seconds each: direct translation, scenarios, traps and trade-offs. Score, level and error review at the end.",
+    "20 preguntas de opción múltiple, 30 segundos cada: traducción directa, escenario, trampa y trade-off. Puntaje, nivel y revisión de errores al final.");
+  $("hm-q4-go").textContent=L3("Começar o simulado →","Start the mock interview →","Empezar el simulado →");
+  renderTradutor();
+  if(IV.state==="playing"&&!IV.answered)IV.keepLeft=IV.left;
+  renderEntrevista();
+}
+function initFeatures(){
+  initPalette();
+  $("top-share").addEventListener("click",function(){
+    rcCopy(shareUrl(),null);
+    var btn=this,old=btn.innerHTML;
+    btn.classList.add("copied");
+    btn.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5 9.5 17.5 19.5 6.5"/></svg>';
+    setTimeout(function(){btn.classList.remove("copied");btn.innerHTML=old},1800);
+  });
+  renderFeaturesLang();
+  routingReady=true;
+  if(location.hash&&location.hash!=="#"&&location.hash!=="#/"){
+    applyRoute();
+  }else{
+    lastRouteHash=currentRoute();
+  }
+  window.addEventListener("hashchange",function(){
+    if(location.hash!==lastRouteHash)applyRoute();
+  });
+  window.addEventListener("popstate",function(){
+    if(location.hash!==lastRouteHash)applyRoute();
+  });
+}
+
 /* ================= início ================= */
 captureStatic();
 renderLesson();renderChips();renderMap();renderTable();newQuiz();renderCheat();initAnim();initSd();
@@ -9360,6 +10841,7 @@ renderDesafio();renderPlanta();renderRefs();initSidebar();initChangelog();render
 initGrafo();renderGrafoLang();initTheme();
 activateItem("inicio",AREAS.inicio.items[0]);
 renderSidebar();
+initFeatures();
 </script>
 </body>
 </html>
