@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="data:,">
-<title>Rosetta Cloud — system design na AWS e na Azure</title>
-<meta name="description" content="Rosetta Cloud: aprenda system design com diagramas animados e os serviços equivalentes da AWS e da Azure lado a lado — EKS ⇄ AKS, S3 ⇄ Blob Storage, Lambda ⇄ Functions e mais.">
+<title>Rosetta Cloud — serviços equivalentes na AWS e na Azure</title>
+<meta name="description" content="Rosetta Cloud: o tradutor entre nuvens. Aprenda os serviços equivalentes da AWS e da Azure lado a lado — EKS ⇄ AKS, S3 ⇄ Blob Storage, Lambda ⇄ Functions — com lições animadas, tabela e quiz — e o mapa com os principais serviços também do Google Cloud. De bônus, system design aplicado com esses serviços.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -332,7 +332,7 @@ section.view.on{display:block}
 .chips button[aria-pressed="true"]{background:var(--dark);color:#fff;border-color:var(--dark)}
 
 .map-table{background:var(--card);border:1.5px solid var(--line);border-radius:18px;overflow:hidden}
-.map-row{display:grid;grid-template-columns:150px 1fr 40px 1fr 1.4fr;gap:14px;align-items:center;
+.map-row{display:grid;grid-template-columns:128px 1fr 34px 1fr 34px 1fr 1.25fr;gap:12px;align-items:center;
   padding:14px 18px;border-top:1px solid var(--paper2)}
 .map-row:first-child{border-top:0}
 .map-row.head{background:var(--paper2);font-family:"IBM Plex Mono",monospace;font-size:10.5px;
@@ -340,7 +340,9 @@ section.view.on{display:block}
 .map-row .cat{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
 .map-row .svc{font-weight:800;font-size:16px;letter-spacing:-.01em}
 .map-row .svc small{display:block;font-weight:600;color:var(--muted);font-size:12.5px;margin-top:1px}
-.map-row .svc.a{color:#a44a08}.map-row .svc.z{color:#0a4d87}
+.map-row .svc.a{color:#a44a08}.map-row .svc.z{color:#0a4d87}.map-row .svc.g{color:#137333}
+.map-row .svc .cloud-tag{display:none;font-family:"IBM Plex Mono",monospace;font-size:9.5px;
+  letter-spacing:.12em;text-transform:uppercase;font-weight:700;margin-bottom:2px}
 .map-row .eqc{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--line);display:grid;
   place-items:center;font-weight:900;color:var(--muted);justify-self:center}
 .map-row .what{color:var(--muted);font-size:14px;line-height:1.45}
@@ -415,9 +417,12 @@ footer a{color:var(--teal-dark);font-weight:700}
   .picker{grid-template-columns:repeat(3,1fr)}
   .stage-grid{grid-template-columns:1fr}
   .hero{grid-template-columns:1fr}
-  .map-row{grid-template-columns:1fr 34px 1fr;grid-template-areas:"a eq z" "what what what"}
+  .map-row{grid-template-columns:1fr 30px 1fr 30px 1fr;
+    grid-template-areas:"a eq1 z eq2 g" "what what what what what"}
   .map-row .cat{display:none}.map-row.head{display:none}
-  .map-row .svc.a{grid-area:a}.map-row .svc.z{grid-area:z}.map-row .eqc{grid-area:eq}
+  .map-row .svc.a{grid-area:a}.map-row .svc.z{grid-area:z}.map-row .svc.g{grid-area:g}
+  .map-row .eq1{grid-area:eq1}.map-row .eq2{grid-area:eq2}
+  .map-row .svc .cloud-tag{display:block}
   .map-row .what{grid-area:what}
 }
 /* ================= estilo Designed to Scale ================= */
@@ -678,7 +683,18 @@ body{background:var(--paper)}
 .gcp-dots i{width:9px;height:9px;border-radius:50%;border:1.5px solid var(--ink)}
 .gcp-dots i:nth-child(1){background:#4285f4}.gcp-dots i:nth-child(2){background:#ea4335}
 .gcp-dots i:nth-child(3){background:#fbbc04}.gcp-dots i:nth-child(4){background:#34a853}
-.modules{margin-top:30px;display:grid;gap:14px}
+.modules{margin-top:26px;display:grid;gap:14px}
+.track-head{margin-top:16px}
+.track-head:first-child{margin-top:0}
+.track-head h2{font-size:clamp(23px,3vw,32px);letter-spacing:-.025em;margin:0 0 6px;font-weight:900;
+  display:flex;align-items:center;gap:11px;flex-wrap:wrap}
+.track-head p{font-family:"IBM Plex Mono",monospace;font-size:13.8px;line-height:1.7;color:var(--muted);
+  margin:0;max-width:72ch}
+.track-head.bonus{margin-top:30px;border-top:1.5px dashed #b9b093;padding-top:26px}
+.module.bonus{background:#f2eefb;border-style:dashed;border-color:#b3a8dd}
+.side-track-label{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--muted);margin:16px 6px 6px;padding-top:14px;
+  border-top:1.5px dashed #cfc7a8}
 .module{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:18px 20px 10px}
 .module-head{display:flex;align-items:baseline;gap:11px;flex-wrap:wrap;margin-bottom:6px}
 .module-head .folder{width:19px;height:15px;border-radius:4px;border:1.5px solid var(--ink);
@@ -756,6 +772,8 @@ body{background:var(--paper)}
   .planta-block{flex-basis:100%}
 }
 @media (max-width:680px){
+  .map-row{grid-template-columns:1fr;grid-template-areas:"a" "z" "g" "what";gap:8px}
+  .map-row .eqc{display:none}
   .wrap{padding:0 14px 56px}
   .topbar-in{padding:10px 14px}
   .tabs{margin-left:0;width:100%}
@@ -794,7 +812,7 @@ body{background:var(--paper)}
 .side-course-head{display:flex;align-items:center;gap:10px;margin:2px 2px 14px}
 .side-course-head .folder-ico{width:26px;height:26px;flex:none}
 .side-course-head b{font-size:21px;letter-spacing:-.02em}
-.side-course-head .count{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--muted)}
+.side-course-head .count{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--muted);white-space:nowrap}
 #side-close{width:40px;height:40px;flex:none;border:1.5px solid var(--ink);background:var(--card);
   border-radius:11px;font-size:16px;font-weight:800;display:grid;place-items:center;min-height:40px}
 #side-tree{display:grid;gap:4px}
@@ -870,8 +888,8 @@ body{background:var(--paper)}
 </head>
 <body>
 
-<aside id="sidebar" aria-label="Curso">
-  <nav class="tabs side-areas" role="tablist" aria-label="Áreas do curso">
+<aside id="sidebar" aria-label="Equivalências AWS e Azure">
+  <nav class="tabs side-areas" role="tablist" aria-label="Áreas do site">
     <button role="tab" data-area="aprender" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 18V5.5"/><path d="M20 18H6.5"/></svg><span data-area-label="aprender">Aprender</span></button>
     <button role="tab" data-area="pratica" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg><span data-area-label="pratica">Prática</span></button>
     <button role="tab" data-area="plantas" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M3.5 9h17M9 9v11.5M9 15h11.5"/></svg><span data-area-label="plantas">Plantas</span></button>
@@ -879,7 +897,7 @@ body{background:var(--paper)}
   </nav>
   <div class="side-course-head">
     <svg class="folder-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h5l2 2.5h8A1.5 1.5 0 0 1 21 9v8.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z" fill="#22271f"/></svg>
-    <b id="side-course-title">Curso</b>
+    <b id="side-course-title">Equivalências</b>
     <span class="count" id="side-course-count"></span>
     <button id="side-close" type="button" aria-label="Fechar menu">✕</button>
   </div>
@@ -902,7 +920,7 @@ body{background:var(--paper)}
 
 <header class="topbar">
   <div class="topbar-in">
-    <button id="menu-btn" type="button" aria-label="Abrir menu do curso">
+    <button id="menu-btn" type="button" aria-label="Abrir menu">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
     <div class="brand"><span class="mark">⇄</span> <span id="brand-text">Rosetta <span class="hl">Cloud</span></span></div>
@@ -920,26 +938,27 @@ body{background:var(--paper)}
   <section class="view on" id="view-curso">
     <div class="course-hero">
       <div>
-        <h1>System design, com nome e sobrenome nas <span class="a">duas</span> <span class="z">nuvens</span>.</h1>
-        <p>Um curso só, em cinco módulos: cada conceito — cache, fila, réplica, CDN — aparece <b>animado no diagrama</b> e com o serviço que faz esse papel na <b>AWS</b> e na <b>Azure</b>. Quem já conhece uma nuvem reconhece o bloco na outra; quem está começando aprende o conceito uma vez e os dois nomes de quebra.</p>
+        <h1>Mesma <span class="a">nuvem</span>,<br>outro <span class="z">nome</span>.</h1>
+        <p>O Rosetta Cloud é um <b>tradutor entre nuvens</b>: cada serviço da <b>AWS</b> ao lado do equivalente na <b>Azure</b> — EKS ⇄ AKS, S3 ⇄ Blob Storage, Lambda ⇄ Functions — em lições animadas, com mapa, tabela e quiz para fixar os pares. Quem já conhece uma nuvem reconhece o bloco na outra; quem está começando aprende o conceito uma vez e os dois nomes de quebra. E, de <b>bônus</b>, uma trilha de system design mostra como combinar esses blocos num sistema de verdade.</p>
       </div>
       <div class="course-side">
-        <div class="prog-row"><span>PROGRESSO DO CURSO</span><b id="course-progress-count">0 / 13</b></div>
+        <div class="prog-row"><span>SEU PROGRESSO</span><b id="course-progress-count">0 / 13</b></div>
         <div class="prog-track"><div class="prog-fill" id="course-progress-fill"></div></div>
-        <button class="hero-anim-btn" id="course-continue" type="button" style="margin-top:0"><span id="course-continue-label">Começar: Como uma requisição viaja</span><span>→</span></button>
+        <button class="hero-anim-btn" id="course-continue" type="button" style="margin-top:0"><span id="course-continue-label">Começar: EKS ⇄ AKS — Kubernetes gerenciado</span><span>→</span></button>
+        <button class="hero-sd-btn" id="course-map-btn" type="button"><span>Ver o mapa das três nuvens</span><span>→</span></button>
         <div class="gcp-soon" style="margin-top:14px">
           <span class="gcp-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-          <span><b>Google Cloud, em breve.</b> Hoje o curso compara AWS ⇄ Azure. A terceira nuvem entra depois como uma coluna a mais nas lições, nas plantas e na tabela — a estrutura já está pronta para ela.</span>
+          <span><b>Google Cloud já entrou no mapa.</b> Em Resumos, os principais serviços aparecem nas três nuvens: AWS ⇄ Azure ⇄ Google Cloud. Nas lições e nas plantas, a comparação segue AWS ⇄ Azure por enquanto — a terceira coluna chega depois.</span>
         </div>
       </div>
     </div>
 
-    <div class="modules" id="course-modules" aria-label="Módulos do curso"></div>
+    <div class="modules" id="course-modules" aria-label="Trilha principal de equivalências e trilha bônus de system design"></div>
 
     <div class="area-cards" aria-label="As quatro áreas do site">
       <button class="area-card" type="button" data-go-area="aprender">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 18V5.5"/><path d="M20 18H6.5"/></svg>
-        <b>Aprender</b><span>Os módulos acima: system design animado, as lições de serviços equivalentes e a animação EKS ⇄ AKS.</span>
+        <b>Aprender</b><span>A trilha principal: as 6 lições de serviços equivalentes e a animação EKS ⇄ AKS — e, de bônus, system design aplicado.</span>
       </button>
       <button class="area-card" type="button" data-go-area="pratica">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg>
@@ -951,7 +970,7 @@ body{background:var(--paper)}
       </button>
       <button class="area-card" type="button" data-go-area="resumos">
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
-        <b>Resumos</b><span>Mapa de serviços, tabela completa de equivalências e cheat sheet dos comandos aws ⇄ az.</span>
+        <b>Resumos</b><span>Mapa dos principais serviços nas três nuvens, tabela completa de equivalências e cheat sheet dos comandos aws ⇄ az.</span>
       </button>
     </div>
   </section>
@@ -961,7 +980,7 @@ body{background:var(--paper)}
     <div class="hero">
       <div>
         <h1>Você já sabe <span class="a">AWS</span>?<br>Então já sabe metade da <span class="z">Azure</span>.</h1>
-        <p>As duas nuvens vendem os <b>mesmos blocos de construção</b> com nomes diferentes: Kubernetes gerenciado, máquina virtual, armazenamento de objetos, função serverless… Aqui cada lição mostra <b>o mesmo problema</b> sendo resolvido dos dois lados, passo a passo — igualzinho ao jeito que você aprendeu SQL: vendo a coisa acontecer. E no curso de <b>System Design</b>, os conceitos (cache, fila, réplica, CDN) são ensinados com os serviços das duas nuvens em cada bloco do diagrama.</p>
+        <p>As duas nuvens vendem os <b>mesmos blocos de construção</b> com nomes diferentes: Kubernetes gerenciado, máquina virtual, armazenamento de objetos, função serverless… Aqui cada lição mostra <b>o mesmo problema</b> sendo resolvido dos dois lados, passo a passo — igualzinho ao jeito que você aprendeu SQL: vendo a coisa acontecer. Quando os blocos estiverem familiares, a <b>trilha bônus de system design</b> mostra como combiná-los — cache, fila, réplica, CDN — usando esses mesmos serviços nas duas nuvens.</p>
       </div>
       <div class="hero-side">
         <div class="mono">
@@ -971,7 +990,7 @@ body{background:var(--paper)}
         </div>
         <small>6 lições passo a passo. Use os botões ou as setas ← → do teclado para avançar.</small>
         <button class="hero-anim-btn" id="hero-anim-btn" type="button"><span>▶ Ver a animação: EKS ⇄ AKS ao vivo</span><span>→</span></button>
-        <button class="hero-sd-btn" id="hero-sd-btn" type="button"><span>Curso: System Design nas duas nuvens</span><span>→</span></button>
+        <button class="hero-sd-btn" id="hero-sd-btn" type="button"><span>Bônus: system design com esses serviços</span><span>→</span></button>
       </div>
     </div>
 
@@ -1046,7 +1065,7 @@ body{background:var(--paper)}
   <!-- ============ SYSTEM DESIGN ============ -->
   <section class="view" id="view-systemdesign">
     <div class="sd-grid">
-      <aside class="sd-side" aria-label="Curso de system design">
+      <aside class="sd-side" aria-label="Trilha bônus de system design">
         <div class="sd-side-head"><b>Curso</b><span id="sd-side-count"></span></div>
         <div id="sd-sidebar"></div>
         <div class="sd-progress"><span>PROGRESSO</span><b id="sd-progress">0 / 6</b></div>
@@ -1110,7 +1129,7 @@ body{background:var(--paper)}
       </div>
     </div>
 
-    <div class="note" style="margin-top:22px"><b>Como ler este curso:</b> cada lição ensina um conceito de system design — cache, fila, réplica — e mostra o bloco que faz esse papel em cada nuvem. O conceito é o que fica; o nome do serviço é só a etiqueta que cada nuvem cola nele.</div>
+    <div class="note" style="margin-top:22px"><b>Trilha bônus — como ler:</b> você já conhece os blocos da trilha principal; aqui cada lição combina vários deles num conceito de system design — cache, fila, réplica — e mostra qual serviço faz cada papel na AWS e na Azure. O conceito é o que fica; o nome do serviço é só a etiqueta que cada nuvem cola nele.</div>
   </section>
 
   <!-- ============ ANIMAÇÃO EKS ⇄ AKS ============ -->
@@ -1257,15 +1276,15 @@ body{background:var(--paper)}
   <!-- ============ MAPA ============ -->
   <section class="view" id="view-mapa">
     <div class="sec-head">
-      <h2>Mapa de equivalências</h2>
-      <p>Os serviços que você mais vai encontrar, lado a lado. Busque por nome — <b>S3</b>, <b>fila</b>, <b>kubernetes</b> — ou filtre pela categoria.</p>
+      <h2>Mapa das três nuvens</h2>
+      <p>Os principais serviços da <b>AWS</b>, da <b>Azure</b> e do <b>Google Cloud</b>, lado a lado: o mesmo bloco, três nomes. Busque por qualquer um deles — <b>S3</b>, <b>GKE</b>, <b>fila</b>, <b>kubernetes</b> — ou filtre pela categoria.</p>
     </div>
     <div class="searchrow">
-      <input id="map-search" type="search" placeholder="Buscar serviço… ex.: lambda, blob, rede" aria-label="Buscar serviço">
+      <input id="map-search" type="search" placeholder="Buscar serviço… ex.: lambda, blob, gke, rede" aria-label="Buscar serviço">
       <div class="chips" id="map-chips"></div>
     </div>
     <div class="map-table" id="map-table"></div>
-    <div class="note"><b>Regra de bolso:</b> na AWS quase tudo tem nome de marca (S3, EC2, Lambda). Na Azure o nome costuma descrever a coisa (Blob Storage, Virtual Machines, Functions). Se você sabe o que o serviço <i>faz</i>, na Azure o nome geralmente entrega.</div>
+    <div class="note"><b>Regra de bolso:</b> na AWS quase tudo tem nome de marca (S3, EC2, Lambda). Na Azure o nome costuma descrever a coisa (Blob Storage, Virtual Machines, Functions). E no Google Cloud quase tudo começa com <b>Cloud</b> (Cloud Storage, Cloud SQL, Cloud Run) — as exceções famosas são GKE, Firestore e Pub/Sub. Se você sabe o que o serviço <i>faz</i>, nas outras duas o nome geralmente entrega.</div>
   </section>
 
   <!-- ============ TABELA ============ -->
@@ -1304,7 +1323,7 @@ body{background:var(--paper)}
   <section class="view" id="view-desafios">
     <div class="sec-head">
       <h2>Desafios de arquitetura</h2>
-      <p>Aqui não basta saber o nome: dado um <b>problema real</b> da loja, qual bloco resolve — e como ele se chama em cada nuvem? Cinco cenários tirados dos módulos do curso.</p>
+      <p>Aqui não basta saber o nome: dado um <b>problema real</b> da loja, qual bloco resolve — e como ele se chama em cada nuvem? Cinco cenários para aplicar as equivalências que você aprendeu.</p>
     </div>
     <div class="quiz-card" id="desafio-card"></div>
   </section>
@@ -1479,31 +1498,31 @@ var LESSONS=[
 ];
 
 var MAP=[
- {cat:"Containers",aws:"EKS",awsSub:"Elastic Kubernetes Service",azure:"AKS",azureSub:"Azure Kubernetes Service",what:"Kubernetes gerenciado: a nuvem cuida do control plane.",lesson:0},
- {cat:"Computação",aws:"EC2",awsSub:"Elastic Compute Cloud",azure:"Azure VM",azureSub:"Virtual Machines",what:"Máquina virtual: você escolhe tamanho e sistema, e cuida dele.",lesson:1},
- {cat:"Armazenamento",aws:"S3",awsSub:"Simple Storage Service",azure:"Blob Storage",azureSub:"dentro de uma storage account",what:"Armazenamento de objetos: arquivos guardados por chave, via HTTP.",lesson:2},
- {cat:"Serverless",aws:"Lambda",awsSub:"funções por evento",azure:"Azure Functions",azureSub:"funções por trigger",what:"Código que roda quando um evento acontece; paga por execução.",lesson:3},
- {cat:"Banco de dados",aws:"RDS",awsSub:"Postgres, MySQL, SQL Server…",azure:"Azure SQL",azureSub:"ou Azure Database for PostgreSQL",what:"Banco relacional gerenciado: backup e patch por conta da nuvem.",lesson:4},
- {cat:"Rede",aws:"VPC",awsSub:"Virtual Private Cloud",azure:"VNet",azureSub:"Virtual Network",what:"Sua rede privada na nuvem: CIDR, subnets e regras de acesso.",lesson:5},
- {cat:"Containers",aws:"ECS / Fargate",awsSub:"containers sem Kubernetes",azure:"Container Apps",azureSub:"containers serverless",what:"Rodar containers sem administrar cluster nem máquina."},
- {cat:"Containers",aws:"ECR",awsSub:"Elastic Container Registry",azure:"ACR",azureSub:"Azure Container Registry",what:"Registro privado das imagens dos seus containers."},
- {cat:"Armazenamento",aws:"EBS",awsSub:"Elastic Block Store",azure:"Managed Disks",azureSub:"discos gerenciados",what:"O disco que você anexa a uma máquina virtual."},
- {cat:"Armazenamento",aws:"EFS",awsSub:"Elastic File System",azure:"Azure Files",azureSub:"compartilhamento SMB/NFS",what:"Pasta de rede compartilhada entre várias máquinas."},
- {cat:"Banco de dados",aws:"DynamoDB",awsSub:"NoSQL chave-valor",azure:"Cosmos DB",azureSub:"NoSQL multi-modelo",what:"Banco NoSQL que escala horizontalmente com latência baixa."},
- {cat:"Banco de dados",aws:"ElastiCache",awsSub:"Redis gerenciado",azure:"Azure Cache for Redis",azureSub:"Redis gerenciado",what:"Cache em memória para acelerar leituras repetidas."},
- {cat:"Rede",aws:"Route 53",awsSub:"DNS + registro de domínio",azure:"Azure DNS",azureSub:"hospedagem de DNS",what:"Traduz nome de domínio em endereço IP."},
- {cat:"Rede",aws:"CloudFront",awsSub:"CDN global",azure:"Front Door",azureSub:"CDN + balanceamento global",what:"Entrega conteúdo de um ponto perto do usuário."},
- {cat:"Rede",aws:"ALB",awsSub:"Application Load Balancer",azure:"Application Gateway",azureSub:"balanceador L7",what:"Distribui o tráfego HTTP entre os servidores."},
- {cat:"Identidade",aws:"IAM",awsSub:"usuários, roles e policies",azure:"Entra ID + RBAC",azureSub:"identidade + permissões",what:"Quem pode fazer o quê. Na Azure, identidade e permissão são peças separadas."},
- {cat:"Mensageria",aws:"SQS",awsSub:"Simple Queue Service",azure:"Service Bus",azureSub:"filas e tópicos",what:"Fila de mensagens para desacoplar quem produz de quem consome."},
- {cat:"Mensageria",aws:"SNS / EventBridge",awsSub:"pub/sub e eventos",azure:"Event Grid",azureSub:"eventos pub/sub",what:"Publicar um evento e avisar vários interessados de uma vez."},
- {cat:"Mensageria",aws:"Kinesis",awsSub:"streaming de dados",azure:"Event Hubs",azureSub:"ingestão de eventos",what:"Receber milhões de eventos por segundo em fluxo contínuo."},
- {cat:"DevOps",aws:"CloudFormation",awsSub:"infra como código (YAML/JSON)",azure:"Bicep / ARM",azureSub:"infra como código",what:"Descrever a infraestrutura num arquivo e criá-la com um comando."},
- {cat:"DevOps",aws:"CodePipeline",awsSub:"CI/CD da AWS",azure:"Azure Pipelines",azureSub:"CI/CD do Azure DevOps",what:"Build, teste e deploy automáticos a cada commit."},
- {cat:"Segurança",aws:"Secrets Manager",awsSub:"segredos e senhas",azure:"Key Vault",azureSub:"segredos, chaves e certificados",what:"Guardar senhas e chaves fora do código, com acesso controlado."},
- {cat:"Observabilidade",aws:"CloudWatch",awsSub:"métricas, logs e alarmes",azure:"Azure Monitor",azureSub:"métricas, logs e alertas",what:"Enxergar o que está acontecendo e ser avisado quando quebra."},
- {cat:"Observabilidade",aws:"CloudTrail",awsSub:"auditoria de chamadas de API",azure:"Activity Log",azureSub:"auditoria de operações",what:"Registro de quem fez o quê na conta, e quando."},
- {cat:"API",aws:"API Gateway",awsSub:"porta de entrada das APIs",azure:"API Management",azureSub:"gateway + portal de APIs",what:"Publicar APIs com autenticação, limite de uso e versão."}
+ {cat:"Containers",aws:"EKS",awsSub:"Elastic Kubernetes Service",azure:"AKS",azureSub:"Azure Kubernetes Service",gcp:"GKE",gcpSub:"Google Kubernetes Engine",what:"Kubernetes gerenciado: a nuvem cuida do control plane.",lesson:0},
+ {cat:"Computação",aws:"EC2",awsSub:"Elastic Compute Cloud",azure:"Azure VM",azureSub:"Virtual Machines",gcp:"Compute Engine",gcpSub:"máquinas virtuais do Google",what:"Máquina virtual: você escolhe tamanho e sistema, e cuida dele.",lesson:1},
+ {cat:"Armazenamento",aws:"S3",awsSub:"Simple Storage Service",azure:"Blob Storage",azureSub:"dentro de uma storage account",gcp:"Cloud Storage",gcpSub:"buckets de objetos",what:"Armazenamento de objetos: arquivos guardados por chave, via HTTP.",lesson:2},
+ {cat:"Serverless",aws:"Lambda",awsSub:"funções por evento",azure:"Azure Functions",azureSub:"funções por trigger",gcp:"Cloud Run functions",gcpSub:"funções por evento",what:"Código que roda quando um evento acontece; paga por execução.",lesson:3},
+ {cat:"Banco de dados",aws:"RDS",awsSub:"Postgres, MySQL, SQL Server…",azure:"Azure SQL",azureSub:"ou Azure Database for PostgreSQL",gcp:"Cloud SQL",gcpSub:"Postgres, MySQL, SQL Server",what:"Banco relacional gerenciado: backup e patch por conta da nuvem.",lesson:4},
+ {cat:"Rede",aws:"VPC",awsSub:"Virtual Private Cloud",azure:"VNet",azureSub:"Virtual Network",gcp:"VPC",gcpSub:"Virtual Private Cloud, rede global",what:"Sua rede privada na nuvem: CIDR, subnets e regras de acesso.",lesson:5},
+ {cat:"Containers",aws:"ECS / Fargate",awsSub:"containers sem Kubernetes",azure:"Container Apps",azureSub:"containers serverless",gcp:"Cloud Run",gcpSub:"containers serverless",what:"Rodar containers sem administrar cluster nem máquina."},
+ {cat:"Containers",aws:"ECR",awsSub:"Elastic Container Registry",azure:"ACR",azureSub:"Azure Container Registry",gcp:"Artifact Registry",gcpSub:"registro de imagens e pacotes",what:"Registro privado das imagens dos seus containers."},
+ {cat:"Armazenamento",aws:"EBS",awsSub:"Elastic Block Store",azure:"Managed Disks",azureSub:"discos gerenciados",gcp:"Persistent Disk",gcpSub:"disco anexado à VM",what:"O disco que você anexa a uma máquina virtual."},
+ {cat:"Armazenamento",aws:"EFS",awsSub:"Elastic File System",azure:"Azure Files",azureSub:"compartilhamento SMB/NFS",gcp:"Filestore",gcpSub:"NFS gerenciado",what:"Pasta de rede compartilhada entre várias máquinas."},
+ {cat:"Banco de dados",aws:"DynamoDB",awsSub:"NoSQL chave-valor",azure:"Cosmos DB",azureSub:"NoSQL multi-modelo",gcp:"Firestore",gcpSub:"NoSQL de documentos",what:"Banco NoSQL que escala horizontalmente com latência baixa."},
+ {cat:"Banco de dados",aws:"ElastiCache",awsSub:"Redis gerenciado",azure:"Azure Cache for Redis",azureSub:"Redis gerenciado",gcp:"Memorystore",gcpSub:"Redis gerenciado",what:"Cache em memória para acelerar leituras repetidas."},
+ {cat:"Rede",aws:"Route 53",awsSub:"DNS + registro de domínio",azure:"Azure DNS",azureSub:"hospedagem de DNS",gcp:"Cloud DNS",gcpSub:"hospedagem de DNS",what:"Traduz nome de domínio em endereço IP."},
+ {cat:"Rede",aws:"CloudFront",awsSub:"CDN global",azure:"Front Door",azureSub:"CDN + balanceamento global",gcp:"Cloud CDN",gcpSub:"CDN global do Google",what:"Entrega conteúdo de um ponto perto do usuário."},
+ {cat:"Rede",aws:"ALB",awsSub:"Application Load Balancer",azure:"Application Gateway",azureSub:"balanceador L7",gcp:"Cloud Load Balancing",gcpSub:"balanceador global L7",what:"Distribui o tráfego HTTP entre os servidores."},
+ {cat:"Identidade",aws:"IAM",awsSub:"usuários, roles e policies",azure:"Entra ID + RBAC",azureSub:"identidade + permissões",gcp:"Cloud IAM",gcpSub:"contas Google + permissões",what:"Quem pode fazer o quê. Na Azure, identidade e permissão são peças separadas."},
+ {cat:"Mensageria",aws:"SQS",awsSub:"Simple Queue Service",azure:"Service Bus",azureSub:"filas e tópicos",gcp:"Cloud Tasks",gcpSub:"fila de tarefas com retry",what:"Fila de mensagens para desacoplar quem produz de quem consome."},
+ {cat:"Mensageria",aws:"SNS / EventBridge",awsSub:"pub/sub e eventos",azure:"Event Grid",azureSub:"eventos pub/sub",gcp:"Eventarc",gcpSub:"roteamento de eventos",what:"Publicar um evento e avisar vários interessados de uma vez."},
+ {cat:"Mensageria",aws:"Kinesis",awsSub:"streaming de dados",azure:"Event Hubs",azureSub:"ingestão de eventos",gcp:"Pub/Sub",gcpSub:"streaming de mensagens",what:"Receber milhões de eventos por segundo em fluxo contínuo."},
+ {cat:"DevOps",aws:"CloudFormation",awsSub:"infra como código (YAML/JSON)",azure:"Bicep / ARM",azureSub:"infra como código",gcp:"Terraform",gcpSub:"infra como código, recomendado pelo Google",what:"Descrever a infraestrutura num arquivo e criá-la com um comando."},
+ {cat:"DevOps",aws:"CodePipeline",awsSub:"CI/CD da AWS",azure:"Azure Pipelines",azureSub:"CI/CD do Azure DevOps",gcp:"Cloud Build",gcpSub:"CI/CD do Google Cloud",what:"Build, teste e deploy automáticos a cada commit."},
+ {cat:"Segurança",aws:"Secrets Manager",awsSub:"segredos e senhas",azure:"Key Vault",azureSub:"segredos, chaves e certificados",gcp:"Secret Manager",gcpSub:"segredos e senhas",what:"Guardar senhas e chaves fora do código, com acesso controlado."},
+ {cat:"Observabilidade",aws:"CloudWatch",awsSub:"métricas, logs e alarmes",azure:"Azure Monitor",azureSub:"métricas, logs e alertas",gcp:"Cloud Monitoring",gcpSub:"métricas, logs e alertas",what:"Enxergar o que está acontecendo e ser avisado quando quebra."},
+ {cat:"Observabilidade",aws:"CloudTrail",awsSub:"auditoria de chamadas de API",azure:"Activity Log",azureSub:"auditoria de operações",gcp:"Cloud Audit Logs",gcpSub:"auditoria de operações",what:"Registro de quem fez o quê na conta, e quando."},
+ {cat:"API",aws:"API Gateway",awsSub:"porta de entrada das APIs",azure:"API Management",azureSub:"gateway + portal de APIs",gcp:"Apigee",gcpSub:"gateway + portal de APIs",what:"Publicar APIs com autenticação, limite de uso e versão."}
 ];
 
 var CHEAT=[
@@ -1528,10 +1547,10 @@ function kindClass(k){
 /* ================= áreas: Aprender · Prática · Plantas · Resumos ================= */
 var AREAS={
   aprender:{label:"Aprender",items:[
-    {view:"curso",label:"Curso"},
-    {view:"systemdesign",label:"System Design"},
+    {view:"curso",label:"Início"},
     {view:"aprender",label:"Serviços equivalentes"},
-    {view:"animacao",label:"Animação EKS ⇄ AKS"}]},
+    {view:"animacao",label:"Animação EKS ⇄ AKS"},
+    {view:"systemdesign",label:"Bônus: System Design"}]},
   pratica:{label:"Prática",items:[
     {view:"quiz",label:"Quiz de equivalências"},
     {view:"desafios",label:"Desafios de arquitetura"}]},
@@ -1540,7 +1559,7 @@ var AREAS={
     {view:"plantas",label:"Chat em tempo real",blueprint:1},
     {view:"plantas",label:"Streaming de vídeo",blueprint:2}]},
   resumos:{label:"Resumos",items:[
-    {view:"mapa",label:"Mapa de serviços"},
+    {view:"mapa",label:"Mapa das 3 nuvens"},
     {view:"tabela",label:"Tabela completa"},
     {view:"cheat",label:"Cheat sheet CLI"}]}
 };
@@ -1591,24 +1610,23 @@ document.querySelectorAll("[data-go-area]").forEach(function(b){
 
 /* ================= curso: módulos e progresso ================= */
 var MODULES=[
- {name:"01. Fundamentos",color:"#d9b380",desc:"o caminho de uma requisição e onde tudo mora",items:[
-   {type:"sd",i:0,title:"Como uma requisição viaja",meta:"System Design · 8 min"},
+ {name:"01. Rodar a aplicação",color:"#7fb069",desc:"onde o código mora: containers, máquina virtual e função serverless",items:[
+   {type:"lesson",i:0,title:"EKS ⇄ AKS — Kubernetes gerenciado",meta:"Serviço ⇄ · 5 passos"},
+   {type:"anim",i:0,title:"EKS ⇄ AKS ao vivo: um pod cai, o tráfego explode",meta:"Animação · 5 cenas"},
    {type:"lesson",i:1,title:"EC2 ⇄ Azure VM — máquina virtual",meta:"Serviço ⇄ · 5 passos"},
-   {type:"lesson",i:5,title:"VPC ⇄ VNet — rede privada virtual",meta:"Serviço ⇄ · 5 passos"}]},
- {name:"02. Escala",color:"#7fb069",desc:"aguentar o pico sem cair — nem pagar pelo pico o mês inteiro",items:[
-   {type:"sd",i:1,title:"Balanceamento de carga",meta:"System Design · 7 min"},
-   {type:"sd",i:2,title:"Cache: não pergunte duas vezes",meta:"System Design · 8 min"},
-   {type:"sd",i:5,title:"CDN: conteúdo perto do usuário",meta:"System Design · 7 min"},
-   {type:"lesson",i:0,title:"EKS ⇄ AKS — Kubernetes gerenciado",meta:"Serviço ⇄ · 5 passos"}]},
- {name:"03. Armazenamento",color:"#8b7fd4",desc:"arquivos, tabelas e leituras sem sobrecarregar o banco",items:[
-   {type:"lesson",i:2,title:"S3 ⇄ Blob Storage — armazenamento de objetos",meta:"Serviço ⇄ · 5 passos"},
-   {type:"lesson",i:4,title:"RDS ⇄ Azure SQL — banco relacional",meta:"Serviço ⇄ · 5 passos"},
-   {type:"sd",i:3,title:"Réplicas de leitura",meta:"System Design · 8 min"}]},
- {name:"04. Comunicação",color:"#e08a4c",desc:"peças que conversam sem travar umas às outras",items:[
-   {type:"sd",i:4,title:"Filas: desacoplar para não cair",meta:"System Design · 8 min"},
    {type:"lesson",i:3,title:"Lambda ⇄ Azure Functions — serverless",meta:"Serviço ⇄ · 5 passos"}]},
- {name:"05. Confiabilidade",color:"#5b8fd6",desc:"quando algo cai, o sistema se conserta sozinho",items:[
-   {type:"anim",i:0,title:"EKS ⇄ AKS ao vivo: um pod cai, o tráfego explode",meta:"Animação · 5 cenas"}]}
+ {name:"02. Guardar os dados",color:"#8b7fd4",desc:"arquivos por chave e tabelas relacionais, com o nome de cada nuvem",items:[
+   {type:"lesson",i:2,title:"S3 ⇄ Blob Storage — armazenamento de objetos",meta:"Serviço ⇄ · 5 passos"},
+   {type:"lesson",i:4,title:"RDS ⇄ Azure SQL — banco relacional",meta:"Serviço ⇄ · 5 passos"}]},
+ {name:"03. Conectar tudo",color:"#d9b380",desc:"a rede privada onde os blocos conversam",items:[
+   {type:"lesson",i:5,title:"VPC ⇄ VNet — rede privada virtual",meta:"Serviço ⇄ · 5 passos"}]},
+ {name:"System design aplicado",color:"#e4def8",bonus:true,desc:"depois dos blocos, o sistema: como combiná-los para aguentar escala, distância e falha",items:[
+   {type:"sd",i:0,title:"Como uma requisição viaja",meta:"Bônus · 8 min"},
+   {type:"sd",i:1,title:"Balanceamento de carga",meta:"Bônus · 7 min"},
+   {type:"sd",i:2,title:"Cache: não pergunte duas vezes",meta:"Bônus · 8 min"},
+   {type:"sd",i:5,title:"CDN: conteúdo perto do usuário",meta:"Bônus · 7 min"},
+   {type:"sd",i:3,title:"Réplicas de leitura",meta:"Bônus · 8 min"},
+   {type:"sd",i:4,title:"Filas: desacoplar para não cair",meta:"Bônus · 8 min"}]}
 ];
 function courseItemDone(it){
   if(it.type==="sd")return !!sd.done[it.i];
@@ -1624,10 +1642,15 @@ function renderCourse(){
   var total=0,done=0,nextItem=null;
   $("course-modules").innerHTML=MODULES.map(function(m0,mi){
     var m=locModule(mi);
+    var trackHead=mi===0
+      ?'<div class="track-head"><h2>'+t("Trilha principal · equivalências AWS ⇄ Azure","Main track · AWS ⇄ Azure equivalences")+'</h2><p>'+t("O coração do Rosetta Cloud: um bloco de cada vez, com o nome que ele tem em cada nuvem — e onde a analogia quebra.","The heart of Rosetta Cloud: one block at a time, with the name it has in each cloud — and where the analogy breaks.")+'</p></div>'
+      :m0.bonus
+      ?'<div class="track-head bonus"><h2><span class="pill lav">'+t("BÔNUS","BONUS")+'</span> '+t("System design, usando esses serviços","System design, using these services")+'</h2><p>'+t("Você já sabe os nomes. Agora veja os blocos trabalhando juntos num sistema de verdade — o mesmo desenho, montado com os serviços da AWS e com os da Azure.","You already know the names. Now watch the blocks work together in a real system — the same design, built with AWS services and with Azure services.")+'</p></div>'
+      :"";
     var mDone=m.items.filter(courseItemDone).length;
     total+=m.items.length;done+=mDone;
     m.items.forEach(function(it){if(!nextItem&&!courseItemDone(it))nextItem=it});
-    return '<article class="module"><div class="module-head">'+
+    return trackHead+'<article class="module'+(m0.bonus?" bonus":"")+'"><div class="module-head">'+
       '<span class="folder" style="background:'+m.color+'"></span>'+
       '<h2>'+m.name+'</h2><span class="mod-desc">'+m.desc+'</span>'+
       '<span class="mod-count">'+mDone+'/'+m.items.length+'</span></div>'+
@@ -1650,25 +1673,25 @@ function renderCourse(){
   var nextTitle=nextItem?courseItemTitle(nextItem):"";
   $("course-continue-label").textContent=nextItem
     ?(done?t("Continuar: ","Continue: "):t("Começar: ","Start: "))+nextTitle
-    :t("Curso completo — rever do início","Course complete — review from the start");
+    :t("Tudo feito — rever do início","All done — review from the start");
   $("course-continue").onclick=function(){openCourseItem(nextItem||MODULES[0].items[0])};
 }
 
 /* ================= prática: desafios de arquitetura ================= */
 var DESAFIOS=[
- {mod:"02. Escala",q:"A loja vende para o Brasil inteiro, mas as fotos dos produtos carregam devagar para quem está longe do servidor — e a origem recebe o mesmo arquivo milhares de vezes. Qual bloco resolve?",
+ {mod:"Bônus · Escala",q:"A loja vende para o Brasil inteiro, mas as fotos dos produtos carregam devagar para quem está longe do servidor — e a origem recebe o mesmo arquivo milhares de vezes. Qual bloco resolve?",
   opts:["CloudFront ⇄ Front Door (CDN)","ElastiCache ⇄ Azure Cache for Redis","SQS ⇄ Service Bus (fila)","RDS ⇄ Azure SQL Database"],
   answer:0,why:"Distância se resolve com cópias perto do usuário: a <b>CDN</b> guarda as fotos na borda e a origem quase não é acionada. Cache em memória ajudaria o servidor, mas não encurta o caminho até o cliente."},
- {mod:"04. Comunicação",q:"No checkout, confirmar o pagamento demora alguns segundos. Se o cliente fechar a aba no meio, o pedido não pode se perder — nem travar a loja esperando. Qual bloco entra?",
+ {mod:"Bônus · Comunicação",q:"No checkout, confirmar o pagamento demora alguns segundos. Se o cliente fechar a aba no meio, o pedido não pode se perder — nem travar a loja esperando. Qual bloco entra?",
   opts:["ALB ⇄ Application Gateway","SQS ⇄ Service Bus (fila)","EKS ⇄ AKS (Kubernetes)","Route 53 ⇄ Azure DNS"],
   answer:1,why:"A <b>fila</b> desacopla: o checkout registra o pedido e responde na hora; um trabalhador processa o pagamento depois, no ritmo dele. Se ele cair, a mensagem espera na fila em vez de se perder."},
- {mod:"02. Escala",q:"A página do produto em promoção é a mesma para todo mundo, mas cada visita faz a mesma consulta no banco — que já está no limite. Qual bloco alivia primeiro?",
+ {mod:"Bônus · Escala",q:"A página do produto em promoção é a mesma para todo mundo, mas cada visita faz a mesma consulta no banco — que já está no limite. Qual bloco alivia primeiro?",
   opts:["VPC ⇄ VNet (rede privada)","Lambda ⇄ Azure Functions","ElastiCache ⇄ Azure Cache for Redis","ECR ⇄ ACR (registro de imagens)"],
   answer:2,why:"Leitura repetida da mesma resposta é o caso clássico de <b>cache</b>: a primeira visita consulta o banco, as seguintes respondem da memória em milissegundos. Réplica de leitura também ajuda, mas cache corta a consulta na raiz."},
- {mod:"05. Confiabilidade",q:"A api-pedidos roda em containers. Às 3h da manhã um container morre; no dia seguinte, uma promoção multiplica o tráfego por sete. Você quer que os dois problemas se resolvam sozinhos. Qual bloco?",
+ {mod:"01. Rodar a aplicação",q:"A api-pedidos roda em containers. Às 3h da manhã um container morre; no dia seguinte, uma promoção multiplica o tráfego por sete. Você quer que os dois problemas se resolvam sozinhos. Qual bloco?",
   opts:["S3 ⇄ Blob Storage","EKS ⇄ AKS (Kubernetes gerenciado)","CloudFormation ⇄ Bicep","Secrets Manager ⇄ Key Vault"],
-  answer:1,why:"É o trabalho do <b>Kubernetes</b>: ele mantém o número de réplicas prometido (self-healing) e o autoscaler sobe mais pods no pico. Veja a cena acontecendo na animação EKS ⇄ AKS, no módulo 05."},
- {mod:"03. Armazenamento",q:"Os clientes enviam fotos de avaliações: milhões de arquivos, tamanhos variados, acessados por URL. Guardar isso no disco do servidor virou um problema. Qual bloco?",
+  answer:1,why:"É o trabalho do <b>Kubernetes</b>: ele mantém o número de réplicas prometido (self-healing) e o autoscaler sobe mais pods no pico. Veja a cena acontecendo na animação EKS ⇄ AKS, na trilha principal."},
+ {mod:"02. Guardar os dados",q:"Os clientes enviam fotos de avaliações: milhões de arquivos, tamanhos variados, acessados por URL. Guardar isso no disco do servidor virou um problema. Qual bloco?",
   opts:["EBS ⇄ Managed Disks","DynamoDB ⇄ Cosmos DB","S3 ⇄ Blob Storage","ElastiCache ⇄ Azure Cache for Redis"],
   answer:2,why:"Arquivo guardado por chave e servido via HTTP é <b>armazenamento de objetos</b>: escala sem você pensar em disco, e cada foto ganha uma URL. Disco de VM (EBS ⇄ Managed Disks) é para o sistema de uma máquina, não para milhões de arquivos."}
 ];
@@ -1727,7 +1750,7 @@ var PLANTAS=[
    {role:"Trabalhador",what:"Confirma pagamento, baixa estoque, manda o e-mail.",aws:"Lambda",azure:"Azure Functions"},
    {role:"Arquivos",what:"Fotos dos produtos e notas fiscais, por URL.",aws:"S3",azure:"Blob Storage"}],
   decisions:["A vitrine é leitura repetida: CDN + cache tiram quase tudo do banco.","O checkout nunca espera o pagamento: a fila guarda o pedido até ser processado.","Escalar é adicionar réplicas da aplicação — nenhum bloco guarda estado local."],
-  watch:["Preço e estoque mudam: defina o que pode ficar em cache e por quanto tempo (TTL).","A fila precisa de tratamento para mensagem que sempre falha (dead-letter), senão ela trava o trabalhador.","Promoção de verdade testa o banco, não o site: réplicas de leitura entram aqui (módulo 03)."]},
+  watch:["Preço e estoque mudam: defina o que pode ficar em cache e por quanto tempo (TTL).","A fila precisa de tratamento para mensagem que sempre falha (dead-letter), senão ela trava o trabalhador.","Promoção de verdade testa o banco, não o site: réplicas de leitura entram aqui (trilha bônus)."]},
  {name:"Chat em tempo real",title:"Chat em tempo real, sem perder mensagem",
   sub:"Milhões de conexões abertas ao mesmo tempo, presença (“está online”) e histórico que precisa sobreviver a qualquer queda.",
   blocks:[
@@ -1749,7 +1772,7 @@ var PLANTAS=[
    {role:"CDN",what:"Entrega os pedaços de um ponto perto de quem assiste.",aws:"CloudFront",azure:"Front Door"},
    {role:"Catálogo",what:"Título, duração e onde cada versão mora.",aws:"RDS / DynamoDB",azure:"Azure SQL / Cosmos DB"}],
   decisions:["Vídeo é arquivo, não dado de banco: o banco guarda só o catálogo e os endereços.","Transcodificar é trabalho pesado e demorado: fila + trabalhadores que escalam e depois somem.","Quem assiste nunca fala com a origem: a CDN entrega os pedaços e absorve o pico do lançamento."],
-  watch:["Upload grande precisa de retomada (multipart), senão qualquer queda recomeça do zero.","Versão nova do mesmo vídeo pede nome novo ou invalidação na CDN (módulo 02).","Custo mora na saída de dados: cache longo na borda é o que mantém a conta sob controle."]}
+  watch:["Upload grande precisa de retomada (multipart), senão qualquer queda recomeça do zero.","Versão nova do mesmo vídeo pede nome novo ou invalidação na CDN (trilha bônus).","Custo mora na saída de dados: cache longo na borda é o que mantém a conta sob controle."]}
 ];
 var plantaAtual=0;
 function selectPlanta(i){
@@ -1873,20 +1896,22 @@ function renderMap(){
   var rows=MAP.map(function(m){return locMap(m)}).filter(function(m){
     if(mapCat!=="Todas"&&m.catPt!==mapCat)return false;
     if(!q)return true;
-    return (m.aws+" "+m.azure+" "+m.cat+" "+m.catPt+" "+m.what+" "+m.whatPt).toLowerCase().indexOf(q)>=0;
+    return (m.aws+" "+m.azure+" "+m.gcp+" "+m.gcpSub+" "+m.cat+" "+m.catPt+" "+m.what+" "+m.whatPt).toLowerCase().indexOf(q)>=0;
   });
   if(!rows.length){
     $("map-table").innerHTML='<div class="map-empty">'+t("Nada com esse nome por aqui. Tente “fila”, “banco” ou “kubernetes”.","Nothing with that name here. Try “queue”, “database” or “kubernetes”.")+'</div>';
     return;
   }
   $("map-table").innerHTML=
-    '<div class="map-row head"><span>'+t("Categoria","Category")+'</span><span>AWS</span><span></span><span>Azure</span><span>'+t("O que faz","What it does")+'</span></div>'+
+    '<div class="map-row head"><span>'+t("Categoria","Category")+'</span><span>AWS</span><span></span><span>Azure</span><span></span><span>Google Cloud</span><span>'+t("O que faz","What it does")+'</span></div>'+
     rows.map(function(m){
       var link = m.lesson!=null ? ' <a href="#" data-lesson="'+m.lesson+'" style="color:var(--teal-dark);font-weight:800;white-space:nowrap">'+t("ver lição →","see lesson →")+'</a>' : "";
       return '<div class="map-row"><span class="cat">'+m.cat+'</span>'+
-        '<span class="svc a">'+m.aws+'<small>'+m.awsSub+'</small></span>'+
-        '<span class="eqc">=</span>'+
-        '<span class="svc z">'+m.azure+'<small>'+m.azureSub+'</small></span>'+
+        '<span class="svc a"><span class="cloud-tag">AWS</span>'+m.aws+'<small>'+m.awsSub+'</small></span>'+
+        '<span class="eqc eq1">=</span>'+
+        '<span class="svc z"><span class="cloud-tag">Azure</span>'+m.azure+'<small>'+m.azureSub+'</small></span>'+
+        '<span class="eqc eq2">=</span>'+
+        '<span class="svc g"><span class="cloud-tag">Google Cloud</span>'+m.gcp+'<small>'+m.gcpSub+'</small></span>'+
         '<span class="what">'+m.what+link+'</span></div>';
     }).join("");
   $("map-table").querySelectorAll("a[data-lesson]").forEach(function(a){
@@ -2299,11 +2324,11 @@ var SD_ICONS={
  gear:'<circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/>'
 };
 var SD_GROUPS=[
- {name:"01. Fundamentos",color:"#d9b380"},
- {name:"02. Escala",color:"#7fb069"},
- {name:"03. Armazenamento",color:"#8b7fd4"},
- {name:"04. Comunicação",color:"#e08a4c"},
- {name:"05. Confiabilidade",color:"#5b8fd6"}
+ {name:"Fundamentos",color:"#d9b380"},
+ {name:"Escala",color:"#7fb069"},
+ {name:"Armazenamento",color:"#8b7fd4"},
+ {name:"Comunicação",color:"#e08a4c"},
+ {name:"Confiabilidade",color:"#5b8fd6"}
 ];
 var SD=[
 {
@@ -2664,7 +2689,7 @@ function renderSdStep(){
   var l=locSd(sd.lesson),s=l.steps[sd.step];
   var inGroup=SD.filter(function(x){return x.group===l.group});
   var posInGroup=inGroup.indexOf(SD[sd.lesson])+1;
-  $("sd-crumb").textContent=locSdGroup(l.group)+"  /  "+t("Lição ","Lesson ")+posInGroup+t(" de "," of ")+inGroup.length;
+  $("sd-crumb").textContent=t("Bônus · System design aplicado","Bonus · Applied system design")+"  /  "+locSdGroup(l.group)+"  /  "+t("Lição ","Lesson ")+posInGroup+t(" de "," of ")+inGroup.length;
   $("sd-title").textContent=l.title;
   $("sd-sub").textContent=l.sub;
   $("sd-pills").innerHTML=
@@ -2722,7 +2747,7 @@ function renderSdStep(){
   $("sd-back").disabled=sd.step===0&&sd.lesson===0;
   var lastStep=sd.step===l.steps.length-1,lastLesson=sd.lesson===SD.length-1;
   $("sd-next-label").textContent=!lastStep?t("Próximo: ","Next: ")+l.steps[sd.step+1].short
-    :!lastLesson?t("Próxima lição","Next lesson"):t("Voltar ao início do curso","Back to the start of the course");
+    :!lastLesson?t("Próxima lição","Next lesson"):t("Voltar ao início da trilha bônus","Back to the start of the bonus track");
   $("sd-pause").textContent=sd.finished?t("▶ Repetir lição","▶ Replay lesson"):sd.playing?t("❚❚ Pausar","❚❚ Pause"):t("▶ Continuar","▶ Continue");
   renderSdSidebar();
   renderSidebar();
@@ -2839,6 +2864,7 @@ function initSd(){
     }
   });
   $("hero-sd-btn").addEventListener("click",function(){goView("systemdesign")});
+  $("course-map-btn").addEventListener("click",function(){goView("mapa")});
   document.addEventListener("keydown",function(e){
     if(!$("view-systemdesign").classList.contains("on"))return;
     var tag=(e.target&&e.target.tagName)||"";
@@ -2854,39 +2880,38 @@ var lang="pt";
 function t(pt,en){return lang==="en"?en:pt}
 
 var AREAS_EN={
-  aprender:{label:"Learn",items:["Course","System Design","Equivalent services","EKS ⇄ AKS animation"]},
+  aprender:{label:"Learn",items:["Home","Equivalent services","EKS ⇄ AKS animation","Bonus: System Design"]},
   pratica:{label:"Practice",items:["Equivalence quiz","Architecture challenges"]},
   plantas:{label:"Blueprints",items:["E-commerce","Real-time chat","Video streaming"]},
-  resumos:{label:"Cheat sheets",items:["Service map","Full table","CLI cheat sheet"]}
+  resumos:{label:"Cheat sheets",items:["3-cloud map","Full table","CLI cheat sheet"]}
 };
 function areaLabel(k){return lang==="en"?AREAS_EN[k].label:AREAS[k].label}
 function areaItemLabel(k,i){return lang==="en"?AREAS_EN[k].items[i]:AREAS[k].items[i].label}
 
 var MODULES_EN=[
- {name:"01. Fundamentals",desc:"the path of a request and where everything lives",items:[
-   ["How a request travels","System Design · 8 min"],
+ {name:"01. Run the application",desc:"where the code lives: containers, virtual machine and serverless functions",items:[
+   ["EKS ⇄ AKS — managed Kubernetes","Service ⇄ · 5 steps"],
+   ["EKS ⇄ AKS live: a pod falls, traffic explodes","Animation · 5 scenes"],
    ["EC2 ⇄ Azure VM — virtual machine","Service ⇄ · 5 steps"],
-   ["VPC ⇄ VNet — virtual private network","Service ⇄ · 5 steps"]]},
- {name:"02. Scale",desc:"survive the peak without crashing — or paying for the peak all month",items:[
-   ["Load balancing","System Design · 7 min"],
-   ["Cache: do not ask twice","System Design · 8 min"],
-   ["CDN: content close to the user","System Design · 7 min"],
-   ["EKS ⇄ AKS — managed Kubernetes","Service ⇄ · 5 steps"]]},
- {name:"03. Storage",desc:"files, tables and reads without overloading the database",items:[
-   ["S3 ⇄ Blob Storage — object storage","Service ⇄ · 5 steps"],
-   ["RDS ⇄ Azure SQL — relational database","Service ⇄ · 5 steps"],
-   ["Read replicas","System Design · 8 min"]]},
- {name:"04. Communication",desc:"pieces that talk without blocking each other",items:[
-   ["Queues: decouple so you do not fall","System Design · 8 min"],
    ["Lambda ⇄ Azure Functions — serverless","Service ⇄ · 5 steps"]]},
- {name:"05. Reliability",desc:"when something falls, the system fixes itself",items:[
-   ["EKS ⇄ AKS live: a pod falls, traffic explodes","Animation · 5 scenes"]]}
+ {name:"02. Store the data",desc:"files by key and relational tables, with each cloud’s name",items:[
+   ["S3 ⇄ Blob Storage — object storage","Service ⇄ · 5 steps"],
+   ["RDS ⇄ Azure SQL — relational database","Service ⇄ · 5 steps"]]},
+ {name:"03. Connect everything",desc:"the private network where the blocks talk to each other",items:[
+   ["VPC ⇄ VNet — virtual private network","Service ⇄ · 5 steps"]]},
+ {name:"Applied system design",desc:"after the blocks, the system: how to combine them to survive scale, distance and failure",items:[
+   ["How a request travels","Bonus · 8 min"],
+   ["Load balancing","Bonus · 7 min"],
+   ["Cache: do not ask twice","Bonus · 8 min"],
+   ["CDN: content close to the user","Bonus · 7 min"],
+   ["Read replicas","Bonus · 8 min"],
+   ["Queues: decouple so you do not fall","Bonus · 8 min"]]}
 ];
 function locModule(mi){
   var m=MODULES[mi];
   if(lang!=="en")return m;
   var e=MODULES_EN[mi];
-  return {name:e.name,desc:e.desc,color:m.color,items:m.items.map(function(it,ii){
+  return {name:e.name,desc:e.desc,color:m.color,bonus:m.bonus,items:m.items.map(function(it,ii){
     return {type:it.type,i:it.i,title:e.items[ii][0],meta:e.items[ii][1]};
   })};
 }
@@ -2904,37 +2929,37 @@ var MAP_CAT_EN={"Todas":"All","Containers":"Containers","Computação":"Compute"
   "Segurança":"Security","Observabilidade":"Observability","API":"API"};
 function mapCatLabel(c){return lang==="en"?(MAP_CAT_EN[c]||c):c}
 var MAP_EN=[
- ["Containers","Elastic Kubernetes Service","Azure Kubernetes Service","Managed Kubernetes: the cloud runs the control plane."],
- ["Compute","Elastic Compute Cloud","Virtual Machines","Virtual machine: you pick the size and the OS, and you take care of it."],
- ["Storage","Simple Storage Service","inside a storage account","Object storage: files kept by key, over HTTP."],
- ["Serverless","event-driven functions","trigger-driven functions","Code that runs when an event happens; you pay per execution."],
- ["Database","Postgres, MySQL, SQL Server…","or Azure Database for PostgreSQL","Managed relational database: backups and patching handled by the cloud."],
- ["Network","Virtual Private Cloud","Virtual Network","Your private network in the cloud: CIDR, subnets and access rules."],
- ["Containers","containers without Kubernetes","serverless containers","Run containers without managing a cluster or a machine."],
- ["Containers","Elastic Container Registry","Azure Container Registry","Private registry for your container images."],
- ["Storage","Elastic Block Store","managed disks","The disk you attach to a virtual machine."],
- ["Storage","Elastic File System","SMB/NFS file share","Shared network folder across many machines."],
- ["Database","key-value NoSQL","multi-model NoSQL","NoSQL database that scales horizontally with low latency."],
- ["Database","managed Redis","managed Redis","In-memory cache to speed up repeated reads."],
- ["Network","DNS + domain registration","DNS hosting","Turns a domain name into an IP address."],
- ["Network","global CDN","CDN + global load balancing","Serves content from a point close to the user."],
- ["Network","Application Load Balancer","L7 load balancer","Distributes HTTP traffic across servers."],
- ["Identity","users, roles and policies","identity + permissions","Who can do what. On Azure, identity and permission are separate pieces."],
- ["Messaging","Simple Queue Service","queues and topics","Message queue to decouple producers from consumers."],
- ["Messaging","pub/sub and events","pub/sub events","Publish an event and notify many subscribers at once."],
- ["Messaging","data streaming","event ingestion","Receive millions of events per second as a continuous stream."],
- ["DevOps","infrastructure as code (YAML/JSON)","infrastructure as code","Describe infrastructure in a file and create it with one command."],
- ["DevOps","AWS CI/CD","Azure DevOps CI/CD","Automatic build, test and deploy on every commit."],
- ["Security","secrets and passwords","secrets, keys and certificates","Keep passwords and keys out of the code, with controlled access."],
- ["Observability","metrics, logs and alarms","metrics, logs and alerts","See what is happening and get notified when it breaks."],
- ["Observability","API call auditing","operation auditing","A record of who did what in the account, and when."],
- ["API","the front door for APIs","gateway + API portal","Publish APIs with authentication, rate limits and versioning."]
+ ["Containers","Elastic Kubernetes Service","Azure Kubernetes Service","Managed Kubernetes: the cloud runs the control plane.","Google Kubernetes Engine"],
+ ["Compute","Elastic Compute Cloud","Virtual Machines","Virtual machine: you pick the size and the OS, and you take care of it.","Google virtual machines"],
+ ["Storage","Simple Storage Service","inside a storage account","Object storage: files kept by key, over HTTP.","object buckets"],
+ ["Serverless","event-driven functions","trigger-driven functions","Code that runs when an event happens; you pay per execution.","event-driven functions"],
+ ["Database","Postgres, MySQL, SQL Server…","or Azure Database for PostgreSQL","Managed relational database: backups and patching handled by the cloud.","Postgres, MySQL, SQL Server"],
+ ["Network","Virtual Private Cloud","Virtual Network","Your private network in the cloud: CIDR, subnets and access rules.","Virtual Private Cloud, a global network"],
+ ["Containers","containers without Kubernetes","serverless containers","Run containers without managing a cluster or a machine.","serverless containers"],
+ ["Containers","Elastic Container Registry","Azure Container Registry","Private registry for your container images.","image and package registry"],
+ ["Storage","Elastic Block Store","managed disks","The disk you attach to a virtual machine.","disk attached to the VM"],
+ ["Storage","Elastic File System","SMB/NFS file share","Shared network folder across many machines.","managed NFS"],
+ ["Database","key-value NoSQL","multi-model NoSQL","NoSQL database that scales horizontally with low latency.","document NoSQL"],
+ ["Database","managed Redis","managed Redis","In-memory cache to speed up repeated reads.","managed Redis"],
+ ["Network","DNS + domain registration","DNS hosting","Turns a domain name into an IP address.","DNS hosting"],
+ ["Network","global CDN","CDN + global load balancing","Serves content from a point close to the user.","Google global CDN"],
+ ["Network","Application Load Balancer","L7 load balancer","Distributes HTTP traffic across servers.","global L7 load balancer"],
+ ["Identity","users, roles and policies","identity + permissions","Who can do what. On Azure, identity and permission are separate pieces.","Google accounts + permissions"],
+ ["Messaging","Simple Queue Service","queues and topics","Message queue to decouple producers from consumers.","task queue with retries"],
+ ["Messaging","pub/sub and events","pub/sub events","Publish an event and notify many subscribers at once.","event routing"],
+ ["Messaging","data streaming","event ingestion","Receive millions of events per second as a continuous stream.","message streaming"],
+ ["DevOps","infrastructure as code (YAML/JSON)","infrastructure as code","Describe infrastructure in a file and create it with one command.","infrastructure as code, recommended by Google"],
+ ["DevOps","AWS CI/CD","Azure DevOps CI/CD","Automatic build, test and deploy on every commit.","Google Cloud CI/CD"],
+ ["Security","secrets and passwords","secrets, keys and certificates","Keep passwords and keys out of the code, with controlled access.","secrets and passwords"],
+ ["Observability","metrics, logs and alarms","metrics, logs and alerts","See what is happening and get notified when it breaks.","metrics, logs and alerts"],
+ ["Observability","API call auditing","operation auditing","A record of who did what in the account, and when.","operation auditing"],
+ ["API","the front door for APIs","gateway + API portal","Publish APIs with authentication, rate limits and versioning.","gateway + API portal"]
 ];
 function locMap(m){
   var e=MAP_EN[MAP.indexOf(m)],en=lang==="en";
   return {cat:en?e[0]:m.cat,catPt:m.cat,aws:m.aws,awsSub:en?e[1]:m.awsSub,
-    azure:m.azure,azureSub:en?e[2]:m.azureSub,what:en?e[3]:m.what,whatPt:m.what,
-    lesson:m.lesson};
+    azure:m.azure,azureSub:en?e[2]:m.azureSub,gcp:m.gcp,gcpSub:en?e[4]:m.gcpSub,
+    what:en?e[3]:m.what,whatPt:m.what,lesson:m.lesson};
 }
 
 var TABLE_EN=["Virtual machine","Kubernetes","Containers","Container registry",
@@ -3109,7 +3134,7 @@ function locLesson(i){
     })};
 }
 
-var SD_GROUPS_EN=["01. Fundamentals","02. Scale","03. Storage","04. Communication","05. Reliability"];
+var SD_GROUPS_EN=["Fundamentals","Scale","Storage","Communication","Reliability"];
 function locSdGroup(gi){return lang==="en"?SD_GROUPS_EN[gi]:SD_GROUPS[gi].name}
 var SD_EN=[
 {title:"How a request travels",level:"Beginner",
@@ -3360,19 +3385,19 @@ function locAnimPhase(i){
 }
 
 var DESAFIOS_EN=[
- ["02. Scale","The store sells to the whole country, but product photos load slowly for people far from the server — and the origin receives the same file thousands of times. Which block fixes it?",
+ ["Bonus · Scale","The store sells to the whole country, but product photos load slowly for people far from the server — and the origin receives the same file thousands of times. Which block fixes it?",
   ["CloudFront ⇄ Front Door (CDN)","ElastiCache ⇄ Azure Cache for Redis","SQS ⇄ Service Bus (queue)","RDS ⇄ Azure SQL Database"],
   "Distance is fixed with copies close to the user: the <b>CDN</b> keeps photos at the edge and the origin is barely touched. In-memory cache would help the server, but it does not shorten the path to the customer."],
- ["04. Communication","At checkout, confirming payment takes a few seconds. If the customer closes the tab midway, the order cannot be lost — nor can the store freeze waiting. Which block comes in?",
+ ["Bonus · Communication","At checkout, confirming payment takes a few seconds. If the customer closes the tab midway, the order cannot be lost — nor can the store freeze waiting. Which block comes in?",
   ["ALB ⇄ Application Gateway","SQS ⇄ Service Bus (queue)","EKS ⇄ AKS (Kubernetes)","Route 53 ⇄ Azure DNS"],
   "The <b>queue</b> decouples: checkout records the order and answers instantly; a worker processes the payment later, at its own pace. If it falls, the message waits in the queue instead of being lost."],
- ["02. Scale","The sale product page is the same for everyone, but every visit runs the same database query — and the database is already at its limit. Which block relieves it first?",
+ ["Bonus · Scale","The sale product page is the same for everyone, but every visit runs the same database query — and the database is already at its limit. Which block relieves it first?",
   ["VPC ⇄ VNet (private network)","Lambda ⇄ Azure Functions","ElastiCache ⇄ Azure Cache for Redis","ECR ⇄ ACR (image registry)"],
   "Repeated reads of the same answer are the classic <b>cache</b> case: the first visit queries the database, the next ones answer from memory in milliseconds. A read replica also helps, but cache cuts the query at the root."],
- ["05. Reliability","api-orders runs in containers. At 3 a.m. a container dies; the next day, a sale multiplies traffic by seven. You want both problems to solve themselves. Which block?",
+ ["01. Run the application","api-orders runs in containers. At 3 a.m. a container dies; the next day, a sale multiplies traffic by seven. You want both problems to solve themselves. Which block?",
   ["S3 ⇄ Blob Storage","EKS ⇄ AKS (managed Kubernetes)","CloudFormation ⇄ Bicep","Secrets Manager ⇄ Key Vault"],
-  "That is <b>Kubernetes</b>’ job: it keeps the promised number of replicas (self-healing) and the autoscaler adds pods at the peak. Watch the scene in the EKS ⇄ AKS animation, in module 05."],
- ["03. Storage","Customers upload review photos: millions of files, varied sizes, accessed by URL. Keeping that on the server disk became a problem. Which block?",
+  "That is <b>Kubernetes</b>’ job: it keeps the promised number of replicas (self-healing) and the autoscaler adds pods at the peak. Watch the scene in the EKS ⇄ AKS animation, in the main track."],
+ ["02. Store the data","Customers upload review photos: millions of files, varied sizes, accessed by URL. Keeping that on the server disk became a problem. Which block?",
   ["EBS ⇄ Managed Disks","DynamoDB ⇄ Cosmos DB","S3 ⇄ Blob Storage","ElastiCache ⇄ Azure Cache for Redis"],
   "Files kept by key and served over HTTP mean <b>object storage</b>: it scales without you thinking about disks, and each photo gets a URL. A VM disk (EBS ⇄ Managed Disks) is for one machine’s system, not for millions of files."]
 ];
@@ -3399,7 +3424,7 @@ var PLANTAS_EN=[
    "Scaling means adding application replicas — no block keeps local state."],
   watch:["Price and inventory change: define what can be cached and for how long (TTL).",
    "The queue needs handling for messages that always fail (dead-letter), or they block the worker.",
-   "A real sale tests the database, not the site: read replicas come in here (module 03)."]},
+   "A real sale tests the database, not the site: read replicas come in here (bonus track)."]},
  {title:"Real-time chat, without losing messages",
   sub:"Millions of open connections at once, presence (“is online”) and history that must survive any crash.",
   blocks:[["Connections","Holds the WebSockets of everyone online."],
@@ -3426,7 +3451,7 @@ var PLANTAS_EN=[
    "Transcoding is heavy, slow work: queue + workers that scale up and then disappear.",
    "Viewers never talk to the origin: the CDN serves the chunks and absorbs the launch peak."],
   watch:["Large uploads need resume (multipart), or any drop restarts from zero.",
-   "A new version of the same video needs a new name or CDN invalidation (module 02).",
+   "A new version of the same video needs a new name or CDN invalidation (bonus track).",
    "Cost lives in data egress: long edge caching is what keeps the bill under control."]}
 ];
 function locPlanta(i){
@@ -3443,19 +3468,20 @@ function locPlanta(i){
 /* textos fixos do HTML: [seletor, índice, HTML em inglês] */
 var STATIC_EN=[
  ["#brand-text",0,"Rosetta <span class=\"hl\">Cloud</span>"],
- ["#view-curso .course-hero h1",0,"System design, with first and last names in <span class=\"a\">both</span> <span class=\"z\">clouds</span>."],
- ["#view-curso .course-hero p",0,"One course, five modules: each concept — cache, queue, replica, CDN — appears <b>animated in the diagram</b> with the service that plays that role on <b>AWS</b> and on <b>Azure</b>. Whoever knows one cloud recognizes the block in the other; whoever is starting learns the concept once and both names for free."],
- [".course-side .prog-row span",0,"COURSE PROGRESS"],
- [".gcp-soon > span:last-child",0,"<b>Google Cloud, coming soon.</b> Today the course compares AWS ⇄ Azure. The third cloud comes later as one more column in the lessons, blueprints and table — the structure is already ready for it."],
- [".area-card b",0,"Learn"],[".area-card span",0,"The modules above: animated system design, the equivalent-service lessons and the EKS ⇄ AKS animation."],
+ ["#view-curso .course-hero h1",0,"Same <span class=\"a\">cloud</span>,<br>different <span class=\"z\">name</span>."],
+ ["#view-curso .course-hero p",0,"Rosetta Cloud is a <b>translator between clouds</b>: each <b>AWS</b> service beside its <b>Azure</b> equivalent — EKS ⇄ AKS, S3 ⇄ Blob Storage, Lambda ⇄ Functions — in animated lessons, with a map, a table and a quiz to make the pairs stick. Whoever knows one cloud recognizes the block in the other; whoever is starting learns the concept once and both names for free. And, as a <b>bonus</b>, a system design track shows how to combine those blocks into a real system."],
+ [".course-side .prog-row span",0,"YOUR PROGRESS"],
+ ["#course-map-btn span",0,"See the three-cloud map"],
+ [".gcp-soon > span:last-child",0,"<b>Google Cloud has joined the map.</b> In Cheat sheets, the main services now appear in all three clouds: AWS ⇄ Azure ⇄ Google Cloud. In the lessons and blueprints, the comparison is still AWS ⇄ Azure for now — the third column comes later."],
+ [".area-card b",0,"Learn"],[".area-card span",0,"The main track: the 6 equivalent-service lessons and the EKS ⇄ AKS animation — plus, as a bonus, applied system design."],
  [".area-card b",1,"Practice"],[".area-card span",1,"Equivalence quiz and architecture challenges: given the problem, which block solves it?"],
  [".area-card b",2,"Blueprints"],[".area-card span",2,"Ready-made architectures — e-commerce, chat, streaming — block by block, in both clouds."],
- [".area-card b",3,"Cheat sheets"],[".area-card span",3,"Service map, full equivalence table and the aws ⇄ az command cheat sheet."],
+ [".area-card b",3,"Cheat sheets"],[".area-card span",3,"Map of the main services across the three clouds, full equivalence table and the aws ⇄ az command cheat sheet."],
  ["#view-aprender .hero h1",0,"You already know <span class=\"a\">AWS</span>?<br>Then you already know half of <span class=\"z\">Azure</span>."],
- ["#view-aprender .hero p",0,"Both clouds sell the <b>same building blocks</b> under different names: managed Kubernetes, virtual machine, object storage, serverless functions… Here each lesson shows <b>the same problem</b> solved on both sides, step by step — just like how you learned SQL: by watching it happen. And in the <b>System Design</b> course, concepts (cache, queue, replica, CDN) are taught with both clouds’ services in every diagram block."],
+ ["#view-aprender .hero p",0,"Both clouds sell the <b>same building blocks</b> under different names: managed Kubernetes, virtual machine, object storage, serverless functions… Here each lesson shows <b>the same problem</b> solved on both sides, step by step — just like how you learned SQL: by watching it happen. Once the blocks feel familiar, the <b>bonus system design track</b> shows how to combine them — cache, queue, replica, CDN — using those same services in both clouds."],
  [".hero-side small",0,"6 step-by-step lessons. Use the buttons or the ← → arrow keys to move."],
  ["#hero-anim-btn span",0,"▶ Watch the animation: EKS ⇄ AKS live"],
- ["#hero-sd-btn span",0,"Course: System Design in both clouds"],
+ ["#hero-sd-btn span",0,"Bonus: system design with these services"],
  [".zone-label",0,"Your application"],[".zone-label",1,"The same block, in both clouds"],
  ["#flow > span:last-child",0,"traffic"],
  ["#btn-back",0,"← Back"],[".rail .keys",0,"← → also work"],
@@ -3469,7 +3495,7 @@ var STATIC_EN=[
  [".sd-timeline-head b",0,"IN THIS LESSON"],
  ["#sd-back",0,"← Back"],[".sd-rail .keys",0,"← → step · space pauses"],
  [".keyidea small",0,"✦ KEY IDEA"],[".learn-card h3",0,"YOU WILL LEARN"],
- ["#view-systemdesign .note",0,"<b>How to read this course:</b> each lesson teaches a system design concept — cache, queue, replica — and shows the block that plays that role in each cloud. The concept is what stays; the service name is just the label each cloud sticks on it."],
+ ["#view-systemdesign .note",0,"<b>Bonus track — how to read it:</b> you already know the blocks from the main track; here each lesson combines several of them into a system design concept — cache, queue, replica — and shows which service plays each role on AWS and on Azure. The concept is what stays; the service name is just the label each cloud sticks on it."],
  ["#view-animacao .sec-head h2",0,"A pod falls, traffic explodes — and nobody wakes up at dawn"],
  ["#view-animacao .sec-head p",0,"The same store running at the same time on <b>EKS (AWS)</b> and <b>AKS (Azure)</b>. Press play and watch Kubernetes at work: spreading traffic, replacing the fallen pod and scaling from <b>2 to 5 replicas</b> when the sale takes off. Notice: <b>the scene is identical on both sides</b> — only the names change."],
  ["#anim-prev",0,"← Previous"],["#anim-next",0,"Next →"],["#anim-restart",0,"↻ Restart"],
@@ -3496,9 +3522,9 @@ var STATIC_EN=[
  [".anim-yaml-head",0,"The file that runs the scene<small>the same on EKS and AKS</small>"],
  [".anim-yaml > p",0,"You apply it with <b>kubectl apply -f deployment.yaml</b> on both clusters, without changing a line. What changes between EKS and AKS is the edge: how the cluster is created, pod identity (<b>IAM</b> × <b>Entra ID</b>) and the load balancer — the core, which is Kubernetes, is the same."],
  ["#view-animacao .note",0,"<b>Scene summary:</b> you declare <b>how many replicas you want</b> and <b>how far it may scale</b>; Kubernetes handles the rest — on EKS and AKS, the same way. That is why learning one is learning almost all of the other."],
- ["#view-mapa .sec-head h2",0,"Equivalence map"],
- ["#view-mapa .sec-head p",0,"The services you will meet most, side by side. Search by name — <b>S3</b>, <b>queue</b>, <b>kubernetes</b> — or filter by category."],
- ["#view-mapa .note",0,"<b>Rule of thumb:</b> on AWS almost everything has a brand name (S3, EC2, Lambda). On Azure the name usually describes the thing (Blob Storage, Virtual Machines, Functions). If you know what the service <i>does</i>, on Azure the name usually gives it away."],
+ ["#view-mapa .sec-head h2",0,"The three-cloud map"],
+ ["#view-mapa .sec-head p",0,"The main <b>AWS</b>, <b>Azure</b> and <b>Google Cloud</b> services, side by side: the same block, three names. Search by any of them — <b>S3</b>, <b>GKE</b>, <b>queue</b>, <b>kubernetes</b> — or filter by category."],
+ ["#view-mapa .note",0,"<b>Rule of thumb:</b> on AWS almost everything has a brand name (S3, EC2, Lambda). On Azure the name usually describes the thing (Blob Storage, Virtual Machines, Functions). And on Google Cloud almost everything starts with <b>Cloud</b> (Cloud Storage, Cloud SQL, Cloud Run) — the famous exceptions are GKE, Firestore and Pub/Sub. If you know what the service <i>does</i>, in the other two the name usually gives it away."],
  ["#view-tabela .sec-head h2",0,"Equivalent services table"],
  ["#view-tabela .sec-head p",0,"The approximate equivalences between AWS and Azure, in one table to consult (and print). The concept is the same on both sides — each service’s details are what change. In a next step, <b>Google Cloud</b> joins here as the third column."],
  ["#table-copy",0,"Copy table (Markdown)"],
@@ -3508,7 +3534,7 @@ var STATIC_EN=[
  ["#view-quiz .sec-head h2",0,"Quiz: what is the equivalent?"],
  ["#view-quiz .sec-head p",0,"Ten questions drawn from the map. Got one wrong? The explanation shows why — that is how the new name sticks."],
  ["#view-desafios .sec-head h2",0,"Architecture challenges"],
- ["#view-desafios .sec-head p",0,"Here knowing the name is not enough: given a <b>real problem</b> from the store, which block solves it — and what is it called in each cloud? Five scenarios taken from the course modules."],
+ ["#view-desafios .sec-head p",0,"Here knowing the name is not enough: given a <b>real problem</b> from the store, which block solves it — and what is it called in each cloud? Five scenarios to apply the equivalences you learned."],
  ["#view-plantas .sec-head h2",0,"Blueprints: ready-made architectures, in both clouds"],
  ["#view-plantas .sec-head p",0,"The design is one; what changes is each block’s label. Pick a blueprint and read left to right: it is the path the request (or the file) takes. The dashed line is where <b>Google Cloud</b> joins in a next step."],
  ["#view-plantas .note",0,"<b>How to use a blueprint:</b> do not copy block by block without thinking — copy the <b>decisions</b>. Each block exists because a problem showed up (distance, peak, failure). If your system does not have that problem yet, the block can wait."],
@@ -3518,7 +3544,7 @@ var STATIC_EN=[
  ["footer > span",1,"To go deeper: <a href=\"https://devopsity.com/blog/aws-vs-azure-a-detailed-comparison-of-container-deployment-strategies/\" target=\"_blank\" rel=\"noopener\">AWS × Azure container comparison</a> · visuals inspired by <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a>"]
 ];
 var STATIC_ATTRS_EN=[
- ["#map-search","placeholder","Search a service… e.g. lambda, blob, network"],
+ ["#map-search","placeholder","Search a service… e.g. lambda, blob, gke, network"],
  ["#table-search","placeholder","Filter the table… e.g. queue, database, kubernetes"]
 ];
 var staticCaptured=null;
@@ -3594,7 +3620,7 @@ function renderSidebar(){
   document.querySelectorAll("[data-area-label]").forEach(function(el){
     el.textContent=areaLabel(el.dataset.areaLabel);
   });
-  $("side-course-title").textContent=t("Curso","Course");
+  $("side-course-title").textContent=t("Equivalências","Equivalences");
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-progress-count").textContent=done+" / "+total;
@@ -3609,7 +3635,8 @@ function renderSidebar(){
   $("side-tree").innerHTML=MODULES.map(function(m0,mi){
     var m=locModule(mi);
     var mDone=m0.items.filter(courseItemDone).length;
-    return '<div class="side-folder'+(openFolders[mi]?" open":"")+'">'+
+    return (m0.bonus?'<div class="side-track-label">'+t("Bônus · aplicação","Bonus · application")+'</div>':"")+
+      '<div class="side-folder'+(openFolders[mi]?" open":"")+'">'+
       '<button type="button" data-folder="'+mi+'" aria-expanded="'+!!openFolders[mi]+'">'+
         '<span class="chev" aria-hidden="true">›</span>'+folderSvg(m0.color)+
         '<span>'+esc(m.name)+'</span>'+
@@ -3688,8 +3715,8 @@ function applyLang(next){
   sideSig="";
   document.documentElement.lang=lang==="en"?"en":"pt-BR";
   document.title=lang==="en"
-    ?"Rosetta Cloud — system design on AWS and Azure"
-    :"Rosetta Cloud — system design na AWS e na Azure";
+    ?"Rosetta Cloud — equivalent services on AWS and Azure"
+    :"Rosetta Cloud — serviços equivalentes na AWS e na Azure";
   applyStatic();
   renderSubnav();
   renderCourse();

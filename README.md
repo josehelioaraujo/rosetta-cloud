@@ -1,43 +1,44 @@
 # Rosetta Cloud
 
-> Learn system design by translating it between clouds.
+> Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
+>
+> **Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)**
 
-**Rosetta Cloud** is an interactive, bilingual (English / Português) course that teaches system design concepts using equivalent services on **AWS** and **Microsoft Azure** — side by side, step by step, with animated diagrams.
+**Rosetta Cloud** is an interactive, bilingual (English / Português) course about **equivalent cloud services** on **AWS** and **Microsoft Azure**, with a map of the main services across AWS, Azure, and **Google Cloud** — side by side, step by step, with animated diagrams. System design is the bonus track: how those services come together to build a real system in each cloud.
 
 The same idea has a different name in every cloud. A Kubernetes cluster is **EKS** on AWS and **AKS** on Azure. Object storage is **S3** in one and **Blob Storage** in the other. Rosetta Cloud shows the concept once, animates how it behaves, and maps it to the service you would actually use in each cloud.
 
-Google Cloud is planned as the third column.
+Google Cloud already appears in the three-cloud service map; its animated lessons are next.
 
 ---
 
 ## Why this exists
 
-Most system design material teaches concepts in the abstract: load balancing, caching, queues, read replicas. Most cloud material teaches services in isolation: one provider, one console, one set of names.
+If you know one cloud, you already know most of the other — you just do not know the names yet. Most cloud material teaches services in isolation: one provider, one console, one set of names.
 
-Rosetta Cloud connects the two:
+Rosetta Cloud translates between them:
 
-1. **Concept first** — what problem are we solving, and what happens as traffic grows?
+1. **Equivalent services first** — EKS ⇄ AKS ⇄ GKE, S3 ⇄ Blob Storage ⇄ Cloud Storage, Lambda ⇄ Azure Functions ⇄ Cloud Run functions.
 2. **Animated diagram** — requests travel through the system, pods fail and recover, caches hit and miss, metrics change at every step.
-3. **Both clouds, always** — every block in every diagram is labeled with its AWS and Azure equivalents, so the translation becomes automatic.
+3. **Bonus: system design applied** — load balancing, caching, queues, and read replicas, built with the services you just learned, in each cloud.
 
 ## What is inside
 
 ### Learn
 
-A course organized in five modules, with a folder sidebar, lesson progress, and animated step-by-step lessons:
+The main track teaches equivalent services, organized by what each service does, with a folder sidebar, lesson progress, and animated step-by-step lessons:
 
 | Module | Topics |
 | --- | --- |
-| **01. Fundamentals** | How a request travels, latency and throughput, back-of-the-envelope math |
-| **02. Scale** | Load balancing, caching, CDN, horizontal scaling |
-| **03. Storage** | Object storage, relational databases, read replicas, NoSQL |
-| **04. Communication** | Queues, events, streaming, APIs |
-| **05. Reliability** | Self-healing, failover, redundancy, observability |
+| **01. Run the application** | Kubernetes (EKS ⇄ AKS), virtual machines (EC2 ⇄ Azure VM), serverless (Lambda ⇄ Azure Functions) |
+| **02. Store the data** | Object storage (S3 ⇄ Blob Storage), relational databases (RDS ⇄ Azure SQL) |
+| **03. Connect everything** | Virtual networks (VPC ⇄ VNet) |
+| **Bonus. System design applied** | How a request travels, load balancing, caching, CDN, read replicas, queues — using the services above |
 
 Highlights:
 
-- **System design lessons** — animated diagrams with live metrics (request rate, latency, CPU, cache hit ratio) that change at every step.
 - **Equivalent services lessons** — EKS ⇄ AKS, EC2 ⇄ Azure VM, S3 ⇄ Blob Storage, Lambda ⇄ Azure Functions, RDS ⇄ Azure SQL, VPC ⇄ VNet.
+- **Bonus system design lessons** — animated diagrams with live metrics (request rate, latency, CPU, cache hit ratio) that change at every step.
 - **EKS ⇄ AKS animation** — the same store running in both clusters across five scenes: normal traffic, a pod failure, automatic recovery, a traffic spike, and scaling from 2 to 5 replicas, with the Kubernetes YAML that drives it.
 
 ### Practice
@@ -55,7 +56,7 @@ Ready-made architectures, block by block, in both clouds:
 
 ### Reference
 
-- A searchable map of equivalent services.
+- A searchable map of the main services across the three clouds: AWS ⇄ Azure ⇄ Google Cloud (25 equivalences).
 - A complete equivalence table (27 services) that can be filtered, copied as Markdown, and printed.
 - An `aws` / `az` CLI cheat sheet with copy buttons.
 
@@ -63,29 +64,29 @@ Ready-made architectures, block by block, in both clouds:
 
 | Category | AWS | Azure | Google Cloud |
 | --- | --- | --- | --- |
-| Virtual machines | EC2 | Azure Virtual Machines | _coming soon_ |
-| Kubernetes | EKS | AKS | _coming soon_ |
-| Containers | ECS / Fargate | Azure Container Apps / ACI | _coming soon_ |
-| Container registry | ECR | ACR | _coming soon_ |
-| Serverless functions | Lambda | Azure Functions | _coming soon_ |
-| Object storage | S3 | Blob Storage | _coming soon_ |
-| Relational database | RDS | Azure SQL Database | _coming soon_ |
-| NoSQL | DynamoDB | Cosmos DB | _coming soon_ |
-| Cache | ElastiCache | Azure Cache for Redis | _coming soon_ |
-| Virtual network | VPC | VNet | _coming soon_ |
-| Load balancing | ELB / ALB | Azure Load Balancer | _coming soon_ |
-| DNS | Route 53 | Azure DNS | _coming soon_ |
-| CDN | CloudFront | Azure Front Door | _coming soon_ |
-| Identity | IAM | Microsoft Entra ID + RBAC | _coming soon_ |
-| Secrets | Secrets Manager / KMS | Key Vault | _coming soon_ |
-| Monitoring | CloudWatch | Azure Monitor | _coming soon_ |
-| Queues | SQS | Service Bus / Queue Storage | _coming soon_ |
-| Events | EventBridge | Event Grid | _coming soon_ |
-| Streaming | Kinesis | Event Hubs | _coming soon_ |
-| Data warehouse | Redshift | Synapse Analytics | _coming soon_ |
-| Machine learning | SageMaker | Azure Machine Learning | _coming soon_ |
-| Infrastructure as code | CloudFormation | Bicep / ARM | _coming soon_ |
-| Dedicated connection | Direct Connect | ExpressRoute | _coming soon_ |
+| Virtual machines | EC2 | Azure Virtual Machines | Compute Engine |
+| Kubernetes | EKS | AKS | GKE |
+| Containers | ECS / Fargate | Azure Container Apps / ACI | Cloud Run |
+| Container registry | ECR | ACR | Artifact Registry |
+| Serverless functions | Lambda | Azure Functions | Cloud Run functions |
+| Object storage | S3 | Blob Storage | Cloud Storage |
+| Relational database | RDS | Azure SQL Database | Cloud SQL |
+| NoSQL | DynamoDB | Cosmos DB | Firestore / Bigtable |
+| Cache | ElastiCache | Azure Cache for Redis | Memorystore |
+| Virtual network | VPC | VNet | VPC |
+| Load balancing | ELB / ALB | Azure Load Balancer | Cloud Load Balancing |
+| DNS | Route 53 | Azure DNS | Cloud DNS |
+| CDN | CloudFront | Azure Front Door | Cloud CDN |
+| Identity | IAM | Microsoft Entra ID + RBAC | IAM |
+| Secrets | Secrets Manager / KMS | Key Vault | Secret Manager / Cloud KMS |
+| Monitoring | CloudWatch | Azure Monitor | Cloud Monitoring |
+| Queues | SQS | Service Bus / Queue Storage | Cloud Tasks / Pub/Sub |
+| Events | EventBridge | Event Grid | Eventarc |
+| Streaming | Kinesis | Event Hubs | Pub/Sub / Dataflow |
+| Data warehouse | Redshift | Synapse Analytics | BigQuery |
+| Machine learning | SageMaker | Azure Machine Learning | Vertex AI |
+| Infrastructure as code | CloudFormation | Bicep / ARM | Infrastructure Manager / Terraform |
+| Dedicated connection | Direct Connect | ExpressRoute | Cloud Interconnect |
 
 Equivalences are approximate: the concept is the same, but each cloud has its own limits, pricing, and operational model. The lessons call out the differences that matter in practice.
 
@@ -130,12 +131,14 @@ rosetta-cloud/
 
 ## Roadmap
 
+- [x] Equivalent cloud services as the main track, with system design as the bonus track
+- [x] Three-cloud service map: AWS ⇄ Azure ⇄ Google Cloud
 - [x] Animated system design lessons with AWS ⇄ Azure equivalents
 - [x] Equivalent services lessons (EKS ⇄ AKS, EC2 ⇄ VM, S3 ⇄ Blob, Lambda ⇄ Functions, RDS ⇄ Azure SQL, VPC ⇄ VNet)
 - [x] EKS ⇄ AKS failure-and-scaling animation
 - [x] Course structure: Learn, Practice, Blueprints, Reference
 - [x] English / Português (Brasil) language switcher
-- [ ] Google Cloud as the third column in every lesson, blueprint, and table
+- [ ] Google Cloud animated lessons and blueprints (the service map already includes it)
 - [ ] More blueprints: URL shortener, ride-sharing, social feed
 - [ ] More system design lessons: sharding, consistent hashing, rate limiting, unique IDs at scale
 - [ ] Saved progress across sessions
@@ -162,22 +165,24 @@ The step-by-step animated lesson format was inspired by interactive courses such
 
 # Rosetta Cloud (Português)
 
-> Aprenda system design traduzindo entre nuvens.
+> Mesma nuvem, outro nome — aprenda os serviços equivalentes na AWS, na Azure e no Google Cloud.
+>
+> **Site ao vivo: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)**
 
-O **Rosetta Cloud** é um curso interativo e bilíngue (inglês / português) que ensina conceitos de system design usando os serviços equivalentes da **AWS** e da **Microsoft Azure** — lado a lado, passo a passo, com diagramas animados.
+O **Rosetta Cloud** é um curso interativo e bilíngue (inglês / português) sobre os **serviços equivalentes** da **AWS** e da **Microsoft Azure**, com um mapa dos principais serviços da AWS, da Azure e do **Google Cloud** — lado a lado, passo a passo, com diagramas animados. O system design é a trilha bônus: como esses serviços se juntam pra montar um sistema de verdade em cada nuvem.
 
 A mesma ideia tem um nome diferente em cada nuvem. Um cluster Kubernetes é **EKS** na AWS e **AKS** na Azure. Armazenamento de objetos é **S3** em uma e **Blob Storage** na outra. O Rosetta Cloud mostra o conceito uma vez, anima o comportamento dele e mapeia para o serviço que você realmente usaria em cada nuvem.
 
-O Google Cloud está planejado como a terceira coluna.
+O Google Cloud já aparece no mapa das três nuvens; as lições animadas dele são o próximo passo.
 
 ## O que tem dentro
 
-- **Aprender** — curso em cinco módulos (Fundamentos, Escala, Armazenamento, Comunicação e Confiabilidade), com pastas na barra lateral, progresso e lições animadas passo a passo.
+- **Aprender** — trilha principal de serviços equivalentes (Rodar a aplicação, Guardar os dados, Conectar tudo) e trilha bônus de system design aplicado, com pastas na barra lateral, progresso e lições animadas passo a passo.
 - **Prática** — quiz com 10 perguntas e desafios de arquitetura.
 - **Plantas** — arquiteturas prontas de e-commerce, chat em tempo real e streaming, bloco a bloco nas duas nuvens.
-- **Resumos** — mapa pesquisável de serviços, tabela completa com 27 equivalências e cheat sheet dos comandos `aws` e `az`.
+- **Resumos** — mapa pesquisável dos principais serviços das três nuvens (AWS ⇄ Azure ⇄ Google Cloud), tabela completa com 27 equivalências e cheat sheet dos comandos `aws` e `az`.
 
-Destaques: lições de system design com métricas ao vivo, lições de serviços equivalentes (EKS ⇄ AKS, EC2 ⇄ Azure VM, S3 ⇄ Blob Storage, Lambda ⇄ Azure Functions, RDS ⇄ Azure SQL, VPC ⇄ VNet) e a animação do EKS ⇄ AKS mostrando falha de pod, recuperação automática e escala de 2 para 5 réplicas.
+Destaques: lições de serviços equivalentes (EKS ⇄ AKS, EC2 ⇄ Azure VM, S3 ⇄ Blob Storage, Lambda ⇄ Azure Functions, RDS ⇄ Azure SQL, VPC ⇄ VNet), a animação do EKS ⇄ AKS mostrando falha de pod, recuperação automática e escala de 2 para 5 réplicas, e o bônus de system design com métricas ao vivo.
 
 ## Como rodar
 
@@ -191,9 +196,11 @@ Depois abra `http://localhost:8000`. Não há build: é um único `index.html` c
 
 ## Roadmap
 
+- [x] Serviços equivalentes como trilha principal e system design como bônus
+- [x] Mapa dos principais serviços das três nuvens: AWS ⇄ Azure ⇄ Google Cloud
 - [x] Lições animadas de system design com equivalências AWS ⇄ Azure
 - [x] Estrutura de curso: Aprender, Prática, Plantas e Resumos
 - [x] Seletor de idioma inglês / português (Brasil)
-- [ ] Google Cloud como terceira coluna
+- [ ] Lições animadas e plantas do Google Cloud (o mapa de serviços já inclui)
 - [ ] Novas plantas e novas lições (sharding, rate limiting, IDs únicos em escala)
 - [ ] Progresso salvo entre sessões
