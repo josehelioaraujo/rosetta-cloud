@@ -1,6 +1,6 @@
 # Rosetta Cloud
 
-**Version 2.11** · **Versão 2.11** · [Changelog](CHANGELOG.md)
+**Version 2.12** · **Versão 2.12** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
@@ -185,6 +185,10 @@ Paste or pick the services you use on one cloud and see the architecture transla
 ## Event-driven architecture (EDA)
 
 A dedicated **Arquitetura EDA** folder covers event-driven architecture end to end: choreography vs. orchestration (saga patterns), events vs. commands, the transactional outbox, CDC, schema registry and versioned contracts, idempotency, DLQ/retry/replay, CQRS and event sourcing, and event observability — each lesson with an animated diagram, the equivalent services on the three clouds, and an interview angle. A **Cenários de uso** (use scenarios) subfolder grounds the concepts in seven real-world cases — e-commerce on Kafka, a real-time chatbot on RabbitMQ, delivery tracking, payments, notifications, telemetry/IoT, and streaming fraud detection. Every Rosetta Cast episode also carries a "real scenarios" section, and related-by-theme links connect lessons, scenarios, blueprints, and episodes. A big global search on the homepage returns grouped results across the whole site.
+
+## Distributed systems and microservices
+
+A **Sistemas Distribuídos e Microsserviços** folder adds nine animated lessons: BFF (backend for frontend) and API gateways, resilience and scalability patterns, strong vs. eventual consistency, the CAP and PACELC theorems, and sizing components from functional and non-functional requirements. Its centerpiece is an interactive **back-of-the-envelope calculator** in the style of Alex Xu's system design interviews: enter users/DAU, requests per user, read:write ratio, payload size, and retention, and it estimates average and peak QPS, throughput, storage per day and year, bandwidth, cache size, and suggested component counts — with presets for e-commerce, chat, feed, and delivery. The top bar got minimalist too: a sun/moon theme toggle, a language dropdown (PT-BR / EN / ES), and a clear segmented audio/video toggle.
 
 ## Rosetta Cast podcast
 

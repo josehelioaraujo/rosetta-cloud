@@ -3,6 +3,15 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.12] — 2026-12-13
+
+### Added
+- **Sistemas Distribuídos e Microsserviços** folder with nine animated lessons: BFF and API gateways, resilience, scalability, strong vs. eventual consistency, the CAP theorem, the PACELC theorem, and sizing components from functional and non-functional requirements — cross-linked with related-by-theme links and indexed by global search, in PT-BR, EN, and ES.
+- Interactive **back-of-the-envelope calculator**: users/DAU, requests per user, read:write ratio, payload, and retention in; average/peak QPS, throughput, storage, bandwidth, cache estimate, and suggested component sizing out, with the step-by-step math and presets (e-commerce, chat, feed, delivery).
+
+### Changed
+- Minimalist top bar: dark mode is now just a sun/moon toggle, language is a dropdown (PT-BR / EN / ES), and audio/video is a clear segmented toggle with an obvious active state.
+
 ## [2.11] — 2026-12-13
 
 ### Added
