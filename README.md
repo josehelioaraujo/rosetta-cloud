@@ -6,11 +6,11 @@
 >
 > **Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)**
 
-**Rosetta Cloud** is an interactive, trilingual (English / Português / Español) course about **equivalent cloud services** on **AWS** and **Microsoft Azure**, with a map of the main services across AWS, Azure, and **Google Cloud** — side by side, step by step, with animated diagrams. System design is the bonus track: how those services come together to build a real system in each cloud.
+**Rosetta Cloud** is an interactive, trilingual (English / Português / Español) course about **equivalent cloud services** on **AWS**, **Microsoft Azure**, and **Google Cloud** — 57 equivalences, 75 lessons, and 13 blueprints — side by side, step by step, with animated diagrams. System design is the bonus track: how those services come together to build a real system in each cloud.
 
-The same idea has a different name in every cloud. A Kubernetes cluster is **EKS** on AWS and **AKS** on Azure. Object storage is **S3** in one and **Blob Storage** in the other. Rosetta Cloud shows the concept once, animates how it behaves, and maps it to the service you would actually use in each cloud.
+The same idea has a different name in every cloud. A Kubernetes cluster is **AWS EKS**, **Azure AKS**, or **Google GKE**. Object storage is **AWS S3**, **Azure Blob Storage**, or **Google Cloud Storage**. Rosetta Cloud shows the concept once, animates how it behaves, and maps it to the service you would actually use in each cloud.
 
-Google Cloud already appears in the three-cloud service map; its animated lessons are next.
+Google Cloud is everywhere: every lesson carries its Google Cloud card next to AWS and Azure, and Google services appear in blueprints, the bonus track, the map, and the table. Where a cloud has no native equivalent, the site says so.
 
 ## Why "Rosetta"?
 
@@ -38,14 +38,14 @@ The main track teaches equivalent services, organized by what each service does,
 
 | Module | Topics |
 | --- | --- |
-| **01. Run the application** | Kubernetes (EKS ⇄ AKS), virtual machines (EC2 ⇄ Azure VM), serverless (Lambda ⇄ Azure Functions) |
-| **02. Store the data** | Object storage (S3 ⇄ Blob Storage), relational databases (RDS ⇄ Azure SQL) |
-| **03. Connect everything** | Virtual networks (VPC ⇄ VNet) |
+| **01. Run the application** | Kubernetes (AWS EKS ⇄ Azure AKS ⇄ Google GKE), virtual machines (AWS EC2 ⇄ Azure VM ⇄ Google Compute Engine), serverless (AWS Lambda ⇄ Azure Functions ⇄ Google Cloud Run functions) |
+| **02. Store the data** | Object storage (AWS S3 ⇄ Azure Blob Storage ⇄ Google Cloud Storage), relational databases (AWS RDS ⇄ Azure SQL ⇄ Google Cloud SQL), NoSQL, cache |
+| **03. Connect everything** | Virtual networks (AWS VPC ⇄ Azure VNet ⇄ Google VPC), messaging, identity, security |
 | **Bonus. System design applied** | How a request travels, load balancing, caching, CDN, read replicas, queues — using the services above |
 
 Highlights:
 
-- **Equivalent services lessons** — EKS ⇄ AKS, EC2 ⇄ Azure VM, S3 ⇄ Blob Storage, Lambda ⇄ Azure Functions, RDS ⇄ Azure SQL, VPC ⇄ VNet.
+- **Equivalent services lessons** — AWS EKS ⇄ Azure AKS ⇄ Google GKE, AWS EC2 ⇄ Azure VM ⇄ Google Compute Engine, AWS S3 ⇄ Azure Blob Storage ⇄ Google Cloud Storage, AWS Lambda ⇄ Azure Functions ⇄ Google Cloud Run functions, AWS RDS ⇄ Azure SQL ⇄ Google Cloud SQL, AWS VPC ⇄ Azure VNet ⇄ Google VPC.
 - **Bonus system design lessons** — animated diagrams with live metrics (request rate, latency, CPU, cache hit ratio) that change at every step.
 - **EKS ⇄ AKS animation** — the same store running in both clusters across five scenes: normal traffic, a pod failure, automatic recovery, a traffic spike, and scaling from 2 to 5 replicas, with the Kubernetes YAML that drives it.
 
@@ -56,7 +56,7 @@ Highlights:
 
 ### Blueprints
 
-Ready-made architectures, block by block, in both clouds:
+Ready-made architectures, block by block, in the three clouds:
 
 - E-commerce
 - Real-time chat
@@ -77,9 +77,9 @@ Ready-made architectures, block by block, in both clouds:
 
 ### Reference
 
-- A searchable map of the main services across the three clouds: AWS ⇄ Azure ⇄ Google Cloud (54 equivalences).
-- A complete equivalence table (54 services) that can be filtered, copied as Markdown, and printed.
-- An `aws` / `az` CLI cheat sheet with copy buttons.
+- A searchable map of the main services across the three clouds: AWS ⇄ Azure ⇄ Google Cloud (57 equivalences).
+- A complete equivalence table (57 equivalences) that can be filtered, copied as Markdown, and printed.
+- An `aws` ⇄ `az` ⇄ `gcloud` CLI cheat sheet with copy buttons.
 
 ## Service equivalents at a glance
 
@@ -154,7 +154,9 @@ The site is a static page, so it deploys anywhere. It is set up for **Vercel**:
 ```text
 rosetta-cloud/
 ├── index.html   # the entire site: course, animations, quiz, blueprints, reference
+├── assets/      # Open Graph image and Rosetta Cast episode audio (MP3)
 ├── CHANGELOG.md # version history
+├── LICENSE      # MIT
 └── README.md    # this file
 ```
 
@@ -168,7 +170,7 @@ Every service name marked with ↗ opens the official service page on its own cl
 
 ## Mind map
 
-An Obsidian-style interactive graph shows all 54 equivalences at once: 154 services as nodes colored by cloud (AWS orange, Azure blue, Google Cloud green), 15 category hubs, and 311 connections. Drag nodes, zoom, search a service, filter by cloud or category, and click a node to focus its neighborhood and open its equivalents, official page, and lesson.
+An Obsidian-style interactive graph shows all 57 equivalences at once, with services as nodes colored by cloud (AWS orange, Azure blue, Google Cloud green) around category hubs. Drag nodes, zoom, search a service, filter by cloud or category, and click a node to focus its neighborhood and open its equivalents, official page, and lesson.
 
 ## Light / Dark theme and concept folders
 
@@ -202,16 +204,15 @@ Rosetta Cast also plays as a videocast: a NotebookLM-style Watch mode with a 16:
 
 - [x] Equivalent cloud services as the main track, with system design as the bonus track
 - [x] Three-cloud service map: AWS ⇄ Azure ⇄ Google Cloud
-- [x] Animated system design lessons with AWS ⇄ Azure equivalents
+- [x] Animated system design lessons with AWS ⇄ Azure ⇄ Google Cloud equivalents
 - [x] Equivalent services lessons (EKS ⇄ AKS, EC2 ⇄ VM, S3 ⇄ Blob, Lambda ⇄ Functions, RDS ⇄ Azure SQL, VPC ⇄ VNet)
 - [x] EKS ⇄ AKS failure-and-scaling animation
 - [x] Course structure: Learn, Practice, Blueprints, Reference
 - [x] English / Português (Brasil) / Español language switcher
 - [x] Thirteen blueprints: ten system blueprints (e-commerce, chat, streaming, payments, vacation rentals, social feed, rides and deliveries, ticket sales, car rental, food delivery) and three AI blueprints (RAG assistant, AI support agent, intelligent documents)
-- [ ] Google Cloud animated lessons and blueprints (the service map already includes it)
-- [ ] More blueprints: URL shortener, ride-sharing, social feed
-- [ ] More system design lessons: sharding, consistent hashing, rate limiting, unique IDs at scale
-- [ ] Saved progress across sessions
+- [x] Google Cloud in every lesson, blueprint, and bonus track
+
+What comes next lives in [Future features](#future-features) below.
 
 ## Future features
 
@@ -252,20 +253,20 @@ The step-by-step animated lesson format was inspired by interactive courses such
 >
 > **Site ao vivo: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)**
 
-O **Rosetta Cloud** é um curso interativo e trilíngue (inglês / português / espanhol) sobre os **serviços equivalentes** da **AWS** e da **Microsoft Azure**, com um mapa dos principais serviços da AWS, da Azure e do **Google Cloud** — lado a lado, passo a passo, com diagramas animados. O system design é a trilha bônus: como esses serviços se juntam pra montar um sistema de verdade em cada nuvem.
+O **Rosetta Cloud** é um curso interativo e trilíngue (inglês / português / espanhol) sobre os **serviços equivalentes** da **AWS**, da **Microsoft Azure** e do **Google Cloud** — 57 equivalências, 75 lições e 13 plantas — lado a lado, passo a passo, com diagramas animados. O system design é a trilha bônus: como esses serviços se juntam pra montar um sistema de verdade em cada nuvem.
 
-A mesma ideia tem um nome diferente em cada nuvem. Um cluster Kubernetes é **EKS** na AWS e **AKS** na Azure. Armazenamento de objetos é **S3** em uma e **Blob Storage** na outra. O Rosetta Cloud mostra o conceito uma vez, anima o comportamento dele e mapeia para o serviço que você realmente usaria em cada nuvem.
+A mesma ideia tem um nome diferente em cada nuvem. Um cluster Kubernetes é **AWS EKS**, **Azure AKS** ou **Google GKE**. Armazenamento de objetos é **AWS S3**, **Azure Blob Storage** ou **Google Cloud Storage**. O Rosetta Cloud mostra o conceito uma vez, anima o comportamento dele e mapeia para o serviço que você realmente usaria em cada nuvem.
 
-O Google Cloud já aparece no mapa das três nuvens; as lições animadas dele são o próximo passo.
+O Google Cloud está em tudo: cada lição traz o cartão do Google ao lado de AWS e Azure, e os serviços dele aparecem nas plantas, no bônus, no mapa e na tabela. Onde uma nuvem não tem equivalente nativo, o site diz isso.
 
 ## O que tem dentro
 
 - **Aprender** — trilha principal de serviços equivalentes (Rodar a aplicação, Guardar os dados, Conectar tudo) e trilha bônus de system design aplicado, com pastas na barra lateral, progresso e lições animadas passo a passo.
 - **Prática** — quiz com 10 perguntas e 14 desafios de arquitetura.
-- **Plantas** — treze arquiteturas prontas: dez de sistema (e-commerce, chat em tempo real, streaming, pagamentos, aluguel por temporada, feed social, corridas e entregas, venda de ingressos, aluguel de carros e delivery de comida) e três com IA (assistente com RAG, atendimento com agente e documentos inteligentes), bloco a bloco nas duas nuvens.
-- **Resumos** — mapa pesquisável dos principais serviços das três nuvens (AWS ⇄ Azure ⇄ Google Cloud), tabela completa com 54 equivalências e cheat sheet dos comandos `aws` e `az`.
+- **Plantas** — treze arquiteturas prontas: dez de sistema (e-commerce, chat em tempo real, streaming, pagamentos, aluguel por temporada, feed social, corridas e entregas, venda de ingressos, aluguel de carros e delivery de comida) e três com IA (assistente com RAG, atendimento com agente e documentos inteligentes), bloco a bloco nas três nuvens.
+- **Resumos** — mapa pesquisável dos principais serviços das três nuvens (AWS ⇄ Azure ⇄ Google Cloud), tabela completa com 57 equivalências e cheat sheet dos comandos `aws`, `az` e `gcloud`.
 
-Destaques: lições de serviços equivalentes (EKS ⇄ AKS, EC2 ⇄ Azure VM, S3 ⇄ Blob Storage, Lambda ⇄ Azure Functions, RDS ⇄ Azure SQL, VPC ⇄ VNet), a animação do EKS ⇄ AKS mostrando falha de pod, recuperação automática e escala de 2 para 5 réplicas, e o bônus de system design com métricas ao vivo.
+Destaques: lições de serviços equivalentes (AWS EKS ⇄ Azure AKS ⇄ Google GKE, AWS S3 ⇄ Azure Blob Storage ⇄ Google Cloud Storage, AWS Lambda ⇄ Azure Functions ⇄ Google Cloud Run functions), a animação do EKS ⇄ AKS mostrando falha de pod, recuperação automática e escala de 2 para 5 réplicas, e o bônus de system design com métricas ao vivo.
 
 ## Por que "Rosetta"?
 
@@ -289,13 +290,13 @@ Depois abra `http://localhost:8000`. Não há build: é um único `index.html` c
 
 - [x] Serviços equivalentes como trilha principal e system design como bônus
 - [x] Mapa dos principais serviços das três nuvens: AWS ⇄ Azure ⇄ Google Cloud
-- [x] Lições animadas de system design com equivalências AWS ⇄ Azure
+- [x] Lições animadas de system design com equivalências AWS ⇄ Azure ⇄ Google Cloud
 - [x] Estrutura de curso: Aprender, Prática, Plantas e Resumos
 - [x] Seletor de idioma inglês / português (Brasil) / espanhol
 - [x] Treze plantas: dez de sistema e três com IA (assistente com RAG, atendimento com agente e documentos inteligentes), além de pastas de serviços de IA, open source e observabilidade
-- [ ] Lições animadas e plantas do Google Cloud (o mapa de serviços já inclui)
-- [ ] Novas plantas e novas lições (sharding, rate limiting, IDs únicos em escala)
-- [ ] Progresso salvo entre sessões
+- [x] Google Cloud em todas as lições, plantas e no bônus
+
+O que vem a seguir está em [Funcionalidades futuras](#funcionalidades-futuras) abaixo.
 
 ## Funcionalidades futuras
 
