@@ -3,6 +3,13 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.8] — 2026-12-13
+
+### Added
+- Rosetta Cast podcast mode, organized by seasons. Season 1: 4 episodes (messaging with Kafka, food-delivery blueprint, cache with Redis, Kubernetes across the three clouds) in PT-BR, English, and Español, with chapters, transcripts, speed control, MP3 download, and a shareable link per episode.
+- Future seasons with 12 upcoming topics, each with an "I want this episode" button, plus a suggestion form that opens a pre-filled GitHub issue or copies the text.
+- Listen buttons inside blueprints, and podcast entries in global search, sidebar, and homepage.
+
 ## [2.7] — 2026-12-13
 
 ### Added

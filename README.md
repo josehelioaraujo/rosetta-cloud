@@ -1,6 +1,6 @@
 # Rosetta Cloud
 
-**Version 2.7** · **Versão 2.7** · [Changelog](CHANGELOG.md)
+**Version 2.8** · **Versão 2.8** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
@@ -175,6 +175,10 @@ Every lesson now carries the Google Cloud card next to AWS and Azure — Google 
 ## Architecture translator, search, and interview mode
 
 Paste or pick the services you use on one cloud and see the architecture translated to the other two, with official links, `aws`/`az`/`gcloud` commands, Markdown export, and a shareable link. Global search (Ctrl+K) finds lessons, services, blueprints, and references. Every lesson and page has a shareable hash link, and the site ships an Open Graph image for LinkedIn and WhatsApp. Interview mode is a timed multiple-choice simulator: 20 questions, 30 seconds each, score with level, mistake review linked to lessons, and a shareable result.
+
+## Rosetta Cast podcast
+
+A podcast mode organized by seasons. Season 1 is live with 4 episodes — messaging with Kafka, the food-delivery blueprint, cache with Redis, and Kubernetes across the three clouds — recorded in PT-BR, English, and Español, with chapters, transcripts, playback speed, and MP3 download. Future seasons list upcoming topics, each with an "I want this episode" button, and a suggestion form opens a pre-filled GitHub issue.
 
 ## Roadmap
 
