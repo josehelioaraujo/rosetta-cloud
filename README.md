@@ -246,7 +246,7 @@ Released under the [MIT License](LICENSE). Copyright © 2026 Hélio Andrade.
 
 ## Inspiration
 
-The step-by-step animated lesson format was inspired by interactive courses such as [Designed to Scale](https://designed-to-scale.vercel.app/) and [Well Structured Queries](https://wellstructuredqueries.fyi/). Rosetta Cloud applies that format to a different question: how does the same system look in each cloud?
+The visual interface and step-by-step animated lesson format were inspired by [Designed to Scale](https://designed-to-scale.vercel.app/). Rosetta Cloud applies that format to a different question: how does the same system look in each cloud?
 
 ---
 
