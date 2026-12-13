@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.14] — 2026-12-13
+
+### Added
+- **Autenticação e autorização** folder: concepts and identity services across the three clouds — authentication vs. authorization, session/cookie vs. stateless tokens, JWT anatomy, OAuth 2.0 (delegated authorization, not authentication), OpenID Connect, refresh-token rotation, RBAC × ABAC × ReBAC, SAML/corporate SSO, MFA and passkeys, and a which-one-to-use decision guide, with AWS Cognito/IAM ⇄ Azure Entra ID ⇄ Google Identity Platform, cross-linked by theme and indexed by global search, in PT-BR, EN, and ES.
+
 ## [2.13] — 2026-12-13
 
 ### Added

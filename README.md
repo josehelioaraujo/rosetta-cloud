@@ -1,6 +1,6 @@
 # Rosetta Cloud
 
-**Version 2.13** · **Versão 2.13** · [Changelog](CHANGELOG.md)
+**Version 2.14** · **Versão 2.14** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
@@ -188,7 +188,7 @@ A dedicated **Arquitetura EDA** folder covers event-driven architecture end to e
 
 ## Distributed systems and microservices
 
-A **Sistemas Distribuídos e Microsserviços** folder adds nine animated lessons: BFF (backend for frontend) and API gateways, resilience and scalability patterns, strong vs. eventual consistency, the CAP and PACELC theorems, and sizing components from functional and non-functional requirements. Its centerpiece is an interactive **back-of-the-envelope calculator** in the style of Alex Xu's system design interviews: enter users/DAU, requests per user, read:write ratio, payload size, and retention, and it estimates average and peak QPS, throughput, storage per day and year, bandwidth, cache size, and suggested component counts — with presets for e-commerce, chat, feed, and delivery. The top bar got minimalist too: a sun/moon theme toggle, a language dropdown (PT-BR / EN / ES), and a clear segmented audio/video toggle. A **Protocolos de comunicação** subfolder inside it adds seven animated lessons — TCP, HTTP, WebSockets, webhooks, gRPC, and SSE — covering the concepts and where each protocol shines, cross-linked by theme and indexed by global search, in PT-BR, EN, and ES.
+A **Sistemas Distribuídos e Microsserviços** folder adds nine animated lessons: BFF (backend for frontend) and API gateways, resilience and scalability patterns, strong vs. eventual consistency, the CAP and PACELC theorems, and sizing components from functional and non-functional requirements. Its centerpiece is an interactive **back-of-the-envelope calculator** in the style of Alex Xu's system design interviews: enter users/DAU, requests per user, read:write ratio, payload size, and retention, and it estimates average and peak QPS, throughput, storage per day and year, bandwidth, cache size, and suggested component counts — with presets for e-commerce, chat, feed, and delivery. The top bar got minimalist too: a sun/moon theme toggle, a language dropdown (PT-BR / EN / ES), and a clear segmented audio/video toggle. A **Protocolos de comunicação** subfolder inside it adds seven animated lessons — TCP, HTTP, WebSockets, webhooks, gRPC, and SSE — covering the concepts and where each protocol shines, cross-linked by theme and indexed by global search, in PT-BR, EN, and ES. A separate **Autenticação e autorização** folder covers the concepts and the identity services in the three clouds: authentication vs. authorization, session/cookie vs. stateless tokens, JWT anatomy, OAuth 2.0 (delegated authorization, not authentication), OpenID Connect, refresh-token rotation, RBAC × ABAC × ReBAC, SAML/corporate SSO, MFA and passkeys, and a which-one-to-use decision guide — with AWS Cognito/IAM ⇄ Azure Entra ID ⇄ Google Identity Platform, cross-linked by theme and indexed by global search, in PT-BR, EN, and ES.
 
 ## Rosetta Cast podcast
 
