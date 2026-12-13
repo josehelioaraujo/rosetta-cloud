@@ -1,6 +1,6 @@
 # Rosetta Cloud
 
-**Version 2.1** · **Versão 2.1** · [Changelog](CHANGELOG.md)
+**Version 2.2** · **Versão 2.2** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
@@ -154,6 +154,10 @@ rosetta-cloud/
 ## AI, open source, and observability
 
 Separate folders cover AI services (AWS Bedrock ⇄ Azure OpenAI, AWS SageMaker ⇄ Azure Machine Learning, facial recognition, document intelligence, speech), open-source equivalents (PostgreSQL, Redis/Valkey, Kafka, Prometheus/Grafana), and observability (logs, traces with OpenTelemetry, alerts). Database engines — PostgreSQL, MySQL, and SQL Server — and a dedicated NoSQL lesson (AWS DynamoDB ⇄ Azure Cosmos DB) are included.
+
+## Official links and references
+
+Every service name marked with ↗ opens the official service page on its own cloud — in the three-cloud map, the equivalence table, lessons, blueprints, and the quiz. A searchable **References** page collects 42 sources: official cross-cloud comparisons, documentation and architecture centers, official blogs, classic books, open-source documentation, and the projects that inspired the format.
 
 ## Roadmap
 

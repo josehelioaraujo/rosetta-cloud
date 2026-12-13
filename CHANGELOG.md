@@ -3,6 +3,12 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.2] — 2026-12-13
+
+### Added
+- Official service links: every service name marked with ↗ opens the official page on AWS, Azure, or Google Cloud — in the map, table, lessons, blueprints, system-design bonus, quiz feedback, and homepage dictionary. All destinations were verified live.
+- References page with search and 42 sources in 8 groups: official cross-cloud comparisons, documentation and architecture centers, official blogs, 8 classic books, open-source documentation, and an "Inspired by" section crediting Designed to Scale and Well Structured Queries, also credited in the footer.
+
 ## [2.1] — 2026-12-13
 
 ### Added

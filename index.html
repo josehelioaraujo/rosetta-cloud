@@ -1035,6 +1035,53 @@ button.brand{background:none;border:0;padding:4px 2px;color:var(--ink);text-alig
   .hm-ctas .hm-btn{flex:1;justify-content:center}
 }
 
+
+/* ---------- links oficiais + referências ---------- */
+a.svc-link{color:inherit;text-decoration:none;border-radius:4px}
+a.svc-link .ext{font-size:.6em;font-weight:800;opacity:.65;margin-left:2px;vertical-align:.55em}
+a.svc-link:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+a.svc-link:hover .ext{opacity:1}
+a.svc-link:focus-visible{outline:2.5px solid var(--teal);outline-offset:2px}
+.cloud .official-link{display:inline-block;margin-top:10px;font-family:"IBM Plex Mono",monospace;
+  font-size:11.5px;font-weight:700;text-decoration:none}
+.cloud.aws .official-link{color:#a44a08}.cloud.azure .official-link{color:#0a4d87}
+.cloud .official-link:hover{text-decoration:underline;text-underline-offset:3px}
+.pb-svc a.svc-link{font-weight:700}
+.link-hint{font-family:"IBM Plex Mono",monospace;font-size:12.8px;line-height:1.7;color:var(--muted);margin:12px 0 0}
+.link-hint b{color:var(--teal-dark)}
+.hint-link{background:none;border:0;padding:0;font:inherit;font-weight:700;color:var(--teal-dark);
+  text-decoration:underline;text-underline-offset:3px;min-height:0}
+.ref-search{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 6px;align-items:center}
+.ref-search input{flex:1;min-width:220px;min-height:46px;border:1.5px solid var(--line);border-radius:12px;
+  padding:11px 15px;background:var(--card);font-size:15.5px;color:var(--ink)}
+.ref-count{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--muted)}
+.ref-group{margin-top:30px}
+.ref-group>h3{font-size:20px;letter-spacing:-.02em;margin:0 0 4px;font-weight:900}
+.ref-group>p{color:var(--muted);line-height:1.55;margin:0 0 14px;font-size:14.5px;max-width:72ch}
+.ref-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ref-card{display:block;background:var(--card);border:1.5px solid var(--line);border-radius:16px;
+  padding:16px 18px;text-decoration:none;color:var(--ink)}
+.ref-card:hover{border-color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.ref-card:focus-visible{outline:2.5px solid var(--teal);outline-offset:2px}
+.ref-card .ref-top{display:flex;align-items:center;gap:8px;margin-bottom:7px}
+.ref-tag{font-family:"IBM Plex Mono",monospace;font-size:9.5px;font-weight:700;letter-spacing:.12em;
+  text-transform:uppercase;padding:3px 8px;border-radius:6px;background:var(--paper2);color:var(--muted)}
+.ref-tag.aws{background:var(--aws-bg);color:#a44a08}
+.ref-tag.azure{background:var(--azure-bg);color:#0a4d87}
+.ref-tag.gcp{background:#e6f4ea;color:#137333}
+.ref-tag.blog{background:#f3e8f7;color:#6d28a8}
+.ref-tag.oss{background:#e2f2ec;color:var(--teal-dark)}
+.ref-tag.insp{background:#fdf3d7;color:#8a5d04}
+.ref-tag.livro{background:#f7e8d8;color:#8a4d08}
+.ref-card .ref-arrow{margin-left:auto;font-weight:900;color:var(--muted)}
+.ref-card:hover .ref-arrow{color:var(--teal-dark)}
+.ref-card b{font-size:16.5px;letter-spacing:-.01em;line-height:1.3;display:block}
+.ref-card p{color:var(--muted);font-size:14px;line-height:1.55;margin:5px 0 9px}
+.ref-domain{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--teal-dark);font-weight:600}
+.ref-empty{padding:34px;text-align:center;color:var(--muted);background:var(--card);
+  border:1.5px solid var(--line);border-radius:18px;margin-top:22px}
+@media (max-width:820px){.ref-grid{grid-template-columns:1fr}}
+
 /* ================= changelog: histórico de versões ================= */
 .version-btn{background:none;border:0;padding:4px 6px;margin:-4px -6px;color:var(--muted);
   font-family:"IBM Plex Mono",monospace;font-size:11.5px;border-radius:8px;text-align:left;
@@ -1126,7 +1173,7 @@ footer .version-btn{font-size:12.5px}
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.2 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
   <div class="side-lang-wrap">
     <div id="side-lang-menu" hidden role="menu" aria-label="Idioma / Language / Idioma">
       <button type="button" data-lang="pt" role="menuitemradio" aria-checked="true"><span>Português (Brasil)</span><span class="lang-check">✓</span></button>
@@ -1173,36 +1220,36 @@ footer .version-btn{font-size:12.5px}
       <div class="hm-dict" aria-label="Exemplos de serviços equivalentes nas três nuvens">
         <div class="hm-dict-head"><span id="hm-dict-head"><b>O dicionário</b> · mesmo bloco, três nomes</span><span>⇄</span></div>
         <div class="hm-dict-row">
-          <span class="svc a">AWS EKS<small>Kubernetes</small></span><span class="arr">⇄</span>
-          <span class="svc z">Azure AKS<small>Kubernetes</small></span><span class="arr">⇄</span>
-          <span class="svc g">Google GKE<small>Kubernetes</small></span>
+          <span class="svc a"><a class="svc-link" href="https://aws.amazon.com/eks/" target="_blank" rel="noopener" aria-label="AWS EKS">AWS EKS<span class="ext" aria-hidden="true">↗</span></a><small>Kubernetes</small></span><span class="arr">⇄</span>
+          <span class="svc z"><a class="svc-link" href="https://azure.microsoft.com/en-us/products/kubernetes-service" target="_blank" rel="noopener" aria-label="Azure AKS">Azure AKS<span class="ext" aria-hidden="true">↗</span></a><small>Kubernetes</small></span><span class="arr">⇄</span>
+          <span class="svc g"><a class="svc-link" href="https://cloud.google.com/kubernetes-engine" target="_blank" rel="noopener" aria-label="Google GKE">Google GKE<span class="ext" aria-hidden="true">↗</span></a><small>Kubernetes</small></span>
         </div>
         <div class="hm-dict-row">
-          <span class="svc a">AWS S3<small>objetos</small></span><span class="arr">⇄</span>
-          <span class="svc z">Azure Blob Storage<small>objetos</small></span><span class="arr">⇄</span>
-          <span class="svc g">Google Cloud Storage<small>objetos</small></span>
+          <span class="svc a"><a class="svc-link" href="https://aws.amazon.com/s3/" target="_blank" rel="noopener" aria-label="AWS S3">AWS S3<span class="ext" aria-hidden="true">↗</span></a><small>objetos</small></span><span class="arr">⇄</span>
+          <span class="svc z"><a class="svc-link" href="https://azure.microsoft.com/en-us/products/storage/blobs" target="_blank" rel="noopener" aria-label="Azure Blob Storage">Azure Blob Storage<span class="ext" aria-hidden="true">↗</span></a><small>objetos</small></span><span class="arr">⇄</span>
+          <span class="svc g"><a class="svc-link" href="https://cloud.google.com/storage" target="_blank" rel="noopener" aria-label="Google Cloud Storage">Google Cloud Storage<span class="ext" aria-hidden="true">↗</span></a><small>objetos</small></span>
         </div>
         <div class="hm-dict-row">
-          <span class="svc a">AWS Lambda<small>serverless</small></span><span class="arr">⇄</span>
-          <span class="svc z">Azure Functions<small>serverless</small></span><span class="arr">⇄</span>
-          <span class="svc g">Google Cloud Run functions<small>serverless</small></span>
+          <span class="svc a"><a class="svc-link" href="https://aws.amazon.com/lambda/" target="_blank" rel="noopener" aria-label="AWS Lambda">AWS Lambda<span class="ext" aria-hidden="true">↗</span></a><small>serverless</small></span><span class="arr">⇄</span>
+          <span class="svc z"><a class="svc-link" href="https://azure.microsoft.com/en-us/products/functions" target="_blank" rel="noopener" aria-label="Azure Functions">Azure Functions<span class="ext" aria-hidden="true">↗</span></a><small>serverless</small></span><span class="arr">⇄</span>
+          <span class="svc g"><a class="svc-link" href="https://cloud.google.com/functions" target="_blank" rel="noopener" aria-label="Google Cloud Run functions">Google Cloud Run functions<span class="ext" aria-hidden="true">↗</span></a><small>serverless</small></span>
         </div>
         <div class="hm-dict-row">
-          <span class="svc a">AWS SQS<small>fila</small></span><span class="arr">⇄</span>
-          <span class="svc z">Azure Service Bus<small>fila</small></span><span class="arr">⇄</span>
-          <span class="svc g">Google Cloud Tasks<small>fila</small></span>
+          <span class="svc a"><a class="svc-link" href="https://aws.amazon.com/sqs/" target="_blank" rel="noopener" aria-label="AWS SQS">AWS SQS<span class="ext" aria-hidden="true">↗</span></a><small>fila</small></span><span class="arr">⇄</span>
+          <span class="svc z"><a class="svc-link" href="https://azure.microsoft.com/en-us/products/service-bus" target="_blank" rel="noopener" aria-label="Azure Service Bus">Azure Service Bus<span class="ext" aria-hidden="true">↗</span></a><small>fila</small></span><span class="arr">⇄</span>
+          <span class="svc g"><a class="svc-link" href="https://cloud.google.com/tasks" target="_blank" rel="noopener" aria-label="Google Cloud Tasks">Google Cloud Tasks<span class="ext" aria-hidden="true">↗</span></a><small>fila</small></span>
         </div>
         <div class="hm-dict-row">
-          <span class="svc a">AWS SES<small>e-mail</small></span><span class="arr">⇄</span>
-          <span class="svc z">Azure Communication Services<small>e-mail</small></span><span class="arr">⇄</span>
+          <span class="svc a"><a class="svc-link" href="https://aws.amazon.com/ses/" target="_blank" rel="noopener" aria-label="AWS SES">AWS SES<span class="ext" aria-hidden="true">↗</span></a><small>e-mail</small></span><span class="arr">⇄</span>
+          <span class="svc z"><a class="svc-link" href="https://azure.microsoft.com/en-us/products/communication-services" target="_blank" rel="noopener" aria-label="Azure Communication Services">Azure Communication Services<span class="ext" aria-hidden="true">↗</span></a><small>e-mail</small></span><span class="arr">⇄</span>
           <span class="svc g">Google —<small>sem equivalente nativo</small></span>
         </div>
         <div class="hm-dict-row">
-          <span class="svc a">AWS Bedrock<small>IA generativa</small></span><span class="arr">⇄</span>
-          <span class="svc z">Azure OpenAI<small>IA generativa</small></span><span class="arr">⇄</span>
-          <span class="svc g">Google Vertex AI<small>IA generativa</small></span>
+          <span class="svc a"><a class="svc-link" href="https://aws.amazon.com/bedrock/" target="_blank" rel="noopener" aria-label="AWS Bedrock">AWS Bedrock<span class="ext" aria-hidden="true">↗</span></a><small>IA generativa</small></span><span class="arr">⇄</span>
+          <span class="svc z"><a class="svc-link" href="https://azure.microsoft.com/en-us/products/ai-services/openai-service" target="_blank" rel="noopener" aria-label="Azure OpenAI">Azure OpenAI<span class="ext" aria-hidden="true">↗</span></a><small>IA generativa</small></span><span class="arr">⇄</span>
+          <span class="svc g"><a class="svc-link" href="https://cloud.google.com/vertex-ai" target="_blank" rel="noopener" aria-label="Google Vertex AI">Google Vertex AI<span class="ext" aria-hidden="true">↗</span></a><small>IA generativa</small></span>
         </div>
-        <p class="hm-dict-foot" id="hm-dict-foot">Como a Pedra de Roseta, que trazia o mesmo texto em três escritas: aqui, o mesmo sistema aparece em três “dialetos” de nuvem — e um ajuda a decifrar o outro.</p>
+        <p class="hm-dict-foot" id="hm-dict-foot">Como a Pedra de Roseta, que trazia o mesmo texto em três escritas: aqui, o mesmo sistema aparece em três “dialetos” de nuvem — e um ajuda a decifrar o outro. Nome com <b>↗</b> abre a página oficial do serviço na própria nuvem.</p>
       </div>
     </div>
 
@@ -1295,7 +1342,7 @@ footer .version-btn{font-size:12.5px}
         </button>
         <button class="hm-index-row" type="button" data-go-area="resumos">
           <span class="nm" id="hm-i4-n">Resumos</span>
-          <span class="ds" id="hm-i4-d">Para consultar no dia a dia: mapa dos principais serviços nas três nuvens, tabela completa de equivalências e cheat sheet dos comandos aws ⇄ az.</span>
+          <span class="ds" id="hm-i4-d">Para consultar no dia a dia: mapa dos principais serviços nas três nuvens, tabela completa de equivalências, cheat sheet dos comandos aws ⇄ az e referências oficiais, com blogs.</span>
           <span class="pill ct" id="hm-i4-c">consulta rápida</span><span class="ar" aria-hidden="true">→</span>
         </button>
       </div>
@@ -1360,7 +1407,7 @@ footer .version-btn{font-size:12.5px}
       </button>
       <button class="area-card" type="button" data-go-area="resumos">
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
-        <b>Resumos</b><span>Mapa dos principais serviços nas três nuvens, tabela completa de equivalências e cheat sheet dos comandos aws ⇄ az.</span>
+        <b>Resumos</b><span>Mapa dos principais serviços nas três nuvens, tabela completa de equivalências, cheat sheet dos comandos aws ⇄ az e referências oficiais, com blogs.</span>
       </button>
     </div>
   </section>
@@ -1412,6 +1459,7 @@ footer .version-btn{font-size:12.5px}
                 <div class="name" id="aws-name">EKS</div>
                 <p class="full" id="aws-full"></p>
                 <ul id="aws-traits"></ul>
+                <a class="official-link" id="aws-official" href="https://aws.amazon.com/eks/" target="_blank" rel="noopener"></a>
               </article>
               <div class="eq" id="eq"><span>=</span></div>
               <article class="cloud azure" id="card-azure">
@@ -1419,6 +1467,7 @@ footer .version-btn{font-size:12.5px}
                 <div class="name" id="azure-name">AKS</div>
                 <p class="full" id="azure-full"></p>
                 <ul id="azure-traits"></ul>
+                <a class="official-link" id="azure-official" href="https://azure.microsoft.com/en-us/products/kubernetes-service" target="_blank" rel="noopener"></a>
               </article>
               <div class="flow" id="flow">
                 <span id="flow-label">sem conexão ainda</span>
@@ -1670,6 +1719,7 @@ footer .version-btn{font-size:12.5px}
       <h2>Mapa das três nuvens</h2>
       <p>Os principais serviços da <b>AWS</b>, da <b>Azure</b> e do <b>Google Cloud</b>, lado a lado: o mesmo bloco, três nomes. Busque por qualquer um deles — <b>S3</b>, <b>GKE</b>, <b>Bedrock</b>, <b>fila</b>, <b>e-mail</b>, <b>login</b> — ou filtre pela categoria, incluindo <b>IA, open source, observabilidade, mensageria, comunicação, banco de dados e segurança</b>: os blocos que os desafios de system design mais pedem.</p>
     </div>
+    <p class="link-hint" id="map-link-hint">Nome com <b>↗</b> abre a <b>página oficial do serviço</b> na própria nuvem, numa aba nova. Documentação, blogs e comparativos oficiais ficam em <button type="button" class="hint-link" data-go-ref="referencias">Referências →</button></p>
     <div class="searchrow">
       <input id="map-search" type="search" placeholder="Buscar serviço… ex.: bedrock, ses, cognito, fila, waf, banco" aria-label="Buscar serviço">
       <div class="chips" id="map-chips"></div>
@@ -1684,6 +1734,7 @@ footer .version-btn{font-size:12.5px}
       <h2>Tabela de serviços equivalentes</h2>
       <p>As equivalências aproximadas entre AWS e Azure, numa tabela só para consultar (e imprimir). O conceito é o mesmo dos dois lados — os detalhes de cada serviço é que mudam. Numa próxima etapa, o <b>Google Cloud</b> entra aqui como a terceira coluna.</p>
     </div>
+    <p class="link-hint" id="table-link-hint">Nome com <b>↗</b> abre a <b>página oficial do serviço</b> na AWS ou na Azure, numa aba nova.</p>
     <div class="table-tools">
       <input id="table-search" type="search" placeholder="Filtrar na tabela… ex.: fila, banco, kubernetes" aria-label="Filtrar na tabela">
       <span class="count" id="table-count"></span>
@@ -1738,10 +1789,24 @@ footer .version-btn{font-size:12.5px}
     <div class="cheat-grid" id="cheat-grid"></div>
   </section>
 
+  <!-- ============ RESUMOS · REFERÊNCIAS ============ -->
+  <section class="view" id="view-referencias">
+    <div class="sec-head">
+      <h2>Referências</h2>
+      <p>As fontes por trás do Rosetta Cloud: comparativos oficiais entre nuvens, documentação e centros de arquitetura da <b>AWS</b>, da <b>Azure</b> e do <b>Google Cloud</b>, os <b>blogs</b> onde cada serviço é anunciado e explicado, e a documentação dos projetos <b>open source</b> que rodam igual em qualquer nuvem. Tudo abre numa aba nova.</p>
+    </div>
+    <div class="ref-search">
+      <input id="ref-search" type="search" placeholder="Buscar referência… ex.: blog, kubernetes, arquitetura, comparativo" aria-label="Buscar referência">
+      <span class="ref-count" id="ref-count"></span>
+    </div>
+    <div id="ref-list"></div>
+    <div class="note" id="ref-note"><b>Regra de bolso:</b> para saber o que um serviço <i>faz</i>, a página oficial — o <b>↗</b> ao lado do nome, no mapa, na tabela e nas lições — basta. Para saber <i>como montar</i> com ele, vá ao centro de arquitetura e ao blog da nuvem: é lá que os padrões e as novidades aparecem primeiro.</div>
+  </section>
+
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, dois nomes.</span>
-    <span>Para aprofundar: <a href="https://devopsity.com/blog/aws-vs-azure-a-detailed-comparison-of-container-deployment-strategies/" target="_blank" rel="noopener">comparativo de containers AWS × Azure</a> · visual inspirado em <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a></span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button></span>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.2 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a></span>
   </footer>
 </main>
@@ -2297,6 +2362,120 @@ var CHEAT=[
  {title:"Observabilidade (AWS CloudWatch/X-Ray ⇄ Azure Monitor)",code:"<span class='cm'># logs, traces e alertas</span>\n<span class='ca'>aws logs tail</span> /aws/lambda/confirma --follow\n<span class='ca'>aws xray get-trace-summaries</span> …\n<span class='ca'>aws cloudwatch describe-alarms</span> \\\n  --state-value ALARM\n<span class='cm'># na Azure: logs e alertas</span>\n<span class='cz'>az monitor log-analytics workspace list</span> \\\n  --output table\n<span class='cz'>az monitor metrics alert list</span> \\\n  --resource-group rg-loja --output table"}
 ];
 
+/* ================= links oficiais dos serviços =================
+   Nome do serviço -> página oficial na própria nuvem (produto ou docs).
+   Usado no mapa, na tabela, nas lições, nas plantas, no bônus e no quiz. */
+var SVC_LINKS={
+ aws:{
+  "ALB":"https://aws.amazon.com/elasticloadbalancing/","API Gateway":"https://aws.amazon.com/api-gateway/","API Gateway (WebSocket)":"https://aws.amazon.com/api-gateway/",
+  "Amazon Managed Grafana":"https://aws.amazon.com/grafana/","Aurora":"https://aws.amazon.com/rds/aurora/","Bedrock":"https://aws.amazon.com/bedrock/",
+  "Bedrock (Agents)":"https://aws.amazon.com/bedrock/agents/","Bedrock Agents":"https://aws.amazon.com/bedrock/agents/","Bedrock Guardrails":"https://aws.amazon.com/bedrock/guardrails/",
+  "Bedrock Knowledge Bases":"https://aws.amazon.com/bedrock/knowledge-bases/","CloudFormation":"https://aws.amazon.com/cloudformation/","CloudFront":"https://aws.amazon.com/cloudfront/",
+  "CloudTrail":"https://aws.amazon.com/cloudtrail/","CloudWatch":"https://aws.amazon.com/cloudwatch/","CloudWatch Alarms":"https://aws.amazon.com/cloudwatch/",
+  "CloudWatch Logs":"https://aws.amazon.com/cloudwatch/","CodePipeline":"https://aws.amazon.com/codepipeline/","Cognito":"https://aws.amazon.com/cognito/",
+  "Comprehend":"https://aws.amazon.com/comprehend/","Direct Connect":"https://aws.amazon.com/directconnect/","DynamoDB":"https://aws.amazon.com/dynamodb/",
+  "EBS":"https://aws.amazon.com/ebs/","EC2":"https://aws.amazon.com/ec2/","ECR":"https://aws.amazon.com/ecr/",
+  "ECS":"https://aws.amazon.com/ecs/","EFS":"https://aws.amazon.com/efs/","EKS":"https://aws.amazon.com/eks/",
+  "EKS (workers)":"https://aws.amazon.com/eks/","ELB":"https://aws.amazon.com/elasticloadbalancing/","ElastiCache":"https://aws.amazon.com/elasticache/",
+  "ElastiCache (Redis)":"https://aws.amazon.com/elasticache/","Elastic Beanstalk":"https://aws.amazon.com/elasticbeanstalk/","EventBridge":"https://aws.amazon.com/eventbridge/",
+  "Fargate":"https://aws.amazon.com/fargate/","Glue":"https://aws.amazon.com/glue/","Grafana":"https://aws.amazon.com/grafana/",
+  "GuardDuty":"https://aws.amazon.com/guardduty/","IAM":"https://aws.amazon.com/iam/","KMS":"https://aws.amazon.com/kms/",
+  "Kinesis":"https://aws.amazon.com/kinesis/","Lambda":"https://aws.amazon.com/lambda/","Location Service":"https://aws.amazon.com/location/",
+  "MSK":"https://aws.amazon.com/msk/","Managed Prometheus":"https://aws.amazon.com/prometheus/","NLB":"https://aws.amazon.com/elasticloadbalancing/",
+  "OpenSearch":"https://aws.amazon.com/opensearch-service/","Polly":"https://aws.amazon.com/polly/","RDS":"https://aws.amazon.com/rds/",
+  "RDS (writer)":"https://aws.amazon.com/rds/","RDS MySQL":"https://aws.amazon.com/rds/mysql/","RDS PostgreSQL":"https://aws.amazon.com/rds/postgresql/",
+  "RDS SQL Server":"https://aws.amazon.com/rds/sqlserver/","RDS read replica":"https://aws.amazon.com/rds/","Redshift":"https://aws.amazon.com/redshift/",
+  "Rekognition":"https://aws.amazon.com/rekognition/","Rekognition (rostos)":"https://aws.amazon.com/rekognition/","Route 53":"https://aws.amazon.com/route53/",
+  "S3":"https://aws.amazon.com/s3/","SES":"https://aws.amazon.com/ses/","SNS":"https://aws.amazon.com/sns/",
+  "SNS (push)":"https://aws.amazon.com/sns/","SQS":"https://aws.amazon.com/sqs/","SageMaker":"https://aws.amazon.com/sagemaker/",
+  "Secrets Manager":"https://aws.amazon.com/secrets-manager/","Textract":"https://aws.amazon.com/textract/","Transcribe":"https://aws.amazon.com/transcribe/",
+  "Translate":"https://aws.amazon.com/translate/","VPC":"https://aws.amazon.com/vpc/","WAF":"https://aws.amazon.com/waf/",
+  "X-Ray":"https://aws.amazon.com/xray/","pod EKS":"https://aws.amazon.com/eks/"
+ },
+ azure:{
+  "Azure Virtual Machines":"https://azure.microsoft.com/en-us/products/virtual-machines","Event Hubs (endpoint Kafka)":"https://azure.microsoft.com/en-us/products/event-hubs",
+  "ACI":"https://azure.microsoft.com/en-us/products/container-instances","ACR":"https://azure.microsoft.com/en-us/products/container-registry","AI Content Safety":"https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety",
+  "AI Document Intelligence":"https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence","AI Face":"https://learn.microsoft.com/en-us/azure/ai-services/face/overview-identity","AI Language":"https://azure.microsoft.com/en-us/products/ai-services/ai-language",
+  "AI Search":"https://azure.microsoft.com/en-us/products/ai-services/ai-search","AI Search (vetores)":"https://azure.microsoft.com/en-us/products/ai-services/ai-search","AI Speech":"https://azure.microsoft.com/en-us/products/ai-services/ai-speech",
+  "AI Translator":"https://azure.microsoft.com/en-us/products/ai-services/ai-translator","AI Vision":"https://azure.microsoft.com/en-us/products/ai-services/ai-vision","AKS":"https://azure.microsoft.com/en-us/products/kubernetes-service",
+  "AKS (workers)":"https://azure.microsoft.com/en-us/products/kubernetes-service","API Management":"https://azure.microsoft.com/en-us/products/api-management","ARM":"https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/overview",
+  "Activity Log":"https://learn.microsoft.com/en-us/azure/azure-monitor/essentials/activity-log","App Gateway":"https://azure.microsoft.com/en-us/products/application-gateway","App Service":"https://azure.microsoft.com/en-us/products/app-service",
+  "Application Gateway":"https://azure.microsoft.com/en-us/products/application-gateway","Application Insights":"https://azure.microsoft.com/en-us/products/monitor","Azure AI Document Intelligence":"https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence",
+  "Azure AI Face":"https://learn.microsoft.com/en-us/azure/ai-services/face/overview-identity","Azure AI Language":"https://azure.microsoft.com/en-us/products/ai-services/ai-language","Azure AI Search":"https://azure.microsoft.com/en-us/products/ai-services/ai-search",
+  "Azure AI Search (vetores)":"https://azure.microsoft.com/en-us/products/ai-services/ai-search","Azure AI Speech":"https://azure.microsoft.com/en-us/products/ai-services/ai-speech","Azure AI Translator":"https://azure.microsoft.com/en-us/products/ai-services/ai-translator",
+  "Azure AI Vision":"https://azure.microsoft.com/en-us/products/ai-services/ai-vision","Azure App Service":"https://azure.microsoft.com/en-us/products/app-service","Azure Application Insights":"https://azure.microsoft.com/en-us/products/monitor",
+  "Azure Cache for Redis":"https://azure.microsoft.com/en-us/products/cache","Azure Communication Services":"https://azure.microsoft.com/en-us/products/communication-services","Azure Container Apps":"https://azure.microsoft.com/en-us/products/container-apps",
+  "Azure Cosmos DB for PostgreSQL":"https://learn.microsoft.com/en-us/azure/cosmos-db/postgresql/","Azure DNS":"https://azure.microsoft.com/en-us/products/dns","Azure Database for MySQL":"https://azure.microsoft.com/en-us/products/mysql",
+  "Azure Database for PostgreSQL":"https://azure.microsoft.com/en-us/products/postgresql","Azure Files":"https://azure.microsoft.com/en-us/products/storage/files","Azure Front Door":"https://azure.microsoft.com/en-us/products/frontdoor",
+  "Azure Functions":"https://azure.microsoft.com/en-us/products/functions","Azure Key Vault":"https://azure.microsoft.com/en-us/products/key-vault","Azure Key Vault (chaves)":"https://azure.microsoft.com/en-us/products/key-vault",
+  "Azure Load Balancer":"https://azure.microsoft.com/en-us/products/load-balancer","Azure Machine Learning":"https://azure.microsoft.com/en-us/products/machine-learning","Azure Managed Grafana":"https://azure.microsoft.com/en-us/products/managed-grafana",
+  "Azure Maps":"https://azure.microsoft.com/en-us/products/azure-maps","Azure Monitor":"https://azure.microsoft.com/en-us/products/monitor","Azure Monitor Alerts":"https://azure.microsoft.com/en-us/products/monitor",
+  "Azure Monitor Logs":"https://azure.microsoft.com/en-us/products/monitor","Azure Monitor Prometheus":"https://azure.microsoft.com/en-us/products/monitor","Azure Notification Hubs":"https://azure.microsoft.com/en-us/products/notification-hubs",
+  "Azure OpenAI":"https://azure.microsoft.com/en-us/products/ai-services/openai-service","Azure Pipelines":"https://azure.microsoft.com/en-us/products/devops/pipelines","Azure SQL":"https://azure.microsoft.com/en-us/products/azure-sql/database",
+  "Azure SQL (primário)":"https://azure.microsoft.com/en-us/products/azure-sql/database","Azure SQL (read scale)":"https://azure.microsoft.com/en-us/products/azure-sql/database","Azure SQL + Database":"https://azure.microsoft.com/en-us/products/azure-sql/database",
+  "Azure SQL Database":"https://azure.microsoft.com/en-us/products/azure-sql/database","Azure VM":"https://azure.microsoft.com/en-us/products/virtual-machines","Azure WAF":"https://azure.microsoft.com/en-us/products/web-application-firewall",
+  "Azure Web PubSub":"https://azure.microsoft.com/en-us/products/web-pubsub","Bicep":"https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview","Blob Storage":"https://azure.microsoft.com/en-us/products/storage/blobs",
+  "Cache for Redis":"https://azure.microsoft.com/en-us/products/cache","Communication Services":"https://azure.microsoft.com/en-us/products/communication-services","Container Apps":"https://azure.microsoft.com/en-us/products/container-apps",
+  "Cosmos DB":"https://azure.microsoft.com/en-us/products/cosmos-db","Data Factory":"https://azure.microsoft.com/en-us/products/data-factory","Database for MySQL":"https://azure.microsoft.com/en-us/products/mysql",
+  "Database for PostgreSQL":"https://azure.microsoft.com/en-us/products/postgresql","Defender for Cloud":"https://azure.microsoft.com/en-us/products/defender-for-cloud","Entra External ID":"https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-external-id",
+  "Entra ID":"https://www.microsoft.com/en-us/security/business/microsoft-entra","Event Grid":"https://azure.microsoft.com/en-us/products/event-grid","Event Hubs":"https://azure.microsoft.com/en-us/products/event-hubs",
+  "Event Hubs (Kafka)":"https://azure.microsoft.com/en-us/products/event-hubs","ExpressRoute":"https://azure.microsoft.com/en-us/products/expressroute","Front Door":"https://azure.microsoft.com/en-us/products/frontdoor",
+  "Functions":"https://azure.microsoft.com/en-us/products/functions","Grafana":"https://azure.microsoft.com/en-us/products/managed-grafana","Key Vault":"https://azure.microsoft.com/en-us/products/key-vault",
+  "Key Vault (chaves)":"https://azure.microsoft.com/en-us/products/key-vault","LB":"https://azure.microsoft.com/en-us/products/load-balancer","Load Balancer":"https://azure.microsoft.com/en-us/products/load-balancer",
+  "Machine Learning":"https://azure.microsoft.com/en-us/products/machine-learning","Managed Disks":"https://azure.microsoft.com/en-us/products/storage/disks","Microsoft Defender for Cloud":"https://azure.microsoft.com/en-us/products/defender-for-cloud",
+  "Microsoft Entra External ID":"https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-external-id","Microsoft Entra ID":"https://www.microsoft.com/en-us/security/business/microsoft-entra","Monitor Alerts":"https://azure.microsoft.com/en-us/products/monitor",
+  "Monitor Logs":"https://azure.microsoft.com/en-us/products/monitor","Monitor Prometheus":"https://azure.microsoft.com/en-us/products/monitor","Notification Hubs":"https://azure.microsoft.com/en-us/products/notification-hubs",
+  "Queue Storage":"https://azure.microsoft.com/en-us/products/storage/queues","RBAC":"https://learn.microsoft.com/en-us/azure/role-based-access-control/overview","Service Bus":"https://azure.microsoft.com/en-us/products/service-bus",
+  "Synapse Analytics":"https://azure.microsoft.com/en-us/products/synapse-analytics","VM":"https://azure.microsoft.com/en-us/products/virtual-machines","VNet":"https://azure.microsoft.com/en-us/products/virtual-network",
+  "Virtual Machines":"https://azure.microsoft.com/en-us/products/virtual-machines","pod AKS":"https://azure.microsoft.com/en-us/products/kubernetes-service"
+ },
+ gcp:{
+  "AlloyDB":"https://cloud.google.com/alloydb","Apigee":"https://cloud.google.com/apigee","Artifact Registry":"https://cloud.google.com/artifact-registry",
+  "BigQuery":"https://cloud.google.com/bigquery","Cloud Armor":"https://cloud.google.com/armor","Cloud Audit Logs":"https://cloud.google.com/logging",
+  "Cloud Build":"https://cloud.google.com/build","Cloud CDN":"https://cloud.google.com/cdn","Cloud DNS":"https://cloud.google.com/dns",
+  "Cloud IAM":"https://cloud.google.com/iam","Cloud KMS":"https://cloud.google.com/kms","Cloud Load Balancing":"https://cloud.google.com/load-balancing",
+  "Cloud Logging":"https://cloud.google.com/logging","Cloud Monitoring":"https://cloud.google.com/monitoring","Cloud Monitoring Alerts":"https://cloud.google.com/monitoring",
+  "Cloud Run":"https://cloud.google.com/run","Cloud Run functions":"https://cloud.google.com/functions","Cloud SQL":"https://cloud.google.com/sql",
+  "Cloud SQL MySQL":"https://cloud.google.com/sql/mysql","Cloud SQL SQL Server":"https://cloud.google.com/sql/sqlserver","Cloud Spanner":"https://cloud.google.com/spanner",
+  "Cloud Storage":"https://cloud.google.com/storage","Cloud Tasks":"https://cloud.google.com/tasks","Cloud Trace":"https://cloud.google.com/trace",
+  "Cloud Translation":"https://cloud.google.com/translate","Compute Engine":"https://cloud.google.com/compute","Document AI":"https://cloud.google.com/document-ai",
+  "Eventarc":"https://cloud.google.com/eventarc","Filestore":"https://cloud.google.com/filestore","Firebase Authentication":"https://firebase.google.com/products/auth",
+  "Firebase Cloud Messaging":"https://firebase.google.com/products/cloud-messaging","Firestore":"https://cloud.google.com/firestore","GKE":"https://cloud.google.com/kubernetes-engine",
+  "Managed Kafka":"https://cloud.google.com/products/managed-service-for-apache-kafka","Managed Prometheus":"https://cloud.google.com/stackdriver/docs/managed-prometheus","Memorystore":"https://cloud.google.com/memorystore",
+  "Natural Language AI":"https://cloud.google.com/natural-language","Persistent Disk":"https://cloud.google.com/persistent-disk","Pub/Sub":"https://cloud.google.com/pubsub",
+  "Secret Manager":"https://cloud.google.com/secret-manager","Security Command Center":"https://cloud.google.com/security-command-center","Speech-to-Text":"https://cloud.google.com/speech-to-text",
+  "Terraform":"https://cloud.google.com/terraform","Text-to-Speech":"https://cloud.google.com/text-to-speech","VPC":"https://cloud.google.com/vpc",
+  "Vertex AI":"https://cloud.google.com/vertex-ai","Vertex AI (treino)":"https://cloud.google.com/vertex-ai","Vertex AI Search":"https://cloud.google.com/vertex-ai-search",
+  "Vision AI":"https://cloud.google.com/vision","Vision AI (rostos)":"https://cloud.google.com/vision"
+ }
+};
+var SVC_CLOUD_LABEL={aws:"AWS",azure:"Azure",gcp:"Google Cloud"};
+function svcUrl(cloud,name){
+  var map=SVC_LINKS[cloud]||{};
+  if(map[name])return map[name];
+  var parts=name.split(/\s*(?:\+|\/|→)\s*/);
+  for(var i=0;i<parts.length;i++){if(map[parts[i].trim()])return map[parts[i].trim()]}
+  return null;
+}
+function svcAnchor(cloud,name,url){
+  var prefix=name.indexOf(SVC_CLOUD_LABEL[cloud])===0?"":SVC_CLOUD_LABEL[cloud]+" ";
+  var label=prefix+name+": "+t("página oficial","official page");
+  return '<a class="svc-link" href="'+url+'" target="_blank" rel="noopener" title="'+label+'" aria-label="'+label+'">'+
+    esc(name)+'<span class="ext" aria-hidden="true">↗</span></a>';
+}
+function svcLink(cloud,name){
+  var map=SVC_LINKS[cloud]||{};
+  if(map[name])return svcAnchor(cloud,name,map[name]);
+  var tokens=name.split(/(\s*(?:\+|\/|→)\s*)/);
+  var linked=false;
+  var out=tokens.map(function(tok){
+    var key=tok.trim();
+    if(map[key]){linked=true;return svcAnchor(cloud,key,map[key])}
+    return esc(tok);
+  }).join("");
+  return linked?out:esc(name);
+}
+
 /* ================= estado ================= */
 var cur={lesson:0,step:0};
 var $=function(id){return document.getElementById(id)};
@@ -2336,7 +2515,8 @@ var AREAS={
   resumos:{label:"Resumos",items:[
     {view:"mapa",label:"Mapa das 3 nuvens"},
     {view:"tabela",label:"Tabela completa"},
-    {view:"cheat",label:"Cheat sheet CLI"}]}
+    {view:"cheat",label:"Cheat sheet CLI"},
+    {view:"referencias",label:"Referências"}]}
 };
 var currentArea="inicio",currentItem=AREAS.inicio.items[0];
 var lastItemByArea={};
@@ -2375,6 +2555,7 @@ function activateItem(areaKey,item){
   if(item.view==="animacao"){enterAnim()}else{pauseAnim()}
   if(item.view==="systemdesign"){enterSd()}else{pauseSd()}
   if(item.view==="curso")renderCourse();
+  if(item.view==="referencias")renderRefs();
   renderSidebar();
   window.scrollTo({top:0,behavior:"smooth"});
 }
@@ -2771,8 +2952,8 @@ function renderPlanta(){
       return (i?'<span class="planta-arrow" aria-hidden="true">→</span>':"")+
         '<article class="planta-block"><span class="pb-step">'+t("Bloco","Block")+' '+(i+1)+'</span>'+
         '<b>'+b.role+'</b><p class="pb-what">'+b.what+'</p>'+
-        '<div class="pb-svc aws"><small>AWS</small>'+b.aws+'</div>'+
-        '<div class="pb-svc azure"><small>Azure</small>'+b.azure+'</div>'+
+        '<div class="pb-svc aws"><small>AWS</small>'+svcLink("aws",b.aws)+'</div>'+
+        '<div class="pb-svc azure"><small>Azure</small>'+svcLink("azure",b.azure)+'</div>'+
         '<div class="pb-svc gcp"><small>Google Cloud</small>'+t("em breve","coming soon")+'</div></article>';
     }).join("")+'</div>'+
     '<div class="planta-notes">'+
@@ -2821,8 +3002,12 @@ function renderLesson(){
     s.scene==="aws" ? t("● rodando na AWS","● running on AWS") :
     s.scene==="azure" ? t("● rodando na Azure","● running on Azure") :
     s.scene==="both" ? t("● funciona dos dois lados","● works on both sides") : t("● no ar, recebendo tráfego","● live, receiving traffic");
-  $("aws-name").textContent=l.aws.name; $("aws-full").textContent=l.aws.full;
-  $("azure-name").textContent=l.azure.name; $("azure-full").textContent=l.azure.full;
+  $("aws-name").innerHTML=svcLink("aws",l.aws.name); $("aws-full").textContent=l.aws.full;
+  $("azure-name").innerHTML=svcLink("azure",l.azure.name); $("azure-full").textContent=l.azure.full;
+  $("aws-official").href=svcUrl("aws",l.aws.name)||"https://aws.amazon.com/";
+  $("aws-official").textContent=t("página oficial na AWS ↗","official page on AWS ↗");
+  $("azure-official").href=svcUrl("azure",l.azure.name)||"https://azure.microsoft.com/";
+  $("azure-official").textContent=t("página oficial na Azure ↗","official page on Azure ↗");
   $("aws-traits").innerHTML=l.aws.traits.map(function(t){return "<li>"+t+"</li>"}).join("");
   $("azure-traits").innerHTML=l.azure.traits.map(function(t){return "<li>"+t+"</li>"}).join("");
   $("card-aws").classList.toggle("active",s.scene==="aws"||s.scene==="both"||s.scene==="live");
@@ -2898,11 +3083,11 @@ function renderMap(){
     rows.map(function(m){
       var link = m.lesson!=null ? ' <a href="#" data-lesson="'+m.lesson+'" style="color:var(--teal-dark);font-weight:800;white-space:nowrap">'+t("ver lição →","see lesson →")+'</a>' : "";
       return '<div class="map-row"><span class="cat">'+m.cat+'</span>'+
-        '<span class="svc a"><span class="cloud-tag">AWS</span>'+m.aws+'<small>'+m.awsSub+'</small></span>'+
+        '<span class="svc a"><span class="cloud-tag">AWS</span>'+svcLink("aws",m.aws)+'<small>'+m.awsSub+'</small></span>'+
         '<span class="eqc eq1">=</span>'+
-        '<span class="svc z"><span class="cloud-tag">Azure</span>'+m.azure+'<small>'+m.azureSub+'</small></span>'+
+        '<span class="svc z"><span class="cloud-tag">Azure</span>'+svcLink("azure",m.azure)+'<small>'+m.azureSub+'</small></span>'+
         '<span class="eqc eq2">=</span>'+
-        '<span class="svc g"><span class="cloud-tag">Google Cloud</span>'+m.gcp+'<small>'+m.gcpSub+'</small></span>'+
+        '<span class="svc g"><span class="cloud-tag">Google Cloud</span>'+svcLink("gcp",m.gcp)+'<small>'+m.gcpSub+'</small></span>'+
         '<span class="what">'+m.what+link+'</span></div>';
     }).join("");
   $("map-table").querySelectorAll("a[data-lesson]").forEach(function(a){
@@ -2976,8 +3161,8 @@ function renderTable(){
   });
   $("eq-table-body").innerHTML=rows.map(function(r){
     return '<tr><td class="cat">'+esc(tableCat(r))+'</td>'+
-      '<td class="svc a">'+esc(r[1])+'</td>'+
-      '<td class="svc z"><span class="arrow" aria-hidden="true">⇄</span>'+esc(r[2])+'</td></tr>';
+      '<td class="svc a">'+svcLink("aws",r[1])+'</td>'+
+      '<td class="svc z"><span class="arrow" aria-hidden="true">⇄</span>'+svcLink("azure",r[2])+'</td></tr>';
   }).join("");
   $("eq-table-empty").hidden=rows.length>0;
   $("table-count").textContent=rows.length+t(" de "," of ")+TABLE.length+t(" equivalências"," equivalences");
@@ -3049,7 +3234,7 @@ function renderQuiz(){
         else if(x===b){x.classList.add("wrong");x.querySelector(".mark").textContent="✗"}
       });
       var why=$("quiz-why");
-      why.innerHTML=(right?t("<b>Isso.</b> ","<b>Exactly.</b> "):t("<b>Quase.</b> ","<b>Close.</b> "))+"<b>"+m.aws+"</b> ⇄ <b>"+m.azure+"</b> — "+lm.what;
+      why.innerHTML=(right?t("<b>Isso.</b> ","<b>Exactly.</b> "):t("<b>Quase.</b> ","<b>Close.</b> "))+"<b>"+svcLink("aws",m.aws)+"</b> ⇄ <b>"+svcLink("azure",m.azure)+"</b> — "+lm.what;
       why.classList.add("on");
       $("quiz-next").style.display="";
     });
@@ -3078,6 +3263,267 @@ function renderCheat(){
     });
   });
 }
+
+
+/* ================= referências ================= */
+var REF_GROUPS=[
+ {id:"comparativos",
+  title:{pt:"Comparativos oficiais entre nuvens",en:"Official cross-cloud comparisons",es:"Comparativos oficiales entre nubes"},
+  desc:{pt:"As próprias nuvens publicam a tradução dos serviços uma da outra — a fonte primária por trás do mapa e da tabela daqui.",
+        en:"The clouds themselves publish the translation of each other’s services — the primary source behind the map and table here.",
+        es:"Las propias nubes publican la traducción de los servicios unas de otras — la fuente primaria detrás del mapa y la tabla de aquí."}},
+ {id:"aws",
+  title:{pt:"AWS — documentação e arquitetura",en:"AWS — docs and architecture",es:"AWS — documentación y arquitectura"},
+  desc:{pt:"Para aprofundar em cada serviço da AWS e em como combiná-los sem cair nas armadilhas clássicas.",
+        en:"To go deeper into each AWS service and how to combine them without falling into the classic traps.",
+        es:"Para profundizar en cada servicio de AWS y en cómo combinarlos sin caer en las trampas clásicas."}},
+ {id:"azure",
+  title:{pt:"Azure — documentação e arquitetura",en:"Azure — docs and architecture",es:"Azure — documentación y arquitectura"},
+  desc:{pt:"O Microsoft Learn concentra a documentação, os padrões de arquitetura e o treinamento oficial da Azure.",
+        en:"Microsoft Learn holds Azure’s documentation, architecture patterns and official training.",
+        es:"Microsoft Learn concentra la documentación, los patrones de arquitectura y el entrenamiento oficial de Azure."}},
+ {id:"gcp",
+  title:{pt:"Google Cloud — documentação e arquitetura",en:"Google Cloud — docs and architecture",es:"Google Cloud — documentación y arquitectura"},
+  desc:{pt:"A terceira nuvem do mapa: documentação, centro de arquitetura e trilhas de estudo do Google Cloud.",
+        en:"The third cloud in the map: Google Cloud documentation, architecture center and study paths.",
+        es:"La tercera nube del mapa: documentación, centro de arquitectura y rutas de estudio de Google Cloud."}},
+ {id:"blogs",
+  title:{pt:"Blogs que acompanham os serviços",en:"Blogs that track the services",es:"Blogs que siguen los servicios"},
+  desc:{pt:"É nos blogs oficiais que um serviço novo é anunciado, explicado e mostrado em uso real — antes de virar capítulo de curso.",
+        en:"Official blogs are where a new service is announced, explained and shown in real use — before it becomes a course chapter.",
+        es:"En los blogs oficiales un servicio nuevo se anuncia, se explica y se muestra en uso real — antes de convertirse en capítulo de curso."}},
+ {id:"livros",
+  title:{pt:"Livros para ir além do dicionário",en:"Books to go beyond the dictionary",es:"Libros para ir más allá del diccionario"},
+  desc:{pt:"Os clássicos por trás dos conceitos que as lições e as plantas usam: dados distribuídos, system design, confiabilidade e microsserviços.",
+        en:"The classics behind the concepts the lessons and blueprints use: distributed data, system design, reliability and microservices.",
+        es:"Los clásicos detrás de los conceptos que usan las lecciones y los planos: datos distribuidos, system design, confiabilidad y microservicios."}},
+ {id:"oss",
+  title:{pt:"Open source e padrões",en:"Open source and standards",es:"Open source y estándares"},
+  desc:{pt:"A documentação dos projetos que rodam igual nas três nuvens — a pasta Open Source, direto na fonte.",
+        en:"Docs for the projects that run the same in all three clouds — the Open Source folder, straight from the source.",
+        es:"La documentación de los proyectos que funcionan igual en las tres nubes — la carpeta Open Source, directo en la fuente."}},
+ {id:"inspirado",
+  title:{pt:"Inspirado por",en:"Inspired by",es:"Inspirado en"},
+  desc:{pt:"O nome vem da Pedra de Roseta — o mesmo texto em três escritas. O formato de curso, com lições animadas passo a passo, foi inspirado por:",
+        en:"The name comes from the Rosetta Stone — the same text in three scripts. The course format, with step-by-step animated lessons, was inspired by:",
+        es:"El nombre viene de la Piedra de Rosetta — el mismo texto en tres escrituras. El formato de curso, con lecciones animadas paso a paso, fue inspirado en:"}}
+];
+function ref(g,tag,label,title,url,pt,en,es){
+  return {g:g,tag:tag,label:label,title:title,url:url,desc:{pt:pt,en:en,es:es}};
+}
+var REFS=[
+ ref("comparativos","azure","Azure","AWS to Azure services comparison — Microsoft Learn",
+  "https://learn.microsoft.com/en-us/azure/architecture/aws-professional/",
+  "A tabela oficial da Microsoft traduzindo serviço a serviço da AWS para a Azure, por categoria.",
+  "Microsoft’s official table translating AWS services to Azure, service by service, by category.",
+  "La tabla oficial de Microsoft que traduce servicio a servicio de AWS a Azure, por categoría."),
+ ref("comparativos","gcp","Google Cloud","Compare AWS and Azure services to Google Cloud",
+  "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+  "O comparativo oficial do Google: o mesmo bloco nas três nuvens, lado a lado.",
+  "Google’s official comparison: the same block in all three clouds, side by side.",
+  "El comparativo oficial de Google: el mismo bloque en las tres nubes, lado a lado."),
+ ref("comparativos","blog","Blog","AWS vs Azure: container deployment strategies compared — DevOpsity",
+  "https://devopsity.com/blog/aws-vs-azure-a-detailed-comparison-of-container-deployment-strategies/",
+  "Comparativo detalhado das estratégias de containers nos dois lados: EKS, AKS, ECS, Container Apps e afins.",
+  "A detailed comparison of container strategies on both sides: EKS, AKS, ECS, Container Apps and kin.",
+  "Comparativo detallado de las estrategias de contenedores en ambos lados: EKS, AKS, ECS, Container Apps y afines."),
+ ref("aws","aws","AWS","AWS Documentation","https://docs.aws.amazon.com/",
+  "A documentação de todos os serviços da AWS, com guias, referência de API e exemplos.",
+  "Documentation for every AWS service, with guides, API reference and examples.",
+  "La documentación de todos los servicios de AWS, con guías, referencia de API y ejemplos."),
+ ref("aws","aws","AWS","AWS Architecture Center","https://aws.amazon.com/architecture/",
+  "Arquiteturas de referência e diagramas prontos para os sistemas mais comuns.",
+  "Reference architectures and ready-made diagrams for the most common systems.",
+  "Arquitecturas de referencia y diagramas listos para los sistemas más comunes."),
+ ref("aws","aws","AWS","AWS Well-Architected Framework","https://aws.amazon.com/architecture/well-architected/",
+  "Os pilares de uma boa arquitetura na AWS: excelência operacional, segurança, confiabilidade, performance e custo.",
+  "The pillars of a good AWS architecture: operational excellence, security, reliability, performance and cost.",
+  "Los pilares de una buena arquitectura en AWS: excelencia operacional, seguridad, confiabilidad, rendimiento y costo."),
+ ref("aws","aws","AWS","AWS Prescriptive Guidance","https://docs.aws.amazon.com/prescriptive-guidance/latest/patterns/welcome.html",
+  "Padrões testados de migração e modernização, com passo a passo e código.",
+  "Battle-tested migration and modernization patterns, with step-by-step guides and code.",
+  "Patrones probados de migración y modernización, con paso a paso y código."),
+ ref("aws","aws","AWS","AWS Skill Builder","https://skillbuilder.aws/",
+  "Os cursos e laboratórios oficiais da AWS, do fundamentos às certificações.",
+  "AWS’s official courses and labs, from fundamentals to certifications.",
+  "Los cursos y laboratorios oficiales de AWS, de los fundamentos a las certificaciones."),
+ ref("azure","azure","Azure","Microsoft Learn — Azure","https://learn.microsoft.com/en-us/azure/",
+  "A documentação de todos os serviços da Azure, com tutoriais e referência.",
+  "Documentation for every Azure service, with tutorials and reference.",
+  "La documentación de todos los servicios de Azure, con tutoriales y referencia."),
+ ref("azure","azure","Azure","Azure Architecture Center","https://learn.microsoft.com/en-us/azure/architecture/",
+  "Padrões de arquitetura, guias de design e arquiteturas de referência da Azure.",
+  "Azure architecture patterns, design guides and reference architectures.",
+  "Patrones de arquitectura, guías de diseño y arquitecturas de referencia de Azure."),
+ ref("azure","azure","Azure","Azure Well-Architected Framework","https://learn.microsoft.com/en-us/azure/well-architected/",
+  "Os pilares de uma boa arquitetura na Azure, com avaliações guiadas por carga de trabalho.",
+  "The pillars of a good Azure architecture, with guided workload assessments.",
+  "Los pilares de una buena arquitectura en Azure, con evaluaciones guiadas por carga de trabajo."),
+ ref("azure","azure","Azure","Cloud Adoption Framework","https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/",
+  "O caminho da Microsoft para adotar a nuvem: estratégia, plano, prontidão e governança.",
+  "Microsoft’s path to cloud adoption: strategy, plan, readiness and governance.",
+  "El camino de Microsoft para adoptar la nube: estrategia, plan, preparación y gobernanza."),
+ ref("azure","azure","Azure","Microsoft Learn — treinamento Azure","https://learn.microsoft.com/en-us/training/azure/",
+  "Trilhas gratuitas e preparação oficial para as certificações da Azure.",
+  "Free learning paths and official preparation for Azure certifications.",
+  "Rutas gratuitas y preparación oficial para las certificaciones de Azure."),
+ ref("gcp","gcp","Google Cloud","Google Cloud Documentation","https://docs.cloud.google.com/docs",
+  "A documentação de todos os serviços do Google Cloud.",
+  "Documentation for every Google Cloud service.",
+  "La documentación de todos los servicios de Google Cloud."),
+ ref("gcp","gcp","Google Cloud","Google Cloud Architecture Center","https://docs.cloud.google.com/architecture",
+  "Arquiteturas de referência e guias de design do Google Cloud.",
+  "Google Cloud reference architectures and design guides.",
+  "Arquitecturas de referencia y guías de diseño de Google Cloud."),
+ ref("gcp","gcp","Google Cloud","Google Cloud Architecture Framework","https://docs.cloud.google.com/architecture/framework",
+  "As recomendações do Google para desenhar sistemas seguros, confiáveis e econômicos.",
+  "Google’s recommendations for designing secure, reliable and cost-effective systems.",
+  "Las recomendaciones de Google para diseñar sistemas seguros, confiables y económicos."),
+ ref("gcp","gcp","Google Cloud","Google Cloud Skills Boost","https://www.skills.google/",
+  "Laboratórios práticos e trilhas oficiais de estudo do Google Cloud.",
+  "Hands-on labs and official Google Cloud study paths.",
+  "Laboratorios prácticos y rutas oficiales de estudio de Google Cloud."),
+ ref("blogs","blog","Blog · AWS","AWS News Blog","https://aws.amazon.com/blogs/aws/",
+  "Onde cada serviço e recurso novo da AWS é anunciado, com exemplos de uso.",
+  "Where every new AWS service and feature is announced, with usage examples.",
+  "Donde se anuncia cada servicio y recurso nuevo de AWS, con ejemplos de uso."),
+ ref("blogs","blog","Blog · AWS","AWS Architecture Blog","https://aws.amazon.com/blogs/architecture/",
+  "Padrões e decisões de arquitetura escritos pelos arquitetos da própria AWS.",
+  "Architecture patterns and decisions written by AWS’s own architects.",
+  "Patrones y decisiones de arquitectura escritos por los arquitectos de la propia AWS."),
+ ref("blogs","blog","Blog · AWS","AWS Machine Learning Blog","https://aws.amazon.com/blogs/machine-learning/",
+  "Bedrock, SageMaker e IA aplicada, com tutoriais dos times que constroem os serviços.",
+  "Bedrock, SageMaker and applied AI, with tutorials from the teams building the services.",
+  "Bedrock, SageMaker e IA aplicada, con tutoriales de los equipos que construyen los servicios."),
+ ref("blogs","blog","Blog · Azure","Microsoft Azure Blog","https://azure.microsoft.com/en-us/blog/",
+  "Anúncios e histórias de clientes da Azure, serviço a serviço.",
+  "Azure announcements and customer stories, service by service.",
+  "Anuncios e historias de clientes de Azure, servicio a servicio."),
+ ref("blogs","blog","Blog · Azure","Microsoft Tech Community — Azure","https://techcommunity.microsoft.com/category/azure",
+  "Posts técnicos dos times de produto da Azure e discussão com a comunidade.",
+  "Technical posts from Azure product teams and community discussion.",
+  "Publicaciones técnicas de los equipos de producto de Azure y discusión con la comunidad."),
+ ref("blogs","blog","Blog · Google","Google Cloud Blog","https://cloud.google.com/blog",
+  "Novidades do Google Cloud e de IA, com casos reais de uso.",
+  "Google Cloud and AI news, with real-world use cases.",
+  "Novedades de Google Cloud y de IA, con casos reales de uso."),
+ ref("blogs","blog","Blog · OSS","Kubernetes Blog","https://kubernetes.io/blog/",
+  "Lançamentos e novidades do Kubernetes, direto do projeto — vale para EKS, AKS e GKE.",
+  "Kubernetes releases and news, straight from the project — valid for EKS, AKS and GKE alike.",
+  "Lanzamientos y novedades de Kubernetes, directo del proyecto — vale para EKS, AKS y GKE."),
+ ref("blogs","blog","Blog · OSS","CNCF Blog","https://www.cncf.io/blog/",
+  "O ecossistema cloud native além do Kubernetes: Prometheus, OpenTelemetry, Kafka e companhia.",
+  "The cloud native ecosystem beyond Kubernetes: Prometheus, OpenTelemetry, Kafka and company.",
+  "El ecosistema cloud native más allá de Kubernetes: Prometheus, OpenTelemetry, Kafka y compañía."),
+ ref("livros","livro","Livro","Designing Data-Intensive Applications, 2nd Edition — Martin Kleppmann & Chris Riccomini",
+  "https://www.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/",
+  "O livro por trás de metade das plantas: replicação, particionamento, consistência e streams, sem depender de nenhuma nuvem.",
+  "The book behind half the blueprints: replication, partitioning, consistency and streams, independent of any cloud.",
+  "El libro detrás de la mitad de los planos: replicación, particionamiento, consistencia y streams, sin depender de ninguna nube."),
+ ref("livros","livro","Livro","System Design Interview, Volumes 1 e 2 — Alex Xu (ByteByteGo)",
+  "https://blog.bytebytego.com/p/system-design-interview-books-volume",
+  "Os desenhos clássicos — feed, chat, pagamentos, ingressos — resolvidos passo a passo, no mesmo espírito das plantas daqui.",
+  "The classic designs — feed, chat, payments, tickets — solved step by step, in the same spirit as the blueprints here.",
+  "Los diseños clásicos — feed, chat, pagos, entradas — resueltos paso a paso, en el mismo espíritu de los planos de aquí."),
+ ref("livros","livro","Livro","Site Reliability Engineering — Google (grátis online)","https://sre.google/books/",
+  "Como o Google mantém sistemas no ar: SLOs, plantão, post-mortem sem culpa e automação. Leitura gratuita no site.",
+  "How Google keeps systems up: SLOs, on-call, blameless post-mortems and automation. Free to read online.",
+  "Cómo Google mantiene los sistemas en línea: SLOs, guardias, post-mortems sin culpa y automatización. Lectura gratuita en el sitio."),
+ ref("livros","livro","Livro","Kubernetes in Action, 2nd Edition — Marko Lukša",
+  "https://www.manning.com/books/kubernetes-in-action-second-edition",
+  "O Kubernetes por dentro, do pod ao cluster — o miolo que EKS, AKS e GKE gerenciam para você.",
+  "Kubernetes from the inside, from pod to cluster — the core that EKS, AKS and GKE manage for you.",
+  "Kubernetes por dentro, del pod al clúster — el núcleo que EKS, AKS y GKE gestionan por ti."),
+ ref("livros","livro","Livro","Building Microservices, 2nd Edition — Sam Newman",
+  "https://samnewman.io/books/building_microservices_2nd_edition/",
+  "Como dividir um sistema em serviços sem criar um monólito distribuído: fronteiras, comunicação e operação.",
+  "How to split a system into services without creating a distributed monolith: boundaries, communication and operations.",
+  "Cómo dividir un sistema en servicios sin crear un monolito distribuido: fronteras, comunicación y operación."),
+ ref("livros","livro","Livro","Fundamentals of Software Architecture — Mark Richards & Neal Ford",
+  "https://www.oreilly.com/library/view/fundamentals-of-software/9781098175481/",
+  "Estilos de arquitetura e as características que importam — escala, confiabilidade, custo — antes de escolher o serviço.",
+  "Architecture styles and the characteristics that matter — scale, reliability, cost — before choosing the service.",
+  "Estilos de arquitectura y las características que importan — escala, confiabilidad, costo — antes de elegir el servicio."),
+ ref("livros","livro","Livro","Amazon Web Services in Action, 3rd Edition — Manning",
+  "https://www.manning.com/books/amazon-web-services-in-action-third-edition",
+  "A AWS na prática, serviço a serviço, com exemplos completos — bom par para traduzir depois para a Azure.",
+  "AWS in practice, service by service, with complete examples — a good base to then translate to Azure.",
+  "AWS en la práctica, servicio a servicio, con ejemplos completos — buena base para traducir después a Azure."),
+ ref("livros","livro","Livro","Accelerate — Nicole Forsgren, Jez Humble & Gene Kim",
+  "https://itrevolution.com/product/accelerate/",
+  "A ciência por trás de times que entregam rápido sem quebrar: as quatro métricas de entrega e o que as move.",
+  "The science behind teams that ship fast without breaking things: the four delivery metrics and what moves them.",
+  "La ciencia detrás de los equipos que entregan rápido sin romper: las cuatro métricas de entrega y qué las mueve."),
+ ref("oss","oss","Open source","Kubernetes Documentation","https://kubernetes.io/docs/home/",
+  "A referência do Kubernetes puro — o mesmo YAML que roda no EKS, no AKS e no GKE.",
+  "The reference for plain Kubernetes — the same YAML that runs on EKS, AKS and GKE.",
+  "La referencia de Kubernetes puro — el mismo YAML que corre en EKS, AKS y GKE."),
+ ref("oss","oss","Open source","PostgreSQL Documentation","https://www.postgresql.org/docs/",
+  "O manual completo do PostgreSQL, o banco por trás do RDS, do Azure Database e do Cloud SQL.",
+  "The complete PostgreSQL manual, the database behind RDS, Azure Database and Cloud SQL.",
+  "El manual completo de PostgreSQL, la base detrás de RDS, Azure Database y Cloud SQL."),
+ ref("oss","oss","Open source","Redis Documentation","https://redis.io/docs/latest/",
+  "Comandos e padrões do Redis — o protocolo por trás do ElastiCache, do Azure Cache e do Memorystore.",
+  "Redis commands and patterns — the protocol behind ElastiCache, Azure Cache and Memorystore.",
+  "Comandos y patrones de Redis — el protocolo detrás de ElastiCache, Azure Cache y Memorystore."),
+ ref("oss","oss","Open source","Apache Kafka Documentation","https://kafka.apache.org/documentation/",
+  "Tópicos, partições e consumidores: a base do MSK e do endpoint Kafka dos Event Hubs.",
+  "Topics, partitions and consumers: the base of MSK and the Event Hubs Kafka endpoint.",
+  "Tópicos, particiones y consumidores: la base de MSK y del endpoint Kafka de Event Hubs."),
+ ref("oss","oss","Open source","Prometheus Documentation","https://prometheus.io/docs/introduction/overview/",
+  "Métricas e PromQL, o padrão que as três nuvens oferecem gerenciado.",
+  "Metrics and PromQL, the standard all three clouds offer as a managed service.",
+  "Métricas y PromQL, el estándar que las tres nubes ofrecen gestionado."),
+ ref("oss","oss","Open source","Grafana Documentation","https://grafana.com/docs/grafana/latest/",
+  "Painéis e alertas sobre qualquer fonte de métricas e logs.",
+  "Dashboards and alerts over any metrics and logs source.",
+  "Paneles y alertas sobre cualquier fuente de métricas y logs."),
+ ref("oss","oss","Open source","OpenTelemetry Documentation","https://opentelemetry.io/docs/",
+  "O padrão aberto de traces, métricas e logs que funciona igual nas três nuvens.",
+  "The open standard for traces, metrics and logs that works the same in all three clouds.",
+  "El estándar abierto de traces, métricas y logs que funciona igual en las tres nubes."),
+ ref("oss","oss","Open source","Terraform Documentation","https://developer.hashicorp.com/terraform/docs",
+  "Infraestrutura como código declarativa, o denominador comum entre CloudFormation e Bicep.",
+  "Declarative infrastructure as code, the common denominator between CloudFormation and Bicep.",
+  "Infraestructura como código declarativa, el denominador común entre CloudFormation y Bicep."),
+ ref("inspirado","insp","Inspiração","Designed to Scale","https://designed-to-scale.vercel.app/",
+  "Curso visual de system design com lições animadas passo a passo — a inspiração do formato e do visual do Rosetta Cloud.",
+  "A visual system-design course with step-by-step animated lessons — the inspiration for Rosetta Cloud’s format and look.",
+  "Curso visual de system design con lecciones animadas paso a paso — la inspiración del formato y el visual de Rosetta Cloud.")
+];
+function renderRefs(){
+  var L=lang==="en"?"en":lang==="es"?"es":"pt";
+  var q=($("ref-search").value||"").trim().toLowerCase();
+  var total=0;
+  var html=REF_GROUPS.map(function(gr){
+    var items=REFS.filter(function(r){
+      if(r.g!==gr.id)return false;
+      if(!q)return true;
+      return (r.title+" "+r.desc[L]+" "+r.desc.pt+" "+r.label+" "+r.url).toLowerCase().indexOf(q)>=0;
+    });
+    total+=items.length;
+    if(!items.length)return "";
+    return '<section class="ref-group"><h3>'+esc(gr.title[L])+'</h3><p>'+esc(gr.desc[L])+'</p>'+
+      '<div class="ref-grid">'+items.map(function(r){
+        var domain=r.url.replace(/^https?:\/\//,"").split("/")[0];
+        return '<a class="ref-card" href="'+r.url+'" target="_blank" rel="noopener">'+
+          '<span class="ref-top"><span class="ref-tag '+r.tag+'">'+esc(r.label)+'</span>'+
+          '<span class="ref-arrow" aria-hidden="true">↗</span></span>'+
+          '<b>'+esc(r.title)+'</b><p>'+esc(r.desc[L])+'</p>'+
+          '<span class="ref-domain">'+esc(domain)+'</span></a>';
+      }).join("")+'</div></section>';
+  }).join("");
+  $("ref-list").innerHTML=html||'<div class="ref-empty">'+
+    (L==="en"?"Nothing with that name here. Try “blog”, “kubernetes” or “architecture”.":
+     L==="es"?"Nada con ese nombre aquí. Prueba “blog”, “kubernetes” o “arquitectura”.":
+     "Nada com esse nome por aqui. Tente “blog”, “kubernetes” ou “arquitetura”.")+'</div>';
+  $("ref-count").textContent=total+" "+(L==="en"?"references":L==="es"?"referencias":"referências");
+}
+$("ref-search").addEventListener("input",renderRefs);
+document.addEventListener("click",function(e){
+  var b=e.target.closest?e.target.closest("[data-go-ref]"):null;
+  if(b)goView(b.dataset.goRef);
+});
 
 /* ================= animação AWS EKS ⇄ Azure AKS ================= */
 var ANIM_PHASES=[
@@ -3680,8 +4126,8 @@ function buildSdStage(){
     return '<div class="sd-node dim" data-node="'+n.id+'" style="left:'+n.x+"%;top:"+n.y+'%">'+
       '<div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">'+SD_ICONS[n.icon]+"</svg></div>"+
       "<b>"+esc(n.label)+"</b>"+
-      '<span class="svc"><span class="a">AWS · '+esc(n.aws)+'</span><br>'+
-      '<span class="z">Azure · '+esc(n.azure)+"</span></span>"+
+      '<span class="svc"><span class="a">AWS · '+svcLink("aws",n.aws)+'</span><br>'+
+      '<span class="z">Azure · '+svcLink("azure",n.azure)+"</span></span>"+
       '<span class="state"></span></div>';
   }).join("");
   $("sd-steps").innerHTML=l.steps.map(function(s,i){
@@ -3899,6 +4345,9 @@ var lang="pt";
 function t(pt,en){return lang==="en"?en:lang==="es"?(T_ES[pt]!=null?T_ES[pt]:en):pt}
 /* espanhol: dicionário das strings t(pt,en) — chave é o texto em português */
 var T_ES={
+"página oficial":"página oficial",
+"página oficial na AWS ↗":"página oficial en AWS ↗",
+"página oficial na Azure ↗":"página oficial en Azure ↗",
 "Trilha principal · equivalências AWS ⇄ Azure":"Ruta principal · equivalencias AWS ⇄ Azure",
 "O coração do Rosetta Cloud: um bloco de cada vez, com o nome que ele tem em cada nuvem — e onde a analogia quebra.":"El corazón de Rosetta Cloud: un bloque a la vez, con el nombre que tiene en cada nube — y dónde se rompe la analogía.",
 "BÔNUS":"BONUS",
@@ -3990,7 +4439,7 @@ var T_ES={
 "Com IA":"Con IA",
 "arquiteturas clássicas, bloco a bloco":"arquitecturas clásicas, bloque a bloque",
 "o modelo entra no desenho: RAG, agente e documentos":"el modelo entra en el diseño: RAG, agente y documentos",
-"versão 2.1 · Changelog":"versión 2.1 · Changelog"
+"versão 2.2 · Changelog":"versión 2.2 · Changelog"
 };
 
 var AREAS_EN={
@@ -3998,14 +4447,14 @@ var AREAS_EN={
   aprender:{label:"Learn",items:["Course","Equivalent services","AWS EKS ⇄ Azure AKS animation","Bonus: System Design"]},
   pratica:{label:"Practice",items:["Equivalence quiz","Architecture challenges"]},
   plantas:{label:"Blueprints",items:["E-commerce","Real-time chat","Video streaming","Payment system","Vacation rentals","Social feed","Rides & delivery","Ticket sales","Car rentals","AI assistant with RAG","AI agent support","Smart documents"]},
-  resumos:{label:"Cheat sheets",items:["3-cloud map","Full table","CLI cheat sheet"]}
+  resumos:{label:"Cheat sheets",items:["3-cloud map","Full table","CLI cheat sheet","References"]}
 };
 var AREAS_ES={
   inicio:{label:"Inicio",items:["El proyecto"]},
   aprender:{label:"Aprender",items:["Curso","Servicios equivalentes","Animación AWS EKS ⇄ Azure AKS","Bonus: System Design"]},
   pratica:{label:"Práctica",items:["Quiz de equivalencias","Desafíos de arquitectura"]},
   plantas:{label:"Planos",items:["E-commerce","Chat en tiempo real","Streaming de video","Sistema de pagos","Alquiler por temporada","Feed de red social","Viajes y entregas","Venta de entradas","Alquiler de autos","Asistente de IA con RAG","Atención con agente de IA","Documentos inteligentes"]},
-  resumos:{label:"Resúmenes",items:["Mapa de las 3 nubes","Tabla completa","Cheat sheet CLI"]}
+  resumos:{label:"Resúmenes",items:["Mapa de las 3 nubes","Tabla completa","Cheat sheet CLI","Referencias"]}
 };
 function areaLabel(k){return lang==="en"?AREAS_EN[k].label:lang==="es"?AREAS_ES[k].label:AREAS[k].label}
 function areaItemLabel(k,i){return lang==="en"?AREAS_EN[k].items[i]:lang==="es"?AREAS_ES[k].items[i]:AREAS[k].items[i].label}
@@ -6145,7 +6594,7 @@ var STATIC_EN=[
  [".hm-dict-row .svc small",5,"objects"],[".hm-dict-row .svc small",9,"queue"],
  [".hm-dict-row .svc small",10,"queue"],[".hm-dict-row .svc small",11,"queue"],[".hm-dict-row .svc small",14,"no native equivalent"],
  [".hm-dict-row .svc small",15,"generative AI"],[".hm-dict-row .svc small",16,"generative AI"],[".hm-dict-row .svc small",17,"generative AI"],
- ["#hm-dict-foot",0,"Like the Rosetta Stone, which carried the same text in three scripts: here, the same system appears in three cloud “dialects” — and one helps you decipher the other."],
+ ["#hm-dict-foot",0,"Like the Rosetta Stone, which carried the same text in three scripts: here, the same system appears in three cloud “dialects” — and one helps you decipher the other. A name with <b>↗</b> opens the service’s official page in its own cloud."],
  ["#hm-s1",0,"equivalent-service lessons, AWS ⇄ Azure — including the AI, open source and observability folders — plus the live AWS EKS ⇄ Azure AKS animation"],
  ["#hm-s2",0,"main services in the three-cloud map, searchable by any name"],
  ["#hm-s3",0,"architecture blueprints — 9 system and 3 with AI, like the RAG assistant — block by block"],
@@ -6189,7 +6638,7 @@ var STATIC_EN=[
  ["#hm-i3-d",0,"Ready-made architectures in two folders: system blueprints — e-commerce, payments, tickets, car rentals — and AI blueprints, like the RAG assistant. Read block by block, with each cloud’s service at every step."],
  ["#hm-i3-c",0,"12 systems"],
  ["#hm-i4-n",0,"Cheat sheets"],
- ["#hm-i4-d",0,"For everyday lookup: map of the main services across the three clouds, full equivalence table and the aws ⇄ az command cheat sheet."],
+ ["#hm-i4-d",0,"For everyday lookup: map of the main services across the three clouds, full equivalence table, the aws ⇄ az command cheat sheet and official references, blogs included."],
  ["#hm-i4-c",0,"quick lookup"],
  ["#hm-bonus-tag",0,"Bonus · application"],
  ["#hm-bonus-title",0,"And system design? That is the bonus."],
@@ -6206,7 +6655,7 @@ var STATIC_EN=[
  [".area-card b",0,"Learn"],[".area-card span",0,"The main track: 20 equivalent-service lessons — with AI, open source and observability folders — and the AWS EKS ⇄ Azure AKS animation. Plus, as a bonus, applied system design."],
  [".area-card b",1,"Practice"],[".area-card span",1,"Equivalence quiz and architecture challenges: given the problem, which block solves it?"],
  [".area-card b",2,"Blueprints"],[".area-card span",2,"Ready-made architectures in two folders: classic systems and systems with AI — block by block, in both clouds."],
- [".area-card b",3,"Cheat sheets"],[".area-card span",3,"Map of the main services across the three clouds, full equivalence table and the aws ⇄ az command cheat sheet."],
+ [".area-card b",3,"Cheat sheets"],[".area-card span",3,"Map of the main services across the three clouds, full equivalence table, the aws ⇄ az command cheat sheet and official references, blogs included."],
  ["#view-aprender .hero h1",0,"You already know <span class=\"a\">AWS</span>?<br>Then you already know half of <span class=\"z\">Azure</span>."],
  ["#view-aprender .hero p",0,"Both clouds sell the <b>same building blocks</b> under different names: managed Kubernetes, virtual machine, object storage, serverless functions and, in their own folders, generative AI, managed open source and observability… Here each lesson shows <b>the same problem</b> solved on both sides, step by step — just like how you learned SQL: by watching it happen. Once the blocks feel familiar, the <b>bonus system design track</b> shows how to combine them — cache, queue, replica, CDN — using those same services in both clouds."],
  [".hero-side small",0,"20 step-by-step lessons, including AI, open source and observability. Use the buttons or the ← → arrow keys to move."],
@@ -6271,8 +6720,13 @@ var STATIC_EN=[
  ["#view-cheat .sec-head h2",0,"CLI cheat sheet"],
  ["#view-cheat .sec-head p",0,"Everyday commands in both dialects. Notice the pattern: <b>aws &lt;service&gt; &lt;verb&gt;</b> on one side, <b>az &lt;service&gt; &lt;verb&gt;</b> on the other."],
  ["footer > span",0,"Made for learning by comparing: same concept, two names."],
- ["footer > span",1,"To go deeper: <a href=\"https://devopsity.com/blog/aws-vs-azure-a-detailed-comparison-of-container-deployment-strategies/\" target=\"_blank\" rel=\"noopener\">AWS × Azure container comparison</a> · visuals inspired by <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a>"],
- ["#app-version",0,"Rosetta Cloud · version 2.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"]
+ ["footer > span",1,"Inspired by <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References, blogs and official sources →</button>"],
+ ["#app-version",0,"Rosetta Cloud · version 2.2 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#map-link-hint",0,"A name with <b>↗</b> opens the <b>official page of the service</b> in its own cloud, in a new tab. Official docs, blogs and comparisons live in <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References →</button>"],
+ ["#table-link-hint",0,"A name with <b>↗</b> opens the <b>official page of the service</b> on AWS or Azure, in a new tab."],
+ ["#view-referencias .sec-head h2",0,"References"],
+ ["#view-referencias .sec-head p",0,"The sources behind Rosetta Cloud: official cross-cloud comparisons, documentation and architecture centers from <b>AWS</b>, <b>Azure</b> and <b>Google Cloud</b>, the <b>blogs</b> where each service is announced and explained, and the docs of the <b>open source</b> projects that run the same in any cloud. Everything opens in a new tab."],
+ ["#ref-note",0,"<b>Rule of thumb:</b> to learn what a service <i>does</i>, its official page — the <b>↗</b> next to its name in the map, the table and the lessons — is enough. To learn <i>how to build</i> with it, go to the cloud’s architecture center and blog: that is where patterns and new releases show up first."]
 ];
 /* textos fijos del HTML en español: mismo orden que STATIC_EN */
 var STATIC_ES=[
@@ -6287,7 +6741,7 @@ var STATIC_ES=[
  [".hm-dict-row .svc small",5,"objetos"],[".hm-dict-row .svc small",9,"cola"],
  [".hm-dict-row .svc small",10,"cola"],[".hm-dict-row .svc small",11,"cola"],[".hm-dict-row .svc small",14,"sin equivalente nativo"],
  [".hm-dict-row .svc small",15,"IA generativa"],[".hm-dict-row .svc small",16,"IA generativa"],[".hm-dict-row .svc small",17,"IA generativa"],
- ["#hm-dict-foot",0,"Como la Piedra de Rosetta, que traía el mismo texto en tres escrituras: aquí, el mismo sistema aparece en tres “dialectos” de nube — y uno ayuda a descifrar el otro."],
+ ["#hm-dict-foot",0,"Como la Piedra de Rosetta, que traía el mismo texto en tres escrituras: aquí, el mismo sistema aparece en tres “dialectos” de nube — y uno ayuda a descifrar el otro. Un nombre con <b>↗</b> abre la página oficial del servicio en su propia nube."],
  ["#hm-s1",0,"lecciones de servicios equivalentes AWS ⇄ Azure — incluyendo las carpetas de IA, open source y observabilidad — más la animación AWS EKS ⇄ Azure AKS en vivo"],
  ["#hm-s2",0,"servicios principales en el mapa de las tres nubes, con búsqueda por cualquier nombre"],
  ["#hm-s3",0,"planos de arquitectura — 9 de sistema y 3 con IA, como el asistente con RAG — bloque a bloque"],
@@ -6331,7 +6785,7 @@ var STATIC_ES=[
  ["#hm-i3-d",0,"Arquitecturas listas en dos carpetas: planos de sistema — e-commerce, pagos, entradas, alquiler de autos — y planos con IA, como el asistente con RAG. Leídas bloque a bloque, con el servicio de cada nube en cada etapa."],
  ["#hm-i3-c",0,"12 sistemas"],
  ["#hm-i4-n",0,"Resúmenes"],
- ["#hm-i4-d",0,"Para consultar en el día a día: mapa de los servicios principales en las tres nubes, tabla completa de equivalencias y cheat sheet de los comandos aws ⇄ az."],
+ ["#hm-i4-d",0,"Para consultar en el día a día: mapa de los servicios principales en las tres nubes, tabla completa de equivalencias, cheat sheet de los comandos aws ⇄ az y referencias oficiales, con blogs."],
  ["#hm-i4-c",0,"consulta rápida"],
  ["#hm-bonus-tag",0,"Bonus · aplicación"],
  ["#hm-bonus-title",0,"¿Y el system design? Es el bonus."],
@@ -6348,7 +6802,7 @@ var STATIC_ES=[
  [".area-card b",0,"Aprender"],[".area-card span",0,"La ruta principal: 20 lecciones de servicios equivalentes — con carpetas de IA, open source y observabilidad — y la animación AWS EKS ⇄ Azure AKS. Y, de bonus, system design aplicado."],
  [".area-card b",1,"Práctica"],[".area-card span",1,"Quiz de equivalencias y desafíos de arquitectura: dado el problema, ¿qué bloque lo resuelve?"],
  [".area-card b",2,"Planos"],[".area-card span",2,"Arquitecturas listas en dos carpetas: sistemas clásicos y sistemas con IA — bloque a bloque, en las dos nubes."],
- [".area-card b",3,"Resúmenes"],[".area-card span",3,"Mapa de los servicios principales en las tres nubes, tabla completa de equivalencias y cheat sheet de los comandos aws ⇄ az."],
+ [".area-card b",3,"Resúmenes"],[".area-card span",3,"Mapa de los servicios principales en las tres nubes, tabla completa de equivalencias, cheat sheet de los comandos aws ⇄ az y referencias oficiales, con blogs."],
  ["#view-aprender .hero h1",0,"¿Ya sabes <span class=\"a\">AWS</span>?<br>Entonces ya sabes mitad de <span class=\"z\">Azure</span>."],
  ["#view-aprender .hero p",0,"Las dos nubes venden los <b>mismos bloques</b> con nombres distintos: Kubernetes gestionado, máquina virtual, almacenamiento de objetos, funciones serverless y, en carpetas propias, IA generativa, open source gestionado y observabilidad… Aquí cada lección muestra <b>el mismo problema</b> resuelto de los dos lados, paso a paso — igual que como aprendiste SQL: mirándolo pasar. Cuando los bloques ya suenen familiares, la <b>ruta bonus de system design</b> muestra cómo combinarlos — caché, cola, réplica, CDN — usando esos mismos servicios en las dos nubes."],
  [".hero-side small",0,"20 lecciones paso a paso, incluyendo IA, open source y observabilidad. Usa los botones o las flechas ← → para avanzar."],
@@ -6413,16 +6867,23 @@ var STATIC_ES=[
  ["#view-cheat .sec-head h2",0,"Cheat sheet de CLI"],
  ["#view-cheat .sec-head p",0,"Los comandos del día a día en los dos dialectos. Fíjate en el patrón: <b>aws &lt;servicio&gt; &lt;verbo&gt;</b> de un lado, <b>az &lt;servicio&gt; &lt;verbo&gt;</b> del otro."],
  ["footer > span",0,"Hecho para estudiar comparando: mismo concepto, dos nombres."],
- ["footer > span",1,"Para profundizar: <a href=\"https://devopsity.com/blog/aws-vs-azure-a-detailed-comparison-of-container-deployment-strategies/\" target=\"_blank\" rel=\"noopener\">comparativo de contenedores AWS × Azure</a> · visual inspirado en <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a>"],
- ["#app-version",0,"Rosetta Cloud · versión 2.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"]
+ ["footer > span",1,"Inspirado en <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias, blogs y fuentes oficiales →</button>"],
+ ["#app-version",0,"Rosetta Cloud · versión 2.2 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#map-link-hint",0,"Un nombre con <b>↗</b> abre la <b>página oficial del servicio</b> en su propia nube, en una pestaña nueva. La documentación, los blogs y los comparativos oficiales están en <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias →</button>"],
+ ["#table-link-hint",0,"Un nombre con <b>↗</b> abre la <b>página oficial del servicio</b> en AWS o en Azure, en una pestaña nueva."],
+ ["#view-referencias .sec-head h2",0,"Referencias"],
+ ["#view-referencias .sec-head p",0,"Las fuentes detrás de Rosetta Cloud: comparativos oficiales entre nubes, documentación y centros de arquitectura de <b>AWS</b>, <b>Azure</b> y <b>Google Cloud</b>, los <b>blogs</b> donde cada servicio se anuncia y se explica, y la documentación de los proyectos <b>open source</b> que funcionan igual en cualquier nube. Todo se abre en una pestaña nueva."],
+ ["#ref-note",0,"<b>Regla práctica:</b> para saber qué <i>hace</i> un servicio, basta su página oficial — el <b>↗</b> junto a su nombre en el mapa, la tabla y las lecciones. Para saber <i>cómo construir</i> con él, ve al centro de arquitectura y al blog de la nube: ahí aparecen primero los patrones y las novedades."]
 ];
 var STATIC_ATTRS_ES=[
  ["#map-search","placeholder","Busca un servicio… ej. bedrock, ses, cognito, cola, waf, base de datos"],
- ["#table-search","placeholder","Filtra la tabla… ej. cola, base de datos, kubernetes"]
+ ["#table-search","placeholder","Filtra la tabla… ej. cola, base de datos, kubernetes"],
+ ["#ref-search","placeholder","Busca una referencia… ej. blog, kubernetes, arquitectura, comparativo"]
 ];
 var STATIC_ATTRS_EN=[
  ["#map-search","placeholder","Search a service… e.g. bedrock, ses, cognito, queue, waf, database"],
- ["#table-search","placeholder","Filter the table… e.g. queue, database, kubernetes"]
+ ["#table-search","placeholder","Filter the table… e.g. queue, database, kubernetes"],
+ ["#ref-search","placeholder","Search a reference… e.g. blog, kubernetes, architecture, comparison"]
 ];
 var staticCaptured=null;
 function captureStatic(){
@@ -6501,7 +6962,7 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.1 · Changelog","version 2.1 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.2 · Changelog","version 2.2 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   $("side-lang-label").textContent=lang==="en"?"English":lang==="es"?"Español":"Português";
@@ -6642,6 +7103,7 @@ function applyLang(next){
   renderDesafio();
   renderPlanta();
   renderCheat();
+  renderRefs();
   renderAnimChips();
   $("anim-speed").textContent=t("Velocidade: ","Speed: ")+
     (lang==="en"?String(anim.speed):String(anim.speed).replace(".",","))+"×";
@@ -6661,6 +7123,21 @@ var CHANGELOG_TAGS={
   lancamento:{pt:"Lançamento",en:"Launch",es:"Lanzamiento"}
 };
 var CHANGELOG=[
+{v:"2.2",tag:"novo",
+ date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
+ title:{pt:"Links oficiais e página de Referências",
+        en:"Official links and References page",
+        es:"Enlaces oficiales y página de Referencias"},
+ items:{
+  pt:["<b>Nome de serviço com ↗</b> abre a <b>página oficial</b> na própria nuvem — no mapa das três nuvens, na tabela, nas lições, nas plantas, no bônus e no dicionário da página inicial.",
+      "Nova página <b>Referências</b> em Resumos: comparativos oficiais entre nuvens, documentação e centros de arquitetura das três nuvens, <b>blogs</b> oficiais, <b>livros</b> clássicos e documentação open source.",
+      "Crédito <b>“Inspirado por Designed to Scale”</b> no rodapé e nas Referências."],
+  en:["<b>A service name with ↗</b> opens its <b>official page</b> in its own cloud — in the three-cloud map, the table, the lessons, the blueprints, the bonus and the home-page dictionary.",
+      "New <b>References</b> page under Cheat sheets: official cross-cloud comparisons, documentation and architecture centers from all three clouds, official <b>blogs</b>, classic <b>books</b> and open source docs.",
+      "<b>“Inspired by Designed to Scale”</b> credit in the footer and in References."],
+  es:["<b>Un nombre de servicio con ↗</b> abre su <b>página oficial</b> en su propia nube — en el mapa de las tres nubes, la tabla, las lecciones, los planos, el bonus y el diccionario de la página inicial.",
+      "Nueva página <b>Referencias</b> en Resúmenes: comparativos oficiales entre nubes, documentación y centros de arquitectura de las tres nubes, <b>blogs</b> oficiales, <b>libros</b> clásicos y documentación open source.",
+      "Crédito <b>“Inspirado en Designed to Scale”</b> en el pie y en Referencias."]}},
 {v:"2.1",tag:"novo",
  date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
  title:{pt:"Changelog clicável",en:"Clickable changelog",es:"Changelog clicable"},
@@ -6802,7 +7279,7 @@ function initChangelog(){
 /* ================= início ================= */
 captureStatic();
 renderLesson();renderChips();renderMap();renderTable();newQuiz();renderCheat();initAnim();initSd();
-renderDesafio();renderPlanta();initSidebar();initChangelog();renderChangelog();
+renderDesafio();renderPlanta();renderRefs();initSidebar();initChangelog();renderChangelog();
 activateItem("inicio",AREAS.inicio.items[0]);
 renderSidebar();
 </script>
