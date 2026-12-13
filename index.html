@@ -7,7 +7,7 @@
 <link rel="icon" href="data:,">
 <title>Rosetta Cloud — serviços equivalentes na AWS e na Azure</title>
 <meta name="author" content="Hélio Andrade">
-<meta name="description" content="Rosetta Cloud: o tradutor entre nuvens. Aprenda os serviços equivalentes da AWS e da Azure lado a lado — EKS ⇄ AKS, S3 ⇄ Blob Storage, Lambda ⇄ Functions — com lições animadas, tabela e quiz — e o mapa com os principais serviços também do Google Cloud. De bônus, system design aplicado com esses serviços.">
+<meta name="description" content="Rosetta Cloud: o tradutor entre nuvens. Aprenda os serviços equivalentes da AWS e da Azure lado a lado — AWS EKS ⇄ Azure AKS, AWS S3 ⇄ Azure Blob Storage, AWS Lambda ⇄ Azure Functions — com lições animadas, tabela e quiz — e o mapa com os principais serviços também do Google Cloud. De bônus, system design aplicado com esses serviços.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -132,7 +132,7 @@ button{min-height:40px;cursor:pointer}
 @keyframes travel{from{left:0}to{left:calc(100% - 10px)}}
 @media (prefers-reduced-motion:reduce){.flow.live .packet{animation:none;left:45%}.cloud,.phone{transition:none}}
 
-/* ---------- animação EKS ⇄ AKS ---------- */
+/* ---------- animação AWS EKS ⇄ Azure AKS ---------- */
 .hero-anim-btn{margin-top:14px;width:100%;border:0;background:var(--teal);color:#fff;border-radius:11px;
   padding:12px 16px;font-weight:800;font-size:15px;display:flex;justify-content:space-between;align-items:center;gap:8px}
 .hero-anim-btn:hover{background:var(--teal-dark)}
@@ -902,13 +902,130 @@ body{background:var(--paper)}
   .brand{font-size:16.5px}
 }
 @media (prefers-reduced-motion:reduce){#sidebar,.side-folder .chev{transition:none}body.drawer-open #sidebar{animation:none}}
+
+/* ================= página inicial: o projeto e o propósito ================= */
+button.brand{background:none;border:0;padding:4px 2px;color:var(--ink);text-align:left;min-height:44px}
+.side-areas button.side-home{grid-column:1/-1}
+.hm-hero{padding:38px 0 6px;display:grid;grid-template-columns:1.35fr .92fr;gap:36px;align-items:center}
+.hm-hero h1{font-size:clamp(36px,4.8vw,60px);line-height:1.02;letter-spacing:-.032em;margin:16px 0 16px;font-weight:900}
+.hm-hero h1 .a{color:var(--aws)} .hm-hero h1 .z{color:var(--azure)} .hm-hero h1 .g{color:#137333}
+.hm-lead{font-family:"IBM Plex Mono",monospace;font-size:15px;line-height:1.8;color:var(--muted);margin:0;max-width:60ch}
+.hm-lead b{color:var(--ink)}
+.hm-ctas{display:flex;gap:11px;flex-wrap:wrap;margin-top:24px}
+.hm-btn{border:1.5px solid var(--ink);border-radius:12px;padding:13px 20px;font-weight:800;
+  font-size:15.5px;box-shadow:3px 3px 0 var(--ink);display:inline-flex;gap:9px;align-items:center;color:var(--ink)}
+.hm-btn.primary{background:var(--green)} .hm-btn.primary:hover{background:#b7e295}
+.hm-btn.ghost{background:var(--card)} .hm-btn.ghost:hover{background:#f7f3e4}
+.hm-dict{background:var(--card);border:1.5px solid var(--ink);border-radius:18px;
+  box-shadow:5px 5px 0 var(--ink);padding:18px 20px 8px}
+.hm-dict-head{display:flex;justify-content:space-between;gap:10px;font-family:"IBM Plex Mono",monospace;
+  font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding-bottom:12px}
+.hm-dict-head b{color:var(--ink)}
+.hm-dict-row{display:grid;grid-template-columns:1fr 24px 1fr 24px 1fr;align-items:center;gap:4px;
+  padding:11px 0;border-top:1.5px dashed #cfc7a8}
+.hm-dict-row .svc{font-weight:800;font-size:16.5px;letter-spacing:-.01em;line-height:1.25}
+.hm-dict-row .svc small{display:block;font-weight:600;font-size:11.5px;color:var(--muted);margin-top:1px}
+.hm-dict-row .svc.a{color:#a44a08}.hm-dict-row .svc.z{color:#0a4d87}.hm-dict-row .svc.g{color:#137333}
+.hm-dict-row .arr{text-align:center;color:var(--muted);font-weight:900}
+.hm-dict-foot{font-family:"IBM Plex Mono",monospace;font-size:12.3px;line-height:1.65;color:var(--muted);
+  border-top:1.5px dashed #cfc7a8;padding:12px 0 10px;margin:0}
+.hm-stats{display:grid;grid-template-columns:repeat(4,1fr);margin:36px 0 0;
+  border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
+.hm-stat{padding:16px 18px 14px;border-left:1.5px dashed #cfc7a8}
+.hm-stat:first-child{border-left:0;padding-left:2px}
+.hm-stat b{display:block;font-size:32px;letter-spacing:-.03em;line-height:1}
+.hm-stat span{display:block;font-family:"IBM Plex Mono",monospace;font-size:12px;line-height:1.55;
+  color:var(--muted);margin-top:6px}
+.hm-sec{margin-top:50px}
+.hm-sec>h2{font-size:clamp(26px,3.4vw,38px);letter-spacing:-.03em;margin:0 0 10px;font-weight:900}
+.hm-sec>p{font-family:"IBM Plex Mono",monospace;font-size:14.5px;line-height:1.75;color:var(--muted);
+  margin:0;max-width:72ch}
+.hm-why{display:grid;grid-template-columns:1.25fr .85fr;gap:30px;margin-top:20px;align-items:start}
+.hm-why .txt p{font-size:17px;line-height:1.68;margin:0 0 14px;color:#39443e}
+.hm-why .txt p b{color:var(--ink)}
+.hm-quote{background:var(--amber);border:1.5px solid var(--ink);border-radius:16px;
+  box-shadow:4px 4px 0 var(--ink);padding:20px 22px}
+.hm-quote p{margin:0;font-size:19px;font-weight:700;line-height:1.5;letter-spacing:-.01em}
+.hm-quote small{display:block;margin-top:12px;font-family:"IBM Plex Mono",monospace;font-size:12px;
+  line-height:1.6;color:#6b5a2e}
+.hm-steps{margin-top:22px;border-bottom:1.5px solid var(--line)}
+.hm-step{display:grid;grid-template-columns:54px 300px 1fr;gap:18px;align-items:baseline;
+  padding:18px 4px;border-top:1.5px solid var(--line)}
+.hm-step .n{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--ink);background:var(--green);
+  display:grid;place-items:center;font-weight:900;font-size:16px;box-shadow:2px 2px 0 var(--ink)}
+.hm-step:nth-child(2) .n{background:var(--lav)} .hm-step:nth-child(3) .n{background:var(--pink)}
+.hm-step h3{margin:0;font-size:19px;letter-spacing:-.015em;line-height:1.3}
+.hm-step p{margin:0;font-family:"IBM Plex Mono",monospace;font-size:13.5px;line-height:1.75;color:var(--muted)}
+.hm-step p b{color:var(--ink)}
+.hm-paths{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.hm-path{text-align:left;background:var(--card);border:1.5px solid var(--ink);border-radius:16px;
+  padding:18px;box-shadow:3px 3px 0 var(--ink);color:var(--ink);display:flex;flex-direction:column}
+.hm-path:hover{background:#f7f3e4}
+.hm-path .pill{align-self:flex-start}
+.hm-path b{display:block;font-size:19px;letter-spacing:-.015em;margin:13px 0 6px;line-height:1.3}
+.hm-path span.desc{font-family:"IBM Plex Mono",monospace;font-size:12.8px;line-height:1.7;color:var(--muted)}
+.hm-path .go{margin-top:auto;padding-top:14px;font-weight:800;font-size:14.5px}
+.hm-index{margin-top:20px;border-bottom:1.5px solid var(--line)}
+.hm-index-row{display:flex;align-items:center;gap:18px;width:100%;text-align:left;background:none;
+  border:0;border-top:1.5px solid var(--line);padding:17px 6px;color:var(--ink);min-height:64px}
+.hm-index-row:hover{background:#f7f3e4}
+.hm-index-row .nm{font-weight:900;font-size:20px;letter-spacing:-.02em;min-width:128px}
+.hm-index-row .ds{font-family:"IBM Plex Mono",monospace;font-size:13px;line-height:1.65;color:var(--muted)}
+.hm-index-row .ct{margin-left:auto;flex:none}
+.hm-index-row .ar{font-weight:900;color:var(--muted)}
+.hm-bonus{margin-top:50px;background:#f2eefb;border:1.5px dashed #8b7fd4;border-radius:18px;
+  padding:24px 26px;display:grid;grid-template-columns:1fr auto;gap:22px;align-items:center}
+.hm-bonus h2{margin:10px 0 8px;font-size:clamp(23px,3vw,31px);letter-spacing:-.025em;line-height:1.15}
+.hm-bonus p{margin:0;font-family:"IBM Plex Mono",monospace;font-size:13.8px;line-height:1.75;
+  color:#4a4560;max-width:68ch}
+.hm-bonus p b{color:var(--ink)}
+.hm-author{margin-top:26px;background:var(--card);border:1.5px solid var(--ink);border-radius:18px;
+  box-shadow:4px 4px 0 var(--ink);padding:22px 24px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.hm-author .ava{width:58px;height:58px;flex:none;border-radius:15px;background:var(--dark);color:#fff;
+  display:grid;place-items:center;font-weight:900;font-size:20px;letter-spacing:-.02em}
+.hm-author .who{min-width:240px;flex:1}
+.hm-author .who small{display:block;font-family:"IBM Plex Mono",monospace;font-size:10.5px;
+  letter-spacing:.13em;text-transform:uppercase;color:var(--muted);line-height:1.6}
+.hm-author .who b{font-size:21px;letter-spacing:-.02em}
+.hm-author .who p{margin:4px 0 0;font-family:"IBM Plex Mono",monospace;font-size:13px;
+  line-height:1.7;color:var(--muted);max-width:58ch}
+.hm-author .links{display:flex;gap:10px;flex-wrap:wrap}
+.hm-author .links a{border:1.5px solid var(--ink);border-radius:11px;padding:11px 16px;font-weight:800;
+  font-size:14.5px;color:var(--ink);text-decoration:none;box-shadow:2.5px 2.5px 0 var(--ink);
+  background:var(--green);display:inline-flex;gap:8px;align-items:center;min-height:46px}
+.hm-author .links a.ghost{background:var(--card)}
+.hm-author .links a:hover{background:#b7e295}
+.hm-author .links a.ghost:hover{background:#f7f3e4}
+@media (max-width:1080px){
+  .hm-hero{grid-template-columns:1fr}
+  .hm-why{grid-template-columns:1fr}
+  .hm-step{grid-template-columns:54px 1fr}
+  .hm-step p{grid-column:2}
+  .hm-paths{grid-template-columns:1fr}
+  .hm-bonus{grid-template-columns:1fr}
+}
+@media (max-width:680px){
+  .hm-hero{padding-top:26px}
+  .hm-stats{grid-template-columns:1fr 1fr}
+  .hm-stat{padding:14px 12px 12px}
+  .hm-stat:nth-child(3){border-left:0;padding-left:2px}
+  .hm-stat b{font-size:27px}
+  .hm-dict-row .svc{font-size:14.5px}
+  .hm-dict-row{grid-template-columns:1fr 18px 1fr 18px 1fr}
+  .hm-index-row{flex-wrap:wrap;gap:6px 12px}
+  .hm-index-row .nm{min-width:0}
+  .hm-index-row .ds{flex-basis:100%;order:3}
+  .hm-index-row .ct{margin-left:auto}
+  .hm-ctas .hm-btn{flex:1;justify-content:center}
+}
 </style>
 </head>
 <body>
 
 <aside id="sidebar" aria-label="Equivalências AWS e Azure">
   <nav class="tabs side-areas" role="tablist" aria-label="Áreas do site">
-    <button role="tab" data-area="aprender" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 18V5.5"/><path d="M20 18H6.5"/></svg><span data-area-label="aprender">Aprender</span></button>
+    <button role="tab" class="side-home" data-area="inicio" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5"/><path d="M6.5 9.5V20h11V9.5"/><path d="M10 20v-5h4v5"/></svg><span data-area-label="inicio">Início</span></button>
+    <button role="tab" data-area="aprender" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 18V5.5"/><path d="M20 18H6.5"/></svg><span data-area-label="aprender">Aprender</span></button>
     <button role="tab" data-area="pratica" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg><span data-area-label="pratica">Prática</span></button>
     <button role="tab" data-area="plantas" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M3.5 9h17M9 9v11.5M9 15h11.5"/></svg><span data-area-label="plantas">Plantas</span></button>
     <button role="tab" data-area="resumos" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg><span data-area-label="resumos">Resumos</span></button>
@@ -952,7 +1069,7 @@ body{background:var(--paper)}
     <button id="menu-btn" type="button" aria-label="Abrir menu">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
-    <div class="brand"><span class="mark">⇄</span> <span id="brand-text">Rosetta <span class="hl">Cloud</span></span></div>
+    <button class="brand" id="brand-home" type="button" aria-label="Rosetta Cloud — página inicial"><span class="mark">⇄</span> <span id="brand-text">Rosetta <span class="hl">Cloud</span></span></button>
     <div class="lang-switch" role="group" aria-label="Idioma / Language">
       <button type="button" id="lang-pt" aria-pressed="true">PT-BR</button>
       <button type="button" id="lang-en" aria-pressed="false">EN</button>
@@ -963,17 +1080,173 @@ body{background:var(--paper)}
 
 <main class="wrap">
 
+  <!-- ============ INÍCIO · O PROJETO ============ -->
+  <section class="view on" id="view-inicio">
+    <div class="hm-hero">
+      <div>
+        <span class="pill green" id="hm-kicker">Um tradutor entre nuvens</span>
+        <h1 id="hm-title">Você não precisa reaprender a nuvem.<br>Só <span class="a">traduzir</span> <span class="z">os nomes</span>.</h1>
+        <p class="hm-lead" id="hm-lead">O <b>Rosetta Cloud</b> é um projeto de estudos que coloca os serviços da <b>AWS</b>, da <b>Azure</b> e do <b>Google Cloud</b> lado a lado: o mesmo bloco de construção, com o nome que ele tem em cada nuvem. O propósito é simples — quem já conhece uma nuvem não deveria começar do zero na outra, e quem está começando deveria aprender o <b>conceito uma vez</b> e ganhar os outros nomes de quebra.</p>
+        <div class="hm-ctas">
+          <button class="hm-btn primary" type="button" data-go-view="curso"><span id="hm-cta1">Começar pelas equivalências</span><span aria-hidden="true">→</span></button>
+          <button class="hm-btn ghost" type="button" data-go-view="mapa"><span id="hm-cta2">Ver o mapa das três nuvens</span><span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+      <div class="hm-dict" aria-label="Exemplos de serviços equivalentes nas três nuvens">
+        <div class="hm-dict-head"><span id="hm-dict-head"><b>O dicionário</b> · mesmo bloco, três nomes</span><span>⇄</span></div>
+        <div class="hm-dict-row">
+          <span class="svc a">AWS EKS<small>Kubernetes</small></span><span class="arr">⇄</span>
+          <span class="svc z">Azure AKS<small>Kubernetes</small></span><span class="arr">⇄</span>
+          <span class="svc g">Google GKE<small>Kubernetes</small></span>
+        </div>
+        <div class="hm-dict-row">
+          <span class="svc a">AWS S3<small>objetos</small></span><span class="arr">⇄</span>
+          <span class="svc z">Azure Blob Storage<small>objetos</small></span><span class="arr">⇄</span>
+          <span class="svc g">Google Cloud Storage<small>objetos</small></span>
+        </div>
+        <div class="hm-dict-row">
+          <span class="svc a">AWS Lambda<small>serverless</small></span><span class="arr">⇄</span>
+          <span class="svc z">Azure Functions<small>serverless</small></span><span class="arr">⇄</span>
+          <span class="svc g">Google Cloud Run functions<small>serverless</small></span>
+        </div>
+        <div class="hm-dict-row">
+          <span class="svc a">AWS SQS<small>fila</small></span><span class="arr">⇄</span>
+          <span class="svc z">Azure Service Bus<small>fila</small></span><span class="arr">⇄</span>
+          <span class="svc g">Google Cloud Tasks<small>fila</small></span>
+        </div>
+        <p class="hm-dict-foot" id="hm-dict-foot">Como a Pedra de Roseta, que trazia o mesmo texto em três escritas: aqui, o mesmo sistema aparece em três “dialetos” de nuvem — e um ajuda a decifrar o outro.</p>
+      </div>
+    </div>
+
+    <div class="hm-stats" aria-label="O projeto em números">
+      <div class="hm-stat"><b>6 + 1</b><span id="hm-s1">lições de serviços equivalentes AWS ⇄ Azure, mais a animação AWS EKS ⇄ Azure AKS ao vivo</span></div>
+      <div class="hm-stat"><b>25</b><span id="hm-s2">serviços principais no mapa das três nuvens, com busca por qualquer nome</span></div>
+      <div class="hm-stat"><b>3</b><span id="hm-s3">plantas de arquitetura — e-commerce, chat e streaming — bloco a bloco</span></div>
+      <div class="hm-stat"><b>6</b><span id="hm-s4">lições bônus de system design usando esses mesmos serviços</span></div>
+    </div>
+
+    <div class="hm-sec">
+      <h2 id="hm-why-title">Por que ele existe</h2>
+      <div class="hm-why">
+        <div class="txt">
+          <p id="hm-why-p1">As grandes nuvens vendem, no fundo, <b>os mesmos blocos</b>: um lugar para rodar a aplicação, um para guardar arquivos, um banco de dados, uma fila, uma rede privada. O que muda é a etiqueta — e é a etiqueta que trava quem troca de nuvem, entra numa empresa com outra stack ou estuda para uma certificação nova.</p>
+          <p id="hm-why-p2">O Rosetta Cloud nasceu para atacar exatamente esse atrito. Em vez de ensinar cada nuvem isolada, ele ensina <b>por comparação</b>: o mesmo problema, resolvido dos dois lados, passo a passo e com animação — para o nome novo grudar no conceito que você já tem. E, com honestidade: cada lição mostra também <b>onde a analogia quebra</b>, porque equivalente não quer dizer idêntico.</p>
+        </div>
+        <div class="hm-quote">
+          <p id="hm-quote">“Você sabe AWS S3. A vaga pede Azure. O problema não é a sua experiência — é o dicionário.”</p>
+          <small id="hm-quote-by">É esse dicionário que o projeto quer ser: visual, direto e feito para consultar enquanto estuda.</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="hm-sec">
+      <h2 id="hm-method-title">Como ele ensina</h2>
+      <p id="hm-method-sub">Três ideias guiam todas as lições, do primeiro bloco ao system design aplicado.</p>
+      <div class="hm-steps">
+        <div class="hm-step">
+          <span class="n">1</span>
+          <h3 id="hm-m1t">O conceito antes do nome</h3>
+          <p id="hm-m1d">Cada lição começa pelo <b>problema</b> — guardar milhões de fotos, rodar containers sem cuidar de servidor — e só depois apresenta quem resolve isso em cada nuvem. Quem entende o problema reconhece o bloco em qualquer dialeto.</p>
+        </div>
+        <div class="hm-step">
+          <span class="n">2</span>
+          <h3 id="hm-m2t">O mesmo problema, dos dois lados</h3>
+          <p id="hm-m2d">A cena é uma só — a mesma loja, o mesmo tráfego — rodando na <b>AWS</b> e na <b>Azure</b> ao mesmo tempo. Ver o pod cair e renascer no AWS EKS e no Azure AKS, lado a lado, vale mais que decorar duas definições separadas.</p>
+        </div>
+        <div class="hm-step">
+          <span class="n">3</span>
+          <h3 id="hm-m3t">Onde a analogia quebra</h3>
+          <p id="hm-m3d">Equivalente não é idêntico: identidade, rede, preço e detalhes de operação mudam. Cada lição aponta essas diferenças e fecha com os <b>comandos reais</b> dos dois lados — <b>aws</b> ⇄ <b>az</b> — para a tradução sair da teoria.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="hm-sec">
+      <h2 id="hm-paths-title">Por onde você entra?</h2>
+      <p id="hm-paths-sub">O projeto foi pensado para três momentos diferentes de quem estuda cloud. Escolha o seu:</p>
+      <div class="hm-paths">
+        <button class="hm-path" type="button" data-go-view="aprender">
+          <span class="pill amber" id="hm-path1-tag">Já sei AWS</span>
+          <b id="hm-path1-t">Traduzir para Azure</b>
+          <span class="desc" id="hm-path1-d">Você já usa AWS EKS, AWS S3 e AWS Lambda. Vá direto às lições e descubra como cada bloco se chama — e o que muda — do outro lado.</span>
+          <span class="go" id="hm-path1-go">Ir às lições de equivalência →</span>
+        </button>
+        <button class="hm-path" type="button" data-go-view="mapa">
+          <span class="pill lav" id="hm-path2-tag">Já sei Azure</span>
+          <b id="hm-path2-t">Traduzir para AWS e Google</b>
+          <span class="desc" id="hm-path2-d">Azure AKS, Azure Blob Storage e Azure Functions já são familiares? O mapa das três nuvens mostra os 25 principais serviços lado a lado, com busca pelo nome que você conhece.</span>
+          <span class="go" id="hm-path2-go">Abrir o mapa das três nuvens →</span>
+        </button>
+        <button class="hm-path" type="button" data-go-view="curso">
+          <span class="pill green" id="hm-path3-tag">Estou começando</span>
+          <b id="hm-path3-t">Aprender o conceito uma vez</b>
+          <span class="desc" id="hm-path3-d">Sem nuvem de estimação ainda? Siga a trilha guiada: cada bloco nasce de um problema real e já vem com os dois nomes, sem precisar escolher um lado.</span>
+          <span class="go" id="hm-path3-go">Seguir a trilha guiada →</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="hm-sec">
+      <h2 id="hm-index-title">O que tem dentro</h2>
+      <p id="hm-index-sub">Quatro áreas, uma ordem natural: aprender os blocos, praticar, ver sistemas prontos e consultar quando bater a dúvida.</p>
+      <div class="hm-index">
+        <button class="hm-index-row" type="button" data-go-area="aprender">
+          <span class="nm" id="hm-i1-n">Aprender</span>
+          <span class="ds" id="hm-i1-d">A trilha principal: 6 lições de serviços equivalentes AWS ⇄ Azure e a animação AWS EKS ⇄ Azure AKS — e, de bônus, system design aplicado.</span>
+          <span class="pill green ct" id="hm-i1-c">13 lições</span><span class="ar" aria-hidden="true">→</span>
+        </button>
+        <button class="hm-index-row" type="button" data-go-area="pratica">
+          <span class="nm" id="hm-i2-n">Prática</span>
+          <span class="ds" id="hm-i2-d">Quiz de equivalências e desafios de arquitetura: dado o problema da loja, qual bloco resolve — e como ele se chama em cada nuvem?</span>
+          <span class="pill lav ct" id="hm-i2-c">10 + 5 perguntas</span><span class="ar" aria-hidden="true">→</span>
+        </button>
+        <button class="hm-index-row" type="button" data-go-area="plantas">
+          <span class="nm" id="hm-i3-n">Plantas</span>
+          <span class="ds" id="hm-i3-d">Arquiteturas prontas — e-commerce, chat em tempo real e streaming — lidas bloco a bloco, com o serviço de cada nuvem em cada etapa.</span>
+          <span class="pill amber ct" id="hm-i3-c">3 sistemas</span><span class="ar" aria-hidden="true">→</span>
+        </button>
+        <button class="hm-index-row" type="button" data-go-area="resumos">
+          <span class="nm" id="hm-i4-n">Resumos</span>
+          <span class="ds" id="hm-i4-d">Para consultar no dia a dia: mapa dos principais serviços nas três nuvens, tabela completa de equivalências e cheat sheet dos comandos aws ⇄ az.</span>
+          <span class="pill ct" id="hm-i4-c">consulta rápida</span><span class="ar" aria-hidden="true">→</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="hm-bonus">
+      <div>
+        <span class="pill lav" id="hm-bonus-tag">Bônus · aplicação</span>
+        <h2 id="hm-bonus-title">E o system design? É o bônus.</h2>
+        <p id="hm-bonus-text">O coração do Rosetta Cloud é a <b>equivalência entre serviços</b>. O system design entra depois, como aplicação: seis lições animadas — cache, fila, CDN, réplicas, balanceamento — mostrando como esses mesmos blocos se combinam num sistema de verdade, montado com os serviços da AWS e com os da Azure. Primeiro o dicionário, depois a literatura.</p>
+      </div>
+      <button class="hm-btn ghost" type="button" data-go-view="systemdesign"><span id="hm-bonus-btn">Ver a trilha bônus</span><span aria-hidden="true">→</span></button>
+    </div>
+
+    <div class="hm-author">
+      <span class="ava" aria-hidden="true">HA</span>
+      <div class="who">
+        <small id="hm-author-tag">Quem fez</small>
+        <b>Hélio Andrade</b>
+        <p id="hm-author-text">Projeto pessoal de estudos, construído em público: o código é aberto no GitHub e o site evolui a cada nuvem, lição e tradução nova. Se ele te ajudar a atravessar de uma nuvem para outra, cumpriu o propósito.</p>
+      </div>
+      <div class="links">
+        <a href="https://github.com/josehelioaraujo/rosetta-cloud" target="_blank" rel="noopener"><span id="hm-author-repo">Código no GitHub</span><span aria-hidden="true">↗</span></a>
+        <a class="ghost" href="https://github.com/josehelioaraujo" target="_blank" rel="noopener"><span>github.com/josehelioaraujo</span><span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ APRENDER · CURSO ============ -->
-  <section class="view on" id="view-curso">
+  <section class="view" id="view-curso">
     <div class="course-hero">
       <div>
         <h1>Mesma <span class="a">nuvem</span>,<br>outro <span class="z">nome</span>.</h1>
-        <p>O Rosetta Cloud é um <b>tradutor entre nuvens</b>: cada serviço da <b>AWS</b> ao lado do equivalente na <b>Azure</b> — EKS ⇄ AKS, S3 ⇄ Blob Storage, Lambda ⇄ Functions — em lições animadas, com mapa, tabela e quiz para fixar os pares. Quem já conhece uma nuvem reconhece o bloco na outra; quem está começando aprende o conceito uma vez e os dois nomes de quebra. E, de <b>bônus</b>, uma trilha de system design mostra como combinar esses blocos num sistema de verdade.</p>
+        <p>O Rosetta Cloud é um <b>tradutor entre nuvens</b>: cada serviço da <b>AWS</b> ao lado do equivalente na <b>Azure</b> — AWS EKS ⇄ Azure AKS, AWS S3 ⇄ Azure Blob Storage, AWS Lambda ⇄ Azure Functions — em lições animadas, com mapa, tabela e quiz para fixar os pares. Quem já conhece uma nuvem reconhece o bloco na outra; quem está começando aprende o conceito uma vez e os dois nomes de quebra. E, de <b>bônus</b>, uma trilha de system design mostra como combinar esses blocos num sistema de verdade.</p>
       </div>
       <div class="course-side">
         <div class="prog-row"><span>SEU PROGRESSO</span><b id="course-progress-count">0 / 13</b></div>
         <div class="prog-track"><div class="prog-fill" id="course-progress-fill"></div></div>
-        <button class="hero-anim-btn" id="course-continue" type="button" style="margin-top:0"><span id="course-continue-label">Começar: EKS ⇄ AKS — Kubernetes gerenciado</span><span>→</span></button>
+        <button class="hero-anim-btn" id="course-continue" type="button" style="margin-top:0"><span id="course-continue-label">Começar: AWS EKS ⇄ Azure AKS — Kubernetes gerenciado</span><span>→</span></button>
         <button class="hero-sd-btn" id="course-map-btn" type="button"><span>Ver o mapa das três nuvens</span><span>→</span></button>
         <div class="gcp-soon" style="margin-top:14px">
           <span class="gcp-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
@@ -987,7 +1260,7 @@ body{background:var(--paper)}
     <div class="area-cards" aria-label="As quatro áreas do site">
       <button class="area-card" type="button" data-go-area="aprender">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 18V5.5"/><path d="M20 18H6.5"/></svg>
-        <b>Aprender</b><span>A trilha principal: as 6 lições de serviços equivalentes e a animação EKS ⇄ AKS — e, de bônus, system design aplicado.</span>
+        <b>Aprender</b><span>A trilha principal: as 6 lições de serviços equivalentes e a animação AWS EKS ⇄ Azure AKS — e, de bônus, system design aplicado.</span>
       </button>
       <button class="area-card" type="button" data-go-area="pratica">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg>
@@ -1013,12 +1286,12 @@ body{background:var(--paper)}
       </div>
       <div class="hero-side">
         <div class="mono">
-          <span class="a">EKS</span> ⇄ <span class="z">AKS</span> &nbsp;·&nbsp; <span class="a">EC2</span> ⇄ <span class="z">Azure VM</span><br>
-          <span class="a">S3</span> ⇄ <span class="z">Blob Storage</span><br>
-          <span class="a">Lambda</span> ⇄ <span class="z">Azure Functions</span>
+          <span class="a">AWS EKS</span> ⇄ <span class="z">Azure AKS</span><br>
+          <span class="a">AWS EC2</span> ⇄ <span class="z">Azure VM</span> &nbsp;·&nbsp; <span class="a">AWS S3</span> ⇄ <span class="z">Azure Blob Storage</span><br>
+          <span class="a">AWS Lambda</span> ⇄ <span class="z">Azure Functions</span>
         </div>
         <small>6 lições passo a passo. Use os botões ou as setas ← → do teclado para avançar.</small>
-        <button class="hero-anim-btn" id="hero-anim-btn" type="button"><span>▶ Ver a animação: EKS ⇄ AKS ao vivo</span><span>→</span></button>
+        <button class="hero-anim-btn" id="hero-anim-btn" type="button"><span>▶ Ver a animação: AWS EKS ⇄ Azure AKS ao vivo</span><span>→</span></button>
         <button class="hero-sd-btn" id="hero-sd-btn" type="button"><span>Bônus: system design com esses serviços</span><span>→</span></button>
       </div>
     </div>
@@ -1161,7 +1434,7 @@ body{background:var(--paper)}
     <div class="note" style="margin-top:22px"><b>Trilha bônus — como ler:</b> você já conhece os blocos da trilha principal; aqui cada lição combina vários deles num conceito de system design — cache, fila, réplica — e mostra qual serviço faz cada papel na AWS e na Azure. O conceito é o que fica; o nome do serviço é só a etiqueta que cada nuvem cola nele.</div>
   </section>
 
-  <!-- ============ ANIMAÇÃO EKS ⇄ AKS ============ -->
+  <!-- ============ ANIMAÇÃO AWS EKS ⇄ Azure AKS ============ -->
   <section class="view" id="view-animacao">
     <div class="sec-head">
       <h2>Um pod cai, o tráfego explode — e ninguém acorda de madrugada</h2>
@@ -1336,7 +1609,7 @@ body{background:var(--paper)}
       </table>
       <div class="eq-empty" id="eq-table-empty" hidden>Nada com esse nome na tabela. Tente “fila”, “banco” ou “rede”.</div>
     </div>
-    <div class="note"><b>Equivalente não quer dizer idêntico.</b> Por exemplo, RDS ⇄ Azure SQL Database só é par direto com o motor SQL Server; com PostgreSQL, o par é o Azure Database for PostgreSQL (a lição 5 explica). Use a tabela para reconhecer o bloco, e o <b>Mapa de serviços</b> para ver o que cada um faz.</div>
+    <div class="note"><b>Equivalente não quer dizer idêntico.</b> Por exemplo, AWS RDS ⇄ Azure SQL Database só é par direto com o motor SQL Server; com PostgreSQL, o par é o Azure Database for PostgreSQL (a lição 5 explica). Use a tabela para reconhecer o bloco, e o <b>Mapa de serviços</b> para ver o que cada um faz.</div>
   </section>
 
   <!-- ============ QUIZ ============ -->
@@ -1406,7 +1679,7 @@ var LESSONS=[
    body:"<p>Seus <code>deployment.yaml</code>, Services e Helm charts <b>movem quase sem alteração</b> de um para o outro. O que muda é a borda: ingress, classes de storage, identidade e como o cluster conversa com o resto da nuvem.</p><p>Ou seja: aprender EKS já é aprender 80% do AKS — e vice-versa.</p>",
    cli:"<span class='cm'># listar clusters</span>\n<span class='ca'>aws eks list-clusters</span>\n<span class='cz'>az aks list</span> --output table"},
   {kind:"Na prática",scene:"live",title:"Qual escolher?",
-   body:"<p>Na prática, a escolha raramente é o Kubernetes em si: é <b>onde o resto da sua empresa já está</b> — banco, rede, identidade, contrato. O cluster é a parte portátil da história.</p><p>Guarde o par: <b>EKS ⇄ AKS</b>. Próxima lição: a máquina virtual por baixo de tudo isso.</p>",
+   body:"<p>Na prática, a escolha raramente é o Kubernetes em si: é <b>onde o resto da sua empresa já está</b> — banco, rede, identidade, contrato. O cluster é a parte portátil da história.</p><p>Guarde o par: <b>AWS EKS ⇄ Azure AKS</b>. Próxima lição: a máquina virtual por baixo de tudo isso.</p>",
    cli:"<span class='cm'># escalar os nodes</span>\n<span class='ca'>aws eks update-nodegroup-config</span> …\n<span class='cz'>az aks scale</span> --node-count 5 …"}
  ]
 },
@@ -1426,10 +1699,10 @@ var LESSONS=[
    body:"<p>Na Azure o serviço se chama literalmente <b>Virtual Machines</b>. O tamanho vem em séries: <code>Standard_B2s</code> é a linha econômica, <code>D4s_v5</code> é uso geral.</p><p>Toda VM mora num <b>grupo de recursos</b> e o disco é um <b>Managed Disk</b> — mesmo conceito do EBS.</p>",
    cli:"<span class='cm'># subir uma máquina</span>\n<span class='cz'>az vm create</span> \\\n  --resource-group rg-loja \\\n  --name vm-loja \\\n  --image Ubuntu2404 \\\n  --size Standard_B2s"},
   {kind:"Comparação",scene:"both",title:"Mesma máquina, vocabulário trocado",
-   body:"<p>AMI ⇄ imagem, EBS ⇄ Managed Disk, Security Group ⇄ NSG, par de chaves ⇄ chave SSH. <b>Cada peça tem um gêmeo</b> do outro lado.</p><p>A diferença que mais pega quem migra: na Azure tudo pertence a um grupo de recursos; na AWS, a conta e a região são o contêiner.</p>",
+   body:"<p>AWS AMI ⇄ Azure imagem, AWS EBS ⇄ Azure Managed Disk, AWS Security Group ⇄ Azure NSG, par de chaves ⇄ chave SSH. <b>Cada peça tem um gêmeo</b> do outro lado.</p><p>A diferença que mais pega quem migra: na Azure tudo pertence a um grupo de recursos; na AWS, a conta e a região são o contêiner.</p>",
    cli:"<span class='cm'># listar máquinas</span>\n<span class='ca'>aws ec2 describe-instances</span>\n<span class='cz'>az vm list</span> --output table"},
   {kind:"Na prática",scene:"live",title:"Quando usar VM (e quando não)",
-   body:"<p>VM é o canivete: roda qualquer coisa, mas <b>você</b> atualiza o sistema, cuida da segurança e paga mesmo ociosa (a menos que desligue).</p><p>Se a carga é só “rodar meu código quando chamarem”, pule para a lição de serverless. Guarde o par: <b>EC2 ⇄ Azure VM</b>.</p>",
+   body:"<p>VM é o canivete: roda qualquer coisa, mas <b>você</b> atualiza o sistema, cuida da segurança e paga mesmo ociosa (a menos que desligue).</p><p>Se a carga é só “rodar meu código quando chamarem”, pule para a lição de serverless. Guarde o par: <b>AWS EC2 ⇄ Azure VM</b>.</p>",
    cli:"<span class='cm'># desligar para não pagar à toa</span>\n<span class='ca'>aws ec2 stop-instances</span> --instance-ids i-0abc\n<span class='cz'>az vm deallocate</span> --name vm-loja …"}
  ]
 },
@@ -1452,7 +1725,7 @@ var LESSONS=[
    body:"<p>A tradução é quase palavra por palavra: <b>bucket ⇄ container</b>, <b>objeto ⇄ blob</b>, <b>classe ⇄ camada</b>. A pegadinha é o nível extra da Azure: a storage account agrupa blobs, filas e arquivos sob o mesmo nome e as mesmas chaves.</p>",
    cli:"<span class='cm'># listar o conteúdo</span>\n<span class='ca'>aws s3 ls</span> s3://loja-fotos/\n<span class='cz'>az storage blob list</span> \\\n  --container-name fotos --output table"},
   {kind:"Na prática",scene:"live",title:"O disco infinito da loja",
-   body:"<p>Com o site estático, as fotos e os backups no armazenamento de objetos, a loja ganha um “disco” que <b>nunca enche</b> e que qualquer servidor pode ler.</p><p>Guarde o par: <b>S3 ⇄ Blob Storage</b> — provavelmente o par que você mais vai usar na vida.</p>",
+   body:"<p>Com o site estático, as fotos e os backups no armazenamento de objetos, a loja ganha um “disco” que <b>nunca enche</b> e que qualquer servidor pode ler.</p><p>Guarde o par: <b>AWS S3 ⇄ Azure Blob Storage</b> — provavelmente o par que você mais vai usar na vida.</p>",
    cli:"<span class='cm'># sincronizar uma pasta inteira</span>\n<span class='ca'>aws s3 sync</span> ./fotos s3://loja-fotos/\n<span class='cz'>az storage blob upload-batch</span> \\\n  --destination fotos --source ./fotos"}
  ]
 },
@@ -1475,7 +1748,7 @@ var LESSONS=[
    body:"<p>Nos dois lados a função é <b>stateless</b> (não guarda nada entre chamadas) e escala sozinha: 1 pedido, 1 execução; 10 mil pedidos, 10 mil execuções em paralelo.</p><p>A diferença prática está nos <b>limites e no “cold start”</b> — o atraso da primeira chamada depois de um tempo parado.</p>",
    cli:"<span class='cm'># invocar na mão para testar</span>\n<span class='ca'>aws lambda invoke</span> \\\n  --function-name confirma-pedido saida.json\n<span class='cz'>az functionapp show</span> \\\n  --name confirma-pedido …"},
   {kind:"Na prática",scene:"live",title:"A cola entre os serviços",
-   body:"<p>Funções são a <b>cola</b> da arquitetura: ligam o armazenamento ao e-mail, a fila ao banco, o upload à thumbnail — sem servidor para cuidar.</p><p>Guarde o par: <b>Lambda ⇄ Azure Functions</b>.</p>",
+   body:"<p>Funções são a <b>cola</b> da arquitetura: ligam o armazenamento ao e-mail, a fila ao banco, o upload à thumbnail — sem servidor para cuidar.</p><p>Guarde o par: <b>AWS Lambda ⇄ Azure Functions</b>.</p>",
    cli:"<span class='cm'># ver os logs</span>\n<span class='ca'>aws logs tail</span> /aws/lambda/confirma-pedido\n<span class='cz'>az functionapp log tail</span> \\\n  --name confirma-pedido …"}
  ]
 },
@@ -1495,10 +1768,10 @@ var LESSONS=[
    body:"<p>Na Azure, o banco relacional “da casa” é o <b>Azure SQL Database</b>: o motor do SQL Server como serviço, sempre na versão mais nova.</p><p>Prefere PostgreSQL? O equivalente é o <b>Azure Database for PostgreSQL</b> — mesmo papel do RDS com motor Postgres.</p>",
    cli:"<span class='cm'># servidor + banco</span>\n<span class='cz'>az sql server create</span> \\\n  --name loja-sql --resource-group rg-loja\n<span class='cz'>az sql db create</span> \\\n  --server loja-sql --name loja-db \\\n  --resource-group rg-loja"},
   {kind:"Comparação",scene:"both",title:"Aqui a analogia tem um asterisco",
-   body:"<p>RDS ⇄ Azure SQL só é par perfeito se o motor for <b>SQL Server</b>. Se a sua loja usa PostgreSQL, o par certo é <b>RDS PostgreSQL ⇄ Azure Database for PostgreSQL</b>.</p><p>Lição geral: equivalência é de <b>papel</b>, não de nome. Pergunte sempre “qual motor, qual protocolo?”.</p>",
+   body:"<p>AWS RDS ⇄ Azure SQL só é par perfeito se o motor for <b>SQL Server</b>. Se a sua loja usa PostgreSQL, o par certo é <b>AWS RDS PostgreSQL ⇄ Azure Database for PostgreSQL</b>.</p><p>Lição geral: equivalência é de <b>papel</b>, não de nome. Pergunte sempre “qual motor, qual protocolo?”.</p>",
    cli:"<span class='cm'># listar bancos</span>\n<span class='ca'>aws rds describe-db-instances</span>\n<span class='cz'>az sql db list</span> --server loja-sql …"},
   {kind:"Na prática",scene:"live",title:"Você cuida das tabelas, a nuvem do resto",
-   body:"<p>Com o banco gerenciado, seu trabalho volta a ser <b>modelar tabelas e escrever consultas</b> — o resto (backup, failover, patch de madrugada) é da nuvem.</p><p>Guarde o par: <b>RDS ⇄ Azure SQL / Azure Database for PostgreSQL</b>.</p>",
+   body:"<p>Com o banco gerenciado, seu trabalho volta a ser <b>modelar tabelas e escrever consultas</b> — o resto (backup, failover, patch de madrugada) é da nuvem.</p><p>Guarde o par: <b>AWS RDS ⇄ Azure SQL / Azure Database for PostgreSQL</b>.</p>",
    cli:"<span class='cm'># conectar continua igual:</span>\npsql \"host=&lt;endpoint&gt; dbname=loja\""}
  ]
 },
@@ -1517,11 +1790,11 @@ var LESSONS=[
   {kind:"Azure",scene:"azure",title:"Na Azure: VNet",
    body:"<p>A <b>VNet</b> (Virtual Network) cumpre o mesmo papel: espaço de endereços seu, <b>subnets</b> dentro, e os recursos morando nelas.</p><p>O firewall é o <b>NSG</b> (Network Security Group), que pode ser aplicado à subnet inteira ou a cada interface de rede.</p>",
    cli:"<span class='cm'># criar rede + subnet de uma vez</span>\n<span class='cz'>az network vnet create</span> \\\n  --resource-group rg-loja \\\n  --name vnet-loja \\\n  --address-prefix 10.0.0.0/16 \\\n  --subnet-name publica \\\n  --subnet-prefix 10.0.1.0/24"},
-  {kind:"Comparação",scene:"both",title:"VPC ⇄ VNet, Security Group ⇄ NSG",
+  {kind:"Comparação",scene:"both",title:"AWS VPC ⇄ Azure VNet, AWS Security Group ⇄ Azure NSG",
    body:"<p>Os conceitos são os mesmos da rede “de verdade”: CIDR, subnet, rota, firewall. Quem já desenhou uma VPC desenha uma VNet.</p><p>A diferença de sotaque: na AWS a subnet nasce amarrada a <b>uma zona</b>; na Azure, a subnet atravessa a região e as zonas são escolha do recurso.</p>",
    cli:"<span class='cm'># listar redes</span>\n<span class='ca'>aws ec2 describe-vpcs</span>\n<span class='cz'>az network vnet list</span> --output table"},
   {kind:"Na prática",scene:"live",title:"O mapa onde tudo mora",
-   body:"<p>Com a rede desenhada, cada peça das lições anteriores ganha um endereço e uma regra: site na subnet pública, banco na privada, Kubernetes no meio.</p><p>Guarde o par: <b>VPC ⇄ VNet</b>. Você completou as 6 lições — agora teste no <b>Quiz</b> ou explore o <b>Mapa de serviços</b>.</p>",
+   body:"<p>Com a rede desenhada, cada peça das lições anteriores ganha um endereço e uma regra: site na subnet pública, banco na privada, Kubernetes no meio.</p><p>Guarde o par: <b>AWS VPC ⇄ Azure VNet</b>. Você completou as 6 lições — agora teste no <b>Quiz</b> ou explore o <b>Mapa de serviços</b>.</p>",
    cli:"<span class='cm'># conectar duas redes (peering)</span>\n<span class='ca'>aws ec2 create-vpc-peering-connection</span> …\n<span class='cz'>az network vnet peering create</span> …"}
  ]
 }
@@ -1557,10 +1830,10 @@ var MAP=[
 
 var CHEAT=[
  {title:"Quem sou eu / onde estou",code:"<span class='cm'># identidade e conta atuais</span>\n<span class='ca'>aws sts get-caller-identity</span>\n<span class='cz'>az account show</span>\n\n<span class='cm'># trocar de conta/assinatura</span>\n<span class='ca'>aws configure --profile</span> trabalho\n<span class='cz'>az account set</span> --subscription \"Trabalho\""},
- {title:"Kubernetes (EKS ⇄ AKS)",code:"<span class='cm'># conectar o kubectl ao cluster</span>\n<span class='ca'>aws eks update-kubeconfig</span> --name loja\n<span class='cz'>az aks get-credentials</span> \\\n  --resource-group rg-loja --name loja\n\n<span class='cm'># depois disso, kubectl é igual</span>\nkubectl get nodes"},
- {title:"Máquina virtual (EC2 ⇄ VM)",code:"<span class='cm'># listar</span>\n<span class='ca'>aws ec2 describe-instances</span> \\\n  --query 'Reservations[].Instances[].InstanceId'\n<span class='cz'>az vm list</span> --output table\n\n<span class='cm'># desligar (parar de pagar compute)</span>\n<span class='ca'>aws ec2 stop-instances</span> --instance-ids i-0abc\n<span class='cz'>az vm deallocate</span> --name vm-loja \\\n  --resource-group rg-loja"},
- {title:"Objetos (S3 ⇄ Blob)",code:"<span class='cm'># enviar um arquivo</span>\n<span class='ca'>aws s3 cp</span> foto.jpg s3://loja-fotos/\n<span class='cz'>az storage blob upload</span> \\\n  --account-name lojafotos \\\n  --container-name fotos --file foto.jpg\n\n<span class='cm'># baixar</span>\n<span class='ca'>aws s3 cp</span> s3://loja-fotos/foto.jpg .\n<span class='cz'>az storage blob download</span> …"},
- {title:"Funções (Lambda ⇄ Functions)",code:"<span class='cm'># listar funções</span>\n<span class='ca'>aws lambda list-functions</span>\n<span class='cz'>az functionapp list</span> --output table\n\n<span class='cm'># logs ao vivo</span>\n<span class='ca'>aws logs tail</span> /aws/lambda/confirma --follow\n<span class='cz'>az functionapp log tail</span> \\\n  --name confirma --resource-group rg-loja"},
+ {title:"Kubernetes (AWS EKS ⇄ Azure AKS)",code:"<span class='cm'># conectar o kubectl ao cluster</span>\n<span class='ca'>aws eks update-kubeconfig</span> --name loja\n<span class='cz'>az aks get-credentials</span> \\\n  --resource-group rg-loja --name loja\n\n<span class='cm'># depois disso, kubectl é igual</span>\nkubectl get nodes"},
+ {title:"Máquina virtual (AWS EC2 ⇄ Azure VM)",code:"<span class='cm'># listar</span>\n<span class='ca'>aws ec2 describe-instances</span> \\\n  --query 'Reservations[].Instances[].InstanceId'\n<span class='cz'>az vm list</span> --output table\n\n<span class='cm'># desligar (parar de pagar compute)</span>\n<span class='ca'>aws ec2 stop-instances</span> --instance-ids i-0abc\n<span class='cz'>az vm deallocate</span> --name vm-loja \\\n  --resource-group rg-loja"},
+ {title:"Objetos (AWS S3 ⇄ Azure Blob)",code:"<span class='cm'># enviar um arquivo</span>\n<span class='ca'>aws s3 cp</span> foto.jpg s3://loja-fotos/\n<span class='cz'>az storage blob upload</span> \\\n  --account-name lojafotos \\\n  --container-name fotos --file foto.jpg\n\n<span class='cm'># baixar</span>\n<span class='ca'>aws s3 cp</span> s3://loja-fotos/foto.jpg .\n<span class='cz'>az storage blob download</span> …"},
+ {title:"Funções (AWS Lambda ⇄ Azure Functions)",code:"<span class='cm'># listar funções</span>\n<span class='ca'>aws lambda list-functions</span>\n<span class='cz'>az functionapp list</span> --output table\n\n<span class='cm'># logs ao vivo</span>\n<span class='ca'>aws logs tail</span> /aws/lambda/confirma --follow\n<span class='cz'>az functionapp log tail</span> \\\n  --name confirma --resource-group rg-loja"},
  {title:"O contêiner de tudo",code:"<span class='cm'># AWS: conta + região organizam</span>\n<span class='ca'>aws configure set region</span> sa-east-1\n\n<span class='cm'># Azure: grupo de recursos é a “pasta”</span>\n<span class='cz'>az group create</span> --name rg-loja \\\n  --location brazilsouth\n<span class='cz'>az resource list</span> --resource-group rg-loja"}
 ];
 
@@ -1576,10 +1849,12 @@ function kindClass(k){
 
 /* ================= áreas: Aprender · Prática · Plantas · Resumos ================= */
 var AREAS={
+  inicio:{label:"Início",items:[
+    {view:"inicio",label:"O projeto"}]},
   aprender:{label:"Aprender",items:[
-    {view:"curso",label:"Início"},
+    {view:"curso",label:"Curso"},
     {view:"aprender",label:"Serviços equivalentes"},
-    {view:"animacao",label:"Animação EKS ⇄ AKS"},
+    {view:"animacao",label:"Animação AWS EKS ⇄ Azure AKS"},
     {view:"systemdesign",label:"Bônus: System Design"}]},
   pratica:{label:"Prática",items:[
     {view:"quiz",label:"Quiz de equivalências"},
@@ -1593,7 +1868,7 @@ var AREAS={
     {view:"tabela",label:"Tabela completa"},
     {view:"cheat",label:"Cheat sheet CLI"}]}
 };
-var currentArea="aprender",currentItem=AREAS.aprender.items[0];
+var currentArea="inicio",currentItem=AREAS.inicio.items[0];
 var lastItemByArea={};
 var serviceDone={},animDoneFlag=false;
 function renderSubnav(){
@@ -1612,6 +1887,7 @@ function activateItem(areaKey,item){
     x.setAttribute("aria-selected",x.dataset.area===areaKey?"true":"false");
   });
   renderSubnav();
+  document.querySelector(".subnav").style.display=areaKey==="inicio"?"none":"";
   if(item.blueprint!=null)selectPlanta(item.blueprint);
   document.querySelectorAll("section.view").forEach(function(v){
     v.classList.toggle("on",v.id==="view-"+item.view);
@@ -1637,19 +1913,23 @@ document.querySelectorAll(".tabs button").forEach(function(b){
 document.querySelectorAll("[data-go-area]").forEach(function(b){
   b.addEventListener("click",function(){goArea(b.dataset.goArea)});
 });
+document.querySelectorAll("[data-go-view]").forEach(function(b){
+  b.addEventListener("click",function(){goView(b.dataset.goView)});
+});
+$("brand-home").addEventListener("click",function(){goView("inicio")});
 
 /* ================= curso: módulos e progresso ================= */
 var MODULES=[
  {name:"01. Rodar a aplicação",color:"#7fb069",desc:"onde o código mora: containers, máquina virtual e função serverless",items:[
-   {type:"lesson",i:0,title:"EKS ⇄ AKS — Kubernetes gerenciado",meta:"Serviço ⇄ · 5 passos"},
-   {type:"anim",i:0,title:"EKS ⇄ AKS ao vivo: um pod cai, o tráfego explode",meta:"Animação · 5 cenas"},
-   {type:"lesson",i:1,title:"EC2 ⇄ Azure VM — máquina virtual",meta:"Serviço ⇄ · 5 passos"},
-   {type:"lesson",i:3,title:"Lambda ⇄ Azure Functions — serverless",meta:"Serviço ⇄ · 5 passos"}]},
+   {type:"lesson",i:0,title:"AWS EKS ⇄ Azure AKS — Kubernetes gerenciado",meta:"Serviço ⇄ · 5 passos"},
+   {type:"anim",i:0,title:"AWS EKS ⇄ Azure AKS ao vivo: um pod cai, o tráfego explode",meta:"Animação · 5 cenas"},
+   {type:"lesson",i:1,title:"AWS EC2 ⇄ Azure VM — máquina virtual",meta:"Serviço ⇄ · 5 passos"},
+   {type:"lesson",i:3,title:"AWS Lambda ⇄ Azure Functions — serverless",meta:"Serviço ⇄ · 5 passos"}]},
  {name:"02. Guardar os dados",color:"#8b7fd4",desc:"arquivos por chave e tabelas relacionais, com o nome de cada nuvem",items:[
-   {type:"lesson",i:2,title:"S3 ⇄ Blob Storage — armazenamento de objetos",meta:"Serviço ⇄ · 5 passos"},
-   {type:"lesson",i:4,title:"RDS ⇄ Azure SQL — banco relacional",meta:"Serviço ⇄ · 5 passos"}]},
+   {type:"lesson",i:2,title:"AWS S3 ⇄ Azure Blob Storage — armazenamento de objetos",meta:"Serviço ⇄ · 5 passos"},
+   {type:"lesson",i:4,title:"AWS RDS ⇄ Azure SQL — banco relacional",meta:"Serviço ⇄ · 5 passos"}]},
  {name:"03. Conectar tudo",color:"#d9b380",desc:"a rede privada onde os blocos conversam",items:[
-   {type:"lesson",i:5,title:"VPC ⇄ VNet — rede privada virtual",meta:"Serviço ⇄ · 5 passos"}]},
+   {type:"lesson",i:5,title:"AWS VPC ⇄ Azure VNet — rede privada virtual",meta:"Serviço ⇄ · 5 passos"}]},
  {name:"System design aplicado",color:"#e4def8",bonus:true,desc:"depois dos blocos, o sistema: como combiná-los para aguentar escala, distância e falha",items:[
    {type:"sd",i:0,title:"Como uma requisição viaja",meta:"Bônus · 8 min"},
    {type:"sd",i:1,title:"Balanceamento de carga",meta:"Bônus · 7 min"},
@@ -1710,20 +1990,20 @@ function renderCourse(){
 /* ================= prática: desafios de arquitetura ================= */
 var DESAFIOS=[
  {mod:"Bônus · Escala",q:"A loja vende para o Brasil inteiro, mas as fotos dos produtos carregam devagar para quem está longe do servidor — e a origem recebe o mesmo arquivo milhares de vezes. Qual bloco resolve?",
-  opts:["CloudFront ⇄ Front Door (CDN)","ElastiCache ⇄ Azure Cache for Redis","SQS ⇄ Service Bus (fila)","RDS ⇄ Azure SQL Database"],
+  opts:["AWS CloudFront ⇄ Azure Front Door (CDN)","AWS ElastiCache ⇄ Azure Cache for Redis","AWS SQS ⇄ Azure Service Bus (fila)","AWS RDS ⇄ Azure SQL Database"],
   answer:0,why:"Distância se resolve com cópias perto do usuário: a <b>CDN</b> guarda as fotos na borda e a origem quase não é acionada. Cache em memória ajudaria o servidor, mas não encurta o caminho até o cliente."},
  {mod:"Bônus · Comunicação",q:"No checkout, confirmar o pagamento demora alguns segundos. Se o cliente fechar a aba no meio, o pedido não pode se perder — nem travar a loja esperando. Qual bloco entra?",
-  opts:["ALB ⇄ Application Gateway","SQS ⇄ Service Bus (fila)","EKS ⇄ AKS (Kubernetes)","Route 53 ⇄ Azure DNS"],
+  opts:["AWS ALB ⇄ Azure Application Gateway","AWS SQS ⇄ Azure Service Bus (fila)","AWS EKS ⇄ Azure AKS (Kubernetes)","AWS Route 53 ⇄ Azure DNS"],
   answer:1,why:"A <b>fila</b> desacopla: o checkout registra o pedido e responde na hora; um trabalhador processa o pagamento depois, no ritmo dele. Se ele cair, a mensagem espera na fila em vez de se perder."},
  {mod:"Bônus · Escala",q:"A página do produto em promoção é a mesma para todo mundo, mas cada visita faz a mesma consulta no banco — que já está no limite. Qual bloco alivia primeiro?",
-  opts:["VPC ⇄ VNet (rede privada)","Lambda ⇄ Azure Functions","ElastiCache ⇄ Azure Cache for Redis","ECR ⇄ ACR (registro de imagens)"],
+  opts:["AWS VPC ⇄ Azure VNet (rede privada)","AWS Lambda ⇄ Azure Functions","AWS ElastiCache ⇄ Azure Cache for Redis","AWS ECR ⇄ Azure ACR (registro de imagens)"],
   answer:2,why:"Leitura repetida da mesma resposta é o caso clássico de <b>cache</b>: a primeira visita consulta o banco, as seguintes respondem da memória em milissegundos. Réplica de leitura também ajuda, mas cache corta a consulta na raiz."},
  {mod:"01. Rodar a aplicação",q:"A api-pedidos roda em containers. Às 3h da manhã um container morre; no dia seguinte, uma promoção multiplica o tráfego por sete. Você quer que os dois problemas se resolvam sozinhos. Qual bloco?",
-  opts:["S3 ⇄ Blob Storage","EKS ⇄ AKS (Kubernetes gerenciado)","CloudFormation ⇄ Bicep","Secrets Manager ⇄ Key Vault"],
-  answer:1,why:"É o trabalho do <b>Kubernetes</b>: ele mantém o número de réplicas prometido (self-healing) e o autoscaler sobe mais pods no pico. Veja a cena acontecendo na animação EKS ⇄ AKS, na trilha principal."},
+  opts:["AWS S3 ⇄ Azure Blob Storage","AWS EKS ⇄ Azure AKS (Kubernetes gerenciado)","AWS CloudFormation ⇄ Azure Bicep","AWS Secrets Manager ⇄ Azure Key Vault"],
+  answer:1,why:"É o trabalho do <b>Kubernetes</b>: ele mantém o número de réplicas prometido (self-healing) e o autoscaler sobe mais pods no pico. Veja a cena acontecendo na animação AWS EKS ⇄ Azure AKS, na trilha principal."},
  {mod:"02. Guardar os dados",q:"Os clientes enviam fotos de avaliações: milhões de arquivos, tamanhos variados, acessados por URL. Guardar isso no disco do servidor virou um problema. Qual bloco?",
-  opts:["EBS ⇄ Managed Disks","DynamoDB ⇄ Cosmos DB","S3 ⇄ Blob Storage","ElastiCache ⇄ Azure Cache for Redis"],
-  answer:2,why:"Arquivo guardado por chave e servido via HTTP é <b>armazenamento de objetos</b>: escala sem você pensar em disco, e cada foto ganha uma URL. Disco de VM (EBS ⇄ Managed Disks) é para o sistema de uma máquina, não para milhões de arquivos."}
+  opts:["AWS EBS ⇄ Azure Managed Disks","AWS DynamoDB ⇄ Azure Cosmos DB","AWS S3 ⇄ Azure Blob Storage","AWS ElastiCache ⇄ Azure Cache for Redis"],
+  answer:2,why:"Arquivo guardado por chave e servido via HTTP é <b>armazenamento de objetos</b>: escala sem você pensar em disco, e cada foto ganha uma URL. Disco de VM (AWS EBS ⇄ Azure Managed Disks) é para o sistema de uma máquina, não para milhões de arquivos."}
 ];
 var desafio={i:0,score:0,answered:false};
 function renderDesafio(){
@@ -1835,7 +2115,7 @@ function renderPicker(){
     var l=locLesson(i);
     return '<button data-lesson="'+i+'" aria-pressed="'+(i===cur.lesson)+'">'+
       '<span class="num">'+t("LIÇÃO","LESSON")+' 0'+(i+1)+'</span>'+
-      '<span class="pair"><span class="a">'+l.aws.name+'</span> ⇄ <span class="z">'+l.azure.name+'</span></span>'+
+      '<span class="pair"><span class="a">AWS '+l.aws.name+'</span> ⇄ <span class="z">'+(l.azure.name.indexOf("Azure")===0?l.azure.name:"Azure "+l.azure.name)+'</span></span>'+
       '<span class="cat">'+l.title+'</span></button>';
   }).join("");
   $("picker").querySelectorAll("button").forEach(function(b){
@@ -2090,7 +2370,7 @@ function renderCheat(){
   });
 }
 
-/* ================= animação EKS ⇄ AKS ================= */
+/* ================= animação AWS EKS ⇄ Azure AKS ================= */
 var ANIM_PHASES=[
  {short:"Tráfego normal",dur:4600,event:"● tudo saudável",tone:"",
   title:"1 · Tráfego normal: 2 réplicas dividindo o trabalho",
@@ -2403,7 +2683,7 @@ var SD=[
    st:{},fl:[["app","lb","res"],["lb","user","res"]],m:["18 ms","42 ms","74 ms","~170 ms"]},
   {k:"Na prática",short:"Onde dói",t:"Onde o tempo realmente vai",
    b:"<p>Repare no placar: <b>servidor + banco</b> dominam, a <b>distância</b> vem em seguida, e o DNS quase some depois do cache.</p><p>As próximas lições atacam cada fatia: load balancer e cache para o servidor, CDN para a distância, filas e réplicas para o banco.</p>",
-   key:"O desenho é o mesmo nas duas nuvens. Mudam as etiquetas: Route 53 ⇄ Azure DNS, ALB ⇄ Load Balancer, RDS ⇄ Azure SQL.",
+   key:"O desenho é o mesmo nas duas nuvens. Mudam as etiquetas: AWS Route 53 ⇄ Azure DNS, AWS ALB ⇄ Azure Load Balancer, AWS RDS ⇄ Azure SQL.",
    st:{user:"good",dns:"good",lb:"good",app:"good",db:"good"},fl:[["user","lb","req"],["lb","app","req"],["app","db","req"]],
    m:["18 ms","42 ms","74 ms","~170 ms"]}
  ]
@@ -2444,14 +2724,14 @@ var SD=[
    st:{s2:{s:"dead",label:"✗ caiu — fora do rodízio"}},
    fl:[["user","lb","req"],["lb","s1","req"],["lb","s3","req"]],m:["900/s","140 ms","0%"]},
   {k:"Na prática",short:"Autoscaling",t:"Servidores que nascem e morrem sozinhos",
-   b:"<p>Combinado com <b>autoscaling</b>, o número de servidores acompanha o tráfego: sobe na promoção, desce de madrugada.</p><p>Você já viu isso acontecer na aba <b>Animação EKS ⇄ AKS</b> — lá, quem escala são os pods.</p>",
+   b:"<p>Combinado com <b>autoscaling</b>, o número de servidores acompanha o tráfego: sobe na promoção, desce de madrugada.</p><p>Você já viu isso acontecer na aba <b>Animação AWS EKS ⇄ Azure AKS</b> — lá, quem escala são os pods.</p>",
    aws:"EC2: <b>Auto Scaling Group</b> atrás do ALB. EKS: HPA + Karpenter.",
    az:"VMs: <b>Virtual Machine Scale Sets</b> atrás do LB. AKS: HPA + cluster autoscaler.",
    st:{s2:"on",s1:"good",s3:"good"},
    fl:[["user","lb","req"],["lb","s1","req"],["lb","s2","req"],["lb","s3","req"]],
    m:["900/s","90 ms","0%"]},
   {k:"Comparação",short:"Resumo",t:"Mesmo conceito, duas etiquetas",
-   b:"<p><b>ALB/NLB ⇄ Azure Load Balancer/App Gateway.</b> A diferença prática: na AWS o LB de HTTP é o padrão; na Azure, o LB básico é de rede e o HTTP mora no Application Gateway.</p><p>O conceito que fica: <b>uma porta, muitos servidores, health check sempre</b>.</p>",
+   b:"<p><b>ALB/AWS NLB ⇄ Azure Load Balancer/App Gateway.</b> A diferença prática: na AWS o LB de HTTP é o padrão; na Azure, o LB básico é de rede e o HTTP mora no Application Gateway.</p><p>O conceito que fica: <b>uma porta, muitos servidores, health check sempre</b>.</p>",
    key:"Load balancer resolve capacidade e falha de servidor. Não resolve banco lento — para isso, as próximas lições.",
    st:{lb:"good"},fl:[["lb","s1","res"],["lb","s2","res"],["lb","s3","res"]],m:["900/s","90 ms","0%"]}
  ]
@@ -2495,7 +2775,7 @@ var SD=[
    st:{cache:"on"},fl:[["app","db","req"],["app","cache","req"]],m:["93%","38 ms","20%"]},
   {k:"Na prática",short:"Armadilha",t:"A armadilha: todo mundo erra junto",
    b:"<p>Quando a chave quente expira, <b>800 requisições dão miss ao mesmo tempo</b> e desabam no banco — o <i>cache stampede</i>.</p><p>Defesas: TTL com jitter, travar a regeneração para um só, ou servir a cópia velha enquanto renova atrás.</p>",
-   key:"ElastiCache ⇄ Azure Cache for Redis: o Redis é o mesmo; o design do cache é seu, nas duas nuvens.",
+   key:"AWS ElastiCache ⇄ Azure Cache for Redis: o Redis é o mesmo; o design do cache é seu, nas duas nuvens.",
    st:{db:{s:"hot",label:"▲ stampede!"},cache:{s:"hot",label:"chave expirou"}},
    fl:[["user","app","req"],["app","db","req"]],m:["40%","260 ms","91%"]}
  ]
@@ -2540,7 +2820,7 @@ var SD=[
    st:{r1:"on"},fl:[["app","prim","req"],["prim","app","res"],["app","r2","req"]],
    m:["11.500","0,5 s","44%"]},
   {k:"Comparação",short:"Failover",t:"E se o primário cair?",
-   b:"<p>Uma réplica pode ser <b>promovida</b> a primário. No modo Multi-AZ/HA, isso é automático e leva segundos a poucos minutos.</p><p><b>RDS Multi-AZ ⇄ Azure SQL zone-redundant</b>: a mesma promessa — o banco sobrevive à queda de um datacenter.</p>",
+   b:"<p>Uma réplica pode ser <b>promovida</b> a primário. No modo Multi-AZ/HA, isso é automático e leva segundos a poucos minutos.</p><p><b>RDS Multi-AWS AZ ⇄ Azure SQL zone-redundant</b>: a mesma promessa — o banco sobrevive à queda de um datacenter.</p>",
    key:"Réplica de leitura (escala) e réplica de HA (sobrevivência) são primas, não gêmeas. Confira qual você contratou.",
    st:{prim:{s:"dead",label:"✗ primário caiu"},r1:{s:"good",label:"✓ promovida a primário"}},
    fl:[["app","r1","req"],["r1","app","res"]],m:["8.000","—","—"]}
@@ -2588,7 +2868,7 @@ var SD=[
    aws:"SQS tem DLQ nativa e fila FIFO quando a ordem importa. Idempotência continua sendo seu código.",
    az:"Service Bus tem DLQ nativa, sessões para ordem e detecção de duplicatas por janela de tempo.",
    st:{fila:"on"},fl:[["fila","w1","req"],["w1","db","req"]],m:["12","240/s","175 ms"]},
-  {k:"Comparação",short:"Resumo",t:"SQS ⇄ Service Bus",
+  {k:"Comparação",short:"Resumo",t:"AWS SQS ⇄ Azure Service Bus",
    b:"<p>Os dois guardam mensagens até alguém processar. O <b>SQS</b> é o minimalista que escala sem pensar; o <b>Service Bus</b> traz mais recursos de mensageria corporativa.</p><p>O conceito que fica: <b>aceitar rápido, processar no seu ritmo, falhar sem perder</b>.</p>",
    key:"Fila desacopla no tempo. Load balancer desacopla no espaço. Sistemas grandes usam os dois.",
    st:{api:"good",fila:"good",w1:"good",w2:"good"},
@@ -2635,7 +2915,7 @@ var SD=[
    az:"No Front Door, regras por rota fazem o mesmo; para lógica na borda, ele se integra a regras e WAF.",
    st:{edge:"on"},fl:[["edge","app","req"],["app","edge","res"]],m:["42 ms","58 ms","94%"]},
   {k:"Na prática",short:"Invalidação",t:"Mudou o banner? Invalide",
-   b:"<p>Conteúdo novo com o mesmo nome fica preso nas cópias até o TTL expirar. Saídas: <b>invalidar</b> o caminho na CDN ou <b>versionar o nome</b> (<code>banner.v2.jpg</code>) — a segunda é a favorita de quem já sofreu.</p><p><b>CloudFront ⇄ Front Door</b>: muda a etiqueta, o mapa é o mesmo.</p>",
+   b:"<p>Conteúdo novo com o mesmo nome fica preso nas cópias até o TTL expirar. Saídas: <b>invalidar</b> o caminho na CDN ou <b>versionar o nome</b> (<code>banner.v2.jpg</code>) — a segunda é a favorita de quem já sofreu.</p><p><b>AWS CloudFront ⇄ Azure Front Door</b>: muda a etiqueta, o mapa é o mesmo.</p>",
    key:"A lição 1 mostrou onde o tempo vai. A CDN ataca a fatia da distância — a única que nenhum servidor maior resolve.",
    st:{usp:"good",ulis:"good",edge:"good"},
    fl:[["usp","edge","req"],["ulis","edge","req"]],m:["40 ms","55 ms","96%"]}
@@ -2910,7 +3190,8 @@ var lang="pt";
 function t(pt,en){return lang==="en"?en:pt}
 
 var AREAS_EN={
-  aprender:{label:"Learn",items:["Home","Equivalent services","EKS ⇄ AKS animation","Bonus: System Design"]},
+  inicio:{label:"Home",items:["The project"]},
+  aprender:{label:"Learn",items:["Course","Equivalent services","AWS EKS ⇄ Azure AKS animation","Bonus: System Design"]},
   pratica:{label:"Practice",items:["Equivalence quiz","Architecture challenges"]},
   plantas:{label:"Blueprints",items:["E-commerce","Real-time chat","Video streaming"]},
   resumos:{label:"Cheat sheets",items:["3-cloud map","Full table","CLI cheat sheet"]}
@@ -2920,15 +3201,15 @@ function areaItemLabel(k,i){return lang==="en"?AREAS_EN[k].items[i]:AREAS[k].ite
 
 var MODULES_EN=[
  {name:"01. Run the application",desc:"where the code lives: containers, virtual machine and serverless functions",items:[
-   ["EKS ⇄ AKS — managed Kubernetes","Service ⇄ · 5 steps"],
-   ["EKS ⇄ AKS live: a pod falls, traffic explodes","Animation · 5 scenes"],
-   ["EC2 ⇄ Azure VM — virtual machine","Service ⇄ · 5 steps"],
-   ["Lambda ⇄ Azure Functions — serverless","Service ⇄ · 5 steps"]]},
+   ["AWS EKS ⇄ Azure AKS — managed Kubernetes","Service ⇄ · 5 steps"],
+   ["AWS EKS ⇄ Azure AKS live: a pod falls, traffic explodes","Animation · 5 scenes"],
+   ["AWS EC2 ⇄ Azure VM — virtual machine","Service ⇄ · 5 steps"],
+   ["AWS Lambda ⇄ Azure Functions — serverless","Service ⇄ · 5 steps"]]},
  {name:"02. Store the data",desc:"files by key and relational tables, with each cloud’s name",items:[
-   ["S3 ⇄ Blob Storage — object storage","Service ⇄ · 5 steps"],
-   ["RDS ⇄ Azure SQL — relational database","Service ⇄ · 5 steps"]]},
+   ["AWS S3 ⇄ Azure Blob Storage — object storage","Service ⇄ · 5 steps"],
+   ["AWS RDS ⇄ Azure SQL — relational database","Service ⇄ · 5 steps"]]},
  {name:"03. Connect everything",desc:"the private network where the blocks talk to each other",items:[
-   ["VPC ⇄ VNet — virtual private network","Service ⇄ · 5 steps"]]},
+   ["AWS VPC ⇄ Azure VNet — virtual private network","Service ⇄ · 5 steps"]]},
  {name:"Applied system design",desc:"after the blocks, the system: how to combine them to survive scale, distance and failure",items:[
    ["How a request travels","Bonus · 8 min"],
    ["Load balancing","Bonus · 7 min"],
@@ -3000,8 +3281,8 @@ var TABLE_EN=["Virtual machine","Kubernetes","Containers","Container registry",
   "Infrastructure as code","Dedicated connection"];
 function tableCat(r){return lang==="en"?TABLE_EN[TABLE.indexOf(r)]:r[0]}
 
-var CHEAT_EN=["Who am I / where am I","Kubernetes (EKS ⇄ AKS)","Virtual machine (EC2 ⇄ VM)",
-  "Objects (S3 ⇄ Blob)","Functions (Lambda ⇄ Functions)","The container of everything"];
+var CHEAT_EN=["Who am I / where am I","Kubernetes (AWS EKS ⇄ Azure AKS)","Virtual machine (AWS EC2 ⇄ Azure VM)",
+  "Objects (AWS S3 ⇄ Azure Blob)","Functions (AWS Lambda ⇄ Azure Functions)","The container of everything"];
 function cheatTitle(i){return lang==="en"?CHEAT_EN[i]:CHEAT[i].title}
 
 /* comentários dos blocos de código */
@@ -3074,7 +3355,7 @@ var LESSONS_EN=[
   ["Comparison","Same Kubernetes, different edges",
    "<p>Your <code>deployment.yaml</code>, Services and Helm charts <b>move almost unchanged</b> from one to the other. What changes is the edge: ingress, storage classes, identity and how the cluster talks to the rest of the cloud.</p><p>In other words: learning EKS is already learning 80% of AKS — and vice versa.</p>"],
   ["In practice","Which one to choose?",
-   "<p>In practice, the choice is rarely Kubernetes itself: it is <b>where the rest of your company already lives</b> — database, network, identity, contract. The cluster is the portable part of the story.</p><p>Keep the pair: <b>EKS ⇄ AKS</b>. Next lesson: the virtual machine underneath it all.</p>"]]},
+   "<p>In practice, the choice is rarely Kubernetes itself: it is <b>where the rest of your company already lives</b> — database, network, identity, contract. The cluster is the portable part of the story.</p><p>Keep the pair: <b>AWS EKS ⇄ Azure AKS</b>. Next lesson: the virtual machine underneath it all.</p>"]]},
 {cat:"Compute",title:"Virtual machine",appT:"Store server",appS:"needs a Linux of its own",
  rows:["Ubuntu 24.04","2 vCPUs · 4 GB RAM","30 GB disk"],
  awsTr:["Sizes named by family: <b>t3.micro</b>, <b>m6i.large</b>","Starting image = <b>AMI</b>","Disk = <b>EBS</b>; firewall = <b>Security Group</b>"],
@@ -3087,9 +3368,9 @@ var LESSONS_EN=[
   ["Azure","On Azure: Virtual Machines",
    "<p>On Azure the service is literally called <b>Virtual Machines</b>. Sizes come in series: <code>Standard_B2s</code> is the budget line, <code>D4s_v5</code> is general purpose.</p><p>Every VM lives in a <b>resource group</b> and its disk is a <b>Managed Disk</b> — the same concept as EBS.</p>"],
   ["Comparison","Same machine, swapped vocabulary",
-   "<p>AMI ⇄ image, EBS ⇄ Managed Disk, Security Group ⇄ NSG, key pair ⇄ SSH key. <b>Every piece has a twin</b> on the other side.</p><p>The difference that bites migrants most: on Azure everything belongs to a resource group; on AWS, the account and the region are the container.</p>"],
+   "<p>AWS AMI ⇄ Azure image, AWS EBS ⇄ Azure Managed Disk, AWS Security Group ⇄ Azure NSG, key pair ⇄ SSH key. <b>Every piece has a twin</b> on the other side.</p><p>The difference that bites migrants most: on Azure everything belongs to a resource group; on AWS, the account and the region are the container.</p>"],
   ["In practice","When to use a VM (and when not to)",
-   "<p>A VM is the Swiss Army knife: it runs anything, but <b>you</b> patch the system, own the security and pay even when idle (unless you shut it down).</p><p>If the workload is just “run my code when called”, skip ahead to the serverless lesson. Keep the pair: <b>EC2 ⇄ Azure VM</b>.</p>"]]},
+   "<p>A VM is the Swiss Army knife: it runs anything, but <b>you</b> patch the system, own the security and pay even when idle (unless you shut it down).</p><p>If the workload is just “run my code when called”, skip ahead to the serverless lesson. Keep the pair: <b>AWS EC2 ⇄ Azure VM</b>.</p>"]]},
 {cat:"Storage",title:"Object storage",appT:"Product photos",appS:"thousands of images and PDFs",
  rows:["chair-photo.jpg","table-photo.jpg","invoice.pdf"],
  awsTr:["The container is called a <b>bucket</b>","Classes: <b>Standard</b>, Infrequent Access, <b>Glacier</b>","Every object has its own <b>URL</b>"],
@@ -3104,7 +3385,7 @@ var LESSONS_EN=[
   ["Comparison","Bucket ⇄ container, object ⇄ blob",
    "<p>The translation is almost word for word: <b>bucket ⇄ container</b>, <b>object ⇄ blob</b>, <b>class ⇄ tier</b>. The catch is Azure’s extra level: the storage account groups blobs, queues and files under the same name and keys.</p>"],
   ["In practice","The store’s infinite disk",
-   "<p>With the static site, photos and backups in object storage, the store gets a “disk” that <b>never fills up</b> and that any server can read.</p><p>Keep the pair: <b>S3 ⇄ Blob Storage</b> — probably the pair you will use most in your life.</p>"]]},
+   "<p>With the static site, photos and backups in object storage, the store gets a “disk” that <b>never fills up</b> and that any server can read.</p><p>Keep the pair: <b>AWS S3 ⇄ Azure Blob Storage</b> — probably the pair you will use most in your life.</p>"]]},
 {cat:"Serverless",title:"Serverless functions",appT:"New order!",appS:"someone has to react to this",
  rows:["generate the photo thumbnail","send the confirmation email","update the inventory"],
  awsTr:["Triggered by <b>events</b>: S3, API Gateway, queues…","Limit of <b>15 minutes</b> per execution","Pay per <b>request + milliseconds</b>"],
@@ -3119,7 +3400,7 @@ var LESSONS_EN=[
   ["Comparison","Event ⇄ trigger, same idea",
    "<p>On both sides the function is <b>stateless</b> (it keeps nothing between calls) and scales on its own: 1 order, 1 execution; 10 thousand orders, 10 thousand executions in parallel.</p><p>The practical difference is in the <b>limits and the “cold start”</b> — the delay of the first call after a quiet period.</p>"],
   ["In practice","The glue between services",
-   "<p>Functions are the <b>glue</b> of the architecture: they connect storage to email, the queue to the database, the upload to the thumbnail — with no server to babysit.</p><p>Keep the pair: <b>Lambda ⇄ Azure Functions</b>.</p>"]]},
+   "<p>Functions are the <b>glue</b> of the architecture: they connect storage to email, the queue to the database, the upload to the thumbnail — with no server to babysit.</p><p>Keep the pair: <b>AWS Lambda ⇄ Azure Functions</b>.</p>"]]},
 {cat:"Database",title:"Managed relational database",appT:"Orders and customers",appS:"data that needs tables and JOINs",
  rows:["customers (id, name, email)","orders (id, customer_id, total)","items (order_id, product)"],
  awsTr:["You pick the engine: <b>PostgreSQL, MySQL</b>, SQL Server…","Automatic backups and <b>Multi-AZ</b> for high availability","<b>Aurora</b> is AWS’s own “turbo” version"],
@@ -3132,9 +3413,9 @@ var LESSONS_EN=[
   ["Azure","On Azure: Azure SQL Database",
    "<p>On Azure, the house relational database is <b>Azure SQL Database</b>: the SQL Server engine as a service, always on the newest version.</p><p>Prefer PostgreSQL? The equivalent is <b>Azure Database for PostgreSQL</b> — the same role as RDS with the Postgres engine.</p>"],
   ["Comparison","Here the analogy has an asterisk",
-   "<p>RDS ⇄ Azure SQL is only a perfect pair if the engine is <b>SQL Server</b>. If your store runs PostgreSQL, the right pair is <b>RDS PostgreSQL ⇄ Azure Database for PostgreSQL</b>.</p><p>General lesson: equivalence is about <b>role</b>, not name. Always ask “which engine, which protocol?”.</p>"],
+   "<p>AWS RDS ⇄ Azure SQL is only a perfect pair if the engine is <b>SQL Server</b>. If your store runs PostgreSQL, the right pair is <b>AWS RDS PostgreSQL ⇄ Azure Database for PostgreSQL</b>.</p><p>General lesson: equivalence is about <b>role</b>, not name. Always ask “which engine, which protocol?”.</p>"],
   ["In practice","You mind the tables, the cloud minds the rest",
-   "<p>With a managed database, your job goes back to <b>modeling tables and writing queries</b> — the rest (backups, failover, 3 a.m. patching) belongs to the cloud.</p><p>Keep the pair: <b>RDS ⇄ Azure SQL / Azure Database for PostgreSQL</b>.</p>"]]},
+   "<p>With a managed database, your job goes back to <b>modeling tables and writing queries</b> — the rest (backups, failover, 3 a.m. patching) belongs to the cloud.</p><p>Keep the pair: <b>AWS RDS ⇄ Azure SQL / Azure Database for PostgreSQL</b>.</p>"]]},
 {cat:"Network",title:"Virtual private network",appT:"Internal system",appS:"database hidden, site public",
  rows:["site: can be public","api: only the site reaches it","database: nobody outside sees it"],
  awsTr:["You define the <b>CIDR</b> (e.g. 10.0.0.0/16)","Public and private <b>subnets</b> per zone","Firewall per resource: <b>Security Groups</b>"],
@@ -3146,10 +3427,10 @@ var LESSONS_EN=[
    "<p>The <b>VPC</b> is your isolated network in a region. Inside it, public <b>subnets</b> (with a route to the internet) and private ones (without), spread across availability zones.</p><p>The firewall is the <b>Security Group</b>: rules attached to each resource, like “the database only accepts port 5432 coming from the API”.</p>"],
   ["Azure","On Azure: VNet",
    "<p>The <b>VNet</b> (Virtual Network) plays the same role: your own address space, <b>subnets</b> inside, and resources living in them.</p><p>The firewall is the <b>NSG</b> (Network Security Group), which can apply to a whole subnet or to each network interface.</p>"],
-  ["Comparison","VPC ⇄ VNet, Security Group ⇄ NSG",
+  ["Comparison","AWS VPC ⇄ Azure VNet, AWS Security Group ⇄ Azure NSG",
    "<p>The concepts are the same as “real” networking: CIDR, subnet, route, firewall. Whoever designed a VPC can design a VNet.</p><p>The accent difference: on AWS a subnet is born tied to <b>one zone</b>; on Azure, the subnet spans the region and zones are the resource’s choice.</p>"],
   ["In practice","The map where everything lives",
-   "<p>With the network designed, every piece from the previous lessons gets an address and a rule: site in the public subnet, database in the private one, Kubernetes in between.</p><p>Keep the pair: <b>VPC ⇄ VNet</b>. You finished the 6 lessons — now try the <b>Quiz</b> or explore the <b>Service map</b>.</p>"]]}
+   "<p>With the network designed, every piece from the previous lessons gets an address and a rule: site in the public subnet, database in the private one, Kubernetes in between.</p><p>Keep the pair: <b>AWS VPC ⇄ Azure VNet</b>. You finished the 6 lessons — now try the <b>Quiz</b> or explore the <b>Service map</b>.</p>"]]}
 ];
 function locLesson(i){
   var l=LESSONS[i];
@@ -3201,7 +3482,7 @@ var SD_EN=[
    null,null,null],
   ["In practice","Where it hurts","Where the time really goes",
    "<p>Look at the scoreboard: <b>server + database</b> dominate, <b>distance</b> comes next, and DNS almost disappears after caching.</p><p>The next lessons attack each slice: load balancer and cache for the server, CDN for distance, queues and replicas for the database.</p>",
-   "The design is the same in both clouds. The labels change: Route 53 ⇄ Azure DNS, ALB ⇄ Load Balancer, RDS ⇄ Azure SQL.",null,null]],
+   "The design is the same in both clouds. The labels change: AWS Route 53 ⇄ Azure DNS, AWS ALB ⇄ Azure Load Balancer, AWS RDS ⇄ Azure SQL.",null,null]],
  state:{}},
 {title:"Load balancing",level:"Beginner",
  sub:"A single server is a single point of failure — and of slowness. The load balancer turns many servers into one address.",
@@ -3228,12 +3509,12 @@ var SD_EN=[
    "On the ALB, the health check is an HTTP path (e.g. <code>/health</code>) per target group.",
    "On Azure LB, it is a TCP/HTTP <i>health probe</i> per backend pool. Same idea, another name."],
   ["In practice","Autoscaling","Servers that are born and die on their own",
-   "<p>Combined with <b>autoscaling</b>, the number of servers follows the traffic: up during the sale, down at dawn.</p><p>You already saw this happen in the <b>EKS ⇄ AKS Animation</b> — there, the pods are what scale.</p>",
+   "<p>Combined with <b>autoscaling</b>, the number of servers follows the traffic: up during the sale, down at dawn.</p><p>You already saw this happen in the <b>AWS EKS ⇄ Azure AKS Animation</b> — there, the pods are what scale.</p>",
    null,
    "EC2: <b>Auto Scaling Group</b> behind the ALB. EKS: HPA + Karpenter.",
    "VMs: <b>Virtual Machine Scale Sets</b> behind the LB. AKS: HPA + cluster autoscaler."],
   ["Comparison","Summary","Same concept, two labels",
-   "<p><b>ALB/NLB ⇄ Azure Load Balancer/App Gateway.</b> The practical difference: on AWS the HTTP LB is the default; on Azure, the basic LB is network-level and HTTP lives in the Application Gateway.</p><p>The concept that stays: <b>one door, many servers, health check always</b>.</p>",
+   "<p><b>ALB/AWS NLB ⇄ Azure Load Balancer/App Gateway.</b> The practical difference: on AWS the HTTP LB is the default; on Azure, the basic LB is network-level and HTTP lives in the Application Gateway.</p><p>The concept that stays: <b>one door, many servers, health check always</b>.</p>",
    "A load balancer fixes capacity and server failure. It does not fix a slow database — that is what the next lessons are for.",null,null]],
  state:{0:{s1:"▲ overloaded"},3:{s2:"✗ fell — out of rotation"}}},
 {title:"Cache: do not ask twice",level:"Intermediate",
@@ -3264,7 +3545,7 @@ var SD_EN=[
    "Same on Azure Cache for Redis: invalidation is the application’s job (or an Azure Function’s)."],
   ["In practice","The trap","The trap: everyone misses together",
    "<p>When the hot key expires, <b>800 requests miss at the same time</b> and crash into the database — the <i>cache stampede</i>.</p><p>Defenses: TTL with jitter, locking regeneration to one request, or serving the stale copy while refreshing behind the scenes.</p>",
-   "ElastiCache ⇄ Azure Cache for Redis: the Redis is the same; the cache design is yours, in both clouds.",null,null]],
+   "AWS ElastiCache ⇄ Azure Cache for Redis: the Redis is the same; the cache design is yours, in both clouds.",null,null]],
  state:{0:{db:"▲ CPU 94%"},3:{cache:"✓ answering from memory"},5:{db:"▲ stampede!",cache:"key expired"}}},
 {title:"Read replicas",level:"Intermediate",
  sub:"Most systems read far more than they write. Replicas split the reading — but charge a price: lag.",
@@ -3293,7 +3574,7 @@ var SD_EN=[
    "<p>Rule of thumb: catalog and search read from replicas; <b>“my orders” right after buying</b> reads from the primary, where truth is immediate.</p><p>You choose, screen by screen, between speed and freshness.</p>",
    null,null,null],
   ["Comparison","Failover","What if the primary falls?",
-   "<p>A replica can be <b>promoted</b> to primary. In Multi-AZ/HA mode, that is automatic and takes seconds to a few minutes.</p><p><b>RDS Multi-AZ ⇄ Azure SQL zone-redundant</b>: the same promise — the database survives a datacenter falling.</p>",
+   "<p>A replica can be <b>promoted</b> to primary. In Multi-AZ/HA mode, that is automatic and takes seconds to a few minutes.</p><p><b>RDS Multi-AWS AZ ⇄ Azure SQL zone-redundant</b>: the same promise — the database survives a datacenter falling.</p>",
    "Read replica (scale) and HA replica (survival) are cousins, not twins. Check which one you bought.",null,null]],
  state:{0:{prim:"▲ CPU 96%"},2:{prim:"✓ writes + replication only"},3:{r1:"lag 2.1 s"},
    5:{prim:"✗ primary fell",r1:"✓ promoted to primary"}}},
@@ -3326,7 +3607,7 @@ var SD_EN=[
    null,
    "SQS has a native DLQ and FIFO queues when order matters. Idempotency is still your code.",
    "Service Bus has a native DLQ, sessions for ordering and duplicate detection within a time window."],
-  ["Comparison","Summary","SQS ⇄ Service Bus",
+  ["Comparison","Summary","AWS SQS ⇄ Azure Service Bus",
    "<p>Both keep messages until someone processes them. <b>SQS</b> is the minimalist that scales without thinking; <b>Service Bus</b> brings more enterprise messaging features.</p><p>The concept that stays: <b>accept fast, process at your pace, fail without losing</b>.</p>",
    "A queue decouples in time. A load balancer decouples in space. Big systems use both.",null,null]],
  state:{0:{api:"▲ timeouts"},3:{fila:"▲ 1,840 waiting"}}},
@@ -3358,7 +3639,7 @@ var SD_EN=[
    "On CloudFront, behaviors per path (<code>/img/*</code> caches, <code>/checkout/*</code> does not) and edge functions (Lambda@Edge).",
    "On Front Door, rules per route do the same; for edge logic, it integrates with rules and WAF."],
   ["In practice","Invalidation","Changed the banner? Invalidate",
-   "<p>New content under the same name stays stuck in the copies until the TTL expires. Ways out: <b>invalidate</b> the path on the CDN or <b>version the name</b> (<code>banner.v2.jpg</code>) — the second is the favorite of those who have suffered.</p><p><b>CloudFront ⇄ Front Door</b>: the label changes, the map is the same.</p>",
+   "<p>New content under the same name stays stuck in the copies until the TTL expires. Ways out: <b>invalidate</b> the path on the CDN or <b>version the name</b> (<code>banner.v2.jpg</code>) — the second is the favorite of those who have suffered.</p><p><b>AWS CloudFront ⇄ Azure Front Door</b>: the label changes, the map is the same.</p>",
    "Lesson 1 showed where the time goes. The CDN attacks the distance slice — the only one no bigger server can fix.",null,null]],
  state:{0:{app:"▲ serving everything"},3:{edge:"✓ serving from copies"}}}
 ];
@@ -3416,20 +3697,20 @@ function locAnimPhase(i){
 
 var DESAFIOS_EN=[
  ["Bonus · Scale","The store sells to the whole country, but product photos load slowly for people far from the server — and the origin receives the same file thousands of times. Which block fixes it?",
-  ["CloudFront ⇄ Front Door (CDN)","ElastiCache ⇄ Azure Cache for Redis","SQS ⇄ Service Bus (queue)","RDS ⇄ Azure SQL Database"],
+  ["AWS CloudFront ⇄ Azure Front Door (CDN)","AWS ElastiCache ⇄ Azure Cache for Redis","AWS SQS ⇄ Azure Service Bus (queue)","AWS RDS ⇄ Azure SQL Database"],
   "Distance is fixed with copies close to the user: the <b>CDN</b> keeps photos at the edge and the origin is barely touched. In-memory cache would help the server, but it does not shorten the path to the customer."],
  ["Bonus · Communication","At checkout, confirming payment takes a few seconds. If the customer closes the tab midway, the order cannot be lost — nor can the store freeze waiting. Which block comes in?",
-  ["ALB ⇄ Application Gateway","SQS ⇄ Service Bus (queue)","EKS ⇄ AKS (Kubernetes)","Route 53 ⇄ Azure DNS"],
+  ["AWS ALB ⇄ Azure Application Gateway","AWS SQS ⇄ Azure Service Bus (queue)","AWS EKS ⇄ Azure AKS (Kubernetes)","AWS Route 53 ⇄ Azure DNS"],
   "The <b>queue</b> decouples: checkout records the order and answers instantly; a worker processes the payment later, at its own pace. If it falls, the message waits in the queue instead of being lost."],
  ["Bonus · Scale","The sale product page is the same for everyone, but every visit runs the same database query — and the database is already at its limit. Which block relieves it first?",
-  ["VPC ⇄ VNet (private network)","Lambda ⇄ Azure Functions","ElastiCache ⇄ Azure Cache for Redis","ECR ⇄ ACR (image registry)"],
+  ["AWS VPC ⇄ Azure VNet (private network)","AWS Lambda ⇄ Azure Functions","AWS ElastiCache ⇄ Azure Cache for Redis","AWS ECR ⇄ Azure ACR (image registry)"],
   "Repeated reads of the same answer are the classic <b>cache</b> case: the first visit queries the database, the next ones answer from memory in milliseconds. A read replica also helps, but cache cuts the query at the root."],
  ["01. Run the application","api-orders runs in containers. At 3 a.m. a container dies; the next day, a sale multiplies traffic by seven. You want both problems to solve themselves. Which block?",
-  ["S3 ⇄ Blob Storage","EKS ⇄ AKS (managed Kubernetes)","CloudFormation ⇄ Bicep","Secrets Manager ⇄ Key Vault"],
-  "That is <b>Kubernetes</b>’ job: it keeps the promised number of replicas (self-healing) and the autoscaler adds pods at the peak. Watch the scene in the EKS ⇄ AKS animation, in the main track."],
+  ["AWS S3 ⇄ Azure Blob Storage","AWS EKS ⇄ Azure AKS (managed Kubernetes)","AWS CloudFormation ⇄ Azure Bicep","AWS Secrets Manager ⇄ Azure Key Vault"],
+  "That is <b>Kubernetes</b>’ job: it keeps the promised number of replicas (self-healing) and the autoscaler adds pods at the peak. Watch the scene in the AWS EKS ⇄ Azure AKS animation, in the main track."],
  ["02. Store the data","Customers upload review photos: millions of files, varied sizes, accessed by URL. Keeping that on the server disk became a problem. Which block?",
-  ["EBS ⇄ Managed Disks","DynamoDB ⇄ Cosmos DB","S3 ⇄ Blob Storage","ElastiCache ⇄ Azure Cache for Redis"],
-  "Files kept by key and served over HTTP mean <b>object storage</b>: it scales without you thinking about disks, and each photo gets a URL. A VM disk (EBS ⇄ Managed Disks) is for one machine’s system, not for millions of files."]
+  ["AWS EBS ⇄ Azure Managed Disks","AWS DynamoDB ⇄ Azure Cosmos DB","AWS S3 ⇄ Azure Blob Storage","AWS ElastiCache ⇄ Azure Cache for Redis"],
+  "Files kept by key and served over HTTP mean <b>object storage</b>: it scales without you thinking about disks, and each photo gets a URL. A VM disk (AWS EBS ⇄ Azure Managed Disks) is for one machine’s system, not for millions of files."]
 ];
 function locDesafio(i){
   var d=DESAFIOS[i];
@@ -3498,19 +3779,81 @@ function locPlanta(i){
 /* textos fixos do HTML: [seletor, índice, HTML em inglês] */
 var STATIC_EN=[
  ["#brand-text",0,"Rosetta <span class=\"hl\">Cloud</span>"],
+ ["#hm-kicker",0,"A translator between clouds"],
+ ["#hm-title",0,"You do not need to relearn the cloud.<br>Just <span class=\"a\">translate</span> <span class=\"z\">the names</span>."],
+ ["#hm-lead",0,"<b>Rosetta Cloud</b> is a study project that puts <b>AWS</b>, <b>Azure</b> and <b>Google Cloud</b> services side by side: the same building block, with the name it has in each cloud. The purpose is simple — whoever already knows one cloud should not start from zero in another, and whoever is starting out should learn the <b>concept once</b> and get the other names for free."],
+ ["#hm-cta1",0,"Start with the equivalences"],
+ ["#hm-cta2",0,"See the three-cloud map"],
+ ["#hm-dict-head",0,"<b>The dictionary</b> · same block, three names"],
+ [".hm-dict-row .svc small",3,"objects"],[".hm-dict-row .svc small",4,"objects"],
+ [".hm-dict-row .svc small",5,"objects"],[".hm-dict-row .svc small",9,"queue"],
+ [".hm-dict-row .svc small",10,"queue"],[".hm-dict-row .svc small",11,"queue"],
+ ["#hm-dict-foot",0,"Like the Rosetta Stone, which carried the same text in three scripts: here, the same system appears in three cloud “dialects” — and one helps you decipher the other."],
+ ["#hm-s1",0,"equivalent-service lessons, AWS ⇄ Azure, plus the live AWS EKS ⇄ Azure AKS animation"],
+ ["#hm-s2",0,"main services in the three-cloud map, searchable by any name"],
+ ["#hm-s3",0,"architecture blueprints — e-commerce, chat and streaming — block by block"],
+ ["#hm-s4",0,"bonus system design lessons using those same services"],
+ ["#hm-why-title",0,"Why it exists"],
+ ["#hm-why-p1",0,"The big clouds sell, deep down, <b>the same blocks</b>: a place to run the application, a place to store files, a database, a queue, a private network. What changes is the label — and the label is what stalls whoever switches clouds, joins a company with another stack or studies for a new certification."],
+ ["#hm-why-p2",0,"Rosetta Cloud was born to attack exactly that friction. Instead of teaching each cloud in isolation, it teaches <b>by comparison</b>: the same problem, solved on both sides, step by step and animated — so the new name sticks to the concept you already have. And, honestly: each lesson also shows <b>where the analogy breaks</b>, because equivalent does not mean identical."],
+ ["#hm-quote",0,"“You know AWS S3. The job asks for Azure. The problem is not your experience — it is the dictionary.”"],
+ ["#hm-quote-by",0,"That dictionary is what this project wants to be: visual, direct and made to consult while you study."],
+ ["#hm-method-title",0,"How it teaches"],
+ ["#hm-method-sub",0,"Three ideas guide every lesson, from the first block to applied system design."],
+ ["#hm-m1t",0,"The concept before the name"],
+ ["#hm-m1d",0,"Each lesson starts from the <b>problem</b> — storing millions of photos, running containers without tending servers — and only then introduces who solves it in each cloud. Whoever understands the problem recognizes the block in any dialect."],
+ ["#hm-m2t",0,"The same problem, on both sides"],
+ ["#hm-m2d",0,"The scene is one — the same store, the same traffic — running on <b>AWS</b> and <b>Azure</b> at the same time. Watching the pod fall and be reborn on AWS EKS and Azure AKS, side by side, beats memorizing two separate definitions."],
+ ["#hm-m3t",0,"Where the analogy breaks"],
+ ["#hm-m3d",0,"Equivalent is not identical: identity, networking, price and operational details change. Each lesson points out those differences and closes with the <b>real commands</b> on both sides — <b>aws</b> ⇄ <b>az</b> — so the translation leaves theory behind."],
+ ["#hm-paths-title",0,"Where do you come in?"],
+ ["#hm-paths-sub",0,"The project was designed for three different moments in a cloud student’s life. Pick yours:"],
+ ["#hm-path1-tag",0,"I already know AWS"],
+ ["#hm-path1-t",0,"Translate to Azure"],
+ ["#hm-path1-d",0,"You already use AWS EKS, AWS S3 and AWS Lambda. Go straight to the lessons and find out what each block is called — and what changes — on the other side."],
+ ["#hm-path1-go",0,"Go to the equivalence lessons →"],
+ ["#hm-path2-tag",0,"I already know Azure"],
+ ["#hm-path2-t",0,"Translate to AWS and Google"],
+ ["#hm-path2-d",0,"Azure AKS, Azure Blob Storage and Azure Functions already feel familiar? The three-cloud map shows the 25 main services side by side, searchable by the name you know."],
+ ["#hm-path2-go",0,"Open the three-cloud map →"],
+ ["#hm-path3-tag",0,"I am starting out"],
+ ["#hm-path3-t",0,"Learn the concept once"],
+ ["#hm-path3-d",0,"No favorite cloud yet? Follow the guided track: each block is born from a real problem and already comes with both names, no need to pick a side."],
+ ["#hm-path3-go",0,"Follow the guided track →"],
+ ["#hm-index-title",0,"What is inside"],
+ ["#hm-index-sub",0,"Four areas, one natural order: learn the blocks, practice, see ready-made systems and look things up when doubt strikes."],
+ ["#hm-i1-n",0,"Learn"],
+ ["#hm-i1-d",0,"The main track: 6 equivalent-service lessons, AWS ⇄ Azure, and the AWS EKS ⇄ Azure AKS animation — plus, as a bonus, applied system design."],
+ ["#hm-i1-c",0,"13 lessons"],
+ ["#hm-i2-n",0,"Practice"],
+ ["#hm-i2-d",0,"Equivalence quiz and architecture challenges: given the store’s problem, which block solves it — and what is it called in each cloud?"],
+ ["#hm-i2-c",0,"10 + 5 questions"],
+ ["#hm-i3-n",0,"Blueprints"],
+ ["#hm-i3-d",0,"Ready-made architectures — e-commerce, real-time chat and streaming — read block by block, with each cloud’s service at every step."],
+ ["#hm-i3-c",0,"3 systems"],
+ ["#hm-i4-n",0,"Cheat sheets"],
+ ["#hm-i4-d",0,"For everyday lookup: map of the main services across the three clouds, full equivalence table and the aws ⇄ az command cheat sheet."],
+ ["#hm-i4-c",0,"quick lookup"],
+ ["#hm-bonus-tag",0,"Bonus · application"],
+ ["#hm-bonus-title",0,"And system design? That is the bonus."],
+ ["#hm-bonus-text",0,"The heart of Rosetta Cloud is <b>equivalence between services</b>. System design comes after, as application: six animated lessons — cache, queue, CDN, replicas, load balancing — showing how those same blocks combine into a real system, built with AWS services and with Azure services. First the dictionary, then the literature."],
+ ["#hm-bonus-btn",0,"See the bonus track"],
+ ["#hm-author-tag",0,"Who made it"],
+ ["#hm-author-text",0,"A personal study project, built in public: the code is open on GitHub and the site grows with every new cloud, lesson and translation. If it helps you cross from one cloud to another, it has fulfilled its purpose."],
+ ["#hm-author-repo",0,"Code on GitHub"],
  ["#view-curso .course-hero h1",0,"Same <span class=\"a\">cloud</span>,<br>different <span class=\"z\">name</span>."],
- ["#view-curso .course-hero p",0,"Rosetta Cloud is a <b>translator between clouds</b>: each <b>AWS</b> service beside its <b>Azure</b> equivalent — EKS ⇄ AKS, S3 ⇄ Blob Storage, Lambda ⇄ Functions — in animated lessons, with a map, a table and a quiz to make the pairs stick. Whoever knows one cloud recognizes the block in the other; whoever is starting learns the concept once and both names for free. And, as a <b>bonus</b>, a system design track shows how to combine those blocks into a real system."],
+ ["#view-curso .course-hero p",0,"Rosetta Cloud is a <b>translator between clouds</b>: each <b>AWS</b> service beside its <b>Azure</b> equivalent — AWS EKS ⇄ Azure AKS, AWS S3 ⇄ Azure Blob Storage, AWS Lambda ⇄ Azure Functions — in animated lessons, with a map, a table and a quiz to make the pairs stick. Whoever knows one cloud recognizes the block in the other; whoever is starting learns the concept once and both names for free. And, as a <b>bonus</b>, a system design track shows how to combine those blocks into a real system."],
  [".course-side .prog-row span",0,"YOUR PROGRESS"],
  ["#course-map-btn span",0,"See the three-cloud map"],
  [".gcp-soon > span:last-child",0,"<b>Google Cloud has joined the map.</b> In Cheat sheets, the main services now appear in all three clouds: AWS ⇄ Azure ⇄ Google Cloud. In the lessons and blueprints, the comparison is still AWS ⇄ Azure for now — the third column comes later."],
- [".area-card b",0,"Learn"],[".area-card span",0,"The main track: the 6 equivalent-service lessons and the EKS ⇄ AKS animation — plus, as a bonus, applied system design."],
+ [".area-card b",0,"Learn"],[".area-card span",0,"The main track: the 6 equivalent-service lessons and the AWS EKS ⇄ Azure AKS animation — plus, as a bonus, applied system design."],
  [".area-card b",1,"Practice"],[".area-card span",1,"Equivalence quiz and architecture challenges: given the problem, which block solves it?"],
  [".area-card b",2,"Blueprints"],[".area-card span",2,"Ready-made architectures — e-commerce, chat, streaming — block by block, in both clouds."],
  [".area-card b",3,"Cheat sheets"],[".area-card span",3,"Map of the main services across the three clouds, full equivalence table and the aws ⇄ az command cheat sheet."],
  ["#view-aprender .hero h1",0,"You already know <span class=\"a\">AWS</span>?<br>Then you already know half of <span class=\"z\">Azure</span>."],
  ["#view-aprender .hero p",0,"Both clouds sell the <b>same building blocks</b> under different names: managed Kubernetes, virtual machine, object storage, serverless functions… Here each lesson shows <b>the same problem</b> solved on both sides, step by step — just like how you learned SQL: by watching it happen. Once the blocks feel familiar, the <b>bonus system design track</b> shows how to combine them — cache, queue, replica, CDN — using those same services in both clouds."],
  [".hero-side small",0,"6 step-by-step lessons. Use the buttons or the ← → arrow keys to move."],
- ["#hero-anim-btn span",0,"▶ Watch the animation: EKS ⇄ AKS live"],
+ ["#hero-anim-btn span",0,"▶ Watch the animation: AWS EKS ⇄ Azure AKS live"],
  ["#hero-sd-btn span",0,"Bonus: system design with these services"],
  [".zone-label",0,"Your application"],[".zone-label",1,"The same block, in both clouds"],
  ["#flow > span:last-child",0,"traffic"],
@@ -3560,7 +3903,7 @@ var STATIC_EN=[
  ["#table-copy",0,"Copy table (Markdown)"],
  [".eq-table thead th",0,"Category"],
  ["#eq-table-empty",0,"Nothing with that name in the table. Try “queue”, “database” or “network”."],
- ["#view-tabela .note",0,"<b>Equivalent does not mean identical.</b> For example, RDS ⇄ Azure SQL Database is only a direct pair with the SQL Server engine; with PostgreSQL, the pair is Azure Database for PostgreSQL (lesson 5 explains). Use the table to recognize the block, and the <b>Service map</b> to see what each one does."],
+ ["#view-tabela .note",0,"<b>Equivalent does not mean identical.</b> For example, AWS RDS ⇄ Azure SQL Database is only a direct pair with the SQL Server engine; with PostgreSQL, the pair is Azure Database for PostgreSQL (lesson 5 explains). Use the table to recognize the block, and the <b>Service map</b> to see what each one does."],
  ["#view-quiz .sec-head h2",0,"Quiz: what is the equivalent?"],
  ["#view-quiz .sec-head p",0,"Ten questions drawn from the map. Got one wrong? The explanation shows why — that is how the new name sticks."],
  ["#view-desafios .sec-head h2",0,"Architecture challenges"],
@@ -3771,7 +4114,7 @@ function applyLang(next){
 captureStatic();
 renderLesson();renderChips();renderMap();renderTable();newQuiz();renderCheat();initAnim();initSd();
 renderDesafio();renderPlanta();initSidebar();
-activateItem("aprender",AREAS.aprender.items[0]);
+activateItem("inicio",AREAS.inicio.items[0]);
 renderSidebar();
 </script>
 </body>
