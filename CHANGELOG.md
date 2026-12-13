@@ -3,6 +3,14 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.10.2] — 2026-12-13
+
+### Fixed
+- Mobile videocast stage now fits the first phone screen as a true 16:9 scene — chapter title, diagram, Bia and Rafa, and captions visible together — with compact controls in a single slim bar, instead of huge controls filling the screen while the scene sat scrolled off above.
+
+### Changed
+- Richer NotebookLM-style diagrams in every videocast chapter, drawn to follow the narration beat by beat.
+
 ## [2.10.1] — 2026-12-13
 
 ### Fixed

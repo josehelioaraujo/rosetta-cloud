@@ -2150,6 +2150,153 @@ html[data-theme="dark"] .pc-future-formats .ff-audio{color:#f0b269}
   body[data-area="video"] .subnav{display:none}
 }
 @media print{.hm-watch-new{display:none!important}}
+
+/* ================= v2.10.2: palco de vídeo que cabe na tela do celular =================
+   No celular o palco é um quadro 16:9 de verdade, de ponta a ponta:
+   título do capítulo, diagrama, Bia e Rafa, legenda e controles
+   aparecem juntos na primeira tela, sem rolar para caçar a cena. */
+@media (max-width:680px){
+  /* cabeçalho compacto só na área de vídeo: duas fileiras, tudo à mão,
+     para sobrar tela para o palco */
+  body[data-area="video"] .topbar-in{padding:7px 10px;gap:6px}
+  body[data-area="video"] #menu-btn{width:40px;height:40px;min-height:40px;order:1}
+  body[data-area="video"] .brand{font-size:14px;gap:6px;order:2;margin-right:auto}
+  body[data-area="video"] .brand .mark{display:none}
+  body[data-area="video"] .top-cast{order:3;min-height:42px;padding:7px 9px;font-size:13px;gap:5px}
+  body[data-area="video"] .top-search{order:4;padding:7px 9px;min-height:40px;margin-left:0}
+  body[data-area="video"] .top-grafo{order:5;padding:7px 9px;min-height:40px}
+  body[data-area="video"] #top-search-label,
+  body[data-area="video"] #top-grafo-label{display:none}
+  body[data-area="video"] .top-share{order:6;width:38px;height:38px;min-height:38px}
+  body[data-area="video"] .lang-switch{order:7}
+  body[data-area="video"] .lang-switch button{padding:7px 9px;font-size:12px;min-height:38px}
+  body[data-area="video"] .theme-switch{order:8}
+  body[data-area="video"] .theme-switch button{padding:7px 9px;min-height:38px}
+
+  #view-podcast.is-video #podcast-app{padding-top:10px}
+  .vc-wrap{margin:0 0 14px}
+  .vc-stage{aspect-ratio:16/9;width:calc(100% + 28px);margin-left:-14px;
+    border-left:0;border-right:0;border-radius:0;box-shadow:none;
+    padding:8px 12px 7px}
+  .vc-stage:fullscreen{width:100%;margin-left:0;padding:14px 16px 12px}
+  .vc-top{flex-wrap:nowrap;gap:8px;min-height:18px}
+  .vc-brand{display:none}
+  .vc-ep-tag{font-size:9.5px;padding:2px 7px;border-radius:7px;flex:none}
+  .vc-ch-label{margin-left:0;text-align:left;font-size:10px;min-width:0;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .vc-scene{padding:4px 0 2px;justify-content:center;overflow:hidden}
+  .vc-scene-num{font-size:64px}
+  .vc-scene h3{font-size:clamp(16.5px,4.6vw,25px);margin:0 0 5px;max-width:none;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .vc-flow{flex-wrap:nowrap;gap:5px;margin:0;max-width:none}
+  .vc-node{flex:1 1 0;min-width:0;min-height:31px;justify-content:center;
+    text-align:center;font-size:clamp(9.5px,2.6vw,13px);line-height:1.15;
+    padding:5px 4px;border-radius:9px}
+  .vc-bullets{display:none}
+  .vc-bottom{flex:none;padding-top:4px}
+  .vc-hosts-row{gap:8px;align-items:center}
+  .vc-host{width:38px;gap:2px}
+  .vc-avatar{width:31px;height:31px;font-size:13.5px}
+  .vc-host>span:last-child{font-size:9.5px}
+  .vc-caption{height:clamp(54px,14.5vw,64px);min-height:0;padding:4px 10px;
+    border-radius:10px;overflow:hidden}
+  .vc-caption p{font-size:clamp(12px,3.2vw,15px);line-height:1.3}
+  .vc-controls{flex-wrap:nowrap;gap:6px;margin-top:5px}
+  .vc-ctl{min-height:34px;height:34px;padding:0 9px;font-size:12px;border-radius:9px;flex:none}
+  .vc-play{width:38px;height:38px;min-height:38px;font-size:15px}
+  .vc-time{font-size:11.5px;white-space:nowrap;margin:0 2px}
+  #vc-full .vc-full-label{display:none}
+  .vc-segs{margin-top:4px;gap:4px}
+  .vc-seg{height:12px;min-height:12px}
+  .vc-seg i{top:3px;height:5px}
+  .vc-bigplay{padding:10px 12px 128px;gap:6px;
+    background:radial-gradient(300px 170px at 50% 30%,rgba(20,26,22,.66),rgba(20,26,22,.34) 78%)}
+  .vc-bigplay .vc-big-circle{width:50px;height:50px;font-size:22px}
+  .vc-bigplay b{font-size:16.5px}
+  .vc-bigplay>span:last-child{display:none}
+  .vc-loading{top:8px;font-size:12px;padding:6px 12px}
+}
+@media (max-width:360px){
+  .vc-stage{padding:7px 10px 6px}
+  .vc-scene h3{font-size:15.5px;margin-bottom:5px}
+  .vc-node{min-height:29px;font-size:9px;padding:4px 3px}
+  .vc-caption{height:50px;padding:4px 8px}
+  .vc-caption p{font-size:11.5px;line-height:1.28}
+  .vc-host{width:34px}
+  .vc-avatar{width:28px;height:28px}
+  .vc-controls{gap:5px}
+  .vc-ctl{min-height:32px;height:32px;padding:0 7px;font-size:11.5px}
+  .vc-play{width:35px;height:35px;min-height:35px}
+  .vc-time{font-size:11px}
+}
+
+/* diagramas ricos: trilhas que acendem no ritmo da narração */
+.vc-diagram{display:grid;gap:12px;margin:4px 0 14px;max-width:980px;position:relative}
+.vc-lane{display:flex;align-items:stretch;gap:12px;transition:opacity .35s ease}
+.vc-lane.dim{opacity:.42}
+.vc-lane-label{flex:none;width:118px;display:flex;align-items:center;
+  font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;
+  letter-spacing:.04em;text-transform:uppercase;color:#cfd8cf;line-height:1.3}
+.vc-lane.active .vc-lane-label{color:var(--vc)}
+.vc-lane-flow{flex:1;display:flex;align-items:stretch;min-width:0}
+.vc-dbox{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;
+  text-align:center;border:1.5px solid rgba(244,241,230,.4);border-radius:13px;
+  padding:10px 8px;font-weight:800;font-size:14px;line-height:1.25;
+  background:rgba(244,241,230,.05);color:#cfd8cf;opacity:.55;transition:all .35s ease}
+.vc-dbox.on{opacity:1;color:#f4f1e6;border-color:rgba(244,241,230,.8);
+  background:rgba(244,241,230,.14)}
+.vc-dbox.now{background:var(--vc);color:#1c2420;border-color:#1c2420;opacity:1;
+  box-shadow:3px 3px 0 rgba(0,0,0,.55);transform:translateY(-2px)}
+.vc-darrow{align-self:center;padding:0 6px;color:rgba(244,241,230,.35);
+  font-weight:900;font-size:15px;transition:color .35s ease}
+.vc-darrow.on{color:var(--vc)}
+.vc-diagram:has(.vc-lane:only-child) .vc-dbox{min-height:62px;font-size:15.5px}
+.vc-step{display:none}
+@media (max-width:900px){
+  .vc-lane-label{width:92px;font-size:11px}
+  .vc-dbox{font-size:12.5px;padding:8px 6px}
+  .vc-bullets li{font-size:14px}
+}
+@media (prefers-reduced-motion:reduce){
+  .vc-lane,.vc-dbox,.vc-darrow{transition:none}
+  .vc-dbox.now{transform:none}
+}
+@media (max-width:680px){
+  .vc-top{display:none}
+  .vc-scene-num{display:none}
+  .vc-scene{padding:2px 0 0}
+  .vc-scene h3{font-size:clamp(16px,4.4vw,24px);margin-bottom:4px}
+  .vc-diagram{gap:5px;margin:0}
+  .vc-lane{gap:6px;height:28px}
+  .vc-lane-label{width:46px;font-size:8.5px;line-height:1.2}
+  .vc-dbox{font-size:clamp(8.8px,2.35vw,11.5px);padding:3px 2px;border-radius:8px;
+    line-height:1.15;overflow:hidden}
+  .vc-diagram:has(.vc-lane:only-child) .vc-lane{height:46px}
+  .vc-diagram:has(.vc-lane:only-child) .vc-dbox{min-height:0;font-size:9.5px}
+  .vc-darrow{padding:0 1px;font-size:10px}
+  .vc-step{display:block;margin:3px 0 0;font-size:10.5px;font-weight:750;
+    color:var(--vc);line-height:1.25;white-space:nowrap;overflow:hidden;
+    text-overflow:ellipsis}
+  .vc-caption{height:clamp(42px,11.5vw,52px);padding:4px 9px}
+  .vc-caption p{font-size:12px;line-height:1.28}
+  .vc-avatar{width:29px;height:29px;font-size:13px}
+  .vc-controls{margin-top:4px}
+  .vc-ctl{min-height:32px;height:32px}
+  .vc-play{width:34px;height:34px;min-height:34px;font-size:14px}
+  .vc-segs{margin-top:3px}
+  .vc-seg{height:10px;min-height:10px}
+  .vc-seg i{top:2px}
+  .vc-bigplay{padding-bottom:108px}
+  .vc-bigplay .vc-big-circle{width:48px;height:48px;font-size:21px}
+}
+@media (max-width:380px){
+  .vc-scene h3{font-size:15.5px}
+  .vc-lane{height:26px}
+  .vc-dbox{font-size:8.8px}
+  .vc-step{font-size:10px}
+  .vc-caption{height:42px}
+  .vc-avatar{width:27px;height:27px}
+}
 </style>
 </head>
 <body>
@@ -2185,7 +2332,7 @@ html[data-theme="dark"] .pc-future-formats .ff-audio{color:#f0b269}
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.10.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.10.2 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
   <div class="side-lang-wrap">
     <div id="side-lang-menu" hidden role="menu" aria-label="Idioma / Language / Idioma">
       <button type="button" data-lang="pt" role="menuitemradio" aria-checked="true"><span>Português (Brasil)</span><span class="lang-check">✓</span></button>
@@ -2991,7 +3138,7 @@ html[data-theme="dark"] .pc-future-formats .ff-audio{color:#f0b269}
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, três nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button></span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.10.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.10.2 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a></span>
   </footer>
 </main>
@@ -6111,7 +6258,7 @@ var T_ES={
 "Com IA":"Con IA",
 "arquiteturas clássicas, bloco a bloco":"arquitecturas clásicas, bloque a bloque",
 "o modelo entra no desenho: RAG, agente e documentos":"el modelo entra en el diseño: RAG, agente y documentos",
-"versão 2.10.1 · Changelog":"versión 2.10.1 · Changelog",
+"versão 2.10.2 · Changelog":"versión 2.10.2 · Changelog",
 "Mapa mental das equivalências":"Mapa mental de las equivalencias",
 "As <b>54 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista.":"Las <b>54 equivalencias</b> como un grafo, al estilo de Obsidian: cada <b>servicio</b> es un nodo coloreado por su nube, cada <b>categoría</b> es un nodo más grande, y las líneas conectan a quienes hacen el mismo trabajo. <b>Arrastra</b> los nodos, haz <b>zoom</b>, <b>busca</b> un nombre y pasa el mouse sobre un servicio para ver su vecindario, y <b>haz clic en el nodo para ir directo a su página</b> — su lección, o su fila en el mapa de las 3 nubes. Es el diccionario entero de una vez, para ver el dibujo, no solo la lista.",
 "<b>Como ler o desenho:</b> serviço que aparece em <b>duas categorias</b> (o AWS ElastiCache, por exemplo, é banco de dados e open source) vira um nó só, com duas linhas tracejadas — é o grafo mostrando que a fronteira entre categorias é borrada. E onde uma nuvem <b>não tem equivalente nativo</b>, o nó simplesmente não existe: a ausência também é informação.":"<b>Cómo leer el dibujo:</b> un servicio que aparece en <b>dos categorías</b> (AWS ElastiCache, por ejemplo, es base de datos y open source) se convierte en un solo nodo, con dos líneas punteadas — es el grafo mostrando que la frontera entre categorías es borrosa. Y donde una nube <b>no tiene equivalente nativo</b>, el nodo simplemente no existe: la ausencia también es información.",
@@ -8818,7 +8965,7 @@ var STATIC_EN=[
  ["#view-cheat .sec-head p",0,"Everyday commands in both dialects. Notice the pattern: <b>aws &lt;service&gt; &lt;verb&gt;</b> on one side, <b>az &lt;service&gt; &lt;verb&gt;</b> on the other."],
  ["footer > span",0,"Made for learning by comparing: same concept, three names."],
  ["footer > span",1,"Inspired by <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References, blogs and official sources →</button>"],
- ["#app-version",0,"Rosetta Cloud · version 2.10.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · version 2.10.2 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> in its own cloud, in a new tab. Official docs, blogs and comparisons live in <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References →</button> · Prefer to see the shape? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mind map graph →</button>"],
  ["#table-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> on AWS or Azure, in a new tab."],
  ["#view-referencias .sec-head h2",0,"References"],
@@ -8965,7 +9112,7 @@ var STATIC_ES=[
  ["#view-cheat .sec-head p",0,"Los comandos del día a día en los dos dialectos. Fíjate en el patrón: <b>aws &lt;servicio&gt; &lt;verbo&gt;</b> de un lado, <b>az &lt;servicio&gt; &lt;verbo&gt;</b> del otro."],
  ["footer > span",0,"Hecho para estudiar comparando: mismo concepto, tres nombres."],
  ["footer > span",1,"Inspirado en <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias, blogs y fuentes oficiales →</button>"],
- ["#app-version",0,"Rosetta Cloud · versión 2.10.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · versión 2.10.2 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en su propia nube, en una pestaña nueva. La documentación, los blogs y los comparativos oficiales están en <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias →</button> · ¿Prefieres ver el dibujo? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mapa mental en grafo →</button>"],
  ["#table-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en AWS o en Azure, en una pestaña nueva."],
  ["#view-referencias .sec-head h2",0,"Referencias"],
@@ -9059,7 +9206,7 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.10.1 · Changelog","version 2.10.1 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.10.2 · Changelog","version 2.10.2 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   $("side-lang-label").textContent=lang==="en"?"English":lang==="es"?"Español":"Português";
@@ -9933,6 +10080,24 @@ var CHANGELOG_TAGS={
   lancamento:{pt:"Lançamento",en:"Launch",es:"Lanzamiento"}
 };
 var CHANGELOG=[
+{v:"2.10.2",tag:"melhoria",
+ date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
+ title:{pt:"O palco do vídeo, inteiro na tela do celular",
+        en:"The video stage, whole on the phone screen",
+        es:"El escenario del video, entero en la pantalla del celular"},
+ items:{
+  pt:["No celular, o <b>palco do videocast</b> virou um <b>quadro 16:9 de verdade</b>, de ponta a ponta da tela: o <b>título do capítulo</b>, o <b>diagrama da cena</b>, a <b>Bia</b>, o <b>Rafa</b> e a <b>legenda</b> aparecem <b>juntos, na primeira tela</b> — nada de cena cortada acima e só os botões na frente.",
+      "<b>Diagramas ricos, no ritmo da narração</b>, estilo NotebookLM: cada capítulo desenha o conceito em <b>trilhas com caixas e setas</b> que <b>acendem passo a passo</b> conforme a <b>Bia</b> e o <b>Rafa</b> falam — no episódio novo, <b>produtor → exchange → routing key → fila → ack/DLQ</b> de um lado e <b>produtor → tópico → partição/offset → replay</b> do outro; no delivery, o pedido atravessa os estados; no cache, o hit e o miss; no Kubernetes, o pod que cai e renasce. Rótulos no idioma escolhido, com o nome da nuvem antes do serviço.",
+      "Os controles encolheram para <b>uma barra fina só</b> embaixo da legenda: <b>−15s, play/pause, +15s, tempo, CC e tela cheia</b>, com a barra de capítulos logo abaixo. A legenda também ficou em <b>trechos mais curtos</b> no celular, para caber sem empurrar o palco.",
+      "Ao abrir um vídeo — pelo <b>link direto</b>, pelo <b>botão da página inicial</b> ou pelo <b>Vídeo</b> do topo — o palco abre <b>colado abaixo do cabeçalho</b>, e o cabeçalho fica <b>compacto</b> na área de vídeo para sobrar tela para a cena."],
+  en:["On phones, the <b>videocast stage</b> is now a <b>true 16:9 frame</b>, edge to edge: the <b>chapter title</b>, the <b>scene diagram</b>, <b>Bia</b>, <b>Rafa</b> and the <b>captions</b> all show <b>together on the first screen</b> — no more scene cut off above with only the buttons in front of you.",
+      "<b>Rich diagrams, in step with the narration</b>, NotebookLM-style: every chapter draws the concept as <b>lanes of boxes and arrows</b> that <b>light up step by step</b> as <b>Bia</b> and <b>Rafa</b> speak — in the new episode, <b>producer → exchange → routing key → queue → ack/DLQ</b> on one side and <b>producer → topic → partition/offset → replay</b> on the other; in delivery, the order crosses its states; in cache, hit and miss; in Kubernetes, the pod that falls and is reborn. Labels in the selected language, cloud name before the service.",
+      "The controls shrank into <b>one slim bar</b> under the captions: <b>−15s, play/pause, +15s, time, CC and fullscreen</b>, with the chapter bar right below. Captions also run in <b>shorter chunks</b> on phones, so they fit without pushing the stage around.",
+      "Opening a video — from the <b>direct link</b>, the <b>home-page button</b> or the <b>Video</b> button at the top — lands the stage <b>right below the header</b>, and the header turns <b>compact</b> in the video area to leave more screen for the scene."],
+  es:["En el celular, el <b>escenario del videocast</b> ahora es un <b>cuadro 16:9 de verdad</b>, de borde a borde: el <b>título del capítulo</b>, el <b>diagrama de la escena</b>, <b>Bia</b>, <b>Rafa</b> y los <b>subtítulos</b> aparecen <b>juntos, en la primera pantalla</b>, sin la escena cortada arriba y solo los botones delante.",
+      "<b>Diagramas ricos, al ritmo de la narración</b>, estilo NotebookLM: cada capítulo dibuja el concepto en <b>tramos con cajas y flechas</b> que <b>se encienden paso a paso</b> mientras <b>Bia</b> y <b>Rafa</b> hablan: en el episodio nuevo, <b>productor → exchange → routing key → cola → ack/DLQ</b> de un lado y <b>productor → tema → partición/offset → replay</b> del otro; en el delivery, el pedido cruza los estados; en la caché, el hit y el miss; en Kubernetes, el pod que cae y renace. Rótulos en el idioma elegido, con el nombre de la nube antes del servicio.",
+      "Los controles se achicaron a <b>una barra fina</b> debajo de los subtítulos: <b>−15s, play/pausa, +15s, tiempo, CC y pantalla completa</b>, con la barra de capítulos justo debajo. Los subtítulos también van en <b>tramos más cortos</b> en el celular, para caber sin empujar el escenario.",
+      "Al abrir un video — por el <b>enlace directo</b>, el <b>botón de la página inicial</b> o el <b>Video</b> de arriba — el escenario abre <b>pegado debajo del encabezado</b>, y el encabezado se vuelve <b>compacto</b> en el área de video para dejar más pantalla a la escena."]}},
 {v:"2.10.1",tag:"melhoria",
  date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
  title:{pt:"O vídeo, de cara — e o termo worker em português",
@@ -10297,6 +10462,8 @@ function renderChromeLang(){
     L==="en"?"Theme: light or dark":L==="es"?"Tema: claro u oscuro":"Tema: claro ou escuro");
   $("top-grafo-label").textContent=
     L==="en"?"Mind map":"Mapa mental";
+  $("top-grafo").setAttribute("aria-label",
+    L==="en"?"Mind map":"Mapa mental");
   $("hm-cta3").textContent=
     L==="en"?"Mind map graph":L==="es"?"Mapa mental en grafo":"Mapa mental em grafo";
   $("hm-q1-tag").textContent="Cache · Redis / Valkey";
@@ -11467,6 +11634,109 @@ var VC_SCENES={
       ["El mismo Kubernetes, los mismos manifiestos","Cambia identidad, red, registro y secretos","Equivalente es el papel, no migración sin dolor"],
       ["¿Función ocasional? Serverless lo resuelve","¿Un solo contenedor? Sin clúster","Muchas apps y tráfico que oscila: ahí sí"]]}}
 };
+/* Diagramas ricos do videocast: cada capítulo tem trilhas com caixas e
+   setas que acendem passo a passo, no ritmo da fala da Bia e do Rafa.
+   Rótulo = texto único ou [pt,en,es]; beats = ordem de acendimento. */
+var D_PROD=["Produtor","Producer","Productor"],
+    D_CONS=["Consumidor","Consumer","Consumidor"],
+    D_TASK=["Tarefa","Task","Tarea"],
+    D_EVENT=["Evento","Event","Evento"],
+    D_QUEUE=["Fila","Queue","Cola"],
+    D_REPLAY="Replay", D_ACK="Ack", D_WORKER="Worker";
+var VC_DIAGRAMS={
+"kafka-ou-rabbitmq":[
+ {lanes:[["RabbitMQ",[D_PROD,["Mensagem = tarefa","Message = task","Mensaje = tarea"],["Worker conclui","Worker completes","Worker concluye"],D_ACK,["Apaga","Deleted","Se borra"]]],
+         ["Kafka",[D_PROD,["Evento = fato","Event = fact","Evento = hecho"],["Log guarda","Log keeps it","El log lo guarda"],["Vários leitores","Many readers","Varios lectores"],D_REPLAY]]],
+  beats:[[0,0],[1,0],[1,1],[1,2],[1,3],[1,4],[0,1],[0,2],[0,3],[0,4]]},
+ {lanes:[["RabbitMQ",[D_PROD,"Exchange","Routing key",D_QUEUE,"Ack / DLQ"]],
+         ["Kafka",[D_PROD,["Tópico","Topic","Tema"],["Partição","Partition","Partición"],"Offset",["Lê no offset","Reads by offset","Lee por offset"]]]],
+  beats:[[0,0],[0,1],[0,2],[0,3],[0,4],[0,2],[1,1],[1,2],[1,3],[1,4]]},
+ {lanes:[[["Kafka ganha","Kafka wins","Kafka gana"],["Streaming",D_REPLAY,["Auditoria","Audit","Auditoría"],["Muitos leitores","Many readers","Muchos lectores"],["Volume alto","High volume","Volumen alto"]]],
+         [["RabbitMQ ganha","RabbitMQ wins","RabbitMQ gana"],[["Tarefas","Tasks","Tareas"],"Ack / mensagem",["Roteia fino","Fine routing","Ruteo fino"],["Sistema menor","Smaller system","Sistema menor"],["Simples","Simple","Simple"]]]],
+  beats:[[0,0],[0,1],[0,2],[0,3],[0,4],[1,0],[1,1],[1,2],[1,3],[1,4],[0,1],[1,1]]},
+ {lanes:[["RabbitMQ",["AWS Amazon MQ","Azure Service Bus*","Google Pub/Sub*",["ou no AKS / GKE","or on AKS / GKE","o en AKS / GKE"]]],
+         ["Kafka",["AWS MSK","Azure Event Hubs*","Google Managed Kafka",D_REPLAY]]],
+  beats:[[0,0],[0,1],[0,2],[0,3],[1,0],[1,1],[1,2],[1,3],[1,3],[0,0]]}
+],
+"mensageria-kafka":[
+ {lanes:[[D_QUEUE,[D_TASK,"AWS SQS ⇄ Azure Service Bus",D_WORKER,["Entrega","Delivers","Entrega"],["Apaga","Deletes","Borra"]]],
+         ["Kafka",[D_EVENT,"Log",["Guarda por dias","Keeps for days","Guarda por días"],["Vários leitores","Many readers","Varios lectores"],D_REPLAY]]],
+  beats:[[0,0],[0,1],[1,0],[0,2],[0,3],[0,4],[1,1],[1,2],[1,3],[1,4]]},
+ {lanes:[[["Escrita","Writing","Escritura"],[D_PROD,["Tópico","Topic","Tema"],["Partições","Partitions","Particiones"],"Offset"]],
+         [["Leitura","Reading","Lectura"],[["Grupo A","Group A","Grupo A"],["Grupo B","Group B","Grupo B"],D_REPLAY,["Cada um no ritmo","Each at its pace","Cada uno a su ritmo"]]]],
+  beats:[[0,0],[0,1],[0,2],[0,3],[1,2],[1,0],[1,1],[1,3]]},
+ {lanes:[[["Kafka nas nuvens","Kafka in the clouds","Kafka en las nubes"],["AWS MSK","Google Managed Kafka","Azure Event Hubs*",["Endpoint Kafka","Kafka endpoint","Endpoint Kafka"]]],
+         [["Fila basta","Queue is enough","La cola basta"],[D_TASK,["Um consumidor","One consumer","Un consumidor"],["Entrega 1×","Delivers once","Entrega 1×"],["Some","Gone","Desaparece"]]]],
+  beats:[[0,0],[0,1],[0,2],[0,3],[1,0],[1,1],[1,2],[1,3]]},
+ {lanes:[[["Armadilhas","Traps","Trampas"],[["Ordem na partição","Order in partition","Orden en la partición"],["Chave = cliente","Key = customer","Clave = cliente"],["Duplicidade","Duplicates","Duplicidad"],["Idempotente","Idempotent","Idempotente"],["Schema versionado","Versioned schema","Esquema versionado"]]]],
+  beats:[[0,0],[0,1],[0,2],[0,3],[0,4],[0,4]]}
+],
+"blueprint-delivery":[
+ {lanes:[[["Três lados","Three sides","Tres lados"],[["Cliente","Customer","Cliente"],["Restaurante","Restaurant","Restaurante"],["Entregador","Courier","Repartidor"],["Pedido","Order","Pedido"]]],
+         [["Estados","States","Estados"],[["Recebido","Received","Recibido"],["Preparando","Preparing","Preparando"],["Saiu p/ entrega","Out for delivery","Salió a entregar"],["Entregue","Delivered","Entregado"]]]],
+  beats:[[0,3],[0,0],[0,1],[0,2],[1,0],[1,1],[1,2],[1,3]]},
+ {lanes:[[["Pico","Peak","Pico"],[["Todo mundo pede","Everyone orders","Todos piden"],["App aceita","App accepts","La app acepta"],"AWS SQS ⇄ Azure Service Bus",["Cozinha no ritmo","Kitchen at its pace","Cocina a su ritmo"]]],
+         [["Busca","Search","Búsqueda"],[["Perto de você","Near you","Cerca de ti"],["CDN: fotos","CDN: photos","CDN: fotos"],["Cache: cardápio","Cache: menu","Caché: menú"],["Resposta rápida","Fast answer","Respuesta rápida"]]]],
+  beats:[[0,0],[0,1],[0,2],[0,3],[1,0],[1,1],[1,2],[1,3]]},
+ {lanes:[[["Despacho","Dispatch","Despacho"],[["Pedido pronto","Order ready","Pedido listo"],["Entregador perto","Courier nearby","Repartidor cerca"],["Localização ao vivo","Live location","Ubicación en vivo"],["Aceita a corrida","Accepts the run","Acepta el viaje"]]],
+         [["Pagamento + push","Payment + push","Pago + push"],[["Toque 2×","Double tap","Toque 2×"],["Idempotência","Idempotency","Idempotencia"],["Cobrança 1×","Charged once","Cobro 1×"],"Push: AWS SNS ⇄ Azure Hubs"]]],
+  beats:[[0,0],[0,1],[0,2],[0,3],[1,0],[1,1],[1,2],[1,3]]},
+ {lanes:[[["Onde quebra","Where it breaks","Dónde se rompe"],[["Não prepara","Never prepares","No prepara"],["Entregador some","Courier vanishes","Repartidor desaparece"],["Cache velho","Stale cache","Caché vieja"],["Estado avisa","State warns","El estado avisa"]]],
+         [["Blocos","Blocks","Bloques"],[D_QUEUE,"Cache","Push",["Mapas + login","Maps + login","Mapas + login"]]]],
+  beats:[[0,0],[0,1],[0,2],[0,3],[1,0],[1,1],[1,2],[1,3]]}
+],
+"cache-redis":[
+ {lanes:[[["Sem cache","No cache","Sin caché"],[["Visita","Visit","Visita"],"App",["Banco","Database","Base de datos"],["Mesma consulta","Same query","Misma consulta"],["Lento","Slow","Lento"]]],
+         [["Com cache","With cache","Con caché"],[["1ª visita","1st visit","1ª visita"],["Banco","Database","Base de datos"],["Guarda na RAM","Stores in RAM","Guarda en RAM"],"Hit",["Resposta em ms","Answer in ms","Respuesta en ms"]]]],
+  beats:[[0,0],[0,3],[0,2],[0,4],[1,0],[1,1],[1,2],[1,3],[1,4]]},
+ {lanes:[[["Esquecer","Forgetting","Olvidar"],[["Preço muda","Price changes","El precio cambia"],["TTL expira","TTL expires","El TTL expira"],["Invalida","Invalidate","Invalida"],["Recarrega","Reloads","Recarga"]]],
+         [["A manada","The stampede","La manada"],[["Chave expira","Key expires","La clave expira"],["Mil pedidos","A thousand requests","Mil pedidos"],["Um recalcula","One recalculates","Uno recalcula"],["Resto espera","Rest wait","El resto espera"]]]],
+  beats:[[0,0],[0,1],[0,2],[0,3],[1,0],[1,1],[1,2],[1,3]]},
+ {lanes:[[["Além do cache","Beyond cache","Más allá de la caché"],[["Sessão","Session","Sesión"],["Ranking","Ranking","Ranking"],"Rate limit",["Fila simples","Simple queue","Cola simple"]]],
+         [["Limite","The limit","El límite"],[["Memória cara","Pricey memory","Memoria cara"],["Volátil","Volatile","Volátil"],["Não é a verdade","Not the truth","No es la verdad"],["Banco aguenta","Database holds","La base aguanta"]]]],
+  beats:[[0,0],[0,1],[0,2],[0,3],[1,0],[1,1],[1,2],[1,3]]},
+ {lanes:[[["Três nomes","Three names","Tres nombres"],["AWS ElastiCache","Azure Cache for Redis","Google Memorystore","Redis / Valkey"]],
+         [["Operação","Operations","Operación"],["Cluster",["Réplica","Replica","Réplica"],"Failover",["Preço","Price","Precio"]]]],
+  beats:[[0,0],[0,1],[0,2],[0,3],[1,0],[1,1],[1,2],[1,3]]}
+],
+"kubernetes-tres-nuvens":[
+ {lanes:[[["3 da manhã","3 a.m.","3 de la mañana"],[["Container morre","Container dies","El contenedor muere"],["Sem K8s: acorda","No K8s: wake up","Sin K8s: a despertar"],["K8s detecta","K8s detects","K8s detecta"],["Réplica nasce","Replica is born","Nace una réplica"]]],
+         [["Estado desejado","Desired state","Estado deseado"],[["Declara 5 réplicas","Declare 5 replicas","Declara 5 réplicas"],["Compara","Compares","Compara"],["Corrige","Fixes it","Corrige"],["Ninguém acorda","Nobody wakes","Nadie se despierta"]]]],
+  beats:[[0,0],[0,1],[0,2],[0,3],[1,0],[1,1],[1,2],[1,3]]},
+ {lanes:[[["Escala","Scaling","Escala"],[["Tráfego sobe","Traffic rises","Sube el tráfico"],"Autoscaler",["+ Pods","+ Pods","+ Pods"],["Devolve pods","Returns pods","Devuelve pods"]]],
+         [["Máquina","Machine","Máquina"],[["Pod ≠ máquina","Pod ≠ machine","Pod ≠ máquina"],["Nó escala","Node scales","El nodo escala"],"Requests / limits",["A fatura","The bill","La factura"]]]],
+  beats:[[0,0],[0,1],[0,2],[0,3],[1,0],[1,1],[1,2],[1,3]]},
+ {lanes:[[["Igual","The same","Igual"],[["Kubernetes aberto","Open Kubernetes","Kubernetes abierto"],["Manifestos","Manifests","Manifiestos"],"kubectl",["App igual","Same app","Misma app"]]],
+         [["Muda","What changes","Lo que cambia"],[["Identidade","Identity","Identidad"],["Rede","Network","Red"],["Registro","Registry","Registro"],["Segredos","Secrets","Secretos"]]]],
+  beats:[[0,0],[0,1],[0,2],[0,3],[1,0],[1,1],[1,2],[1,3]]},
+ {lanes:[[["Sem cluster","No cluster","Sin clúster"],[["Função ocasional","Occasional function","Función ocasional"],"Serverless",["Um container","One container","Un contenedor"],["Simples","Keep it simple","Simple"]]],
+         [["Com K8s","With K8s","Con K8s"],[["Muitas apps","Many apps","Muchas apps"],["Tráfego oscila","Traffic swings","El tráfico oscila"],["Mesmo modelo","Same model","Mismo modelo"],["Vale o custo","Worth the cost","Vale el costo"]]]],
+  beats:[[0,0],[0,1],[0,2],[0,3],[1,0],[1,1],[1,2],[1,3]]}
+]
+};
+function vcDiagram(ep,ch){
+  var d=VC_DIAGRAMS[ep.slug];
+  return d?d[Math.min(ch,d.length-1)]:null;
+}
+function vcLabel(v){
+  if(!Array.isArray(v))return v;
+  return v[lang==="en"?1:lang==="es"?2:0];
+}
+function vcDiagramHTML(ep,ch){
+  var d=vcDiagram(ep,ch);if(!d)return "";
+  return d.lanes.map(function(lane,li){
+    var boxes=lane[1].map(function(b,bi){
+      var label=vcLabel(b);
+      var grow=Math.max(0.8,Math.min(2.2,0.7+label.length/10));
+      return (bi?'<span class="vc-darrow" data-darrow="'+li+":"+bi+'" aria-hidden="true">→</span>':"")+
+        '<span class="vc-dbox" data-dbox="'+li+":"+bi+'" style="flex:'+grow+' 1 0">'+
+        esc(label)+"</span>";
+    }).join("");
+    return '<div class="vc-lane" data-dlane="'+li+'">'+
+      '<span class="vc-lane-label">'+esc(vcLabel(lane[0]))+"</span>"+
+      '<div class="vc-lane-flow">'+boxes+"</div></div>";
+  }).join("");
+}
 function vcData(ep){return VC_SCENES[ep.slug]||null}
 function vcTurns(ep){
   var loc=pcLoc(ep),flat=[],total=0;
@@ -11483,22 +11753,35 @@ function vcTurns(ep){
   });
   return flat;
 }
-function vcCaptionText(turn,at){
-  var parts=turn.text.match(/[^.!?]+[.!?]+["”)]?\s*/g)||[turn.text];
+function vcCaptionInfo(turn,at){
+  var capLimit=(window.matchMedia&&
+    window.matchMedia("(max-width:680px)").matches)?62:150;
+  var parts=[];
+  (turn.text.match(/[^.!?]+[.!?]+["”)]?\s*/g)||[turn.text]).forEach(function(p){
+    if(p.length<=capLimit){parts.push(p);return}
+    /* frase longa no celular: quebra nas vírgulas para a legenda caber */
+    var clauses=p.split(/(?<=,|;|:)\s+/),cur="";
+    clauses.forEach(function(c){
+      if(cur&&cur.length+c.length>capLimit){parts.push(cur);cur=c}
+      else cur+=(cur?" ":"")+c;
+    });
+    if(cur)parts.push(cur);
+  });
   var chunks=[],cur="";
   parts.forEach(function(p){
-    if(cur&&cur.length+p.length>150){chunks.push(cur.trim());cur=p}
+    if(cur&&cur.length+p.length>capLimit){chunks.push(cur.trim());cur=p}
     else cur+=p;
   });
   if(cur.trim())chunks.push(cur.trim());
-  if(!chunks.length)return turn.text;
+  if(!chunks.length)chunks=[turn.text];
   var span=Math.max(0.1,turn.until-turn.at);
   var frac=Math.max(0,Math.min(0.999,(at-turn.at)/span));
-  return chunks[Math.floor(frac*chunks.length)];
+  var idx=Math.floor(frac*chunks.length);
+  return {text:chunks[idx],frac:frac,index:idx,count:chunks.length};
 }
+function vcCaptionText(turn,at){return vcCaptionInfo(turn,at).text}
 function vcStageHTML(ep,loc,times){
   var data=vcData(ep);if(!data)return "";
-  var nodes=data.nodes[lang]||data.nodes.pt;
   var dur=pcDur(ep);
   var segs=loc.chapters.map(function(ch,i){
     var end=i+1<times.length?times[i+1]:dur;
@@ -11524,10 +11807,8 @@ function vcStageHTML(ep,loc,times){
       '<span class="vc-ch-label" id="vc-ch-label"></span></div>'+
     '<div class="vc-scene"><span class="vc-scene-num" id="vc-scene-num" aria-hidden="true">01</span>'+
       '<h3 id="vc-scene-title"></h3>'+
-      '<div class="vc-flow" aria-hidden="true">'+nodes.map(function(n,i){
-        return (i?'<span class="vc-arrow">→</span>':"")+
-          '<span class="vc-node" data-vc-node="'+i+'">'+esc(n)+'</span>';
-      }).join("")+'</div>'+
+      '<div class="vc-diagram" id="vc-diagram" aria-hidden="true"></div>'+
+      '<p class="vc-step" id="vc-step" aria-hidden="true"></p>'+
       '<ul class="vc-bullets" id="vc-bullets"></ul>'+
     '</div>'+
     '<div class="vc-bottom">'+
@@ -11547,8 +11828,8 @@ function vcStageHTML(ep,loc,times){
         '<button type="button" class="vc-ctl" id="vc-cc" aria-pressed="'+PC.captions+'" aria-label="'+
           L3("Legendas","Captions","Subtítulos")+'">CC</button>'+
         '<button type="button" class="vc-ctl" id="vc-full" aria-label="'+
-          L3("Tela cheia","Fullscreen","Pantalla completa")+'">⛶ '+
-          L3("Tela cheia","Fullscreen","Pantalla completa")+'</button>'+
+          L3("Tela cheia","Fullscreen","Pantalla completa")+'">⛶ <span class="vc-full-label">'+
+          L3("Tela cheia","Fullscreen","Pantalla completa")+'</span></button>'+
       '</div>'+
       '<div class="vc-segs" role="group" aria-label="'+
         L3("Capítulos do episódio","Episode chapters","Capítulos del episodio")+'">'+segs+'</div>'+
@@ -11624,32 +11905,67 @@ function vcUpdate(audio){
   var turns=vcTurns(ep),turn=turns[0];
   turns.forEach(function(t){if(at>=t.at-0.3)turn=t});
   var ch=turn.ch,times=pcChapterTimes(ep);
+  var capInfo=vcCaptionInfo(turn,at);
   var key=ep.slug+"|"+lang+"|"+ch+"|"+turn.ti+"|"+turn.who+"|"+
-    (PC.started?vcCaptionText(turn,at):"intro");
+    (PC.started?capInfo.text:"intro");
   if(key!==PC.vcKey){
     PC.vcKey=key;
     var scenes=data.scenes[lang]||data.scenes.pt;
-    $("vc-ch-label").textContent=
-      L3("Capítulo ","Chapter ","Capítulo ")+(ch+1)+"/"+loc.chapters.length+" · "+loc.title;
+    $("vc-ch-label").textContent=(window.matchMedia&&
+      window.matchMedia("(max-width:680px)").matches)
+      ?L3("Capítulo ","Chapter ","Capítulo ")+(ch+1)+"/"+loc.chapters.length
+      :L3("Capítulo ","Chapter ","Capítulo ")+(ch+1)+"/"+loc.chapters.length+" · "+loc.title;
     $("vc-scene-num").textContent="0"+(ch+1);
     $("vc-scene-title").textContent=loc.chapters[ch][0];
     var onCount=PC.started?Math.min(3,turn.ti+1):1;
     $("vc-bullets").innerHTML=(scenes[ch]||[]).map(function(b,i){
       return '<li class="'+(i<onCount?"on":"")+'">'+esc(b)+'</li>';
     }).join("");
+    var stepEl=$("vc-step");
+    if(stepEl)stepEl.textContent="▸ "+
+      ((scenes[ch]||[])[Math.min(turn.ti,(scenes[ch]||[]).length-1)]||"");
+    var diagKey=ep.slug+"|"+lang+"|"+ch;
+    if(diagKey!==PC.vcDiagKey){
+      PC.vcDiagKey=diagKey;PC.vcBeatKey="";
+      var dg=$("vc-diagram");
+      if(dg)dg.innerHTML=vcDiagramHTML(ep,ch);
+    }
     $("vc-host-bia").classList.toggle("speaking",PC.started&&turn.who==="Bia");
     $("vc-host-rafa").classList.toggle("speaking",PC.started&&turn.who==="Rafa");
     var cap=$("vc-caption-text");
     if(cap)cap.innerHTML=PC.started
-      ?"<b>"+esc(turn.who)+":</b> "+esc(vcCaptionText(turn,at))
+      ?"<b>"+esc(turn.who)+":</b> "+esc(capInfo.text)
       :esc(L3("Aperte o play: a Bia e o Rafa apresentam, com legenda e cena de cada capítulo.",
               "Press play: Bia and Rafa present, with captions and a scene for every chapter.",
               "Pulsa play: Bia y Rafa presentan, con subtítulos y una escena por capítulo."));
   }
-  var nodes=stage.querySelectorAll("[data-vc-node]");
-  var activeNode=Math.min(nodes.length-1,
-    Math.floor((dur?at/dur:0)*nodes.length));
-  nodes.forEach(function(n,i){n.classList.toggle("on",PC.started&&i===activeNode)});
+  /* diagrama acende no ritmo da fala: turno + trecho atual da legenda */
+  var diag=vcDiagram(ep,ch);
+  if(diag){
+    var turnsInCh=loc.chapters[ch][1].length;
+    var progress=PC.started
+      ?Math.min(0.999,(turn.ti+capInfo.frac)/turnsInCh):0;
+    var bi=PC.started?Math.floor(progress*diag.beats.length):-1;
+    var beatKey=ep.slug+"|"+ch+"|"+bi;
+    if(beatKey!==PC.vcBeatKey){
+      PC.vcBeatKey=beatKey;
+      var visited={},curBeat=bi>=0?diag.beats[bi]:null;
+      for(var k=0;k<=bi;k++)visited[diag.beats[k][0]+":"+diag.beats[k][1]]=true;
+      stage.querySelectorAll("[data-dbox]").forEach(function(b){
+        var id=b.getAttribute("data-dbox");
+        b.classList.toggle("on",!!visited[id]);
+        b.classList.toggle("now",!!curBeat&&id===curBeat[0]+":"+curBeat[1]);
+      });
+      stage.querySelectorAll("[data-darrow]").forEach(function(a){
+        a.classList.toggle("on",!!visited[a.getAttribute("data-darrow")]);
+      });
+      stage.querySelectorAll("[data-dlane]").forEach(function(l){
+        var li=+l.getAttribute("data-dlane");
+        l.classList.toggle("active",!!curBeat&&li===curBeat[0]);
+        l.classList.toggle("dim",!!curBeat&&diag.lanes.length>1&&li!==curBeat[0]);
+      });
+    }
+  }
   times.forEach(function(t,i){
     var fill=$("vc-seg-fill-"+i);if(!fill)return;
     var end=i+1<times.length?times[i+1]:dur;
@@ -11876,7 +12192,7 @@ function renderPodcast(){
   if($("pc-sug-topic"))sugKeep={topic:$("pc-sug-topic").value,
     why:$("pc-sug-why").value,name:$("pc-sug-name").value};
   var ep=pcEp(),loc=pcLoc(ep),times=pcChapterTimes(ep);
-  PC.vcKey="";
+  PC.vcKey="";PC.vcDiagKey="";PC.vcBeatKey="";
   var isVideo=PC.mode==="video";
   var pcView=$("view-podcast");
   if(pcView)pcView.classList.toggle("is-video",isVideo);
@@ -12083,13 +12399,29 @@ function renderPodcast(){
 }
 function pcScrollTo(el,instant){
   if(!el)return;
-  var header=document.querySelector(".topbar");
-  var y=el.getBoundingClientRect().top+window.scrollY-
-    (header?header.offsetHeight:0)-10;
   var reduced=window.matchMedia&&
     window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  window.scrollTo({top:Math.max(0,y),
-    behavior:(instant||reduced)?"auto":"smooth"});
+  function align(behavior){
+    var header=document.querySelector(".topbar");
+    var y=el.getBoundingClientRect().top+window.scrollY-
+      (header?header.offsetHeight:0)-8;
+    window.scrollTo({top:Math.max(0,y),behavior:behavior});
+  }
+  align((instant||reduced)?"auto":"smooth");
+  /* o palco abre colado abaixo do cabeçalho: realinha quando a fonte e
+     o layout assentam, sem lutar com quem já começou a rolar */
+  if(el.classList&&el.classList.contains("vc-stage")){
+    var cancelled=false;
+    function cancel(){cancelled=true}
+    window.addEventListener("touchstart",cancel,{once:true,passive:true});
+    window.addEventListener("wheel",cancel,{once:true,passive:true});
+    requestAnimationFrame(function(){if(!cancelled)align("auto")});
+    setTimeout(function(){
+      window.removeEventListener("touchstart",cancel);
+      window.removeEventListener("wheel",cancel);
+      if(!cancelled)align("auto");
+    },260);
+  }
 }
 function pcPlay(audio){
   if(!audio)return;
@@ -12148,10 +12480,7 @@ function pcUpdateUI(){
 function pcToggle(){
   var audio=$("pc-audio");if(!audio)return;
   PC.started=true;
-  if(audio.paused){
-    if(PC.loadedKey!==pcKey(pcEp()))pcLoadAudio(audio,pcEp(),true);
-    else pcPlay(audio);
-  }
+  if(audio.paused){if(PC.loadedKey!==pcKey(pcEp()))pcLoadAudio(audio,pcEp(),true);else pcPlay(audio)}
   else{audio.pause();PC.loading=false;pcUpdateUI()}
 }
 function selectEpisode(i,autoplay){
