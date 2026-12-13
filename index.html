@@ -1488,7 +1488,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.4 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.5 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
   <div class="side-lang-wrap">
     <div id="side-lang-menu" hidden role="menu" aria-label="Idioma / Language / Idioma">
       <button type="button" data-lang="pt" role="menuitemradio" aria-checked="true"><span>Português (Brasil)</span><span class="lang-check">✓</span></button>
@@ -1598,7 +1598,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
     <div class="hm-stats" aria-label="O projeto em números">
       <div class="hm-stat"><b>20 + 1</b><span id="hm-s1">lições de serviços equivalentes AWS ⇄ Azure — incluindo IA, open source e observabilidade — mais a animação AWS EKS ⇄ Azure AKS ao vivo</span></div>
       <div class="hm-stat"><b>53</b><span id="hm-s2">serviços principais no mapa das três nuvens, com busca por qualquer nome</span></div>
-      <div class="hm-stat"><b>12</b><span id="hm-s3">plantas de arquitetura — 9 de sistema e 3 com IA, como o assistente com RAG — bloco a bloco</span></div>
+      <div class="hm-stat"><b>13</b><span id="hm-s3">plantas de arquitetura — 10 de sistema e 3 com IA, como o assistente com RAG — bloco a bloco</span></div>
       <div class="hm-stat"><b>12</b><span id="hm-s4">lições bônus de system design, em pastas por conceito, usando esses mesmos serviços</span></div>
     </div>
 
@@ -1679,8 +1679,8 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
         </button>
         <button class="hm-index-row" type="button" data-go-area="plantas">
           <span class="nm" id="hm-i3-n">Plantas</span>
-          <span class="ds" id="hm-i3-d">Arquiteturas prontas em duas pastas: blueprints de sistema — e-commerce, pagamentos, ingressos, aluguel de carros — e blueprints com IA, como o assistente com RAG. Lidas bloco a bloco, com o serviço de cada nuvem em cada etapa.</span>
-          <span class="pill amber ct" id="hm-i3-c">12 sistemas</span><span class="ar" aria-hidden="true">→</span>
+          <span class="ds" id="hm-i3-d">Arquiteturas prontas em duas pastas: blueprints de sistema — e-commerce, delivery de comida, pagamentos, ingressos, aluguel de carros — e blueprints com IA, como o assistente com RAG. Lidas bloco a bloco, com o serviço de cada nuvem em cada etapa.</span>
+          <span class="pill amber ct" id="hm-i3-c">13 sistemas</span><span class="ar" aria-hidden="true">→</span>
         </button>
         <button class="hm-index-row" type="button" data-go-area="resumos">
           <span class="nm" id="hm-i4-n">Resumos</span>
@@ -2185,7 +2185,7 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, dois nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button></span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.4 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.5 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a></span>
   </footer>
 </main>
@@ -2886,11 +2886,12 @@ var AREAS={
     {view:"plantas",label:"Aluguel por temporada",blueprint:4,group:"sistema"},
     {view:"plantas",label:"Feed de rede social",blueprint:5,group:"sistema"},
     {view:"plantas",label:"Corridas e entregas",blueprint:6,group:"sistema"},
-    {view:"plantas",label:"Venda de ingressos",blueprint:7,group:"sistema"},
-    {view:"plantas",label:"Aluguel de carros",blueprint:8,group:"sistema"},
-    {view:"plantas",label:"Assistente de IA com RAG",blueprint:9,group:"ia"},
-    {view:"plantas",label:"Atendimento com agente de IA",blueprint:10,group:"ia"},
-    {view:"plantas",label:"Documentos inteligentes",blueprint:11,group:"ia"}]},
+    {view:"plantas",label:"Delivery de comida",blueprint:7,group:"sistema"},
+    {view:"plantas",label:"Venda de ingressos",blueprint:8,group:"sistema"},
+    {view:"plantas",label:"Aluguel de carros",blueprint:9,group:"sistema"},
+    {view:"plantas",label:"Assistente de IA com RAG",blueprint:10,group:"ia"},
+    {view:"plantas",label:"Atendimento com agente de IA",blueprint:11,group:"ia"},
+    {view:"plantas",label:"Documentos inteligentes",blueprint:12,group:"ia"}]},
   resumos:{label:"Resumos",items:[
     {view:"mapa",label:"Mapa das 3 nuvens"},
     {view:"grafo",label:"Mapa mental"},
@@ -3241,6 +3242,21 @@ var PLANTAS=[
    {role:"E-mail do recibo",what:"Recibo da corrida e nota, sem cair no spam.",aws:"SES",azure:"Communication Services"}],
   decisions:["Posição é dado que expira em segundos: mora em memória com índice geográfico, não no banco.","Parear é um leilão rápido: oferece ao motorista mais perto, espera poucos segundos, tenta o próximo.","Preço dinâmico é leitura de oferta e demanda por região — calculado fora do caminho da corrida."],
   watch:["GPS mente e atrasa: suavize a posição e tolere motorista “teleportando” no mapa.","Dois passageiros e um motorista: a aceitação precisa de trava — o primeiro clique vence.","Chuva multiplica pedidos numa região só: escale por região, não o sistema inteiro."]},
+ {name:"Delivery de comida",title:"Delivery de comida, tipo iFood",
+  sub:"Três aplicativos, um pedido só: o cliente pede, o restaurante prepara e o entregador leva. No meio, cardápio que muda toda hora, pico de almoço e jantar que multiplica o tráfego e um mapa ao vivo até a porta.",
+  blocks:[
+   {role:"CDN",what:"Fotos dos pratos e banners servidos de perto de quem está com fome.",aws:"CloudFront",azure:"Front Door"},
+   {role:"Busca de restaurantes",what:"“Pizza perto de mim, aberta agora” sobre milhões de cardápios, com filtro geográfico.",aws:"OpenSearch",azure:"Azure AI Search"},
+   {role:"Aplicação",what:"Cardápio, carrinho, pedido e o estado de cada entrega.",aws:"EKS",azure:"AKS"},
+   {role:"Login",what:"Cliente, restaurante e entregador, cada um com seu perfil e suas permissões.",aws:"Cognito",azure:"Entra External ID"},
+   {role:"Cache do cardápio",what:"Cardápio, promoções e quem está aberto, sem bater no banco a cada rolagem.",aws:"ElastiCache (Redis)",azure:"Azure Cache for Redis"},
+   {role:"Banco de dados",what:"Pedidos e pagamentos com transação: o pedido existe uma vez só, mesmo com clique duplo.",aws:"RDS",azure:"Azure SQL Database"},
+   {role:"Fila de pedidos",what:"Pedido confirmado avisa o restaurante e dispara a busca por entregador, sem travar o checkout.",aws:"SQS",azure:"Service Bus"},
+   {role:"Despacho do entregador",what:"Posição dos entregadores com índice geográfico: a oferta vai para quem está perto e livre, e o primeiro que aceita leva.",aws:"ElastiCache (Redis)",azure:"Azure Cache for Redis"},
+   {role:"Mapas e rotas",what:"Rota do restaurante até a casa do cliente e o tempo estimado de entrega.",aws:"Location Service",azure:"Azure Maps"},
+   {role:"Rastreio e avisos",what:"“Pedido aceito”, “saiu para entrega” e o entregador no mapa, ao vivo — e push com o app fechado.",aws:"API Gateway (WebSocket) + SNS",azure:"Azure Web PubSub + Notification Hubs"}],
+  decisions:["São três sistemas num só — cliente, restaurante e entregador — ligados pelo estado do pedido: cada mudança de estado é um evento que avisa os outros dois.","Cardápio é leitura massiva e muda pouco: busca e cache absorvem a rolagem, e o banco só entra no fechamento, onde preço e item são conferidos.","O pico é previsível — almoço e jantar, todo dia: escalar por horário sai mais barato que reagir quando a fila já formou."],
+  watch:["Restaurante fecha ou o item acaba com o cardápio em cache: confirme a disponibilidade no fechamento, senão o pedido já nasce cancelado.","Entregador aceitando em dois aplicativos ao mesmo tempo: a trava de aceitação é do seu sistema; o resto é estimativa.","Chuva na sexta à noite junta pico de pedidos com falta de entregador: taxa de entrega dinâmica e tempo estimado honesto seguram a experiência melhor que promessa falsa."]},
  {name:"Venda de ingressos",title:"Venda de ingressos que aguenta a abertura das vendas",
   sub:"Às 10h abre a venda e cem mil pessoas clicam no mesmo assento. O sistema precisa admitir a multidão sem cair, segurar o lugar de quem está pagando e garantir que cada cadeira seja vendida uma vez só.",
   blocks:[
@@ -5091,7 +5107,7 @@ var T_ES={
 "Com IA":"Con IA",
 "arquiteturas clássicas, bloco a bloco":"arquitecturas clásicas, bloque a bloque",
 "o modelo entra no desenho: RAG, agente e documentos":"el modelo entra en el diseño: RAG, agente y documentos",
-"versão 2.4 · Changelog":"versión 2.4 · Changelog",
+"versão 2.5 · Changelog":"versión 2.5 · Changelog",
 "Mapa mental das equivalências":"Mapa mental de las equivalencias",
 "As <b>53 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e clique num serviço para ver só a vizinhança dele — é o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista.":"Las <b>53 equivalencias</b> como un grafo, al estilo de Obsidian: cada <b>servicio</b> es un nodo coloreado por su nube, cada <b>categoría</b> es un nodo más grande, y las líneas conectan a quienes hacen el mismo trabajo. <b>Arrastra</b> los nodos, haz <b>zoom</b>, <b>busca</b> un nombre y haz clic en un servicio para ver solo su vecindario — es el diccionario entero de una vez, para ver el dibujo, no solo la lista.",
 "<b>Como ler o desenho:</b> serviço que aparece em <b>duas categorias</b> (o AWS ElastiCache, por exemplo, é banco de dados e open source) vira um nó só, com duas linhas tracejadas — é o grafo mostrando que a fronteira entre categorias é borrada. E onde uma nuvem <b>não tem equivalente nativo</b>, o nó simplesmente não existe: a ausência também é informação.":"<b>Cómo leer el dibujo:</b> un servicio que aparece en <b>dos categorías</b> (AWS ElastiCache, por ejemplo, es base de datos y open source) se convierte en un solo nodo, con dos líneas punteadas — es el grafo mostrando que la frontera entre categorías es borrosa. Y donde una nube <b>no tiene equivalente nativo</b>, el nodo simplemente no existe: la ausencia también es información.",
@@ -5129,14 +5145,14 @@ var AREAS_EN={
   inicio:{label:"Home",items:["The project"]},
   aprender:{label:"Learn",items:["Course","Equivalent services","AWS EKS ⇄ Azure AKS animation","Bonus: System Design"]},
   pratica:{label:"Practice",items:["Equivalence quiz","Architecture challenges"]},
-  plantas:{label:"Blueprints",items:["E-commerce","Real-time chat","Video streaming","Payment system","Vacation rentals","Social feed","Rides & delivery","Ticket sales","Car rentals","AI assistant with RAG","AI agent support","Smart documents"]},
+  plantas:{label:"Blueprints",items:["E-commerce","Real-time chat","Video streaming","Payment system","Vacation rentals","Social feed","Rides & delivery","Food delivery","Ticket sales","Car rentals","AI assistant with RAG","AI agent support","Smart documents"]},
   resumos:{label:"Cheat sheets",items:["3-cloud map","Mind map","Full table","CLI cheat sheet","References"]}
 };
 var AREAS_ES={
   inicio:{label:"Inicio",items:["El proyecto"]},
   aprender:{label:"Aprender",items:["Curso","Servicios equivalentes","Animación AWS EKS ⇄ Azure AKS","Bonus: System Design"]},
   pratica:{label:"Práctica",items:["Quiz de equivalencias","Desafíos de arquitectura"]},
-  plantas:{label:"Planos",items:["E-commerce","Chat en tiempo real","Streaming de video","Sistema de pagos","Alquiler por temporada","Feed de red social","Viajes y entregas","Venta de entradas","Alquiler de autos","Asistente de IA con RAG","Atención con agente de IA","Documentos inteligentes"]},
+  plantas:{label:"Planos",items:["E-commerce","Chat en tiempo real","Streaming de video","Sistema de pagos","Alquiler por temporada","Feed de red social","Viajes y entregas","Delivery de comida","Venta de entradas","Alquiler de autos","Asistente de IA con RAG","Atención con agente de IA","Documentos inteligentes"]},
   resumos:{label:"Resúmenes",items:["Mapa de las 3 nubes","Mapa mental","Tabla completa","Cheat sheet CLI","Referencias"]}
 };
 function areaLabel(k){return lang==="en"?AREAS_EN[k].label:lang==="es"?AREAS_ES[k].label:AREAS[k].label}
@@ -7295,6 +7311,24 @@ var PLANTAS_EN=[
   watch:["GPS lies and lags: smooth the position and tolerate drivers “teleporting” on the map.",
    "Two riders, one driver: acceptance needs a lock — the first tap wins.",
    "Rain multiplies requests in one region only: scale per region, not the whole system."]},
+ {title:"Food delivery, iFood-style",
+  sub:"Three apps, one order: the customer orders, the restaurant cooks and the courier delivers. In between, menus that change all the time, lunch and dinner peaks that multiply traffic and a live map all the way to the door.",
+  blocks:[["CDN","Dish photos and banners served close to whoever is hungry."],
+   ["Restaurant search","“Pizza near me, open now” over millions of menus, with a geographic filter."],
+   ["Application","Menu, cart, order and the state of each delivery."],
+   ["Login","Customer, restaurant and courier, each with their own profile and permissions."],
+   ["Menu cache","Menus, promotions and who is open, without hitting the database on every scroll."],
+   ["Database","Orders and payments with transactions: the order exists exactly once, even on a double tap."],
+   ["Order queue","A confirmed order notifies the restaurant and triggers the courier search, without blocking checkout."],
+   ["Courier dispatch","Courier positions with a geographic index: the offer goes to whoever is near and free, and the first to accept takes it."],
+   ["Maps and routes","The route from the restaurant to the customer’s door and the estimated delivery time."],
+   ["Tracking and alerts","“Order accepted”, “out for delivery” and the courier on the map, live — plus push with the app closed."]],
+  decisions:["It is three systems in one — customer, restaurant and courier — tied together by the order’s state: every state change is an event that notifies the other two.",
+   "Menus are massive reading that changes little: search and cache absorb the scrolling, and the database only steps in at checkout, where price and item are checked.",
+   "The peak is predictable — lunch and dinner, every day: scaling on a schedule is cheaper than reacting once the queue has already formed."],
+  watch:["The restaurant closes or the item runs out while the menu sits in cache: confirm availability at checkout, or the order is born cancelled.",
+   "A courier accepting in two apps at once: the acceptance lock is your system’s job; the rest is estimation.",
+   "Rain on a Friday night combines an order peak with a courier shortage: dynamic delivery fees and an honest ETA hold the experience better than a false promise."]},
  {title:"Ticket sales that survive the on-sale rush",
   sub:"At 10 a.m. sales open and a hundred thousand people click the same seat. The system must admit the crowd without falling over, hold the seat of whoever is paying and guarantee each chair is sold exactly once.",
   blocks:[["CDN","Event page, stadium map and photos served close by — the crowd reads without touching the application."],
@@ -7501,6 +7535,24 @@ var PLANTAS_ES=[
   watch:["El GPS miente y se atrasa: suaviza la posición y tolera conductores “teletransportándose” en el mapa.",
    "Dos pasajeros y un conductor: la aceptación necesita un bloqueo — el primer clic gana.",
    "La lluvia multiplica pedidos en una sola región: escala por región, no todo el sistema."]},
+ {title:"Delivery de comida, tipo iFood",
+  sub:"Tres aplicaciones, un solo pedido: el cliente pide, el restaurante prepara y el repartidor lleva. En el medio, menús que cambian a cada rato, picos de almuerzo y cena que multiplican el tráfico y un mapa en vivo hasta la puerta.",
+  blocks:[["CDN","Fotos de los platos y banners servidos cerca de quien tiene hambre."],
+   ["Búsqueda de restaurantes","“Pizza cerca de mí, abierta ahora” sobre millones de menús, con filtro geográfico."],
+   ["Aplicación","Menú, carrito, pedido y el estado de cada entrega."],
+   ["Login","Cliente, restaurante y repartidor, cada uno con su perfil y sus permisos."],
+   ["Caché del menú","Menús, promociones y quién está abierto, sin golpear la base en cada desplazamiento."],
+   ["Base de datos","Pedidos y pagos con transacción: el pedido existe una sola vez, incluso con doble clic."],
+   ["Cola de pedidos","El pedido confirmado avisa al restaurante y dispara la búsqueda de repartidor, sin trabar el checkout."],
+   ["Despacho del repartidor","Posición de los repartidores con índice geográfico: la oferta va a quien está cerca y libre, y el primero que acepta se la lleva."],
+   ["Mapas y rutas","La ruta del restaurante a la casa del cliente y el tiempo estimado de entrega."],
+   ["Rastreo y avisos","“Pedido aceptado”, “salió a entregar” y el repartidor en el mapa, en vivo — y push con la app cerrada."]],
+  decisions:["Son tres sistemas en uno — cliente, restaurante y repartidor — unidos por el estado del pedido: cada cambio de estado es un evento que avisa a los otros dos.",
+   "El menú es lectura masiva que cambia poco: búsqueda y caché absorben el desplazamiento, y la base solo entra al cerrar, donde se confirman precio e ítem.",
+   "El pico es predecible — almuerzo y cena, todos los días: escalar por horario sale más barato que reaccionar cuando la fila ya se formó."],
+  watch:["El restaurante cierra o el ítem se acaba con el menú en caché: confirma la disponibilidad al cerrar, o el pedido ya nace cancelado.",
+   "Repartidor aceptando en dos aplicaciones a la vez: la traba de aceptación es de tu sistema; el resto es estimación.",
+   "Lluvia un viernes a la noche junta pico de pedidos con falta de repartidores: tarifa de entrega dinámica y tiempo estimado honesto sostienen la experiencia mejor que una promesa falsa."]},
  {title:"Venta de entradas que aguanta la apertura de ventas",
   sub:"A las 10 abre la venta y cien mil personas hacen clic en el mismo asiento. El sistema debe admitir a la multitud sin caerse, guardar el lugar de quien está pagando y garantizar que cada silla se venda una sola vez.",
   blocks:[["CDN","Página del evento, mapa del estadio y fotos servidos de cerca — la multitud lee sin tocar la aplicación."],
@@ -7616,7 +7668,7 @@ var STATIC_EN=[
  ["#hm-dict-foot",0,"Like the Rosetta Stone, which carried the same text in three scripts: here, the same system appears in three cloud “dialects” — and one helps you decipher the other. A name with <b>↗</b> opens the service’s official page in its own cloud."],
  ["#hm-s1",0,"equivalent-service lessons, AWS ⇄ Azure — including the AI, open source and observability folders — plus the live AWS EKS ⇄ Azure AKS animation"],
  ["#hm-s2",0,"main services in the three-cloud map, searchable by any name"],
- ["#hm-s3",0,"architecture blueprints — 9 system and 3 with AI, like the RAG assistant — block by block"],
+ ["#hm-s3",0,"architecture blueprints — 10 system and 3 with AI, like the RAG assistant — block by block"],
  ["#hm-s4",0,"bonus system design lessons, in folders by concept, using those same services"],
  ["#hm-why-title",0,"Why it exists"],
  ["#hm-why-p1",0,"The big clouds sell, deep down, <b>the same blocks</b>: a place to run the application, a place to store files, a database, a queue, a private network. What changes is the label — and the label is what stalls whoever switches clouds, joins a company with another stack or studies for a new certification."],
@@ -7654,8 +7706,8 @@ var STATIC_EN=[
  ["#hm-i2-d",0,"Equivalence quiz and architecture challenges: given the store’s problem, which block solves it — and what is it called in each cloud?"],
  ["#hm-i2-c",0,"10 + 14 questions"],
  ["#hm-i3-n",0,"Blueprints"],
- ["#hm-i3-d",0,"Ready-made architectures in two folders: system blueprints — e-commerce, payments, tickets, car rentals — and AI blueprints, like the RAG assistant. Read block by block, with each cloud’s service at every step."],
- ["#hm-i3-c",0,"12 systems"],
+ ["#hm-i3-d",0,"Ready-made architectures in two folders: system blueprints — e-commerce, food delivery, payments, tickets, car rentals — and AI blueprints, like the RAG assistant. Read block by block, with each cloud’s service at every step."],
+ ["#hm-i3-c",0,"13 systems"],
  ["#hm-i4-n",0,"Cheat sheets"],
  ["#hm-i4-d",0,"For everyday lookup: map of the main services across the three clouds, Obsidian-style mind map graph, full equivalence table, the aws ⇄ az command cheat sheet and official references, blogs included."],
  ["#hm-i4-c",0,"quick lookup"],
@@ -7740,7 +7792,7 @@ var STATIC_EN=[
  ["#view-cheat .sec-head p",0,"Everyday commands in both dialects. Notice the pattern: <b>aws &lt;service&gt; &lt;verb&gt;</b> on one side, <b>az &lt;service&gt; &lt;verb&gt;</b> on the other."],
  ["footer > span",0,"Made for learning by comparing: same concept, two names."],
  ["footer > span",1,"Inspired by <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References, blogs and official sources →</button>"],
- ["#app-version",0,"Rosetta Cloud · version 2.4 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · version 2.5 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"A name with <b>↗</b> opens the <b>official page of the service</b> in its own cloud, in a new tab. Official docs, blogs and comparisons live in <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References →</button> · Prefer to see the shape? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mind map graph →</button>"],
  ["#table-link-hint",0,"A name with <b>↗</b> opens the <b>official page of the service</b> on AWS or Azure, in a new tab."],
  ["#view-referencias .sec-head h2",0,"References"],
@@ -7763,7 +7815,7 @@ var STATIC_ES=[
  ["#hm-dict-foot",0,"Como la Piedra de Rosetta, que traía el mismo texto en tres escrituras: aquí, el mismo sistema aparece en tres “dialectos” de nube — y uno ayuda a descifrar el otro. Un nombre con <b>↗</b> abre la página oficial del servicio en su propia nube."],
  ["#hm-s1",0,"lecciones de servicios equivalentes AWS ⇄ Azure — incluyendo las carpetas de IA, open source y observabilidad — más la animación AWS EKS ⇄ Azure AKS en vivo"],
  ["#hm-s2",0,"servicios principales en el mapa de las tres nubes, con búsqueda por cualquier nombre"],
- ["#hm-s3",0,"planos de arquitectura — 9 de sistema y 3 con IA, como el asistente con RAG — bloque a bloque"],
+ ["#hm-s3",0,"planos de arquitectura — 10 de sistema y 3 con IA, como el asistente con RAG — bloque a bloque"],
  ["#hm-s4",0,"lecciones bonus de system design, en carpetas por concepto, usando esos mismos servicios"],
  ["#hm-why-title",0,"Por qué existe"],
  ["#hm-why-p1",0,"Las grandes nubes venden, en el fondo, <b>los mismos bloques</b>: un lugar para correr la aplicación, uno para guardar archivos, una base de datos, una cola, una red privada. Lo que cambia es la etiqueta — y la etiqueta es lo que traba a quien cambia de nube, entra a una empresa con otro stack o estudia para una certificación nueva."],
@@ -7801,8 +7853,8 @@ var STATIC_ES=[
  ["#hm-i2-d",0,"Quiz de equivalencias y desafíos de arquitectura: dado el problema de la tienda, ¿qué bloque lo resuelve — y cómo se llama en cada nube?"],
  ["#hm-i2-c",0,"10 + 14 preguntas"],
  ["#hm-i3-n",0,"Planos"],
- ["#hm-i3-d",0,"Arquitecturas listas en dos carpetas: planos de sistema — e-commerce, pagos, entradas, alquiler de autos — y planos con IA, como el asistente con RAG. Leídas bloque a bloque, con el servicio de cada nube en cada etapa."],
- ["#hm-i3-c",0,"12 sistemas"],
+ ["#hm-i3-d",0,"Arquitecturas listas en dos carpetas: planos de sistema — e-commerce, delivery de comida, pagos, entradas, alquiler de autos — y planos con IA, como el asistente con RAG. Leídas bloque a bloque, con el servicio de cada nube en cada etapa."],
+ ["#hm-i3-c",0,"13 sistemas"],
  ["#hm-i4-n",0,"Resúmenes"],
  ["#hm-i4-d",0,"Para consultar en el día a día: mapa de los servicios principales en las tres nubes, mapa mental en grafo estilo Obsidian, tabla completa de equivalencias, cheat sheet de los comandos aws ⇄ az y referencias oficiales, con blogs."],
  ["#hm-i4-c",0,"consulta rápida"],
@@ -7887,7 +7939,7 @@ var STATIC_ES=[
  ["#view-cheat .sec-head p",0,"Los comandos del día a día en los dos dialectos. Fíjate en el patrón: <b>aws &lt;servicio&gt; &lt;verbo&gt;</b> de un lado, <b>az &lt;servicio&gt; &lt;verbo&gt;</b> del otro."],
  ["footer > span",0,"Hecho para estudiar comparando: mismo concepto, dos nombres."],
  ["footer > span",1,"Inspirado en <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias, blogs y fuentes oficiales →</button>"],
- ["#app-version",0,"Rosetta Cloud · versión 2.4 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · versión 2.5 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"Un nombre con <b>↗</b> abre la <b>página oficial del servicio</b> en su propia nube, en una pestaña nueva. La documentación, los blogs y los comparativos oficiales están en <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias →</button> · ¿Prefieres ver el dibujo? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mapa mental en grafo →</button>"],
  ["#table-link-hint",0,"Un nombre con <b>↗</b> abre la <b>página oficial del servicio</b> en AWS o en Azure, en una pestaña nueva."],
  ["#view-referencias .sec-head h2",0,"Referencias"],
@@ -7981,7 +8033,7 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.4 · Changelog","version 2.4 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.5 · Changelog","version 2.5 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   $("side-lang-label").textContent=lang==="en"?"English":lang==="es"?"Español":"Português";
@@ -8742,6 +8794,15 @@ var CHANGELOG_TAGS={
   lancamento:{pt:"Lançamento",en:"Launch",es:"Lanzamiento"}
 };
 var CHANGELOG=[
+{v:"2.5",tag:"conteudo",
+ date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
+ title:{pt:"Blueprint de delivery de comida, tipo iFood",
+        en:"Food-delivery blueprint, iFood-style",
+        es:"Plano de delivery de comida, tipo iFood"},
+ items:{
+  pt:["Novo blueprint <b>Delivery de comida</b> na pasta de sistema — são <b>10 de sistema</b> e 13 no total: busca de restaurantes, cardápio em cache, fila de pedidos, despacho do entregador por geografia e rastreio ao vivo, bloco a bloco nas duas nuvens."],
+  en:["New <b>Food delivery</b> blueprint in the system folder — <b>10 system blueprints</b>, 13 in all: restaurant search, cached menus, order queue, geographic courier dispatch and live tracking, block by block in both clouds."],
+  es:["Nuevo plano <b>Delivery de comida</b> en la carpeta de sistema — <b>10 de sistema</b>, 13 en total: búsqueda de restaurantes, menú en caché, cola de pedidos, despacho del repartidor por geografía y rastreo en vivo, bloque a bloque en las dos nubes."]}},
 {v:"2.4",tag:"novo",
  date:{pt:"13 dez 2026",en:"Dec 13, 2026",es:"13 dic 2026"},
  title:{pt:"Modo claro e escuro, atalhos e pastas de system design",

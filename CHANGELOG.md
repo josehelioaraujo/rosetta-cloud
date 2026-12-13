@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.5] — 2026-12-13
+
+### Added
+- Food-delivery blueprint, iFood-style: restaurant search with geographic filtering, menu cache, order database and queue, courier dispatch by geography, maps and routing, and live tracking with push — 10 blocks with AWS ⇄ Azure services and official links. Blueprints now total 13 (10 system, 3 AI).
+
 ## [2.4] — 2026-12-13
 
 ### Added

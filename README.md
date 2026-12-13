@@ -1,6 +1,6 @@
 # Rosetta Cloud
 
-**Version 2.4** · **Versão 2.4** · [Changelog](CHANGELOG.md)
+**Version 2.5** · **Versão 2.5** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
@@ -61,6 +61,7 @@ Ready-made architectures, block by block, in both clouds:
 - Rides and deliveries (Uber-style)
 - Ticket sales
 - Car rental
+- Food delivery, iFood-style
 
 ### AI blueprints
 
@@ -176,7 +177,7 @@ A Light ⇄ Dark selector sits in the top bar next to the language switcher and 
 - [x] EKS ⇄ AKS failure-and-scaling animation
 - [x] Course structure: Learn, Practice, Blueprints, Reference
 - [x] English / Português (Brasil) / Español language switcher
-- [x] Twelve blueprints: nine system blueprints (e-commerce, chat, streaming, payments, vacation rentals, social feed, rides and deliveries, ticket sales, car rental) and three AI blueprints (RAG assistant, AI support agent, intelligent documents)
+- [x] Thirteen blueprints: ten system blueprints (e-commerce, chat, streaming, payments, vacation rentals, social feed, rides and deliveries, ticket sales, car rental, food delivery) and three AI blueprints (RAG assistant, AI support agent, intelligent documents)
 - [ ] Google Cloud animated lessons and blueprints (the service map already includes it)
 - [ ] More blueprints: URL shortener, ride-sharing, social feed
 - [ ] More system design lessons: sharding, consistent hashing, rate limiting, unique IDs at scale
@@ -218,7 +219,7 @@ O Google Cloud já aparece no mapa das três nuvens; as lições animadas dele s
 
 - **Aprender** — trilha principal de serviços equivalentes (Rodar a aplicação, Guardar os dados, Conectar tudo) e trilha bônus de system design aplicado, com pastas na barra lateral, progresso e lições animadas passo a passo.
 - **Prática** — quiz com 10 perguntas e 14 desafios de arquitetura.
-- **Plantas** — doze arquiteturas prontas: nove de sistema (e-commerce, chat em tempo real, streaming, pagamentos, aluguel por temporada, feed social, corridas e entregas, venda de ingressos e aluguel de carros) e três com IA (assistente com RAG, atendimento com agente e documentos inteligentes), bloco a bloco nas duas nuvens.
+- **Plantas** — treze arquiteturas prontas: dez de sistema (e-commerce, chat em tempo real, streaming, pagamentos, aluguel por temporada, feed social, corridas e entregas, venda de ingressos, aluguel de carros e delivery de comida) e três com IA (assistente com RAG, atendimento com agente e documentos inteligentes), bloco a bloco nas duas nuvens.
 - **Resumos** — mapa pesquisável dos principais serviços das três nuvens (AWS ⇄ Azure ⇄ Google Cloud), tabela completa com 53 equivalências e cheat sheet dos comandos `aws` e `az`.
 
 Destaques: lições de serviços equivalentes (EKS ⇄ AKS, EC2 ⇄ Azure VM, S3 ⇄ Blob Storage, Lambda ⇄ Azure Functions, RDS ⇄ Azure SQL, VPC ⇄ VNet), a animação do EKS ⇄ AKS mostrando falha de pod, recuperação automática e escala de 2 para 5 réplicas, e o bônus de system design com métricas ao vivo.
@@ -240,7 +241,7 @@ Depois abra `http://localhost:8000`. Não há build: é um único `index.html` c
 - [x] Lições animadas de system design com equivalências AWS ⇄ Azure
 - [x] Estrutura de curso: Aprender, Prática, Plantas e Resumos
 - [x] Seletor de idioma inglês / português (Brasil) / espanhol
-- [x] Doze plantas: nove de sistema e três com IA (assistente com RAG, atendimento com agente e documentos inteligentes), além de pastas de serviços de IA, open source e observabilidade
+- [x] Treze plantas: dez de sistema e três com IA (assistente com RAG, atendimento com agente e documentos inteligentes), além de pastas de serviços de IA, open source e observabilidade
 - [ ] Lições animadas e plantas do Google Cloud (o mapa de serviços já inclui)
 - [ ] Novas plantas e novas lições (sharding, rate limiting, IDs únicos em escala)
 - [ ] Progresso salvo entre sessões
