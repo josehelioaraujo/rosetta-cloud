@@ -1,6 +1,6 @@
 # Rosetta Cloud
 
-**Version 2.8** · **Versão 2.8** · [Changelog](CHANGELOG.md)
+**Version 2.9** · **Versão 2.9** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
@@ -179,6 +179,10 @@ Paste or pick the services you use on one cloud and see the architecture transla
 ## Rosetta Cast podcast
 
 A podcast mode organized by seasons. Season 1 is live with 4 episodes — messaging with Kafka, the food-delivery blueprint, cache with Redis, and Kubernetes across the three clouds — recorded in PT-BR, English, and Español, with chapters, transcripts, playback speed, and MP3 download. Future seasons list upcoming topics, each with an "I want this episode" button, and a suggestion form opens a pre-filled GitHub issue.
+
+## Videocast and YouTube kit
+
+Rosetta Cast also plays as a videocast: a NotebookLM-style Watch mode with a 16:9 stage, animated scenes synced to the narration, captions, clickable chapters, and fullscreen. Each episode ships a YouTube kit — title, description, chapters, an .srt subtitle file, and a thumbnail — so it can be published as a video.
 
 ## Roadmap
 

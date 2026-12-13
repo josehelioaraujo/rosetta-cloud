@@ -3,6 +3,12 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.9] — 2026-12-13
+
+### Added
+- Watch mode (videocast) in Rosetta Cast, NotebookLM-style: 16:9 stage with the hosts lighting up as they speak, animated scenes synced to the narration, captions, clickable chapters, and fullscreen, for all Season 1 episodes in the three languages.
+- YouTube kit per episode: title, description, chapters, .srt subtitles, and thumbnail.
+
 ## [2.8] — 2026-12-13
 
 ### Added
