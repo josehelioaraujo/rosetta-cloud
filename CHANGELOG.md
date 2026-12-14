@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.25] — 2026-12-14
+
+### Added
+- Rosetta Cast episode **T1·E15 — GoF Estruturais**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: Adapter, Decorator, Facade, Proxy, Composite, Bridge, and Flyweight, with the scenarios where each shines and the trap of unnecessary use, plus an interview cheat sheet and real scenarios, linked to the Design Patterns GoF folder and mind map. Season 1 now has 15 episodes; counts otherwise unchanged at 57 equivalences and 117 lessons.
+
 ## [2.24.1] — 2026-12-14
 
 ### Changed
