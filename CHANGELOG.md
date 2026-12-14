@@ -3,6 +3,12 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.17] — 2026-12-13
+
+### Added
+- **Domain-Driven Design** bonus folder with ten animated lessons in two subfolders — strategic design (ubiquitous language, bounded contexts, context map, subdomains) and tactical design (entity, value object, aggregate, repository, domain services, domain events, factories) — plus an applied business-problem lesson, where DDD shines, where it weighs, trade-offs, and a when-to-use guide, in PT-BR, EN, and ES. The site now has 93 lessons (72 bonus).
+- Rosetta Cast episode **T1·E7 — DDD sem enrolação**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES.
+
 ## [2.16] — 2026-12-13
 
 ### Added

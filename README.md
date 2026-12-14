@@ -1,12 +1,12 @@
 # Rosetta Cloud
 
-**Version 2.16** · **Versão 2.16** · [Changelog](CHANGELOG.md)
+**Version 2.17** · **Versão 2.17** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
 > **Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)**
 
-**Rosetta Cloud** is an interactive, trilingual (English / Português / Español) course about **equivalent cloud services** on **AWS**, **Microsoft Azure**, and **Google Cloud** — 57 equivalences, 83 lessons, and 13 blueprints — side by side, step by step, with animated diagrams. System design is the bonus track: how those services come together to build a real system in each cloud.
+**Rosetta Cloud** is an interactive, trilingual (English / Português / Español) course about **equivalent cloud services** on **AWS**, **Microsoft Azure**, and **Google Cloud** — 57 equivalences, 93 lessons, and 13 blueprints — side by side, step by step, with animated diagrams. System design is the bonus track: how those services come together to build a real system in each cloud.
 
 The same idea has a different name in every cloud. A Kubernetes cluster is **AWS EKS**, **Azure AKS**, or **Google GKE**. Object storage is **AWS S3**, **Azure Blob Storage**, or **Google Cloud Storage**. Rosetta Cloud shows the concept once, animates how it behaves, and maps it to the service you would actually use in each cloud.
 
@@ -202,9 +202,13 @@ A **Sistemas Distribuídos e Microsserviços** folder adds nine animated lessons
 
 A bonus **Arquitetura de software** folder adds eight animated lessons — layered architecture, Clean Architecture, Hexagonal (ports and adapters), Onion, Vertical Slice, Modular Monolith, and CQRS, plus a which-one-to-use guide — each with a definition, where it shines, where it weighs, and an interview angle, in PT-BR, EN, and ES. Cloud-service equivalence stays the main track; architecture is the bonus.
 
+## Domain-Driven Design
+
+A bonus **Domain-Driven Design** folder adds ten animated lessons in two subfolders — strategic design (ubiquitous language, bounded contexts, context map, core/supporting/generic subdomains) and tactical design (entity, value object, aggregate and aggregate root, repository, domain services, domain events, factories) — plus an applied lesson solving a business problem end to end, where DDD shines, where it weighs, the trade-offs, and a when-to-use / when-not-to guide, in PT-BR, EN, and ES.
+
 ## Rosetta Cast podcast
 
-A podcast mode organized by seasons. Season 1 is live with 6 episodes hosted by **Rose and Peter** — messaging with Kafka, the food-delivery blueprint, cache with Redis, Kubernetes across the three clouds, **Kafka or RabbitMQ?** (when to use each, framed for system design interviews), and a **Vertical Slice** special on organizing code by feature instead of by layer — recorded in PT-BR, English, and Español, with chapters, transcripts, playback speed, and MP3 download. Future seasons list upcoming topics, each with an "I want this episode" button, and a suggestion form opens a pre-filled GitHub issue.
+A podcast mode organized by seasons. Season 1 is live with 7 episodes hosted by **Rose and Peter** — messaging with Kafka, the food-delivery blueprint, cache with Redis, Kubernetes across the three clouds, **Kafka or RabbitMQ?** (when to use each, framed for system design interviews), a **Vertical Slice** special on organizing code by feature instead of by layer, and **DDD sem enrolação** (DDD without the fluff), from bounded context to aggregate — recorded in PT-BR, English, and Español, with chapters, transcripts, playback speed, and MP3 download. Future seasons list upcoming topics, each with an "I want this episode" button, and a suggestion form opens a pre-filled GitHub issue.
 
 ## Videocast and YouTube kit
 
@@ -264,7 +268,7 @@ The visual interface and step-by-step animated lesson format were inspired by [D
 >
 > **Site ao vivo: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)**
 
-O **Rosetta Cloud** é um curso interativo e trilíngue (inglês / português / espanhol) sobre os **serviços equivalentes** da **AWS**, da **Microsoft Azure** e do **Google Cloud** — 57 equivalências, 83 lições e 13 plantas — lado a lado, passo a passo, com diagramas animados. O system design é a trilha bônus: como esses serviços se juntam pra montar um sistema de verdade em cada nuvem.
+O **Rosetta Cloud** é um curso interativo e trilíngue (inglês / português / espanhol) sobre os **serviços equivalentes** da **AWS**, da **Microsoft Azure** e do **Google Cloud** — 57 equivalências, 93 lições e 13 plantas — lado a lado, passo a passo, com diagramas animados. O system design é a trilha bônus: como esses serviços se juntam pra montar um sistema de verdade em cada nuvem.
 
 A mesma ideia tem um nome diferente em cada nuvem. Um cluster Kubernetes é **AWS EKS**, **Azure AKS** ou **Google GKE**. Armazenamento de objetos é **AWS S3**, **Azure Blob Storage** ou **Google Cloud Storage**. O Rosetta Cloud mostra o conceito uma vez, anima o comportamento dele e mapeia para o serviço que você realmente usaria em cada nuvem.
 
@@ -287,7 +291,7 @@ O Rosetta Cloud leva o nome dessa pedra. O mesmo serviço existe em três "líng
 
 Até os apresentadores do Rosetta Cast carregam o nome: **Rose** está dentro de **Rose**tta, e **Peter** vem do grego *petros* — pedra. **Rose + Peter, juntos, são a Pedra de Roseta** — as duas vozes traduzindo as nuvens pra você, episódio após episódio.
 
-A Temporada 1 do Rosetta Cast tem 6 episódios com **Rose e Peter**, incluindo **Kafka ou RabbitMQ?** — quando usar cada um, no formato que cai em entrevista de system design — e um especial de **Vertical Slice**, sobre organizar o código por funcionalidade em vez de por camada.
+A Temporada 1 do Rosetta Cast tem 7 episódios com **Rose e Peter**, incluindo **Kafka ou RabbitMQ?** — quando usar cada um, no formato que cai em entrevista de system design — um especial de **Vertical Slice**, sobre organizar o código por funcionalidade em vez de por camada, e **DDD sem enrolação**, do bounded context ao agregado. A pasta bônus de **Domain-Driven Design** traz 10 lições — conceitos estratégicos e táticos, um problema de negócio resolvido de ponta a ponta, onde o DDD brilha, onde pesa e os trade-offs.
 
 ## Como rodar
 
