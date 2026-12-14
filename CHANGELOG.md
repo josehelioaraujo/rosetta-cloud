@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.24.1] — 2026-12-14
+
+### Changed
+- Folders reorganized by topic in the sidebar, course, and home page, with cloud equivalence first, followed by system design, EDA, distributed systems and protocols, authentication, software architecture, DDD, Design Patterns GoF (with creational, structural, and behavioral subfolders), and AI/open source/observability. Rosetta Cast audio and video episodes are now grouped by theme. No new lessons or episodes; counts unchanged at 57 equivalences, 117 lessons, and 14 episodes.
+
 ## [2.24] — 2026-12-14
 
 ### Added

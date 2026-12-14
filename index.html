@@ -2613,6 +2613,20 @@ body[data-area="criador"] .top-share{display:none!important}
 .module-sub{padding:12px 4px 2px}
 .sd-subfolder{padding:9px 2px 2px;width:100%}
 .sd-folder-lessons .sd-subfolder{flex-basis:100%}
+/* --- episódios agrupados por tema (sidebar, home e página do cast) --- */
+.side-cast-group,.hm-cast-group,.pc-group-head{font-family:"IBM Plex Mono",monospace;
+  font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--muted)}
+.side-cast-group{padding:12px 11px 3px}
+.hm-cast-group{grid-column:1/-1;margin-top:12px}
+.hm-cast-group:first-child{margin-top:0}
+.pc-group-head{margin-top:10px}
+.pc-group-head:first-child{margin-top:0}
+/* guia do GoF: junto das três famílias, separado por tracejado, sem virar subpasta */
+.module-item.guide-item{border-top:1.5px dashed var(--line);margin-top:6px}
+.side-lessons button.guide-item,.sd-lessons button.guide-item{
+  border-top:1.5px dashed var(--line);margin-top:6px;border-radius:0 0 11px 11px}
+.sd-folder-lessons button.guide-item{border-style:dashed}
 .step-meta .kind.k-entrevista{background:var(--amber)}
 /* --- relacionados por tema --- */
 .rel-box{margin-top:16px;background:var(--card);border:1.5px solid var(--line);
@@ -2900,7 +2914,7 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.24 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.24.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
   <div class="side-lang-wrap">
     <div id="side-lang-menu" hidden role="menu" aria-label="Idioma / Language / Idioma">
       <button type="button" data-lang="pt" role="menuitemradio" aria-checked="true"><span>Português (Brasil)</span><span class="lang-check">✓</span></button>
@@ -2958,7 +2972,7 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
       <div>
         <div class="hm-kicker-row">
           <span class="pill green" id="hm-kicker">Um tradutor entre nuvens</span>
-          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.24 · em evolução contínua <span aria-hidden="true">›</span></button>
+          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.24.1 · em evolução contínua <span aria-hidden="true">›</span></button>
         </div>
         <h1 id="hm-title">Você não precisa reaprender a nuvem.<br>Só <span class="a">traduzir</span> <span class="z">os nomes</span>.</h1>
         <p class="hm-lead" id="hm-lead">O <b>Rosetta Cloud</b> é um projeto de estudos que coloca os serviços da <b>AWS</b>, da <b>Azure</b> e do <b>Google Cloud</b> lado a lado: o mesmo bloco de construção, com o nome que ele tem em cada nuvem. O propósito é simples — quem já conhece uma nuvem não deveria começar do zero na outra, e quem está começando deveria aprender o <b>conceito uma vez</b> e ganhar os outros nomes de quebra.</p>
@@ -3057,21 +3071,21 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
       </button>
     </div>
 
-    <div class="hm-cast" id="hm-cast">
-      <div class="hm-cast-head">
-        <span class="pill lav" id="hm-cast-tag">Rosetta Cast · Temporada 1 no ar</span>
-        <h2 id="hm-cast-title">Assuntos para assistir ou ouvir</h2>
-        <p id="hm-cast-sub">Cada assunto tem os dois ícones: toque em <b>Vídeo</b> para assistir com cenas e legendas, ou em <b>Áudio</b> para só ouvir. O episódio começa a tocar na hora, já no player.</p>
-      </div>
-      <div class="hm-cast-grid" id="hm-cast-grid"></div>
-    </div>
-
     <div class="hm-eda" id="hm-eda"></div>
     <div class="hm-eda hm-dist" id="hm-dist"></div>
     <div class="hm-eda hm-auth" id="hm-auth"></div>
     <div class="hm-eda hm-arq" id="hm-arq"></div>
     <div class="hm-eda hm-ddd" id="hm-ddd"></div>
     <div class="hm-eda hm-gof" id="hm-gof"></div>
+
+    <div class="hm-cast" id="hm-cast">
+      <div class="hm-cast-head">
+        <span class="pill lav" id="hm-cast-tag">Rosetta Cast · Temporada 1 no ar</span>
+        <h2 id="hm-cast-title">Assuntos para assistir ou ouvir</h2>
+        <p id="hm-cast-sub">Os episódios estão agrupados por tema, na mesma sequência das pastas de lições. Cada assunto tem os dois ícones: toque em <b>Vídeo</b> para assistir com cenas e legendas, ou em <b>Áudio</b> para só ouvir. O episódio começa a tocar na hora, já no player.</p>
+      </div>
+      <div class="hm-cast-grid" id="hm-cast-grid"></div>
+    </div>
 
     <div class="hm-stats" aria-label="O projeto em números">
       <div class="hm-stat"><b>20 + 1</b><span id="hm-s1">lições de serviços equivalentes AWS ⇄ Azure ⇄ Google Cloud — incluindo IA, open source e observabilidade — mais a animação AWS EKS ⇄ Azure AKS ao vivo</span></div>
@@ -3769,7 +3783,7 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, três nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button></span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.24 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.24.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a><br><a href="https://www.linkedin.com/in/helio-andrade-b8b5517/" target="_blank" rel="noopener">LinkedIn · linkedin.com/in/helio-andrade-b8b5517</a></span>
   </footer>
 </main>
@@ -4542,6 +4556,26 @@ var AREAS={
     {view:"cheat",label:"Cheat sheet CLI"},
     {view:"referencias",label:"Referências"}]}
 };
+/* Rosetta Cast agrupado por tema, na mesma sequência das pastas de lições:
+   equivalências/mensageria -> system design e distribuídos -> EDA e padrões
+   -> arquitetura/DDD -> GoF. Os índices são os episódios (T1·E1 = 0, ...);
+   numeração, slugs e links diretos não mudam, só a apresentação agrupa. */
+var CAST_GROUPS=[
+ {label:["Equivalências e mensageria nas três nuvens",
+         "Equivalences and messaging across the three clouds",
+         "Equivalencias y mensajería en las tres nubes"],eps:[0,3,4,11]},
+ {label:["System design e sistemas distribuídos",
+         "System design and distributed systems",
+         "System design y sistemas distribuidos"],eps:[1,2,7]},
+ {label:["Arquitetura EDA e padrões",
+         "EDA architecture and patterns",
+         "Arquitectura EDA y patrones"],eps:[13,8,9,10]},
+ {label:["Arquitetura de software e DDD",
+         "Software architecture and DDD",
+         "Arquitectura de software y DDD"],eps:[5,6]},
+ {label:["Design Patterns (GoF)","Design Patterns (GoF)","Design Patterns (GoF)"],eps:[12]}
+];
+function castGroupLabel(g){return g.label[lang==="en"?1:lang==="es"?2:0]}
 var currentArea="inicio",currentItem=AREAS.inicio.items[0];
 var lastItemByArea={};
 var serviceDone={},animDoneFlag=false;
@@ -4552,6 +4586,21 @@ function blueprintGroupLabel(g){
 }
 function renderSubnav(){
   var area=AREAS[currentArea],lastGroup=null;
+  if(currentArea==="video"||currentArea==="audio"){
+    $("subnav").innerHTML='<span class="subnav-label">'+areaLabel(currentArea)+'</span>'+
+      CAST_GROUPS.map(function(g){
+        return '<span class="subnav-group">'+esc(castGroupLabel(g))+'</span>'+
+          g.eps.map(function(i){
+            var it=area.items[i];
+            return '<button type="button" data-sub="'+i+'" aria-current="'+(it===currentItem)+'">'+
+              (it.mode?pcIcon(it.mode):"")+areaItemLabel(currentArea,i)+'</button>';
+          }).join("");
+      }).join("");
+    $("subnav").querySelectorAll("[data-sub]").forEach(function(b){
+      b.addEventListener("click",function(){activateItem(currentArea,area.items[+b.dataset.sub])});
+    });
+    return;
+  }
   $("subnav").innerHTML='<span class="subnav-label">'+areaLabel(currentArea)+'</span>'+
     area.items.map(function(it,i){
       var head="";
@@ -4682,21 +4731,6 @@ var MODULES=[
    {type:"lesson",i:19,title:"PostgreSQL, MySQL e SQL Server gerenciados",meta:"Banco ⇄ · 5 passos"}]},
  {name:"03. Conectar tudo",color:"#d9b380",desc:"a rede privada onde os blocos conversam",items:[
    {type:"lesson",i:5,title:"AWS VPC ⇄ Azure VNet — rede privada virtual",meta:"Serviço ⇄ · 5 passos"}]},
- {name:"04. Serviços de IA",color:"#e8a7c8",ai:true,desc:"pasta separada: modelo generativo, machine learning, visão, documentos e fala — o nome de cada nuvem",items:[
-   {type:"lesson",i:6,title:"AWS Bedrock ⇄ Azure OpenAI — IA generativa",meta:"IA ⇄ · 5 passos"},
-   {type:"lesson",i:7,title:"AWS SageMaker ⇄ Azure Machine Learning — treinar e publicar modelos",meta:"IA ⇄ · 5 passos"},
-   {type:"lesson",i:8,title:"AWS Rekognition ⇄ Azure AI Vision — visão computacional",meta:"IA ⇄ · 5 passos"},
-   {type:"lesson",i:9,title:"AWS Textract ⇄ Azure AI Document Intelligence — ler documentos",meta:"IA ⇄ · 5 passos"},
-   {type:"lesson",i:10,title:"AWS Transcribe + Polly ⇄ Azure AI Speech — fala e áudio",meta:"IA ⇄ · 5 passos"}]},
- {name:"05. Open source nas nuvens",color:"#9fd8c9",oss:true,desc:"pasta separada: o software aberto que você já conhece, operado pela nuvem — PostgreSQL, Redis, Kafka, Prometheus",items:[
-   {type:"lesson",i:12,title:"AWS RDS PostgreSQL ⇄ Azure Database for PostgreSQL — PostgreSQL gerenciado",meta:"Open source ⇄ · 5 passos"},
-   {type:"lesson",i:13,title:"AWS ElastiCache ⇄ Azure Cache for Redis — Redis/Valkey gerenciado",meta:"Open source ⇄ · 5 passos"},
-   {type:"lesson",i:14,title:"AWS MSK ⇄ Azure Event Hubs — Apache Kafka gerenciado",meta:"Open source ⇄ · 5 passos"},
-   {type:"lesson",i:15,title:"AWS Managed Prometheus ⇄ Azure Monitor Prometheus — métricas e Grafana",meta:"Open source ⇄ · 5 passos"}]},
- {name:"06. Observabilidade",color:"#f2c879",obs:true,desc:"pasta separada: logs, traces e alertas — enxergar o sistema antes de o cliente reclamar",items:[
-   {type:"lesson",i:16,title:"AWS CloudWatch Logs ⇄ Azure Monitor Logs — logs centralizados",meta:"Observabilidade ⇄ · 5 passos"},
-   {type:"lesson",i:17,title:"AWS X-Ray ⇄ Azure Application Insights — traces com OpenTelemetry",meta:"Observabilidade ⇄ · 5 passos"},
-   {type:"lesson",i:18,title:"AWS CloudWatch Alarms ⇄ Azure Monitor Alerts — alertas e incidentes",meta:"Observabilidade ⇄ · 5 passos"}]},
  {name:"Bônus · Fundamentos",color:"#d9b380",bonus:true,desc:"system design aplicado: como uma requisição viaja, antes de qualquer otimização",items:[
    {type:"sd",i:0,title:"Como uma requisição viaja",meta:"Bônus · 8 min"}]},
  {name:"Bônus · Escala e balanceamento",color:"#7fb069",bonus:true,desc:"balanceamento de carga, cache e CDN: atender mais gente sem um servidor maior",items:[
@@ -4715,17 +4749,6 @@ var MODULES=[
  {name:"Bônus · Segurança",color:"#e08aa0",bonus:true,desc:"autenticação, WAF e segredos: quem entra, quem ataca e onde mora a senha",items:[
    {type:"sd",i:10,title:"Autenticação: quem é você?",meta:"Bônus · 8 min"},
    {type:"sd",i:11,title:"WAF e segredos: a muralha e o cofre",meta:"Bônus · 8 min"}]},
- {name:"Bônus · Autenticação e Autorização",color:"#c65d7b",bonus:true,auth:true,desc:"pasta própria, em duas partes: Conceitos — authN × authZ, sessão × token, JWT, OAuth 2.0, OpenID Connect, refresh token, RBAC × ABAC × ReBAC, SAML/SSO, MFA e passkeys, guia de decisão — e Serviços nas 3 nuvens, a equivalência de identidade",items:[
-   {type:"sd",i:44,subf:11,title:"Autenticação × autorização: quem você é × o que pode fazer",meta:"Auth · 8 min"},
-   {type:"sd",i:45,subf:11,title:"Sessão e cookie × token stateless: onde mora o “quem é você”",meta:"Auth · 8 min"},
-   {type:"sd",i:46,subf:11,title:"JWT por dentro: header, payload e assinatura",meta:"Auth · 9 min"},
-   {type:"sd",i:47,subf:11,title:"OAuth 2.0: autorização delegada, não autenticação",meta:"Auth · 10 min"},
-   {type:"sd",i:48,subf:11,title:"OpenID Connect: a camada de identidade sobre o OAuth",meta:"Auth · 9 min"},
-   {type:"sd",i:49,subf:11,title:"Refresh token: acesso curto, renovação vigiada",meta:"Auth · 8 min"},
-   {type:"sd",i:50,subf:11,title:"RBAC × ABAC × ReBAC: três jeitos de decidir permissão",meta:"Auth · 9 min"},
-   {type:"sd",i:51,subf:11,title:"SAML, SSO corporativo, MFA e passkeys",meta:"Auth · 9 min"},
-   {type:"sd",i:52,subf:11,title:"Qual usar? O guia de decisão de autenticação",meta:"Auth · 9 min"},
-   {type:"sd",i:53,subf:12,title:"Serviços nas 3 nuvens: quem faz o quê em identidade",meta:"Auth · 9 min"}]},
  {name:"Bônus · Arquitetura EDA",color:"#3aafa9",bonus:true,eda:true,desc:"pasta de eventos com subpastas: coreografia × orquestração, publicar sem perder, contratos e entrega, leitura e operação — e cenários de uso reais",items:[
    {type:"sd",i:12,subf:0,title:"Coreografia × orquestração: a saga do pedido",meta:"EDA · 9 min"},
    {type:"sd",i:13,subf:0,title:"Evento × comando: fato × ordem",meta:"EDA · 7 min"},
@@ -4760,6 +4783,17 @@ var MODULES=[
    {type:"sd",i:41,subf:10,title:"gRPC: chamada interna tipada e rápida",meta:"Protocolos · 9 min"},
    {type:"sd",i:42,subf:10,title:"SSE: o servidor empurra, sem complicar",meta:"Protocolos · 8 min"},
    {type:"sd",i:43,subf:10,title:"Qual protocolo usar? O guia de decisão",meta:"Protocolos · 9 min"}]},
+ {name:"Bônus · Autenticação e Autorização",color:"#c65d7b",bonus:true,auth:true,desc:"pasta própria, em duas partes: Conceitos — authN × authZ, sessão × token, JWT, OAuth 2.0, OpenID Connect, refresh token, RBAC × ABAC × ReBAC, SAML/SSO, MFA e passkeys, guia de decisão — e Serviços nas 3 nuvens, a equivalência de identidade",items:[
+   {type:"sd",i:44,subf:11,title:"Autenticação × autorização: quem você é × o que pode fazer",meta:"Auth · 8 min"},
+   {type:"sd",i:45,subf:11,title:"Sessão e cookie × token stateless: onde mora o “quem é você”",meta:"Auth · 8 min"},
+   {type:"sd",i:46,subf:11,title:"JWT por dentro: header, payload e assinatura",meta:"Auth · 9 min"},
+   {type:"sd",i:47,subf:11,title:"OAuth 2.0: autorização delegada, não autenticação",meta:"Auth · 10 min"},
+   {type:"sd",i:48,subf:11,title:"OpenID Connect: a camada de identidade sobre o OAuth",meta:"Auth · 9 min"},
+   {type:"sd",i:49,subf:11,title:"Refresh token: acesso curto, renovação vigiada",meta:"Auth · 8 min"},
+   {type:"sd",i:50,subf:11,title:"RBAC × ABAC × ReBAC: três jeitos de decidir permissão",meta:"Auth · 9 min"},
+   {type:"sd",i:51,subf:11,title:"SAML, SSO corporativo, MFA e passkeys",meta:"Auth · 9 min"},
+   {type:"sd",i:52,subf:11,title:"Qual usar? O guia de decisão de autenticação",meta:"Auth · 9 min"},
+   {type:"sd",i:53,subf:12,title:"Serviços nas 3 nuvens: quem faz o quê em identidade",meta:"Auth · 9 min"}]},
  {name:"Bônus · Arquitetura de software",color:"#2f9e8f",bonus:true,arq:true,desc:"pasta bônus de estilos de arquitetura: em Camadas, Limpa, Hexagonal, Onion, Vertical Slice, Monolito Modular e CQRS — definição, onde brilha, onde pesa e o guia qual usar?",items:[
    {type:"sd",i:54,subf:13,title:"Arquitetura em Camadas: cada andar com seu papel",meta:"Arquitetura · 8 min"},
    {type:"sd",i:55,subf:13,title:"Arquitetura Limpa: o domínio no centro, o resto é detalhe",meta:"Arquitetura · 9 min"},
@@ -4780,7 +4814,22 @@ var MODULES=[
    {type:"sd",i:69,subf:16,title:"Domain events: o domínio conta o que aconteceu",meta:"DDD · 9 min"},
    {type:"sd",i:70,subf:17,title:"DDD na prática: um e-commerce do requisito ao modelo",meta:"DDD · 10 min"},
    {type:"sd",i:71,subf:17,title:"Onde DDD brilha, onde pesa: quando usar (e quando não usar)",meta:"DDD · 10 min"}]},
-{"name":"Bônus · Design Patterns (GoF)","color":"#b5651d","bonus":true,"gof":true,"desc":"pasta bônus dos 23 padrões do GoF com subpastas por família: Criacionais — Singleton, Factory Method, Abstract Factory, Builder e Prototype — Estruturais — Adapter, Decorator, Facade, Proxy, Composite, Bridge e Flyweight — Comportamentais — Strategy, Observer, Command, Template Method, Chain of Responsibility, State, Iterator, Mediator, Memento, Visitor e Interpreter — mais o guia qual padrão usar e o mapa mental dos padrões","items":[{"type":"sd","i":72,"subf":18,"title":"Singleton: uma instância só, de propósito","meta":"GoF · 6 min"},{"type":"sd","i":73,"subf":18,"title":"Factory Method: quem cria é a subclasse","meta":"GoF · 6 min"},{"type":"sd","i":74,"subf":18,"title":"Abstract Factory: famílias de objetos que combinam","meta":"GoF · 7 min"},{"type":"sd","i":75,"subf":18,"title":"Builder: montar passo a passo, sem construtor gigante","meta":"GoF · 6 min"},{"type":"sd","i":76,"subf":18,"title":"Prototype: copiar o pronto em vez de reconstruir","meta":"GoF · 6 min"},{"type":"sd","i":77,"subf":19,"title":"Adapter: o tradutor entre interfaces que não combinam","meta":"GoF · 6 min"},{"type":"sd","i":78,"subf":19,"title":"Decorator: comportamento em camadas, sem herança","meta":"GoF · 6 min"},{"type":"sd","i":79,"subf":19,"title":"Facade: uma porta simples para um subsistema complexo","meta":"GoF · 6 min"},{"type":"sd","i":80,"subf":19,"title":"Proxy: o substituto que controla o acesso","meta":"GoF · 6 min"},{"type":"sd","i":81,"subf":19,"title":"Composite: parte e todo tratados do mesmo jeito","meta":"GoF · 6 min"},{"type":"sd","i":82,"subf":19,"title":"Bridge: duas dimensões variando sem se multiplicar","meta":"GoF · 7 min"},{"type":"sd","i":83,"subf":19,"title":"Flyweight: compartilhar o repetido para caber na memória","meta":"GoF · 7 min"},{"type":"sd","i":84,"subf":20,"title":"Strategy: o algoritmo vira peça trocável","meta":"GoF · 6 min"},{"type":"sd","i":85,"subf":20,"title":"Observer: um fato, muitos interessados avisados","meta":"GoF · 6 min"},{"type":"sd","i":86,"subf":20,"title":"Command: o pedido vira objeto — enfileira, registra, desfaz","meta":"GoF · 6 min"},{"type":"sd","i":87,"subf":20,"title":"Template Method: o esqueleto é fixo, os passos variam","meta":"GoF · 6 min"},{"type":"sd","i":88,"subf":20,"title":"Chain of Responsibility: o pedido anda até quem pode resolver","meta":"GoF · 6 min"},{"type":"sd","i":89,"subf":20,"title":"State: o comportamento muda com o estado, sem if de status","meta":"GoF · 6 min"},{"type":"sd","i":90,"subf":20,"title":"Iterator: percorrer sem conhecer o miolo","meta":"GoF · 5 min"},{"type":"sd","i":91,"subf":20,"title":"Mediator: todos falam com o coordenador, não entre si","meta":"GoF · 6 min"},{"type":"sd","i":92,"subf":20,"title":"Memento: a foto do estado para voltar no tempo","meta":"GoF · 6 min"},{"type":"sd","i":93,"subf":20,"title":"Visitor: operação nova sem tocar na estrutura","meta":"GoF · 7 min"},{"type":"sd","i":94,"subf":20,"title":"Interpreter: a regra vira linguagem que o sistema entende","meta":"GoF · 7 min"},{"type":"sd","i":95,"subf":14,"title":"Qual padrão usar? O guia das três famílias","meta":"GoF · 8 min"}]}
+{"name":"Bônus · Design Patterns (GoF)","color":"#b5651d","bonus":true,"gof":true,"desc":"pasta bônus dos 23 padrões do GoF com subpastas por família: Criacionais — Singleton, Factory Method, Abstract Factory, Builder e Prototype — Estruturais — Adapter, Decorator, Facade, Proxy, Composite, Bridge e Flyweight — Comportamentais — Strategy, Observer, Command, Template Method, Chain of Responsibility, State, Iterator, Mediator, Memento, Visitor e Interpreter — mais o guia qual padrão usar e o mapa mental dos padrões","items":[{"type":"sd","i":72,"subf":18,"title":"Singleton: uma instância só, de propósito","meta":"GoF · 6 min"},{"type":"sd","i":73,"subf":18,"title":"Factory Method: quem cria é a subclasse","meta":"GoF · 6 min"},{"type":"sd","i":74,"subf":18,"title":"Abstract Factory: famílias de objetos que combinam","meta":"GoF · 7 min"},{"type":"sd","i":75,"subf":18,"title":"Builder: montar passo a passo, sem construtor gigante","meta":"GoF · 6 min"},{"type":"sd","i":76,"subf":18,"title":"Prototype: copiar o pronto em vez de reconstruir","meta":"GoF · 6 min"},{"type":"sd","i":77,"subf":19,"title":"Adapter: o tradutor entre interfaces que não combinam","meta":"GoF · 6 min"},{"type":"sd","i":78,"subf":19,"title":"Decorator: comportamento em camadas, sem herança","meta":"GoF · 6 min"},{"type":"sd","i":79,"subf":19,"title":"Facade: uma porta simples para um subsistema complexo","meta":"GoF · 6 min"},{"type":"sd","i":80,"subf":19,"title":"Proxy: o substituto que controla o acesso","meta":"GoF · 6 min"},{"type":"sd","i":81,"subf":19,"title":"Composite: parte e todo tratados do mesmo jeito","meta":"GoF · 6 min"},{"type":"sd","i":82,"subf":19,"title":"Bridge: duas dimensões variando sem se multiplicar","meta":"GoF · 7 min"},{"type":"sd","i":83,"subf":19,"title":"Flyweight: compartilhar o repetido para caber na memória","meta":"GoF · 7 min"},{"type":"sd","i":84,"subf":20,"title":"Strategy: o algoritmo vira peça trocável","meta":"GoF · 6 min"},{"type":"sd","i":85,"subf":20,"title":"Observer: um fato, muitos interessados avisados","meta":"GoF · 6 min"},{"type":"sd","i":86,"subf":20,"title":"Command: o pedido vira objeto — enfileira, registra, desfaz","meta":"GoF · 6 min"},{"type":"sd","i":87,"subf":20,"title":"Template Method: o esqueleto é fixo, os passos variam","meta":"GoF · 6 min"},{"type":"sd","i":88,"subf":20,"title":"Chain of Responsibility: o pedido anda até quem pode resolver","meta":"GoF · 6 min"},{"type":"sd","i":89,"subf":20,"title":"State: o comportamento muda com o estado, sem if de status","meta":"GoF · 6 min"},{"type":"sd","i":90,"subf":20,"title":"Iterator: percorrer sem conhecer o miolo","meta":"GoF · 5 min"},{"type":"sd","i":91,"subf":20,"title":"Mediator: todos falam com o coordenador, não entre si","meta":"GoF · 6 min"},{"type":"sd","i":92,"subf":20,"title":"Memento: a foto do estado para voltar no tempo","meta":"GoF · 6 min"},{"type":"sd","i":93,"subf":20,"title":"Visitor: operação nova sem tocar na estrutura","meta":"GoF · 7 min"},{"type":"sd","i":94,"subf":20,"title":"Interpreter: a regra vira linguagem que o sistema entende","meta":"GoF · 7 min"},{"type":"sd","i":95,"title":"Qual padrão usar? O guia das três famílias","meta":"GoF · 8 min"}]},
+ {name:"Serviços de IA",color:"#e8a7c8",ai:true,desc:"modelo generativo, machine learning, visão, documentos e fala — o nome de cada nuvem",items:[
+   {type:"lesson",i:6,title:"AWS Bedrock ⇄ Azure OpenAI — IA generativa",meta:"IA ⇄ · 5 passos"},
+   {type:"lesson",i:7,title:"AWS SageMaker ⇄ Azure Machine Learning — treinar e publicar modelos",meta:"IA ⇄ · 5 passos"},
+   {type:"lesson",i:8,title:"AWS Rekognition ⇄ Azure AI Vision — visão computacional",meta:"IA ⇄ · 5 passos"},
+   {type:"lesson",i:9,title:"AWS Textract ⇄ Azure AI Document Intelligence — ler documentos",meta:"IA ⇄ · 5 passos"},
+   {type:"lesson",i:10,title:"AWS Transcribe + Polly ⇄ Azure AI Speech — fala e áudio",meta:"IA ⇄ · 5 passos"}]},
+ {name:"Open source nas nuvens",color:"#9fd8c9",oss:true,desc:"o software aberto que você já conhece, operado pela nuvem — PostgreSQL, Redis, Kafka, Prometheus",items:[
+   {type:"lesson",i:12,title:"AWS RDS PostgreSQL ⇄ Azure Database for PostgreSQL — PostgreSQL gerenciado",meta:"Open source ⇄ · 5 passos"},
+   {type:"lesson",i:13,title:"AWS ElastiCache ⇄ Azure Cache for Redis — Redis/Valkey gerenciado",meta:"Open source ⇄ · 5 passos"},
+   {type:"lesson",i:14,title:"AWS MSK ⇄ Azure Event Hubs — Apache Kafka gerenciado",meta:"Open source ⇄ · 5 passos"},
+   {type:"lesson",i:15,title:"AWS Managed Prometheus ⇄ Azure Monitor Prometheus — métricas e Grafana",meta:"Open source ⇄ · 5 passos"}]},
+ {name:"Observabilidade",color:"#f2c879",obs:true,desc:"logs, traces e alertas — enxergar o sistema antes de o cliente reclamar",items:[
+   {type:"lesson",i:16,title:"AWS CloudWatch Logs ⇄ Azure Monitor Logs — logs centralizados",meta:"Observabilidade ⇄ · 5 passos"},
+   {type:"lesson",i:17,title:"AWS X-Ray ⇄ Azure Application Insights — traces com OpenTelemetry",meta:"Observabilidade ⇄ · 5 passos"},
+   {type:"lesson",i:18,title:"AWS CloudWatch Alarms ⇄ Azure Monitor Alerts — alertas e incidentes",meta:"Observabilidade ⇄ · 5 passos"}]}
 ];
 function courseItemDone(it){
   if(it.type==="sd")return !!sd.done[it.i];
@@ -4799,7 +4848,15 @@ function renderCourse(){
     var trackHead=mi===0
       ?'<div class="track-head"><h2>'+t("Trilha principal · equivalências AWS ⇄ Azure ⇄ Google Cloud","Main track · AWS ⇄ Azure ⇄ Google Cloud equivalences")+'</h2><p>'+t("O coração do Rosetta Cloud: um bloco de cada vez, com o nome que ele tem em cada nuvem — e onde a analogia quebra.","The heart of Rosetta Cloud: one block at a time, with the name it has in each cloud — and where the analogy breaks.")+'</p></div>'
       :(m0.bonus&&(mi===0||!MODULES[mi-1].bonus))
-      ?'<div class="track-head bonus"><h2><span class="pill lav">'+t("BÔNUS","BONUS")+'</span> '+t("System design, usando esses serviços","System design, using these services")+'</h2><p>'+t("Você já sabe os nomes. Agora veja os blocos trabalhando juntos, em pastas por conceito: escala e balanceamento, armazenamento, mensageria, resiliência, segurança, a pasta Arquitetura EDA, a pasta Sistemas Distribuídos e Microsserviços, a pasta Autenticação e Autorização, a pasta Arquitetura de software e a pasta Domain-Driven Design — requisitos, cálculo de envelope, BFF, APIs, consistência, CAP, PACELC, JWT, OAuth, OIDC, bounded contexts e agregados — o mesmo desenho, montado com os serviços da AWS, da Azure e do Google Cloud.","You already know the names. Now watch the blocks work together, in folders by concept: scale and load balancing, storage, messaging, resilience, security, the EDA architecture folder, the Distributed systems & microservices folder, the Authentication & Authorization folder, the Software architecture folder and the Domain-Driven Design folder — requirements, envelope estimation, BFF, APIs, consistency, CAP, PACELC, JWT, OAuth, OIDC, bounded contexts and aggregates — the same design, built with AWS, Azure and Google Cloud services.")+'</p></div>'
+      ?'<div class="track-head bonus"><h2><span class="pill lav">'+L3("BÔNUS","BONUS","BONUS")+'</span> '+L3("System design, usando esses serviços","System design, using these services","System design, usando esos servicios")+'</h2><p>'+L3(
+        "Você já sabe os nomes. Agora veja os blocos trabalhando juntos, em pastas por conceito, nesta ordem: fundamentos, escala e balanceamento, armazenamento, mensageria, resiliência, segurança, Arquitetura EDA e cenários, Sistemas Distribuídos e Microsserviços com protocolos, Autenticação e Autorização, Arquitetura de software, Domain-Driven Design e Design Patterns (GoF) em três subpastas — Criacionais, Estruturais e Comportamentais, com o guia de decisão junto. O mesmo desenho, montado com os serviços da AWS, da Azure e do Google Cloud.",
+        "You already know the names. Now watch the blocks work together, in folders by concept, in this order: fundamentals, scale and load balancing, storage, messaging, resilience, security, EDA architecture and scenarios, Distributed systems & microservices with protocols, Authentication & Authorization, Software architecture, Domain-Driven Design and Design Patterns (GoF) in three subfolders — Creational, Structural and Behavioral, with the decision guide alongside. The same design, built with AWS, Azure and Google Cloud services.",
+        "Ya sabes los nombres. Ahora mira los bloques trabajando juntos, en carpetas por concepto, en este orden: fundamentos, escala y balanceo, almacenamiento, mensajería, resiliencia, seguridad, Arquitectura EDA y escenarios, Sistemas distribuidos y microservicios con protocolos, Autenticación y Autorización, Arquitectura de software, Domain-Driven Design y Design Patterns (GoF) en tres subcarpetas: Creacionales, Estructurales y De comportamiento, con la guía de decisión junto. El mismo diseño, armado con los servicios de AWS, Azure y Google Cloud.")+'</p></div>'
+      :(m0.ai&&(mi===0||!MODULES[mi-1].ai))
+      ?'<div class="track-head bonus"><h2>'+L3("IA, open source e observabilidade","AI, open source and observability","IA, open source y observabilidad")+'</h2><p>'+L3(
+        "De volta às equivalências, nas pastas próprias: os serviços de IA, o open source gerenciado e a observabilidade — o nome de cada nuvem, depois do bônus de arquitetura. No fim da barra lateral, o áudio e o vídeo do Rosetta Cast, agrupados por tema.",
+        "Back to equivalences, in their own folders: AI services, managed open source and observability — each cloud’s name, after the architecture bonus. At the end of the sidebar, the Rosetta Cast audio and video, grouped by topic.",
+        "De vuelta a las equivalencias, en sus carpetas propias: los servicios de IA, el open source gestionado y la observabilidad, el nombre de cada nube, después del bonus de arquitectura. Al final de la barra lateral, el audio y el video de Rosetta Cast, agrupados por tema.")+'</p></div>'
       :"";
     var mDone=m.items.filter(courseItemDone).length;
     total+=m.items.length;done+=mDone;
@@ -4812,7 +4869,7 @@ function renderCourse(){
         var d=courseItemDone(it);
         var subHead=(it.subf!=null&&(ii===0||m.items[ii-1].subf!==it.subf))
           ?'<div class="module-sub">'+esc(locSdSub(it.subf))+'</div>':"";
-        return subHead+'<button type="button" class="module-item'+(d?" done":"")+'" data-module="'+mi+'" data-item="'+ii+'">'+
+        return subHead+'<button type="button" class="module-item'+(d?" done":"")+(it.type==="sd"&&it.i===95?" guide-item":"")+'" data-module="'+mi+'" data-item="'+ii+'">'+
           '<span class="box">'+(d?"✓":"")+'</span>'+
           '<span class="mi-title">'+esc(it.type==="lesson"?titleWithGcp(it.title,it.i):it.title)+'</span>'+
           '<span class="mi-meta">'+it.meta+'</span>'+
@@ -4862,19 +4919,19 @@ var DESAFIOS=[
  {mod:"Segurança",q:"Bots estão testando cartões roubados no checkout e tentando injeção de SQL no login. Você quer barrar esse tráfego conhecido na borda, antes de ele chegar na aplicação. Qual bloco?",
   opts:["AWS Security Group ⇄ Azure NSG","AWS WAF ⇄ Azure WAF","AWS GuardDuty ⇄ Microsoft Defender for Cloud","AWS KMS ⇄ Azure Key Vault (chaves)"],
   answer:1,why:"O <b>WAF</b> (AWS WAF ⇄ Azure WAF, Google Cloud Armor) filtra a requisição web maliciosa na borda, com regras prontas e limite de taxa. Security Group/NSG só abre e fecha porta; GuardDuty/Defender <b>detecta e avisa</b> — quem bloqueia na hora é o WAF."},
- {mod:"04. Serviços de IA",q:"O assistente da loja responde bonito, mas inventa prazo de troca que não existe. Você quer que ele responda só com base nos manuais e políticas da empresa, citando a fonte. Qual bloco entra?",
+ {mod:"Serviços de IA",q:"O assistente da loja responde bonito, mas inventa prazo de troca que não existe. Você quer que ele responda só com base nos manuais e políticas da empresa, citando a fonte. Qual bloco entra?",
   opts:["AWS Bedrock ⇄ Azure OpenAI (modelo sozinho)","AWS Bedrock Knowledge Bases ⇄ Azure AI Search (vetores) + modelo","AWS SageMaker ⇄ Azure Machine Learning (treinar do zero)","AWS ElastiCache ⇄ Azure Cache for Redis"],
   answer:1,why:"Isso é <b>RAG</b>: os documentos viram vetores num índice — <b>AWS Bedrock Knowledge Bases ⇄ Azure AI Search vetorial</b> — e cada pergunta busca os trechos certos antes de o modelo responder. Modelo sozinho não conhece a sua política; treinar do zero é caro e continua desatualizando."},
  {mod:"02. Guardar os dados",q:"O histórico do chat e o feed têm milhões de leituras por segundo, sempre pela mesma chave (conversa, usuário), com campos que mudam toda semana. JOIN quase nunca aparece. Qual banco?",
   opts:["AWS RDS ⇄ Azure SQL Database","AWS DynamoDB ⇄ Azure Cosmos DB","AWS ElastiCache ⇄ Azure Cache for Redis","AWS S3 ⇄ Azure Blob Storage"],
   answer:1,why:"Leitura massiva por chave e esquema flexível é o caso clássico de <b>NoSQL</b>: <b>AWS DynamoDB ⇄ Azure Cosmos DB</b> (Google Firestore). O relacional continua rei quando há transação e JOIN; o cache acelera, mas não é a fonte da verdade do histórico."},
- {mod:"04. Serviços de IA",q:"O atendimento recebe milhares de áudios e ligações gravadas. Você quer buscar “quem reclamou de atraso” no conteúdo falado e responder em voz para quem não pode ler. Qual par resolve?",
+ {mod:"Serviços de IA",q:"O atendimento recebe milhares de áudios e ligações gravadas. Você quer buscar “quem reclamou de atraso” no conteúdo falado e responder em voz para quem não pode ler. Qual par resolve?",
   opts:["AWS Rekognition ⇄ Azure AI Vision","AWS Textract ⇄ Azure AI Document Intelligence","AWS Transcribe + Polly ⇄ Azure AI Speech","AWS Comprehend ⇄ Azure AI Language"],
   answer:2,why:"Áudio vira texto com <b>AWS Transcribe ⇄ Azure AI Speech</b> (reconhecimento) e a resposta volta em voz com <b>AWS Polly ⇄ Azure AI Speech</b> (síntese). Depois de transcrito, o texto entra na busca e na análise de sentimento como qualquer outro texto."},
- {mod:"05. Open source",q:"Antifraude, recomendação e relatório querem consumir os mesmos eventos da loja, cada um no seu ritmo — e um sistema novo precisa reler os eventos do mês passado. Fila comum entrega e apaga. Qual bloco?",
+ {mod:"Open source",q:"Antifraude, recomendação e relatório querem consumir os mesmos eventos da loja, cada um no seu ritmo — e um sistema novo precisa reler os eventos do mês passado. Fila comum entrega e apaga. Qual bloco?",
   opts:["AWS SQS ⇄ Azure Service Bus (fila)","AWS MSK ⇄ Azure Event Hubs (Kafka)","AWS ElastiCache ⇄ Azure Cache for Redis","AWS EventBridge ⇄ Azure Event Grid"],
   answer:1,why:"Evento que precisa ficar guardado e ser relido por vários consumidores é <b>Kafka</b>: <b>AWS MSK ⇄ Azure Event Hubs com endpoint Kafka</b> — com o asterisco de que na Azure é compatibilidade de protocolo. Fila é para tarefa que se entrega uma vez e some."},
- {mod:"06. Observabilidade",q:"O checkout ficou lento, mas cada serviço, olhado sozinho, parece saudável. Você precisa enxergar a viagem inteira de uma requisição — API, pagamento, banco — e achar onde os segundos foram parar. Qual bloco?",
+ {mod:"Observabilidade",q:"O checkout ficou lento, mas cada serviço, olhado sozinho, parece saudável. Você precisa enxergar a viagem inteira de uma requisição — API, pagamento, banco — e achar onde os segundos foram parar. Qual bloco?",
   opts:["AWS CloudWatch Logs ⇄ Azure Monitor Logs","AWS X-Ray ⇄ Azure Application Insights (traces)","AWS CloudWatch Alarms ⇄ Azure Monitor Alerts","AWS Managed Prometheus ⇄ Azure Monitor Prometheus"],
   answer:1,why:"Isso é <b>trace distribuído</b>: <b>AWS X-Ray ⇄ Azure Application Insights</b>, instrumentado com <b>OpenTelemetry</b>. Log conta o que aconteceu em cada serviço e métrica mostra o quanto; só o trace costura a requisição inteira e aponta o trecho lento."}
 ];
@@ -7316,9 +7373,13 @@ var SD=[
 {"group":11,"subf":20,"title":"Memento: a foto do estado para voltar no tempo","mins":6,"level":"Intermediário","sub":"Desfazer sem expor o miolo: o objeto tira uma foto do próprio estado, guarda fora e restaura quando pedem — sem ninguém abrir a caixa.","learn":["A definição sem enrolação","Onde ele brilha de verdade","A armadilha da foto cara demais","A frase para a entrevista"],"metrics":["Estado","Encapsulamento","Memória"],"kw":"memento lembranca design pattern gof comportamental snapshot desfazer estado salvo historico","related":[["sd",93],["sd",95],["gofmapa",0]],"nodes":[{"id":"client","icon":"user","label":"Editor / objeto","aws":"na aplicação","azure":"na aplicação","x":16,"y":50},{"id":"pattern","icon":"save","label":"Memento (foto do estado)","aws":"na aplicação","azure":"na aplicação","x":47,"y":17},{"id":"partA","icon":"box","label":"Histórico guardado","aws":"S3","azure":"Blob Storage","x":47,"y":81},{"id":"partB","icon":"gear","label":"Restaurar","aws":"na aplicação","azure":"na aplicação","x":73,"y":50},{"id":"result","icon":"check","label":"Voltou no tempo","aws":"na aplicação","azure":"na aplicação","x":86,"y":17}],"edges":[["client","pattern"],["client","partA"],["client","partB"],["client","result"],["pattern","partA"],["pattern","partB"],["pattern","result"],["partB","result"]],"steps":[{"k":"Problema","short":"A dor","t":"Desfazer exige abrir o objeto inteiro","b":"<p>Para desfazer a edição, o histórico precisa guardar <b>todos os campos internos</b> do documento — e restaurar mexendo neles por fora. O encapsulamento morre: todo mundo conhece o miolo.</p><p>Voltar no tempo não deveria exigir <b>expor as entranhas</b>.</p>","key":null,"aws":null,"az":null,"st":{"client":"on","pattern":"dim","partA":"dim","partB":{"s":"hot","label":"▲ miolo exposto"},"result":"dim"},"fl":[["client","partA","req"],["client","partB","req"],["client","result","req"]],"m":["exposto","quebrado","—"]},{"k":"Conceito","short":"A ideia","t":"Foto tirada por dentro, guardada por fora","b":"<p>No <b>Memento</b>, o próprio objeto tira uma <b>foto do seu estado</b> (o memento), que é guardada fora — histórico, pilha de desfazer — sem ninguém ler o conteúdo. Para restaurar, a foto volta para o dono, que se reconstrói.</p><p>É o par do Command no desfazer: Command guarda a <b>ação</b> e seu inverso; Memento guarda o <b>estado</b> anterior inteiro.</p>","key":"Quem tira a foto é o dono do estado; quem guarda não precisa entender a foto.","aws":null,"az":null,"st":{"client":"on","pattern":{"s":"good","label":"✓ foto por dentro"},"partA":"on","partB":"on","result":"dim"},"fl":[["client","pattern","req"],["pattern","partA","req"],["pattern","partB","req"]],"m":["fotografado","preservado","por foto"]},{"k":"Na prática","short":"Onde brilha","t":"Desfazer, rascunho e ponto de retorno","b":"<p>Brilha onde <b>voltar atrás</b> é requisito: desfazer em editor, rascunho salvo do formulário, ponto de retorno antes de operação arriscada, save de jogo.</p><p>Nas nuvens, é o espírito do <b>snapshot</b>: foto do volume ou do banco (<b>AWS EBS</b>, disco da <b>Azure VM</b>) para restaurar sem saber o miolo.</p>","key":null,"aws":null,"az":null,"st":{"client":"on","pattern":"on","partA":"good","partB":"good","result":{"s":"good","label":"✓ volta no tempo"}},"fl":[["client","pattern","req"],["pattern","result","res"]],"m":["fotografado","preservado","por foto"]},{"k":"Armadilha","short":"Onde pesa","t":"Foto gigante a cada tecla","b":"<p>A armadilha é fotografar <b>estado enorme com frequência</b>: histórico de cem fotos de um documento gigante estoura a memória — o Flyweight que o Memento esqueceu.</p><p>Limite o histórico, guarde só o que muda, ou troque para Command com inverso quando a ação é pequena. Foto boa é <b>foto enxuta</b>.</p>","key":null,"aws":null,"az":null,"st":{"client":"dim","pattern":{"s":"hot","label":"▲ foto gigante"},"partA":"dim","partB":"dim","result":"dim"},"fl":[["client","pattern","req"],["pattern","partA","req"]],"m":["fotografado","preservado","explosão"]},{"k":"Entrevista","short":"Na entrevista","t":"A frase do Memento","b":"<p>“Desfazer eu faço com <b>Memento</b> quando o estado é o que importa: o objeto fotografa a si mesmo, o histórico guarda sem ler, restaurar devolve a foto ao dono — encapsulamento intacto. Ação pequena com inverso fácil, Command sai mais leve.”</p><p>Memento × Command no desfazer é a comparação que mostra critério.</p><p>Memento guarda o estado; Command guarda a ação. Escolha pelo tamanho do retorno.</p>","key":null,"aws":null,"az":null,"st":{"client":"good","pattern":"good","partA":"good","partB":"good","result":"good"},"fl":[["client","pattern","req"],["pattern","result","res"]],"m":["decidido","preservado","limitada"]}]},
 {"group":11,"subf":20,"title":"Visitor: operação nova sem tocar na estrutura","mins":7,"level":"Avançado","sub":"Imposto, desconto, relatório sobre os mesmos itens: cada operação vira um visitante que percorre a estrutura — os nós não mudam.","learn":["A definição sem enrolação","Onde ele brilha de verdade","A armadilha do tipo novo","A frase para a entrevista"],"metrics":["Estrutura","Operações","Tipo novo"],"kw":"visitor visitante design pattern gof comportamental operacao estrutura estavel double dispatch ast","related":[["sd",94],["sd",86],["sd",95],["gofmapa",0]],"nodes":[{"id":"client","icon":"user","label":"Quem opera","aws":"na aplicação","azure":"na aplicação","x":16,"y":50},{"id":"pattern","icon":"eye","label":"Visitor (operação)","aws":"na aplicação","azure":"na aplicação","x":47,"y":17},{"id":"partA","icon":"doc","label":"Nó: produto","aws":"na aplicação","azure":"na aplicação","x":47,"y":81},{"id":"partB","icon":"box","label":"Nó: kit / serviço","aws":"na aplicação","azure":"na aplicação","x":73,"y":50},{"id":"result","icon":"check","label":"Operação nova sem tocar nos nós","aws":"na aplicação","azure":"na aplicação","x":86,"y":17}],"edges":[["client","pattern"],["client","partA"],["client","partB"],["client","result"],["pattern","partA"],["pattern","partB"],["pattern","result"],["partB","result"]],"steps":[{"k":"Problema","short":"A dor","t":"Cada operação nova edita todas as classes","b":"<p>Produto, kit e serviço precisam calcular imposto. Depois desconto. Depois peso para frete. Cada operação nova <b>edita as três classes</b> — e a classe do produto vira um depósito de métodos que não são dela.</p><p>A <b>estrutura é estável</b>; o que cresce é a lista de operações sobre ela.</p>","key":null,"aws":null,"az":null,"st":{"client":"on","pattern":"dim","partA":"dim","partB":{"s":"hot","label":"▲ operação espalhada"},"result":"dim"},"fl":[["client","partA","req"],["client","partB","req"],["client","result","req"]],"m":["estável","espalhadas","fácil"]},{"k":"Conceito","short":"A ideia","t":"A operação visita cada nó","b":"<p>No <b>Visitor</b>, a operação sai das classes e vira um <b>visitante</b> com um método por tipo de nó. Cada nó <code>aceita</code> o visitante e chama o método certo — o famoso <b>double dispatch</b>.</p><p>Operação nova é <b>visitante novo</b>, sem tocar nos nós. O preço: tipo de nó novo obriga a mexer em <b>todos os visitantes</b>.</p>","key":"Estrutura estável, operação crescendo: o visitante carrega a operação.","aws":null,"az":null,"st":{"client":"on","pattern":{"s":"good","label":"✓ visitante opera"},"partA":"on","partB":"on","result":"dim"},"fl":[["client","pattern","req"],["pattern","partA","req"],["pattern","partB","req"]],"m":["estável","visitantes","mexe em todos"]},{"k":"Na prática","short":"Onde brilha","t":"AST, documento e cálculo sobre itens","b":"<p>Brilha onde a <b>estrutura muda pouco e a operação muda muito</b>: árvore de sintaxe de compilador (otimizar, gerar código, checar tipo — cada um um visitante), documento com exportadores, carrinho com imposto, desconto e frete.</p><p>É o par natural do Composite: a árvore aceita o visitante, e cada operação percorre a árvore do seu jeito.</p>","key":null,"aws":null,"az":null,"st":{"client":"on","pattern":"on","partA":"good","partB":"good","result":{"s":"good","label":"✓ operação nova, nós intactos"}},"fl":[["client","pattern","req"],["pattern","result","res"]],"m":["estável","visitantes","mexe em todos"]},{"k":"Armadilha","short":"Onde pesa","t":"Tipo novo toda semana","b":"<p>A armadilha é a estrutura <b>instável</b>: se tipo de nó novo aparece toda semana, cada um quebra todos os visitantes, e o padrão vira o problema.</p><p>Visitor aposta que <b>operação cresce e tipo não</b>. Se a aposta é inversa — tipo cresce, operação é fixa — método na classe ou polimorfismo comum encaixa melhor.</p>","key":null,"aws":null,"az":null,"st":{"client":"dim","pattern":{"s":"hot","label":"▲ tipo novo quebra tudo"},"partA":"dim","partB":"dim","result":"dim"},"fl":[["client","pattern","req"],["pattern","partA","req"]],"m":["mudando","visitantes","dor"]},{"k":"Entrevista","short":"Na entrevista","t":"A frase do Visitor","b":"<p>“<b>Visitor</b> eu uso quando a <b>estrutura é estável e a operação cresce</b>: imposto, desconto e relatório sobre os mesmos itens, cada um um visitante, nós intocados. Aceitando o preço: tipo novo mexe em todos os visitantes — se tipo é o que cresce, eu não uso.”</p><p>Declarar a aposta é a resposta de quem entendeu o padrão.</p><p>Visitor aposta: operação cresce, tipo não. Aposta errada, padrão errado.</p>","key":null,"aws":null,"az":null,"st":{"client":"good","pattern":"good","partA":"good","partB":"good","result":"good"},"fl":[["client","pattern","req"],["pattern","result","res"]],"m":["decidido","visitantes","aceito"]}]},
 {"group":11,"subf":20,"title":"Interpreter: a regra vira linguagem que o sistema entende","mins":7,"level":"Avançado","sub":"“Frete grátis se total > 200 E região = sul”: quando a regra precisa ser escrita, combinada e mudada sem deploy, ela vira uma mini-linguagem interpretada.","learn":["A definição sem enrolação","Onde ele brilha de verdade","A armadilha da linguagem que cresce","A frase para a entrevista"],"metrics":["Gramática","Regras","Manutenção"],"kw":"interpreter interpretador design pattern gof comportamental linguagem regra gramatica expressao dsl","related":[["sd",84],["sd",95],["gofmapa",0]],"nodes":[{"id":"client","icon":"user","label":"Regra escrita","aws":"na aplicação","azure":"na aplicação","x":16,"y":50},{"id":"pattern","icon":"code","label":"Interpreter (gramática)","aws":"na aplicação","azure":"na aplicação","x":47,"y":17},{"id":"partA","icon":"box","label":"Expressão: E / OU","aws":"na aplicação","azure":"na aplicação","x":47,"y":81},{"id":"partB","icon":"gear","label":"Contexto: o pedido","aws":"na aplicação","azure":"na aplicação","x":73,"y":50},{"id":"result","icon":"check","label":"Regra avaliada","aws":"na aplicação","azure":"na aplicação","x":86,"y":17}],"edges":[["client","pattern"],["client","partA"],["client","partB"],["client","result"],["pattern","partA"],["pattern","partB"],["pattern","result"],["partB","result"]],"steps":[{"k":"Problema","short":"A dor","t":"Regra de negócio presa no código","b":"<p>Promoção nova toda semana, cada uma um <b>deploy</b>: o marketing escreve a regra em português, o desenvolvedor traduz para if, e a fila de promoções anda na velocidade do release.</p><p>A regra é <b>combinação de condições</b> — mas mora soldada no código.</p>","key":null,"aws":null,"az":null,"st":{"client":"on","pattern":"dim","partA":"dim","partB":{"s":"hot","label":"▲ regra presa no deploy"},"result":"dim"},"fl":[["client","partA","req"],["client","partB","req"],["client","result","req"]],"m":["no código","fixas","editar tudo"]},{"k":"Conceito","short":"A ideia","t":"Gramática como classes que se avaliam","b":"<p>No <b>Interpreter</b>, cada regra da gramática vira uma <b>classe de expressão</b> — E, OU, maior-que, igual-a — e a regra escrita vira uma <b>árvore de expressões</b> que se avalia contra um contexto (o pedido, o cliente).</p><p>Regra nova é <b>combinação nova</b> das peças existentes, escrita fora do código: configuração, tela de administração, arquivo de regras.</p>","key":"A regra vira frase de uma mini-linguagem; o sistema interpreta, não compila.","aws":null,"az":null,"st":{"client":"on","pattern":{"s":"good","label":"✓ regra vira frase"},"partA":"on","partB":"on","result":"dim"},"fl":[["client","pattern","req"],["pattern","partA","req"],["pattern","partB","req"]],"m":["classes","escritas","por regra"]},{"k":"Na prática","short":"Onde brilha","t":"Promoção, filtro e regra que muda sem deploy","b":"<p>Brilha onde a regra é <b>combinável e muda rápido</b>: promoção e cupom, filtro de busca avançada, regra de aprovação, expressão de alerta.</p><p>É o desenho por trás de toda <b>DSL</b> pequena e do filtro que o usuário monta na tela: peças simples combinadas numa frase que o sistema avalia.</p>","key":null,"aws":null,"az":null,"st":{"client":"on","pattern":"on","partA":"good","partB":"good","result":{"s":"good","label":"✓ combina sem deploy"}},"fl":[["client","pattern","req"],["pattern","result","res"]],"m":["classes","escritas","por regra"]},{"k":"Armadilha","short":"Onde pesa","t":"A mini-linguagem que virou linguagem","b":"<p>A armadilha é a gramática <b>crescer sem freio</b>: cada exceção vira regra nova na linguagem, até você manter um compilador caseiro sem ferramenta, sem depurador e sem ninguém que entenda.</p><p>Gramática grande pede <b>parser de verdade</b> ou motor de regras pronto. Interpreter é para linguagem <b>pequena e estável</b>.</p>","key":null,"aws":null,"az":null,"st":{"client":"dim","pattern":{"s":"hot","label":"▲ linguagem sem freio"},"partA":"dim","partB":"dim","result":"dim"},"fl":[["client","pattern","req"],["pattern","partA","req"]],"m":["classes","escritas","explosão"]},{"k":"Entrevista","short":"Na entrevista","t":"A frase do Interpreter","b":"<p>“Regra <b>combinável que muda sem deploy</b> — promoção, filtro, aprovação — eu modelo com <b>Interpreter</b>: gramática pequena como classes de expressão, regra escrita fora do código e avaliada contra o contexto. Gramática crescendo, eu troco por motor de regras antes de virar compilador caseiro.”</p><p>Saber o limite da mini-linguagem é metade da resposta.</p><p>Interpreter é DSL pequena e estável; gramática grande pede ferramenta de verdade.</p>","key":null,"aws":null,"az":null,"st":{"client":"good","pattern":"good","partA":"good","partB":"good","result":"good"},"fl":[["client","pattern","req"],["pattern","result","res"]],"m":["decidido","escritas","por regra"]}]},
-{"group":11,"subf":14,"title":"Qual padrão usar? O guia das três famílias","mins":8,"level":"Intermediário","sub":"Não decore 23 nomes: pergunte o que está variando. Criar objeto, montar estrutura ou fazer objetos conversarem — a família certa reduz a escolha a poucos candidatos.","learn":["A pergunta que escolhe a família","O mapa mental dos 23 padrões","A armadilha do padrão sem problema","A frase para a entrevista"],"metrics":["Pergunta","Família","Padrão"],"kw":"qual padrao usar guia decisao design patterns gof mapa mental familias criacionais estruturais comportamentais entrevista","related":[["video",12],["sd",72],["sd",77],["sd",84],["gofmapa",0]],"nodes":[{"id":"client","icon":"user","label":"O problema","aws":"na aplicação","azure":"na aplicação","x":16,"y":50},{"id":"pattern","icon":"edge","label":"Mapa mental GoF","aws":"na aplicação","azure":"na aplicação","x":47,"y":17},{"id":"partA","icon":"box","label":"Criacionais: criar","aws":"na aplicação","azure":"na aplicação","x":47,"y":81},{"id":"partB","icon":"layers","label":"Estruturais: montar","aws":"na aplicação","azure":"na aplicação","x":73,"y":50},{"id":"result","icon":"check","label":"Comportamentais: conversar","aws":"na aplicação","azure":"na aplicação","x":86,"y":17}],"edges":[["client","pattern"],["client","partA"],["client","partB"],["client","result"],["pattern","partA"],["pattern","partB"],["pattern","result"],["partB","result"]],"steps":[{"k":"Problema","short":"A dor","t":"Decorar catálogo não é saber escolher","b":"<p>Na entrevista, listar os 23 padrões não impressiona. O que impressiona é olhar um problema e dizer <b>qual padrão, por quê, e o que ele custa</b> — inclusive quando a resposta é “nenhum”.</p><p>O catálogo é mapa, não destino: primeiro o <b>problema</b>, depois o nome.</p>","key":null,"aws":null,"az":null,"st":{"client":"on","pattern":"dim","partA":"dim","partB":{"s":"hot","label":"▲ catálogo decorado"},"result":"dim"},"fl":[["client","partA","req"],["client","partB","req"],["client","result","req"]],"m":["qual padrão?","—","decorado"]},{"k":"Conceito","short":"A ideia","t":"O que varia? A família responde","b":"<p>Os GoF se dividem pela <b>pergunta</b> que respondem. <b>Criacionais</b>: como o objeto nasce (Singleton, Factory Method, Abstract Factory, Builder, Prototype). <b>Estruturais</b>: como as peças se montam (Adapter, Decorator, Facade, Proxy, Composite, Bridge, Flyweight). <b>Comportamentais</b>: como os objetos conversam e decidem (Strategy, Observer, Command, Template Method, Chain of Responsibility, State, Iterator, Mediator, Memento, Visitor, Interpreter).</p><p>Identificou o que varia, a família entrega <b>poucos candidatos</b> — aí o cenário onde cada um brilha decide.</p>","key":"Criar, montar ou conversar: a pergunta escolhe a família, o cenário escolhe o padrão.","aws":null,"az":null,"st":{"client":"on","pattern":{"s":"good","label":"✓ o que varia?"},"partA":"on","partB":"on","result":"dim"},"fl":[["client","pattern","req"],["pattern","partA","req"],["pattern","partB","req"]],"m":["o que varia?","1 de 3","candidatos"]},{"k":"Na prática","short":"Onde brilha","t":"O mapa mental como cola de decisão","b":"<p>O <b>mapa mental dos design patterns</b> desenha os 23 nós coloridos por família, com as ligações entre padrões parentes — Factory com Abstract Factory, Decorator com Proxy, Strategy com State, Command com Memento.</p><p>Clicar num nó mostra definição, quando usar, onde brilha e a armadilha, com link para a lição. É a cola para revisar antes da entrevista — e para decidir com o problema na frente.</p>","key":null,"aws":null,"az":null,"st":{"client":"on","pattern":"on","partA":"good","partB":"good","result":{"s":"good","label":"✓ mapa decide"}},"fl":[["client","pattern","req"],["pattern","result","res"]],"m":["o que varia?","1 de 3","escolhido"]},{"k":"Armadilha","short":"Onde pesa","t":"Padrão sem problema é cerimônia","b":"<p>A armadilha final é aplicar padrão porque <b>aprendeu o padrão</b>: fábrica para um tipo só, estratégia para um if, fachada que vira objeto-deus. Cada lição desta pasta mostrou a versão desnecessária do seu padrão.</p><p>Padrão bom resolve <b>variação real</b> e declara o custo. Sem variação, código direto e legível ganha.</p>","key":null,"aws":null,"az":null,"st":{"client":"dim","pattern":{"s":"hot","label":"▲ padrão sem problema"},"partA":"dim","partB":"dim","result":"dim"},"fl":[["client","pattern","req"],["pattern","partA","req"]],"m":["—","—","sem problema"]},{"k":"Entrevista","short":"Na entrevista","t":"A frase para a entrevista","b":"<p>“Eu não decoro catálogo: pergunto <b>o que está variando</b>. Criação, estrutura ou comportamento — a família reduz os candidatos, o cenário escolhe o padrão, e eu declaro o custo. Sem variação real, nenhum padrão: código direto.”</p><p>É a frase que amarra as 23 lições — e a que o entrevistador quer ouvir.</p><p>Problema primeiro, padrão depois — e às vezes a resposta é nenhum.</p>","key":null,"aws":null,"az":null,"st":{"client":"good","pattern":"good","partA":"good","partB":"good","result":"good"},"fl":[["client","pattern","req"],["pattern","result","res"]],"m":["declarada","1 de 3","justificado"]}]}
+{"group":11,"subf":null,"title":"Qual padrão usar? O guia das três famílias","mins":8,"level":"Intermediário","sub":"Não decore 23 nomes: pergunte o que está variando. Criar objeto, montar estrutura ou fazer objetos conversarem — a família certa reduz a escolha a poucos candidatos.","learn":["A pergunta que escolhe a família","O mapa mental dos 23 padrões","A armadilha do padrão sem problema","A frase para a entrevista"],"metrics":["Pergunta","Família","Padrão"],"kw":"qual padrao usar guia decisao design patterns gof mapa mental familias criacionais estruturais comportamentais entrevista","related":[["video",12],["sd",72],["sd",77],["sd",84],["gofmapa",0]],"nodes":[{"id":"client","icon":"user","label":"O problema","aws":"na aplicação","azure":"na aplicação","x":16,"y":50},{"id":"pattern","icon":"edge","label":"Mapa mental GoF","aws":"na aplicação","azure":"na aplicação","x":47,"y":17},{"id":"partA","icon":"box","label":"Criacionais: criar","aws":"na aplicação","azure":"na aplicação","x":47,"y":81},{"id":"partB","icon":"layers","label":"Estruturais: montar","aws":"na aplicação","azure":"na aplicação","x":73,"y":50},{"id":"result","icon":"check","label":"Comportamentais: conversar","aws":"na aplicação","azure":"na aplicação","x":86,"y":17}],"edges":[["client","pattern"],["client","partA"],["client","partB"],["client","result"],["pattern","partA"],["pattern","partB"],["pattern","result"],["partB","result"]],"steps":[{"k":"Problema","short":"A dor","t":"Decorar catálogo não é saber escolher","b":"<p>Na entrevista, listar os 23 padrões não impressiona. O que impressiona é olhar um problema e dizer <b>qual padrão, por quê, e o que ele custa</b> — inclusive quando a resposta é “nenhum”.</p><p>O catálogo é mapa, não destino: primeiro o <b>problema</b>, depois o nome.</p>","key":null,"aws":null,"az":null,"st":{"client":"on","pattern":"dim","partA":"dim","partB":{"s":"hot","label":"▲ catálogo decorado"},"result":"dim"},"fl":[["client","partA","req"],["client","partB","req"],["client","result","req"]],"m":["qual padrão?","—","decorado"]},{"k":"Conceito","short":"A ideia","t":"O que varia? A família responde","b":"<p>Os GoF se dividem pela <b>pergunta</b> que respondem. <b>Criacionais</b>: como o objeto nasce (Singleton, Factory Method, Abstract Factory, Builder, Prototype). <b>Estruturais</b>: como as peças se montam (Adapter, Decorator, Facade, Proxy, Composite, Bridge, Flyweight). <b>Comportamentais</b>: como os objetos conversam e decidem (Strategy, Observer, Command, Template Method, Chain of Responsibility, State, Iterator, Mediator, Memento, Visitor, Interpreter).</p><p>Identificou o que varia, a família entrega <b>poucos candidatos</b> — aí o cenário onde cada um brilha decide.</p>","key":"Criar, montar ou conversar: a pergunta escolhe a família, o cenário escolhe o padrão.","aws":null,"az":null,"st":{"client":"on","pattern":{"s":"good","label":"✓ o que varia?"},"partA":"on","partB":"on","result":"dim"},"fl":[["client","pattern","req"],["pattern","partA","req"],["pattern","partB","req"]],"m":["o que varia?","1 de 3","candidatos"]},{"k":"Na prática","short":"Onde brilha","t":"O mapa mental como cola de decisão","b":"<p>O <b>mapa mental dos design patterns</b> desenha os 23 nós coloridos por família, com as ligações entre padrões parentes — Factory com Abstract Factory, Decorator com Proxy, Strategy com State, Command com Memento.</p><p>Clicar num nó mostra definição, quando usar, onde brilha e a armadilha, com link para a lição. É a cola para revisar antes da entrevista — e para decidir com o problema na frente.</p>","key":null,"aws":null,"az":null,"st":{"client":"on","pattern":"on","partA":"good","partB":"good","result":{"s":"good","label":"✓ mapa decide"}},"fl":[["client","pattern","req"],["pattern","result","res"]],"m":["o que varia?","1 de 3","escolhido"]},{"k":"Armadilha","short":"Onde pesa","t":"Padrão sem problema é cerimônia","b":"<p>A armadilha final é aplicar padrão porque <b>aprendeu o padrão</b>: fábrica para um tipo só, estratégia para um if, fachada que vira objeto-deus. Cada lição desta pasta mostrou a versão desnecessária do seu padrão.</p><p>Padrão bom resolve <b>variação real</b> e declara o custo. Sem variação, código direto e legível ganha.</p>","key":null,"aws":null,"az":null,"st":{"client":"dim","pattern":{"s":"hot","label":"▲ padrão sem problema"},"partA":"dim","partB":"dim","result":"dim"},"fl":[["client","pattern","req"],["pattern","partA","req"]],"m":["—","—","sem problema"]},{"k":"Entrevista","short":"Na entrevista","t":"A frase para a entrevista","b":"<p>“Eu não decoro catálogo: pergunto <b>o que está variando</b>. Criação, estrutura ou comportamento — a família reduz os candidatos, o cenário escolhe o padrão, e eu declaro o custo. Sem variação real, nenhum padrão: código direto.”</p><p>É a frase que amarra as 23 lições — e a que o entrevistador quer ouvir.</p><p>Problema primeiro, padrão depois — e às vezes a resposta é nenhum.</p>","key":null,"aws":null,"az":null,"st":{"client":"good","pattern":"good","partA":"good","partB":"good","result":"good"},"fl":[["client","pattern","req"],["pattern","result","res"]],"m":["declarada","1 de 3","justificado"]}]}
 ];
-var SD_ORDER=[0,1,2,5,3,6,4,7,8,9,10,11,44,45,46,47,48,49,50,51,52,53,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95];
+/* sequência das pastas: system design (fundamentos, escala, armazenamento,
+   mensageria, resiliência, segurança) -> Arquitetura EDA e cenários ->
+   Sistemas Distribuídos e Microsserviços + protocolos -> Autenticação e
+   Autorização -> Arquitetura de software -> DDD -> Design Patterns (GoF) */
+var SD_ORDER=[0,1,2,5,3,6,4,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95];
 var sd={lesson:0,step:0,playing:false,finished:false,started:false,elapsed:0,
   raf:0,lastTs:0,packets:[],spawnAcc:0,done:{}};
 var SD_DUR=6800;
@@ -7339,7 +7400,7 @@ function renderSdSidebar(){
       '<div class="sd-lessons">'+items.map(function(x,xi){
         var subHead=(x.l.subf!=null&&(xi===0||items[xi-1].l.subf!==x.l.subf))
           ?'<div class="sd-subfolder">'+esc(locSdSub(x.l.subf))+'</div>':"";
-        return subHead+'<button type="button" data-sd-lesson="'+x.i+'" aria-current="'+(x.i===sd.lesson)+'">'+
+        return subHead+'<button type="button"'+(x.i===95?' class="guide-item"':"")+' data-sd-lesson="'+x.i+'" aria-current="'+(x.i===sd.lesson)+'">'+
           (sd.done[x.i]?'<span class="done-mark">✓</span>':'<span aria-hidden="true">▸</span>')+
           '<span>'+esc(locSd(x.i).title)+'</span></button>';
       }).join("")+'</div></div>';
@@ -7371,7 +7432,7 @@ function renderSdSidebar(){
       '<div class="sd-folder-lessons">'+items.map(function(i,xi){
         var subHead=(SD[i].subf!=null&&(xi===0||SD[items[xi-1]].subf!==SD[i].subf))
           ?'<div class="sd-subfolder">'+esc(locSdSub(SD[i].subf))+'</div>':"";
-        return subHead+'<button type="button" data-sd-folder-lesson="'+i+'" aria-current="'+(i===sd.lesson)+'">'+
+        return subHead+'<button type="button"'+(i===95?' class="guide-item"':"")+' data-sd-folder-lesson="'+i+'" aria-current="'+(i===sd.lesson)+'">'+
           (sd.done[i]?'<span class="done-mark" aria-hidden="true">✓</span>':"")+
           '<span>'+esc(locSd(i).title)+'</span></button>';
       }).join("")+'</div></div>';
@@ -7719,7 +7780,7 @@ var T_ES={
 "Com IA":"Con IA",
 "arquiteturas clássicas, bloco a bloco":"arquitecturas clásicas, bloque a bloque",
 "o modelo entra no desenho: RAG, agente e documentos":"el modelo entra en el diseño: RAG, agente y documentos",
-"versão 2.24 · Changelog":"versión 2.24 · Changelog",
+"versão 2.24.1 · Changelog":"versión 2.24.1 · Changelog",
 "Mapa mental das equivalências":"Mapa mental de las equivalencias",
 "As <b>57 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista.":"Las <b>57 equivalencias</b> como un grafo, al estilo de Obsidian: cada <b>servicio</b> es un nodo coloreado por su nube, cada <b>categoría</b> es un nodo más grande, y las líneas conectan a quienes hacen el mismo trabajo. <b>Arrastra</b> los nodos, haz <b>zoom</b>, <b>busca</b> un nombre y pasa el mouse sobre un servicio para ver su vecindario, y <b>haz clic en el nodo para ir directo a su página</b> — su lección, o su fila en el mapa de las 3 nubes. Es el diccionario entero de una vez, para ver el dibujo, no solo la lista.",
 "<b>Como ler o desenho:</b> serviço que aparece em <b>duas categorias</b> (o AWS ElastiCache, por exemplo, é banco de dados e open source) vira um nó só, com duas linhas tracejadas — é o grafo mostrando que a fronteira entre categorias é borrada. E onde uma nuvem <b>não tem equivalente nativo</b>, o nó simplesmente não existe: a ausência também é informação.":"<b>Cómo leer el dibujo:</b> un servicio que aparece en <b>dos categorías</b> (AWS ElastiCache, por ejemplo, es base de datos y open source) se convierte en un solo nodo, con dos líneas punteadas — es el grafo mostrando que la frontera entre categorías es borrosa. Y donde una nube <b>no tiene equivalente nativo</b>, el nodo simplemente no existe: la ausencia también es información.",
@@ -7800,21 +7861,6 @@ var MODULES_EN=[
    ["Managed PostgreSQL, MySQL and SQL Server","Database ⇄ · 5 steps"]]},
  {name:"03. Connect everything",desc:"the private network where the blocks talk to each other",items:[
    ["AWS VPC ⇄ Azure VNet — virtual private network","Service ⇄ · 5 steps"]]},
- {name:"04. AI services",desc:"its own folder: generative models, machine learning, vision, documents and speech — each cloud’s name",items:[
-   ["AWS Bedrock ⇄ Azure OpenAI — generative AI","AI ⇄ · 5 steps"],
-   ["AWS SageMaker ⇄ Azure Machine Learning — train and deploy models","AI ⇄ · 5 steps"],
-   ["AWS Rekognition ⇄ Azure AI Vision — computer vision","AI ⇄ · 5 steps"],
-   ["AWS Textract ⇄ Azure AI Document Intelligence — reading documents","AI ⇄ · 5 steps"],
-   ["AWS Transcribe + Polly ⇄ Azure AI Speech — speech and audio","AI ⇄ · 5 steps"]]},
- {name:"05. Open source in the clouds",desc:"its own folder: the open software you already know, operated by the cloud — PostgreSQL, Redis, Kafka, Prometheus",items:[
-   ["AWS RDS PostgreSQL ⇄ Azure Database for PostgreSQL — managed PostgreSQL","Open source ⇄ · 5 steps"],
-   ["AWS ElastiCache ⇄ Azure Cache for Redis — managed Redis/Valkey","Open source ⇄ · 5 steps"],
-   ["AWS MSK ⇄ Azure Event Hubs — managed Apache Kafka","Open source ⇄ · 5 steps"],
-   ["AWS Managed Prometheus ⇄ Azure Monitor Prometheus — metrics and Grafana","Open source ⇄ · 5 steps"]]},
- {name:"06. Observability",desc:"its own folder: logs, traces and alerts — see the system before the customer complains",items:[
-   ["AWS CloudWatch Logs ⇄ Azure Monitor Logs — centralized logs","Observability ⇄ · 5 steps"],
-   ["AWS X-Ray ⇄ Azure Application Insights — traces with OpenTelemetry","Observability ⇄ · 5 steps"],
-   ["AWS CloudWatch Alarms ⇄ Azure Monitor Alerts — alerts and incidents","Observability ⇄ · 5 steps"]]},
  {name:"Bonus · Fundamentals",desc:"applied system design: how a request travels, before any optimization",items:[
    ["How a request travels","Bonus · 8 min"]]},
  {name:"Bonus · Scale and load balancing",desc:"load balancing, cache and CDN: serve more people without a bigger server",items:[
@@ -7833,17 +7879,6 @@ var MODULES_EN=[
  {name:"Bonus · Security",desc:"authentication, WAF and secrets: who gets in, who attacks and where the password lives",items:[
    ["Authentication: who are you?","Bonus · 8 min"],
    ["WAF and secrets: the wall and the vault","Bonus · 8 min"]]},
- {name:"Bonus · Authentication & Authorization",color:"#c65d7b",bonus:true,auth:true,desc:"its own folder, in two parts: Concepts — authN × authZ, session × token, JWT, OAuth 2.0, OpenID Connect, refresh token, RBAC × ABAC × ReBAC, SAML/SSO, MFA and passkeys, decision guide — and Services in the 3 clouds, the identity equivalence",items:[
-   ["Authentication × authorization: who you are × what you may do","Auth · 8 min"],
-   ["Session and cookie × stateless token: where “who you are” lives","Auth · 8 min"],
-   ["JWT from the inside: header, payload and signature","Auth · 9 min"],
-   ["OAuth 2.0: delegated authorization, not authentication","Auth · 10 min"],
-   ["OpenID Connect: the identity layer on top of OAuth","Auth · 9 min"],
-   ["Refresh token: short access, watched renewal","Auth · 8 min"],
-   ["RBAC × ABAC × ReBAC: three ways to decide permission","Auth · 9 min"],
-   ["SAML, corporate SSO, MFA and passkeys","Auth · 9 min"],
-   ["Which one? The authentication decision guide","Auth · 9 min"],
-   ["Services in the 3 clouds: who does what in identity","Auth · 9 min"]]},
  {name:"Bonus · EDA architecture",desc:"the events folder with subfolders: choreography × orchestration, publish without losing, contracts and delivery, reading and operations — and real use scenarios",items:[
    ["Choreography × orchestration: the order saga","EDA · 9 min"],
    ["Event × command: fact × order","EDA · 7 min"],
@@ -7878,9 +7913,35 @@ var MODULES_EN=[
    ["gRPC: typed, fast internal calls","Protocols · 9 min"],
    ["SSE: the server pushes, without complicating","Protocols · 8 min"],
    ["Which protocol? The decision guide","Protocols · 9 min"]]},
+ {name:"Bonus · Authentication & Authorization",color:"#c65d7b",bonus:true,auth:true,desc:"its own folder, in two parts: Concepts — authN × authZ, session × token, JWT, OAuth 2.0, OpenID Connect, refresh token, RBAC × ABAC × ReBAC, SAML/SSO, MFA and passkeys, decision guide — and Services in the 3 clouds, the identity equivalence",items:[
+   ["Authentication × authorization: who you are × what you may do","Auth · 8 min"],
+   ["Session and cookie × stateless token: where “who you are” lives","Auth · 8 min"],
+   ["JWT from the inside: header, payload and signature","Auth · 9 min"],
+   ["OAuth 2.0: delegated authorization, not authentication","Auth · 10 min"],
+   ["OpenID Connect: the identity layer on top of OAuth","Auth · 9 min"],
+   ["Refresh token: short access, watched renewal","Auth · 8 min"],
+   ["RBAC × ABAC × ReBAC: three ways to decide permission","Auth · 9 min"],
+   ["SAML, corporate SSO, MFA and passkeys","Auth · 9 min"],
+   ["Which one? The authentication decision guide","Auth · 9 min"],
+   ["Services in the 3 clouds: who does what in identity","Auth · 9 min"]]},
  {"name":"Bonus · Software architecture","desc":"bonus folder of architecture styles: Layered, Clean, Hexagonal, Onion, Vertical Slice, Modular Monolith and CQRS — definition, where each shines, where it weighs, and the which-one guide","items":[["Layered architecture: every floor with its own role","Architecture · 8 min"],["Clean Architecture: the domain at the center, the rest is detail","Architecture · 9 min"],["Hexagonal: ports and adapters around the domain","Architecture · 9 min"],["Onion: the onion layers point to the center","Architecture · 8 min"],["Vertical Slice: organize by feature, not by layer","Architecture · 9 min"],["Modular monolith: one deploy, real modules","Architecture · 9 min"],["CQRS: separate who writes from who reads","Architecture · 9 min"],["Which architecture should you use? The decision guide","Architecture · 10 min"]]},
  {"name": "Bonus · Domain-Driven Design", "desc": "bonus DDD folder with subfolders: Strategic concepts — ubiquitous language, bounded contexts, context map and core/supporting/generic subdomains — Tactical concepts — entity, value object, aggregate, repository, factory, domain service and domain events — and the real problem: an e-commerce from requirement to model, with where it shines, where it weighs and the when-to-use guide", "items": [["Ubiquitous language: business and code speaking the same tongue", "DDD · 8 min"], ["Bounded contexts: the same word, different models", "DDD · 9 min"], ["Context map: how contexts talk without contaminating each other", "DDD · 9 min"], ["Subdomains: core, supporting and generic — where to invest the effort", "DDD · 8 min"], ["Entity × Value Object: identity × value", "DDD · 8 min"], ["Aggregate and aggregate root: the consistency boundary", "DDD · 9 min"], ["Repository, factory and domain service: who stores, who creates, who decides", "DDD · 9 min"], ["Domain events: the domain tells what happened", "DDD · 9 min"], ["DDD in practice: an e-commerce from requirement to model", "DDD · 10 min"], ["Where DDD shines, where it weighs: when to use it (and when not to)", "DDD · 10 min"]]},
-{"name":"Bonus · Design Patterns (GoF)","desc":"bonus folder of the 23 GoF patterns with subfolders by family: Creational — Singleton, Factory Method, Abstract Factory, Builder and Prototype — Structural — Adapter, Decorator, Facade, Proxy, Composite, Bridge and Flyweight — Behavioral — Strategy, Observer, Command, Template Method, Chain of Responsibility, State, Iterator, Mediator, Memento, Visitor and Interpreter — plus the which-pattern guide and the patterns mind map","items":[["Singleton: one instance only, on purpose","GoF · 6 min"],["Factory Method: the subclass does the creating","GoF · 6 min"],["Abstract Factory: families of objects that match","GoF · 7 min"],["Builder: assemble step by step, no giant constructor","GoF · 6 min"],["Prototype: copy the ready one instead of rebuilding","GoF · 6 min"],["Adapter: the translator between interfaces that do not match","GoF · 6 min"],["Decorator: behavior in layers, without inheritance","GoF · 6 min"],["Facade: one simple door to a complex subsystem","GoF · 6 min"],["Proxy: the stand-in that controls access","GoF · 6 min"],["Composite: part and whole treated the same way","GoF · 6 min"],["Bridge: two dimensions varying without multiplying","GoF · 7 min"],["Flyweight: share the repeated part to fit in memory","GoF · 7 min"],["Strategy: the algorithm becomes a swappable part","GoF · 6 min"],["Observer: one fact, many interested parties notified","GoF · 6 min"],["Command: the request becomes an object — queue it, log it, undo it","GoF · 6 min"],["Template Method: the skeleton is fixed, the steps vary","GoF · 6 min"],["Chain of Responsibility: the request walks until someone can solve it","GoF · 6 min"],["State: behavior changes with state, no status ifs","GoF · 6 min"],["Iterator: traverse without knowing the innards","GoF · 5 min"],["Mediator: everyone talks to the coordinator, not to each other","GoF · 6 min"],["Memento: the state snapshot for going back in time","GoF · 6 min"],["Visitor: a new operation without touching the structure","GoF · 7 min"],["Interpreter: the rule becomes a language the system understands","GoF · 7 min"],["Which pattern to use? The three-family guide","GoF · 8 min"]]}
+{"name":"Bonus · Design Patterns (GoF)","desc":"bonus folder of the 23 GoF patterns with subfolders by family: Creational — Singleton, Factory Method, Abstract Factory, Builder and Prototype — Structural — Adapter, Decorator, Facade, Proxy, Composite, Bridge and Flyweight — Behavioral — Strategy, Observer, Command, Template Method, Chain of Responsibility, State, Iterator, Mediator, Memento, Visitor and Interpreter — plus the which-pattern guide and the patterns mind map","items":[["Singleton: one instance only, on purpose","GoF · 6 min"],["Factory Method: the subclass does the creating","GoF · 6 min"],["Abstract Factory: families of objects that match","GoF · 7 min"],["Builder: assemble step by step, no giant constructor","GoF · 6 min"],["Prototype: copy the ready one instead of rebuilding","GoF · 6 min"],["Adapter: the translator between interfaces that do not match","GoF · 6 min"],["Decorator: behavior in layers, without inheritance","GoF · 6 min"],["Facade: one simple door to a complex subsystem","GoF · 6 min"],["Proxy: the stand-in that controls access","GoF · 6 min"],["Composite: part and whole treated the same way","GoF · 6 min"],["Bridge: two dimensions varying without multiplying","GoF · 7 min"],["Flyweight: share the repeated part to fit in memory","GoF · 7 min"],["Strategy: the algorithm becomes a swappable part","GoF · 6 min"],["Observer: one fact, many interested parties notified","GoF · 6 min"],["Command: the request becomes an object — queue it, log it, undo it","GoF · 6 min"],["Template Method: the skeleton is fixed, the steps vary","GoF · 6 min"],["Chain of Responsibility: the request walks until someone can solve it","GoF · 6 min"],["State: behavior changes with state, no status ifs","GoF · 6 min"],["Iterator: traverse without knowing the innards","GoF · 5 min"],["Mediator: everyone talks to the coordinator, not to each other","GoF · 6 min"],["Memento: the state snapshot for going back in time","GoF · 6 min"],["Visitor: a new operation without touching the structure","GoF · 7 min"],["Interpreter: the rule becomes a language the system understands","GoF · 7 min"],["Which pattern to use? The three-family guide","GoF · 8 min"]]},
+ {name:"AI services",desc:"generative models, machine learning, vision, documents and speech — each cloud’s name",items:[
+   ["AWS Bedrock ⇄ Azure OpenAI — generative AI","AI ⇄ · 5 steps"],
+   ["AWS SageMaker ⇄ Azure Machine Learning — train and deploy models","AI ⇄ · 5 steps"],
+   ["AWS Rekognition ⇄ Azure AI Vision — computer vision","AI ⇄ · 5 steps"],
+   ["AWS Textract ⇄ Azure AI Document Intelligence — reading documents","AI ⇄ · 5 steps"],
+   ["AWS Transcribe + Polly ⇄ Azure AI Speech — speech and audio","AI ⇄ · 5 steps"]]},
+ {name:"Open source in the clouds",desc:"the open software you already know, operated by the cloud — PostgreSQL, Redis, Kafka, Prometheus",items:[
+   ["AWS RDS PostgreSQL ⇄ Azure Database for PostgreSQL — managed PostgreSQL","Open source ⇄ · 5 steps"],
+   ["AWS ElastiCache ⇄ Azure Cache for Redis — managed Redis/Valkey","Open source ⇄ · 5 steps"],
+   ["AWS MSK ⇄ Azure Event Hubs — managed Apache Kafka","Open source ⇄ · 5 steps"],
+   ["AWS Managed Prometheus ⇄ Azure Monitor Prometheus — metrics and Grafana","Open source ⇄ · 5 steps"]]},
+ {name:"Observability",desc:"logs, traces and alerts — see the system before the customer complains",items:[
+   ["AWS CloudWatch Logs ⇄ Azure Monitor Logs — centralized logs","Observability ⇄ · 5 steps"],
+   ["AWS X-Ray ⇄ Azure Application Insights — traces with OpenTelemetry","Observability ⇄ · 5 steps"],
+   ["AWS CloudWatch Alarms ⇄ Azure Monitor Alerts — alerts and incidents","Observability ⇄ · 5 steps"]]}
 ];
 var MODULES_ES=[
  {name:"01. Ejecutar la aplicación",desc:"dónde vive el código: contenedores, máquina virtual y funciones serverless",items:[
@@ -7895,21 +7956,6 @@ var MODULES_ES=[
    ["PostgreSQL, MySQL y SQL Server gestionados","Base de datos ⇄ · 5 pasos"]]},
  {name:"03. Conectar todo",desc:"la red privada donde los bloques hablan entre sí",items:[
    ["AWS VPC ⇄ Azure VNet — red privada virtual","Servicio ⇄ · 5 pasos"]]},
- {name:"04. Servicios de IA",desc:"carpeta separada: modelo generativo, machine learning, visión, documentos y voz — el nombre de cada nube",items:[
-   ["AWS Bedrock ⇄ Azure OpenAI — IA generativa","IA ⇄ · 5 pasos"],
-   ["AWS SageMaker ⇄ Azure Machine Learning — entrenar y publicar modelos","IA ⇄ · 5 pasos"],
-   ["AWS Rekognition ⇄ Azure AI Vision — visión por computadora","IA ⇄ · 5 pasos"],
-   ["AWS Textract ⇄ Azure AI Document Intelligence — leer documentos","IA ⇄ · 5 pasos"],
-   ["AWS Transcribe + Polly ⇄ Azure AI Speech — voz y audio","IA ⇄ · 5 pasos"]]},
- {name:"05. Open source en las nubes",desc:"carpeta separada: el software abierto que ya conoces, operado por la nube — PostgreSQL, Redis, Kafka, Prometheus",items:[
-   ["AWS RDS PostgreSQL ⇄ Azure Database for PostgreSQL — PostgreSQL gestionado","Open source ⇄ · 5 pasos"],
-   ["AWS ElastiCache ⇄ Azure Cache for Redis — Redis/Valkey gestionado","Open source ⇄ · 5 pasos"],
-   ["AWS MSK ⇄ Azure Event Hubs — Apache Kafka gestionado","Open source ⇄ · 5 pasos"],
-   ["AWS Managed Prometheus ⇄ Azure Monitor Prometheus — métricas y Grafana","Open source ⇄ · 5 pasos"]]},
- {name:"06. Observabilidad",desc:"carpeta separada: logs, traces y alertas — ver el sistema antes de que el cliente se queje",items:[
-   ["AWS CloudWatch Logs ⇄ Azure Monitor Logs — logs centralizados","Observabilidad ⇄ · 5 pasos"],
-   ["AWS X-Ray ⇄ Azure Application Insights — traces con OpenTelemetry","Observabilidad ⇄ · 5 pasos"],
-   ["AWS CloudWatch Alarms ⇄ Azure Monitor Alerts — alertas e incidentes","Observabilidad ⇄ · 5 pasos"]]},
  {name:"Bonus · Fundamentos",desc:"system design aplicado: cómo viaja una solicitud, antes de cualquier optimización",items:[
    ["Cómo viaja una solicitud","Bonus · 8 min"]]},
  {name:"Bonus · Escala y balanceo",desc:"balanceo de carga, caché y CDN: atender a más gente sin un servidor más grande",items:[
@@ -7928,17 +7974,6 @@ var MODULES_ES=[
  {name:"Bonus · Seguridad",desc:"autenticación, WAF y secretos: quién entra, quién ataca y dónde vive la contraseña",items:[
    ["Autenticación: ¿quién eres?","Bonus · 8 min"],
    ["WAF y secretos: la muralla y la bóveda","Bonus · 8 min"]]},
- {name:"Bonus · Autenticación y Autorización",color:"#c65d7b",bonus:true,auth:true,desc:"carpeta propia, en dos partes: Conceptos — authN × authZ, sesión × token, JWT, OAuth 2.0, OpenID Connect, refresh token, RBAC × ABAC × ReBAC, SAML/SSO, MFA y passkeys, guía de decisión — y Servicios en las 3 nubes, la equivalencia de identidad",items:[
-   ["Autenticación × autorización: quién eres × qué puedes hacer","Auth · 8 min"],
-   ["Sesión y cookie × token stateless: dónde vive el “quién eres”","Auth · 8 min"],
-   ["JWT por dentro: header, payload y firma","Auth · 9 min"],
-   ["OAuth 2.0: autorización delegada, no autenticación","Auth · 10 min"],
-   ["OpenID Connect: la capa de identidad sobre OAuth","Auth · 9 min"],
-   ["Refresh token: acceso corto, renovación vigilada","Auth · 8 min"],
-   ["RBAC × ABAC × ReBAC: tres formas de decidir el permiso","Auth · 9 min"],
-   ["SAML, SSO corporativo, MFA y passkeys","Auth · 9 min"],
-   ["¿Cuál usar? La guía de decisión de autenticación","Auth · 9 min"],
-   ["Servicios en las 3 nubes: quién hace qué en identidad","Auth · 9 min"]]},
  {name:"Bonus · Arquitectura EDA",desc:"la carpeta de eventos con subcarpetas: coreografía × orquestación, publicar sin perder, contratos y entrega, lectura y operación, y escenarios de uso reales",items:[
    ["Coreografía × orquestación: la saga del pedido","EDA · 9 min"],
    ["Evento × comando: hecho × orden","EDA · 7 min"],
@@ -7973,9 +8008,35 @@ var MODULES_ES=[
    ["gRPC: llamada interna tipada y rápida","Protocolos · 9 min"],
    ["SSE: el servidor empuja, sin complicar","Protocolos · 8 min"],
    ["¿Qué protocolo usar? La guía de decisión","Protocolos · 9 min"]]},
+ {name:"Bonus · Autenticación y Autorización",color:"#c65d7b",bonus:true,auth:true,desc:"carpeta propia, en dos partes: Conceptos — authN × authZ, sesión × token, JWT, OAuth 2.0, OpenID Connect, refresh token, RBAC × ABAC × ReBAC, SAML/SSO, MFA y passkeys, guía de decisión — y Servicios en las 3 nubes, la equivalencia de identidad",items:[
+   ["Autenticación × autorización: quién eres × qué puedes hacer","Auth · 8 min"],
+   ["Sesión y cookie × token stateless: dónde vive el “quién eres”","Auth · 8 min"],
+   ["JWT por dentro: header, payload y firma","Auth · 9 min"],
+   ["OAuth 2.0: autorización delegada, no autenticación","Auth · 10 min"],
+   ["OpenID Connect: la capa de identidad sobre OAuth","Auth · 9 min"],
+   ["Refresh token: acceso corto, renovación vigilada","Auth · 8 min"],
+   ["RBAC × ABAC × ReBAC: tres formas de decidir el permiso","Auth · 9 min"],
+   ["SAML, SSO corporativo, MFA y passkeys","Auth · 9 min"],
+   ["¿Cuál usar? La guía de decisión de autenticación","Auth · 9 min"],
+   ["Servicios en las 3 nubes: quién hace qué en identidad","Auth · 9 min"]]},
  {"name":"Bonus · Arquitectura de software","desc":"carpeta bonus de estilos de arquitectura: en Capas, Limpia, Hexagonal, Onion, Vertical Slice, Monolito Modular y CQRS — definición, dónde brilla, dónde pesa y la guía ¿cuál usar?","items":[["Arquitectura en Capas: cada piso con su papel","Arquitectura · 8 min"],["Arquitectura Limpia: el dominio en el centro, el resto es detalle","Arquitectura · 9 min"],["Hexagonal: puertos y adaptadores alrededor del dominio","Arquitectura · 9 min"],["Onion: las capas de la cebolla apuntan al centro","Arquitectura · 8 min"],["Vertical Slice: organizar por funcionalidad, no por capa","Arquitectura · 9 min"],["Monolito Modular: un solo deploy, módulos de verdad","Arquitectura · 9 min"],["CQRS: separar quién escribe de quién lee","Arquitectura · 9 min"],["¿Qué arquitectura usar? La guía de decisión","Arquitectura · 10 min"]]},
  {"name": "Bonus · Domain-Driven Design", "desc": "carpeta bonus de DDD con subcarpetas: Conceptos estratégicos — lenguaje ubicuo, bounded contexts, context map y subdominios core/soporte/genérico — Conceptos tácticos — entidad, value object, agregado, repositorio, factory, servicio de dominio y domain events — y el problema real: un e-commerce del requisito al modelo, con dónde brilla, dónde pesa y la guía de cuándo usar", "items": [["Lenguaje ubicuo: el negocio y el código hablando la misma lengua", "DDD · 8 min"], ["Bounded contexts: la misma palabra, modelos diferentes", "DDD · 9 min"], ["Context map: cómo conversan los contextos sin contaminarse", "DDD · 9 min"], ["Subdominios: core, soporte y genérico — dónde invertir el esfuerzo", "DDD · 8 min"], ["Entidad × Value Object: identidad × valor", "DDD · 8 min"], ["Agregado y raíz de agregado: la frontera de la consistencia", "DDD · 9 min"], ["Repositorio, factory y servicio de dominio: quién guarda, quién crea, quién decide", "DDD · 9 min"], ["Domain events: el dominio cuenta lo que pasó", "DDD · 9 min"], ["DDD en la práctica: un e-commerce del requisito al modelo", "DDD · 10 min"], ["Dónde brilla DDD, dónde pesa: cuándo usarlo (y cuándo no)", "DDD · 10 min"]]},
-{"name":"Bonus · Design Patterns (GoF)","desc":"carpeta bonus de los 23 patrones del GoF con subcarpetas por familia: Creacionales — Singleton, Factory Method, Abstract Factory, Builder y Prototype — Estructurales — Adapter, Decorator, Facade, Proxy, Composite, Bridge y Flyweight — De comportamiento — Strategy, Observer, Command, Template Method, Chain of Responsibility, State, Iterator, Mediator, Memento, Visitor e Interpreter — más la guía qué patrón usar y el mapa mental de los patrones","items":[["Singleton: una sola instancia, a propósito","GoF · 6 min"],["Factory Method: quien crea es la subclase","GoF · 6 min"],["Abstract Factory: familias de objetos que combinan","GoF · 7 min"],["Builder: armar paso a paso, sin constructor gigante","GoF · 6 min"],["Prototype: copiar el listo en vez de reconstruir","GoF · 6 min"],["Adapter: el traductor entre interfaces que no combinan","GoF · 6 min"],["Decorator: comportamiento en capas, sin herencia","GoF · 6 min"],["Facade: una puerta simple para un subsistema complejo","GoF · 6 min"],["Proxy: el sustituto que controla el acceso","GoF · 6 min"],["Composite: parte y todo tratados del mismo modo","GoF · 6 min"],["Bridge: dos dimensiones variando sin multiplicarse","GoF · 7 min"],["Flyweight: compartir lo repetido para caber en memoria","GoF · 7 min"],["Strategy: el algoritmo se vuelve pieza intercambiable","GoF · 6 min"],["Observer: un hecho, muchos interesados avisados","GoF · 6 min"],["Command: el pedido se vuelve objeto — encola, registra, deshace","GoF · 6 min"],["Template Method: el esqueleto es fijo, los pasos varían","GoF · 6 min"],["Chain of Responsibility: el pedido anda hasta quien puede resolver","GoF · 6 min"],["State: el comportamiento cambia con el estado, sin if de estado","GoF · 6 min"],["Iterator: recorrer sin conocer el interior","GoF · 5 min"],["Mediator: todos hablan con el coordinador, no entre sí","GoF · 6 min"],["Memento: la foto del estado para volver en el tiempo","GoF · 6 min"],["Visitor: operación nueva sin tocar la estructura","GoF · 7 min"],["Interpreter: la regla se vuelve lenguaje que el sistema entiende","GoF · 7 min"],["¿Qué patrón usar? La guía de las tres familias","GoF · 8 min"]]}
+{"name":"Bonus · Design Patterns (GoF)","desc":"carpeta bonus de los 23 patrones del GoF con subcarpetas por familia: Creacionales — Singleton, Factory Method, Abstract Factory, Builder y Prototype — Estructurales — Adapter, Decorator, Facade, Proxy, Composite, Bridge y Flyweight — De comportamiento — Strategy, Observer, Command, Template Method, Chain of Responsibility, State, Iterator, Mediator, Memento, Visitor e Interpreter — más la guía qué patrón usar y el mapa mental de los patrones","items":[["Singleton: una sola instancia, a propósito","GoF · 6 min"],["Factory Method: quien crea es la subclase","GoF · 6 min"],["Abstract Factory: familias de objetos que combinan","GoF · 7 min"],["Builder: armar paso a paso, sin constructor gigante","GoF · 6 min"],["Prototype: copiar el listo en vez de reconstruir","GoF · 6 min"],["Adapter: el traductor entre interfaces que no combinan","GoF · 6 min"],["Decorator: comportamiento en capas, sin herencia","GoF · 6 min"],["Facade: una puerta simple para un subsistema complejo","GoF · 6 min"],["Proxy: el sustituto que controla el acceso","GoF · 6 min"],["Composite: parte y todo tratados del mismo modo","GoF · 6 min"],["Bridge: dos dimensiones variando sin multiplicarse","GoF · 7 min"],["Flyweight: compartir lo repetido para caber en memoria","GoF · 7 min"],["Strategy: el algoritmo se vuelve pieza intercambiable","GoF · 6 min"],["Observer: un hecho, muchos interesados avisados","GoF · 6 min"],["Command: el pedido se vuelve objeto — encola, registra, deshace","GoF · 6 min"],["Template Method: el esqueleto es fijo, los pasos varían","GoF · 6 min"],["Chain of Responsibility: el pedido anda hasta quien puede resolver","GoF · 6 min"],["State: el comportamiento cambia con el estado, sin if de estado","GoF · 6 min"],["Iterator: recorrer sin conocer el interior","GoF · 5 min"],["Mediator: todos hablan con el coordinador, no entre sí","GoF · 6 min"],["Memento: la foto del estado para volver en el tiempo","GoF · 6 min"],["Visitor: operación nueva sin tocar la estructura","GoF · 7 min"],["Interpreter: la regla se vuelve lenguaje que el sistema entiende","GoF · 7 min"],["¿Qué patrón usar? La guía de las tres familias","GoF · 8 min"]]},
+ {name:"Servicios de IA",desc:"modelo generativo, machine learning, visión, documentos y voz — el nombre de cada nube",items:[
+   ["AWS Bedrock ⇄ Azure OpenAI — IA generativa","IA ⇄ · 5 pasos"],
+   ["AWS SageMaker ⇄ Azure Machine Learning — entrenar y publicar modelos","IA ⇄ · 5 pasos"],
+   ["AWS Rekognition ⇄ Azure AI Vision — visión por computadora","IA ⇄ · 5 pasos"],
+   ["AWS Textract ⇄ Azure AI Document Intelligence — leer documentos","IA ⇄ · 5 pasos"],
+   ["AWS Transcribe + Polly ⇄ Azure AI Speech — voz y audio","IA ⇄ · 5 pasos"]]},
+ {name:"Open source en las nubes",desc:"el software abierto que ya conoces, operado por la nube — PostgreSQL, Redis, Kafka, Prometheus",items:[
+   ["AWS RDS PostgreSQL ⇄ Azure Database for PostgreSQL — PostgreSQL gestionado","Open source ⇄ · 5 pasos"],
+   ["AWS ElastiCache ⇄ Azure Cache for Redis — Redis/Valkey gestionado","Open source ⇄ · 5 pasos"],
+   ["AWS MSK ⇄ Azure Event Hubs — Apache Kafka gestionado","Open source ⇄ · 5 pasos"],
+   ["AWS Managed Prometheus ⇄ Azure Monitor Prometheus — métricas y Grafana","Open source ⇄ · 5 pasos"]]},
+ {name:"Observabilidad",desc:"logs, traces y alertas — ver el sistema antes de que el cliente se queje",items:[
+   ["AWS CloudWatch Logs ⇄ Azure Monitor Logs — logs centralizados","Observabilidad ⇄ · 5 pasos"],
+   ["AWS X-Ray ⇄ Azure Application Insights — traces con OpenTelemetry","Observabilidad ⇄ · 5 pasos"],
+   ["AWS CloudWatch Alarms ⇄ Azure Monitor Alerts — alertas e incidentes","Observabilidad ⇄ · 5 pasos"]]}
 ];
 function locModule(mi){
   var m=MODULES[mi];
@@ -10773,19 +10834,19 @@ var DESAFIOS_EN=[
  ["Security","Bots are testing stolen cards at checkout and trying SQL injection on the login. You want to stop that known traffic at the edge, before it reaches the application. Which block?",
   ["AWS Security Group ⇄ Azure NSG","AWS WAF ⇄ Azure WAF","AWS GuardDuty ⇄ Microsoft Defender for Cloud","AWS KMS ⇄ Azure Key Vault (keys)"],
   "The <b>WAF</b> (AWS WAF ⇄ Azure WAF, Google Cloud Armor) filters malicious web requests at the edge, with ready-made rules and rate limits. Security Groups/NSGs only open and close ports; GuardDuty/Defender <b>detects and alerts</b> — the WAF is what blocks on the spot."],
- ["04. AI services","The store assistant answers beautifully, but invents a returns deadline that does not exist. You want it to answer only from the company’s manuals and policies, citing the source. Which block comes in?",
+ ["AI services","The store assistant answers beautifully, but invents a returns deadline that does not exist. You want it to answer only from the company’s manuals and policies, citing the source. Which block comes in?",
   ["AWS Bedrock ⇄ Azure OpenAI (model alone)","AWS Bedrock Knowledge Bases ⇄ Azure AI Search (vectors) + model","AWS SageMaker ⇄ Azure Machine Learning (train from scratch)","AWS ElastiCache ⇄ Azure Cache for Redis"],
   "That is <b>RAG</b>: documents become vectors in an index — <b>AWS Bedrock Knowledge Bases ⇄ Azure AI Search, vector</b> — and each question retrieves the right passages before the model answers. A model alone does not know your policy; training from scratch is expensive and still goes stale."],
  ["02. Store the data","Chat history and the feed get millions of reads per second, always by the same key (conversation, user), with fields changing every week. JOINs almost never show up. Which database?",
   ["AWS RDS ⇄ Azure SQL Database","AWS DynamoDB ⇄ Azure Cosmos DB","AWS ElastiCache ⇄ Azure Cache for Redis","AWS S3 ⇄ Azure Blob Storage"],
   "Massive reads by key with a flexible schema are the classic <b>NoSQL</b> case: <b>AWS DynamoDB ⇄ Azure Cosmos DB</b> (Google Firestore). Relational still rules when there are transactions and JOINs; cache speeds things up but is not the history’s source of truth."],
- ["04. AI services","Support receives thousands of voice notes and recorded calls. You want to search “who complained about a delay” in the spoken content and reply by voice to whoever cannot read. Which pair fixes it?",
+ ["AI services","Support receives thousands of voice notes and recorded calls. You want to search “who complained about a delay” in the spoken content and reply by voice to whoever cannot read. Which pair fixes it?",
   ["AWS Rekognition ⇄ Azure AI Vision","AWS Textract ⇄ Azure AI Document Intelligence","AWS Transcribe + Polly ⇄ Azure AI Speech","AWS Comprehend ⇄ Azure AI Language"],
   "Audio becomes text with <b>AWS Transcribe ⇄ Azure AI Speech</b> (recognition) and the answer returns as voice with <b>AWS Polly ⇄ Azure AI Speech</b> (synthesis). Once transcribed, the text joins search and sentiment analysis like any other text."],
- ["05. Open source","Anti-fraud, recommendations and reports want to consume the same store events, each at its own pace — and a new system needs to reread last month’s events. A plain queue delivers and deletes. Which block?",
+ ["Open source","Anti-fraud, recommendations and reports want to consume the same store events, each at its own pace — and a new system needs to reread last month’s events. A plain queue delivers and deletes. Which block?",
   ["AWS SQS ⇄ Azure Service Bus (queue)","AWS MSK ⇄ Azure Event Hubs (Kafka)","AWS ElastiCache ⇄ Azure Cache for Redis","AWS EventBridge ⇄ Azure Event Grid"],
   "Events that must be kept and reread by many consumers mean <b>Kafka</b>: <b>AWS MSK ⇄ Azure Event Hubs with a Kafka endpoint</b> — with the asterisk that on Azure it is protocol compatibility. A queue is for a task delivered once and gone."],
- ["06. Observability","Checkout got slow, but each service, looked at alone, seems healthy. You need to see one request’s whole trip — API, payment, database — and find where the seconds went. Which block?",
+ ["Observability","Checkout got slow, but each service, looked at alone, seems healthy. You need to see one request’s whole trip — API, payment, database — and find where the seconds went. Which block?",
   ["AWS CloudWatch Logs ⇄ Azure Monitor Logs","AWS X-Ray ⇄ Azure Application Insights (traces)","AWS CloudWatch Alarms ⇄ Azure Monitor Alerts","AWS Managed Prometheus ⇄ Azure Monitor Prometheus"],
   "That is a <b>distributed trace</b>: <b>AWS X-Ray ⇄ Azure Application Insights</b>, instrumented with <b>OpenTelemetry</b>. Logs tell what happened in each service and metrics show how much; only the trace stitches the whole request and points at the slow segment."]
 ];
@@ -10817,19 +10878,19 @@ var DESAFIOS_ES=[
  ["Seguridad","Bots están probando tarjetas robadas en el checkout e intentando inyección SQL en el login. Quieres frenar ese tráfico conocido en el borde, antes de que llegue a la aplicación. ¿Qué bloque?",
   ["AWS Security Group ⇄ Azure NSG","AWS WAF ⇄ Azure WAF","AWS GuardDuty ⇄ Microsoft Defender for Cloud","AWS KMS ⇄ Azure Key Vault (claves)"],
   "El <b>WAF</b> (AWS WAF ⇄ Azure WAF, Google Cloud Armor) filtra la solicitud web maliciosa en el borde, con reglas listas y límite de tasa. Security Group/NSG solo abre y cierra puertos; GuardDuty/Defender <b>detecta y avisa</b> — quien bloquea en el momento es el WAF."],
- ["04. Servicios de IA","El asistente de la tienda responde bonito, pero inventa un plazo de devolución que no existe. Quieres que responda solo con base en los manuales y políticas de la empresa, citando la fuente. ¿Qué bloque entra?",
+ ["Servicios de IA","El asistente de la tienda responde bonito, pero inventa un plazo de devolución que no existe. Quieres que responda solo con base en los manuales y políticas de la empresa, citando la fuente. ¿Qué bloque entra?",
   ["AWS Bedrock ⇄ Azure OpenAI (modelo solo)","AWS Bedrock Knowledge Bases ⇄ Azure AI Search (vectores) + modelo","AWS SageMaker ⇄ Azure Machine Learning (entrenar desde cero)","AWS ElastiCache ⇄ Azure Cache for Redis"],
   "Eso es <b>RAG</b>: los documentos se vuelven vectores en un índice — <b>AWS Bedrock Knowledge Bases ⇄ Azure AI Search vectorial</b> — y cada pregunta busca los fragmentos correctos antes de que el modelo responda. El modelo solo no conoce tu política; entrenar desde cero es caro y sigue quedando desactualizado."],
  ["02. Guardar los datos","El historial del chat y el feed tienen millones de lecturas por segundo, siempre por la misma clave (conversación, usuario), con campos que cambian cada semana. Casi nunca aparece un JOIN. ¿Qué base?",
   ["AWS RDS ⇄ Azure SQL Database","AWS DynamoDB ⇄ Azure Cosmos DB","AWS ElastiCache ⇄ Azure Cache for Redis","AWS S3 ⇄ Azure Blob Storage"],
   "Lectura masiva por clave y esquema flexible es el caso clásico de <b>NoSQL</b>: <b>AWS DynamoDB ⇄ Azure Cosmos DB</b> (Google Firestore). Lo relacional sigue siendo rey cuando hay transacción y JOIN; la caché acelera, pero no es la fuente de verdad del historial."],
- ["04. Servicios de IA","Atención recibe miles de audios y llamadas grabadas. Quieres buscar “quién se quejó de un atraso” en el contenido hablado y responder en voz a quien no puede leer. ¿Qué par lo resuelve?",
+ ["Servicios de IA","Atención recibe miles de audios y llamadas grabadas. Quieres buscar “quién se quejó de un atraso” en el contenido hablado y responder en voz a quien no puede leer. ¿Qué par lo resuelve?",
   ["AWS Rekognition ⇄ Azure AI Vision","AWS Textract ⇄ Azure AI Document Intelligence","AWS Transcribe + Polly ⇄ Azure AI Speech","AWS Comprehend ⇄ Azure AI Language"],
   "El audio se vuelve texto con <b>AWS Transcribe ⇄ Azure AI Speech</b> (reconocimiento) y la respuesta vuelve en voz con <b>AWS Polly ⇄ Azure AI Speech</b> (síntesis). Una vez transcrito, el texto entra en la búsqueda y el análisis de sentimiento como cualquier otro texto."],
- ["05. Open source","Antifraude, recomendación e informe quieren consumir los mismos eventos de la tienda, cada uno a su ritmo — y un sistema nuevo necesita releer los eventos del mes pasado. La cola común entrega y borra. ¿Qué bloque?",
+ ["Open source","Antifraude, recomendación e informe quieren consumir los mismos eventos de la tienda, cada uno a su ritmo — y un sistema nuevo necesita releer los eventos del mes pasado. La cola común entrega y borra. ¿Qué bloque?",
   ["AWS SQS ⇄ Azure Service Bus (cola)","AWS MSK ⇄ Azure Event Hubs (Kafka)","AWS ElastiCache ⇄ Azure Cache for Redis","AWS EventBridge ⇄ Azure Event Grid"],
   "Evento que debe quedar guardado y ser releído por varios consumidores es <b>Kafka</b>: <b>AWS MSK ⇄ Azure Event Hubs con endpoint Kafka</b> — con el asterisco de que en Azure es compatibilidad de protocolo. La cola es para la tarea que se entrega una vez y desaparece."],
- ["06. Observabilidad","El checkout se puso lento, pero cada servicio, mirado solo, parece sano. Necesitas ver el viaje entero de una solicitud — API, pago, base — y encontrar dónde fueron a parar los segundos. ¿Qué bloque?",
+ ["Observabilidad","El checkout se puso lento, pero cada servicio, mirado solo, parece sano. Necesitas ver el viaje entero de una solicitud — API, pago, base — y encontrar dónde fueron a parar los segundos. ¿Qué bloque?",
   ["AWS CloudWatch Logs ⇄ Azure Monitor Logs","AWS X-Ray ⇄ Azure Application Insights (traces)","AWS CloudWatch Alarms ⇄ Azure Monitor Alerts","AWS Managed Prometheus ⇄ Azure Monitor Prometheus"],
   "Eso es <b>trace distribuido</b>: <b>AWS X-Ray ⇄ Azure Application Insights</b>, instrumentado con <b>OpenTelemetry</b>. El log cuenta qué pasó en cada servicio y la métrica muestra cuánto; solo el trace cose la solicitud entera y señala el tramo lento."]
 ];
@@ -11303,7 +11364,7 @@ function locPlanta(i){
 var STATIC_EN=[
  ["#brand-text",0,"Rosetta <span class=\"hl\">Cloud</span>"],
  ["#hm-kicker",0,"A translator between clouds"],
- ["#hm-version-badge",0,"v2.24 · continuously evolving <span aria-hidden=\"true\">›</span>"],
+ ["#hm-version-badge",0,"v2.24.1 · continuously evolving <span aria-hidden=\"true\">›</span>"],
  ["#hm-feedback",0,"Found a mistake or want a topic? <b>Suggest it here</b> →"],
  ["#hm-title",0,"You do not need to relearn the cloud.<br>Just <span class=\"a\">translate</span> <span class=\"z\">the names</span>."],
  ["#hm-lead",0,"<b>Rosetta Cloud</b> is a study project that puts <b>AWS</b>, <b>Azure</b> and <b>Google Cloud</b> services side by side: the same building block, with the name it has in each cloud. The purpose is simple — whoever already knows one cloud should not start from zero in another, and whoever is starting out should learn the <b>concept once</b> and get the other names for free."],
@@ -11441,7 +11502,7 @@ var STATIC_EN=[
  ["#view-cheat .sec-head p",0,"Everyday commands in both dialects. Notice the pattern: <b>aws &lt;service&gt; &lt;verb&gt;</b> on one side, <b>az &lt;service&gt; &lt;verb&gt;</b> on the other."],
  ["footer > span",0,"Made for learning by comparing: same concept, three names."],
  ["footer > span",1,"Inspired by <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References, blogs and official sources →</button>"],
- ["#app-version",0,"Rosetta Cloud · version 2.24 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · version 2.24.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> in its own cloud, in a new tab. Official docs, blogs and comparisons live in <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References →</button> · Prefer to see the shape? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mind map graph →</button>"],
  ["#table-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> on AWS, Azure or Google Cloud, in a new tab."],
  ["#view-referencias .sec-head h2",0,"References"],
@@ -11452,7 +11513,7 @@ var STATIC_EN=[
 var STATIC_ES=[
  ["#brand-text",0,"Rosetta <span class=\"hl\">Cloud</span>"],
  ["#hm-kicker",0,"Un traductor entre nubes"],
- ["#hm-version-badge",0,"v2.24 · en evolución continua <span aria-hidden=\"true\">›</span>"],
+ ["#hm-version-badge",0,"v2.24.1 · en evolución continua <span aria-hidden=\"true\">›</span>"],
  ["#hm-feedback",0,"¿Encontraste un error o quieres un tema? <b>Sugiérelo aquí</b> →"],
  ["#hm-title",0,"No necesitas reaprender la nube.<br>Solo <span class=\"a\">traducir</span> <span class=\"z\">los nombres</span>."],
  ["#hm-lead",0,"<b>Rosetta Cloud</b> es un proyecto de estudio que pone los servicios de <b>AWS</b>, <b>Azure</b> y <b>Google Cloud</b> lado a lado: el mismo bloque, con el nombre que tiene en cada nube. El propósito es simple — quien ya conoce una nube no debería empezar de cero en otra, y quien está empezando debería aprender el <b>concepto una vez</b> y llevarse los otros nombres de regalo."],
@@ -11590,7 +11651,7 @@ var STATIC_ES=[
  ["#view-cheat .sec-head p",0,"Los comandos del día a día en los dos dialectos. Fíjate en el patrón: <b>aws &lt;servicio&gt; &lt;verbo&gt;</b> de un lado, <b>az &lt;servicio&gt; &lt;verbo&gt;</b> del otro."],
  ["footer > span",0,"Hecho para estudiar comparando: mismo concepto, tres nombres."],
  ["footer > span",1,"Inspirado en <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias, blogs y fuentes oficiales →</button>"],
- ["#app-version",0,"Rosetta Cloud · versión 2.24 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · versión 2.24.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en su propia nube, en una pestaña nueva. La documentación, los blogs y los comparativos oficiales están en <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias →</button> · ¿Prefieres ver el dibujo? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mapa mental en grafo →</button>"],
  ["#table-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en AWS, en Azure o en Google Cloud, en una pestaña nueva."],
  ["#view-referencias .sec-head h2",0,"Referencias"],
@@ -11684,7 +11745,7 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.24 · Changelog","version 2.24 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.24.1 · Changelog","version 2.24.1 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   $("side-lang-label").textContent=lang==="en"?"English":lang==="es"?"Español":"Português";
@@ -11697,7 +11758,8 @@ function renderSidebar(){
   $("side-tree").innerHTML=MODULES.map(function(m0,mi){
     var m=locModule(mi);
     var mDone=m0.items.filter(courseItemDone).length;
-    return ((m0.bonus&&(mi===0||!MODULES[mi-1].bonus))?'<div class="side-track-label">'+t("Bônus · system design","Bonus · system design")+'</div>':"")+
+    return ((m0.bonus&&(mi===0||!MODULES[mi-1].bonus))?'<div class="side-track-label">'+t("Bônus · system design","Bonus · system design")+'</div>'
+      :(m0.ai&&(mi===0||!MODULES[mi-1].ai))?'<div class="side-track-label">'+L3("IA, open source e observabilidade","AI, open source and observability","IA, open source y observabilidad")+'</div>':"")+
       '<div class="side-folder'+(openFolders[mi]?" open":"")+'">'+
       '<button type="button" data-folder="'+mi+'" aria-expanded="'+!!openFolders[mi]+'">'+
         '<span class="chev" aria-hidden="true">›</span>'+folderSvg(m0.color)+
@@ -11708,12 +11770,31 @@ function renderSidebar(){
         var isActive=active&&active.mi===mi&&active.ii===ii;
         var subHead=(it.subf!=null&&(ii===0||m.items[ii-1].subf!==it.subf))
           ?'<div class="side-sub">'+esc(locSdSub(it.subf))+'</div>':"";
-        return subHead+'<button type="button" data-side-module="'+mi+'" data-side-item="'+ii+
+        return subHead+'<button type="button"'+(m0.items[ii].type==="sd"&&m0.items[ii].i===95?' class="guide-item"':"")+' data-side-module="'+mi+'" data-side-item="'+ii+
           '" aria-current="'+!!isActive+'">'+
           (d?'<span class="done-mark" aria-hidden="true">✓</span>':FILE_SVG)+
           '<span>'+esc(m0.items[ii].type==="lesson"?titleWithGcp(it.title,m0.items[ii].i):it.title)+'</span></button>';
       }).join("")+'</div></div>';
   }).join("");
+  /* videocast e podcast no fim das pastas de lições: episódios da temporada 1
+     agrupados por tema, na sequência das pastas (CAST_GROUPS) */
+  [["video",'<svg class="file-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10.5 9.5 5 2.5-5 2.5z" fill="currentColor" stroke="none"/></svg>'],
+   ["audio",'<svg class="file-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l5 4V6l-5 4H4z"/><path d="M15.5 9.5a4 4 0 0 1 0 5M18 7a7.5 7.5 0 0 1 0 10"/></svg>']
+  ].forEach(function(pair){
+    var areaKey=pair[0];
+    $("side-tree").innerHTML+=
+      '<div class="side-track-label">'+esc(areaLabel(areaKey))+' · Rosetta Cast</div>'+
+      '<div class="side-lessons side-resumos">'+
+      CAST_GROUPS.map(function(g){
+        return '<div class="side-cast-group">'+esc(castGroupLabel(g))+'</div>'+
+          g.eps.map(function(i){
+            var isActive=currentArea===areaKey&&typeof PC!=="undefined"&&PC.ep===i;
+            return '<button type="button" data-side-cast="'+areaKey+':'+i+'"'+
+              ' aria-current="'+!!isActive+'">'+pair[1]+
+              '<span>'+esc(areaItemLabel(areaKey,i))+'</span></button>';
+          }).join("");
+      }).join("")+'</div>';
+  });
   /* pastas de plantas: sistema × com IA */
   $("side-tree").innerHTML+=
     '<div class="side-track-label">'+t("Plantas","Blueprints")+'</div>'+
@@ -11733,21 +11814,6 @@ function renderSidebar(){
             FILE_SVG+'<span>'+esc(areaItemLabel("plantas",i))+'</span></button>';
         }).join("")+'</div></div>';
     }).join("");
-  /* videocast e podcast: episódios da temporada 1, separados */
-  [["video",'<svg class="file-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10.5 9.5 5 2.5-5 2.5z" fill="currentColor" stroke="none"/></svg>'],
-   ["audio",'<svg class="file-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l5 4V6l-5 4H4z"/><path d="M15.5 9.5a4 4 0 0 1 0 5M18 7a7.5 7.5 0 0 1 0 10"/></svg>']
-  ].forEach(function(pair){
-    var areaKey=pair[0];
-    $("side-tree").innerHTML+=
-      '<div class="side-track-label">'+esc(areaLabel(areaKey))+' · Rosetta Cast</div>'+
-      '<div class="side-lessons side-resumos">'+
-      AREAS[areaKey].items.map(function(it,i){
-        var isActive=currentArea===areaKey&&typeof PC!=="undefined"&&PC.ep===i;
-        return '<button type="button" data-side-cast="'+areaKey+':'+i+'"'+
-          ' aria-current="'+!!isActive+'">'+pair[1]+
-          '<span>'+esc(areaItemLabel(areaKey,i))+'</span></button>';
-      }).join("")+'</div>';
-  });
   /* resumos: mapa das 3 nuvens, mapa mental, tabela, cheat sheet, referências */
   $("side-tree").innerHTML+=
     '<div class="side-track-label">'+esc(areaLabel("resumos"))+'</div>'+
@@ -12567,6 +12633,21 @@ var CHANGELOG_TAGS={
   lancamento:{pt:"Lançamento",en:"Launch",es:"Lanzamiento"}
 };
 var CHANGELOG=[
+{v:"2.24.1",tag:"melhoria",
+ date:{pt:"14 dez 2026",en:"Dec 14, 2026",es:"14 dic 2026"},
+ title:{pt:"Pastas reorganizadas por assunto — e episódios agrupados por tema",
+        en:"Folders reorganized by topic — and episodes grouped by theme",
+        es:"Carpetas reorganizadas por tema — y episodios agrupados por tema"},
+ items:{
+  pt:["<b>Sequência nova das pastas</b>, na barra lateral, no curso e na página inicial, tudo junto por assunto: <b>1</b> equivalências nas três nuvens, o foco principal primeiro; <b>2</b> system design — fundamentos, escala, armazenamento, mensageria, resiliência e segurança; <b>3</b> Arquitetura EDA e cenários; <b>4</b> Sistemas Distribuídos e Microsserviços, com protocolos; <b>5</b> Autenticação e Autorização; <b>6</b> Arquitetura de software; <b>7</b> Domain-Driven Design; <b>8</b> Design Patterns (GoF); <b>9</b> IA, open source e observabilidade; <b>10</b> áudio e vídeo no fim das pastas.",
+      "Na pasta <b>Design Patterns (GoF)</b> ficam só as <b>três subpastas dos tipos</b> — <b>Criacionais</b>, <b>Estruturais</b> e <b>Comportamentais</b> — com o <b>guia “Qual padrão usar?” junto</b>, separado por um tracejado, sem virar uma quarta família. As pastas de IA, open source e observabilidade perdem o número antigo e ganham cabeçalho próprio, depois do bônus.",
+      "Os <b>episódios de vídeo e de áudio</b> também ficam organizados: agrupados por tema, sob cabeçalho de grupo, na mesma sequência das pastas — <b>equivalências e mensageria nas três nuvens</b>, <b>system design e sistemas distribuídos</b> (com CAP e PACELC), <b>Arquitetura EDA e padrões</b> (Saga, Outbox e CQRS), <b>arquitetura de software e DDD</b> (Vertical Slice e DDD) e <b>Design Patterns (GoF)</b> — na barra lateral, na página inicial e nas listas de áudio e vídeo. A numeração <b>T1·E1 a T1·E14</b>, os links diretos, a busca, os Relacionados e o progresso continuam os mesmos, nos três idiomas."],
+  en:["<b>New folder sequence</b>, in the sidebar, the course and the home page, everything together by topic: <b>1</b> equivalences across the three clouds, the main focus first; <b>2</b> system design — fundamentals, scale, storage, messaging, resilience and security; <b>3</b> EDA architecture and scenarios; <b>4</b> Distributed systems &amp; microservices, with protocols; <b>5</b> Authentication &amp; Authorization; <b>6</b> Software architecture; <b>7</b> Domain-Driven Design; <b>8</b> Design Patterns (GoF); <b>9</b> AI, open source and observability; <b>10</b> audio and video at the end of the folders.",
+      "The <b>Design Patterns (GoF)</b> folder keeps only the <b>three subfolders of the types</b> — <b>Creational</b>, <b>Structural</b> and <b>Behavioral</b> — with the <b>“Which pattern to use?” guide alongside</b>, set apart by a dashed line, without becoming a fourth family. The AI, open source and observability folders drop their old numbers and get their own heading, after the bonus track.",
+      "The <b>video and audio episodes</b> are organized too: grouped by topic, under a group heading, in the same sequence as the folders — <b>equivalences and messaging across the three clouds</b>, <b>system design and distributed systems</b> (with CAP and PACELC), <b>EDA architecture and patterns</b> (Saga, Outbox and CQRS), <b>software architecture and DDD</b> (Vertical Slice and DDD) and <b>Design Patterns (GoF)</b> — in the sidebar, on the home page and in the audio and video lists. The <b>S1·E1 to S1·E14</b> numbering, direct links, search, Related links and progress stay the same, in all three languages."],
+  es:["<b>Secuencia nueva de las carpetas</b>, en la barra lateral, en el curso y en la página inicial, todo junto por tema: <b>1</b> equivalencias en las tres nubes, el foco principal primero; <b>2</b> system design: fundamentos, escala, almacenamiento, mensajería, resiliencia y seguridad; <b>3</b> Arquitectura EDA y escenarios; <b>4</b> Sistemas distribuidos y microservicios, con protocolos; <b>5</b> Autenticación y Autorización; <b>6</b> Arquitectura de software; <b>7</b> Domain-Driven Design; <b>8</b> Design Patterns (GoF); <b>9</b> IA, open source y observabilidad; <b>10</b> audio y video al final de las carpetas.",
+      "En la carpeta <b>Design Patterns (GoF)</b> quedan solo las <b>tres subcarpetas de los tipos</b>: <b>Creacionales</b>, <b>Estructurales</b> y <b>De comportamiento</b>, con la <b>guía “¿Qué patrón usar?” junto</b>, separada por una línea punteada, sin volverse una cuarta familia. Las carpetas de IA, open source y observabilidad pierden el número viejo y ganan su propio encabezado, después del bonus.",
+      "Los <b>episodios de video y de audio</b> también quedan organizados: agrupados por tema, bajo un encabezado de grupo, en la misma secuencia de las carpetas: <b>equivalencias y mensajería en las tres nubes</b>, <b>system design y sistemas distribuidos</b> (con CAP y PACELC), <b>Arquitectura EDA y patrones</b> (Saga, Outbox y CQRS), <b>arquitectura de software y DDD</b> (Vertical Slice y DDD) y <b>Design Patterns (GoF)</b>, en la barra lateral, en la página inicial y en las listas de audio y video. La numeración <b>T1·E1 a T1·E14</b>, los enlaces directos, la búsqueda, los Relacionados y el progreso siguen iguales, en los tres idiomas."]}},
 {"v": "2.24", "tag": "conteudo", "date": {"pt": "14 dez 2026", "en": "Dec 14, 2026", "es": "14 dic 2026"}, "title": {"pt": "Episódio novo: Arquitetura EDA — produtor, broker e consumidores nas três nuvens", "en": "New episode: EDA architecture — producer, broker and consumers in the three clouds", "es": "Episodio nuevo: Arquitectura EDA — productor, broker y consumidores en las tres nubes"}, "items": {"pt": ["<b>Episódio novo do Rosetta Cast</b>, em <b>áudio e vídeo</b> com a Rose e o Peter nos três idiomas: a <b>arquitetura orientada a eventos (EDA)</b> de ponta a ponta. O <b>produtor</b> publica o fato, o <b>broker</b> guarda e entrega, os <b>consumidores</b> reagem — cada um <b>dono dos seus dados</b> e publicando os <b>próximos eventos</b> de volta. <b>Evento × comando</b>, <b>coreografia × orquestração</b> e o <b>acoplamento temporal</b> que faz o sistema não cair junto.", "Cada papel encaixado nas três nuvens: produtores e consumidores em <b>AWS Lambda ⇄ Azure Functions ⇄ Google Cloud Run</b> (e workers em <b>AWS ECS ⇄ Azure Container Apps</b>); broker pela promessa — <b>AWS EventBridge/SNS/SQS/MSK ⇄ Azure Event Grid/Service Bus/Event Hubs ⇄ Google Eventarc/Pub/Sub/Cloud Tasks/Managed Kafka</b>; estado em <b>AWS DynamoDB/S3 ⇄ Azure Cosmos DB/Blob Storage ⇄ Google Firestore/Cloud Storage</b>; observabilidade em <b>AWS CloudWatch/X-Ray ⇄ Azure Monitor/Application Insights ⇄ Google Cloud Monitoring/Cloud Trace</b>. Com a honestidade de sempre: o <b>Azure Event Hubs</b> é compatível com Kafka, não é Kafka, e <b>nenhuma das três tem event store nativo dedicado</b>.", "<b>Idempotência, retry, dead-letter e replay</b> resumidos, o <b>guia de implementação em dez passos</b> — do evento de domínio ao contrato versionado que evolui sem quebrar quem consome —, <b>cenários reais</b> e a <b>cola da entrevista</b> papel por papel: o papel na EDA e o serviço em cada nuvem. O episódio entra na <b>página inicial</b>, na <b>busca global</b> e nos <b>Relacionados</b> da pasta Arquitetura EDA e das lições de mensageria, saga e outbox. São agora <b>14 episódios</b> em áudio e vídeo."], "en": ["<b>New Rosetta Cast episode</b>, in <b>audio and video</b> with Rose and Peter in all three languages: <b>event-driven architecture (EDA)</b> end to end. The <b>producer</b> publishes the fact, the <b>broker</b> keeps and delivers it, <b>consumers</b> react — each <b>owning its data</b> and publishing the <b>next events</b> back. <b>Event × command</b>, <b>choreography × orchestration</b> and the <b>temporal decoupling</b> that keeps the system from falling together.", "Every role fitted to the three clouds: producers and consumers on <b>AWS Lambda ⇄ Azure Functions ⇄ Google Cloud Run</b> (and workers on <b>AWS ECS ⇄ Azure Container Apps</b>); the broker by its promise — <b>AWS EventBridge/SNS/SQS/MSK ⇄ Azure Event Grid/Service Bus/Event Hubs ⇄ Google Eventarc/Pub/Sub/Cloud Tasks/Managed Kafka</b>; state on <b>AWS DynamoDB/S3 ⇄ Azure Cosmos DB/Blob Storage ⇄ Google Firestore/Cloud Storage</b>; observability on <b>AWS CloudWatch/X-Ray ⇄ Azure Monitor/Application Insights ⇄ Google Cloud Monitoring/Cloud Trace</b>. With the usual honesty: <b>Azure Event Hubs</b> is Kafka-compatible, not Kafka, and <b>none of the three has a dedicated native event store</b>.", "<b>Idempotency, retry, dead-letter and replay</b> in short, the <b>ten-step implementation guide</b> — from the domain event to the versioned contract that evolves without breaking consumers — <b>real scenarios</b> and the <b>interview cheat sheet</b> role by role: the EDA role and the service in each cloud. The episode joins the <b>home page</b>, <b>global search</b> and the <b>Related links</b> of the EDA architecture folder and the messaging, saga and outbox lessons. There are now <b>14 episodes</b> in audio and video."], "es": ["<b>Episodio nuevo del Rosetta Cast</b>, en <b>audio y video</b> con Rose y Peter en los tres idiomas: la <b>arquitectura orientada a eventos (EDA)</b> de punta a punta. El <b>productor</b> publica el hecho, el <b>broker</b> lo guarda y lo entrega, los <b>consumidores</b> reaccionan, cada uno <b>dueño de sus datos</b> y publicando los <b>próximos eventos</b> de vuelta. <b>Evento × comando</b>, <b>coreografía × orquestación</b> y el <b>desacoplamiento temporal</b> que hace que el sistema no caiga junto.", "Cada papel encajado en las tres nubes: productores y consumidores en <b>AWS Lambda ⇄ Azure Functions ⇄ Google Cloud Run</b> (y workers en <b>AWS ECS ⇄ Azure Container Apps</b>); el broker por la promesa — <b>AWS EventBridge/SNS/SQS/MSK ⇄ Azure Event Grid/Service Bus/Event Hubs ⇄ Google Eventarc/Pub/Sub/Cloud Tasks/Managed Kafka</b>; estado en <b>AWS DynamoDB/S3 ⇄ Azure Cosmos DB/Blob Storage ⇄ Google Firestore/Cloud Storage</b>; observabilidad en <b>AWS CloudWatch/X-Ray ⇄ Azure Monitor/Application Insights ⇄ Google Cloud Monitoring/Cloud Trace</b>. Con la honestidad de siempre: <b>Azure Event Hubs</b> es compatible con Kafka, no es Kafka, y <b>ninguna de las tres tiene event store nativo dedicado</b>.", "<b>Idempotencia, reintento, dead-letter y replay</b> en resumen, la <b>guía de implementación en diez pasos</b> — del evento de dominio al contrato versionado que evoluciona sin romper a quien consume —, <b>escenarios reales</b> y la <b>ayuda para la entrevista</b> papel por papel: el papel en la EDA y el servicio en cada nube. El episodio entra en la <b>página inicial</b>, en la <b>búsqueda global</b> y en los <b>Relacionados</b> de la carpeta Arquitectura EDA y de las lecciones de mensajería, saga y outbox. Ya son <b>14 episodios</b> en audio y video."]}},
 {"v":"2.23","tag":"conteudo","date":{"pt":"14 dez 2026","en":"Dec 14, 2026","es":"14 dic 2026"},"title":{"pt":"Design Patterns (GoF): os 23 padrões, o mapa mental e o episódio dos criacionais","en":"Design Patterns (GoF): the 23 patterns, the mind map and the creational episode","es":"Design Patterns (GoF): los 23 patrones, el mapa mental y el episodio de los creacionales"},"items":{"pt":["<b>Pasta bônus nova: Design Patterns (GoF)</b>, com subpastas por família — <b>Criacionais</b> (Singleton, Factory Method, Abstract Factory, Builder, Prototype), <b>Estruturais</b> (Adapter, Decorator, Facade, Proxy, Composite, Bridge, Flyweight) e <b>Comportamentais</b> (Strategy, Observer, Command, Template Method, Chain of Responsibility, State, Iterator, Mediator, Memento, Visitor, Interpreter). Cada padrão com <b>lição animada</b> nos três idiomas: definição, cenário onde brilha, armadilha do uso desnecessário e frase de entrevista — mais o guia <b>qual padrão usar?</b> São agora <b>117 lições</b>.","<b>Mapa mental dos design patterns</b>, em Resumos: os 23 padrões como grafo estilo Obsidian, nós coloridos por família e linhas ligando os padrões parentes. Clicar num padrão mostra <b>definição, quando usar, onde brilha e a armadilha</b>, com link para a lição animada e para o episódio da família.","<b>Episódio novo do Rosetta Cast</b>, em <b>áudio e vídeo</b> com a Rose e o Peter nos três idiomas: <b>T1·E13, os padrões criacionais</b> — o cenário onde cada um brilha, a armadilha e a <b>cola da entrevista</b> dos cinco, com diagramas animados no ritmo da narração e cenários reais. São agora <b>13 episódios</b>. Tudo integrado: barra lateral, pastas de conceitos, página inicial, busca global e Relacionados. A equivalência entre nuvens segue sendo o coração; design patterns é o bônus."],"en":["<b>New bonus folder: Design Patterns (GoF)</b>, with subfolders by family — <b>Creational</b> (Singleton, Factory Method, Abstract Factory, Builder, Prototype), <b>Structural</b> (Adapter, Decorator, Facade, Proxy, Composite, Bridge, Flyweight) and <b>Behavioral</b> (Strategy, Observer, Command, Template Method, Chain of Responsibility, State, Iterator, Mediator, Memento, Visitor, Interpreter). Each pattern with an <b>animated lesson</b> in the three languages: definition, the scenario where it shines, the unnecessary-use trap and the interview line — plus the <b>which pattern to use?</b> guide. There are now <b>117 lessons</b>.","<b>Design patterns mind map</b>, under Cheat sheets: the 23 patterns as an Obsidian-style graph, nodes colored by family and lines connecting related patterns. Clicking a pattern shows <b>definition, when to use it, where it shines and the trap</b>, with a link to its animated lesson and to the family episode.","<b>New Rosetta Cast episode</b>, in <b>audio and video</b> with Rose and Peter in the three languages: <b>S1·E13, the creational patterns</b> — the scenario where each shines, the trap and the <b>interview cheat sheet</b> for the five, with animated diagrams in step with the narration and real scenarios. There are now <b>13 episodes</b>. Everything integrated: sidebar, concept folders, home page, global search and Related links. Cloud equivalence remains the heart; design patterns are the bonus."],"es":["<b>Carpeta bonus nueva: Design Patterns (GoF)</b>, con subcarpetas por familia — <b>Creacionales</b> (Singleton, Factory Method, Abstract Factory, Builder, Prototype), <b>Estructurales</b> (Adapter, Decorator, Facade, Proxy, Composite, Bridge, Flyweight) y <b>De comportamiento</b> (Strategy, Observer, Command, Template Method, Chain of Responsibility, State, Iterator, Mediator, Memento, Visitor, Interpreter). Cada patrón con <b>lección animada</b> en los tres idiomas: definición, escenario donde brilla, trampa del uso innecesario y frase de entrevista — más la guía <b>¿qué patrón usar?</b> Ya son <b>117 lecciones</b>.","<b>Mapa mental de los design patterns</b>, en Resúmenes: los 23 patrones como grafo estilo Obsidian, nodos coloreados por familia y líneas ligando los patrones parientes. Hacer clic en un patrón muestra <b>definición, cuándo usar, dónde brilla y la trampa</b>, con link a su lección animada y al episodio de la familia.","<b>Episodio nuevo del Rosetta Cast</b>, en <b>audio y video</b> con Rose y Peter en los tres idiomas: <b>T1·E13, los patrones creacionales</b> — el escenario donde cada uno brilla, la trampa y la <b>ayuda para la entrevista</b> de los cinco, con diagramas animados al ritmo de la narración y escenarios reales. Ya son <b>13 episodios</b>. Todo integrado: barra lateral, carpetas de conceptos, página inicial, búsqueda global y Relacionados. La equivalencia entre nubes sigue siendo el corazón; design patterns es el bonus."]}},
 {v:"2.22",tag:"conteudo",
@@ -15188,16 +15269,19 @@ function renderHomeCast(){
     pcWirePlayButtons(banner);
   }
   var grid=$("hm-cast-grid");if(!grid)return;
-  grid.innerHTML=PODCAST_EPISODES.map(function(e,i){
-    var l=pcLoc(e);
-    return '<article class="hm-cast-card">'+
-      '<span class="pc-ep-num" style="background:'+e.color+'">T1·E'+(i+1)+'</span>'+
-      '<div class="pc-ep-main"><span class="pc-tag">'+esc(l.tag)+'</span>'+
-      '<h3><button type="button" class="pc-ep-title" data-pc-play="'+i+':video" aria-label="'+
-        esc(L3("Assistir em vídeo: ","Watch in video: ","Ver en video: ")+l.title)+'">'+
-        esc(l.title)+'</button></h3><p>'+esc(l.desc)+'</p>'+
-      '<span class="pc-ep-meta">'+pcFmt(pcDur(e))+' · Rose &amp; Peter</span></div>'+
-      pcEpButtons(i,l.title)+'</article>';
+  grid.innerHTML=CAST_GROUPS.map(function(g){
+    return '<div class="hm-cast-group">'+esc(castGroupLabel(g))+'</div>'+
+      g.eps.map(function(i){
+        var e=PODCAST_EPISODES[i],l=pcLoc(e);
+        return '<article class="hm-cast-card">'+
+          '<span class="pc-ep-num" style="background:'+e.color+'">T1·E'+(i+1)+'</span>'+
+          '<div class="pc-ep-main"><span class="pc-tag">'+esc(l.tag)+'</span>'+
+          '<h3><button type="button" class="pc-ep-title" data-pc-play="'+i+':video" aria-label="'+
+            esc(L3("Assistir em vídeo: ","Watch in video: ","Ver en video: ")+l.title)+'">'+
+            esc(l.title)+'</button></h3><p>'+esc(l.desc)+'</p>'+
+          '<span class="pc-ep-meta">'+pcFmt(pcDur(e))+' · Rose &amp; Peter</span></div>'+
+          pcEpButtons(i,l.title)+'</article>';
+      }).join("");
   }).join("");
   pcWirePlayButtons(grid);
 }
@@ -15251,20 +15335,23 @@ function renderPodcast(){
     "Aqui é o <b>áudio</b>, para ouvir no caminho: a <b>Rose</b> e o <b>Peter</b> tratam de um assunto por episódio — <b>mensageria com Kafka</b>, um <b>blueprint</b> inteiro, cache, Kubernetes, Kafka ou RabbitMQ — sempre traduzindo entre <b>AWS, Azure e Google Cloud</b>, com capítulos, transcrição e MP3 para baixar. Quer ver as cenas? O <b>videocast</b> fica na área ao lado, no botão <b>Vídeo</b> do topo.",
     "This is the <b>audio</b>, for the commute: <b>Rose</b> and <b>Peter</b> take one topic per episode — <b>messaging with Kafka</b>, a whole <b>blueprint</b>, cache, Kubernetes, Kafka or RabbitMQ — always translating between <b>AWS, Azure and Google Cloud</b>, with chapters, transcripts and an MP3 to download. Want to see the scenes? The <b>videocast</b> lives in the area next door, on the <b>Video</b> button at the top.",
     "Aquí está el <b>audio</b>, para escuchar en el camino: <b>Rose</b> y <b>Peter</b> tratan un tema por episodio — <b>mensajería con Kafka</b>, un <b>plano</b> entero, caché, Kubernetes, Kafka o RabbitMQ — siempre traduciendo entre <b>AWS, Azure y Google Cloud</b>, con capítulos, transcripción y MP3 para descargar. ¿Quieres ver las escenas? El <b>videocast</b> está en el área de al lado, en el botón <b>Video</b> de arriba.");
-  var s1=PODCAST_EPISODES.map(function(e,i){
-    var l=pcLoc(e),active=i===PC.ep;
-    return '<article class="pc-ep'+(active?" active":"")+'">'+
-      '<span class="pc-ep-num" style="background:'+e.color+'">T1·E'+(i+1)+'</span>'+
-      '<div class="pc-ep-main"><span class="pc-tag">'+esc(l.tag)+'</span>'+
-      '<h3><button type="button" class="pc-ep-title" data-pc-play="'+i+':'+PC.mode+'" aria-label="'+
-        esc((PC.mode==="video"
-          ?L3("Assistir em vídeo: ","Watch in video: ","Ver en video: ")
-          :L3("Ouvir em áudio: ","Hear in audio: ","Escuchar en audio: "))+l.title)+'">'+
-        esc(l.title)+'</button></h3><p>'+esc(l.desc)+'</p>'+
-      '<span class="pc-ep-meta">'+pcFmt(pcDur(e))+' · Rose &amp; Peter'+
-        (active&&PC.started?' · <span class="pc-eq" aria-hidden="true"><i></i><i></i><i></i></span> '+
-          L3("tocando agora","playing now","sonando ahora"):"")+'</span></div>'+
-      pcEpButtons(i,l.title)+'</article>';
+  var s1=CAST_GROUPS.map(function(g){
+    return '<div class="pc-group-head">'+esc(castGroupLabel(g))+'</div>'+
+      g.eps.map(function(i){
+        var e=PODCAST_EPISODES[i],l=pcLoc(e),active=i===PC.ep;
+        return '<article class="pc-ep'+(active?" active":"")+'">'+
+          '<span class="pc-ep-num" style="background:'+e.color+'">T1·E'+(i+1)+'</span>'+
+          '<div class="pc-ep-main"><span class="pc-tag">'+esc(l.tag)+'</span>'+
+          '<h3><button type="button" class="pc-ep-title" data-pc-play="'+i+':'+PC.mode+'" aria-label="'+
+            esc((PC.mode==="video"
+              ?L3("Assistir em vídeo: ","Watch in video: ","Ver en video: ")
+              :L3("Ouvir em áudio: ","Hear in audio: ","Escuchar en audio: "))+l.title)+'">'+
+            esc(l.title)+'</button></h3><p>'+esc(l.desc)+'</p>'+
+          '<span class="pc-ep-meta">'+pcFmt(pcDur(e))+' · Rose &amp; Peter'+
+            (active&&PC.started?' · <span class="pc-eq" aria-hidden="true"><i></i><i></i><i></i></span> '+
+              L3("tocando agora","playing now","sonando ahora"):"")+'</span></div>'+
+          pcEpButtons(i,l.title)+'</article>';
+      }).join("");
   }).join("");
   function futureSeason(season,title,sub,status){
     var cards=PODCAST_FUTURE.filter(function(f){return f.season===season}).map(function(f){
@@ -16059,9 +16146,9 @@ function renderFeaturesLang(){
   $("hm-cast-tag").textContent=L3("Rosetta Cast · Temporada 1 no ar","Rosetta Cast · Season 1 out now","Rosetta Cast · Temporada 1 al aire");
   $("hm-cast-title").textContent=L3("Assuntos para assistir ou ouvir","Topics to watch or hear","Temas para ver o escuchar");
   $("hm-cast-sub").innerHTML=L3(
-    "Cada assunto tem os dois ícones: toque em <b>Vídeo</b> para assistir com cenas e legendas, ou em <b>Áudio</b> para só ouvir. O episódio começa a tocar na hora, já no player.",
-    "Every topic carries both icons: tap <b>Video</b> to watch with scenes and captions, or <b>Audio</b> to just listen. The episode starts playing right away, in the player.",
-    "Cada tema tiene los dos iconos: toca <b>Video</b> para ver con escenas y subtítulos, o <b>Audio</b> para solo escuchar. El episodio empieza a sonar al instante, ya en el reproductor.");
+    "Os episódios estão agrupados por tema, na mesma sequência das pastas de lições. Cada assunto tem os dois ícones: toque em <b>Vídeo</b> para assistir com cenas e legendas, ou em <b>Áudio</b> para só ouvir. O episódio começa a tocar na hora, já no player.",
+    "Episodes are grouped by topic, in the same sequence as the lesson folders. Every topic carries both icons: tap <b>Video</b> to watch with scenes and captions, or <b>Audio</b> to just listen. The episode starts playing right away, in the player.",
+    "Los episodios están agrupados por tema, en la misma secuencia de las carpetas de lecciones. Cada tema tiene los dos iconos: toca <b>Video</b> para ver con escenas y subtítulos, o <b>Audio</b> para solo escuchar. El episodio empieza a sonar al instante, ya en el reproductor.");
 
   $("hm-rosetta-tag").textContent=L3("O nome · a Pedra de Roseta","The name · the Rosetta Stone","El nombre · la Piedra de Rosetta");
   $("hm-rosetta-title").textContent=L3("Por que “Rosetta”?","Why “Rosetta”?","¿Por qué “Rosetta”?");
