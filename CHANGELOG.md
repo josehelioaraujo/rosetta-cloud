@@ -3,6 +3,14 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.27] — 2026-12-14
+
+### Added
+- **Padrões de microsserviços** bonus folder gathering the microservices patterns in one place, grouped by context in five subfolders — entry and boundary (API Gateway, BFF, Anti-Corruption Layer), data and consistency (Database per Service, Saga, Outbox, CQRS, Event Sourcing), communication and broker (Idempotent Consumer, pub/sub, competing consumers, request-reply, DLQ/retry), resilience (Circuit Breaker, Retry/Timeout/Backoff, Bulkhead, Health Check, Service Discovery), and migration and operations (Strangler Fig, Sidecar/Service Mesh, externalized configuration, tracing, consumer-driven contracts) — with 13 new animated lessons in PT-BR, EN, and ES and links to the lessons that already existed in the EDA and distributed-systems folders, without duplicating content. The site now has 130 lessons.
+
+### Changed
+- Rosetta Cast audio and video episodes regrouped by the same contexts: Saga, Outbox, and CQRS under data and consistency; messaging across the three clouds and EDA architecture under communication and broker. No new episodes; counts are 57 equivalences, 130 lessons, and 16 episodes.
+
 ## [2.26] — 2026-12-14
 
 ### Added
