@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.27.3] — 2026-12-14
+
+### Fixed
+- Diagram state values in the bonus lessons now follow the selected language in EN and ES instead of staying in Portuguese (for example, "risco total" and "parado" in the Strangler Fig diagram). No new lessons or episodes; counts unchanged at 57 equivalences, 130 lessons, and 16 episodes.
+
 ## [2.27.2] — 2026-12-14
 
 ### Fixed
