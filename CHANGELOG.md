@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.24] — 2026-12-14
+
+### Added
+- Rosetta Cast episode **T1·E14 — Arquitetura EDA**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: event-driven architecture end to end — producer, broker, consumers, and each service owning its data — with every component mapped to the AWS, Azure, and Google Cloud services, plus event schema versioning, idempotency, DLQ/retry, and observability, an interview cheat sheet, and real scenarios, linked to the existing EDA folder and messaging/Saga/Outbox episodes. Season 1 now has 14 episodes.
+
 ## [2.23] — 2026-12-14
 
 ### Added
