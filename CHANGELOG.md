@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.26] — 2026-12-14
+
+### Added
+- Rosetta Cast episode **T1·E16 — GoF Comportamentais**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: Strategy, Observer, Command, Template Method, Chain of Responsibility, State, Iterator, Mediator, Memento, Visitor, and Interpreter, with the scenarios where each shines and the trap of unnecessary use, plus an interview cheat sheet and real scenarios, linked to the Design Patterns GoF folder and mind map. Season 1 now has 16 episodes, closing the three GoF families; counts otherwise unchanged at 57 equivalences and 117 lessons.
+
 ## [2.25] — 2026-12-14
 
 ### Added
