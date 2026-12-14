@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.20] — 2026-12-13
+
+### Added
+- Rosetta Cast episode **T1·E10 — Padrão Outbox**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: the transactional outbox — saving the order and publishing the event in the same transaction so neither is lost when the process dies in between — polling relay vs CDC, at-least-once delivery and the idempotent consumer, with an interview cheat sheet and real scenarios, linked to the existing outbox, CDC, and payments lessons. Season 1 now has 10 episodes.
+
 ## [2.19] — 2026-12-13
 
 ### Added

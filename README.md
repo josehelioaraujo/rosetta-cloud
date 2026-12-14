@@ -1,6 +1,6 @@
 # Rosetta Cloud
 
-**Version 2.19** · **Versão 2.19** · [Changelog](CHANGELOG.md)
+**Version 2.20** · **Versão 2.20** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
@@ -208,7 +208,7 @@ A bonus **Domain-Driven Design** folder adds ten animated lessons in two subfold
 
 ## Rosetta Cast podcast
 
-A podcast mode organized by seasons. Season 1 is live with 9 episodes hosted by **Rose and Peter** — messaging with Kafka, the food-delivery blueprint, cache with Redis, Kubernetes across the three clouds, **Kafka or RabbitMQ?** (when to use each, framed for system design interviews), a **Vertical Slice** special on organizing code by feature instead of by layer,  **DDD sem enrolação** (DDD without the fluff), from bounded context to aggregate, **CAP and PACELC** — strong vs eventual consistency decided by the system requirements — and the **Saga pattern**, orchestration vs choreography and compensating transactions — recorded in PT-BR, English, and Español, with chapters, transcripts, playback speed, and MP3 download. Future seasons list upcoming topics, each with an "I want this episode" button, and a suggestion form opens a pre-filled GitHub issue.
+A podcast mode organized by seasons. Season 1 is live with 10 episodes hosted by **Rose and Peter** — messaging with Kafka, the food-delivery blueprint, cache with Redis, Kubernetes across the three clouds, **Kafka or RabbitMQ?** (when to use each, framed for system design interviews), a **Vertical Slice** special on organizing code by feature instead of by layer,  **DDD sem enrolação** (DDD without the fluff), from bounded context to aggregate, **CAP and PACELC** — strong vs eventual consistency decided by the system requirements — the **Saga pattern**, orchestration vs choreography and compensating transactions, and the **Outbox pattern** — saving to the database and publishing the event in the same transaction, polling relay vs CDC, at-least-once delivery and the idempotent consumer — recorded in PT-BR, English, and Español, with chapters, transcripts, playback speed, and MP3 download. Future seasons list upcoming topics, each with an "I want this episode" button, and a suggestion form opens a pre-filled GitHub issue.
 
 ## Videocast and YouTube kit
 
@@ -291,7 +291,7 @@ O Rosetta Cloud leva o nome dessa pedra. O mesmo serviço existe em três "líng
 
 Até os apresentadores do Rosetta Cast carregam o nome: **Rose** está dentro de **Rose**tta, e **Peter** vem do grego *petros* — pedra. **Rose + Peter, juntos, são a Pedra de Roseta** — as duas vozes traduzindo as nuvens pra você, episódio após episódio.
 
-A Temporada 1 do Rosetta Cast tem 9 episódios com **Rose e Peter**, incluindo **Kafka ou RabbitMQ?** — quando usar cada um, no formato que cai em entrevista de system design — um especial de **Vertical Slice**, sobre organizar o código por funcionalidade em vez de por camada,  **DDD sem enrolação**, do bounded context ao agregado, **CAP e PACELC**, consistência forte × eventual conforme os requisitos do sistema, e o **padrão Saga**, orquestração × coreografia e transações compensatórias. A pasta bônus de **Domain-Driven Design** traz 10 lições — conceitos estratégicos e táticos, um problema de negócio resolvido de ponta a ponta, onde o DDD brilha, onde pesa e os trade-offs.
+A Temporada 1 do Rosetta Cast tem 10 episódios com **Rose e Peter**, incluindo **Kafka ou RabbitMQ?** — quando usar cada um, no formato que cai em entrevista de system design — um especial de **Vertical Slice**, sobre organizar o código por funcionalidade em vez de por camada,  **DDD sem enrolação**, do bounded context ao agregado, **CAP e PACELC**, consistência forte × eventual conforme os requisitos do sistema, o **padrão Saga**, orquestração × coreografia e transações compensatórias, e o **padrão Outbox** — salvar no banco e publicar o evento na mesma transação, relay por polling × CDC, entrega pelo menos uma vez e consumidor idempotente. A pasta bônus de **Domain-Driven Design** traz 10 lições — conceitos estratégicos e táticos, um problema de negócio resolvido de ponta a ponta, onde o DDD brilha, onde pesa e os trade-offs.
 
 ## Como rodar
 
