@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.21] — 2026-12-13
+
+### Added
+- Rosetta Cast episode **T1·E11 — CQRS**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: separating the write model from the read model — commands, queries, projections, and eventual consistency on the read side — when the complexity pays off and when it is just two systems to maintain, with an interview cheat sheet and real scenarios, linked to the existing CQRS, event sourcing, and architecture lessons. Season 1 now has 11 episodes.
+
 ## [2.20] — 2026-12-13
 
 ### Added
