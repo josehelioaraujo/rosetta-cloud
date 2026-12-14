@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.29] — 2026-12-14
+
+### Added
+- Rosetta Cast episode **T1·E18 — Database per Service: cada serviço com seu banco, e aí?**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: why a shared database couples every service, each service owning its data, querying across services without joins (API composition, CQRS read models, and events), distributed transactions with Saga, and the equivalent managed databases on AWS, Azure, and Google Cloud, plus an interview cheat sheet and real scenarios, grouped under microservices patterns, data and consistency. Season 1 now has 18 episodes; counts otherwise unchanged at 57 equivalences and 130 lessons.
+
 ## [2.28] — 2026-12-14
 
 ### Added
