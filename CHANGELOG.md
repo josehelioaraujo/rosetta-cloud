@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.27.2] — 2026-12-14
+
+### Fixed
+- Language switch to EN/ES no longer breaks midway: episode T1·E16 (GoF Behavioral) was missing its sidebar label in English and Spanish, which stopped the switch and left the open lesson, map, table, and home page in Portuguese and hid the video, audio, Blueprints, Cheat sheets, and Practice sections from the sidebar. The missing labels were added, a guard now keeps a missing item from breaking the whole switch, diagram state labels use the existing EN/ES translations, and open screens (episode, architecture translator, interview mode, home cast section, and global search) now follow the language change. No new lessons or episodes; counts unchanged at 57 equivalences, 130 lessons, and 16 episodes.
+
 ## [2.27.1] — 2026-12-14
 
 ### Fixed
