@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.31] — 2026-12-14
+
+### Added
+- Rosetta Cast episode **T1·E20 — Idempotent Consumer e padrões de broker: a mensagem chegou duas vezes, e agora?**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: at-least-once delivery and why duplicates are normal, dedup keys and inbox tables, pub/sub, competing consumers, request-reply, and DLQ/retry with backoff, with the equivalent services on AWS, Azure, and Google Cloud — plus an interview cheat sheet and real scenarios, grouped under microservices patterns, communication and broker. Season 1 now has 20 episodes; counts otherwise unchanged at 57 equivalences and 130 lessons.
+
 ## [2.30] — 2026-12-14
 
 ### Added
