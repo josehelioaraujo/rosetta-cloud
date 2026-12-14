@@ -5,6 +5,45 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <script>document.documentElement.dataset.theme=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";</script>
+<script>
+/* Vercel Web Analytics: origem do visitante, páginas e episódios mais
+   acessados, país e aparelho, no painel da conta Vercel do dono do site.
+   Sem cookies e sem banner. Fora do deploy da Vercel o script oficial não
+   é carregado e nada quebra: o stub window.va só enfileira as chamadas. */
+window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};
+/* rota em hash vira caminho para o painel: #/video/<episódio> conta como
+   /video/<episódio>, separado da home; passo de lição e seleção do
+   tradutor não viram páginas novas */
+window.rcAnalyticsPath=function(path){
+  path=String(path||"").split("?")[0];
+  path=path.replace(/^(\/licao\/[^/]+)\/\d+$/,"$1");
+  path=path.replace(/^(\/tradutor\/[^/]+)\/.*$/,"$1");
+  return path||"/";
+};
+window.va("beforeSend",function(event){
+  try{
+    /* a área do criador nunca entra na medição */
+    if(/[?&]criador=(1|true)(&|$)/.test(location.search||"")||
+       /^#\/(criador|creator)(\/|$)/.test(location.hash||""))return null;
+    var url=String((event&&event.url)||"");
+    var hi=url.indexOf("#/");
+    if(hi>=0){
+      var path=window.rcAnalyticsPath(url.slice(hi+1));
+      if(/^\/(criador|creator)(\/|$)/.test(path))return null;
+      var origin=/^https?:\/\//.test(url)
+        ?url.slice(0,url.indexOf("/",url.indexOf("://")+3)):"";
+      return Object.assign({},event,{url:origin+path});
+    }
+  }catch(e){}
+  return event;
+});
+if(/(^|\.)vercel\.app$/.test(location.hostname)){
+  var rcVaScript=document.createElement("script");
+  rcVaScript.defer=true;
+  rcVaScript.src="/_vercel/insights/script.js";
+  document.head.appendChild(rcVaScript);
+}
+</script>
 <link rel="icon" href="data:,">
 <title>Rosetta Cloud — serviços equivalentes na AWS, na Azure e no Google Cloud</title>
 <meta name="author" content="Hélio Andrade">
@@ -2915,7 +2954,7 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.29 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.29.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
   <div class="side-lang-wrap">
     <div id="side-lang-menu" hidden role="menu" aria-label="Idioma / Language / Idioma">
       <button type="button" data-lang="pt" role="menuitemradio" aria-checked="true"><span>Português (Brasil)</span><span class="lang-check">✓</span></button>
@@ -2973,7 +3012,7 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
       <div>
         <div class="hm-kicker-row">
           <span class="pill green" id="hm-kicker">Um tradutor entre nuvens</span>
-          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.29 · em evolução contínua <span aria-hidden="true">›</span></button>
+          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.29.1 · em evolução contínua <span aria-hidden="true">›</span></button>
         </div>
         <h1 id="hm-title">Você não precisa reaprender a nuvem.<br>Só <span class="a">traduzir</span> <span class="z">os nomes</span>.</h1>
         <p class="hm-lead" id="hm-lead">O <b>Rosetta Cloud</b> é um projeto de estudos que coloca os serviços da <b>AWS</b>, da <b>Azure</b> e do <b>Google Cloud</b> lado a lado: o mesmo bloco de construção, com o nome que ele tem em cada nuvem. O propósito é simples — quem já conhece uma nuvem não deveria começar do zero na outra, e quem está começando deveria aprender o <b>conceito uma vez</b> e ganhar os outros nomes de quebra.</p>
@@ -3785,7 +3824,7 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, três nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button></span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.29 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.29.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a><br><a href="https://www.linkedin.com/in/helio-andrade-b8b5517/" target="_blank" rel="noopener">LinkedIn · linkedin.com/in/helio-andrade-b8b5517</a></span>
   </footer>
 </main>
@@ -7859,7 +7898,7 @@ var T_ES={
 "Com IA":"Con IA",
 "arquiteturas clássicas, bloco a bloco":"arquitecturas clásicas, bloque a bloque",
 "o modelo entra no desenho: RAG, agente e documentos":"el modelo entra en el diseño: RAG, agente y documentos",
-"versão 2.29 · Changelog":"versión 2.29 · Changelog",
+"versão 2.29.1 · Changelog":"versión 2.29.1 · Changelog",
 "Mapa mental das equivalências":"Mapa mental de las equivalencias",
 "As <b>57 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista.":"Las <b>57 equivalencias</b> como un grafo, al estilo de Obsidian: cada <b>servicio</b> es un nodo coloreado por su nube, cada <b>categoría</b> es un nodo más grande, y las líneas conectan a quienes hacen el mismo trabajo. <b>Arrastra</b> los nodos, haz <b>zoom</b>, <b>busca</b> un nombre y pasa el mouse sobre un servicio para ver su vecindario, y <b>haz clic en el nodo para ir directo a su página</b> — su lección, o su fila en el mapa de las 3 nubes. Es el diccionario entero de una vez, para ver el dibujo, no solo la lista.",
 "<b>Como ler o desenho:</b> serviço que aparece em <b>duas categorias</b> (o AWS ElastiCache, por exemplo, é banco de dados e open source) vira um nó só, com duas linhas tracejadas — é o grafo mostrando que a fronteira entre categorias é borrada. E onde uma nuvem <b>não tem equivalente nativo</b>, o nó simplesmente não existe: a ausência também é informação.":"<b>Cómo leer el dibujo:</b> un servicio que aparece en <b>dos categorías</b> (AWS ElastiCache, por ejemplo, es base de datos y open source) se convierte en un solo nodo, con dos líneas punteadas — es el grafo mostrando que la frontera entre categorías es borrosa. Y donde una nube <b>no tiene equivalente nativo</b>, el nodo simplemente no existe: la ausencia también es información.",
@@ -11817,7 +11856,7 @@ function locPlanta(i){
 var STATIC_EN=[
  ["#brand-text",0,"Rosetta <span class=\"hl\">Cloud</span>"],
  ["#hm-kicker",0,"A translator between clouds"],
- ["#hm-version-badge",0,"v2.29 · continuously evolving <span aria-hidden=\"true\">›</span>"],
+ ["#hm-version-badge",0,"v2.29.1 · continuously evolving <span aria-hidden=\"true\">›</span>"],
  ["#hm-feedback",0,"Found a mistake or want a topic? <b>Suggest it here</b> →"],
  ["#hm-title",0,"You do not need to relearn the cloud.<br>Just <span class=\"a\">translate</span> <span class=\"z\">the names</span>."],
  ["#hm-lead",0,"<b>Rosetta Cloud</b> is a study project that puts <b>AWS</b>, <b>Azure</b> and <b>Google Cloud</b> services side by side: the same building block, with the name it has in each cloud. The purpose is simple — whoever already knows one cloud should not start from zero in another, and whoever is starting out should learn the <b>concept once</b> and get the other names for free."],
@@ -11955,7 +11994,7 @@ var STATIC_EN=[
  ["#view-cheat .sec-head p",0,"Everyday commands in both dialects. Notice the pattern: <b>aws &lt;service&gt; &lt;verb&gt;</b> on one side, <b>az &lt;service&gt; &lt;verb&gt;</b> on the other."],
  ["footer > span",0,"Made for learning by comparing: same concept, three names."],
  ["footer > span",1,"Inspired by <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References, blogs and official sources →</button>"],
- ["#app-version",0,"Rosetta Cloud · version 2.29 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · version 2.29.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> in its own cloud, in a new tab. Official docs, blogs and comparisons live in <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References →</button> · Prefer to see the shape? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mind map graph →</button>"],
  ["#table-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> on AWS, Azure or Google Cloud, in a new tab."],
  ["#view-referencias .sec-head h2",0,"References"],
@@ -11966,7 +12005,7 @@ var STATIC_EN=[
 var STATIC_ES=[
  ["#brand-text",0,"Rosetta <span class=\"hl\">Cloud</span>"],
  ["#hm-kicker",0,"Un traductor entre nubes"],
- ["#hm-version-badge",0,"v2.29 · en evolución continua <span aria-hidden=\"true\">›</span>"],
+ ["#hm-version-badge",0,"v2.29.1 · en evolución continua <span aria-hidden=\"true\">›</span>"],
  ["#hm-feedback",0,"¿Encontraste un error o quieres un tema? <b>Sugiérelo aquí</b> →"],
  ["#hm-title",0,"No necesitas reaprender la nube.<br>Solo <span class=\"a\">traducir</span> <span class=\"z\">los nombres</span>."],
  ["#hm-lead",0,"<b>Rosetta Cloud</b> es un proyecto de estudio que pone los servicios de <b>AWS</b>, <b>Azure</b> y <b>Google Cloud</b> lado a lado: el mismo bloque, con el nombre que tiene en cada nube. El propósito es simple — quien ya conoce una nube no debería empezar de cero en otra, y quien está empezando debería aprender el <b>concepto una vez</b> y llevarse los otros nombres de regalo."],
@@ -12104,7 +12143,7 @@ var STATIC_ES=[
  ["#view-cheat .sec-head p",0,"Los comandos del día a día en los dos dialectos. Fíjate en el patrón: <b>aws &lt;servicio&gt; &lt;verbo&gt;</b> de un lado, <b>az &lt;servicio&gt; &lt;verbo&gt;</b> del otro."],
  ["footer > span",0,"Hecho para estudiar comparando: mismo concepto, tres nombres."],
  ["footer > span",1,"Inspirado en <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias, blogs y fuentes oficiales →</button>"],
- ["#app-version",0,"Rosetta Cloud · versión 2.29 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · versión 2.29.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en su propia nube, en una pestaña nueva. La documentación, los blogs y los comparativos oficiales están en <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias →</button> · ¿Prefieres ver el dibujo? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mapa mental en grafo →</button>"],
  ["#table-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en AWS, en Azure o en Google Cloud, en una pestaña nueva."],
  ["#view-referencias .sec-head h2",0,"Referencias"],
@@ -12198,7 +12237,7 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.29 · Changelog","version 2.29 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.29.1 · Changelog","version 2.29.1 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   $("side-lang-label").textContent=lang==="en"?"English":lang==="es"?"Español":"Português";
@@ -13092,6 +13131,18 @@ var CHANGELOG_TAGS={
   lancamento:{pt:"Lançamento",en:"Launch",es:"Lanzamiento"}
 };
 var CHANGELOG=[
+{v:"2.29.1",tag:"melhoria",
+ date:{pt:"14 dez 2026",en:"Dec 14, 2026",es:"14 dic 2026"},
+ title:{pt:"Visitas medidas e vídeo destravado no primeiro clique",
+        en:"Visits measured and video unstuck on the first click",
+        es:"Visitas medidas y video destrabado en el primer clic"},
+ items:{
+  pt:["<b>Medição de visitas</b>: agora dá para acompanhar <b>de onde vêm as visitas</b> e quais <b>páginas e episódios</b> são os mais acessados — cada lição, cada episódio de vídeo e cada episódio de áudio conta separado, não só a página inicial. Sem cookies e sem banner: é só contagem de acessos para saber o que vale expandir.",
+      "<b>Vídeo destravado no primeiro clique</b>: na primeira abertura pelo banner da página inicial, o episódio novo já vem com os metadados carregados e o play não fica mais preso em <b>0:00</b> sem som. Se o celular segurar a reprodução, o botão <b>“Toque para ativar o som”</b> agora recarrega o arquivo e toca — sem precisar recarregar a página."],
+  en:["<b>Visit measurement</b>: visits now show <b>where they come from</b> and which <b>pages and episodes</b> get accessed most — every lesson, every video episode and every audio episode counts separately, not just the home page. No cookies and no banner: just access counts to know what is worth expanding.",
+      "<b>Video unstuck on the first click</b>: on the first open from the home-page banner, the new episode already has its metadata loaded and playback no longer gets stuck at <b>0:00</b> with no sound. If the phone holds playback back, the <b>“Tap to turn the sound on”</b> button now reloads the file and plays — no page reload needed."],
+  es:["<b>Medición de visitas</b>: ahora se puede seguir <b>de dónde vienen las visitas</b> y qué <b>páginas y episodios</b> son los más accedidos: cada lección, cada episodio de video y cada episodio de audio cuenta por separado, no solo la página inicial. Sin cookies y sin banner: es solo conteo de accesos para saber qué vale la pena expandir.",
+      "<b>Video destrabado en el primer clic</b>: en la primera apertura desde el banner de la página inicial, el episodio nuevo ya viene con los metadatos cargados y la reproducción ya no queda presa en <b>0:00</b> sin sonido. Si el celular retiene la reproducción, el botón <b>“Toca para activar el sonido”</b> ahora recarga el archivo y suena, sin recargar la página."]}},
 {"v": "2.29", "tag": "conteudo", "date": {"pt": "14 dez 2026", "en": "Dec 14, 2026", "es": "14 dic 2026"}, "title": {"pt": "Episódio novo: Database per Service — cada serviço com seu banco, e aí?", "en": "New episode: Database per Service — each service with its own database, now what?", "es": "Episodio nuevo: Database per Service — cada servicio con su base, ¿y ahora?"}, "items": {"pt": ["<b>Episódio novo do Rosetta Cast</b>, o <b>T1·E18</b>, em <b>áudio e vídeo</b> com a Rose e o Peter nos três idiomas, seguindo os episódios de <b>Padrões de microsserviços por contexto</b> pelo segundo deles, <b>Dados e consistência</b>: quatro serviços, um banco só, quarenta tabelas — e o banco compartilhado virando <b>API sem contrato</b> que acopla deploy, escala e até o checkout.", "<b>Database per Service</b> com os graus de isolamento — <b>schema, instância ou servidor</b> — e o preço declarado: <b>sem join e sem transação única</b>. A consulta entre serviços se resolve com <b>API composition, CQRS e replicação por eventos</b>; a consistência, com <b>Saga e Outbox</b>, ligando aos episódios anteriores. Nas três nuvens, com a nuvem antes do nome: <b>AWS RDS ⇄ Azure SQL ⇄ Google Cloud SQL</b> e <b>AWS DynamoDB ⇄ Azure Cosmos DB ⇄ Google Firestore</b>.", "Diagramas animados aderentes à narração, <b>cola da entrevista</b> (banco compartilhado × banco por serviço), <b>cenários reais</b> ligando às lições do contexto, banner na home e o episódio agrupado em <b>Dados e consistência</b>, junto de Saga, Outbox e CQRS, no vídeo, no áudio e na busca. São <b>18 episódios</b>, <b>130 lições</b> e as <b>57 equivalências</b> de sempre — a equivalência entre nuvens segue o coração; microsserviços é o bônus."], "en": ["<b>New Rosetta Cast episode</b>, <b>S1·E18</b>, in <b>audio and video</b> with Rose and Peter in all three languages, continuing the <b>Microservices patterns by context</b> episodes with the second context, <b>Data and consistency</b>: four services, one database, forty tables — and the shared database becoming an <b>API with no contract</b> that couples deploys, scaling and even the checkout.", "<b>Database per Service</b> with its degrees of isolation — <b>schema, instance or server</b> — and the declared price: <b>no joins and no single transaction</b>. Querying across services is solved with <b>API composition, CQRS and event replication</b>; consistency, with <b>Saga and Outbox</b>, tying into the earlier episodes. In the three clouds, cloud before the name: <b>AWS RDS ⇄ Azure SQL ⇄ Google Cloud SQL</b> and <b>AWS DynamoDB ⇄ Azure Cosmos DB ⇄ Google Firestore</b>.", "Animated diagrams following the narration, an <b>interview cheat sheet</b> (shared database × database per service), <b>real scenarios</b> linking to the context's lessons, a home banner and the episode grouped under <b>Data and consistency</b>, alongside Saga, Outbox and CQRS, in video, audio and search. Now <b>18 episodes</b>, <b>130 lessons</b> and the same <b>57 equivalences</b> — cloud equivalence remains the heart; microservices are the bonus."], "es": ["<b>Episodio nuevo del Rosetta Cast</b>, el <b>T1·E18</b>, en <b>audio y video</b> con Rose y Peter en los tres idiomas, siguiendo los episodios de <b>Patrones de microservicios por contexto</b> por el segundo, <b>Datos y consistencia</b>: cuatro servicios, una sola base, cuarenta tablas — y la base compartida volviéndose una <b>API sin contrato</b> que acopla deploy, escala y hasta el checkout.", "<b>Database per Service</b> con sus grados de aislamiento — <b>schema, instancia o servidor</b> — y el precio declarado: <b>sin join y sin transacción única</b>. La consulta entre servicios se resuelve con <b>API composition, CQRS y replicación por eventos</b>; la consistencia, con <b>Saga y Outbox</b>, enlazando con los episodios anteriores. En las tres nubes, con la nube antes del nombre: <b>AWS RDS ⇄ Azure SQL ⇄ Google Cloud SQL</b> y <b>AWS DynamoDB ⇄ Azure Cosmos DB ⇄ Google Firestore</b>.", "Diagramas animados adherentes a la narración, <b>cola de la entrevista</b> (base compartida × base por servicio), <b>escenarios reales</b> enlazando a las lecciones del contexto, banner en la home y el episodio agrupado en <b>Datos y consistencia</b>, junto a Saga, Outbox y CQRS, en video, audio y búsqueda. Son <b>18 episodios</b>, <b>130 lecciones</b> y las <b>57 equivalencias</b> de siempre: la equivalencia entre nubes sigue siendo el corazón; microservicios es el bonus."]}},
 {"v": "2.28", "tag": "conteudo", "date": {"pt": "14 dez 2026", "en": "Dec 14,2026", "es": "14 dic 2026"}, "title": {"pt": "Episódio novo: A porta de entrada — Gateway ou BFF?", "en": "New episode: The front door — Gateway or BFF?", "es": "Episodio nuevo: La puerta de entrada — ¿Gateway o BFF?"}, "items": {"pt": ["<b>Episódio novo do Rosetta Cast</b>, o <b>T1·E17</b>, em <b>áudio e vídeo</b> com a Rose e o Peter nos três idiomas, abrindo os episódios de <b>Padrões de microsserviços por contexto</b> pelo primeiro deles, <b>Entrada e fronteira</b>: o app chamando cinco serviços direto e a pergunta que a entrevista adora — <b>API Gateway ou BFF?</b> O porteiro que roteia, limita e governa o contrato contra a recepcionista que agrega e molda a resposta para cada tela, com os cenários onde cada um brilha e as armadilhas de cada um.", "A <b>Anti-Corruption Layer</b> entra como proteção da fronteira com o legado: o ERP de sotaque próprio atrás de uma tradução, para o domínio nunca aprender o código 47. E os serviços nas três nuvens, com a nuvem antes do nome: <b>AWS API Gateway ⇄ Azure API Management ⇄ Google Apigee</b> no papel de porteiro; o BFF como código seu em <b>AWS Lambda/ECS ⇄ Azure Functions/Container Apps ⇄ Google Cloud Run</b>.", "Diagramas animados aderentes à narração, <b>cola da entrevista</b> (contrato, experiência ou significado), <b>cenários reais</b> ligando às lições do contexto, banner na home e o episódio agrupado em <b>Entrada e fronteira</b> no vídeo, no áudio e na busca. São <b>17 episódios</b>, <b>130 lições</b> e as <b>57 equivalências</b> de sempre — a equivalência entre nuvens segue o coração; microsserviços é o bônus."], "en": ["<b>New Rosetta Cast episode</b>, <b>S1·E17</b>, in <b>audio and video</b> with Rose and Peter in all three languages, opening the <b>Microservices patterns by context</b> episodes with the first context, <b>Entry and boundary</b>: the app calling five services directly and the question interviews love — <b>API Gateway or BFF?</b> The doorman that routes, throttles and governs the contract against the receptionist that aggregates and shapes the answer for each screen, with where each shines and each one's traps.", "The <b>Anti-Corruption Layer</b> joins as the legacy-boundary guard: the ERP with its own accent behind a translation, so the domain never learns code 47. And the services in the three clouds, cloud before the name: <b>AWS API Gateway ⇄ Azure API Management ⇄ Google Apigee</b> as the doorman; the BFF as your own code on <b>AWS Lambda/ECS ⇄ Azure Functions/Container Apps ⇄ Google Cloud Run</b>.", "Animated diagrams following the narration, an <b>interview cheat sheet</b> (contract, experience or meaning), <b>real scenarios</b> linking to the context's lessons, a home banner and the episode grouped under <b>Entry and boundary</b> in video, audio and search. Now <b>17 episodes</b>, <b>130 lessons</b> and the same <b>57 equivalences</b> — cloud equivalence remains the heart; microservices are the bonus."], "es": ["<b>Episodio nuevo del Rosetta Cast</b>, el <b>T1·E17</b>, en <b>audio y video</b> con Rose y Peter en los tres idiomas, abriendo los episodios de <b>Patrones de microservicios por contexto</b> por el primero, <b>Entrada y frontera</b>: la app llamando a cinco servicios directo y la pregunta que la entrevista adora — <b>¿API Gateway o BFF?</b> El portero que rutea, limita y gobierna el contrato contra la recepcionista que agrega y moldea la respuesta para cada pantalla, con los escenarios donde cada uno brilla y las trampas de cada uno.", "La <b>Anti-Corruption Layer</b> entra como protección de la frontera con el legado: el ERP de acento propio detrás de una traducción, para que el dominio nunca aprenda el código 47. Y los servicios en las tres nubes, con la nube antes del nombre: <b>AWS API Gateway ⇄ Azure API Management ⇄ Google Apigee</b> en el papel de portero; el BFF como código tuyo en <b>AWS Lambda/ECS ⇄ Azure Functions/Container Apps ⇄ Google Cloud Run</b>.", "Diagramas animados adherentes a la narración, <b>cola de la entrevista</b> (contrato, experiencia o significado), <b>escenarios reales</b> enlazando a las lecciones del contexto, banner en la home y el episodio agrupado en <b>Entrada y frontera</b> en video, audio y búsqueda. Son <b>17 episodios</b>, <b>130 lecciones</b> y las <b>57 equivalencias</b> de siempre: la equivalencia entre nubes sigue siendo el corazón; microservicios es el bonus."]}},
 {"v": "2.27.3", "tag": "melhoria", "date": {"pt": "14 dez 2026", "en": "Dec 14, 2026", "es": "14 dic 2026"}, "title": {"pt": "Valores dos diagramas das lições bônus nos três idiomas", "en": "Bonus-lesson diagram values in all three languages", "es": "Valores de los diagramas de las lecciones bonus en los tres idiomas"}, "items": {"pt": ["O resíduo que sobrou da 2.27.2 caiu: os <b>valores das métricas no topo dos diagramas</b> das lições bônus — como <b>“risco total”</b> e <b>“parado”</b> no Strangler Fig — continuavam em português em inglês e espanhol. Agora acompanham o idioma: <b>“total risk” / “stalled”</b> em inglês, <b>“riesgo total” / “detenido”</b> em espanhol.", "A correção vale para <b>todas as 109 lições bônus</b>, não só o Strangler Fig: cada valor de estado de cada passo foi auditado e traduzido, incluindo o formato dos números em inglês (<b>99.95%</b>, <b>1,840</b>). Sem conteúdo novo: só o diagrama inteiro falando o idioma escolhido.", "A auditoria achou mais um resíduo do mesmo tipo: nas <b>7 lições de protocolos de comunicação</b>, os <b>nomes dos blocos do diagrama</b> estavam em português em inglês e em inglês em espanhol — agora cada um no seu idioma, junto de sub-rótulos como <b>“browser”</b> no lugar de “navegador” em inglês."], "en": ["The leftover from 2.27.2 is gone: the <b>metric values at the top of the bonus-lesson diagrams</b> — like <b>“risco total”</b> and <b>“parado”</b> in Strangler Fig — were still in Portuguese in English and Spanish. They now follow the language: <b>“total risk” / “stalled”</b> in English, <b>“riesgo total” / “detenido”</b> in Spanish.", "The fix covers <b>all 109 bonus lessons</b>, not just Strangler Fig: every state value in every step was audited and translated, including English number formatting (<b>99.95%</b>, <b>1,840</b>). No new content: just the whole diagram speaking the chosen language.", "The audit found one more leftover of the same kind: in the <b>7 communication-protocol lessons</b>, the <b>diagram block names</b> were in Portuguese in English and in English in Spanish — now each in its own language, along with sub-labels like <b>“browser”</b> instead of “navegador” in English."], "es": ["El residuo que quedó de la 2.27.2 cayó: los <b>valores de las métricas en la parte superior de los diagramas</b> de las lecciones bonus — como <b>“risco total”</b> y <b>“parado”</b> en Strangler Fig — seguían en portugués en inglés y español. Ahora acompañan el idioma: <b>“total risk” / “stalled”</b> en inglés, <b>“riesgo total” / “detenido”</b> en español.", "La corrección vale para <b>las 109 lecciones bonus</b>, no solo Strangler Fig: cada valor de estado de cada paso fue auditado y traducido, incluido el formato de los números en inglés (<b>99.95%</b>, <b>1,840</b>). Sin contenido nuevo: solo el diagrama entero hablando el idioma elegido.", "La auditoría encontró un residuo más del mismo tipo: en las <b>7 lecciones de protocolos de comunicación</b>, los <b>nombres de los bloques del diagrama</b> estaban en portugués en inglés y en inglés en español — ahora cada uno en su idioma, junto a sub-rótulos como <b>“browser”</b> en lugar de “navegador” en inglés."]}},
@@ -13827,6 +13878,23 @@ var SD_SLUGS=["requisicao","balanceamento","cache","replicas","filas","cdn",
   "auth-autenticacao-autorizacao","auth-sessao-cookie-token","auth-jwt-anatomia","auth-oauth-2-fluxos","auth-openid-connect-oidc","auth-refresh-token-rotacao","auth-rbac-abac-rebac","auth-saml-sso-mfa-passkeys","auth-qual-usar-guia-decisao","auth-servicos-3-nuvens","arquitetura-em-camadas","arquitetura-limpa","arquitetura-hexagonal","arquitetura-onion","vertical-slice","monolito-modular","cqrs-modelos-leitura-escrita","qual-arquitetura-usar-guia",
   "ddd-linguagem-ubiqua","ddd-bounded-contexts","ddd-context-map","ddd-subdominios-core-suporte-generico","ddd-entidade-value-object","ddd-agregado-raiz","ddd-repositorio-factory-servico-dominio","ddd-domain-events","ddd-na-pratica-ecommerce","ddd-quando-usar-guia","gof-singleton","gof-factory-method","gof-abstract-factory","gof-builder","gof-prototype","gof-adapter","gof-decorator","gof-facade","gof-proxy","gof-composite","gof-bridge","gof-flyweight","gof-strategy","gof-observer","gof-command","gof-template-method","gof-chain-of-responsibility","gof-state","gof-iterator","gof-mediator","gof-memento","gof-visitor","gof-interpreter","gof-qual-padrao-usar","ms-anti-corruption-layer","ms-database-per-service","ms-competing-consumers","ms-request-reply","ms-retry-timeout-backoff","ms-bulkhead","ms-health-check","ms-service-discovery","ms-strangler-fig","ms-sidecar-service-mesh","ms-configuracao-externalizada","ms-tracing-logs","ms-consumer-driven-contracts"];
 var routingReady=false,applyingRoute=false,lastRouteHash="",mapHighlightRow=null;
+var rcAnalyticsReady=false,rcLastTrackedPage="";
+/* um pageview por página/episódio: o script da Vercel só enxerga o
+   caminho ("/"), então cada troca de rota hash registra a sua página.
+   A página de chegada já conta no pageview automático do script, com a
+   rota reescrita pelo beforeSend; aqui entram as trocas seguintes. */
+function rcTrackRoute(h){
+  if(!rcAnalyticsReady)return;
+  var page=routePagePart(h||"");
+  if(!page||page===rcLastTrackedPage)return;
+  if(/^#\/(criador|creator)(\/|$)/.test(page))return;
+  if(typeof creatorMode!=="undefined"&&creatorMode)return;
+  rcLastTrackedPage=page;
+  var path=window.rcAnalyticsPath
+    ?window.rcAnalyticsPath(page.replace(/^#/,""))
+    :page.replace(/^#/,"")||"/";
+  try{window.va&&window.va("pageview",{route:path,path:path})}catch(e){}
+}
 function lessonSlug(i){return rcSlug(LESSONS[i].aws.name)}
 function currentRoute(){
   if(typeof creatorMode!=="undefined"&&creatorMode){
@@ -13869,6 +13937,7 @@ function syncHash(){
     if(samePage)history.replaceState(null,"",h);
     else history.pushState(null,"",h);
   }catch(e){location.hash=h}
+  rcTrackRoute(h);
 }
 function openLessonAt(i,step){
   cur.lesson=Math.max(0,Math.min(LESSONS.length-1,i));
@@ -13996,6 +14065,7 @@ function applyRoute(){
   }finally{
     applyingRoute=false;
     lastRouteHash=currentRoute();
+    rcTrackRoute(lastRouteHash);
   }
 }
 function shareUrl(){
@@ -15646,8 +15716,10 @@ function vcWire(audio){
   $("vc-play").addEventListener("click",function(){pcToggle();pcMediaSession()});
   var big=$("vc-bigplay");
   if(big)big.addEventListener("click",function(){
-    if(PC.loading)return;
-    pcToggle();pcMediaSession();
+    /* nunca botão morto: parado em 0:00, o toque sempre tenta tocar
+       (inclusive durante o "carregando"); tocando, pausa como antes */
+    if(audio.paused||audio.ended){pcPlay(audio);pcMediaSession()}
+    else if(!PC.loading){pcToggle();pcMediaSession()}
   });
   $("vc-back").addEventListener("click",function(){
     audio.currentTime=Math.max(0,(audio.currentTime||0)-15);pcUpdateUI()});
@@ -15742,6 +15814,17 @@ function renderHomeCast(){
       L3("com legendas","with captions","con subtítulos")+'</span></span>'+
       '<span class="hm-watch-arrow" aria-hidden="true">→</span></button>';
     pcWirePlayButtons(banner);
+    /* o episódio do banner já vem com os metadados carregados
+       (preload="metadata"): o primeiro clique toca sem esperar o
+       arquivo frio. Só na home e sem nada tocando, para nunca
+       trocar o arquivo de quem já está ouvindo outro episódio. */
+    var bannerAudio=$("pc-audio");
+    if(bannerAudio&&!PC.started&&bannerAudio.paused&&
+       (typeof currentArea==="undefined"||currentArea==="inicio")){
+      var bannerSrc=pcAudioSrc(PODCAST_EPISODES[li]);
+      if((bannerAudio.getAttribute("src")||"").indexOf(bannerSrc)<0)
+        bannerAudio.src=bannerSrc;
+    }
   }
   var grid=$("hm-cast-grid");if(!grid)return;
   grid.innerHTML=CAST_GROUPS.map(function(g){
@@ -16025,19 +16108,60 @@ function pcScrollTo(el,instant){
 }
 function pcPlay(audio){
   if(!audio)return;
-  PC.started=true;PC.playFailed=false;
+  PC.started=true;PC.playFailed=false;PC.wantPlay=true;
   /* o arquivo físico do episódio, sempre presente antes do play:
-     trocar de episódio limpa o src, e play sem src é vídeo sem som */
+     play sem src é vídeo sem som. Se o arquivo falhou ao carregar
+     (ex.: primeira abertura logo após publicar, com o MP3 ainda
+     propagando), força recarregar em vez de repetir o erro. */
   var src=pcAudioSrc(pcEp());
   if((audio.getAttribute("src")||"").indexOf(src)<0)audio.src=src;
+  else if(audio.error||audio.networkState===3){
+    audio.src=src;
+    try{audio.load()}catch(e){}
+  }
+  if(audio.ended)audio.currentTime=0;
   if(!PC.muted){audio.muted=false;if(audio.volume===0)audio.volume=1;}
   else audio.muted=true;
   PC.loading=audio.readyState<3;
   audio.playbackRate=PC.speed;
-  var pr=audio.play();
-  if(pr&&pr.catch)pr.catch(function(){
-    PC.loading=false;PC.playFailed=true;pcUpdateUI();
+  var pr=null;
+  try{pr=audio.play()}catch(e){pr=null}
+  if(pr&&pr.catch)pr.catch(function(err){
+    /* AbortError: um load()/pause() interrompeu este play no meio da
+       troca de episódio. Se a intenção continua sendo tocar, tenta
+       de novo assim que houver dados, sem pedir outro toque. */
+    if(err&&err.name==="AbortError"&&PC.wantPlay&&audio.paused&&!audio.ended){
+      var retry=function(){
+        audio.removeEventListener("canplay",retry);
+        if(PC.wantPlay&&audio.paused&&!audio.ended)pcPlay(audio);
+      };
+      audio.addEventListener("canplay",retry);
+      setTimeout(function(){
+        audio.removeEventListener("canplay",retry);
+        if(PC.wantPlay&&audio.paused&&!audio.ended){
+          PC.loading=false;PC.playFailed=true;pcUpdateUI();
+        }
+      },6000);
+      return;
+    }
+    /* arquivo físico indisponível (ex.: MP3 ainda propagando):
+       tenta as partes base64 uma vez antes de pedir outro toque */
+    var fbKey=pcKey(pcEp());
+    if((!err||err.name!=="NotAllowedError")&&PC.fallbackKey!==fbKey&&PC.wantPlay){
+      PC.fallbackKey=fbKey;pcLoadParts(audio,pcEp(),fbKey);return;
+    }
+    PC.loading=false;PC.playFailed=true;PC.wantPlay=false;pcUpdateUI();
   });
+  /* watchdog: se em 5s continua parado em 0:00, libera o botão
+     "Toque para ativar o som" em vez de prender a tela no
+     "carregando" com o contador morto */
+  if(window.__pcPlayWatch)clearTimeout(window.__pcPlayWatch);
+  window.__pcPlayWatch=setTimeout(function(){
+    window.__pcPlayWatch=null;
+    if(PC.wantPlay&&audio.paused&&!audio.ended&&(audio.currentTime||0)===0){
+      PC.loading=false;PC.playFailed=true;pcUpdateUI();
+    }
+  },5000);
   if(PC.mode==="video")vcCtlSchedule();
   pcUpdateUI();
 }
@@ -16090,16 +16214,25 @@ function pcUpdateUI(){
 function pcToggle(){
   var audio=$("pc-audio");if(!audio)return;
   PC.started=true;
-  if(audio.paused)pcPlay(audio);
-  else{audio.pause();PC.loading=false;pcUpdateUI()}
+  if(audio.paused||audio.ended)pcPlay(audio);
+  else{
+    PC.wantPlay=false;
+    if(window.__pcPlayWatch){clearTimeout(window.__pcPlayWatch);
+      window.__pcPlayWatch=null}
+    audio.pause();PC.loading=false;pcUpdateUI();
+  }
 }
 function selectEpisode(i,autoplay){
   i=Math.max(0,Math.min(PODCAST_EPISODES.length-1,i));
   if(i===PC.ep&&!autoplay&&PC.rendered){renderPodcast();return}
   PC.ep=i;PC.rendered=true;PC.vcKey="";
   if(autoplay)PC.started=true;
+  PC.loading=false;PC.playFailed=false;PC.wantPlay=!!autoplay;
   var audio=$("pc-audio");
-  if(audio){audio.pause();audio.removeAttribute("src");audio.load()}
+  /* só pausa: limpar o src com load() deixava o elemento em estado
+     de erro e o play da primeira abertura morria em 0:00. Quem troca
+     o arquivo é o pcSyncAudio/pcPlay, direto para o episódio novo. */
+  if(audio)audio.pause();
   renderPodcast();
   renderSidebar();
   if(typeof syncHash==="function")syncHash();
@@ -16262,6 +16395,13 @@ function pcWire(){
 function initPodcast(){
   var audio=$("pc-audio");
   if(!audio)return;
+  audio.addEventListener("error",function(){
+    /* arquivo não carregou: sai do "carregando" e mostra o botão
+       que recarrega e toca, em vez de prender em 0:00 */
+    PC.loading=false;
+    if(PC.started&&audio.paused)PC.playFailed=true;
+    pcUpdateUI();
+  });
   ["waiting","loadstart"].forEach(function(ev){
     audio.addEventListener(ev,function(){
       if(PC.started&&!audio.paused){PC.loading=true;pcUpdateUI()}
@@ -16707,6 +16847,8 @@ function initFeatures(){
   }else{
     lastRouteHash=currentRoute();
   }
+  rcLastTrackedPage=routePagePart(currentRoute());
+  rcAnalyticsReady=true;
   window.addEventListener("hashchange",function(){
     if(location.hash!==lastRouteHash)applyRoute();
   });

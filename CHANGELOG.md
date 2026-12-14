@@ -3,6 +3,14 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.29.1] — 2026-12-14
+
+### Added
+- Visit measurement with Vercel Web Analytics: where visits come from and which pages and episodes get accessed most — every lesson, video episode, and audio episode counted separately, not just the home page. No cookies and no consent banner; just access counts to know what is worth expanding.
+
+### Fixed
+- First open of a new episode from the home-page banner: the episode metadata is preloaded, so playback no longer gets stuck at 0:00 with no sound on the first click; if the phone holds playback back, the "Tap to turn the sound on" button now reloads the file and plays, without a page reload. No new lessons or episodes; counts unchanged at 57 equivalences, 130 lessons, and 18 episodes.
+
 ## [2.29] — 2026-12-14
 
 ### Added
