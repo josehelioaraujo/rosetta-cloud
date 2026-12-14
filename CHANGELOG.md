@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.30] — 2026-12-14
+
+### Added
+- Rosetta Cast episode **T1·E19 — Event Sourcing: quando a história é o produto**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: storing every fact as an immutable event instead of overwriting the current state, rebuilding the present by replaying history, projections for reading, snapshots to keep replay fast, and when the full audit trail is worth the complexity — plus an interview cheat sheet and real scenarios, grouped under microservices patterns, data and consistency. Season 1 now has 19 episodes; counts otherwise unchanged at 57 equivalences and 130 lessons.
+
 ## [2.29.1] — 2026-12-14
 
 ### Added
