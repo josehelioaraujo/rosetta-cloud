@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.27.1] — 2026-12-14
+
+### Fixed
+- Diagram labels in the 13 new microservices-patterns lessons: the Google Cloud equivalent now resolves correctly instead of repeating the AWS service name (no more "Google · AWS …" or duplicated "AWS · AWS …" labels), and missing equivalents were completed. No new lessons or episodes; counts unchanged at 57 equivalences, 130 lessons, and 16 episodes.
+
 ## [2.27] — 2026-12-14
 
 ### Added
