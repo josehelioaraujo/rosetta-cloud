@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.22] — 2026-12-14
+
+### Added
+- Rosetta Cast episode **T1·E12 — Mensageria nas três nuvens**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: where similar names mislead — queue, topic, and retry behave differently across AWS SQS/SNS/EventBridge/MSK, Azure Service Bus/Event Grid/Event Hubs, and Google Pub/Sub/Eventarc/Managed Kafka, with ordering, visibility/ack deadlines, dead-letter, streaming replay, and at-least-once delivery, plus an interview cheat sheet and real scenarios. Season 1 now has 12 episodes.
+
 ## [2.21] — 2026-12-13
 
 ### Added
