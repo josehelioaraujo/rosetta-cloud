@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.19] — 2026-12-13
+
+### Added
+- Rosetta Cast episode **T1·E9 — Padrão Saga**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: distributed transactions without a distributed transaction, orchestration vs choreography, compensating transactions, and the scenarios where each approach shines, with an interview cheat sheet and real scenarios, linked to the existing EDA and microservices lessons.
+
 ## [2.18] — 2026-12-13
 
 ### Added
