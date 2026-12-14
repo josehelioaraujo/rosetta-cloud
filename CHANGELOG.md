@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.18] — 2026-12-13
+
+### Added
+- Rosetta Cast episode **T1·E8 — CAP e PACELC**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: the CAP and PACELC theorems, how they apply in distributed systems, and how to choose strong vs eventual consistency from the system requirements, with an interview cheat sheet and real scenarios, linked to the existing CAP, PACELC, and consistency lessons.
+
 ## [2.17] — 2026-12-13
 
 ### Added

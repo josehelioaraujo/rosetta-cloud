@@ -1,6 +1,6 @@
 # Rosetta Cloud
 
-**Version 2.17** · **Versão 2.17** · [Changelog](CHANGELOG.md)
+**Version 2.18** · **Versão 2.18** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
@@ -208,7 +208,7 @@ A bonus **Domain-Driven Design** folder adds ten animated lessons in two subfold
 
 ## Rosetta Cast podcast
 
-A podcast mode organized by seasons. Season 1 is live with 7 episodes hosted by **Rose and Peter** — messaging with Kafka, the food-delivery blueprint, cache with Redis, Kubernetes across the three clouds, **Kafka or RabbitMQ?** (when to use each, framed for system design interviews), a **Vertical Slice** special on organizing code by feature instead of by layer, and **DDD sem enrolação** (DDD without the fluff), from bounded context to aggregate — recorded in PT-BR, English, and Español, with chapters, transcripts, playback speed, and MP3 download. Future seasons list upcoming topics, each with an "I want this episode" button, and a suggestion form opens a pre-filled GitHub issue.
+A podcast mode organized by seasons. Season 1 is live with 8 episodes hosted by **Rose and Peter** — messaging with Kafka, the food-delivery blueprint, cache with Redis, Kubernetes across the three clouds, **Kafka or RabbitMQ?** (when to use each, framed for system design interviews), a **Vertical Slice** special on organizing code by feature instead of by layer,  **DDD sem enrolação** (DDD without the fluff), from bounded context to aggregate, and **CAP and PACELC** — strong vs eventual consistency decided by the system requirements — recorded in PT-BR, English, and Español, with chapters, transcripts, playback speed, and MP3 download. Future seasons list upcoming topics, each with an "I want this episode" button, and a suggestion form opens a pre-filled GitHub issue.
 
 ## Videocast and YouTube kit
 
@@ -291,7 +291,7 @@ O Rosetta Cloud leva o nome dessa pedra. O mesmo serviço existe em três "líng
 
 Até os apresentadores do Rosetta Cast carregam o nome: **Rose** está dentro de **Rose**tta, e **Peter** vem do grego *petros* — pedra. **Rose + Peter, juntos, são a Pedra de Roseta** — as duas vozes traduzindo as nuvens pra você, episódio após episódio.
 
-A Temporada 1 do Rosetta Cast tem 7 episódios com **Rose e Peter**, incluindo **Kafka ou RabbitMQ?** — quando usar cada um, no formato que cai em entrevista de system design — um especial de **Vertical Slice**, sobre organizar o código por funcionalidade em vez de por camada, e **DDD sem enrolação**, do bounded context ao agregado. A pasta bônus de **Domain-Driven Design** traz 10 lições — conceitos estratégicos e táticos, um problema de negócio resolvido de ponta a ponta, onde o DDD brilha, onde pesa e os trade-offs.
+A Temporada 1 do Rosetta Cast tem 8 episódios com **Rose e Peter**, incluindo **Kafka ou RabbitMQ?** — quando usar cada um, no formato que cai em entrevista de system design — um especial de **Vertical Slice**, sobre organizar o código por funcionalidade em vez de por camada,  **DDD sem enrolação**, do bounded context ao agregado, e **CAP e PACELC**, consistência forte × eventual conforme os requisitos do sistema. A pasta bônus de **Domain-Driven Design** traz 10 lições — conceitos estratégicos e táticos, um problema de negócio resolvido de ponta a ponta, onde o DDD brilha, onde pesa e os trade-offs.
 
 ## Como rodar
 
