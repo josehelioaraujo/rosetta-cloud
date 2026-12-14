@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.28] — 2026-12-14
+
+### Added
+- Rosetta Cast episode **T1·E17 — A porta de entrada: Gateway ou BFF?**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: API Gateway as the doorman — routing, authentication, rate limit, and versioning — vs BFF as the receptionist who assembles each screen, with Anti-Corruption Layer guarding the legacy boundary, the equivalent services on AWS, Azure, and Google Cloud, plus an interview cheat sheet and real scenarios, grouped under microservices patterns, entry and boundary. Season 1 now has 17 episodes; counts otherwise unchanged at 57 equivalences and 130 lessons.
+
 ## [2.27.3] — 2026-12-14
 
 ### Fixed
