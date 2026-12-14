@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.32] — 2026-12-14
+
+### Added
+- Rosetta Cast episode **T1·E21 — Circuit Breaker, Retry e Bulkhead: quando o vizinho cai, você não cai junto**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: cascading failure when a slow neighbor takes the checkout down with it, timeout as the first defense, retry with backoff and jitter without becoming a storm, a circuit breaker that opens and probes the way back, and bulkheads isolating what is critical, with the equivalent services on AWS, Azure, and Google Cloud — plus an interview cheat sheet and real scenarios, grouped under microservices patterns, resilience. Season 1 now has 21 episodes; counts otherwise unchanged at 57 equivalences and 130 lessons.
+
 ## [2.31] — 2026-12-14
 
 ### Added
