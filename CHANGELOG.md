@@ -3,6 +3,13 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.23] — 2026-12-14
+
+### Added
+- **Design Patterns GoF** bonus folder with 24 animated lessons: the 23 classic Gang of Four patterns grouped by family — creational (5), structural (7), and behavioral (11) — plus a which-pattern-to-use guide, each with a definition, the scenario where it shines, and the trap of unnecessary use, in PT-BR, EN, and ES. The site now has 117 lessons.
+- Clickable **design-pattern mind map**: every pattern as a node colored by family; clicking a node shows its definition, when to use it, where it shines, the trap, and the link to its lesson.
+- Rosetta Cast episode **T1·E13 — GoF Criacionais**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: Singleton, Factory Method, Abstract Factory, Builder, and Prototype, with the scenarios where each shines. Season 1 now has 13 episodes.
+
 ## [2.22] — 2026-12-14
 
 ### Added
