@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.42] — 2026-12-15
+
+### Added
+- Rosetta Cast episode **T1·E30 — Leis da escala: Amdahl, Pareto, Murphy e Moore**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: Amdahl (parallelizing does not save the serial part — ten times the workers, half the time — so find the bottleneck before scaling out), Pareto (a few hot keys generate most of the traffic, so cache, CDN, and partitioning go where it hurts), Murphy (whatever can fail will fail, so design for the fall with redundancy, timeouts, and graceful degradation), and Moore (hardware got cheaper for decades; today the win is right-sizing and managed services instead of waiting for faster machines), with the equivalent services on AWS, Azure, and Google Cloud, plus an interview cheat sheet and real scenarios, grouped under software engineering laws. Season 1 now has 30 episodes; counts otherwise unchanged at 57 equivalences and 185 lessons.
+
 ## [2.41] — 2026-12-15
 
 ### Added
