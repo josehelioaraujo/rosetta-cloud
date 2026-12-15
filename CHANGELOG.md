@@ -3,6 +3,12 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.41] — 2026-12-15
+
+### Added
+- New bonus folder **Leis da engenharia de software** (software engineering laws) with 18 animated lessons in four contexts — organization and evolution (Conway, Brooks, Lehman, Gall), contracts and complexity (Hyrum, Postel, Tesler, Kernighan, with the Law of Demeter referenced from the principles folder instead of duplicated), scale and limits (Amdahl, Pareto, Murphy, Moore), and decisions and incentives (Goodhart, Hofstadter, Parkinson, Zawinski, Linus) — plus a which-law-for-which-decision guide. Each law is taught applied in practice for sizing and designing distributed systems: the architectural question it answers, the warning sign, the trade-off, the equivalent services on AWS, Azure, and Google Cloud, and an interview angle, in PT-BR, EN, and ES.
+- Rosetta Cast episode **T1·E29 — As leis que desenham a arquitetura**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: Conway (the architecture copies the team structure, so design the team with the service), Gall (a complex system that works evolved from a simple one that worked), Tesler (complexity does not disappear, it moves — including into managed cloud services), and Hyrum (every observable behavior of an API becomes a contract), with an interview cheat sheet and real scenarios, grouped under software engineering laws. Season 1 now has 29 episodes; counts are now 57 equivalences and 185 lessons.
+
 ## [2.40] — 2026-12-15
 
 ### Added
