@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.38] — 2026-12-15
+
+### Added
+- Rosetta Cast episode **T1·E26 — KISS, YAGNI e DRY contra overengineering**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: simplicity as a design decision — KISS against needless cleverness, YAGNI against building for a future that may never come (microservices too early included), and DRY with its other side, when repeating a little decouples services better than sharing everything — with the equivalent services on AWS, Azure, and Google Cloud, plus an interview cheat sheet and real scenarios, grouped under software engineering principles. Season 1 now has 26 episodes; counts otherwise unchanged at 57 equivalences and 167 lessons.
+
 ## [2.37.1] — 2026-12-15
 
 ### Fixed
