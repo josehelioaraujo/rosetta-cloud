@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.46] — 2026-12-15
+
+### Added
+- Rosetta Cast episode **T1·E34 — Log de não repúdio: provar depois que o registro não foi alterado**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: the audit trail answers who ordered it, non-repudiation proves the record did not change — chained hashes over each event, signing periodic roots with AWS KMS, Azure Key Vault, and Google Cloud KMS, and immutable WORM storage in AWS S3 Object Lock, Azure Immutable Blob, and Google Cloud Bucket Lock, in a separate account so even an admin cannot rewrite history, plus retention, legal hold, and personal-data masking under LGPD, with an interview cheat sheet and real scenarios, grouped under observability and audit. Season 1 now has 34 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.45] — 2026-12-15
 
 ### Added
