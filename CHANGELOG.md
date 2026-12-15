@@ -3,6 +3,15 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.35.1] — 2026-12-14
+
+### Added
+- New **folder mind map** under Cheat sheets: the whole site structure as a graph in the folder sequence — equivalences first, then system design, EDA architecture, distributed systems and protocols, microservices patterns by context, authentication and authorization, software architecture, DDD, Design Patterns (GoF) in its three subfolders, AI/open source/observability, SRE, and audio/video at the end. Clicking a folder or subfolder shows what lives in it, with buttons to open its lessons, maps, and episodes. The equivalence and GoF mind maps now link to it.
+
+### Fixed
+- GoF mind map links are now obvious: clicking a pattern opens the panel with the animated-lesson and family-episode (video and audio) buttons at the top, the panel scrolls into view on the phone, node tap areas are bigger, and the "which pattern to use?" guide node links correctly.
+- Video playback on the first click: play from the home banner and episode buttons now starts inside the click itself, before the episode page renders, instead of opening paused at 0:00 asking for another tap; if the phone holds playback back, the big "Tap to turn the sound on" button reloads the file and plays. No new content; counts unchanged at 57 equivalences, 146 lessons, and 24 episodes.
+
 ## [2.35] — 2026-12-14
 
 ### Added

@@ -1261,6 +1261,7 @@ footer .version-btn{font-size:12.5px}
 .grafo-stage .edge.hot{stroke:var(--ink);stroke-width:2;opacity:.95}
 .grafo-stage .edge.dim{opacity:.06}
 .grafo-stage .node{cursor:pointer;outline:none}
+.grafo-stage .node .hit{fill:transparent;stroke:none}
 .grafo-stage .node circle{stroke:var(--ink);stroke-width:1.4}
 .grafo-stage .node text{font-family:"IBM Plex Mono",monospace;font-size:10.5px;fill:#39443e;
   paint-order:stroke;stroke:#f8f4e7;stroke-width:3.5px;stroke-linejoin:round;pointer-events:none}
@@ -1282,7 +1283,7 @@ footer .version-btn{font-size:12.5px}
   border:1.5px solid var(--line);border-radius:11px;padding:7px 11px;
   font-family:"IBM Plex Mono",monospace;font-size:11px;line-height:1.55;color:var(--muted);
   max-width:min(340px,calc(100% - 190px))}
-.grafo-panel{background:var(--card);border:1.5px solid var(--ink);border-radius:18px;
+.grafo-panel{background:var(--card);border:1.5px solid var(--ink);border-radius:18px;scroll-margin-top:272px;
   box-shadow:4px 4px 0 var(--ink);padding:18px 19px;position:sticky;top:118px;
   max-height:calc(100vh - 140px);overflow-y:auto}
 .grafo-panel .gp-tag{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:10.5px;
@@ -1308,6 +1309,12 @@ footer .version-btn{font-size:12.5px}
 .grafo-panel .gp-none{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted);
   border:1.5px dashed var(--line);border-radius:11px;padding:8px 11px;line-height:1.6}
 .grafo-panel .gp-actions{display:grid;gap:8px;margin-top:18px}
+.grafo-panel .gp-actions.top{margin-top:14px}
+.grafo-panel .gp-lessons{display:grid;gap:7px;margin-top:8px}
+.grafo-panel .gp-lessons button{border:1.5px solid var(--ink);background:var(--card);border-radius:12px;
+  padding:9px 12px;min-height:42px;font:inherit;font-size:13.5px;font-weight:600;color:var(--ink);
+  cursor:pointer;text-align:left;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.grafo-panel .gp-lessons button:hover{box-shadow:2px 2px 0 var(--ink)}
 .grafo-panel .gp-actions a,.grafo-panel .gp-actions button{display:flex;justify-content:space-between;
   align-items:center;gap:8px;border:1.5px solid var(--ink);border-radius:12px;padding:11px 14px;
   font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;color:var(--ink);
@@ -2954,7 +2961,7 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.35 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.35.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
   <div class="side-lang-wrap">
     <div id="side-lang-menu" hidden role="menu" aria-label="Idioma / Language / Idioma">
       <button type="button" data-lang="pt" role="menuitemradio" aria-checked="true"><span>Português (Brasil)</span><span class="lang-check">✓</span></button>
@@ -3012,7 +3019,7 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
       <div>
         <div class="hm-kicker-row">
           <span class="pill green" id="hm-kicker">Um tradutor entre nuvens</span>
-          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.35 · em evolução contínua <span aria-hidden="true">›</span></button>
+          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.35.1 · em evolução contínua <span aria-hidden="true">›</span></button>
         </div>
         <h1 id="hm-title">Você não precisa reaprender a nuvem.<br>Só <span class="a">traduzir</span> <span class="z">os nomes</span>.</h1>
         <p class="hm-lead" id="hm-lead">O <b>Rosetta Cloud</b> é um projeto de estudos que coloca os serviços da <b>AWS</b>, da <b>Azure</b> e do <b>Google Cloud</b> lado a lado: o mesmo bloco de construção, com o nome que ele tem em cada nuvem. O propósito é simples — quem já conhece uma nuvem não deveria começar do zero na outra, e quem está começando deveria aprender o <b>conceito uma vez</b> e ganhar os outros nomes de quebra.</p>
@@ -3652,7 +3659,7 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
   <section class="view" id="view-grafo">
     <div class="sec-head">
       <h2 id="grafo-title">Mapa mental das equivalências</h2>
-      <p id="grafo-lead">As <b>57 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista.</p>
+      <p id="grafo-lead">As <b>57 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista. Este mapa é a <b>pasta das equivalências</b> (com IA, open source e observabilidade); a estrutura inteira — system design, EDA, microsserviços, GoF, SRE e Rosetta Cast — está no <b>mapa mental das pastas</b>, em Resumos.</p>
     </div>
     <div class="grafo-tools" id="grafo-tools">
       <input id="grafo-search" type="search" placeholder="Buscar no grafo… ex.: s3, aks, fila, bedrock" aria-label="Buscar no grafo">
@@ -3683,7 +3690,7 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
   <section class="view" id="view-gof-mapa">
     <div class="sec-head">
       <h2 id="gof-title">Mapa mental dos design patterns (GoF)</h2>
-      <p id="gof-lead">Os <b>23 padrões do GoF</b> como um grafo, no estilo do Obsidian: cada <b>padrão</b> é um nó colorido pela <b>família</b> — criacionais, estruturais e comportamentais — e as linhas ligam a família aos padrões e os <b>padrões parentes</b> entre si. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e <b>clique num padrão</b> para ver definição, quando usar, onde brilha, a armadilha e o link para a lição animada dele.</p>
+      <p id="gof-lead">Os <b>23 padrões do GoF</b> como um grafo, no estilo do Obsidian: cada <b>padrão</b> é um nó colorido pela <b>família</b> — criacionais, estruturais e comportamentais — e as linhas ligam a família aos padrões e os <b>padrões parentes</b> entre si. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e <b>clique num padrão</b>: o painel abre com os botões da <b>lição animada</b> e do <b>episódio da família</b> em vídeo e áudio, e logo abaixo a definição, quando usar, onde brilha e a armadilha.</p>
     </div>
     <div class="grafo-tools" id="gof-tools">
       <input id="gof-search" type="search" placeholder="Buscar no mapa… ex.: singleton, strategy, cache" aria-label="Buscar no mapa mental GoF">
@@ -3696,7 +3703,7 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
     <div class="grafo-grid">
       <div class="grafo-stage" id="gof-stage">
         <svg id="gof-svg" role="group" aria-label="Grafo interativo dos 23 design patterns do GoF por família"></svg>
-        <div class="grafo-hint" id="gof-hint">arrastar nó ou fundo · roda do mouse / pinça = zoom · clique num padrão = definição, onde brilha e armadilha · clique no fundo = limpar</div>
+        <div class="grafo-hint" id="gof-hint">arrastar nó ou fundo · roda do mouse / pinça = zoom · clique num padrão = lição e episódio da família no topo do painel · clique no fundo = limpar</div>
         <div class="grafo-ctl">
           <button type="button" id="gof-reorg" class="wide">reorganizar</button>
           <button type="button" id="gof-zoom-out" aria-label="Diminuir zoom">−</button>
@@ -3707,6 +3714,31 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
       <aside class="grafo-panel" id="gof-panel" aria-live="polite"></aside>
     </div>
     <div class="note" id="gof-note"><b>Como ler o desenho:</b> as linhas cheias ligam <b>padrões parentes</b> — os que se confundem ou se completam, como Decorator e Proxy (mesma técnica, intenções diferentes) ou Strategy e State. É o mapa para decidir com o problema na frente: primeiro a família, depois o padrão. A equivalência entre nuvens segue sendo o coração do site; design patterns é o bônus que organiza o código que roda nelas.</div>
+  </section>
+
+  <!-- ============ RESUMOS · MAPA MENTAL DAS PASTAS ============ -->
+  <section class="view" id="view-pastas-mapa">
+    <div class="sec-head">
+      <h2 id="pastas-title">Mapa mental das pastas</h2>
+      <p id="pastas-lead">A <b>estrutura inteira do Rosetta Cloud</b> como um grafo, na sequência das pastas: <b>equivalências</b> primeiro — o coração —, depois o bônus de <b>system design, EDA, sistemas distribuídos, padrões de microsserviços por contexto, autenticação, arquitetura de software, DDD e Design Patterns (GoF)</b>, as pastas de <b>IA, open source e observabilidade</b>, <b>SRE</b> e, no fim, o <b>áudio e vídeo</b> do Rosetta Cast. <b>Clique numa pasta ou subpasta</b>: o painel mostra o que mora nela e os botões para abrir a lição, o mapa ou o episódio.</p>
+    </div>
+    <div class="grafo-tools" id="pastas-tools">
+      <input id="pastas-search" type="search" placeholder="Buscar pasta… ex.: saga, protocolos, criacionais, sre" aria-label="Buscar no mapa mental das pastas">
+    </div>
+    <div class="grafo-grid">
+      <div class="grafo-stage" id="pastas-stage">
+        <svg id="pastas-svg" role="group" aria-label="Grafo interativo das pastas e subpastas do Rosetta Cloud"></svg>
+        <div class="grafo-hint" id="pastas-hint">arrastar nó ou fundo · roda do mouse / pinça = zoom · clique numa pasta = o que mora nela e os links · clique no fundo = limpar</div>
+        <div class="grafo-ctl">
+          <button type="button" id="pastas-reorg" class="wide">reorganizar</button>
+          <button type="button" id="pastas-zoom-out" aria-label="Diminuir zoom">−</button>
+          <button type="button" id="pastas-zoom-in" aria-label="Aumentar zoom">+</button>
+          <button type="button" id="pastas-fit" aria-label="Centralizar o mapa">⌂</button>
+        </div>
+      </div>
+      <aside class="grafo-panel" id="pastas-panel" aria-live="polite"></aside>
+    </div>
+    <div class="note" id="pastas-note"><b>Como ler o desenho:</b> os nós maiores são as <b>pastas</b>, ligados em sequência na ordem em que aparecem no site; os menores são as <b>subpastas e contextos</b> de cada uma — os cinco contextos de microsserviços, as três famílias do GoF, os três contextos de SRE. A equivalência entre nuvens é a primeira pasta e o coração; o resto é o bônus que mostra como usar esses serviços num sistema.</div>
   </section>
 
   <!-- ============ TABELA ============ -->
@@ -3825,7 +3857,7 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, três nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button></span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.35 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.35.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a><br><a href="https://www.linkedin.com/in/helio-andrade-b8b5517/" target="_blank" rel="noopener">LinkedIn · linkedin.com/in/helio-andrade-b8b5517</a></span>
   </footer>
 </main>
@@ -4620,7 +4652,7 @@ var AREAS={
     {view:"podcast",label:"T1·E24 SRE · Canary ou blue-green?",episode:23,mode:"audio"}]},
   resumos:{label:"Resumos",items:[
     {view:"mapa",label:"Mapa das 3 nuvens"},
-    {view:"grafo",label:"Mapa mental"},{view:"gof-mapa",label:"Mapa mental GoF"},
+    {view:"grafo",label:"Mapa mental"},{view:"pastas-mapa",label:"Mapa mental das pastas"},{view:"gof-mapa",label:"Mapa mental GoF"},
     {view:"tradutor",label:"Tradutor de arquitetura"},
     {view:"tabela",label:"Tabela completa"},
     {view:"cheat",label:"Cheat sheet CLI"},
@@ -4735,6 +4767,7 @@ function activateItem(areaKey,item){
   if(item.view==="referencias")renderRefs();
   if(item.view==="grafo"){enterGrafo()}else{pauseGrafo()}
   if(item.view==="gof-mapa"){if(typeof enterGofMapa==="function")enterGofMapa()}else if(typeof pauseGofMapa==="function"){pauseGofMapa()}
+  if(item.view==="pastas-mapa"){if(typeof enterPastasMapa==="function")enterPastasMapa()}else if(typeof pausePastasMapa==="function"){pausePastasMapa()}
   if(item.view!=="mapa")mapHighlightRow=null;
   if(item.view==="tradutor"&&typeof renderTradutor==="function")renderTradutor();
   if(item.view==="entrevista"&&typeof renderEntrevista==="function")renderEntrevista();
@@ -4744,11 +4777,11 @@ function activateItem(areaKey,item){
   var topVideo=$("top-video"),topAudio=$("top-audio");
   if(topVideo)topVideo.setAttribute("aria-current",areaKey==="video"?"true":"false");
   if(topAudio)topAudio.setAttribute("aria-current",areaKey==="audio"?"true":"false");
-  if(item.view==="grafo"||item.view==="gof-mapa"){
+  if(item.view==="grafo"||item.view==="gof-mapa"||item.view==="pastas-mapa"){
     /* o grafo aparece de cara: rola até a busca, com o desenho logo abaixo,
        em vez de parar no título e deixar o grafo abaixo da dobra */
     requestAnimationFrame(function(){
-      var tools=$(item.view==="gof-mapa"?"gof-tools":"grafo-tools"),header=document.querySelector(".topbar");
+      var tools=$(item.view==="gof-mapa"?"gof-tools":item.view==="pastas-mapa"?"pastas-tools":"grafo-tools"),header=document.querySelector(".topbar");
       if(!tools)return;
       var y=tools.getBoundingClientRect().top+window.scrollY-
         (header?header.offsetHeight:0)-10;
@@ -7937,9 +7970,9 @@ var T_ES={
 "Com IA":"Con IA",
 "arquiteturas clássicas, bloco a bloco":"arquitecturas clásicas, bloque a bloque",
 "o modelo entra no desenho: RAG, agente e documentos":"el modelo entra en el diseño: RAG, agente y documentos",
-"versão 2.35 · Changelog":"versión 2.35 · Changelog",
+"versão 2.35.1 · Changelog":"versión 2.35.1 · Changelog",
 "Mapa mental das equivalências":"Mapa mental de las equivalencias",
-"As <b>57 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista.":"Las <b>57 equivalencias</b> como un grafo, al estilo de Obsidian: cada <b>servicio</b> es un nodo coloreado por su nube, cada <b>categoría</b> es un nodo más grande, y las líneas conectan a quienes hacen el mismo trabajo. <b>Arrastra</b> los nodos, haz <b>zoom</b>, <b>busca</b> un nombre y pasa el mouse sobre un servicio para ver su vecindario, y <b>haz clic en el nodo para ir directo a su página</b> — su lección, o su fila en el mapa de las 3 nubes. Es el diccionario entero de una vez, para ver el dibujo, no solo la lista.",
+"As <b>57 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista. Este mapa é a <b>pasta das equivalências</b> (com IA, open source e observabilidade); a estrutura inteira — system design, EDA, microsserviços, GoF, SRE e Rosetta Cast — está no <b>mapa mental das pastas</b>, em Resumos.":"Las <b>57 equivalencias</b> como un grafo, al estilo de Obsidian: cada <b>servicio</b> es un nodo coloreado por su nube, cada <b>categoría</b> es un nodo más grande, y las líneas conectan a quienes hacen el mismo trabajo. <b>Arrastra</b> los nodos, haz <b>zoom</b>, <b>busca</b> un nombre y pasa el mouse sobre un servicio para ver su vecindario, y <b>haz clic en el nodo para ir directo a su página</b> — su lección, o su fila en el mapa de las 3 nubes. Es el diccionario entero de una vez, para ver el dibujo, no solo la lista. Este mapa es la <b>carpeta de las equivalencias</b> (con IA, open source y observabilidad); la estructura entera — system design, EDA, microservicios, GoF, SRE y Rosetta Cast — está en el <b>mapa mental de las carpetas</b>, en Resúmenes.",
 "<b>Como ler o desenho:</b> serviço que aparece em <b>duas categorias</b> (o AWS ElastiCache, por exemplo, é banco de dados e open source) vira um nó só, com duas linhas tracejadas — é o grafo mostrando que a fronteira entre categorias é borrada. E onde uma nuvem <b>não tem equivalente nativo</b>, o nó simplesmente não existe: a ausência também é informação.":"<b>Cómo leer el dibujo:</b> un servicio que aparece en <b>dos categorías</b> (AWS ElastiCache, por ejemplo, es base de datos y open source) se convierte en un solo nodo, con dos líneas punteadas — es el grafo mostrando que la frontera entre categorías es borrosa. Y donde una nube <b>no tiene equivalente nativo</b>, el nodo simplemente no existe: la ausencia también es información.",
 "arrastar nó ou fundo · roda do mouse / pinça = zoom · passe o mouse = ver a vizinhança · clique num nó = abrir a página dele · clique no fundo = limpar":"arrastra un nodo o el fondo · rueda del mouse / pellizco = zoom · pasa el mouse = ver el vecindario · clic en un nodo = abrir su página · clic en el fondo = limpiar",
 "Buscar no grafo… ex.: s3, aks, fila, bedrock":"Busca en el grafo… ej. s3, aks, cola, bedrock",
@@ -7993,7 +8026,7 @@ var AREAS_EN={
   plantas:{label:"Blueprints",items:["E-commerce","Real-time chat","Video streaming","Payment system","Vacation rentals","Social feed","Rides & delivery","Food delivery","Ticket sales","Car rentals","AI assistant with RAG","AI agent support","Smart documents"]},
   video:{label:"Videocast · video",items:["S1·E1 Messaging with Kafka","S1·E2 Food delivery blueprint","S1·E3 Cache, Redis-style","S1·E4 Kubernetes in 3 clouds","S1·E5 Kafka or RabbitMQ?","S1·E6 Special · Vertical Slice","S1·E7 Special · DDD without the fluff","S1·E8 Special · CAP and PACELC","S1·E9 Special · Saga pattern","S1·E10 Special · Outbox pattern","S1·E11 Special · CQRS","S1·E12 Messaging in 3 clouds","S1·E13 GoF · Creational","S1·E14 EDA architecture","S1·E15 GoF · Structural","S1·E16 GoF · Behavioral","S1·E17 Microservices · Gateway or BFF?","S1·E18 Microservices · Database per Service","S1·E19 Microservices · Event Sourcing","S1·E20 Microservices · Idempotent Consumer","S1·E21 Microservices · Circuit Breaker, Retry and Bulkhead","S1·E22 Microservices · Strangler Fig","S1·E23 Microservices · Sidecar and Service Mesh","S1·E24 SRE · Canary or blue-green?"]},
   audio:{label:"Podcast · audio",items:["S1·E1 Messaging with Kafka","S1·E2 Food delivery blueprint","S1·E3 Cache, Redis-style","S1·E4 Kubernetes in 3 clouds","S1·E5 Kafka or RabbitMQ?","S1·E6 Special · Vertical Slice","S1·E7 Special · DDD without the fluff","S1·E8 Special · CAP and PACELC","S1·E9 Special · Saga pattern","S1·E10 Special · Outbox pattern","S1·E11 Special · CQRS","S1·E12 Messaging in 3 clouds","S1·E13 GoF · Creational","S1·E14 EDA architecture","S1·E15 GoF · Structural","S1·E16 GoF · Behavioral","S1·E17 Microservices · Gateway or BFF?","S1·E18 Microservices · Database per Service","S1·E19 Microservices · Event Sourcing","S1·E20 Microservices · Idempotent Consumer","S1·E21 Microservices · Circuit Breaker, Retry and Bulkhead","S1·E22 Microservices · Strangler Fig","S1·E23 Microservices · Sidecar and Service Mesh","S1·E24 SRE · Canary or blue-green?"]},
-  resumos:{label:"Cheat sheets",items:["3-cloud map","Mind map","GoF mind map","Architecture translator","Full table","CLI cheat sheet","References"]}
+  resumos:{label:"Cheat sheets",items:["3-cloud map","Mind map","Folder mind map","GoF mind map","Architecture translator","Full table","CLI cheat sheet","References"]}
 };
 var AREAS_ES={
   inicio:{label:"Inicio",items:["El proyecto"]},
@@ -8002,7 +8035,7 @@ var AREAS_ES={
   plantas:{label:"Planos",items:["E-commerce","Chat en tiempo real","Streaming de video","Sistema de pagos","Alquiler por temporada","Feed de red social","Viajes y entregas","Delivery de comida","Venta de entradas","Alquiler de autos","Asistente de IA con RAG","Atención con agente de IA","Documentos inteligentes"]},
   video:{label:"Videocast · video",items:["T1·E1 Mensajería con Kafka","T1·E2 Plano de delivery","T1·E3 Caché, tipo Redis","T1·E4 Kubernetes en 3 nubes","T1·E5 ¿Kafka o RabbitMQ?","T1·E6 Especial · Vertical Slice","T1·E7 Especial · DDD sin vueltas","T1·E8 Especial · CAP y PACELC","T1·E9 Especial · Patrón Saga","T1·E10 Especial · Patrón Outbox","T1·E11 Especial · CQRS","T1·E12 Mensajería en 3 nubes","T1·E13 GoF · Creacionales","T1·E14 Arquitectura EDA","T1·E15 GoF · Estructurales","T1·E16 GoF · Comportamentales","T1·E17 Microservicios · ¿Gateway o BFF?","T1·E18 Microservicios · Database per Service","T1·E19 Microservicios · Event Sourcing","T1·E20 Microservicios · Idempotent Consumer","T1·E21 Microservicios · Circuit Breaker, Retry y Bulkhead","T1·E22 Microservicios · Strangler Fig","T1·E23 Microservicios · Sidecar y Service Mesh","T1·E24 SRE · ¿Canary o blue-green?"]},
   audio:{label:"Podcast · audio",items:["T1·E1 Mensajería con Kafka","T1·E2 Plano de delivery","T1·E3 Caché, tipo Redis","T1·E4 Kubernetes en 3 nubes","T1·E5 ¿Kafka o RabbitMQ?","T1·E6 Especial · Vertical Slice","T1·E7 Especial · DDD sin vueltas","T1·E8 Especial · CAP y PACELC","T1·E9 Especial · Patrón Saga","T1·E10 Especial · Patrón Outbox","T1·E11 Especial · CQRS","T1·E12 Mensajería en 3 nubes","T1·E13 GoF · Creacionales","T1·E14 Arquitectura EDA","T1·E15 GoF · Estructurales","T1·E16 GoF · Comportamentales","T1·E17 Microservicios · ¿Gateway o BFF?","T1·E18 Microservicios · Database per Service","T1·E19 Microservicios · Event Sourcing","T1·E20 Microservicios · Idempotent Consumer","T1·E21 Microservicios · Circuit Breaker, Retry y Bulkhead","T1·E22 Microservicios · Strangler Fig","T1·E23 Microservicios · Sidecar y Service Mesh","T1·E24 SRE · ¿Canary o blue-green?"]},
-  resumos:{label:"Resúmenes",items:["Mapa de las 3 nubes","Mapa mental","Mapa mental GoF","Traductor de arquitectura","Tabla completa","Cheat sheet CLI","Referencias"]}
+  resumos:{label:"Resúmenes",items:["Mapa de las 3 nubes","Mapa mental","Mapa mental de las carpetas","Mapa mental GoF","Traductor de arquitectura","Tabla completa","Cheat sheet CLI","Referencias"]}
 };
 function areaLabel(k){
   var a=lang==="en"?AREAS_EN[k]:lang==="es"?AREAS_ES[k]:null;
@@ -11931,7 +11964,7 @@ function locPlanta(i){
 var STATIC_EN=[
  ["#brand-text",0,"Rosetta <span class=\"hl\">Cloud</span>"],
  ["#hm-kicker",0,"A translator between clouds"],
- ["#hm-version-badge",0,"v2.35 · continuously evolving <span aria-hidden=\"true\">›</span>"],
+ ["#hm-version-badge",0,"v2.35.1 · continuously evolving <span aria-hidden=\"true\">›</span>"],
  ["#hm-feedback",0,"Found a mistake or want a topic? <b>Suggest it here</b> →"],
  ["#hm-title",0,"You do not need to relearn the cloud.<br>Just <span class=\"a\">translate</span> <span class=\"z\">the names</span>."],
  ["#hm-lead",0,"<b>Rosetta Cloud</b> is a study project that puts <b>AWS</b>, <b>Azure</b> and <b>Google Cloud</b> services side by side: the same building block, with the name it has in each cloud. The purpose is simple — whoever already knows one cloud should not start from zero in another, and whoever is starting out should learn the <b>concept once</b> and get the other names for free."],
@@ -12069,7 +12102,7 @@ var STATIC_EN=[
  ["#view-cheat .sec-head p",0,"Everyday commands in both dialects. Notice the pattern: <b>aws &lt;service&gt; &lt;verb&gt;</b> on one side, <b>az &lt;service&gt; &lt;verb&gt;</b> on the other."],
  ["footer > span",0,"Made for learning by comparing: same concept, three names."],
  ["footer > span",1,"Inspired by <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References, blogs and official sources →</button>"],
- ["#app-version",0,"Rosetta Cloud · version 2.35 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · version 2.35.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> in its own cloud, in a new tab. Official docs, blogs and comparisons live in <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References →</button> · Prefer to see the shape? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mind map graph →</button>"],
  ["#table-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> on AWS, Azure or Google Cloud, in a new tab."],
  ["#view-referencias .sec-head h2",0,"References"],
@@ -12080,7 +12113,7 @@ var STATIC_EN=[
 var STATIC_ES=[
  ["#brand-text",0,"Rosetta <span class=\"hl\">Cloud</span>"],
  ["#hm-kicker",0,"Un traductor entre nubes"],
- ["#hm-version-badge",0,"v2.35 · en evolución continua <span aria-hidden=\"true\">›</span>"],
+ ["#hm-version-badge",0,"v2.35.1 · en evolución continua <span aria-hidden=\"true\">›</span>"],
  ["#hm-feedback",0,"¿Encontraste un error o quieres un tema? <b>Sugiérelo aquí</b> →"],
  ["#hm-title",0,"No necesitas reaprender la nube.<br>Solo <span class=\"a\">traducir</span> <span class=\"z\">los nombres</span>."],
  ["#hm-lead",0,"<b>Rosetta Cloud</b> es un proyecto de estudio que pone los servicios de <b>AWS</b>, <b>Azure</b> y <b>Google Cloud</b> lado a lado: el mismo bloque, con el nombre que tiene en cada nube. El propósito es simple — quien ya conoce una nube no debería empezar de cero en otra, y quien está empezando debería aprender el <b>concepto una vez</b> y llevarse los otros nombres de regalo."],
@@ -12218,7 +12251,7 @@ var STATIC_ES=[
  ["#view-cheat .sec-head p",0,"Los comandos del día a día en los dos dialectos. Fíjate en el patrón: <b>aws &lt;servicio&gt; &lt;verbo&gt;</b> de un lado, <b>az &lt;servicio&gt; &lt;verbo&gt;</b> del otro."],
  ["footer > span",0,"Hecho para estudiar comparando: mismo concepto, tres nombres."],
  ["footer > span",1,"Inspirado en <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias, blogs y fuentes oficiales →</button>"],
- ["#app-version",0,"Rosetta Cloud · versión 2.35 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · versión 2.35.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en su propia nube, en una pestaña nueva. La documentación, los blogs y los comparativos oficiales están en <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias →</button> · ¿Prefieres ver el dibujo? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mapa mental en grafo →</button>"],
  ["#table-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en AWS, en Azure o en Google Cloud, en una pestaña nueva."],
  ["#view-referencias .sec-head h2",0,"Referencias"],
@@ -12312,7 +12345,7 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.35 · Changelog","version 2.35 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.35.1 · Changelog","version 2.35.1 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   $("side-lang-label").textContent=lang==="en"?"English":lang==="es"?"Español":"Português";
@@ -12547,6 +12580,7 @@ function applyLang(next){
   if(typeof renderHomeDdd==="function")renderHomeDdd();
   if(typeof renderHomeGof==="function")renderHomeGof();
   if(typeof renderGofLang==="function")renderGofLang();
+  if(typeof renderPastasLang==="function")renderPastasLang();
   if(typeof renderEnvelope==="function")renderEnvelope(true);
   if(typeof renderCreatorKit==="function"&&typeof creatorMode!=="undefined"&&creatorMode)
     renderCreatorKit();
@@ -12620,6 +12654,7 @@ function buildGrafo(){
   });
   GRAFO.nodes.forEach(function(n){
     var g=el("g",{class:"node "+n.kind,tabindex:"0",role:"button"},GRAFO.nodeLayer);
+    el("circle",{class:"hit",r:n.r+13},g);
     el("circle",{class:"halo",r:n.r+6},g);
     var fill=n.kind==="cat"
       ?GRAFO_CAT_COLORS[catIndex[n.cat]%GRAFO_CAT_COLORS.length]
@@ -13019,6 +13054,7 @@ function initGrafo(){
     }
     else if(b.dataset.grafoClear!=null)selectGrafoNode(null,false);
     else if(b.dataset.grafoOpen)openGrafoNodePage(b.dataset.grafoOpen);
+    else if(b.dataset.grafoGo)goView(b.dataset.grafoGo);
   });
   window.addEventListener("resize",function(){
     if(GRAFO.built&&GRAFO.running&&!GRAFO.interacted)fitGrafo(false);
@@ -13063,6 +13099,13 @@ function renderGrafoPanel(){
       '<span><i style="background:var(--amber)"></i>'+
         t("categoria (nó maior)","category (bigger node)")+'</span>'+
       '</div>'+
+      '<div class="gp-actions top">'+
+      '<button type="button" class="primary" data-grafo-go="pastas-mapa"><span>'+
+        L3("Mapa mental das pastas →","Folder mind map →","Mapa mental de las carpetas →")+
+        '</span><span aria-hidden="true">⇄</span></button>'+
+      '<button type="button" data-grafo-go="gof-mapa"><span>'+
+        L3("Mapa mental dos design patterns (GoF) →","Design patterns (GoF) mind map →","Mapa mental de los design patterns (GoF) →")+
+        '</span><span aria-hidden="true">⇄</span></button></div>'+
       '<p class="gp-h">'+t("Atalhos","Shortcuts")+'</p>'+
       '<div class="gp-eq">'+
       ["aws:EKS","aws:S3","azure:AKS","gcp:GKE","aws:Bedrock","cat:IA"]
@@ -13153,8 +13196,8 @@ function renderGrafoPanel(){
 function renderGrafoLang(){
   $("grafo-title").textContent=t("Mapa mental das equivalências","Equivalence mind map");
   $("grafo-lead").innerHTML=t(
-    "As <b>57 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista.",
-    "The <b>57 equivalences</b> as a graph, Obsidian-style: each <b>service</b> is a node colored by its cloud, each <b>category</b> is a bigger node, and the lines connect whoever does the same job. <b>Drag</b> the nodes, <b>zoom</b> in, <b>search</b> a name and hover a service to see its neighborhood, and <b>click the node to go straight to its page</b> — its lesson, or its row on the three-cloud map. It is the whole dictionary at once, so you see the shape, not just the list.");
+    "As <b>57 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista. Este mapa é a <b>pasta das equivalências</b> (com IA, open source e observabilidade); a estrutura inteira — system design, EDA, microsserviços, GoF, SRE e Rosetta Cast — está no <b>mapa mental das pastas</b>, em Resumos.",
+    "The <b>57 equivalences</b> as a graph, Obsidian-style: each <b>service</b> is a node colored by its cloud, each <b>category</b> is a bigger node, and the lines connect whoever does the same job. <b>Drag</b> the nodes, <b>zoom</b> in, <b>search</b> a name and hover a service to see its neighborhood, and <b>click the node to go straight to its page</b> — its lesson, or its row on the three-cloud map. It is the whole dictionary at once, so you see the shape, not just the list. This map is the <b>equivalences folder</b> (with AI, open source and observability); the whole structure — system design, EDA, microservices, GoF, SRE and Rosetta Cast — is in the <b>folder mind map</b>, under Cheat sheets.");
   $("grafo-note").innerHTML=t(
     "<b>Como ler o desenho:</b> serviço que aparece em <b>duas categorias</b> (o AWS ElastiCache, por exemplo, é banco de dados e open source) vira um nó só, com duas linhas tracejadas — é o grafo mostrando que a fronteira entre categorias é borrada. E onde uma nuvem <b>não tem equivalente nativo</b>, o nó simplesmente não existe: a ausência também é informação.",
     "<b>How to read the shape:</b> a service that shows up in <b>two categories</b> (AWS ElastiCache, for example, is both database and open source) becomes a single node with two dashed lines — the graph showing that category borders are blurry. And where a cloud has <b>no native equivalent</b>, the node simply does not exist: the absence is information too.");
@@ -13206,6 +13249,21 @@ var CHANGELOG_TAGS={
   lancamento:{pt:"Lançamento",en:"Launch",es:"Lanzamiento"}
 };
 var CHANGELOG=[
+{v:"2.35.1",tag:"melhoria",
+ date:{pt:"14 dez 2026",en:"Dec 14, 2026",es:"14 dic 2026"},
+ title:{pt:"Mapas mentais na estrutura nova de pastas, GoF com link óbvio e vídeo tocando no primeiro clique",
+        en:"Mind maps in the new folder structure, GoF with obvious links and video playing on the first click",
+        es:"Mapas mentales en la estructura nueva de carpetas, GoF con link obvio y video sonando en el primer clic"},
+ items:{
+  pt:["<b>Mapa mental das pastas</b> novo, em Resumos: a estrutura inteira em grafo, na sequência do site — <b>equivalências</b> primeiro, <b>system design, Arquitetura EDA, Sistemas Distribuídos e protocolos, Padrões de microsserviços por contexto, Autenticação e Autorização, Arquitetura de software, DDD, Design Patterns (GoF) nas três subpastas, IA/open source/observabilidade, SRE</b> e, no fim, <b>áudio e vídeo</b>. Clicar numa pasta ou subpasta mostra o que mora nela, as lições e os botões para abrir lição, mapa ou episódio. Os mapas das <b>equivalências</b> e do <b>GoF</b> ganharam ligação com ele.",
+      "<b>GoF com link óbvio</b>: clicar num padrão abre o painel já com os botões da <b>lição animada</b> e do <b>episódio da família</b> em vídeo e áudio no topo — no celular o painel rola para a tela, e a área de toque de cada nó ficou maior. O nó do guia <b>“Qual padrão usar?”</b> também ganhou link funcionando.",
+      "<b>Vídeo tocando no primeiro clique</b>: o play do banner e dos botões de episódio agora nasce no próprio clique, antes de a página do episódio renderizar — sem abrir parado em <b>0:00</b> pedindo outro toque. Se o celular segurar a reprodução, o botão grande <b>“Toque para ativar o som”</b> recarrega o arquivo e toca. Sem conteúdo novo: continuam <b>57 equivalências, 146 lições e 24 episódios</b>."],
+  en:["New <b>folder mind map</b>, under Cheat sheets: the whole structure as a graph, in the site's sequence — <b>equivalences</b> first, <b>system design, EDA architecture, Distributed systems and protocols, Microservices patterns by context, Authentication &amp; Authorization, Software architecture, DDD, Design Patterns (GoF) in its three subfolders, AI/open source/observability, SRE</b> and, at the end, <b>audio and video</b>. Clicking a folder or subfolder shows what lives in it, its lessons and the buttons to open a lesson, map or episode. The <b>equivalence</b> and <b>GoF</b> maps now link to it.",
+      "<b>GoF with obvious links</b>: clicking a pattern opens the panel with the <b>animated lesson</b> and <b>family episode</b> buttons in video and audio right at the top — on the phone the panel scrolls into view, and each node's tap area got bigger. The <b>“Which pattern to use?”</b> guide node got a working link too.",
+      "<b>Video playing on the first click</b>: play from the banner and the episode buttons now starts in the click itself, before the episode page renders — no more opening stuck at <b>0:00</b> asking for another tap. If the phone holds playback back, the big <b>“Tap to turn the sound on”</b> button reloads the file and plays. No new content: still <b>57 equivalences, 146 lessons and 24 episodes</b>."],
+  es:["<b>Mapa mental de las carpetas</b> nuevo, en Resúmenes: la estructura entera en grafo, en la secuencia del sitio — <b>equivalencias</b> primero, <b>system design, Arquitectura EDA, Sistemas distribuidos y protocolos, Patrones de microservicios por contexto, Autenticación y Autorización, Arquitectura de software, DDD, Design Patterns (GoF) en las tres subcarpetas, IA/open source/observabilidad, SRE</b> y, al final, <b>audio y video</b>. Hacer clic en una carpeta o subcarpeta muestra lo que vive en ella, las lecciones y los botones para abrir lección, mapa o episodio. Los mapas de las <b>equivalencias</b> y del <b>GoF</b> ganaron conexión con él.",
+      "<b>GoF con link obvio</b>: hacer clic en un patrón abre el panel ya con los botones de la <b>lección animada</b> y del <b>episodio de la familia</b> en video y audio arriba — en el celular el panel se desplaza a la pantalla, y el área de toque de cada nodo quedó mayor. El nodo de la guía <b>“¿Qué patrón usar?”</b> también ganó un link que funciona.",
+      "<b>Video sonando en el primer clic</b>: el play del banner y de los botones de episodio ahora nace en el propio clic, antes de que la página del episodio se renderice, sin abrir parado en <b>0:00</b> pidiendo otro toque. Si el celular retiene la reproducción, el botón grande <b>“Toca para activar el sonido”</b> recarga el archivo y suena. Sin contenido nuevo: siguen <b>57 equivalencias, 146 lecciones y 24 episodios</b>."]}},
 {"v":"2.35","tag":"conteudo","date":{"pt":"14 dez 2026","en":"Dec 14, 2026","es":"14 dic 2026"},"title":{"pt":"Pasta nova: SRE — ferramentas, tipos de deploy e confiabilidade, com episódio canary ou blue-green","en":"New folder: SRE — tools, deploy types and reliability, with canary or blue-green episode","es":"Carpeta nueva: SRE — herramientas, tipos de despliegue y confiabilidad, con episodio canary o blue-green"},"items":{"pt":["<b>Pasta bônus nova: SRE</b>, organizada por contexto, com <b>16 lições animadas</b> nos três idiomas. <b>Ferramentas</b>: Terraform e IaC, Ansible, Helm no Kubernetes, GitOps com Argo CD e CI/CD nas três nuvens. <b>Tipos de deploy</b>: canary, blue-green, rolling, recreate, feature flags/A/B/shadow e o guia qual usar, com diferenças, quando usar e trade-offs. <b>Conceitos SRE</b>: SLI/SLO/SLA e error budget, toil, postmortem sem culpa, chaos engineering e incidentes/on-call.","<b>Episódio novo do Rosetta Cast</b>, o <b>T1·E24 “Canary ou blue-green? Deploy sem derrubar produção”</b>, em <b>áudio e vídeo</b> com Rose e Peter nos três idiomas: diagramas aderentes à narração, <b>cola da entrevista</b> do mapa de deploy, <b>cenários reais</b> ligando às lições da pasta e banner na home. Nas três nuvens, com a nuvem antes do nome: <b>AWS CodePipeline/CodeDeploy ⇄ Azure DevOps ⇄ Google Cloud Build/Cloud Deploy</b>.","Agora são <b>24 episódios</b>, <b>146 lições</b> e as mesmas <b>57 equivalências</b> — a equivalência entre nuvens continua sendo o coração; SRE é o bônus que cuida do que roda nelas."],"en":["<b>New bonus folder: SRE</b>, organized by context, with <b>16 animated lessons</b> in all three languages. <b>Tools</b>: Terraform and IaC, Ansible, Helm on Kubernetes, GitOps with Argo CD and CI/CD in the three clouds. <b>Deploy types</b>: canary, blue-green, rolling, recreate, feature flags/A/B/shadow and the which-to-use guide, with differences, when to use and trade-offs. <b>SRE concepts</b>: SLI/SLO/SLA and error budget, toil, blameless postmortem, chaos engineering and incidents/on-call.","<b>New Rosetta Cast episode</b>, <b>S1·E24 “Canary or blue-green? Deploy without taking production down”</b>, in <b>audio and video</b> with Rose and Peter in all three languages: diagrams adherent to the narration, deploy-map <b>interview cheat sheet</b>, <b>real scenarios</b> linking to the folder lessons and home banner. In the three clouds, cloud before the name: <b>AWS CodePipeline/CodeDeploy ⇄ Azure DevOps ⇄ Google Cloud Build/Cloud Deploy</b>.","Now <b>24 episodes</b>, <b>146 lessons</b> and the same <b>57 equivalences</b> — cloud equivalence remains the heart; SRE is the bonus caring for what runs on them."],"es":["<b>Carpeta bonus nueva: SRE</b>, organizada por contexto, con <b>16 lecciones animadas</b> en los tres idiomas. <b>Herramientas</b>: Terraform e IaC, Ansible, Helm en Kubernetes, GitOps con Argo CD y CI/CD en las tres nubes. <b>Tipos de despliegue</b>: canary, blue-green, rolling, recreate, feature flags/A/B/shadow y la guía cuál usar, con diferencias, cuándo usar y trade-offs. <b>Conceptos SRE</b>: SLI/SLO/SLA y error budget, toil, postmortem sin culpa, chaos engineering e incidentes/on-call.","<b>Episodio nuevo de Rosetta Cast</b>, el <b>T1·E24 “¿Canary o blue-green? Desplegar sin tumbar producción”</b>, en <b>audio y video</b> con Rose y Peter en los tres idiomas: diagramas adherentes a la narración, <b>ayuda para la entrevista</b> del mapa de despliegue, <b>escenarios reales</b> ligando a las lecciones de la carpeta y banner en la home. En las tres nubes, con la nube antes del nombre: <b>AWS CodePipeline/CodeDeploy ⇄ Azure DevOps ⇄ Google Cloud Build/Cloud Deploy</b>.","Ahora son <b>24 episodios</b>, <b>146 lecciones</b> y las mismas <b>57 equivalencias</b>: la equivalencia entre nubes sigue siendo el corazón; SRE es el bonus que cuida lo que corre en ellas."]}},
 {"v": "2.34", "tag": "conteudo", "date": {"pt": "14 dez 2026", "en": "Dec 14, 2026", "es": "14 dic 2026"}, "title": {"pt": "Episódio novo: Sidecar e Service Mesh — o vizinho que cuida da rede por você", "en": "New episode: Sidecar and Service Mesh — the neighbor that handles the network for you", "es": "Episodio nuevo: Sidecar y Service Mesh — el vecino que cuida la red por ti"}, "items": {"pt": ["<b>Episódio novo do Rosetta Cast</b>, o <b>T1·E23</b>, em <b>áudio e vídeo</b> com Rose e Peter nos três idiomas, fechando o quinto contexto de <b>Padrões de microsserviços</b>, <b>Migração e operação</b>, junto do Strangler Fig: quarenta serviços em quatro linguagens, cada um reinventando <b>retry, mTLS e métricas</b>.", "O <b>sidecar proxy</b> ao lado de cada serviço, a <b>malha</b> com <b>data plane e control plane</b>, o que ela entrega (<b>mTLS, canary por peso, observabilidade uniforme</b>) e o que cobra (<b>latência, operação, debug</b>) — e quando <b>não vale</b>. Mais <b>configuração externalizada</b>, <b>segredos em cofre</b> e <b>tracing distribuído</b>. Nas três nuvens, com a nuvem antes do nome e honestidade onde não há equivalente: <b>AWS ECS Service Connect e AWS VPC Lattice</b> (o AWS App Mesh está em fim de vida) <b>⇄ Azure Container Apps com Dapr e Istio no Azure AKS ⇄ Google Cloud Service Mesh</b>, com <b>AWS X-Ray ⇄ Azure Application Insights ⇄ Google Cloud Trace</b>.", "Diagramas animados aderentes à narração, <b>cola da entrevista</b> (sidecar, mesh e operar sem redeploy), <b>cenários reais</b> ligando às lições do contexto, banner na home e o episódio agrupado em <b>Migração e operação</b>, em vídeo, áudio e busca. Agora são <b>23 episódios</b>, <b>130 lições</b> e as mesmas <b>57 equivalências</b> — a equivalência entre nuvens continua sendo o coração; microsserviços é o bônus."], "en": ["<b>New Rosetta Cast episode</b>, <b>S1·E23</b>, in <b>audio and video</b> with Rose and Peter in all three languages, closing the fifth <b>Microservices patterns</b> context, <b>Migration and operations</b>, alongside Strangler Fig: forty services in four languages, each reinventing <b>retry, mTLS and metrics</b>.", "The <b>sidecar proxy</b> beside each service, the <b>mesh</b> with <b>data plane and control plane</b>, what it delivers (<b>mTLS, canary by weight, uniform observability</b>) and what it charges (<b>latency, operations, debugging</b>) — and when it is <b>not worth it</b>. Plus <b>externalized configuration</b>, <b>secrets in a vault</b> and <b>distributed tracing</b>. In the three clouds, cloud name first and honestly where there is no equivalent: <b>AWS ECS Service Connect and AWS VPC Lattice</b> (AWS App Mesh is at end of life) <b>⇄ Azure Container Apps with Dapr and Istio on Azure AKS ⇄ Google Cloud Service Mesh</b>, with <b>AWS X-Ray ⇄ Azure Application Insights ⇄ Google Cloud Trace</b>.", "Animated diagrams following the narration, an <b>interview cheat sheet</b> (sidecar, mesh and operating without redeploy), <b>real scenarios</b> linking to the context lessons, a home banner and the episode grouped under <b>Migration and operations</b>, in video, audio and search. Now <b>23 episodes</b>, <b>130 lessons</b> and the same <b>57 equivalences</b> — cloud equivalence remains the heart; microservices are the bonus."], "es": ["<b>Episodio nuevo del Rosetta Cast</b>, el <b>T1·E23</b>, en <b>audio y video</b> con Rose y Peter en los tres idiomas, cerrando el quinto contexto de <b>Patrones de microservicios</b>, <b>Migración y operación</b>, junto al Strangler Fig: cuarenta servicios en cuatro lenguajes, cada uno reinventando <b>retry, mTLS y métricas</b>.", "El <b>proxy sidecar</b> al lado de cada servicio, la <b>malla</b> con <b>data plane y control plane</b>, lo que entrega (<b>mTLS, canary por peso, observabilidad uniforme</b>) y lo que cobra (<b>latencia, operación, depuración</b>) — y cuándo <b>no vale</b>. Más <b>configuración externalizada</b>, <b>secretos en bóveda</b> y <b>tracing distribuido</b>. En las tres nubes, con la nube antes del nombre y honestidad donde no hay equivalente: <b>AWS ECS Service Connect y AWS VPC Lattice</b> (AWS App Mesh está en fin de vida) <b>⇄ Azure Container Apps con Dapr e Istio en Azure AKS ⇄ Google Cloud Service Mesh</b>, con <b>AWS X-Ray ⇄ Azure Application Insights ⇄ Google Cloud Trace</b>.", "Diagramas animados adherentes a la narración, <b>ayuda para la entrevista</b> (sidecar, malla y operar sin redesplegar), <b>escenarios reales</b> enlazando a las lecciones del contexto, banner en la home y el episodio agrupado en <b>Migración y operación</b>, en video, audio y búsqueda. Ahora son <b>23 episodios</b>, <b>130 lecciones</b> y las mismas <b>57 equivalencias</b>: la equivalencia entre nubes sigue siendo el corazón; microservicios es el bonus."]}},
 {"v": "2.33", "tag": "conteudo", "date": {"pt": "14 dez 2026", "en": "Dec 14, 2026", "es": "14 dic 2026"}, "title": {"pt": "Episódio novo: Strangler Fig — migrar do monolito sem big bang, rota a rota", "en": "New episode: Strangler Fig — migrating off the monolith without a big bang, route by route", "es": "Episodio nuevo: Strangler Fig — migrar del monolito sin big bang, ruta a ruta"}, "items": {"pt": ["<b>Episódio novo do Rosetta Cast</b>, o <b>T1·E22</b>, em <b>áudio e vídeo</b> com Rose e Peter nos três idiomas, abrindo o quinto e último contexto de <b>Padrões de microsserviços</b>, <b>Migração e operação</b>: o monolito de quinze anos e a reescrita que nunca entrega — o risco do <b>big bang</b>.", "A <b>fachada</b> que roteia <b>por rota</b>, extrair <b>uma funcionalidade por vez</b> com <b>feature flag e rollback por rota</b>, <b>dual write</b> e <b>CDC</b> sincronizando os dados durante a transição com <b>fonte da verdade</b> declarada, a camada anticorrupção traduzindo na borda e as armadilhas da <b>migração eterna</b>. Nas três nuvens, com a nuvem antes do nome: <b>AWS API Gateway e AWS Application Load Balancer ⇄ Azure API Management e Azure Front Door ⇄ Google Apigee e Google Cloud Load Balancing</b>.", "Diagramas animados aderentes à narração, <b>cola da entrevista</b> (migrar sem big bang), <b>cenários reais</b> ligando às lições do contexto, banner na home e o episódio agrupado em <b>Migração e operação</b>, em vídeo, áudio e busca. Agora são <b>22 episódios</b>, <b>130 lições</b> e as mesmas <b>57 equivalências</b> — a equivalência entre nuvens continua sendo o coração; microsserviços é o bônus."], "en": ["<b>New Rosetta Cast episode</b>, <b>S1·E22</b>, in <b>audio and video</b> with Rose and Peter in all three languages, opening the fifth and final <b>Microservices patterns</b> context, <b>Migration and operations</b>: the fifteen-year-old monolith and the rewrite that never ships — the <b>big bang</b> risk.", "The <b>facade</b> that routes <b>by path</b>, extracting <b>one capability at a time</b> with <b>feature flags and per-route rollback</b>, <b>dual write</b> and <b>CDC</b> synchronizing data during the transition with a declared <b>source of truth</b>, the anti-corruption layer translating at the edge and the <b>eternal migration</b> traps. In the three clouds, cloud name first: <b>AWS API Gateway and AWS Application Load Balancer ⇄ Azure API Management and Azure Front Door ⇄ Google Apigee and Google Cloud Load Balancing</b>.", "Animated diagrams following the narration, an <b>interview cheat sheet</b> (migrating without a big bang), <b>real scenarios</b> linking to the context's lessons, a home banner and the episode grouped under <b>Migration and operations</b>, in video, audio and search. Now <b>22 episodes</b>, <b>130 lessons</b> and the same <b>57 equivalences</b> — cloud equivalence remains the heart; microservices is the bonus."], "es": ["<b>Episodio nuevo del Rosetta Cast</b>, el <b>T1·E22</b>, en <b>audio y video</b> con Rose y Peter en los tres idiomas, abriendo el quinto y último contexto de <b>Patrones de microservicios</b>, <b>Migración y operación</b>: el monolito de quince años y la reescritura que nunca entrega — el riesgo del <b>big bang</b>.", "La <b>fachada</b> que enruta <b>por ruta</b>, extraer <b>una funcionalidad por vez</b> con <b>feature flags y rollback por ruta</b>, <b>dual write</b> y <b>CDC</b> sincronizando los datos durante la transición con <b>fuente de verdad</b> declarada, la capa anticorrupción traduciendo en el borde y las trampas de la <b>migración eterna</b>. En las tres nubes, con la nube antes del nombre: <b>AWS API Gateway y AWS Application Load Balancer ⇄ Azure API Management y Azure Front Door ⇄ Google Apigee y Google Cloud Load Balancing</b>.", "Diagramas animados adherentes a la narración, <b>ayuda para la entrevista</b> (migrar sin big bang), <b>escenarios reales</b> enlazando a las lecciones del contexto, banner en la home y el episodio agrupado en <b>Migración y operación</b>, en video, audio y búsqueda. Ahora son <b>22 episodios</b>, <b>130 lecciones</b> y las mismas <b>57 equivalencias</b>: la equivalencia entre nubes sigue siendo el corazón; microservicios es el bonus."]}},
@@ -14136,7 +14194,7 @@ function applyRoute(){
     }
     var alias={"inicio":"inicio","home":"inicio","curso":"curso","course":"curso",
       "aprender":"aprender","learn":"aprender","animacao":"animacao","animation":"animacao",
-      "grafo":"grafo","mapa-mental":"grafo","mind-map":"grafo","gof-mapa":"gof-mapa","mapa-gof":"gof-mapa","design-patterns":"gof-mapa","gof":"gof-mapa","tabela":"tabela",
+      "grafo":"grafo","mapa-mental":"grafo","mind-map":"grafo","pastas-mapa":"pastas-mapa","mapa-pastas":"pastas-mapa","pastas":"pastas-mapa","folder-map":"pastas-mapa","mapa-carpetas":"pastas-mapa","gof-mapa":"gof-mapa","mapa-gof":"gof-mapa","design-patterns":"gof-mapa","gof":"gof-mapa","tabela":"tabela",
       "table":"tabela","quiz":"quiz","desafios":"desafios","challenges":"desafios",
       "entrevista":"entrevista","interview":"entrevista","cheat":"cheat",
       "referencias":"referencias","references":"referencias","plantas":"plantas",
@@ -14890,8 +14948,7 @@ var PC={ep:0,speed:1,showTx:false,started:false,mode:"video",captions:true,vcKey
 function pcEp(){return PODCAST_EPISODES[PC.ep]}
 function pcLoc(ep){return ep[lang]||ep.pt}
 function pcDur(ep){return ep.dur[lang]||ep.dur.pt}
-function pcAudioSrc(ep){return "assets/podcast/"+ep.slug+"-"+lang+".mp3"}
-function pcKey(ep){return ep.slug+"-"+lang}
+function pcAudioSrc(ep){return "assets/podcast/"+ep.slug+"-"+lang+".mp3"} function pcKey(ep){return ep.slug+"-"+lang}
 function pcStatus(msg){var b=$("pc-play");if(!b)return;var el=$("pc-load-status");if(!el){el=document.createElement("div");el.id="pc-load-status";el.setAttribute("role","status");el.style.cssText="margin-top:8px;font-weight:700;text-align:center";b.parentNode.appendChild(el)}el.textContent=msg||""}
 function pcSetLoading(on){PC.loading=!!on;var el=$("pc-loading");if(el)el.hidden=!on;pcStatus(on?L3("Carregando áudio, aguarde…","Loading audio, please wait…","Cargando audio, espera…"):"");pcUpdateUI()}
 function pcFetchAudioBlob(ep){
@@ -14967,6 +15024,7 @@ function pcDownload(){
     document.body.appendChild(a);a.click();a.remove();
   }).catch(function(){});
 }
+
 function pcFmt(s){
   s=Math.max(0,Math.round(s||0));
   return Math.floor(s/60)+":"+("0"+(s%60)).slice(-2);
@@ -15804,14 +15862,17 @@ function vcWire(audio){
   var salert=$("vc-sound-alert");
   if(salert)salert.addEventListener("click",function(){
     PC.muted=false;audio.muted=false;audio.volume=1;
-    pcPlay(audio);pcMediaSession();
+    pcPlay(audio,true);pcMediaSession();
   });
   $("vc-play").addEventListener("click",function(){pcToggle();pcMediaSession()});
   var big=$("vc-bigplay");
   if(big)big.addEventListener("click",function(){
     /* nunca botão morto: parado em 0:00, o toque sempre tenta tocar
        (inclusive durante o "carregando"); tocando, pausa como antes */
-    if(audio.paused||audio.ended){pcPlay(audio);pcMediaSession()}
+    if(audio.paused||audio.ended){
+      pcPlay(audio,PC.playFailed||!!audio.error||audio.readyState===0);
+      pcMediaSession();
+    }
     else if(!PC.loading){pcToggle();pcMediaSession()}
   });
   $("vc-back").addEventListener("click",function(){
@@ -15868,6 +15929,29 @@ function pcPlayEpisode(i,mode){
     pcScrollTo(mode==="video"?document.querySelector(".vc-stage"):$("pc-now"),
       mode==="video");
     return;
+  }
+  /* o play nasce no clique, antes de navegar e renderizar a página
+     do episódio: no celular, play() chamado depois da renderização
+     pesada perde a força do toque e o episódio abre em 0:00 */
+  var audio=$("pc-audio");
+  if(audio){
+    PC.ep=i;PC.mode=mode;PC.started=true;
+    PC.wantPlay=true;PC.playFailed=false;PC.loading=true;
+    var src=pcAudioSrc(PODCAST_EPISODES[i]);
+    if((audio.getAttribute("src")||"").indexOf(src)<0){
+      audio.src=src;PC.loadedKey=pcKey(PODCAST_EPISODES[i]);PC.fallbackKey="";
+    }
+    if(!PC.muted){audio.muted=false;if(audio.volume===0)audio.volume=1}
+    else audio.muted=true;
+    audio.playbackRate=PC.speed;
+    try{
+      var prime=audio.play();
+      if(prime&&prime.catch)prime.catch(function(err){
+        if(err&&err.name==="NotAllowedError"&&PC.wantPlay){
+          PC.loading=false;PC.playFailed=true;PC.wantPlay=false;pcUpdateUI();
+        }
+      });
+    }catch(e){}
   }
   window.__pcNoScroll=true;
   openPodcast(i,true,mode);
@@ -16231,16 +16315,25 @@ function pcScrollTo(el,instant){
     },260);
   }
 }
-function pcPlay(audio){
+function pcPlay(audio,forceReload){
   if(!audio)return;
+  var wasFailed=PC.playFailed;
   PC.started=true;PC.playFailed=false;PC.wantPlay=true;
   /* o arquivo físico do episódio, sempre presente antes do play:
      play sem src é vídeo sem som. Se o arquivo falhou ao carregar
      (ex.: primeira abertura logo após publicar, com o MP3 ainda
-     propagando), força recarregar em vez de repetir o erro. */
+     propagando) ou o elemento ficou travado em 0:00, recarrega do
+     zero dentro do próprio toque — repetir play() num elemento
+     travado não destrava nada no celular. */
   var src=pcAudioSrc(pcEp());
+  var stuck=forceReload||audio.error||audio.networkState===3||
+    (audio.paused&&audio.readyState===0&&(audio.currentTime||0)===0&&
+     (audio.getAttribute("src")||"").indexOf(src)>=0&&wasFailed);
   if((audio.getAttribute("src")||"").indexOf(src)<0)audio.src=src;
-  else if(audio.error||audio.networkState===3){
+  else if(stuck){
+    try{audio.pause()}catch(e){}
+    audio.removeAttribute("src");
+    try{audio.load()}catch(e){}
     audio.src=src;
     try{audio.load()}catch(e){}
   }
@@ -16265,12 +16358,12 @@ function pcPlay(audio){
         audio.removeEventListener("canplay",retry);
         if(PC.wantPlay&&audio.paused&&!audio.ended){
           /* arquivo físico indisponível (ex.: MP3 ainda propagando):
-       tenta as partes base64 uma vez antes de pedir outro toque */
-    var fbKey=pcKey(pcEp());
-    if((!err||err.name!=="NotAllowedError")&&PC.fallbackKey!==fbKey&&PC.wantPlay){
-      PC.fallbackKey=fbKey;pcLoadParts(audio,pcEp(),fbKey);return;
-    }
-    PC.loading=false;PC.playFailed=true;pcUpdateUI();
+             tenta as partes base64 uma vez antes de pedir outro toque */
+          var fbKey=pcKey(pcEp());
+          if(PC.fallbackKey!==fbKey&&PC.wantPlay){
+            PC.fallbackKey=fbKey;pcLoadParts(audio,pcEp(),fbKey);return;
+          }
+          PC.loading=false;PC.playFailed=true;pcUpdateUI();
         }
       },6000);
       return;
@@ -16298,8 +16391,8 @@ function pcSyncAudio(autoplay){
     var wasPlaying=!audio.paused&&PC.started;
     var at=audio.currentTime||0;
     audio.src=src;
-PC.loadedKey=pcKey(pcEp());
-PC.fallbackKey="";
+    PC.loadedKey=pcKey(pcEp());
+    PC.fallbackKey="";
     if(PC.started&&(wasPlaying||autoplay)){
       audio.addEventListener("loadedmetadata",function restore(){
         audio.removeEventListener("loadedmetadata",restore);
@@ -16354,21 +16447,25 @@ function selectEpisode(i,autoplay){
   if(i===PC.ep&&!autoplay&&PC.rendered){renderPodcast();return}
   PC.ep=i;PC.rendered=true;PC.vcKey="";
   if(autoplay)PC.started=true;
-  PC.loading=false;PC.playFailed=false;PC.wantPlay=!!autoplay;
   var audio=$("pc-audio");
+  /* play já disparado no clique (banner, botão de episódio): a
+     navegação não pode pausar nem apagar a intenção de tocar,
+     senão o episódio abre parado em 0:00 pedindo outro toque. */
+  var primed=!!(PC.wantPlay&&audio&&
+    (audio.getAttribute("src")||"").indexOf(pcAudioSrc(pcEp()))>=0);
+  if(!primed){PC.loading=false;PC.playFailed=false;PC.wantPlay=!!autoplay}
   /* só pausa: limpar o src com load() deixava o elemento em estado
      de erro e o play da primeira abertura morria em 0:00. Quem troca
      o arquivo é o pcSyncAudio/pcPlay, direto para o episódio novo. */
-  if(audio)audio.pause();
+  if(audio&&!primed)audio.pause();
   renderPodcast();
   renderSidebar();
   if(typeof syncHash==="function")syncHash();
   if(autoplay){
     var a=$("pc-audio");
-    PC.loadedKey="";
-PC.fallbackKey="";
-    a.src=pcAudioSrc(pcEp());
-    pcPlay(a);
+    if((a.getAttribute("src")||"").indexOf(pcAudioSrc(pcEp()))<0)
+      a.src=pcAudioSrc(pcEp());
+    if(a.paused)pcPlay(a);else pcUpdateUI();
     pcMediaSession();
   }
 }
@@ -16537,8 +16634,11 @@ function initPodcast(){
   });
   ["playing","canplay"].forEach(function(ev){
     audio.addEventListener(ev,function(){
-      if(ev==="playing"&&!PC.muted){
-        audio.muted=false;if(audio.volume===0)audio.volume=1;
+      if(ev==="playing"){
+        PC.wantPlay=true;
+        if(window.__pcPlayWatch){clearTimeout(window.__pcPlayWatch);
+          window.__pcPlayWatch=null}
+        if(!PC.muted){audio.muted=false;if(audio.volume===0)audio.volume=1}
       }
       PC.loading=false;PC.playFailed=false;pcUpdateUI();
     });
@@ -16582,6 +16682,12 @@ function palIndex(){
     L3("As 57 equivalências como um grafo estilo Obsidian","The 57 equivalences as an Obsidian-style graph","Las 57 equivalencias como un grafo estilo Obsidian"),
     "grafo graph obsidian mapa mental",
     function(){goView("grafo")});
+  add(K.pagina,L3("Mapa mental das pastas","Folder mind map","Mapa mental de las carpetas"),
+    L3("A estrutura inteira: equivalências, system design, EDA, microsserviços, GoF, SRE e Rosetta Cast",
+       "The whole structure: equivalences, system design, EDA, microservices, GoF, SRE and Rosetta Cast",
+       "La estructura entera: equivalencias, system design, EDA, microservicios, GoF, SRE y Rosetta Cast"),
+    "pastas pastas-mapa estrutura mapa mental grafo obsidian folders carpetas contextos subpastas",
+    function(){goView("pastas-mapa")});
   add(K.pagina,L3("Mapa mental dos design patterns (GoF)","Design patterns (GoF) mind map","Mapa mental de los design patterns (GoF)"),
     L3("Os 23 padrões por família: definição, onde brilha e armadilha","The 23 patterns by family: definition, where it shines and the trap","Los 23 patrones por familia: definición, dónde brilla y la trampa"),
     "gof design patterns padroes mapa mental grafo obsidian criacionais estruturais comportamentais singleton factory strategy observer",
@@ -16955,6 +17061,7 @@ function initFeatures(){
   renderHomeDdd();
   renderHomeGof();
   initGofMapa();
+  initPastasMapa();
   document.addEventListener("click",function(e){
     var b=e.target.closest?e.target.closest("[data-rel]"):null;
     if(!b)return;
@@ -17586,6 +17693,7 @@ function buildGofMapa(){
   });
   GOFG.nodes.forEach(function(n){
     var g=el("g",{class:"node "+(n.kind==="pattern"?"svc":"cat"),tabindex:"0",role:"button"},GOFG.nodeLayer);
+    el("circle",{class:"hit",r:n.r+15},g);
     el("circle",{class:"halo",r:n.r+6},g);
     var fill=n.kind==="center"?"#f2c879":GOF_FAM_COLOR[n.fam];
     el("circle",{r:n.r,fill:fill},g);
@@ -17787,6 +17895,7 @@ function selectGofNode(id,center){
   GOFG.sel=id;
   refreshGofState();
   renderGofPanel();
+  if(id&&typeof rcScrollPanel==="function")rcScrollPanel("gof-panel");
   if(id&&center){
     var n=GOFG.byId[id],stage=$("gof-stage");
     var k=Math.max(GOFG.view.k,0.85);
@@ -17835,6 +17944,15 @@ function renderGofPanel(){
     panel.innerHTML=
       '<span class="gp-tag gof-fam'+n.fam+'">'+esc(gofFamName(n.fam))+'</span>'+
       '<h3>'+esc(gofFamName(n.fam))+'</h3>'+
+      '<div class="gp-actions top">'+
+        '<button type="button" class="primary" data-gof-ep="video:'+[12,14,15][n.fam]+'">'+
+          [L3("▶ Vídeo · episódio dos criacionais","▶ Video · creational episode","▶ Video · episodio de los creacionales"),
+           L3("▶ Vídeo · episódio dos estruturais","▶ Video · structural episode","▶ Video · episodio de los estructurales"),
+           L3("▶ Vídeo · episódio dos comportamentais","▶ Video · behavioral episode","▶ Video · episodio de los de comportamiento")][n.fam]+'<span>→</span></button>'+
+        '<button type="button" data-gof-ep="audio:'+[12,14,15][n.fam]+'">'+
+          [L3("🎧 Áudio · episódio dos criacionais","🎧 Audio · creational episode","🎧 Audio · episodio de los creacionales"),
+           L3("🎧 Áudio · episódio dos estruturais","🎧 Audio · structural episode","🎧 Audio · episodio de los estructurales"),
+           L3("🎧 Áudio · episódio dos comportamentais","🎧 Audio · behavioral episode","🎧 Audio · episodio de los de comportamiento")][n.fam]+'<span>→</span></button></div>'+
       '<p class="gof-p">'+esc([
         L3("Como o objeto nasce: quem cria, quantas instâncias, com que montagem.",
            "How the object is born: who creates it, how many instances, with what assembly.",
@@ -17851,15 +17969,6 @@ function renderGofPanel(){
         return '<button type="button" data-gof-node="sd:'+p.sd+'">'+
           '<i style="background:'+GOF_FAM_COLOR[p.fam]+'"></i>'+esc(p.name)+'</button>';
       }).join("")+'</div>'+
-      '<div class="gp-actions">'+
-        '<button type="button" class="primary" data-gof-ep="video:'+[12,14,15][n.fam]+'">'+
-          [L3("▶ Vídeo · episódio dos criacionais","▶ Video · creational episode","▶ Video · episodio de los creacionales"),
-           L3("▶ Vídeo · episódio dos estruturais","▶ Video · structural episode","▶ Video · episodio de los estructurales"),
-           L3("▶ Vídeo · episódio dos comportamentais","▶ Video · behavioral episode","▶ Video · episodio de los de comportamiento")][n.fam]+'<span>→</span></button>'+
-        '<button type="button" data-gof-ep="audio:'+[12,14,15][n.fam]+'">'+
-          [L3("🎧 Áudio · episódio dos criacionais","🎧 Audio · creational episode","🎧 Audio · episodio de los creacionales"),
-           L3("🎧 Áudio · episódio dos estruturais","🎧 Audio · structural episode","🎧 Audio · episodio de los estructurales"),
-           L3("🎧 Áudio · episódio dos comportamentais","🎧 Audio · behavioral episode","🎧 Audio · episodio de los de comportamiento")][n.fam]+'<span>→</span></button></div>'+
       '<button type="button" class="gp-clear" data-gof-clear>'+
         L3("limpar seleção","clear selection","limpiar selección")+'</button>';
   }else{
@@ -17867,9 +17976,21 @@ function renderGofPanel(){
     var rel=Object.keys(GOFG.adj[n.id])
       .filter(function(id){return id.indexOf("sd:")===0})
       .map(function(id){return gofPattern(+id.slice(3))});
+    var epIdx=[12,14,15][p.fam];
     panel.innerHTML=
       '<span class="gp-tag gof-fam'+p.fam+'">'+esc(gofFamName(p.fam))+'</span>'+
       '<h3>'+esc(gofPatternName(p))+'</h3>'+
+      '<div class="gp-actions top">'+
+      '<button type="button" class="primary" data-gof-lesson="'+p.sd+'">'+
+        L3("Abrir a lição animada","Open the animated lesson","Abrir la lección animada")+'<span>→</span></button>'+
+      (epIdx!=null
+        ?'<button type="button" data-gof-ep="video:'+epIdx+'">'+
+          L3("▶ Vídeo · episódio da família","▶ Video · family episode","▶ Video · episodio de la familia")+'<span>→</span></button>'+
+         '<button type="button" data-gof-ep="audio:'+epIdx+'">'+
+          L3("🎧 Áudio · episódio da família","🎧 Audio · family episode","🎧 Audio · episodio de la familia")+'<span>→</span></button>'
+        :'<button type="button" data-gof-go="pastas-mapa">'+
+          L3("Mapa mental das pastas","Folder mind map","Mapa mental de las carpetas")+'<span>→</span></button>')+
+      '</div>'+
       '<p class="gof-p">'+esc(card[0])+'</p>'+
       '<div class="gp-h">'+L3("Quando usar","When to use it","Cuándo usar")+'</div>'+
       '<p class="gof-p">'+esc(card[1])+'</p>'+
@@ -17882,14 +18003,6 @@ function renderGofPanel(){
           return '<button type="button" data-gof-node="sd:'+r.sd+'">'+
             '<i style="background:'+GOF_FAM_COLOR[r.fam]+'"></i>'+esc(r.name)+'</button>';
         }).join("")+'</div>':"")+
-      '<div class="gp-actions">'+
-      '<button type="button" class="primary" data-gof-lesson="'+p.sd+'">'+
-        L3("Abrir a lição animada","Open the animated lesson","Abrir la lección animada")+'<span>→</span></button>'+
-      '<button type="button" data-gof-ep="video:'+[12,14,15][p.fam]+'">'+
-          L3("▶ Vídeo · episódio da família","▶ Video · family episode","▶ Video · episodio de la familia")+'<span>→</span></button>'+
-        '<button type="button" data-gof-ep="audio:'+[12,14,15][p.fam]+'">'+
-          L3("🎧 Áudio · episódio da família","🎧 Audio · family episode","🎧 Audio · episodio de la familia")+'<span>→</span></button>'+
-      '</div>'+
       '<button type="button" class="gp-clear" data-gof-clear>'+
         L3("limpar seleção","clear selection","limpiar selección")+'</button>';
   }
@@ -17904,8 +18017,12 @@ function renderGofPanel(){
   panel.querySelectorAll("[data-gof-ep]").forEach(function(b){
     b.addEventListener("click",function(){
       var p=b.dataset.gofEp.split(":");
-      activateItem(p[0],AREAS[p[0]].items[+(p[1]||12)]);
+      if(typeof pcPlayEpisode==="function")pcPlayEpisode(+p[1],p[0]);
+      else activateItem(p[0],AREAS[p[0]].items[+(p[1]||12)]);
     });
+  });
+  panel.querySelectorAll("[data-gof-go]").forEach(function(b){
+    b.addEventListener("click",function(){goView(b.dataset.gofGo)});
   });
   panel.querySelectorAll("[data-gof-clear]").forEach(function(b){
     b.addEventListener("click",function(){selectGofNode(null,false)});
@@ -17916,18 +18033,18 @@ function renderGofLang(){
   $("gof-title").textContent=L3("Mapa mental dos design patterns (GoF)",
     "Design patterns (GoF) mind map","Mapa mental de los design patterns (GoF)");
   $("gof-lead").innerHTML=L3(
-    "Os <b>23 padrões do GoF</b> como um grafo, no estilo do Obsidian: cada <b>padrão</b> é um nó colorido pela <b>família</b> — criacionais, estruturais e comportamentais — e as linhas ligam a família aos padrões e os <b>padrões parentes</b> entre si. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e <b>clique num padrão</b> para ver definição, quando usar, onde brilha, a armadilha e o link para a lição animada dele.",
-    "The <b>23 GoF patterns</b> as a graph, Obsidian-style: each <b>pattern</b> is a node colored by <b>family</b> — creational, structural and behavioral — and the lines connect families to patterns and <b>related patterns</b> to each other. <b>Drag</b> the nodes, <b>zoom</b>, <b>search</b> a name and <b>click a pattern</b> to see its definition, when to use it, where it shines, the trap and the link to its animated lesson.",
-    "Los <b>23 patrones del GoF</b> como un grafo, en el estilo de Obsidian: cada <b>patrón</b> es un nodo coloreado por la <b>familia</b> — creacionales, estructurales y de comportamiento — y las líneas ligan la familia a los patrones y los <b>patrones parientes</b> entre sí. <b>Arrastra</b> los nodos, haz <b>zoom</b>, <b>busca</b> un nombre y <b>haz clic en un patrón</b> para ver definición, cuándo usar, dónde brilla, la trampa y el link a su lección animada.");
+    "Os <b>23 padrões do GoF</b> como um grafo, no estilo do Obsidian: cada <b>padrão</b> é um nó colorido pela <b>família</b> — criacionais, estruturais e comportamentais — e as linhas ligam a família aos padrões e os <b>padrões parentes</b> entre si. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e <b>clique num padrão</b>: o painel abre com os botões da <b>lição animada</b> e do <b>episódio da família</b> em vídeo e áudio, e logo abaixo a definição, quando usar, onde brilha e a armadilha.",
+    "The <b>23 GoF patterns</b> as a graph, Obsidian-style: each <b>pattern</b> is a node colored by <b>family</b> — creational, structural and behavioral — and the lines connect families to patterns and <b>related patterns</b> to each other. <b>Drag</b> the nodes, <b>zoom</b>, <b>search</b> a name and <b>click a pattern</b>: the panel opens with the <b>animated lesson</b> and <b>family episode</b> buttons in video and audio, and right below its definition, when to use it, where it shines and the trap.",
+    "Los <b>23 patrones del GoF</b> como un grafo, en el estilo de Obsidian: cada <b>patrón</b> es un nodo coloreado por la <b>familia</b> — creacionales, estructurales y de comportamiento — y las líneas ligan la familia a los patrones y los <b>patrones parientes</b> entre sí. <b>Arrastra</b> los nodos, haz <b>zoom</b>, <b>busca</b> un nombre y <b>haz clic en un patrón</b>: el panel abre con los botones de la <b>lección animada</b> y del <b>episodio de la familia</b> en video y audio, y justo debajo la definición, cuándo usar, dónde brilla y la trampa.");
   $("gof-search").placeholder=L3("Buscar no mapa… ex.: singleton, strategy, cache",
     "Search the map… e.g.: singleton, strategy, cache",
     "Buscar en el mapa… ej.: singleton, strategy, caché");
   $("gof-search").setAttribute("aria-label",L3("Buscar no mapa mental GoF",
     "Search the GoF mind map","Buscar en el mapa mental GoF"));
   $("gof-hint").textContent=L3(
-    "arrastar nó ou fundo · roda do mouse / pinça = zoom · clique num padrão = definição, onde brilha e armadilha · clique no fundo = limpar",
-    "drag node or background · mouse wheel / pinch = zoom · click a pattern = definition, where it shines and the trap · click background = clear",
-    "arrastrar nodo o fondo · rueda del mouse / pinza = zoom · clic en un patrón = definición, dónde brilla y la trampa · clic en el fondo = limpiar");
+    "arrastar nó ou fundo · roda do mouse / pinça = zoom · clique num padrão = lição e episódio da família no topo do painel · clique no fundo = limpar",
+    "drag node or background · mouse wheel / pinch = zoom · click a pattern = lesson and family episode at the top of the panel · click background = clear",
+    "arrastrar nodo o fondo · rueda del mouse / pinza = zoom · clic en un patrón = lección y episodio de la familia arriba en el panel · clic en el fondo = limpiar");
   $("gof-reorg").textContent=L3("reorganizar","reorganize","reorganizar");
   $("gof-fit").setAttribute("aria-label",L3("Centralizar o mapa","Center the map","Centrar el mapa"));
   $("gof-note").innerHTML=L3(
@@ -18065,6 +18182,683 @@ function initGofMapa(){
     });
   });
   renderGofLang();
+}
+
+/* ================= mapa mental das pastas =================
+   A estrutura inteira em grafo: pastas na sequência do site (equivalências
+   primeiro, áudio e vídeo no fim) e as subpastas/contextos de cada uma.
+   Clicar numa pasta ou subpasta abre o painel com o que mora nela e os
+   links — lição, mapa ou episódio. Contagens e listas vêm das mesmas
+   fontes das pastas (MODULES, SD, MS_PATTERNS, GOF_PATTERNS, episódios),
+   para o mapa nunca ficar atrás da estrutura. */
+function rcScrollPanel(id){
+  if(window.innerWidth>980)return;
+  var el=$(id);if(!el)return;
+  requestAnimationFrame(function(){
+    el.scrollIntoView({behavior:"auto",block:"start"});
+  });
+}
+var PASTAS_FOLDERS=[
+ {id:"eq",color:"#7fb069",
+  name:["Equivalências nas três nuvens","Equivalences in the three clouds","Equivalencias en las tres nubes"],
+  desc:["O coração do Rosetta Cloud: o mesmo bloco com o nome que ele tem na AWS, na Azure e no Google Cloud — e onde a analogia quebra.",
+        "The heart of Rosetta Cloud: the same block with the name it has on AWS, Azure and Google Cloud — and where the analogy breaks.",
+        "El corazón de Rosetta Cloud: el mismo bloque con el nombre que tiene en AWS, Azure y Google Cloud, y dónde se rompe la analogía."],
+  subs:[{mod:0},{mod:1},{mod:2}]},
+ {id:"sd",color:"#d9b380",
+  name:["System design","System design","System design"],
+  desc:["O bônus que mostra os serviços trabalhando juntos num sistema: fundamentos, escala, armazenamento, mensageria, resiliência e segurança.",
+        "The bonus showing the services working together in a system: fundamentals, scale, storage, messaging, resilience and security.",
+        "El bonus que muestra los servicios trabajando juntos en un sistema: fundamentos, escala, almacenamiento, mensajería, resiliencia y seguridad."],
+  subs:[{sdGroup:0},{sdGroup:1},{sdGroup:2},{sdGroup:3},{sdGroup:4},{sdGroup:5}]},
+ {id:"eda",color:"#3aafa9",
+  name:["Arquitetura EDA","EDA architecture","Arquitectura EDA"],
+  desc:["Eventos de ponta a ponta: coreografia × orquestração, publicar sem perder, contratos e entrega, leitura e operação — e cenários de uso reais.",
+        "Events end to end: choreography × orchestration, publish without losing, contracts and delivery, reading and operations — and real use scenarios.",
+        "Eventos de punta a punta: coreografía × orquestación, publicar sin perder, contratos y entrega, lectura y operación, y escenarios de uso reales."],
+  subs:[{subf:0,group:6},{subf:1,group:6},{subf:2,group:6},{subf:3,group:6},{subf:4,group:6}]},
+ {id:"dist",color:"#7c6bd9",
+  name:["Sistemas Distribuídos e Microsserviços","Distributed systems & microservices","Sistemas distribuidos y microservicios"],
+  desc:["Requisitos, dimensionamento e cálculo de envelope, BFF e APIs, escala e resiliência, consistência, CAP e PACELC — e os protocolos de comunicação.",
+        "Requirements, sizing and back-of-the-envelope, BFF and APIs, scale and resilience, consistency, CAP and PACELC — and the communication protocols.",
+        "Requisitos, dimensionamiento y cálculo de envelope, BFF y APIs, escala y resiliencia, consistencia, CAP y PACELC, y los protocolos de comunicación."],
+  subs:[{subf:5,group:7},{subf:6,group:7},{subf:7,group:7},{subf:8,group:7},{subf:9,group:7},{subf:10,group:7}]},
+ {id:"ms",color:"#38618c",
+  name:["Padrões de microsserviços","Microservices patterns","Patrones de microservicios"],
+  desc:["Os padrões de microsserviços reunidos por contexto — entrada e fronteira, dados e consistência, comunicação e broker, resiliência, migração e operação.",
+        "The microservices patterns gathered by context — entry and boundary, data and consistency, communication and broker, resilience, migration and operations.",
+        "Los patrones de microservicios reunidos por contexto: entrada y frontera, datos y consistencia, comunicación y broker, resiliencia, migración y operación."],
+  subs:[{subf:21,group:12},{subf:22,group:12},{subf:23,group:12},{subf:24,group:12},{subf:25,group:12}]},
+ {id:"auth",color:"#c65d7b",
+  name:["Autenticação e Autorização","Authentication & Authorization","Autenticación y Autorización"],
+  desc:["Quem você é × o que você pode fazer: sessão × token, JWT, OAuth 2.0, OpenID Connect, RBAC × ABAC — e os serviços de identidade nas três nuvens.",
+        "Who you are × what you may do: session × token, JWT, OAuth 2.0, OpenID Connect, RBAC × ABAC — and the identity services in the three clouds.",
+        "Quién eres × qué puedes hacer: sesión × token, JWT, OAuth 2.0, OpenID Connect, RBAC × ABAC, y los servicios de identidad en las tres nubes."],
+  subs:[{subf:11,group:8},{subf:12,group:8}]},
+ {id:"arq",color:"#2f9e8f",
+  name:["Arquitetura de software","Software architecture","Arquitectura de software"],
+  desc:["Os estilos de arquitetura lado a lado — em Camadas, Limpa, Hexagonal, Onion, Vertical Slice, Monolito Modular e CQRS — com onde cada um brilha e onde pesa.",
+        "The architecture styles side by side — Layered, Clean, Hexagonal, Onion, Vertical Slice, Modular Monolith and CQRS — with where each shines and where it weighs.",
+        "Los estilos de arquitectura lado a lado — en Capas, Limpia, Hexagonal, Onion, Vertical Slice, Monolito Modular y CQRS — con dónde brilla y dónde pesa cada uno."],
+  subs:[{subf:13,group:9},{subf:14,group:9}]},
+ {id:"ddd",color:"#c17c3e",
+  name:["Domain-Driven Design","Domain-Driven Design","Domain-Driven Design"],
+  desc:["DDD sem enrolação: conceitos estratégicos, conceitos táticos e o problema real — um e-commerce do requisito ao modelo.",
+        "DDD without the fluff: strategic concepts, tactical concepts and the real problem — an e-commerce from requirement to model.",
+        "DDD sin vueltas: conceptos estratégicos, conceptos tácticos y el problema real, un e-commerce del requisito al modelo."],
+  subs:[{subf:15,group:10},{subf:16,group:10},{subf:17,group:10}]},
+ {id:"gof",color:"#b5651d",
+  name:["Design Patterns (GoF)","Design Patterns (GoF)","Design Patterns (GoF)"],
+  desc:["Os 23 padrões do GoF em três subpastas por família — criacionais, estruturais e comportamentais — mais o guia de decisão e o mapa mental dos padrões.",
+        "The 23 GoF patterns in three subfolders by family — creational, structural and behavioral — plus the decision guide and the patterns mind map.",
+        "Los 23 patrones del GoF en tres subcarpetas por familia — creacionales, estructurales y de comportamiento — más la guía de decisión y el mapa mental de los patrones."],
+  subs:[{gofFam:0},{gofFam:1},{gofFam:2},{guide:true}]},
+ {id:"iaoss",color:"#e8a7c8",
+  name:["IA, open source e observabilidade","AI, open source and observability","IA, open source y observabilidad"],
+  desc:["De volta às equivalências, nas pastas próprias: os serviços de IA, o open source gerenciado e a observabilidade — o nome de cada nuvem.",
+        "Back to equivalences, in their own folders: AI services, managed open source and observability — each cloud's name.",
+        "De vuelta a las equivalencias, en sus carpetas propias: los servicios de IA, el open source gestionado y la observabilidad, el nombre de cada nube."],
+  subs:[{modName:"ai"},{modName:"oss"},{modName:"obs"}]},
+ {id:"sre",color:"#2e7d6b",
+  name:["SRE","SRE","SRE"],
+  desc:["Cuidar do que roda nas nuvens, por contexto: ferramentas (Terraform, Ansible, Helm, GitOps, CI/CD), tipos de deploy (canary, blue-green e o guia) e conceitos SRE (SLI/SLO, toil, postmortem, chaos, incidentes).",
+        "Caring for what runs on the clouds, by context: tools (Terraform, Ansible, Helm, GitOps, CI/CD), deploy types (canary, blue-green and the guide) and SRE concepts (SLI/SLO, toil, postmortem, chaos, incidents).",
+        "Cuidar lo que corre en las nubes, por contexto: herramientas (Terraform, Ansible, Helm, GitOps, CI/CD), tipos de despliegue (canary, blue-green y la guía) y conceptos SRE (SLI/SLO, toil, postmortem, chaos, incidentes)."],
+  subs:[{subf:26,group:13},{subf:27,group:13},{subf:28,group:13}]},
+ {id:"cast",color:"#f2c879",
+  name:["Áudio e vídeo · Rosetta Cast","Audio and video · Rosetta Cast","Audio y video · Rosetta Cast"],
+  desc:["O podcast da Rose e do Peter no fim das pastas, agrupado por tema: cada episódio em vídeo com diagramas que acompanham a narração e em áudio para ouvir no caminho.",
+        "Rose and Peter's podcast at the end of the folders, grouped by topic: every episode in video with diagrams following the narration and in audio for the commute.",
+        "El podcast de Rose y Peter al final de las carpetas, agrupado por tema: cada episodio en video con diagramas que acompañan la narración y en audio para escuchar en el camino."],
+  subs:[{cast:"video"},{cast:"audio"}]}
+];
+var PASTASG={built:false,nodes:[],edges:[],byId:{},adj:{},sel:null,hover:null,
+  view:{x:0,y:0,k:1},alpha:0,raf:0,running:false,searchQ:"",
+  pointers:{},drag:null,pan:null,pinch:null,tween:0,fitted:false};
+function pastasLangIdx(){return lang==="en"?1:lang==="es"?2:0}
+function pastasFolder(id){
+  return PASTAS_FOLDERS.filter(function(f){return f.id===id})[0];
+}
+function pastasModIndex(sub){
+  if(sub.mod!=null)return sub.mod;
+  for(var i=0;i<MODULES.length;i++)if(MODULES[i][sub.modName])return i;
+  return -1;
+}
+function pastasSubName(sub){
+  if(sub.gofFam!=null)return gofFamName(sub.gofFam);
+  if(sub.guide)return L3("Guia · Qual padrão usar?","Guide · Which pattern to use?","Guía · ¿Qué patrón usar?");
+  if(sub.cast)return sub.cast==="video"
+    ?L3("Videocast · vídeo","Videocast · video","Videocast · video")
+    :L3("Podcast · áudio","Podcast · audio","Podcast · audio");
+  if(sub.sdGroup!=null)return locSdGroup(sub.sdGroup);
+  if(sub.subf!=null)return locSdSub(sub.subf);
+  var mi=pastasModIndex(sub);
+  return mi>=0?locModule(mi).name.replace(/^\d+\.\s*/,""):"";
+}
+function pastasSubItems(sub){
+  /* lições da subpasta: [{kind:"sd"|"lesson"|"anim",i,titulo}] */
+  if(sub.gofFam!=null)return GOF_PATTERNS
+    .filter(function(p){return p.fam===sub.gofFam})
+    .map(function(p){return {kind:"sd",i:p.sd,t:p.name}});
+  if(sub.guide)return [{kind:"sd",i:95,t:locSd(95).title}];
+  if(sub.cast)return [];
+  if(sub.sdGroup!=null)return SD_ORDER
+    .filter(function(i){return SD[i].group===sub.sdGroup})
+    .map(function(i){return {kind:"sd",i:i,t:locSd(i).title}});
+  if(sub.subf!=null&&sub.group===12)return MS_PATTERNS
+    .filter(function(p){return p.subf===sub.subf})
+    .map(function(p){return {kind:"sd",i:p.i,t:msTitle(p)}});
+  if(sub.subf!=null)return SD_ORDER
+    .filter(function(i){return SD[i].group===sub.group&&SD[i].subf===sub.subf})
+    .map(function(i){return {kind:"sd",i:i,t:locSd(i).title}});
+  var mi=pastasModIndex(sub);
+  if(mi<0)return [];
+  var loc=locModule(mi);
+  return MODULES[mi].items.map(function(it,ii){
+    return {kind:it.type,i:it.i,
+      t:it.type==="lesson"?titleWithGcp(loc.items[ii].title,it.i):loc.items[ii].title};
+  });
+}
+function pastasFolderCount(f){
+  if(f.id==="eq")return MAP.length+" "+L3("equivalências","equivalences","equivalencias");
+  if(f.id==="ms")return MS_PATTERNS.length+" "+L3("padrões por contexto","patterns by context","patrones por contexto");
+  if(f.id==="gof")return "23 "+L3("padrões + o guia","patterns + the guide","patrones + la guía");
+  if(f.id==="cast")return PODCAST_EPISODES.length+" "+L3("episódios em áudio e vídeo","episodes in audio and video","episodios en audio y video");
+  var seen={},n=0;
+  f.subs.forEach(function(sub){
+    pastasSubItems(sub).forEach(function(it){
+      var k=it.kind+":"+it.i;
+      if(!seen[k]){seen[k]=1;n++}
+    });
+  });
+  return n+" "+L3("lições","lessons","lecciones");
+}
+function pastasNodeName(n){
+  if(n.kind==="center")return "Rosetta Cloud";
+  if(n.kind==="folder")return pastasFolder(n.fid).name[pastasLangIdx()];
+  return pastasSubName(n.sub);
+}
+function buildPastasMapa(){
+  function addNode(n){PASTASG.nodes.push(n);PASTASG.byId[n.id]=n;PASTASG.adj[n.id]={};return n}
+  function addEdge(a,b,kind){
+    if(PASTASG.adj[a][b])return;
+    PASTASG.edges.push({a:a,b:b,kind:kind});
+    PASTASG.adj[a][b]=1;PASTASG.adj[b][a]=1;
+  }
+  addNode({id:"rc",kind:"center",r:17,mass:4,x:0,y:0,vx:0,vy:0});
+  PASTAS_FOLDERS.forEach(function(f,fi){
+    addNode({id:"f:"+f.id,kind:"folder",fid:f.id,fi:fi,r:14,mass:3.2,x:0,y:0,vx:0,vy:0});
+    addEdge("rc","f:"+f.id,"fam");
+    if(fi>0)addEdge("f:"+PASTAS_FOLDERS[fi-1].id,"f:"+f.id,"seq");
+    f.subs.forEach(function(sub,si){
+      addNode({id:"s:"+f.id+":"+si,kind:"sub",fid:f.id,sub:sub,r:8.5,mass:1,x:0,y:0,vx:0,vy:0});
+      addEdge("f:"+f.id,"s:"+f.id+":"+si,"fam");
+    });
+  });
+  /* parentescos entre pastas: o desenho mostra onde um tema conversa com outro */
+  addEdge("f:eda","f:ms","rel");
+  addEdge("f:auth","f:eq","rel");
+  addEdge("f:sre","f:sd","rel");
+  addEdge("f:gof","f:arq","rel");
+  var svg=$("pastas-svg"),NS="http://www.w3.org/2000/svg";
+  function el(tag,attrs,parent){
+    var e=document.createElementNS(NS,tag);
+    for(var k in attrs)e.setAttribute(k,attrs[k]);
+    parent.appendChild(e);return e;
+  }
+  PASTASG.root=el("g",{},svg);
+  PASTASG.edgeLayer=el("g",{},PASTASG.root);
+  PASTASG.nodeLayer=el("g",{},PASTASG.root);
+  PASTASG.edges.forEach(function(e){
+    e.el=el("line",{class:"edge "+(e.kind==="fam"?"cat":"eq")},PASTASG.edgeLayer);
+  });
+  PASTASG.nodes.forEach(function(n){
+    var g=el("g",{class:"node "+(n.kind==="sub"?"svc":"cat"),tabindex:"0",role:"button"},PASTASG.nodeLayer);
+    el("circle",{class:"hit",r:n.r+15},g);
+    el("circle",{class:"halo",r:n.r+6},g);
+    var fill=n.kind==="center"?"#f2c879":pastasFolder(n.fid).color;
+    el("circle",{r:n.r,fill:fill},g);
+    var tx=el("text",{"text-anchor":"middle",y:n.r+14},g);
+    tx.textContent=pastasNodeName(n);
+    n.el=g;n.labelEl=tx;
+    g.addEventListener("pointerdown",function(ev){pastasNodeDown(ev,n)});
+    g.addEventListener("mouseenter",function(){PASTASG.hover=n.id;refreshPastasState()});
+    g.addEventListener("mouseleave",function(){
+      if(PASTASG.hover===n.id){PASTASG.hover=null;refreshPastasState()}
+    });
+    g.addEventListener("focus",function(){PASTASG.hover=n.id;refreshPastasState()});
+    g.addEventListener("blur",function(){
+      if(PASTASG.hover===n.id){PASTASG.hover=null;refreshPastasState()}
+    });
+    g.addEventListener("keydown",function(ev){
+      if(ev.key==="Enter"||ev.key===" "){
+        ev.preventDefault();selectPastasNode(n.id,true);
+      }
+    });
+  });
+  seedPastasMapa();
+  for(var i=0;i<340;i++)tickPastasMapa(0.9);
+  PASTASG.built=true;
+  renderPastasLang();
+  drawPastasMapa();
+}
+function seedPastasMapa(){
+  PASTAS_FOLDERS.forEach(function(f,fi){
+    var n=PASTASG.byId["f:"+f.id];
+    var ang=(fi/PASTAS_FOLDERS.length)*Math.PI*2-Math.PI/2;
+    n.x=Math.cos(ang)*470;n.y=Math.sin(ang)*350;n.vx=0;n.vy=0;
+    f.subs.forEach(function(sub,si){
+      var sn=PASTASG.byId["s:"+f.id+":"+si];
+      var a2=ang+(si-(f.subs.length-1)/2)*0.34;
+      var dist=128+((si*41)%56);
+      sn.x=n.x+Math.cos(a2)*dist;sn.y=n.y+Math.sin(a2)*dist*0.85;sn.vx=0;sn.vy=0;
+    });
+  });
+}
+function tickPastasMapa(alpha){
+  var nodes=PASTASG.nodes,i,j,a,b,dx,dy,d2,d,f;
+  for(i=0;i<nodes.length;i++){
+    a=nodes[i];
+    for(j=i+1;j<nodes.length;j++){
+      b=nodes[j];
+      dx=a.x-b.x;dy=a.y-b.y;d2=dx*dx+dy*dy;
+      if(d2<1){dx=Math.random()-0.5;dy=Math.random()-0.5;d2=1}
+      if(d2>260000)continue;
+      d=Math.sqrt(d2);
+      f=(a.kind!=="sub"&&b.kind!=="sub"?30000:
+         a.kind!=="sub"||b.kind!=="sub"?6200:3800)/d2*alpha;
+      if(f>2.4)f=2.4;
+      dx=dx/d*f;dy=dy/d*f;
+      a.vx+=dx/a.mass;a.vy+=dy/a.mass;
+      b.vx-=dx/b.mass;b.vy-=dy/b.mass;
+    }
+  }
+  PASTASG.edges.forEach(function(e){
+    var A=PASTASG.byId[e.a],B=PASTASG.byId[e.b];
+    var rest=e.kind==="seq"?250:e.kind==="rel"?330:
+      (A.kind==="center"||B.kind==="center"?300:128);
+    var k=e.kind==="fam"?0.03:0.008;
+    dx=B.x-A.x;dy=B.y-A.y;d=Math.sqrt(dx*dx+dy*dy)||1;
+    f=(d-rest)*k*alpha;
+    dx=dx/d*f;dy=dy/d*f;
+    A.vx+=dx/A.mass;A.vy+=dy/A.mass;
+    B.vx-=dx/B.mass;B.vy-=dy/B.mass;
+  });
+  nodes.forEach(function(n){
+    var grav=n.kind==="sub"?0.008:0.005;
+    n.vx+=(-n.x)*grav*alpha/n.mass;
+    n.vy+=(-n.y)*(grav+0.002)*alpha/n.mass;
+    if(n.fx!=null){n.x=n.fx;n.y=n.fy;n.vx=0;n.vy=0;return}
+    n.vx*=0.82;n.vy*=0.82;
+    var sp=Math.sqrt(n.vx*n.vx+n.vy*n.vy);
+    if(sp>14){n.vx=n.vx/sp*14;n.vy=n.vy/sp*14}
+    n.x+=n.vx;n.y+=n.vy;
+  });
+}
+function drawPastasMapa(){
+  var v=PASTASG.view;
+  PASTASG.root.setAttribute("transform","translate("+v.x+","+v.y+") scale("+v.k+")");
+  $("pastas-stage").classList.toggle("labels-off",v.k<0.55);
+  PASTASG.edges.forEach(function(e){
+    var A=PASTASG.byId[e.a],B=PASTASG.byId[e.b];
+    e.el.setAttribute("x1",A.x);e.el.setAttribute("y1",A.y);
+    e.el.setAttribute("x2",B.x);e.el.setAttribute("y2",B.y);
+  });
+  PASTASG.nodes.forEach(function(n){
+    n.el.setAttribute("transform","translate("+n.x+","+n.y+")");
+  });
+}
+function pastasFrame(){
+  if(!PASTASG.running)return;
+  if(PASTASG.alpha>0.004||PASTASG.drag){
+    tickPastasMapa(Math.max(PASTASG.alpha,0.12));
+    PASTASG.alpha*=0.985;
+    drawPastasMapa();
+  }
+  PASTASG.raf=requestAnimationFrame(pastasFrame);
+}
+function reheatPastas(a){
+  if(GRAFO_REDUCED){
+    for(var i=0;i<60;i++)tickPastasMapa(0.5);
+    drawPastasMapa();return;
+  }
+  PASTASG.alpha=Math.max(PASTASG.alpha,a||0.5);
+}
+function enterPastasMapa(){
+  if(!PASTASG.built)buildPastasMapa();
+  PASTASG.running=true;
+  if(!PASTASG.fitted){fitPastasMapa(false);PASTASG.fitted=true;
+    setTimeout(function(){if(PASTASG.running&&!PASTASG.sel)fitPastasMapa(true)},550)}
+  cancelAnimationFrame(PASTASG.raf);
+  if(!GRAFO_REDUCED)PASTASG.raf=requestAnimationFrame(pastasFrame);
+  drawPastasMapa();
+}
+function pausePastasMapa(){
+  PASTASG.running=false;
+  cancelAnimationFrame(PASTASG.raf);
+}
+function pastasMatches(n){
+  var q=PASTASG.searchQ;
+  if(!q)return false;
+  var hay=pastasNodeName(n);
+  if(n.kind==="folder")hay+=" "+pastasFolder(n.fid).desc.join(" ");
+  if(n.kind==="sub")hay+=" "+pastasFolder(n.fid).name.join(" ")+" "+
+    pastasSubItems(n.sub).map(function(it){return it.t}).join(" ");
+  return rcNorm(hay).indexOf(rcNorm(q))>=0;
+}
+function refreshPastasState(){
+  var focus=null;
+  if(PASTASG.sel){
+    focus={};focus[PASTASG.sel]=1;
+    Object.keys(PASTASG.adj[PASTASG.sel]).forEach(function(nb){focus[nb]=1});
+  }else if(PASTASG.hover){
+    focus={};focus[PASTASG.hover]=1;
+    Object.keys(PASTASG.adj[PASTASG.hover]).forEach(function(nb){focus[nb]=1});
+  }else if(PASTASG.searchQ){
+    focus={};
+    PASTASG.nodes.forEach(function(n){
+      if(pastasMatches(n)){focus[n.id]=1;
+        Object.keys(PASTASG.adj[n.id]).forEach(function(nb){focus[nb]=1})}
+    });
+  }
+  PASTASG.nodes.forEach(function(n){
+    n.el.classList.toggle("dim",!!focus&&!focus[n.id]);
+    n.el.classList.toggle("hot",!!focus&&!!focus[n.id]);
+    n.el.classList.toggle("sel",PASTASG.sel===n.id);
+  });
+  PASTASG.edges.forEach(function(e){
+    var hot=!!focus&&focus[e.a]&&focus[e.b];
+    e.el.classList.toggle("hot",hot);
+    e.el.classList.toggle("dim",!!focus&&!hot);
+  });
+}
+function fitPastasMapa(animate){
+  var stage=$("pastas-stage"),w=stage.clientWidth,h=stage.clientHeight;
+  if(!w||!h)return;
+  var minX=1e9,minY=1e9,maxX=-1e9,maxY=-1e9;
+  PASTASG.nodes.forEach(function(n){
+    minX=Math.min(minX,n.x-n.r-58);maxX=Math.max(maxX,n.x+n.r+58);
+    minY=Math.min(minY,n.y-n.r-32);maxY=Math.max(maxY,n.y+n.r+44);
+  });
+  var k=Math.min(w/(maxX-minX),h/(maxY-minY),1.1);
+  tweenPastasMapa(w/2-(minX+maxX)/2*k,h/2-(minY+maxY)/2*k,k,animate);
+}
+function tweenPastasMapa(x,y,k,animate){
+  cancelAnimationFrame(PASTASG.tween);
+  if(!animate||GRAFO_REDUCED){
+    PASTASG.view={x:x,y:y,k:k};drawPastasMapa();return;
+  }
+  var from={x:PASTASG.view.x,y:PASTASG.view.y,k:PASTASG.view.k},t0=performance.now();
+  function step(now){
+    var p=Math.min(1,(now-t0)/420),e=1-Math.pow(1-p,3);
+    PASTASG.view={x:from.x+(x-from.x)*e,y:from.y+(y-from.y)*e,k:from.k+(k-from.k)*e};
+    drawPastasMapa();
+    if(p<1)PASTASG.tween=requestAnimationFrame(step);
+  }
+  PASTASG.tween=requestAnimationFrame(step);
+}
+function selectPastasNode(id,center){
+  PASTASG.sel=id;
+  refreshPastasState();
+  renderPastasPanel();
+  if(id&&center){
+    var n=PASTASG.byId[id],stage=$("pastas-stage");
+    var k=Math.max(PASTASG.view.k,0.8);
+    tweenPastasMapa(stage.clientWidth/2-n.x*k,stage.clientHeight/2-n.y*k,k,true);
+  }
+  if(id)rcScrollPanel("pastas-panel");
+}
+function pastasActionsHtml(actions){
+  if(!actions.length)return "";
+  return '<div class="gp-actions top">'+actions.map(function(a){
+    return '<button type="button"'+(a.primary?' class="primary"':"")+
+      ' data-pastas-act="'+a.act+'">'+a.label+'<span>→</span></button>';
+  }).join("")+'</div>';
+}
+function pastasFolderActions(f){
+  var L=L3;
+  switch(f.id){
+    case "eq":return [
+      {act:"view:mapa",primary:true,label:L("Abrir o mapa das 3 nuvens","Open the three-cloud map","Abrir el mapa de las 3 nubes")},
+      {act:"view:grafo",label:L("Mapa mental das equivalências","Equivalence mind map","Mapa mental de las equivalencias")},
+      {act:"view:tabela",label:L("Tabela completa","Full table","Tabla completa")}];
+    case "gof":return [
+      {act:"view:gof-mapa",primary:true,label:L("Mapa mental dos design patterns","Design patterns mind map","Mapa mental de los design patterns")},
+      {act:"lesson:sd:95",label:L("Qual padrão usar? O guia","Which pattern to use? The guide","¿Qué patrón usar? La guía")}];
+    case "cast":return [
+      {act:"ep:video:"+(PODCAST_EPISODES.length-1),primary:true,
+       label:L("▶ Vídeo · episódio novo","▶ Video · new episode","▶ Video · episodio nuevo")},
+      {act:"area:video",label:L("▶ Todos os episódios em vídeo","▶ All episodes in video","▶ Todos los episodios en video")},
+      {act:"area:audio",label:L("🎧 Todos os episódios em áudio","🎧 All episodes in audio","🎧 Todos los episodios en audio")}];
+    case "eda":return [
+      {act:"lesson:sd:12",primary:true,label:L("Abrir a primeira lição","Open the first lesson","Abrir la primera lección")},
+      {act:"ep:video:13",label:L("▶ Vídeo · Arquitetura EDA","▶ Video · EDA architecture","▶ Video · Arquitectura EDA")},
+      {act:"ep:audio:13",label:L("🎧 Áudio · Arquitetura EDA","🎧 Audio · EDA architecture","🎧 Audio · Arquitectura EDA")}];
+    case "arq":return [
+      {act:"lesson:sd:54",primary:true,label:L("Abrir a primeira lição","Open the first lesson","Abrir la primera lección")},
+      {act:"ep:video:5",label:L("▶ Vídeo · especial Vertical Slice","▶ Video · Vertical Slice special","▶ Video · especial Vertical Slice")},
+      {act:"ep:audio:5",label:L("🎧 Áudio · especial Vertical Slice","🎧 Audio · Vertical Slice special","🎧 Audio · especial Vertical Slice")}];
+    case "ddd":return [
+      {act:"lesson:sd:62",primary:true,label:L("Abrir a primeira lição","Open the first lesson","Abrir la primera lección")},
+      {act:"ep:video:6",label:L("▶ Vídeo · DDD sem enrolação","▶ Video · DDD without the fluff","▶ Video · DDD sin vueltas")},
+      {act:"ep:audio:6",label:L("🎧 Áudio · DDD sem enrolação","🎧 Audio · DDD without the fluff","🎧 Audio · DDD sin vueltas")}];
+    case "sre":return [
+      {act:"lesson:sd:109",primary:true,label:L("Abrir a primeira lição","Open the first lesson","Abrir la primera lección")},
+      {act:"ep:video:23",label:L("▶ Vídeo · Canary ou blue-green?","▶ Video · Canary or blue-green?","▶ Video · ¿Canary o blue-green?")},
+      {act:"ep:audio:23",label:L("🎧 Áudio · Canary ou blue-green?","🎧 Audio · Canary or blue-green?","🎧 Audio · ¿Canary o blue-green?")}];
+    default:
+      var first=pastasSubItems(f.subs[0])[0];
+      return first?[{act:"lesson:"+first.kind+":"+first.i,primary:true,
+        label:L("Abrir a primeira lição","Open the first lesson","Abrir la primera lección")}]:[];
+  }
+}
+function renderPastasPanel(){
+  var panel=$("pastas-panel");if(!panel)return;
+  var n=PASTASG.sel?PASTASG.byId[PASTASG.sel]:null;
+  if(!n||n.kind==="center"){
+    panel.innerHTML=
+      '<span class="gp-tag">'+L3("A estrutura inteira","The whole structure","La estructura entera")+'</span>'+
+      '<h3>'+L3("As pastas, na sequência","The folders, in sequence","Las carpetas, en secuencia")+'</h3>'+
+      '<p class="gof-p">'+L3(
+        "<b>Equivalências</b> primeiro — o coração —, depois o bônus por conceito e, no fim, o <b>áudio e vídeo</b>. <b>Clique numa pasta ou subpasta</b>: aqui aparecem o que mora nela, as lições e os botões para abrir lição, mapa ou episódio.",
+        "<b>Equivalences</b> first — the heart — then the bonus by concept and, at the end, <b>audio and video</b>. <b>Click a folder or subfolder</b>: what lives in it, its lessons and the buttons to open a lesson, map or episode show up here.",
+        "<b>Equivalencias</b> primero — el corazón —, después el bonus por concepto y, al final, el <b>audio y video</b>. <b>Haz clic en una carpeta o subcarpeta</b>: aquí aparecen lo que vive en ella, las lecciones y los botones para abrir lección, mapa o episodio.")+'</p>'+
+      '<div class="gp-actions top">'+
+      '<button type="button" class="primary" data-pastas-act="view:grafo">'+
+        L3("Mapa mental das equivalências","Equivalence mind map","Mapa mental de las equivalencias")+'<span>→</span></button>'+
+      '<button type="button" data-pastas-act="view:gof-mapa">'+
+        L3("Mapa mental dos design patterns (GoF)","Design patterns (GoF) mind map","Mapa mental de los design patterns (GoF)")+'<span>→</span></button>'+
+      '</div>'+
+      '<div class="gp-h">'+L3("Na ordem do site","In the site's order","En el orden del sitio")+'</div>'+
+      '<div class="gp-eq">'+PASTAS_FOLDERS.map(function(f,fi){
+        return '<button type="button" data-pastas-node="f:'+f.id+'">'+
+          '<i style="background:'+f.color+'"></i>'+(fi+1)+". "+
+          esc(f.name[pastasLangIdx()])+'</button>';
+      }).join("")+'</div>';
+  }else if(n.kind==="folder"){
+    var f=pastasFolder(n.fid);
+    panel.innerHTML=
+      '<span class="gp-tag">'+L3("Pasta","Folder","Carpeta")+" "+(n.fi+1)+" / "+PASTAS_FOLDERS.length+'</span>'+
+      '<h3>'+esc(f.name[pastasLangIdx()])+'</h3>'+
+      '<p class="gp-sub">'+esc(pastasFolderCount(f))+'</p>'+
+      pastasActionsHtml(pastasFolderActions(f))+
+      '<p class="gof-p">'+esc(f.desc[pastasLangIdx()])+'</p>'+
+      '<div class="gp-h">'+L3("Subpastas e contextos","Subfolders and contexts","Subcarpetas y contextos")+'</div>'+
+      '<div class="gp-eq">'+f.subs.map(function(sub,si){
+        return '<button type="button" data-pastas-node="s:'+f.id+":"+si+'">'+
+          '<i style="background:'+f.color+'"></i>'+esc(pastasSubName(sub))+'</button>';
+      }).join("")+'</div>'+
+      '<button type="button" class="gp-clear" data-pastas-clear>'+
+        L3("limpar seleção","clear selection","limpiar selección")+'</button>';
+  }else{
+    var f2=pastasFolder(n.fid),items=pastasSubItems(n.sub);
+    var actions=[];
+    if(n.sub.cast){
+      actions=[
+        {act:"ep:"+n.sub.cast+":"+(PODCAST_EPISODES.length-1),primary:true,
+         label:n.sub.cast==="video"
+           ?L3("▶ Vídeo · episódio novo","▶ Video · new episode","▶ Video · episodio nuevo")
+           :L3("🎧 Áudio · episódio novo","🎧 Audio · new episode","🎧 Audio · episodio nuevo")},
+        {act:"area:"+n.sub.cast,
+         label:n.sub.cast==="video"
+           ?L3("▶ Todos os episódios em vídeo","▶ All episodes in video","▶ Todos los episodios en video")
+           :L3("🎧 Todos os episódios em áudio","🎧 All episodes in audio","🎧 Todos los episodios en audio")}];
+    }else if(n.sub.gofFam!=null){
+      var ep=[12,14,15][n.sub.gofFam];
+      actions=[
+        {act:"view:gof-mapa",primary:true,
+         label:L3("Mapa mental dos design patterns","Design patterns mind map","Mapa mental de los design patterns")},
+        {act:"ep:video:"+ep,label:L3("▶ Vídeo · episódio da família","▶ Video · family episode","▶ Video · episodio de la familia")},
+        {act:"ep:audio:"+ep,label:L3("🎧 Áudio · episódio da família","🎧 Audio · family episode","🎧 Audio · episodio de la familia")}];
+    }else if(items.length){
+      actions=[{act:"lesson:"+items[0].kind+":"+items[0].i,primary:true,
+        label:L3("Abrir a primeira lição","Open the first lesson","Abrir la primera lección")}];
+    }
+    panel.innerHTML=
+      '<span class="gp-tag">'+esc(f2.name[pastasLangIdx()])+'</span>'+
+      '<h3>'+esc(pastasSubName(n.sub))+'</h3>'+
+      '<p class="gp-sub">'+(n.sub.cast
+        ?PODCAST_EPISODES.length+" "+L3("episódios","episodes","episodios")
+        :items.length+" "+L3("lições","lessons","lecciones"))+'</p>'+
+      pastasActionsHtml(actions)+
+      (items.length
+        ?'<div class="gp-h">'+L3("Lições desta subpasta","Lessons in this subfolder","Lecciones de esta subcarpeta")+'</div>'+
+         '<div class="gp-lessons">'+items.map(function(it){
+           return '<button type="button" data-pastas-act="lesson:'+it.kind+":"+it.i+'">'+
+             '<span>'+esc(it.t)+'</span><span aria-hidden="true">→</span></button>';
+         }).join("")+'</div>'
+        :'<p class="gof-p">'+L3(
+           "Os episódios ficam agrupados por tema, na sequência das pastas — a numeração T1·E1 em diante continua a mesma no vídeo e no áudio.",
+           "Episodes are grouped by topic, in the folders' sequence — the S1·E1 numbering stays the same in video and audio.",
+           "Los episodios quedan agrupados por tema, en la secuencia de las carpetas: la numeración T1·E1 en adelante sigue igual en video y audio.")+'</p>')+
+      '<button type="button" class="gp-clear" data-pastas-clear>'+
+        L3("limpar seleção","clear selection","limpiar selección")+'</button>';
+  }
+  panel.querySelectorAll("[data-pastas-node]").forEach(function(b){
+    b.addEventListener("click",function(){selectPastasNode(b.dataset.pastasNode,true)});
+  });
+  panel.querySelectorAll("[data-pastas-act]").forEach(function(b){
+    b.addEventListener("click",function(){
+      var parts=b.dataset.pastasAct.split(":");
+      if(parts[0]==="view")goView(parts[1]);
+      else if(parts[0]==="area")goArea(parts[1]);
+      else if(parts[0]==="ep"&&typeof pcPlayEpisode==="function")
+        pcPlayEpisode(+parts[2],parts[1]);
+      else if(parts[0]==="lesson"){
+        var kind=parts[1],i=+parts[2];
+        if(kind==="sd"){goView("systemdesign");openSdLesson(i,false);scrollToSdLesson()}
+        else if(kind==="lesson"){cur.lesson=i;cur.step=0;renderLesson();goView("aprender")}
+        else goView("animacao");
+      }
+    });
+  });
+  panel.querySelectorAll("[data-pastas-clear]").forEach(function(b){
+    b.addEventListener("click",function(){selectPastasNode(null,false)});
+  });
+}
+function renderPastasLang(){
+  if(!$("pastas-title"))return;
+  $("pastas-title").textContent=L3("Mapa mental das pastas","Folder mind map","Mapa mental de las carpetas");
+  $("pastas-lead").innerHTML=L3(
+    "A <b>estrutura inteira do Rosetta Cloud</b> como um grafo, na sequência das pastas: <b>equivalências</b> primeiro — o coração —, depois o bônus de <b>system design, EDA, sistemas distribuídos, padrões de microsserviços por contexto, autenticação, arquitetura de software, DDD e Design Patterns (GoF)</b>, as pastas de <b>IA, open source e observabilidade</b>, <b>SRE</b> e, no fim, o <b>áudio e vídeo</b> do Rosetta Cast. <b>Clique numa pasta ou subpasta</b>: o painel mostra o que mora nela e os botões para abrir a lição, o mapa ou o episódio.",
+    "The <b>whole Rosetta Cloud structure</b> as a graph, in the folders' sequence: <b>equivalences</b> first — the heart — then the bonus of <b>system design, EDA, distributed systems, microservices patterns by context, authentication, software architecture, DDD and Design Patterns (GoF)</b>, the <b>AI, open source and observability</b> folders, <b>SRE</b> and, at the end, Rosetta Cast <b>audio and video</b>. <b>Click a folder or subfolder</b>: the panel shows what lives in it and the buttons to open the lesson, map or episode.",
+    "La <b>estructura entera de Rosetta Cloud</b> como un grafo, en la secuencia de las carpetas: <b>equivalencias</b> primero — el corazón —, después el bonus de <b>system design, EDA, sistemas distribuidos, patrones de microservicios por contexto, autenticación, arquitectura de software, DDD y Design Patterns (GoF)</b>, las carpetas de <b>IA, open source y observabilidad</b>, <b>SRE</b> y, al final, el <b>audio y video</b> de Rosetta Cast. <b>Haz clic en una carpeta o subcarpeta</b>: el panel muestra lo que vive en ella y los botones para abrir la lección, el mapa o el episodio.");
+  $("pastas-search").placeholder=L3(
+    "Buscar pasta… ex.: saga, protocolos, criacionais, sre",
+    "Search folders… e.g.: saga, protocols, creational, sre",
+    "Buscar carpeta… ej.: saga, protocolos, creacionales, sre");
+  $("pastas-search").setAttribute("aria-label",L3(
+    "Buscar no mapa mental das pastas","Search the folder mind map","Buscar en el mapa mental de las carpetas"));
+  $("pastas-hint").textContent=L3(
+    "arrastar nó ou fundo · roda do mouse / pinça = zoom · clique numa pasta = o que mora nela e os links · clique no fundo = limpar",
+    "drag node or background · mouse wheel / pinch = zoom · click a folder = what lives in it and the links · click background = clear",
+    "arrastrar nodo o fondo · rueda del mouse / pinza = zoom · clic en una carpeta = lo que vive en ella y los links · clic en el fondo = limpiar");
+  $("pastas-reorg").textContent=L3("reorganizar","reorganize","reorganizar");
+  $("pastas-fit").setAttribute("aria-label",L3("Centralizar o mapa","Center the map","Centrar el mapa"));
+  $("pastas-note").innerHTML=L3(
+    "<b>Como ler o desenho:</b> os nós maiores são as <b>pastas</b>, ligados em sequência na ordem em que aparecem no site; os menores são as <b>subpastas e contextos</b> de cada uma — os cinco contextos de microsserviços, as três famílias do GoF, os três contextos de SRE. A equivalência entre nuvens é a primeira pasta e o coração; o resto é o bônus que mostra como usar esses serviços num sistema.",
+    "<b>How to read the drawing:</b> the bigger nodes are the <b>folders</b>, linked in sequence in the order they appear on the site; the smaller ones are each folder's <b>subfolders and contexts</b> — the five microservices contexts, the three GoF families, the three SRE contexts. Cloud equivalence is the first folder and the heart; the rest is the bonus showing how to use those services in a system.",
+    "<b>Cómo leer el dibujo:</b> los nodos mayores son las <b>carpetas</b>, ligadas en secuencia en el orden en que aparecen en el sitio; los menores son las <b>subcarpetas y contextos</b> de cada una: los cinco contextos de microservicios, las tres familias del GoF, los tres contextos de SRE. La equivalencia entre nubes es la primera carpeta y el corazón; el resto es el bonus que muestra cómo usar esos servicios en un sistema.");
+  if(PASTASG.built){
+    PASTASG.nodes.forEach(function(n){
+      n.labelEl.textContent=pastasNodeName(n);
+      n.el.setAttribute("aria-label",pastasNodeName(n));
+    });
+    renderPastasPanel();
+    refreshPastasState();
+  }
+}
+function pastasScreenToWorld(ev){
+  var r=$("pastas-svg").getBoundingClientRect(),v=PASTASG.view;
+  return {x:(ev.clientX-r.left-v.x)/v.k,y:(ev.clientY-r.top-v.y)/v.k};
+}
+function pastasNodeDown(ev,n){
+  ev.preventDefault();ev.stopPropagation();
+  var w=pastasScreenToWorld(ev);
+  PASTASG.pointers[ev.pointerId]={x:ev.clientX,y:ev.clientY};
+  PASTASG.drag={node:n,dx:n.x-w.x,dy:n.y-w.y,moved:false,sx:ev.clientX,sy:ev.clientY};
+  n.fx=n.x;n.fy=n.y;
+  try{$("pastas-svg").setPointerCapture(ev.pointerId)}catch(e){}
+  reheatPastas(0.35);
+}
+function initPastasMapa(){
+  var svg=$("pastas-svg");if(!svg)return;
+  svg.addEventListener("pointerdown",function(ev){
+    PASTASG.pointers[ev.pointerId]={x:ev.clientX,y:ev.clientY};
+    var ids=Object.keys(PASTASG.pointers);
+    if(ids.length===2){
+      var a=PASTASG.pointers[ids[0]],b=PASTASG.pointers[ids[1]];
+      PASTASG.pinch={d:Math.hypot(a.x-b.x,a.y-b.y),k:PASTASG.view.k,
+        cx:(a.x+b.x)/2,cy:(a.y+b.y)/2,vx:PASTASG.view.x,vy:PASTASG.view.y};
+      PASTASG.pan=null;
+      if(PASTASG.drag){PASTASG.drag.node.fx=null;PASTASG.drag.node.fy=null;PASTASG.drag=null}
+    }else if(!PASTASG.drag){
+      PASTASG.pan={x:ev.clientX,y:ev.clientY,vx:PASTASG.view.x,vy:PASTASG.view.y,moved:false};
+      svg.classList.add("panning");
+    }
+    try{svg.setPointerCapture(ev.pointerId)}catch(e){}
+  });
+  svg.addEventListener("pointermove",function(ev){
+    if(!PASTASG.pointers[ev.pointerId])return;
+    PASTASG.pointers[ev.pointerId]={x:ev.clientX,y:ev.clientY};
+    if(PASTASG.pinch){
+      var ids=Object.keys(PASTASG.pointers);
+      if(ids.length<2)return;
+      var a=PASTASG.pointers[ids[0]],b=PASTASG.pointers[ids[1]];
+      var d=Math.hypot(a.x-b.x,a.y-b.y);
+      var r=svg.getBoundingClientRect();
+      var k=Math.max(0.25,Math.min(2.6,PASTASG.pinch.k*d/Math.max(1,PASTASG.pinch.d)));
+      var cx=PASTASG.pinch.cx-r.left,cy=PASTASG.pinch.cy-r.top;
+      PASTASG.view={k:k,x:cx-(cx-PASTASG.pinch.vx)*(k/PASTASG.pinch.k),
+                   y:cy-(cy-PASTASG.pinch.vy)*(k/PASTASG.pinch.k)};
+      drawPastasMapa();return;
+    }
+    if(PASTASG.drag){
+      var w=pastasScreenToWorld(ev),n=PASTASG.drag.node;
+      if(Math.hypot(ev.clientX-PASTASG.drag.sx,ev.clientY-PASTASG.drag.sy)>4)
+        PASTASG.drag.moved=true;
+      n.fx=w.x+PASTASG.drag.dx;n.fy=w.y+PASTASG.drag.dy;
+      n.x=n.fx;n.y=n.fy;
+      reheatPastas(0.3);drawPastasMapa();return;
+    }
+    if(PASTASG.pan){
+      var dx=ev.clientX-PASTASG.pan.x,dy=ev.clientY-PASTASG.pan.y;
+      if(Math.hypot(dx,dy)>4)PASTASG.pan.moved=true;
+      PASTASG.view.x=PASTASG.pan.vx+dx;PASTASG.view.y=PASTASG.pan.vy+dy;
+      drawPastasMapa();
+    }
+  });
+  function endPointer(ev){
+    delete PASTASG.pointers[ev.pointerId];
+    if(PASTASG.pinch&&Object.keys(PASTASG.pointers).length<2)PASTASG.pinch=null;
+    if(PASTASG.drag){
+      var n=PASTASG.drag.node,moved=PASTASG.drag.moved;
+      n.fx=null;n.fy=null;PASTASG.drag=null;
+      if(!moved)selectPastasNode(n.id,false);
+      reheatPastas(0.25);
+    }else if(PASTASG.pan){
+      if(!PASTASG.pan.moved)selectPastasNode(null,false);
+      PASTASG.pan=null;svg.classList.remove("panning");
+    }
+  }
+  svg.addEventListener("pointerup",endPointer);
+  svg.addEventListener("pointercancel",endPointer);
+  svg.addEventListener("wheel",function(ev){
+    ev.preventDefault();
+    var r=svg.getBoundingClientRect(),v=PASTASG.view;
+    var k=Math.max(0.25,Math.min(2.6,v.k*(ev.deltaY<0?1.12:0.89)));
+    var cx=ev.clientX-r.left,cy=ev.clientY-r.top;
+    PASTASG.view={k:k,x:cx-(cx-v.x)*(k/v.k),y:cy-(cy-v.y)*(k/v.k)};
+    drawPastasMapa();
+  },{passive:false});
+  function zoomStep(f){
+    var stage=$("pastas-stage"),v=PASTASG.view;
+    var k=Math.max(0.25,Math.min(2.6,v.k*f));
+    var cx=stage.clientWidth/2,cy=stage.clientHeight/2;
+    tweenPastasMapa(cx-(cx-v.x)*(k/v.k),cy-(cy-v.y)*(k/v.k),k,true);
+  }
+  $("pastas-zoom-in").addEventListener("click",function(){zoomStep(1.25)});
+  $("pastas-zoom-out").addEventListener("click",function(){zoomStep(0.8)});
+  $("pastas-fit").addEventListener("click",function(){fitPastasMapa(true)});
+  $("pastas-reorg").addEventListener("click",function(){
+    PASTASG.nodes.forEach(function(n){n.fx=null;n.fy=null});
+    seedPastasMapa();reheatPastas(0.9);
+    setTimeout(function(){fitPastasMapa(true)},GRAFO_REDUCED?0:650);
+  });
+  $("pastas-search").addEventListener("input",function(){
+    if(!PASTASG.built)buildPastasMapa();
+    PASTASG.searchQ=this.value.trim();
+    refreshPastasState();
+  });
+  $("pastas-search").addEventListener("keydown",function(ev){
+    if(ev.key!=="Enter")return;
+    if(!PASTASG.built)buildPastasMapa();
+    var hit=PASTASG.nodes.filter(function(n){
+      return n.kind!=="center"&&pastasMatches(n);
+    })[0];
+    if(hit)selectPastasNode(hit.id,true);
+  });
+  renderPastasLang();
 }
 
 /* pasta Design Patterns (GoF) na home */
