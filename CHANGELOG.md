@@ -3,6 +3,14 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.37.1] — 2026-12-15
+
+### Fixed
+- Video playback on the very first click from the home banner: the newest episode now starts playing with sound on the first tap instead of opening paused at 0:00. The home preload no longer swaps the audio source back and forth before the first play, retries no longer throw away the buffered audio by reloading the file, and a stall watchdog re-attempts playback while data is arriving instead of giving up. If the browser still holds the sound back, the "Tap to turn the sound on" notice now reliably starts playback with a simple play, the same as the Watch button.
+- The newest-episode chip on the home page now shows the T1·E25 episode title correctly in English and Spanish, not only in Portuguese.
+
+No new content; counts unchanged at 57 equivalences, 167 lessons, and 25 episodes.
+
 ## [2.37] — 2026-12-15
 
 ### Added
