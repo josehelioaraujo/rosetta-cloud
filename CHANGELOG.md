@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.33] — 2026-12-14
+
+### Added
+- Rosetta Cast episode **T1·E22 — Strangler Fig: migrar do monolito sem big bang, rota a rota**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: why the big bang rewrite never ships, a facade routing one path at a time from the legacy monolith to the new service, data in transition while both sides live, and setting a date for the legacy to die, with the equivalent services on AWS, Azure, and Google Cloud — plus an interview cheat sheet and real scenarios, grouped under microservices patterns, migration and operations. Season 1 now has 22 episodes; counts otherwise unchanged at 57 equivalences and 130 lessons.
+
 ## [2.32] — 2026-12-14
 
 ### Added
