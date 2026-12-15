@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.40] — 2026-12-15
+
+### Added
+- Rosetta Cast episode **T1·E28 — As falácias dos sistemas distribuídos**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: the eight classic false assumptions — the network is reliable, latency is zero, bandwidth is infinite, the network is secure, topology does not change, there is one administrator, transport cost is zero, and the network is homogeneous — applied to real systems, with timeouts, retries with backoff, idempotency, and observability mapped to the equivalent services on AWS, Azure, and Google Cloud, plus an interview cheat sheet and real scenarios, grouped under software engineering principles and closing its four-episode arc. Season 1 now has 28 episodes; counts otherwise unchanged at 57 equivalences and 167 lessons.
+
 ## [2.39] — 2026-12-15
 
 ### Added
