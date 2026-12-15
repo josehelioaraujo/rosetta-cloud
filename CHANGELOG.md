@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.43] — 2026-12-15
+
+### Added
+- Rosetta Cast episode **T1·E31 — Leis da evolução: Brooks, Lehman, Hofstadter, Parkinson e Zawinski**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: Brooks (adding people to a late project makes it later, so protect the team and cut scope instead), Lehman (a living system rots without continuous evolution, so budget refactoring and upgrades as routine), Hofstadter (estimates run short even with a buffer, so plan with ranges and checkpoints), Parkinson (work, scope, and the cloud bill expand to fill the time and budget available, so set limits and alerts), and Zawinski (every internal platform tends to become a product, so guard the boundary before building one), with the practical defense and the equivalent services on AWS, Azure, and Google Cloud, plus an interview cheat sheet and real scenarios, grouped under software engineering laws. Season 1 now has 31 episodes; counts otherwise unchanged at 57 equivalences and 185 lessons.
+
 ## [2.42] — 2026-12-15
 
 ### Added
