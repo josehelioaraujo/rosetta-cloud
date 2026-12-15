@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.34] — 2026-12-14
+
+### Added
+- Rosetta Cast episode **T1·E23 — Sidecar e Service Mesh: o vizinho que cuida da rede por você**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: forty services in four languages each reinventing mTLS, retry, timeout, and telemetry, the sidecar proxy taking over the network chores, data plane and control plane, externalized configuration and tracing, and when the mesh is worth its weight, with the equivalent services on AWS, Azure, and Google Cloud — plus an interview cheat sheet and real scenarios, grouped under microservices patterns, migration and operations, closing the five contexts. Season 1 now has 23 episodes; counts otherwise unchanged at 57 equivalences and 130 lessons.
+
 ## [2.33] — 2026-12-14
 
 ### Added
