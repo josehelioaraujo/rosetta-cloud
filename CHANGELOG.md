@@ -3,6 +3,12 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.37] — 2026-12-15
+
+### Added
+- New bonus **Princípios de engenharia de software** (software engineering principles) folder with 21 animated lessons grouped by context — SOLID in practice (single responsibility, open/closed, Liskov substitution, interface segregation, and dependency inversion, one lesson per letter), simplicity (KISS, YAGNI, DRY and when repeating decouples better, and premature optimization), how the pieces fit (cohesion and coupling, separation of concerns, composition over inheritance, the Law of Demeter, and the principle of least astonishment), evolution and quality (refactoring, technical debt, and the test pyramid), and distributed principles (the eight fallacies of distributed computing, design for failure, and backpressure), plus a which-principle-when guide — in PT-BR, EN, and ES. Theory only enters applied in practice: every lesson carries the anti-example, when not to apply it, the equivalent services on AWS, Azure, and Google Cloud, and an interview angle; search, related links, the folder mind map, and the word cloud include the new folder.
+- Rosetta Cast episode **T1·E25 — SOLID sem enrolação**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: the five letters applied to real systems, from a service doing three jobs to swapping the messaging service across clouds without touching the domain, with the equivalent services on AWS, Azure, and Google Cloud — plus an interview cheat sheet and real scenarios. Season 1 now has 25 episodes; counts are now 57 equivalences and 167 lessons.
+
 ## [2.36] — 2026-12-14
 
 ### Added
