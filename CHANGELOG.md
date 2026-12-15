@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.44] — 2026-12-15
+
+### Added
+- Rosetta Cast episode **T1·E32 — Leis dos contratos e das métricas: Postel, Goodhart, Linus, Kernighan e Deméter**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: Postel (be strict in what you send and tolerant in what you receive, so schemas evolve without breaking consumers — without swallowing garbage in silence), Goodhart (when a metric becomes a target it stops measuring, so pair every SLO with a counter-metric), Linus (enough eyes make bugs shallow, so review and open source are quality mechanisms, not bureaucracy), Kernighan (debugging is twice as hard as writing the code, so write it simpler than your smartest day and invest in observability), and Demeter (talk only to your neighbors, so the BFF composes the screen without reaching through strangers), with the practical defense and the equivalent services on AWS, Azure, and Google Cloud, plus an interview cheat sheet and real scenarios, grouped under software engineering laws and closing its four-episode arc. Season 1 now has 32 episodes; counts otherwise unchanged at 57 equivalences and 185 lessons.
+
 ## [2.43] — 2026-12-15
 
 ### Added
