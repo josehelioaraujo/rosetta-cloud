@@ -3,6 +3,12 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.45] — 2026-12-15
+
+### Added
+- New bonus folder **Observabilidade e auditoria** (observability and audit) with 16 animated lessons in three contexts — tracing the operation (structured logs, correlation ID and trace context, RED and USE metrics, trace sampling, and OpenTelemetry), proof and trust (audit trail, non-repudiation log with hash chaining, signing, and immutable storage, retention and legal hold, personal-data masking and LGPD), and cost and noise (cardinality, tail sampling, retention tiers, and actionable alerts). Each lesson is taught applied in practice: the decision question, the warning sign, the trade-off, the equivalent services on AWS, Azure, and Google Cloud, and an interview angle, in PT-BR, EN, and ES.
+- Rosetta Cast episode **T1·E33 — Logs e traces: seguir uma requisição de ponta a ponta**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: structured logs instead of loose text, correlation IDs and trace context crossing services and queues so one request can be followed end to end, RED and USE metrics, trace sampling, and OpenTelemetry as the open standard, with AWS CloudWatch and AWS X-Ray, Azure Monitor and Azure Application Insights, and Google Cloud Logging and Google Cloud Trace, plus an interview cheat sheet and real scenarios, grouped under observability and audit. Season 1 now has 33 episodes; counts are now 57 equivalences and 201 lessons.
+
 ## [2.44] — 2026-12-15
 
 ### Added
