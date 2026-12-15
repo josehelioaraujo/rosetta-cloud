@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.39] — 2026-12-15
+
+### Added
+- Rosetta Cast episode **T1·E27 — Coesão, acoplamento e composição: como as peças se encaixam**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: the distributed monolith as the anti-example, high cohesion inside the module or service and low, declared coupling between them — temporal, data, and contract — composition over inheritance in code and in services, the Law of Demeter, least astonishment, and when coupling is worth it for consistency or simplicity, with the equivalent services on AWS, Azure, and Google Cloud, plus an interview cheat sheet and real scenarios, grouped under software engineering principles. Season 1 now has 27 episodes; counts otherwise unchanged at 57 equivalences and 167 lessons.
+
 ## [2.38] — 2026-12-15
 
 ### Added
