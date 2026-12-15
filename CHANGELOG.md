@@ -3,6 +3,12 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.35] — 2026-12-14
+
+### Added
+- New bonus **SRE** folder with 16 animated lessons grouped by context — tools (Terraform and IaC, Ansible, Helm on Kubernetes, GitOps with Argo CD, and CI/CD across the three clouds: AWS CodePipeline/CodeDeploy ⇄ Azure DevOps ⇄ Google Cloud Build/Cloud Deploy), deploy types (canary, blue-green, rolling, recreate, feature flags, A/B, and shadow, plus a which-to-use guide), and SRE concepts (SLI, SLO, SLA and error budget, toil, blameless postmortem, chaos engineering, and incidents/on-call) — in PT-BR, EN, and ES.
+- Rosetta Cast episode **T1·E24 — Canary ou blue-green? Deploy sem derrubar produção**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: releasing the new version to a few users first and measuring versus two full environments and a switch, when each one wins, rollback, and the equivalent deploy services on AWS, Azure, and Google Cloud — plus an interview cheat sheet and real scenarios. Season 1 now has 24 episodes; counts are now 57 equivalences and 146 lessons.
+
 ## [2.34] — 2026-12-14
 
 ### Added
