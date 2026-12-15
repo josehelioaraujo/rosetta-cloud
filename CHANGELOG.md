@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.36] — 2026-12-14
+
+### Added
+- **Word cloud**: Rosetta Cloud, literally. Curated terms only — Kafka, Kubernetes, Saga, Outbox, JWT, gRPC, canary, Terraform, bounded context, and the like, with no generic filler words — sized by how often each term really appears in the content and colored by theme. Clicking a word lists its occurrences across lessons, audio and video episodes, and blueprints; clicking an item jumps straight to that subject. On the home page and under Cheat sheets, with its own shareable route, in PT-BR, EN, and ES. Counts unchanged at 57 equivalences, 146 lessons, and 24 episodes.
+
 ## [2.35.1] — 2026-12-14
 
 ### Added

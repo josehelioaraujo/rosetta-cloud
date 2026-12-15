@@ -1,6 +1,6 @@
 # Rosetta Cloud
 
-**Version 2.35.1** · **Versão 2.35.1** · [Changelog](CHANGELOG.md)
+**Version 2.36** · **Versão 2.36** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
@@ -177,6 +177,10 @@ Every service name marked with ↗ opens the official service page on its own cl
 ## Mind map
 
 An Obsidian-style interactive graph shows all 57 equivalences at once, with services as nodes colored by cloud (AWS orange, Azure blue, Google Cloud green) around category hubs. Drag nodes, zoom, search a service, filter by cloud or category, and click a node to focus its neighborhood and open its equivalents, official page, and lesson. A **folder mind map** shows the whole site structure as a graph in the same sequence as the folders — equivalences first, then the bonus track (system design, EDA, distributed systems, microservices patterns, authentication, software architecture, DDD, GoF, AI/open source/observability, SRE) and audio/video at the end — and the equivalence and GoF maps link to it. In the GoF map, clicking a pattern opens its animated lesson and family episode right at the top of the panel.
+
+## Word cloud
+
+Rosetta Cloud, literally: a **word cloud** of curated terms — Kafka, Kubernetes, Saga, JWT, canary, Terraform, and the like, with no generic filler words. Term size follows how often it really appears in the content and color follows the theme. Click a word to list where it occurs — lessons, audio and video episodes, and blueprints — then click an item to jump straight to that subject. It lives on the home page and under Cheat sheets, in PT-BR, EN, and ES.
 
 ## Light / Dark theme and concept folders
 

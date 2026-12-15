@@ -2918,6 +2918,118 @@ body[data-area="video"] .top-cast-seg{display:inline-flex!important}
 body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;min-height:42px}
 @media print{.top-cast-seg,.lang-select-wrap,.theme-toggle{display:none!important}}
 
+/* ================= v2.36: nuvem de palavras =================
+   Rosetta Cloud, literalmente: termos curados (nada genérico), tamanho
+   pelas menções reais no conteúdo, cor por tema. Toque numa palavra e
+   veja onde ela aparece: lições, episódios em áudio/vídeo e blueprints. */
+.hm-cloud{margin-top:30px;background:var(--card);border:1.5px solid var(--ink);
+  border-radius:20px;box-shadow:4px 4px 0 var(--ink);padding:22px 24px}
+.hm-cloud h2,.wc-page-head h2{margin:12px 0 6px;font-size:clamp(22px,3vw,30px);
+  letter-spacing:-.025em;line-height:1.15}
+.hm-cloud>p,.wc-page-head p{margin:0;color:var(--muted);font-size:15px;
+  line-height:1.65;max-width:78ch}
+.hm-cloud>p b,.wc-page-head p b{color:var(--ink)}
+.wc-legend{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0 2px}
+.wc-legend button{border:1.5px solid var(--line);background:var(--paper);
+  color:var(--ink);border-radius:999px;padding:7px 13px;font-weight:700;
+  font-size:13px;min-height:40px;cursor:pointer;display:inline-flex;
+  align-items:center;gap:8px}
+.wc-legend button i{width:11px;height:11px;border-radius:50%;
+  border:1.5px solid var(--ink);flex:none}
+.wc-legend button:hover{border-color:var(--ink)}
+.wc-legend button[aria-pressed="true"]{border-color:var(--ink);
+  box-shadow:2px 2px 0 var(--ink);background:var(--paper2)}
+.wc-cloud{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;
+  gap:2px 16px;padding:16px 4px 6px;text-align:center}
+.wc-word{border:0;background:transparent;padding:4px 3px;min-height:42px;
+  line-height:1.12;letter-spacing:-.02em;font-size:calc(var(--s)*1px);
+  cursor:pointer;border-radius:9px;font-family:inherit}
+.wc-word:hover{text-decoration:underline;text-decoration-thickness:3px;
+  text-underline-offset:5px}
+.wc-word:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.wc-word[aria-pressed="true"]{background:var(--paper2);
+  box-shadow:inset 0 0 0 1.5px var(--ink);text-decoration:none}
+.wc-word.wc-dim{opacity:.15}
+.wc-t0{color:#0b6e5d}.wc-t1{color:#c2510a}.wc-t2{color:#6d4fc2}
+.wc-t3{color:#0f6cbd}.wc-t4{color:#b03a5b}.wc-t5{color:#4a7c2f}
+.wc-t6{color:#96700a}
+.wc-dot0{background:#0b6e5d}.wc-dot1{background:#c2510a}.wc-dot2{background:#6d4fc2}
+.wc-dot3{background:#0f6cbd}.wc-dot4{background:#b03a5b}.wc-dot5{background:#4a7c2f}
+.wc-dot6{background:#96700a}
+html[data-theme="dark"] .wc-t0{color:#4cc9a8}
+html[data-theme="dark"] .wc-t1{color:#f59a52}
+html[data-theme="dark"] .wc-t2{color:#bda6f2}
+html[data-theme="dark"] .wc-t3{color:#6db3f2}
+html[data-theme="dark"] .wc-t4{color:#f08bab}
+html[data-theme="dark"] .wc-t5{color:#8fd18a}
+html[data-theme="dark"] .wc-t6{color:#e3c15c}
+.wc-panel{margin-top:14px;border:1.5px dashed var(--line);border-radius:16px;
+  padding:16px 18px;background:var(--paper);scroll-margin-top:175px}
+.wc-panel .wc-hint{margin:0;color:var(--muted);font-size:14.5px;line-height:1.6}
+.wc-panel .wc-hint b{color:var(--ink)}
+.wc-panel-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.wc-panel-head h3{margin:0;font-size:clamp(24px,4vw,34px);letter-spacing:-.025em;
+  line-height:1.1;font-weight:900}
+.wc-panel-head .wc-count{font-family:"IBM Plex Mono",monospace;font-size:12.5px;
+  color:var(--muted);line-height:1.6}
+.wc-panel-head .wc-count b{color:var(--ink)}
+.wc-clear{margin-left:auto;border:1.5px solid var(--line);background:var(--card);
+  color:var(--ink);border-radius:999px;padding:7px 14px;font-weight:700;
+  font-size:13px;min-height:40px;cursor:pointer}
+.wc-clear:hover{border-color:var(--ink)}
+.wc-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;
+  margin-top:14px;align-items:start}
+.wc-group-h{font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:700;
+  letter-spacing:.11em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.wc-list{display:grid;gap:7px}
+.wc-item{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;
+  border:1.5px solid var(--line);background:var(--card);color:var(--ink);
+  border-radius:13px;padding:11px 13px;cursor:pointer;min-height:52px;
+  font-family:inherit}
+.wc-item:hover,.wc-item:focus-visible{border-color:var(--ink)}
+.wc-item .wc-kind{flex:none;font-family:"IBM Plex Mono",monospace;font-size:10px;
+  font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+  border:1.5px solid var(--ink);border-radius:8px;padding:3px 7px;margin-top:2px;
+  background:var(--green)}
+.wc-item .wc-main{flex:1;min-width:0}
+.wc-item b{display:block;font-size:14.5px;line-height:1.35;overflow-wrap:anywhere}
+.wc-item small{display:block;color:var(--muted);font-size:12.5px;line-height:1.5;
+  margin-top:2px;overflow-wrap:anywhere}
+.wc-item .wc-x{flex:none;font-family:"IBM Plex Mono",monospace;font-size:11.5px;
+  font-weight:700;color:var(--muted);margin-top:3px}
+.wc-ep{border:1.5px solid var(--line);background:var(--card);border-radius:13px;
+  padding:11px 13px}
+.wc-ep b{display:block;font-size:14.5px;line-height:1.35;overflow-wrap:anywhere}
+.wc-ep small{display:block;color:var(--muted);font-size:12.5px;line-height:1.5;
+  margin-top:2px}
+.wc-ep .wc-ep-btns{display:flex;gap:7px;margin-top:9px;flex-wrap:wrap}
+.wc-ep .wc-ep-btns button{border:1.5px solid var(--ink);background:var(--paper);
+  color:var(--ink);border-radius:999px;padding:7px 14px;font-weight:800;
+  font-size:13px;min-height:40px;cursor:pointer;font-family:inherit}
+.wc-ep .wc-ep-btns button:hover{box-shadow:2px 2px 0 var(--ink)}
+.wc-more{border:1.5px dashed var(--line);background:transparent;color:var(--ink);
+  border-radius:13px;padding:10px 13px;font-weight:700;font-size:13.5px;
+  min-height:46px;cursor:pointer;font-family:inherit;text-align:left}
+.wc-more:hover{border-color:var(--ink)}
+.wc-open-full{margin-top:16px;border:1.5px solid var(--ink);background:var(--green);
+  color:var(--ink);border-radius:12px;box-shadow:3px 3px 0 var(--ink);
+  padding:11px 16px;font-weight:850;min-height:46px;cursor:pointer;
+  font-family:inherit;font-size:14.5px}
+.wc-open-full:hover{box-shadow:4px 4px 0 var(--ink)}
+.wc-card{background:var(--card);border:1.5px solid var(--ink);border-radius:20px;
+  box-shadow:4px 4px 0 var(--ink);padding:22px 24px;margin-top:18px}
+@media (max-width:1080px){.wc-groups{grid-template-columns:1fr 1fr}}
+@media (max-width:680px){
+  .hm-cloud,.wc-card{padding:18px 16px}
+  .wc-groups{grid-template-columns:minmax(0,1fr)}
+  .wc-cloud{gap:1px 11px;padding:12px 0 4px}
+  .wc-word{font-size:max(13.5px,calc(var(--s)*.76px));padding:3px 2px;
+    min-height:40px}
+  .wc-panel{padding:14px;scroll-margin-top:318px}
+  .wc-clear{margin-left:0}
+}
+@media print{.wc-legend,.wc-panel,.wc-open-full{display:none!important}}
+
 </style>
 </head>
 <body>
@@ -2961,7 +3073,7 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.35.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.36 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
   <div class="side-lang-wrap">
     <div id="side-lang-menu" hidden role="menu" aria-label="Idioma / Language / Idioma">
       <button type="button" data-lang="pt" role="menuitemradio" aria-checked="true"><span>Português (Brasil)</span><span class="lang-check">✓</span></button>
@@ -3019,7 +3131,7 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
       <div>
         <div class="hm-kicker-row">
           <span class="pill green" id="hm-kicker">Um tradutor entre nuvens</span>
-          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.35.1 · em evolução contínua <span aria-hidden="true">›</span></button>
+          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.36 · em evolução contínua <span aria-hidden="true">›</span></button>
         </div>
         <h1 id="hm-title">Você não precisa reaprender a nuvem.<br>Só <span class="a">traduzir</span> <span class="z">os nomes</span>.</h1>
         <p class="hm-lead" id="hm-lead">O <b>Rosetta Cloud</b> é um projeto de estudos que coloca os serviços da <b>AWS</b>, da <b>Azure</b> e do <b>Google Cloud</b> lado a lado: o mesmo bloco de construção, com o nome que ele tem em cada nuvem. O propósito é simples — quem já conhece uma nuvem não deveria começar do zero na outra, e quem está começando deveria aprender o <b>conceito uma vez</b> e ganhar os outros nomes de quebra.</p>
@@ -3072,6 +3184,8 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
         <p class="hm-dict-foot" id="hm-dict-foot">Como a Pedra de Roseta, que trazia o mesmo texto em três escritas: aqui, o mesmo sistema aparece em três “dialetos” de nuvem — e um ajuda a decifrar o outro. Nome <b>sublinhado, com o selo ↗</b>, é link: clique e abre a página oficial do serviço na própria nuvem.</p>
       </div>
     </div>
+
+    <div class="hm-cloud" id="hm-cloud"></div>
 
     <div class="hm-quick" aria-label="Atalhos diretos">
       <button class="hm-quick-card cache" id="hm-quick-cache" type="button">
@@ -3249,7 +3363,7 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
         </button>
         <button class="hm-index-row" type="button" data-go-area="resumos">
           <span class="nm" id="hm-i4-n">Resumos</span>
-          <span class="ds" id="hm-i4-d">Para consultar no dia a dia: mapa dos principais serviços nas três nuvens, mapa mental em grafo estilo Obsidian, tradutor de arquitetura, tabela completa de equivalências, cheat sheet dos comandos aws ⇄ az ⇄ gcloud e referências oficiais, com blogs.</span>
+          <span class="ds" id="hm-i4-d">Para consultar no dia a dia: mapa dos principais serviços nas três nuvens, mapa mental em grafo estilo Obsidian, nuvem de palavras clicável, tradutor de arquitetura, tabela completa de equivalências, cheat sheet dos comandos aws ⇄ az ⇄ gcloud e referências oficiais, com blogs.</span>
           <span class="pill ct" id="hm-i4-c">consulta rápida</span><span class="ar" aria-hidden="true">→</span>
         </button>
       </div>
@@ -3741,6 +3855,11 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
     <div class="note" id="pastas-note"><b>Como ler o desenho:</b> os nós maiores são as <b>pastas</b>, ligados em sequência na ordem em que aparecem no site; os menores são as <b>subpastas e contextos</b> de cada uma — os cinco contextos de microsserviços, as três famílias do GoF, os três contextos de SRE. A equivalência entre nuvens é a primeira pasta e o coração; o resto é o bônus que mostra como usar esses serviços num sistema.</div>
   </section>
 
+  <!-- ============ RESUMOS · NUVEM DE PALAVRAS ============ -->
+  <section class="view" id="view-nuvem-palavras">
+    <div id="wc-page"></div>
+  </section>
+
   <!-- ============ TABELA ============ -->
   <section class="view" id="view-tabela">
     <div class="sec-head">
@@ -3857,7 +3976,7 @@ body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;mi
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, três nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button></span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.35.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.36 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a><br><a href="https://www.linkedin.com/in/helio-andrade-b8b5517/" target="_blank" rel="noopener">LinkedIn · linkedin.com/in/helio-andrade-b8b5517</a></span>
   </footer>
 </main>
@@ -4652,7 +4771,7 @@ var AREAS={
     {view:"podcast",label:"T1·E24 SRE · Canary ou blue-green?",episode:23,mode:"audio"}]},
   resumos:{label:"Resumos",items:[
     {view:"mapa",label:"Mapa das 3 nuvens"},
-    {view:"grafo",label:"Mapa mental"},{view:"pastas-mapa",label:"Mapa mental das pastas"},{view:"gof-mapa",label:"Mapa mental GoF"},
+    {view:"grafo",label:"Mapa mental"},{view:"pastas-mapa",label:"Mapa mental das pastas"},{view:"gof-mapa",label:"Mapa mental GoF"},{view:"nuvem-palavras",label:"Nuvem de palavras"},
     {view:"tradutor",label:"Tradutor de arquitetura"},
     {view:"tabela",label:"Tabela completa"},
     {view:"cheat",label:"Cheat sheet CLI"},
@@ -4762,12 +4881,13 @@ function activateItem(areaKey,item){
   });
   if(item.view==="animacao"){enterAnim()}else{pauseAnim()}
   if(item.view==="systemdesign"){enterSd()}else{pauseSd()}
-  if(areaKey==="inicio"&&typeof renderHomeCast==="function"){renderHomeCast();if(typeof renderHomeEda==="function")renderHomeEda();if(typeof renderHomeDist==="function")renderHomeDist();if(typeof renderHomeMs==="function")renderHomeMs();if(typeof renderHomeAuth==="function")renderHomeAuth();if(typeof renderHomeArq==="function")renderHomeArq();if(typeof renderHomeDdd==="function")renderHomeDdd();if(typeof renderHomeGof==="function")renderHomeGof();if(typeof renderHomeSre==="function")renderHomeSre()}
+  if(areaKey==="inicio"&&typeof renderHomeCast==="function"){renderHomeCast();if(typeof renderHomeEda==="function")renderHomeEda();if(typeof renderHomeDist==="function")renderHomeDist();if(typeof renderHomeMs==="function")renderHomeMs();if(typeof renderHomeAuth==="function")renderHomeAuth();if(typeof renderHomeArq==="function")renderHomeArq();if(typeof renderHomeDdd==="function")renderHomeDdd();if(typeof renderHomeGof==="function")renderHomeGof();if(typeof renderHomeSre==="function")renderHomeSre();if(typeof renderHomeCloud==="function")renderHomeCloud()}
   if(item.view==="curso")renderCourse();
   if(item.view==="referencias")renderRefs();
   if(item.view==="grafo"){enterGrafo()}else{pauseGrafo()}
   if(item.view==="gof-mapa"){if(typeof enterGofMapa==="function")enterGofMapa()}else if(typeof pauseGofMapa==="function"){pauseGofMapa()}
   if(item.view==="pastas-mapa"){if(typeof enterPastasMapa==="function")enterPastasMapa()}else if(typeof pausePastasMapa==="function"){pausePastasMapa()}
+  if(item.view==="nuvem-palavras"&&typeof renderCloudPage==="function")renderCloudPage();
   if(item.view!=="mapa")mapHighlightRow=null;
   if(item.view==="tradutor"&&typeof renderTradutor==="function")renderTradutor();
   if(item.view==="entrevista"&&typeof renderEntrevista==="function")renderEntrevista();
@@ -7970,7 +8090,7 @@ var T_ES={
 "Com IA":"Con IA",
 "arquiteturas clássicas, bloco a bloco":"arquitecturas clásicas, bloque a bloque",
 "o modelo entra no desenho: RAG, agente e documentos":"el modelo entra en el diseño: RAG, agente y documentos",
-"versão 2.35.1 · Changelog":"versión 2.35.1 · Changelog",
+"versão 2.36 · Changelog":"versión 2.36 · Changelog",
 "Mapa mental das equivalências":"Mapa mental de las equivalencias",
 "As <b>57 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista. Este mapa é a <b>pasta das equivalências</b> (com IA, open source e observabilidade); a estrutura inteira — system design, EDA, microsserviços, GoF, SRE e Rosetta Cast — está no <b>mapa mental das pastas</b>, em Resumos.":"Las <b>57 equivalencias</b> como un grafo, al estilo de Obsidian: cada <b>servicio</b> es un nodo coloreado por su nube, cada <b>categoría</b> es un nodo más grande, y las líneas conectan a quienes hacen el mismo trabajo. <b>Arrastra</b> los nodos, haz <b>zoom</b>, <b>busca</b> un nombre y pasa el mouse sobre un servicio para ver su vecindario, y <b>haz clic en el nodo para ir directo a su página</b> — su lección, o su fila en el mapa de las 3 nubes. Es el diccionario entero de una vez, para ver el dibujo, no solo la lista. Este mapa es la <b>carpeta de las equivalencias</b> (con IA, open source y observabilidad); la estructura entera — system design, EDA, microservicios, GoF, SRE y Rosetta Cast — está en el <b>mapa mental de las carpetas</b>, en Resúmenes.",
 "<b>Como ler o desenho:</b> serviço que aparece em <b>duas categorias</b> (o AWS ElastiCache, por exemplo, é banco de dados e open source) vira um nó só, com duas linhas tracejadas — é o grafo mostrando que a fronteira entre categorias é borrada. E onde uma nuvem <b>não tem equivalente nativo</b>, o nó simplesmente não existe: a ausência também é informação.":"<b>Cómo leer el dibujo:</b> un servicio que aparece en <b>dos categorías</b> (AWS ElastiCache, por ejemplo, es base de datos y open source) se convierte en un solo nodo, con dos líneas punteadas — es el grafo mostrando que la frontera entre categorías es borrosa. Y donde una nube <b>no tiene equivalente nativo</b>, el nodo simplemente no existe: la ausencia también es información.",
@@ -8026,7 +8146,7 @@ var AREAS_EN={
   plantas:{label:"Blueprints",items:["E-commerce","Real-time chat","Video streaming","Payment system","Vacation rentals","Social feed","Rides & delivery","Food delivery","Ticket sales","Car rentals","AI assistant with RAG","AI agent support","Smart documents"]},
   video:{label:"Videocast · video",items:["S1·E1 Messaging with Kafka","S1·E2 Food delivery blueprint","S1·E3 Cache, Redis-style","S1·E4 Kubernetes in 3 clouds","S1·E5 Kafka or RabbitMQ?","S1·E6 Special · Vertical Slice","S1·E7 Special · DDD without the fluff","S1·E8 Special · CAP and PACELC","S1·E9 Special · Saga pattern","S1·E10 Special · Outbox pattern","S1·E11 Special · CQRS","S1·E12 Messaging in 3 clouds","S1·E13 GoF · Creational","S1·E14 EDA architecture","S1·E15 GoF · Structural","S1·E16 GoF · Behavioral","S1·E17 Microservices · Gateway or BFF?","S1·E18 Microservices · Database per Service","S1·E19 Microservices · Event Sourcing","S1·E20 Microservices · Idempotent Consumer","S1·E21 Microservices · Circuit Breaker, Retry and Bulkhead","S1·E22 Microservices · Strangler Fig","S1·E23 Microservices · Sidecar and Service Mesh","S1·E24 SRE · Canary or blue-green?"]},
   audio:{label:"Podcast · audio",items:["S1·E1 Messaging with Kafka","S1·E2 Food delivery blueprint","S1·E3 Cache, Redis-style","S1·E4 Kubernetes in 3 clouds","S1·E5 Kafka or RabbitMQ?","S1·E6 Special · Vertical Slice","S1·E7 Special · DDD without the fluff","S1·E8 Special · CAP and PACELC","S1·E9 Special · Saga pattern","S1·E10 Special · Outbox pattern","S1·E11 Special · CQRS","S1·E12 Messaging in 3 clouds","S1·E13 GoF · Creational","S1·E14 EDA architecture","S1·E15 GoF · Structural","S1·E16 GoF · Behavioral","S1·E17 Microservices · Gateway or BFF?","S1·E18 Microservices · Database per Service","S1·E19 Microservices · Event Sourcing","S1·E20 Microservices · Idempotent Consumer","S1·E21 Microservices · Circuit Breaker, Retry and Bulkhead","S1·E22 Microservices · Strangler Fig","S1·E23 Microservices · Sidecar and Service Mesh","S1·E24 SRE · Canary or blue-green?"]},
-  resumos:{label:"Cheat sheets",items:["3-cloud map","Mind map","Folder mind map","GoF mind map","Architecture translator","Full table","CLI cheat sheet","References"]}
+  resumos:{label:"Cheat sheets",items:["3-cloud map","Mind map","Folder mind map","GoF mind map","Word cloud","Architecture translator","Full table","CLI cheat sheet","References"]}
 };
 var AREAS_ES={
   inicio:{label:"Inicio",items:["El proyecto"]},
@@ -8035,7 +8155,7 @@ var AREAS_ES={
   plantas:{label:"Planos",items:["E-commerce","Chat en tiempo real","Streaming de video","Sistema de pagos","Alquiler por temporada","Feed de red social","Viajes y entregas","Delivery de comida","Venta de entradas","Alquiler de autos","Asistente de IA con RAG","Atención con agente de IA","Documentos inteligentes"]},
   video:{label:"Videocast · video",items:["T1·E1 Mensajería con Kafka","T1·E2 Plano de delivery","T1·E3 Caché, tipo Redis","T1·E4 Kubernetes en 3 nubes","T1·E5 ¿Kafka o RabbitMQ?","T1·E6 Especial · Vertical Slice","T1·E7 Especial · DDD sin vueltas","T1·E8 Especial · CAP y PACELC","T1·E9 Especial · Patrón Saga","T1·E10 Especial · Patrón Outbox","T1·E11 Especial · CQRS","T1·E12 Mensajería en 3 nubes","T1·E13 GoF · Creacionales","T1·E14 Arquitectura EDA","T1·E15 GoF · Estructurales","T1·E16 GoF · Comportamentales","T1·E17 Microservicios · ¿Gateway o BFF?","T1·E18 Microservicios · Database per Service","T1·E19 Microservicios · Event Sourcing","T1·E20 Microservicios · Idempotent Consumer","T1·E21 Microservicios · Circuit Breaker, Retry y Bulkhead","T1·E22 Microservicios · Strangler Fig","T1·E23 Microservicios · Sidecar y Service Mesh","T1·E24 SRE · ¿Canary o blue-green?"]},
   audio:{label:"Podcast · audio",items:["T1·E1 Mensajería con Kafka","T1·E2 Plano de delivery","T1·E3 Caché, tipo Redis","T1·E4 Kubernetes en 3 nubes","T1·E5 ¿Kafka o RabbitMQ?","T1·E6 Especial · Vertical Slice","T1·E7 Especial · DDD sin vueltas","T1·E8 Especial · CAP y PACELC","T1·E9 Especial · Patrón Saga","T1·E10 Especial · Patrón Outbox","T1·E11 Especial · CQRS","T1·E12 Mensajería en 3 nubes","T1·E13 GoF · Creacionales","T1·E14 Arquitectura EDA","T1·E15 GoF · Estructurales","T1·E16 GoF · Comportamentales","T1·E17 Microservicios · ¿Gateway o BFF?","T1·E18 Microservicios · Database per Service","T1·E19 Microservicios · Event Sourcing","T1·E20 Microservicios · Idempotent Consumer","T1·E21 Microservicios · Circuit Breaker, Retry y Bulkhead","T1·E22 Microservicios · Strangler Fig","T1·E23 Microservicios · Sidecar y Service Mesh","T1·E24 SRE · ¿Canary o blue-green?"]},
-  resumos:{label:"Resúmenes",items:["Mapa de las 3 nubes","Mapa mental","Mapa mental de las carpetas","Mapa mental GoF","Traductor de arquitectura","Tabla completa","Cheat sheet CLI","Referencias"]}
+  resumos:{label:"Resúmenes",items:["Mapa de las 3 nubes","Mapa mental","Mapa mental de las carpetas","Mapa mental GoF","Nube de palabras","Traductor de arquitectura","Tabla completa","Cheat sheet CLI","Referencias"]}
 };
 function areaLabel(k){
   var a=lang==="en"?AREAS_EN[k]:lang==="es"?AREAS_ES[k]:null;
@@ -11964,7 +12084,7 @@ function locPlanta(i){
 var STATIC_EN=[
  ["#brand-text",0,"Rosetta <span class=\"hl\">Cloud</span>"],
  ["#hm-kicker",0,"A translator between clouds"],
- ["#hm-version-badge",0,"v2.35.1 · continuously evolving <span aria-hidden=\"true\">›</span>"],
+ ["#hm-version-badge",0,"v2.36 · continuously evolving <span aria-hidden=\"true\">›</span>"],
  ["#hm-feedback",0,"Found a mistake or want a topic? <b>Suggest it here</b> →"],
  ["#hm-title",0,"You do not need to relearn the cloud.<br>Just <span class=\"a\">translate</span> <span class=\"z\">the names</span>."],
  ["#hm-lead",0,"<b>Rosetta Cloud</b> is a study project that puts <b>AWS</b>, <b>Azure</b> and <b>Google Cloud</b> services side by side: the same building block, with the name it has in each cloud. The purpose is simple — whoever already knows one cloud should not start from zero in another, and whoever is starting out should learn the <b>concept once</b> and get the other names for free."],
@@ -12019,7 +12139,7 @@ var STATIC_EN=[
  ["#hm-i3-d",0,"Ready-made architectures in two folders: system blueprints — e-commerce, food delivery, payments, tickets, car rentals — and AI blueprints, like the RAG assistant. Read block by block, with each cloud’s service at every step."],
  ["#hm-i3-c",0,"13 systems"],
  ["#hm-i4-n",0,"Cheat sheets"],
- ["#hm-i4-d",0,"For everyday lookup: map of the main services across the three clouds, Obsidian-style mind map graph, architecture translator, full equivalence table, the aws ⇄ az ⇄ gcloud command cheat sheet and official references, blogs included."],
+ ["#hm-i4-d",0,"For everyday lookup: map of the main services across the three clouds, Obsidian-style mind map graph, clickable word cloud, architecture translator, full equivalence table, the aws ⇄ az ⇄ gcloud command cheat sheet and official references, blogs included."],
  ["#hm-i4-c",0,"quick lookup"],
  ["#hm-bonus-tag",0,"Bonus · application"],
  ["#hm-bonus-title",0,"And system design? That is the bonus."],
@@ -12102,7 +12222,7 @@ var STATIC_EN=[
  ["#view-cheat .sec-head p",0,"Everyday commands in both dialects. Notice the pattern: <b>aws &lt;service&gt; &lt;verb&gt;</b> on one side, <b>az &lt;service&gt; &lt;verb&gt;</b> on the other."],
  ["footer > span",0,"Made for learning by comparing: same concept, three names."],
  ["footer > span",1,"Inspired by <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References, blogs and official sources →</button>"],
- ["#app-version",0,"Rosetta Cloud · version 2.35.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · version 2.36 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> in its own cloud, in a new tab. Official docs, blogs and comparisons live in <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References →</button> · Prefer to see the shape? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mind map graph →</button>"],
  ["#table-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> on AWS, Azure or Google Cloud, in a new tab."],
  ["#view-referencias .sec-head h2",0,"References"],
@@ -12113,7 +12233,7 @@ var STATIC_EN=[
 var STATIC_ES=[
  ["#brand-text",0,"Rosetta <span class=\"hl\">Cloud</span>"],
  ["#hm-kicker",0,"Un traductor entre nubes"],
- ["#hm-version-badge",0,"v2.35.1 · en evolución continua <span aria-hidden=\"true\">›</span>"],
+ ["#hm-version-badge",0,"v2.36 · en evolución continua <span aria-hidden=\"true\">›</span>"],
  ["#hm-feedback",0,"¿Encontraste un error o quieres un tema? <b>Sugiérelo aquí</b> →"],
  ["#hm-title",0,"No necesitas reaprender la nube.<br>Solo <span class=\"a\">traducir</span> <span class=\"z\">los nombres</span>."],
  ["#hm-lead",0,"<b>Rosetta Cloud</b> es un proyecto de estudio que pone los servicios de <b>AWS</b>, <b>Azure</b> y <b>Google Cloud</b> lado a lado: el mismo bloque, con el nombre que tiene en cada nube. El propósito es simple — quien ya conoce una nube no debería empezar de cero en otra, y quien está empezando debería aprender el <b>concepto una vez</b> y llevarse los otros nombres de regalo."],
@@ -12168,7 +12288,7 @@ var STATIC_ES=[
  ["#hm-i3-d",0,"Arquitecturas listas en dos carpetas: planos de sistema — e-commerce, delivery de comida, pagos, entradas, alquiler de autos — y planos con IA, como el asistente con RAG. Leídas bloque a bloque, con el servicio de cada nube en cada etapa."],
  ["#hm-i3-c",0,"13 sistemas"],
  ["#hm-i4-n",0,"Resúmenes"],
- ["#hm-i4-d",0,"Para consultar en el día a día: mapa de los servicios principales en las tres nubes, mapa mental en grafo estilo Obsidian, traductor de arquitectura, tabla completa de equivalencias, cheat sheet de los comandos aws ⇄ az ⇄ gcloud y referencias oficiales, con blogs."],
+ ["#hm-i4-d",0,"Para consultar en el día a día: mapa de los servicios principales en las tres nubes, mapa mental en grafo estilo Obsidian, nube de palabras clicable, traductor de arquitectura, tabla completa de equivalencias, cheat sheet de los comandos aws ⇄ az ⇄ gcloud y referencias oficiales, con blogs."],
  ["#hm-i4-c",0,"consulta rápida"],
  ["#hm-bonus-tag",0,"Bonus · aplicación"],
  ["#hm-bonus-title",0,"¿Y el system design? Es el bonus."],
@@ -12251,7 +12371,7 @@ var STATIC_ES=[
  ["#view-cheat .sec-head p",0,"Los comandos del día a día en los dos dialectos. Fíjate en el patrón: <b>aws &lt;servicio&gt; &lt;verbo&gt;</b> de un lado, <b>az &lt;servicio&gt; &lt;verbo&gt;</b> del otro."],
  ["footer > span",0,"Hecho para estudiar comparando: mismo concepto, tres nombres."],
  ["footer > span",1,"Inspirado en <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias, blogs y fuentes oficiales →</button>"],
- ["#app-version",0,"Rosetta Cloud · versión 2.35.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · versión 2.36 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en su propia nube, en una pestaña nueva. La documentación, los blogs y los comparativos oficiales están en <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias →</button> · ¿Prefieres ver el dibujo? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mapa mental en grafo →</button>"],
  ["#table-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en AWS, en Azure o en Google Cloud, en una pestaña nueva."],
  ["#view-referencias .sec-head h2",0,"Referencias"],
@@ -12345,7 +12465,7 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.35.1 · Changelog","version 2.35.1 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.36 · Changelog","version 2.36 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   $("side-lang-label").textContent=lang==="en"?"English":lang==="es"?"Español":"Português";
@@ -12420,7 +12540,9 @@ function renderSidebar(){
     '<div class="side-lessons side-resumos">'+
     AREAS.resumos.items.map(function(it,i){
       var isActive=currentArea==="resumos"&&currentItem.view===it.view;
-      var ico=it.view==="tradutor"
+      var ico=it.view==="nuvem-palavras"
+        ?'<svg class="file-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18.5a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 8.6a4.8 4.8 0 0 1-.5 9.9z"/></svg>'
+        :it.view==="tradutor"
         ?'<svg class="file-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h13M13.5 3.5 17 7l-3.5 3.5"/><path d="M20 17H7M10.5 13.5 7 17l3.5 3.5"/></svg>'
         :it.view==="grafo"
         ?'<svg class="file-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="6" r="2.6"/><circle cx="18.5" cy="5" r="2.6"/><circle cx="12" cy="12.5" r="3"/><circle cx="5" cy="19" r="2.6"/><circle cx="19" cy="18.5" r="2.6"/><path d="M7.6 7.3 9.8 10M16.2 6.4 14.3 9.8M9.7 14.3 7 17M14.4 14.2l2.4 2.2M8.1 6h7.8"/></svg>'
@@ -12581,6 +12703,7 @@ function applyLang(next){
   if(typeof renderHomeGof==="function")renderHomeGof();
   if(typeof renderGofLang==="function")renderGofLang();
   if(typeof renderPastasLang==="function")renderPastasLang();
+  if(typeof renderWordCloud==="function")renderWordCloud();
   if(typeof renderEnvelope==="function")renderEnvelope(true);
   if(typeof renderCreatorKit==="function"&&typeof creatorMode!=="undefined"&&creatorMode)
     renderCreatorKit();
@@ -13249,6 +13372,21 @@ var CHANGELOG_TAGS={
   lancamento:{pt:"Lançamento",en:"Launch",es:"Lanzamiento"}
 };
 var CHANGELOG=[
+{v:"2.36",tag:"novo",
+ date:{pt:"14 dez 2026",en:"Dec 14, 2026",es:"14 dic 2026"},
+ title:{pt:"Nuvem de palavras: o Rosetta Cloud ganhou uma nuvem de verdade",
+        en:"Word cloud: Rosetta Cloud got a real cloud",
+        es:"Nube de palabras: el Rosetta Cloud ganó una nube de verdad"},
+ items:{
+  pt:["<b>Nuvem de palavras nova</b>, na <b>home</b> e em <b>Resumos</b>, junto dos mapas mentais. Se o nome é <b>Cloud</b>, que seja nuvem de verdade — e só com <b>palavras que fazem sentido</b>: <b>Kafka, RabbitMQ, Kubernetes, cache, Redis, Saga, Outbox, CQRS, JWT, OAuth, gRPC, WebSockets, canary, blue-green, Terraform, Ansible, Helm, GitOps, DDD, bounded context, Vertical Slice, Singleton, Strategy, idempotência, DLQ, sharding, réplicas, CDN, load balancer, service mesh, circuit breaker, Strangler Fig, event sourcing, CAP, PACELC, SLI/SLO</b> e companhia. Nada de palavra genérica.",
+      "O <b>tamanho</b> de cada palavra vem das <b>menções reais</b> no texto das lições, na transcrição dos episódios e nos blueprints, no idioma selecionado; a <b>cor</b> é o tema — mensageria, arquitetura, protocolos e segurança, SRE e operação. <b>Clicar numa palavra</b> lista <b>onde ela aparece</b>, agrupado em <b>lições, episódios em áudio e vídeo e blueprints</b>, com o <b>×N</b> de menções em cada lugar; <b>clicar num lugar</b> abre o assunto na hora.",
+      "Cada palavra tem <b>link próprio para compartilhar</b> — por exemplo <b>#/nuvem-de-palavras/kafka</b> —, a nuvem entra na <b>busca global</b> e no menu lateral, e funciona nos <b>três idiomas</b>, com as contagens refeitas no idioma escolhido. Sem conteúdo novo: continuam <b>57 equivalências, 146 lições e 24 episódios</b> — a equivalência entre nuvens segue sendo o coração; a nuvem é a porta de entrada visual para tudo isso."],
+  en:["<b>New word cloud</b>, on the <b>home page</b> and under <b>Cheat sheets</b>, next to the mind maps. If the name is <b>Cloud</b>, let it be a real cloud — with <b>words that mean something</b> only: <b>Kafka, RabbitMQ, Kubernetes, cache, Redis, Saga, Outbox, CQRS, JWT, OAuth, gRPC, WebSockets, canary, blue-green, Terraform, Ansible, Helm, GitOps, DDD, bounded context, Vertical Slice, Singleton, Strategy, idempotency, DLQ, sharding, replicas, CDN, load balancer, service mesh, circuit breaker, Strangler Fig, event sourcing, CAP, PACELC, SLI/SLO</b> and friends. No generic words.",
+      "Each word's <b>size</b> comes from its <b>real mentions</b> in the lesson text, the episode transcripts and the blueprints, in the selected language; <b>color</b> is the theme — messaging, architecture, protocols and security, SRE and operations. <b>Clicking a word</b> lists <b>where it appears</b>, grouped into <b>lessons, audio and video episodes and blueprints</b>, with the <b>×N</b> mention count in each place; <b>clicking a place</b> opens the topic right away.",
+      "Every word has its <b>own shareable link</b> — for example <b>#/nuvem-de-palavras/kafka</b> — the cloud joins the <b>global search</b> and the side menu, and it works in <b>all three languages</b>, with counts recomputed in the chosen language. No new content: still <b>57 equivalences, 146 lessons and 24 episodes</b> — cloud equivalence remains the heart; the cloud is the visual front door to all of it."],
+  es:["<b>Nube de palabras nueva</b>, en la <b>home</b> y en <b>Resúmenes</b>, junto a los mapas mentales. Si el nombre es <b>Cloud</b>, que sea nube de verdad, y solo con <b>palabras que tienen sentido</b>: <b>Kafka, RabbitMQ, Kubernetes, caché, Redis, Saga, Outbox, CQRS, JWT, OAuth, gRPC, WebSockets, canary, blue-green, Terraform, Ansible, Helm, GitOps, DDD, bounded context, Vertical Slice, Singleton, Strategy, idempotencia, DLQ, sharding, réplicas, CDN, load balancer, service mesh, circuit breaker, Strangler Fig, event sourcing, CAP, PACELC, SLI/SLO</b> y compañía. Nada de palabra genérica.",
+      "El <b>tamaño</b> de cada palabra viene de las <b>menciones reales</b> en el texto de las lecciones, en la transcripción de los episodios y en los planos, en el idioma seleccionado; el <b>color</b> es el tema: mensajería, arquitectura, protocolos y seguridad, SRE y operación. <b>Hacer clic en una palabra</b> lista <b>dónde aparece</b>, agrupado en <b>lecciones, episodios en audio y video y planos</b>, con el <b>×N</b> de menciones en cada lugar; <b>hacer clic en un lugar</b> abre el tema al instante.",
+      "Cada palabra tiene su <b>propio enlace para compartir</b> — por ejemplo <b>#/nuvem-de-palavras/kafka</b> —, la nube entra en la <b>búsqueda global</b> y en el menú lateral, y funciona en los <b>tres idiomas</b>, con las cuentas rehechas en el idioma elegido. Sin contenido nuevo: siguen <b>57 equivalencias, 146 lecciones y 24 episodios</b>: la equivalencia entre nubes sigue siendo el corazón; la nube es la puerta de entrada visual a todo eso."]}},
 {v:"2.35.1",tag:"melhoria",
  date:{pt:"14 dez 2026",en:"Dec 14, 2026",es:"14 dic 2026"},
  title:{pt:"Mapas mentais na estrutura nova de pastas, GoF com link óbvio e vídeo tocando no primeiro clique",
@@ -14060,6 +14198,10 @@ function currentRoute(){
       return rcSlug(MAP[i].aws);
     }).join(",");
   }
+  if(view==="nuvem-palavras"){
+    return "#/nuvem-de-palavras"+
+      (typeof WC!=="undefined"&&WC.sel?"/"+WC.sel:"");
+  }
   return "#/"+view;
 }
 function routePagePart(h){
@@ -14157,6 +14299,18 @@ function applyRoute(){
         if(mi>=0){openMapRow(mi);return}
       }
       mapHighlightRow=null;goView("mapa");return;
+    }
+    if(["nuvem-de-palavras","nuvem","word-cloud","wordcloud",
+        "nube-de-palabras","nube"].indexOf(head)>=0){
+      var wslug=(parts[1]||"").toLowerCase();
+      WC.sel=wcTerm(wslug)?wslug:null;
+      WC.expanded={};
+      goView("nuvem-palavras");
+      renderWordCloud();
+      if(WC.sel)setTimeout(function(){
+        var box=$("wc-page");if(box)wcScrollPanel(box);
+      },120);
+      return;
     }
     if(head==="tradutor"||head==="translator"){
       goView("tradutor");
@@ -16692,6 +16846,12 @@ function palIndex(){
     L3("Os 23 padrões por família: definição, onde brilha e armadilha","The 23 patterns by family: definition, where it shines and the trap","Los 23 patrones por familia: definición, dónde brilla y la trampa"),
     "gof design patterns padroes mapa mental grafo obsidian criacionais estruturais comportamentais singleton factory strategy observer",
     function(){goView("gof-mapa")});
+  add(K.pagina,L3("Nuvem de palavras","Word cloud","Nube de palabras"),
+    L3("Kafka, Saga, JWT, canary: toque numa palavra e veja onde ela aparece",
+       "Kafka, Saga, JWT, canary: tap a word and see where it appears",
+       "Kafka, Saga, JWT, canary: toca una palabra y mira dónde aparece"),
+    "nuvem palavras word cloud nube kafka saga jwt canary termos ocorrencias menciones",
+    function(){goView("nuvem-palavras")});
   add(K.pagina,L3("Padrões de microsserviços por contexto","Microservices patterns by context","Patrones de microservicios por contexto"),
     L3("Os 23 padrões em cinco contextos: entrada e fronteira, dados e consistência, comunicação e broker, resiliência, migração e operação",
        "The 23 patterns in five contexts: entry and boundary, data and consistency, communication and broker, resilience, migration and operations",
@@ -17062,6 +17222,7 @@ function initFeatures(){
   renderHomeGof();
   initGofMapa();
   initPastasMapa();
+  renderWordCloud();
   document.addEventListener("click",function(e){
     var b=e.target.closest?e.target.closest("[data-rel]"):null;
     if(!b)return;
@@ -19306,6 +19467,389 @@ function renderHomeSearch(){
     });
   });
   renderHomeSearchResults();
+}
+
+/* ================= v2.36: nuvem de palavras =================
+   Rosetta Cloud, literalmente: uma nuvem de verdade, só com termos que
+   fazem sentido — nada de "sistema", "dados" ou "serviço". Cada termo foi
+   escolhido a dedo; o tamanho vem das menções reais no texto das lições,
+   na transcrição dos episódios e nos blueprints, no idioma selecionado,
+   e a cor é o tema. Clicar numa palavra lista onde ela aparece; clicar
+   num lugar abre o assunto. Na home entra a nuvem resumida (os termos
+   mais mencionados) e em Resumos, junto dos mapas, a nuvem inteira com
+   rota própria compartilhável: #/nuvem-de-palavras/kafka */
+var WC_THEMES=[
+ {label:["Escala e nuvem","Scale and cloud","Escala y nube"]},
+ {label:["Mensageria","Messaging","Mensajería"]},
+ {label:["Arquitetura e padrões","Architecture and patterns","Arquitectura y patrones"]},
+ {label:["Microsserviços e resiliência","Microservices and resilience","Microservicios y resiliencia"]},
+ {label:["Protocolos e segurança","Protocols and security","Protocolos y seguridad"]},
+ {label:["Dados, consistência e IA","Data, consistency and AI","Datos, consistencia e IA"]},
+ {label:["SRE e operação","SRE and operations","SRE y operación"]}
+];
+/* re casa com o texto normalizado (minúsculas, sem acento) */
+var WC_TERMS=[
+ {slug:"kubernetes",theme:0,label:["Kubernetes","Kubernetes","Kubernetes"],re:"kubernetes"},
+ {slug:"cache",theme:0,label:["cache","cache","caché"],re:"\\bcache\\b"},
+ {slug:"redis",theme:0,label:["Redis","Redis","Redis"],re:"redis"},
+ {slug:"cdn",theme:0,label:["CDN","CDN","CDN"],re:"\\bcdn\\b"},
+ {slug:"load-balancer",theme:0,label:["load balancer","load balancer","load balancer"],re:"load balancer|balanceador|balanceamento de carga|balanceo de carga"},
+ {slug:"sharding",theme:0,label:["sharding","sharding","sharding"],re:"sharding|\\bshards?\\b"},
+ {slug:"replicas",theme:0,label:["réplicas","replicas","réplicas"],re:"replicas?"},
+ {slug:"rate-limiting",theme:0,label:["rate limiting","rate limiting","rate limiting"],re:"rate limit"},
+ {slug:"kafka",theme:1,label:["Kafka","Kafka","Kafka"],re:"kafka"},
+ {slug:"rabbitmq",theme:1,label:["RabbitMQ","RabbitMQ","RabbitMQ"],re:"rabbitmq"},
+ {slug:"pub-sub",theme:1,label:["pub/sub","pub/sub","pub/sub"],re:"pub/sub|pubsub"},
+ {slug:"dlq",theme:1,label:["DLQ","DLQ","DLQ"],re:"\\bdlq\\b|dead[- ]letter"},
+ {slug:"outbox",theme:1,label:["Outbox","Outbox","Outbox"],re:"outbox"},
+ {slug:"idempotencia",theme:1,label:["idempotência","idempotency","idempotencia"],re:"idempot"},
+ {slug:"schema-registry",theme:1,label:["schema registry","schema registry","schema registry"],re:"schema registry"},
+ {slug:"cdc",theme:1,label:["CDC","CDC","CDC"],re:"\\bcdc\\b|change data capture"},
+ {slug:"saga",theme:2,label:["Saga","Saga","Saga"],re:"\\bsaga\\b"},
+ {slug:"cqrs",theme:2,label:["CQRS","CQRS","CQRS"],re:"cqrs"},
+ {slug:"event-sourcing",theme:2,label:["event sourcing","event sourcing","event sourcing"],re:"event sourcing"},
+ {slug:"ddd",theme:2,label:["DDD","DDD","DDD"],re:"\\bddd\\b|domain[- ]driven"},
+ {slug:"bounded-context",theme:2,label:["bounded context","bounded context","bounded context"],re:"bounded contexts?"},
+ {slug:"vertical-slice",theme:2,label:["Vertical Slice","Vertical Slice","Vertical Slice"],re:"vertical slice"},
+ {slug:"strangler-fig",theme:2,label:["Strangler Fig","Strangler Fig","Strangler Fig"],re:"strangler"},
+ {slug:"coreografia-orquestracao",theme:2,label:["coreografia × orquestração","choreography × orchestration","coreografía × orquestación"],re:"coreografia|orquestracao|choreography|orchestration|orquestacion"},
+ {slug:"monolito-modular",theme:2,label:["monolito modular","modular monolith","monolito modular"],re:"monolito modular|modular monolith"},
+ {slug:"singleton",theme:2,label:["Singleton","Singleton","Singleton"],re:"singleton"},
+ {slug:"strategy",theme:2,label:["Strategy","Strategy","Strategy"],re:"strategy"},
+ {slug:"observer",theme:2,label:["Observer","Observer","Observer"],re:"observer"},
+ {slug:"decorator",theme:2,label:["Decorator","Decorator","Decorator"],re:"decorator"},
+ {slug:"factory-method",theme:2,label:["Factory Method","Factory Method","Factory Method"],re:"factory method"},
+ {slug:"bff",theme:3,label:["BFF","BFF","BFF"],re:"\\bbff\\b"},
+ {slug:"api-gateway",theme:3,label:["API Gateway","API Gateway","API Gateway"],re:"api gateway"},
+ {slug:"service-mesh",theme:3,label:["service mesh","service mesh","service mesh"],re:"service mesh"},
+ {slug:"sidecar",theme:3,label:["sidecar","sidecar","sidecar"],re:"sidecar"},
+ {slug:"circuit-breaker",theme:3,label:["circuit breaker","circuit breaker","circuit breaker"],re:"circuit breaker"},
+ {slug:"bulkhead",theme:3,label:["bulkhead","bulkhead","bulkhead"],re:"bulkhead"},
+ {slug:"retry-backoff",theme:3,label:["retry + backoff","retry + backoff","retry + backoff"],re:"\\bretry\\b|backoff"},
+ {slug:"grpc",theme:4,label:["gRPC","gRPC","gRPC"],re:"grpc"},
+ {slug:"websockets",theme:4,label:["WebSockets","WebSockets","WebSockets"],re:"websockets?"},
+ {slug:"webhooks",theme:4,label:["webhooks","webhooks","webhooks"],re:"webhooks?"},
+ {slug:"jwt",theme:4,label:["JWT","JWT","JWT"],re:"\\bjwt\\b"},
+ {slug:"oauth",theme:4,label:["OAuth","OAuth","OAuth"],re:"oauth"},
+ {slug:"oidc",theme:4,label:["OIDC","OIDC","OIDC"],re:"\\boidc\\b|openid"},
+ {slug:"rbac",theme:4,label:["RBAC","RBAC","RBAC"],re:"\\brbac\\b"},
+ {slug:"waf",theme:4,label:["WAF","WAF","WAF"],re:"\\bwaf\\b"},
+ {slug:"passkeys",theme:4,label:["passkeys","passkeys","passkeys"],re:"passkeys?"},
+ {slug:"cap",theme:5,label:["CAP","CAP","CAP"],re:"\\bcap\\b"},
+ {slug:"pacelc",theme:5,label:["PACELC","PACELC","PACELC"],re:"pacelc"},
+ {slug:"consistencia-eventual",theme:5,label:["consistência eventual","eventual consistency","consistencia eventual"],re:"consistencia eventual|eventual consistency"},
+ {slug:"postgresql",theme:5,label:["PostgreSQL","PostgreSQL","PostgreSQL"],re:"postgres"},
+ {slug:"nosql",theme:5,label:["NoSQL","NoSQL","NoSQL"],re:"nosql"},
+ {slug:"rag",theme:5,label:["RAG","RAG","RAG"],re:"\\brag\\b"},
+ {slug:"embeddings",theme:5,label:["embeddings","embeddings","embeddings"],re:"embeddings?|busca vetorial|vector search|busqueda vectorial"},
+ {slug:"canary",theme:6,label:["canary","canary","canary"],re:"canary"},
+ {slug:"blue-green",theme:6,label:["blue-green","blue-green","blue-green"],re:"blue[- ]green"},
+ {slug:"feature-flags",theme:6,label:["feature flags","feature flags","feature flags"],re:"feature flags?"},
+ {slug:"terraform",theme:6,label:["Terraform","Terraform","Terraform"],re:"terraform"},
+ {slug:"ansible",theme:6,label:["Ansible","Ansible","Ansible"],re:"ansible"},
+ {slug:"helm",theme:6,label:["Helm","Helm","Helm"],re:"\\bhelm\\b"},
+ {slug:"gitops",theme:6,label:["GitOps","GitOps","GitOps"],re:"gitops"},
+ {slug:"sli-slo",theme:6,label:["SLI/SLO","SLI/SLO","SLI/SLO"],re:"\\bsli\\b|\\bslo\\b|\\bsla\\b"},
+ {slug:"error-budget",theme:6,label:["error budget","error budget","error budget"],re:"error budget"},
+ {slug:"postmortem",theme:6,label:["postmortem","postmortem","postmortem"],re:"postmortem"},
+ {slug:"opentelemetry",theme:6,label:["OpenTelemetry","OpenTelemetry","OpenTelemetry"],re:"opentelemetry"},
+ {slug:"prometheus",theme:6,label:["Prometheus","Prometheus","Prometheus"],re:"prometheus"}
+];
+var WC={sel:null,theme:null,expanded:{},caches:{}};
+function wcLangIdx(){return lang==="en"?1:lang==="es"?2:0}
+function wcLabel(term){return term.label[wcLangIdx()]}
+function wcThemeLabel(ti){return WC_THEMES[ti].label[wcLangIdx()]}
+function wcFlat(v,out){
+  out=out||[];
+  if(typeof v==="string")out.push(v);
+  else if(Array.isArray(v))v.forEach(function(x){wcFlat(x,out)});
+  else if(v&&typeof v==="object")Object.keys(v).forEach(function(k){wcFlat(v[k],out)});
+  return out;
+}
+function wcText(parts){
+  return rcNorm(wcFlat(parts).join(" ").replace(/<[^>]+>/g," "));
+}
+/* os lugares onde um termo pode aparecer, com o texto real de cada um
+   no idioma selecionado: lições de equivalência, lições bônus, blueprints
+   e episódios (título, descrição e transcrição dos capítulos) */
+function wcItems(){
+  var items=[];
+  LESSONS.forEach(function(l0,i){
+    var l=locLesson(i),gcp=lessonGcpName(i)||"";
+    items.push({kind:"lesson",i:i,
+      title:"AWS "+l0.aws.name+" ⇄ "+
+        (l0.azure.name.indexOf("Azure")===0?l0.azure.name:"Azure "+l0.azure.name)+
+        (gcp?" ⇄ "+gcpDisplay(gcp):""),
+      sub:l.title+" · "+l.cat,
+      text:wcText([l.cat,l.title,l.concept,gcp,l.aws,l.azure,
+        l.steps.map(function(s){return [s.kind,s.title,s.body]})])});
+  });
+  SD.forEach(function(l0,i){
+    var l=locSd(i);
+    items.push({kind:"sd",i:i,title:l.title,
+      sub:locSdGroup(l0.group)+(l0.subf!=null?" · "+locSdSub(l0.subf):""),
+      text:wcText([l.title,l.sub,l.learn,
+        l.nodes.map(function(n){return n.label}),
+        l.steps.map(function(s){return [s.short,s.t,s.b,s.key,s.aws,s.az]})])});
+  });
+  PLANTAS.forEach(function(p0,i){
+    var p=locPlanta(i);
+    items.push({kind:"planta",i:i,title:areaItemLabel("plantas",i),
+      sub:p.title,
+      text:wcText([p.name,p.title,p.sub,p.blocks,p.decisions,p.watch])});
+  });
+  PODCAST_EPISODES.forEach(function(e,i){
+    var l=pcLoc(e);
+    items.push({kind:"ep",i:i,
+      title:"T1·E"+(i+1)+" "+l.title,sub:l.tag,
+      text:wcText([l.tag,l.title,l.desc,l.chapters])});
+  });
+  return items;
+}
+function wcData(){
+  if(WC.caches[lang])return WC.caches[lang];
+  var items=wcItems();
+  var terms=WC_TERMS.map(function(term){
+    var re=new RegExp(term.re,"g"),mentions=0,places=[];
+    items.forEach(function(it){
+      var m=it.text.match(re);
+      if(m&&m.length){mentions+=m.length;places.push({item:it,count:m.length})}
+    });
+    places.sort(function(a,b){return b.count-a.count});
+    return {slug:term.slug,theme:term.theme,label:term.label,
+      mentions:mentions,places:places};
+  }).filter(function(t){return t.mentions>0});
+  var max=Math.max.apply(null,terms.map(function(t){return t.mentions}));
+  var min=Math.min.apply(null,terms.map(function(t){return t.mentions}));
+  WC.caches[lang]={terms:terms,max:max,min:min};
+  return WC.caches[lang];
+}
+function wcTerm(slug){
+  var found=null;
+  wcData().terms.forEach(function(t){if(t.slug===slug)found=t});
+  return found;
+}
+function wcSize(t){
+  var d=wcData();
+  var lo=Math.log(Math.max(1,d.min)),hi=Math.log(Math.max(2,d.max));
+  var f=hi>lo?(Math.log(Math.max(1,t.mentions))-lo)/(hi-lo):.5;
+  return Math.round((14.5+31.5*Math.max(0,Math.min(1,f)))*10)/10;
+}
+function wcMentionsText(t){
+  return L3(t.mentions+" menções em "+t.places.length+" lugares",
+            t.mentions+" mentions in "+t.places.length+" places",
+            t.mentions+" menciones en "+t.places.length+" lugares");
+}
+/* ordem da nuvem: temas intercalados (as cores se misturam), dentro de
+   cada tema do mais mencionado para o menos */
+function wcOrder(terms){
+  var byTheme=WC_THEMES.map(function(_,ti){
+    return terms.filter(function(t){return t.theme===ti})
+      .sort(function(a,b){return b.mentions-a.mentions});
+  });
+  var out=[],more=true;
+  while(more){
+    more=false;
+    byTheme.forEach(function(list){
+      if(list.length){out.push(list.shift());more=true}
+    });
+  }
+  return out;
+}
+function wcLegendHTML(){
+  return '<div class="wc-legend" role="group" aria-label="'+
+    esc(L3("Temas da nuvem","Cloud themes","Temas de la nube"))+'">'+
+    WC_THEMES.map(function(_,ti){
+      return '<button type="button" data-wc-theme="'+ti+'" aria-pressed="'+
+        (WC.theme===ti)+'"><i class="wc-dot'+ti+'" aria-hidden="true"></i>'+
+        esc(wcThemeLabel(ti))+'</button>';
+    }).join("")+'</div>';
+}
+function wcCloudHTML(limit){
+  var terms=wcData().terms.slice()
+    .sort(function(a,b){return b.mentions-a.mentions});
+  if(limit)terms=terms.slice(0,limit);
+  return '<div class="wc-cloud">'+wcOrder(terms).map(function(t){
+    var s=wcSize(t);
+    var w=s>=34?900:s>=26?850:s>=20?800:700;
+    return '<button type="button" class="wc-word wc-t'+t.theme+
+      (WC.theme!=null&&WC.theme!==t.theme?" wc-dim":"")+
+      '" style="--s:'+s+';font-weight:'+w+'" data-wc-term="'+t.slug+
+      '" aria-pressed="'+(WC.sel===t.slug)+'" title="'+
+      esc(wcLabel(t)+" · "+wcMentionsText(t))+'">'+
+      esc(wcLabel(t))+'</button>';
+  }).join("")+'</div>';
+}
+function wcKindLabel(item){
+  if(item.kind==="sd")return relKindLabel(["sd",item.i]);
+  if(item.kind==="lesson")return L3("Lição","Lesson","Lección");
+  return L3("Blueprint","Blueprint","Plano");
+}
+function wcItemHTML(place){
+  var it=place.item;
+  if(it.kind==="ep"){
+    return '<div class="wc-ep"><b>'+esc(it.title)+'</b><small>'+
+      esc(it.sub)+' · ×'+place.count+'</small>'+
+      '<div class="wc-ep-btns">'+
+      '<button type="button" data-wc-go="video:'+it.i+'">▶ '+
+        L3("Vídeo","Video","Video")+'</button>'+
+      '<button type="button" data-wc-go="audio:'+it.i+'">🎧 '+
+        L3("Áudio","Audio","Audio")+'</button>'+
+      '</div></div>';
+  }
+  return '<button type="button" class="wc-item" data-wc-go="'+
+    it.kind+':'+it.i+'"><span class="wc-kind">'+esc(wcKindLabel(it))+
+    '</span><span class="wc-main"><b>'+esc(it.title)+'</b><small>'+
+    esc(it.sub)+'</small></span><span class="wc-x" title="'+
+    esc(L3("menções neste lugar","mentions in this place",
+           "menciones en este lugar"))+'">×'+place.count+'</span></button>';
+}
+function wcPanelHTML(){
+  var t=WC.sel?wcTerm(WC.sel):null;
+  if(!t){
+    return '<div class="wc-panel"><p class="wc-hint">'+L3(
+      "Toque numa palavra — <b>Kafka</b>, <b>cache</b>, <b>Saga</b>, <b>canary</b> — e veja <b>onde ela aparece</b>: as lições, os episódios em áudio e vídeo e os blueprints que falam dela. Toque num lugar da lista e você cai direto no assunto.",
+      "Tap a word — <b>Kafka</b>, <b>cache</b>, <b>Saga</b>, <b>canary</b> — and see <b>where it appears</b>: the lessons, the audio and video episodes and the blueprints that talk about it. Tap a place in the list and you land right on the topic.",
+      "Toca una palabra — <b>Kafka</b>, <b>caché</b>, <b>Saga</b>, <b>canary</b> — y mira <b>dónde aparece</b>: las lecciones, los episodios en audio y video y los planos que hablan de ella. Toca un lugar de la lista y caes directo en el tema.")+
+      '</p></div>';
+  }
+  var groups=[
+    {id:"licoes",label:L3("Lições","Lessons","Lecciones"),
+     places:t.places.filter(function(p){
+       return p.item.kind==="lesson"||p.item.kind==="sd"})},
+    {id:"episodios",label:L3("Episódios · áudio e vídeo",
+       "Episodes · audio and video","Episodios · audio y video"),
+     places:t.places.filter(function(p){return p.item.kind==="ep"})},
+    {id:"blueprints",label:L3("Blueprints","Blueprints","Planos"),
+     places:t.places.filter(function(p){return p.item.kind==="planta"})}
+  ].filter(function(g){return g.places.length});
+  var cap=8;
+  return '<div class="wc-panel">'+
+    '<div class="wc-panel-head"><h3 class="wc-t'+t.theme+'">'+
+      esc(wcLabel(t))+'</h3>'+
+      '<span class="wc-count"><b>'+esc(wcMentionsText(t))+'</b> · '+
+      esc(wcThemeLabel(t.theme))+'</span>'+
+      '<button type="button" class="wc-clear" data-wc-clear="1">'+
+      L3("Limpar","Clear","Limpiar")+'</button></div>'+
+    '<div class="wc-groups">'+groups.map(function(g){
+      var open=!!WC.expanded[g.id];
+      var shown=open?g.places:g.places.slice(0,cap);
+      return '<div><p class="wc-group-h">'+esc(g.label)+' · '+
+        g.places.length+'</p><div class="wc-list">'+
+        shown.map(wcItemHTML).join("")+
+        (g.places.length>cap
+          ?'<button type="button" class="wc-more" data-wc-more="'+g.id+'">'+
+            (open
+              ?L3("Mostrar menos","Show fewer","Mostrar menos")
+              :L3("+ "+(g.places.length-cap)+" lugares",
+                  "+ "+(g.places.length-cap)+" more places",
+                  "+ "+(g.places.length-cap)+" lugares más"))+
+            '</button>'
+          :"")+
+        '</div></div>';
+    }).join("")+'</div></div>';
+}
+function wcWire(root){
+  if(!root)return;
+  root.querySelectorAll("[data-wc-term]").forEach(function(b){
+    b.addEventListener("click",function(){
+      var slug=b.dataset.wcTerm;
+      WC.sel=WC.sel===slug?null:slug;
+      WC.expanded={};
+      renderWordCloud();
+      if(currentItem&&currentItem.view==="nuvem-palavras"&&
+         typeof syncHash==="function")syncHash();
+      var again=root.querySelector('[data-wc-term="'+slug+'"]');
+      if(again)again.focus({preventScroll:true});
+      if(WC.sel)wcScrollPanel(root);
+    });
+  });
+  root.querySelectorAll("[data-wc-theme]").forEach(function(b){
+    b.addEventListener("click",function(){
+      var ti=+b.dataset.wcTheme;
+      WC.theme=WC.theme===ti?null:ti;
+      renderWordCloud();
+      var again=root.querySelector('[data-wc-theme="'+ti+'"]');
+      if(again)again.focus({preventScroll:true});
+    });
+  });
+  root.querySelectorAll("[data-wc-clear]").forEach(function(b){
+    b.addEventListener("click",function(){
+      WC.sel=null;WC.expanded={};
+      renderWordCloud();
+      if(currentItem&&currentItem.view==="nuvem-palavras"&&
+         typeof syncHash==="function")syncHash();
+    });
+  });
+  root.querySelectorAll("[data-wc-more]").forEach(function(b){
+    b.addEventListener("click",function(){
+      var g=b.dataset.wcMore;
+      WC.expanded[g]=!WC.expanded[g];
+      renderWordCloud();
+      var again=root.querySelector('[data-wc-more="'+g+'"]');
+      if(again)again.focus({preventScroll:true});
+    });
+  });
+  root.querySelectorAll("[data-wc-go]").forEach(function(b){
+    b.addEventListener("click",function(){
+      var parts=b.dataset.wcGo.split(":");
+      relOpen([parts[0],+parts[1]]);
+    });
+  });
+  root.querySelectorAll("[data-wc-open-full]").forEach(function(b){
+    b.addEventListener("click",function(){goView("nuvem-palavras")});
+  });
+}
+function wcScrollPanel(root){
+  var panel=root.querySelector(".wc-panel");
+  if(!panel)return;
+  var r=panel.getBoundingClientRect();
+  if(r.top>window.innerHeight-140||r.bottom<120){
+    panel.scrollIntoView({block:"start",
+      behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches
+        ?"auto":"smooth"});
+  }
+}
+function renderHomeCloud(){
+  var box=$("hm-cloud");if(!box)return;
+  box.innerHTML='<span class="pill lav">'+
+    L3("Novo · nuvem de palavras","New · word cloud","Nuevo · nube de palabras")+
+    '</span><h2>'+L3(
+      "Rosetta Cloud, literalmente: uma nuvem de palavras",
+      "Rosetta Cloud, literally: a word cloud",
+      "Rosetta Cloud, literalmente: una nube de palabras")+'</h2><p>'+L3(
+      "Se o nome é <b>Cloud</b>, que seja nuvem de verdade. Só entraram <b>termos que fazem sentido</b> — <b>Kafka</b>, <b>Saga</b>, <b>JWT</b>, <b>canary</b>, <b>bounded context</b> —, nada de palavra genérica. O <b>tamanho</b> é a quantidade de <b>menções reais</b> nas lições, nos episódios e nos blueprints, e a <b>cor</b> é o tema. Toque numa palavra e veja onde ela aparece.",
+      "If the name is <b>Cloud</b>, let it be a real cloud. Only <b>terms that mean something</b> made it in — <b>Kafka</b>, <b>Saga</b>, <b>JWT</b>, <b>canary</b>, <b>bounded context</b> — no generic words. <b>Size</b> is the number of <b>real mentions</b> across lessons, episodes and blueprints, and <b>color</b> is the theme. Tap a word and see where it appears.",
+      "Si el nombre es <b>Cloud</b>, que sea nube de verdad. Solo entraron <b>términos que tienen sentido</b> — <b>Kafka</b>, <b>Saga</b>, <b>JWT</b>, <b>canary</b>, <b>bounded context</b> —, nada de palabra genérica. El <b>tamaño</b> es la cantidad de <b>menciones reales</b> en las lecciones, los episodios y los planos, y el <b>color</b> es el tema. Toca una palabra y mira dónde aparece.")+
+    '</p>'+wcLegendHTML()+wcCloudHTML(42)+wcPanelHTML()+
+    '<button type="button" class="wc-open-full" data-wc-open-full="1">'+
+    L3("Abrir a nuvem inteira em Resumos →",
+       "Open the whole cloud under Cheat sheets →",
+       "Abrir la nube entera en Resúmenes →")+'</button>';
+  wcWire(box);
+}
+function renderCloudPage(){
+  var box=$("wc-page");if(!box)return;
+  var total=wcData().terms.length;
+  box.innerHTML='<div class="wc-page-head"><span class="pill lav">'+
+    L3("Resumos · nuvem de palavras","Cheat sheets · word cloud",
+       "Resúmenes · nube de palabras")+'</span><h2>'+
+    L3("Nuvem de palavras","Word cloud","Nube de palabras")+'</h2><p>'+L3(
+      "O <b>Rosetta Cloud</b> tem uma nuvem de verdade: <b>"+total+" termos escolhidos a dedo</b> — mensageria, arquitetura, protocolos, segurança, SRE — e <b>nenhuma palavra genérica</b>. O <b>tamanho</b> de cada palavra vem das <b>menções reais</b> no texto das lições, na transcrição dos episódios e nos blueprints, no idioma selecionado; a <b>cor</b> é o tema, e tocar num tema na legenda acende só ele. <b>Clique numa palavra</b> para listar onde ela aparece — lições, episódios em <b>áudio e vídeo</b> e blueprints — e clique num lugar para ir direto ao assunto. Cada palavra tem link próprio, para compartilhar: <b>#/nuvem-de-palavras/kafka</b>.",
+      "<b>Rosetta Cloud</b> has a real cloud: <b>"+total+" hand-picked terms</b> — messaging, architecture, protocols, security, SRE — and <b>no generic words</b>. Each word's <b>size</b> comes from its <b>real mentions</b> in the lesson text, the episode transcripts and the blueprints, in the selected language; <b>color</b> is the theme, and tapping a theme in the legend lights up only that one. <b>Click a word</b> to list where it appears — lessons, <b>audio and video</b> episodes and blueprints — and click a place to go straight to the topic. Every word has its own shareable link: <b>#/nuvem-de-palavras/kafka</b>.",
+      "El <b>Rosetta Cloud</b> tiene una nube de verdad: <b>"+total+" términos elegidos a dedo</b> — mensajería, arquitectura, protocolos, seguridad, SRE — y <b>ninguna palabra genérica</b>. El <b>tamaño</b> de cada palabra viene de las <b>menciones reales</b> en el texto de las lecciones, en la transcripción de los episodios y en los planos, en el idioma seleccionado; el <b>color</b> es el tema, y tocar un tema en la leyenda enciende solo ese. <b>Haz clic en una palabra</b> para listar dónde aparece — lecciones, episodios en <b>audio y video</b> y planos — y haz clic en un lugar para ir directo al tema. Cada palabra tiene su propio enlace para compartir: <b>#/nuvem-de-palavras/kafka</b>.")+
+    '</p></div><div class="wc-card">'+wcLegendHTML()+wcCloudHTML(0)+
+    wcPanelHTML()+'</div>'+
+    '<div class="note" style="margin-top:18px">'+L3(
+      "<b>Como ler a nuvem:</b> palavra grande é palavra que o site repete em muitos lugares — <b>cache</b> e <b>Kafka</b> moram em dezenas de lições, episódios e blueprints. Palavra pequena não é menos importante: <b>bounded context</b> e <b>Strangler Fig</b> aparecem pouco porque são assuntos de nicho, com lição e episódio próprios. O <b>×N</b> em cada lugar da lista é quantas vezes o termo é mencionado ali.",
+      "<b>How to read the cloud:</b> a big word is one the site repeats in many places — <b>cache</b> and <b>Kafka</b> live in dozens of lessons, episodes and blueprints. A small word is not less important: <b>bounded context</b> and <b>Strangler Fig</b> appear rarely because they are niche topics, with their own lesson and episode. The <b>×N</b> on each place in the list is how many times the term is mentioned there.",
+      "<b>Cómo leer la nube:</b> palabra grande es palabra que el sitio repite en muchos lugares — <b>caché</b> y <b>Kafka</b> viven en decenas de lecciones, episodios y planos. Palabra pequeña no es menos importante: <b>bounded context</b> y <b>Strangler Fig</b> aparecen poco porque son temas de nicho, con lección y episodio propios. El <b>×N</b> en cada lugar de la lista es cuántas veces se menciona el término ahí.")+
+    '</div>';
+  wcWire(box);
+}
+function renderWordCloud(){
+  renderHomeCloud();
+  renderCloudPage();
 }
 
 /* ================= início ================= */
