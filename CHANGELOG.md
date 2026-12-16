@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.48] — 2026-12-16
+
+### Added
+- Rosetta Cast episode **T1·E36 — E-commerce em escala: do clique ao pedido confirmado**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: Black Friday at midnight — the storefront holds but checkout times out, the last sneaker sells three hundred times and a customer is charged twice. The whole store drawn end to end: catalog, search, cache and CDN for massive reads, cart, stock reservation without overselling, checkout with idempotent payment, order confirmed with saga and outbox, notifications, and surviving the peak, with the piece for each role on AWS, Azure, and Google Cloud, plus an interview cheat sheet and real scenarios, opening the real-systems folder. Season 1 now has 36 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.47.1] — 2026-12-15
 
 ### Changed
