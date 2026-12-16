@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.51] — 2026-12-16
+
+### Added
+- Rosetta Cast episode **T1·E39 — Encurtador de URL: o clássico que cai em toda entrevista**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: a two-hundred-character link becomes seven little letters — and one of them goes viral at a hundred thousand clicks per second. The whole shortener drawn end to end: base62 code with a counter, hash and collision handled, 301 vs 302 redirect, cache and CDN on the hot path, click analytics without slowing the redirect, abuse and expiry — with the piece for each role on AWS, Azure, and Google Cloud, plus an interview cheat sheet and real scenarios, opening the interview-classics folder. Season 1 now has 39 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.50] — 2026-12-16
 
 ### Added
