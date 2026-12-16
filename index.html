@@ -1315,6 +1315,14 @@ footer .version-btn{font-size:12.5px}
   padding:9px 12px;min-height:42px;font:inherit;font-size:13.5px;font-weight:600;color:var(--ink);
   cursor:pointer;text-align:left;display:flex;justify-content:space-between;gap:10px;align-items:center}
 .grafo-panel .gp-lessons button:hover{box-shadow:2px 2px 0 var(--ink)}
+.grafo-panel .gp-eps{display:grid;gap:7px;margin-top:8px}
+.grafo-panel .gp-eps .gp-ep-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px}
+.grafo-panel .gp-eps button{border:1.5px solid var(--ink);background:var(--card);border-radius:12px;
+  padding:10px 12px;min-height:44px;font-family:inherit;font-size:13.5px;font-weight:700;
+  color:var(--ink);cursor:pointer;text-align:left;display:flex;gap:8px;align-items:center;
+  justify-content:space-between}
+.grafo-panel .gp-eps button:hover{box-shadow:2px 2px 0 var(--ink)}
+.grafo-panel .gp-eps button.gp-ep-audio{justify-content:center;white-space:nowrap}
 .grafo-panel .gp-actions a,.grafo-panel .gp-actions button{display:flex;justify-content:space-between;
   align-items:center;gap:8px;border:1.5px solid var(--ink);border-radius:12px;padding:11px 14px;
   font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;color:var(--ink);
@@ -3078,7 +3086,7 @@ html[data-theme="dark"] .wc-t8{color:#5eead4}
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.47 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.47.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
   <div class="side-lang-wrap">
     <div id="side-lang-menu" hidden role="menu" aria-label="Idioma / Language / Idioma">
       <button type="button" data-lang="pt" role="menuitemradio" aria-checked="true"><span>Português (Brasil)</span><span class="lang-check">✓</span></button>
@@ -3136,7 +3144,7 @@ html[data-theme="dark"] .wc-t8{color:#5eead4}
       <div>
         <div class="hm-kicker-row">
           <span class="pill green" id="hm-kicker">Um tradutor entre nuvens</span>
-          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.47 · em evolução contínua <span aria-hidden="true">›</span></button>
+          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.47.1 · em evolução contínua <span aria-hidden="true">›</span></button>
         </div>
         <h1 id="hm-title">Você não precisa reaprender a nuvem.<br>Só <span class="a">traduzir</span> <span class="z">os nomes</span>.</h1>
         <p class="hm-lead" id="hm-lead">O <b>Rosetta Cloud</b> é um projeto de estudos que coloca os serviços da <b>AWS</b>, da <b>Azure</b> e do <b>Google Cloud</b> lado a lado: o mesmo bloco de construção, com o nome que ele tem em cada nuvem. O propósito é simples — quem já conhece uma nuvem não deveria começar do zero na outra, e quem está começando deveria aprender o <b>conceito uma vez</b> e ganhar os outros nomes de quebra.</p>
@@ -3381,7 +3389,7 @@ html[data-theme="dark"] .wc-t8{color:#5eead4}
       <div>
         <span class="pill lav" id="hm-bonus-tag">Bônus · aplicação</span>
         <h2 id="hm-bonus-title">E o system design? É o bônus.</h2>
-        <p id="hm-bonus-text">O coração do Rosetta Cloud é a <b>equivalência entre serviços</b>. O system design entra depois, como aplicação: cento e sessenta e quatro lições animadas em pastas por conceito — balanceamento, cache, mensageria, armazenamento, resiliência, segurança, a pasta <b>Arquitetura EDA</b>, a pasta <b>Sistemas Distribuídos e Microsserviços</b>, a pasta <b>Padrões de microsserviços</b>, a pasta <b>Autenticação e Autorização</b>, a pasta <b>Arquitetura de software</b>, a pasta <b>Domain-Driven Design</b> e a pasta <b>Design Patterns (GoF)</b>, a pasta <b>Princípios de engenharia de software</b>, a pasta <b>Leis da engenharia de software</b> e a pasta <b>SRE</b>, com BFF, cálculo de envelope, consistência, CAP, PACELC, JWT, OAuth, OIDC, bounded contexts, agregados e os 23 padrões do GoF por família, SOLID, KISS, YAGNI e as falácias dos sistemas distribuídos — mostrando como esses mesmos blocos se combinam num sistema de verdade, montado com os serviços da AWS, da Azure e do Google Cloud. Primeiro o dicionário, depois a literatura.</p>
+        <p id="hm-bonus-text">O coração do Rosetta Cloud é a <b>equivalência entre serviços</b>. O system design entra depois, como aplicação: cento e oitenta lições animadas em pastas por conceito — balanceamento, cache, mensageria, armazenamento, resiliência, segurança, a pasta <b>Arquitetura EDA</b>, a pasta <b>Sistemas Distribuídos e Microsserviços</b>, a pasta <b>Padrões de microsserviços</b>, a pasta <b>Autenticação e Autorização</b>, a pasta <b>Arquitetura de software</b>, a pasta <b>Domain-Driven Design</b> e a pasta <b>Design Patterns (GoF)</b>, a pasta <b>Princípios de engenharia de software</b>, a pasta <b>Leis da engenharia de software</b>, a pasta <b>Observabilidade e auditoria</b> e a pasta <b>SRE</b>, com BFF, cálculo de envelope, consistência, CAP, PACELC, JWT, OAuth, OIDC, bounded contexts, agregados e os 23 padrões do GoF por família, SOLID, KISS, YAGNI e as falácias dos sistemas distribuídos — mostrando como esses mesmos blocos se combinam num sistema de verdade, montado com os serviços da AWS, da Azure e do Google Cloud. Primeiro o dicionário, depois a literatura.</p>
       </div>
       <button class="hm-btn ghost" type="button" data-go-view="systemdesign"><span id="hm-bonus-btn">Ver a trilha bônus</span><span aria-hidden="true">→</span></button>
     </div>
@@ -3547,7 +3555,7 @@ html[data-theme="dark"] .wc-t8{color:#5eead4}
     <div class="sd-folders-head">
       <span class="pill lav" id="sd-folders-tag">Bônus · system design</span>
       <h2 id="sd-folders-title">Pastas de conceitos</h2>
-      <p id="sd-folders-sub">Cento e sessenta e quatro lições animadas, organizadas por conceito — incluindo Arquitetura EDA, Sistemas Distribuídos e Microsserviços, Padrões de microsserviços por contexto, Autenticação e Autorização, Arquitetura de software, Domain-Driven Design, Design Patterns (GoF), Princípios de engenharia de software, Leis da engenharia de software e SRE, com requisitos, cálculo de envelope, BFF, APIs, escala, resiliência, consistência, CAP, PACELC, protocolos de comunicação, JWT, OAuth, OIDC, bounded contexts, agregados, os 23 padrões do GoF por família, SOLID, KISS, YAGNI, DRY, as 8 falácias dos sistemas distribuídos e as leis de Conway, Hyrum, Amdahl e Goodhart. Escolha uma pasta e uma lição: cada conceito mostra qual serviço faz o papel na AWS, na Azure e no Google Cloud.</p>
+      <p id="sd-folders-sub">Cento e oitenta lições animadas, organizadas por conceito — incluindo Arquitetura EDA, Sistemas Distribuídos e Microsserviços, Padrões de microsserviços por contexto, Autenticação e Autorização, Arquitetura de software, Domain-Driven Design, Design Patterns (GoF), Princípios de engenharia de software, Leis da engenharia de software, Observabilidade e auditoria e SRE, com requisitos, cálculo de envelope, BFF, APIs, escala, resiliência, consistência, CAP, PACELC, protocolos de comunicação, JWT, OAuth, OIDC, bounded contexts, agregados, os 23 padrões do GoF por família, SOLID, KISS, YAGNI, DRY, as 8 falácias dos sistemas distribuídos as leis de Conway, Hyrum, Amdahl e Goodhart e correlation ID, audit trail, não repúdio e cardinalidade. Escolha uma pasta e uma lição: cada conceito mostra qual serviço faz o papel na AWS, na Azure e no Google Cloud.</p>
     </div>
     <div class="sd-folders" id="sd-folders" aria-label="Pastas de conceitos de system design"></div>
     <div class="sd-grid">
@@ -3781,10 +3789,10 @@ html[data-theme="dark"] .wc-t8{color:#5eead4}
   <section class="view" id="view-grafo">
     <div class="sec-head">
       <h2 id="grafo-title">Mapa mental das equivalências</h2>
-      <p id="grafo-lead">As <b>57 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista. Este mapa é a <b>pasta das equivalências</b> (com IA, open source e observabilidade); a estrutura inteira — system design, EDA, microsserviços, GoF, princípios, SRE e Rosetta Cast — está no <b>mapa mental das pastas</b>, em Resumos.</p>
+      <p id="grafo-lead">As <b>57 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista. Este mapa é a <b>pasta das equivalências</b> (com IA, open source e observabilidade); a estrutura inteira — system design, EDA, microsserviços, GoF, princípios, leis, observabilidade e auditoria, SRE e Rosetta Cast — está no <b>mapa mental das pastas</b>, em Resumos.</p>
     </div>
     <div class="grafo-tools" id="grafo-tools">
-      <input id="grafo-search" type="search" placeholder="Buscar no grafo… ex.: s3, aks, fila, bedrock" aria-label="Buscar no grafo">
+      <input id="grafo-search" type="search" placeholder="Buscar no grafo… ex.: s3, aks, worm, kms, auditoria" aria-label="Buscar no grafo">
       <select id="grafo-cat" aria-label="Categoria"></select>
       <div class="grafo-clouds" id="grafo-clouds" role="group" aria-label="Nuvens visíveis">
         <button type="button" class="gc-aws" data-cloud="aws" aria-pressed="true"><i aria-hidden="true"></i>AWS</button>
@@ -3842,10 +3850,10 @@ html[data-theme="dark"] .wc-t8{color:#5eead4}
   <section class="view" id="view-pastas-mapa">
     <div class="sec-head">
       <h2 id="pastas-title">Mapa mental das pastas</h2>
-      <p id="pastas-lead">A <b>estrutura inteira do Rosetta Cloud</b> como um grafo, na sequência das pastas: <b>equivalências</b> primeiro — o coração —, depois o bônus de <b>system design, EDA, sistemas distribuídos, padrões de microsserviços por contexto, autenticação, arquitetura de software, DDD e Design Patterns (GoF)</b>, as pastas de <b>IA, open source e observabilidade</b>, <b>SRE</b> e, no fim, o <b>áudio e vídeo</b> do Rosetta Cast. <b>Clique numa pasta ou subpasta</b>: o painel mostra o que mora nela e os botões para abrir a lição, o mapa ou o episódio.</p>
+      <p id="pastas-lead">A <b>estrutura inteira do Rosetta Cloud</b> como um grafo, na sequência das pastas: <b>equivalências</b> primeiro — o coração —, depois o bônus de <b>system design, EDA, sistemas distribuídos, padrões de microsserviços por contexto, autenticação, arquitetura de software, DDD, Design Patterns (GoF), princípios de engenharia de software, leis da engenharia de software e observabilidade e auditoria</b>, <b>SRE</b>, as pastas de <b>IA, open source e observabilidade</b> e, no fim, o <b>áudio e vídeo</b> do Rosetta Cast. <b>Clique numa pasta ou subpasta</b>: o painel mostra o que mora nela — contextos, lições e os <b>episódios em vídeo e áudio</b>.</p>
     </div>
     <div class="grafo-tools" id="pastas-tools">
-      <input id="pastas-search" type="search" placeholder="Buscar pasta… ex.: saga, protocolos, criacionais, sre" aria-label="Buscar no mapa mental das pastas">
+      <input id="pastas-search" type="search" placeholder="Buscar pasta… ex.: saga, solid, conway, cardinalidade, sre" aria-label="Buscar no mapa mental das pastas">
     </div>
     <div class="grafo-grid">
       <div class="grafo-stage" id="pastas-stage">
@@ -3860,7 +3868,7 @@ html[data-theme="dark"] .wc-t8{color:#5eead4}
       </div>
       <aside class="grafo-panel" id="pastas-panel" aria-live="polite"></aside>
     </div>
-    <div class="note" id="pastas-note"><b>Como ler o desenho:</b> os nós maiores são as <b>pastas</b>, ligados em sequência na ordem em que aparecem no site; os menores são as <b>subpastas e contextos</b> de cada uma — os cinco contextos de microsserviços, as três famílias do GoF, os três contextos de SRE. A equivalência entre nuvens é a primeira pasta e o coração; o resto é o bônus que mostra como usar esses serviços num sistema.</div>
+    <div class="note" id="pastas-note"><b>Como ler o desenho:</b> os nós maiores são as <b>pastas</b>, ligados em sequência na ordem em que aparecem no site; os menores são as <b>subpastas e contextos</b> de cada uma — os cinco contextos de microsserviços, as três famílias do GoF, os cinco contextos de princípios, os quatro contextos das leis, os três contextos de observabilidade e auditoria e os três de SRE, cada pasta com seu <b>guia de decisão</b>. A equivalência entre nuvens é a primeira pasta e o coração; o resto é o bônus que mostra como usar esses serviços num sistema.</div>
   </section>
 
   <!-- ============ RESUMOS · NUVEM DE PALAVRAS ============ -->
@@ -3984,7 +3992,7 @@ html[data-theme="dark"] .wc-t8{color:#5eead4}
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, três nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button></span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.47 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.47.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a><br><a href="https://www.linkedin.com/in/helio-andrade-b8b5517/" target="_blank" rel="noopener">LinkedIn · linkedin.com/in/helio-andrade-b8b5517</a></span>
   </footer>
 </main>
@@ -7829,10 +7837,10 @@ function renderSdSidebar(){
   $("sd-folders-tag").textContent=t("Bônus · system design","Bonus · system design");
   $("sd-folders-title").textContent=t("Pastas de conceitos","Concept folders");
   $("sd-folders-sub").textContent=lang==="es"
-    ?"Ciento sesenta y cuatro lecciones animadas, organizadas por concepto — incluyendo Arquitectura EDA, Sistemas distribuidos y microservicios, Patrones de microservicios por contexto, Autenticación y Autorización, Arquitectura de software, Domain-Driven Design, Design Patterns (GoF), Principios de ingeniería de software, Leyes de la ingeniería de software y SRE, con requisitos, cálculo de envelope, BFF, APIs, escala, resiliencia, consistencia, CAP, PACELC, protocolos de comunicación, JWT, OAuth, OIDC, bounded contexts, agregados, los 23 patrones del GoF por familia, SOLID, KISS, YAGNI, DRY, las 8 falacias de los sistemas distribuidos y las leyes de Conway, Hyrum, Amdahl y Goodhart. Elige una carpeta y una lección: cada concepto muestra qué servicio hace el papel en AWS, Azure y Google Cloud."
+    ?"Ciento ochenta lecciones animadas, organizadas por concepto — incluyendo Arquitectura EDA, Sistemas distribuidos y microservicios, Patrones de microservicios por contexto, Autenticación y Autorización, Arquitectura de software, Domain-Driven Design, Design Patterns (GoF), Principios de ingeniería de software, Leyes de la ingeniería de software, Observabilidad y auditoría y SRE, con requisitos, cálculo de envelope, BFF, APIs, escala, resiliencia, consistencia, CAP, PACELC, protocolos de comunicación, JWT, OAuth, OIDC, bounded contexts, agregados, los 23 patrones del GoF por familia, SOLID, KISS, YAGNI, DRY, las 8 falacias de los sistemas distribuidos las leyes de Conway, Hyrum, Amdahl y Goodhart y correlation ID, audit trail, no repudio y cardinalidad. Elige una carpeta y una lección: cada concepto muestra qué servicio hace el papel en AWS, Azure y Google Cloud."
     :t(
-    "Cento e sessenta e quatro lições animadas, organizadas por conceito — incluindo Arquitetura EDA, Sistemas Distribuídos e Microsserviços, Padrões de microsserviços por contexto, Autenticação e Autorização, Arquitetura de software, Domain-Driven Design, Design Patterns (GoF), Princípios de engenharia de software, Leis da engenharia de software e SRE, com requisitos, cálculo de envelope, BFF, APIs, escala, resiliência, consistência, CAP, PACELC, protocolos de comunicação, JWT, OAuth, OIDC, bounded contexts, agregados, os 23 padrões do GoF por família, SOLID, KISS, YAGNI, DRY, as 8 falácias dos sistemas distribuídos e as leis de Conway, Hyrum, Amdahl e Goodhart. Escolha uma pasta e uma lição: cada conceito mostra qual serviço faz o papel na AWS, na Azure e no Google Cloud.",
-    "One hundred and sixty-four animated lessons, organized by concept — including EDA architecture, Distributed systems & microservices, Microservices patterns by context, Authentication & Authorization, Software architecture, Domain-Driven Design, Design Patterns (GoF), Software engineering principles, Software engineering laws and SRE, with requirements, envelope estimation, BFF, APIs, scale, resilience, consistency, CAP, PACELC, communication protocols, JWT, OAuth, OIDC, bounded contexts, aggregates, the 23 GoF patterns by family, SOLID, KISS, YAGNI, DRY, the 8 fallacies of distributed systems and the laws of Conway, Hyrum, Amdahl and Goodhart. Pick a folder and a lesson: each concept shows which service plays the role on AWS, Azure and Google Cloud.");
+    "Cento e oitenta lições animadas, organizadas por conceito — incluindo Arquitetura EDA, Sistemas Distribuídos e Microsserviços, Padrões de microsserviços por contexto, Autenticação e Autorização, Arquitetura de software, Domain-Driven Design, Design Patterns (GoF), Princípios de engenharia de software, Leis da engenharia de software, Observabilidade e auditoria e SRE, com requisitos, cálculo de envelope, BFF, APIs, escala, resiliência, consistência, CAP, PACELC, protocolos de comunicação, JWT, OAuth, OIDC, bounded contexts, agregados, os 23 padrões do GoF por família, SOLID, KISS, YAGNI, DRY, as 8 falácias dos sistemas distribuídos as leis de Conway, Hyrum, Amdahl e Goodhart e correlation ID, audit trail, não repúdio e cardinalidade. Escolha uma pasta e uma lição: cada conceito mostra qual serviço faz o papel na AWS, na Azure e no Google Cloud.",
+    "One hundred and eighty animated lessons, organized by concept — including EDA architecture, Distributed systems & microservices, Microservices patterns by context, Authentication & Authorization, Software architecture, Domain-Driven Design, Design Patterns (GoF), Software engineering principles, Software engineering laws, Observability and auditing and SRE, with requirements, envelope estimation, BFF, APIs, scale, resilience, consistency, CAP, PACELC, communication protocols, JWT, OAuth, OIDC, bounded contexts, aggregates, the 23 GoF patterns by family, SOLID, KISS, YAGNI, DRY, the 8 fallacies of distributed systems the laws of Conway, Hyrum, Amdahl and Goodhart and correlation ID, audit trail, non-repudiation and cardinality. Pick a folder and a lesson: each concept shows which service plays the role on AWS, Azure and Google Cloud.");
   $("sd-folders").innerHTML=SD_GROUP_ORDER.map(function(gi){var g=SD_GROUPS[gi];
     var items=gi===12?MS_PATTERNS.map(function(p){return {i:p.i,subf:p.subf,ref:p.ref,t:msTitle(p)}})
       :gi===15?LEIS_PATTERNS.map(function(p){return {i:p.i,subf:p.subf,ref:p.ref,t:leisTitle(p)}})
@@ -8194,9 +8202,9 @@ var T_ES={
 "Com IA":"Con IA",
 "arquiteturas clássicas, bloco a bloco":"arquitecturas clásicas, bloque a bloque",
 "o modelo entra no desenho: RAG, agente e documentos":"el modelo entra en el diseño: RAG, agente y documentos",
-"versão 2.47 · Changelog":"versión 2.47 · Changelog",
+"versão 2.47.1 · Changelog":"versión 2.47.1 · Changelog",
 "Mapa mental das equivalências":"Mapa mental de las equivalencias",
-"As <b>57 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista. Este mapa é a <b>pasta das equivalências</b> (com IA, open source e observabilidade); a estrutura inteira — system design, EDA, microsserviços, GoF, princípios, SRE e Rosetta Cast — está no <b>mapa mental das pastas</b>, em Resumos.":"Las <b>57 equivalencias</b> como un grafo, al estilo de Obsidian: cada <b>servicio</b> es un nodo coloreado por su nube, cada <b>categoría</b> es un nodo más grande, y las líneas conectan a quienes hacen el mismo trabajo. <b>Arrastra</b> los nodos, haz <b>zoom</b>, <b>busca</b> un nombre y pasa el mouse sobre un servicio para ver su vecindario, y <b>haz clic en el nodo para ir directo a su página</b> — su lección, o su fila en el mapa de las 3 nubes. Es el diccionario entero de una vez, para ver el dibujo, no solo la lista. Este mapa es la <b>carpeta de las equivalencias</b> (con IA, open source y observabilidad); la estructura entera — system design, EDA, microservicios, GoF, principios, SRE y Rosetta Cast — está en el <b>mapa mental de las carpetas</b>, en Resúmenes.",
+"As <b>57 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista. Este mapa é a <b>pasta das equivalências</b> (com IA, open source e observabilidade); a estrutura inteira — system design, EDA, microsserviços, GoF, princípios, leis, observabilidade e auditoria, SRE e Rosetta Cast — está no <b>mapa mental das pastas</b>, em Resumos.":"Las <b>57 equivalencias</b> como un grafo, al estilo de Obsidian: cada <b>servicio</b> es un nodo coloreado por su nube, cada <b>categoría</b> es un nodo más grande, y las líneas conectan a quienes hacen el mismo trabajo. <b>Arrastra</b> los nodos, haz <b>zoom</b>, <b>busca</b> un nombre y pasa el mouse sobre un servicio para ver su vecindario, y <b>haz clic en el nodo para ir directo a su página</b> — su lección, o su fila en el mapa de las 3 nubes. Es el diccionario entero de una vez, para ver el dibujo, no solo la lista. Este mapa es la <b>carpeta de las equivalencias</b> (con IA, open source y observabilidad); la estructura entera — system design, EDA, microservicios, GoF, principios, SRE y Rosetta Cast — está en el <b>mapa mental de las carpetas</b>, en Resúmenes.",
 "<b>Como ler o desenho:</b> serviço que aparece em <b>duas categorias</b> (o AWS ElastiCache, por exemplo, é banco de dados e open source) vira um nó só, com duas linhas tracejadas — é o grafo mostrando que a fronteira entre categorias é borrada. E onde uma nuvem <b>não tem equivalente nativo</b>, o nó simplesmente não existe: a ausência também é informação.":"<b>Cómo leer el dibujo:</b> un servicio que aparece en <b>dos categorías</b> (AWS ElastiCache, por ejemplo, es base de datos y open source) se convierte en un solo nodo, con dos líneas punteadas — es el grafo mostrando que la frontera entre categorías es borrosa. Y donde una nube <b>no tiene equivalente nativo</b>, el nodo simplemente no existe: la ausencia también es información.",
 "arrastar nó ou fundo · roda do mouse / pinça = zoom · passe o mouse = ver a vizinhança · clique num nó = abrir a página dele · clique no fundo = limpar":"arrastra un nodo o el fondo · rueda del mouse / pellizco = zoom · pasa el mouse = ver el vecindario · clic en un nodo = abrir su página · clic en el fondo = limpiar",
 "Buscar no grafo… ex.: s3, aks, fila, bedrock":"Busca en el grafo… ej. s3, aks, cola, bedrock",
@@ -12308,7 +12316,7 @@ function locPlanta(i){
 var STATIC_EN=[
  ["#brand-text",0,"Rosetta <span class=\"hl\">Cloud</span>"],
  ["#hm-kicker",0,"A translator between clouds"],
- ["#hm-version-badge",0,"v2.47 · continuously evolving <span aria-hidden=\"true\">›</span>"],
+ ["#hm-version-badge",0,"v2.47.1 · continuously evolving <span aria-hidden=\"true\">›</span>"],
  ["#hm-feedback",0,"Found a mistake or want a topic? <b>Suggest it here</b> →"],
  ["#hm-title",0,"You do not need to relearn the cloud.<br>Just <span class=\"a\">translate</span> <span class=\"z\">the names</span>."],
  ["#hm-lead",0,"<b>Rosetta Cloud</b> is a study project that puts <b>AWS</b>, <b>Azure</b> and <b>Google Cloud</b> services side by side: the same building block, with the name it has in each cloud. The purpose is simple — whoever already knows one cloud should not start from zero in another, and whoever is starting out should learn the <b>concept once</b> and get the other names for free."],
@@ -12367,7 +12375,7 @@ var STATIC_EN=[
  ["#hm-i4-c",0,"quick lookup"],
  ["#hm-bonus-tag",0,"Bonus · application"],
  ["#hm-bonus-title",0,"And system design? That is the bonus."],
- ["#hm-bonus-text",0,"The heart of Rosetta Cloud is <b>equivalence between services</b>. System design comes after, as application: one hundred and sixty-four animated lessons in folders by concept — load balancing, cache, messaging, storage, resilience, security, the <b>EDA architecture</b> folder, the <b>Distributed systems &amp; microservices</b> folder, the <b>Microservices patterns</b> folder, the <b>Authentication &amp; Authorization</b> folder, the <b>Software architecture</b> folder, the <b>Domain-Driven Design</b> folder and the <b>Design Patterns (GoF)</b> folder, the <b>Software engineering principles</b> folder, the <b>Software engineering laws</b> folder and the <b>SRE</b> folder, with BFF, back-of-the-envelope sizing, consistency, CAP, PACELC, JWT, OAuth, OIDC, bounded contexts, aggregates and the 23 GoF patterns by family, SOLID, KISS, YAGNI and the distributed systems fallacies — showing how those same blocks combine into a real system, built with AWS, Azure and Google Cloud services. First the dictionary, then the literature."],
+ ["#hm-bonus-text",0,"The heart of Rosetta Cloud is <b>equivalence between services</b>. System design comes after, as application: one hundred and eighty animated lessons in folders by concept — load balancing, cache, messaging, storage, resilience, security, the <b>EDA architecture</b> folder, the <b>Distributed systems &amp; microservices</b> folder, the <b>Microservices patterns</b> folder, the <b>Authentication &amp; Authorization</b> folder, the <b>Software architecture</b> folder, the <b>Domain-Driven Design</b> folder and the <b>Design Patterns (GoF)</b> folder, the <b>Software engineering principles</b> folder, the <b>Software engineering laws</b> folder, the <b>Observability and auditing</b> folder and the <b>SRE</b> folder, with BFF, back-of-the-envelope sizing, consistency, CAP, PACELC, JWT, OAuth, OIDC, bounded contexts, aggregates and the 23 GoF patterns by family, SOLID, KISS, YAGNI and the distributed systems fallacies — showing how those same blocks combine into a real system, built with AWS, Azure and Google Cloud services. First the dictionary, then the literature."],
  ["#hm-bonus-btn",0,"See the bonus track"],
  ["#hm-author-tag",0,"Who made it"],
  ["#hm-author-text",0,"A personal study project, built in public: the code is open on GitHub and the site grows with every new cloud, lesson and translation. If it helps you cross from one cloud to another, it has fulfilled its purpose."],
@@ -12446,7 +12454,7 @@ var STATIC_EN=[
  ["#view-cheat .sec-head p",0,"Everyday commands in both dialects. Notice the pattern: <b>aws &lt;service&gt; &lt;verb&gt;</b> on one side, <b>az &lt;service&gt; &lt;verb&gt;</b> on the other."],
  ["footer > span",0,"Made for learning by comparing: same concept, three names."],
  ["footer > span",1,"Inspired by <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References, blogs and official sources →</button>"],
- ["#app-version",0,"Rosetta Cloud · version 2.47 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · version 2.47.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> in its own cloud, in a new tab. Official docs, blogs and comparisons live in <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References →</button> · Prefer to see the shape? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mind map graph →</button>"],
  ["#table-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> on AWS, Azure or Google Cloud, in a new tab."],
  ["#view-referencias .sec-head h2",0,"References"],
@@ -12457,7 +12465,7 @@ var STATIC_EN=[
 var STATIC_ES=[
  ["#brand-text",0,"Rosetta <span class=\"hl\">Cloud</span>"],
  ["#hm-kicker",0,"Un traductor entre nubes"],
- ["#hm-version-badge",0,"v2.47 · en evolución continua <span aria-hidden=\"true\">›</span>"],
+ ["#hm-version-badge",0,"v2.47.1 · en evolución continua <span aria-hidden=\"true\">›</span>"],
  ["#hm-feedback",0,"¿Encontraste un error o quieres un tema? <b>Sugiérelo aquí</b> →"],
  ["#hm-title",0,"No necesitas reaprender la nube.<br>Solo <span class=\"a\">traducir</span> <span class=\"z\">los nombres</span>."],
  ["#hm-lead",0,"<b>Rosetta Cloud</b> es un proyecto de estudio que pone los servicios de <b>AWS</b>, <b>Azure</b> y <b>Google Cloud</b> lado a lado: el mismo bloque, con el nombre que tiene en cada nube. El propósito es simple — quien ya conoce una nube no debería empezar de cero en otra, y quien está empezando debería aprender el <b>concepto una vez</b> y llevarse los otros nombres de regalo."],
@@ -12516,7 +12524,7 @@ var STATIC_ES=[
  ["#hm-i4-c",0,"consulta rápida"],
  ["#hm-bonus-tag",0,"Bonus · aplicación"],
  ["#hm-bonus-title",0,"¿Y el system design? Es el bonus."],
- ["#hm-bonus-text",0,"El corazón de Rosetta Cloud es la <b>equivalencia entre servicios</b>. El system design entra después, como aplicación: ciento sesenta y cuatro lecciones animadas en carpetas por concepto — balanceo, caché, mensajería, almacenamiento, resiliencia, seguridad, la carpeta <b>Arquitectura EDA</b>, la carpeta <b>Sistemas distribuidos y microservicios</b>, la carpeta <b>Patrones de microservicios</b>, la carpeta <b>Autenticación y Autorización</b>, la carpeta <b>Arquitectura de software</b>, la carpeta <b>Domain-Driven Design</b> y la carpeta <b>Design Patterns (GoF)</b>, la carpeta <b>Principios de ingeniería de software</b>, la carpeta <b>Leyes de la ingeniería de software</b> y la carpeta <b>SRE</b>, con BFF, cálculo de envelope, consistencia, CAP, PACELC, JWT, OAuth, OIDC, bounded contexts, agregados y los 23 patrones del GoF por familia, SOLID, KISS, YAGNI y las falacias de los sistemas distribuidos — mostrando cómo esos mismos bloques se combinan en un sistema de verdad, armado con los servicios de AWS, de Azure y de Google Cloud. Primero el diccionario, después la literatura."],
+ ["#hm-bonus-text",0,"El corazón de Rosetta Cloud es la <b>equivalencia entre servicios</b>. El system design entra después, como aplicación: ciento ochenta lecciones animadas en carpetas por concepto — balanceo, caché, mensajería, almacenamiento, resiliencia, seguridad, la carpeta <b>Arquitectura EDA</b>, la carpeta <b>Sistemas distribuidos y microservicios</b>, la carpeta <b>Patrones de microservicios</b>, la carpeta <b>Autenticación y Autorización</b>, la carpeta <b>Arquitectura de software</b>, la carpeta <b>Domain-Driven Design</b> y la carpeta <b>Design Patterns (GoF)</b>, la carpeta <b>Principios de ingeniería de software</b>, la carpeta <b>Leyes de la ingeniería de software</b>, la carpeta <b>Observabilidad y auditoría</b> y la carpeta <b>SRE</b>, con BFF, cálculo de envelope, consistencia, CAP, PACELC, JWT, OAuth, OIDC, bounded contexts, agregados y los 23 patrones del GoF por familia, SOLID, KISS, YAGNI y las falacias de los sistemas distribuidos — mostrando cómo esos mismos bloques se combinan en un sistema de verdad, armado con los servicios de AWS, de Azure y de Google Cloud. Primero el diccionario, después la literatura."],
  ["#hm-bonus-btn",0,"Ver la ruta bonus"],
  ["#hm-author-tag",0,"Quién lo hizo"],
  ["#hm-author-text",0,"Proyecto personal de estudios, construido en público: el código es abierto en GitHub y el sitio evoluciona con cada nube, lección y traducción nueva. Si te ayuda a cruzar de una nube a otra, cumplió su propósito."],
@@ -12595,7 +12603,7 @@ var STATIC_ES=[
  ["#view-cheat .sec-head p",0,"Los comandos del día a día en los dos dialectos. Fíjate en el patrón: <b>aws &lt;servicio&gt; &lt;verbo&gt;</b> de un lado, <b>az &lt;servicio&gt; &lt;verbo&gt;</b> del otro."],
  ["footer > span",0,"Hecho para estudiar comparando: mismo concepto, tres nombres."],
  ["footer > span",1,"Inspirado en <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias, blogs y fuentes oficiales →</button>"],
- ["#app-version",0,"Rosetta Cloud · versión 2.47 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+ ["#app-version",0,"Rosetta Cloud · versión 2.47.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
  ["#map-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en su propia nube, en una pestaña nueva. La documentación, los blogs y los comparativos oficiales están en <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias →</button> · ¿Prefieres ver el dibujo? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mapa mental en grafo →</button>"],
  ["#table-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en AWS, en Azure o en Google Cloud, en una pestaña nueva."],
  ["#view-referencias .sec-head h2",0,"Referencias"],
@@ -12689,7 +12697,7 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.47 · Changelog","version 2.47 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.47.1 · Changelog","version 2.47.1 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   $("side-lang-label").textContent=lang==="en"?"English":lang==="es"?"Español":"Português";
@@ -13170,19 +13178,88 @@ function refreshGrafoState(){
     e.el.classList.toggle("dim",!!focus&&!hot);
   });
 }
+/* termos da pasta Observabilidade e auditoria que não são nome de serviço:
+   buscar worm, kms, auditoria ou não repúdio acende os nós certos, e o
+   painel deles linka a lição, o guia e os episódios E33-E35 */
+var GRAFO_OBS={
+ "aws:CloudTrail":{syn:"auditoria audit nao repudio non-repudiation worm prova audit trail quem fez",
+   lessons:[170,179],eps:[33]},
+ "azure:Activity Log":{syn:"auditoria audit nao repudio non-repudiation worm prova audit trail quem fez",
+   lessons:[170,179],eps:[33]},
+ "gcp:Cloud Audit Logs":{syn:"auditoria audit nao repudio non-repudiation worm prova audit trail quem fez",
+   lessons:[170,179],eps:[33]},
+ "aws:KMS":{syn:"kms assinatura signing nao repudio non-repudiation worm hash chave key",
+   lessons:[170,179],eps:[33]},
+ "azure:Key Vault (chaves)":{syn:"kms assinatura signing nao repudio non-repudiation worm hash chave key",
+   lessons:[170,179],eps:[33]},
+ "gcp:Cloud KMS":{syn:"kms assinatura signing nao repudio non-repudiation worm hash chave key",
+   lessons:[170,179],eps:[33]},
+ "aws:S3":{syn:"worm object lock imutavel immutable retencao retention legal hold nao repudio",
+   lessons:[170,171],eps:[33]},
+ "azure:Blob Storage":{syn:"worm immutable blob imutavel inmutable retencao retention legal hold nao repudio",
+   lessons:[170,171],eps:[33]},
+ "gcp:Cloud Storage":{syn:"worm bucket lock imutavel immutable retencao retention legal hold nao repudio",
+   lessons:[170,171],eps:[33]},
+ "aws:CloudWatch":{syn:"observabilidade observability cardinalidade cardinality metrica alerta log",
+   lessons:[164,179],eps:[32,34]},
+ "azure:Azure Monitor":{syn:"observabilidade observability cardinalidade cardinality metrica alerta log",
+   lessons:[164,179],eps:[32,34]},
+ "gcp:Cloud Monitoring":{syn:"observabilidade observability cardinalidade cardinality metrica alerta log",
+   lessons:[164,179],eps:[32,34]},
+ "aws:CloudWatch Logs":{syn:"log estruturado structured log correlation id observabilidade",
+   lessons:[164,165],eps:[32]},
+ "azure:Monitor Logs":{syn:"log estruturado structured log correlation id observabilidade",
+   lessons:[164,165],eps:[32]},
+ "gcp:Cloud Logging":{syn:"log estruturado structured log correlation id observabilidade",
+   lessons:[164,165],eps:[32]},
+ "aws:X-Ray":{syn:"trace span correlation opentelemetry observabilidade",
+   lessons:[167,168],eps:[32]},
+ "azure:Application Insights":{syn:"trace span correlation opentelemetry observabilidade",
+   lessons:[167,168],eps:[32]},
+ "gcp:Cloud Trace":{syn:"trace span correlation opentelemetry observabilidade",
+   lessons:[167,168],eps:[32]},
+ "aws:CloudWatch Alarms":{syn:"alerta acionavel actionable alert runbook observabilidade",
+   lessons:[177,179],eps:[34]},
+ "azure:Monitor Alerts":{syn:"alerta acionavel actionable alert runbook observabilidade",
+   lessons:[177,179],eps:[34]},
+ "gcp:Cloud Monitoring Alerts":{syn:"alerta acionavel actionable alert runbook observabilidade",
+   lessons:[177,179],eps:[34]}
+};
+function grafoObsHtml(n){
+  var rel=GRAFO_OBS[n.id];
+  if(!rel)return "";
+  return '<p class="gp-h">'+L3("Na pasta Observabilidade e auditoria",
+    "In the Observability and auditing folder",
+    "En la carpeta Observabilidad y auditoría")+'</p>'+
+    '<div class="gp-lessons">'+rel.lessons.map(function(i){
+      return '<button type="button" data-grafo-sd="'+i+'"><span>'+
+        esc(locSd(i).title)+'</span><span aria-hidden="true">→</span></button>';
+    }).join("")+'</div>'+
+    '<div class="gp-eps">'+rel.eps.map(function(i){
+      var loc=pcLoc(PODCAST_EPISODES[i]);
+      var num=(lang==="en"?"S1·E":"T1·E")+(i+1);
+      return '<div class="gp-ep-row">'+
+        '<button type="button" data-grafo-ep="video:'+i+'"><span>▶ '+
+        num+" "+esc(loc.title)+'</span><span aria-hidden="true">→</span></button>'+
+        '<button type="button" class="gp-ep-audio" data-grafo-ep="audio:'+i+'"'+
+        ' aria-label="'+esc(L3("Áudio","Audio","Audio")+" "+num+" "+loc.title)+'">🎧 '+
+        L3("Áudio","Audio","Audio")+'</button></div>';
+    }).join("")+'</div>';
+}
 function grafoMatches(n){
-  var q=GRAFO.searchQ;
+  var q=rcNorm(GRAFO.searchQ||"");
   if(!q)return false;
   if(n.kind==="cat"){
-    return (n.cat+" "+mapCatLabel(n.cat)).toLowerCase().indexOf(q)>=0;
+    return rcNorm(n.cat+" "+mapCatLabel(n.cat)).indexOf(q)>=0;
   }
   var parts=[n.name,SVC_CLOUD_LABEL[n.cloud]];
+  if(GRAFO_OBS[n.id])parts.push(GRAFO_OBS[n.id].syn);
   n.rows.forEach(function(ri){
     var m=MAP[ri],loc=locMap(m);
     parts.push(m.cat,loc.cat,m.what,loc.what,
       m.awsSub,m.azureSub,m.gcpSub,loc.awsSub,loc.azureSub,loc.gcpSub);
   });
-  return parts.join(" ").toLowerCase().indexOf(q)>=0;
+  return rcNorm(parts.join(" ")).indexOf(q)>=0;
 }
 function fitGrafo(animate){
   var stage=$("grafo-stage"),w=stage.clientWidth,h=stage.clientHeight;
@@ -13406,6 +13483,14 @@ function initGrafo(){
     else if(b.dataset.grafoClear!=null)selectGrafoNode(null,false);
     else if(b.dataset.grafoOpen)openGrafoNodePage(b.dataset.grafoOpen);
     else if(b.dataset.grafoGo)goView(b.dataset.grafoGo);
+    else if(b.dataset.grafoSd!=null){
+      goView("systemdesign");openSdLesson(+b.dataset.grafoSd,false);
+      scrollToSdLesson();
+    }
+    else if(b.dataset.grafoEp&&typeof pcPlayEpisode==="function"){
+      var gp=b.dataset.grafoEp.split(":");
+      pcPlayEpisode(+gp[1],gp[0]);
+    }
   });
   window.addEventListener("resize",function(){
     if(GRAFO.built&&GRAFO.running&&!GRAFO.interacted)fitGrafo(false);
@@ -13459,7 +13544,8 @@ function renderGrafoPanel(){
         '</span><span aria-hidden="true">⇄</span></button></div>'+
       '<p class="gp-h">'+t("Atalhos","Shortcuts")+'</p>'+
       '<div class="gp-eq">'+
-      ["aws:EKS","aws:S3","azure:AKS","gcp:GKE","aws:Bedrock","cat:IA"]
+      ["aws:EKS","aws:S3","azure:AKS","gcp:GKE","aws:Bedrock","cat:IA",
+       "cat:Observabilidade","aws:CloudTrail","aws:KMS"]
         .filter(function(id){return GRAFO.byId[id]})
         .map(grafoEqButton).join("")+
       '</div>';
@@ -13526,6 +13612,7 @@ function renderGrafoPanel(){
     }).join("")+
     '<p class="gp-h">'+t("Categoria","Category")+'</p>'+
     '<div class="gp-eq">'+cats.map(function(c){return grafoEqButton("cat:"+c)}).join("")+'</div>'+
+    grafoObsHtml(n)+
     '<div class="gp-actions">'+
     '<button type="button" class="primary" data-grafo-open="'+esc(n.id)+'"><span>'+
       (lesson!=null
@@ -13546,9 +13633,10 @@ function renderGrafoPanel(){
 }
 function renderGrafoLang(){
   $("grafo-title").textContent=t("Mapa mental das equivalências","Equivalence mind map");
-  $("grafo-lead").innerHTML=t(
-    "As <b>57 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista. Este mapa é a <b>pasta das equivalências</b> (com IA, open source e observabilidade); a estrutura inteira — system design, EDA, microsserviços, GoF, princípios, SRE e Rosetta Cast — está no <b>mapa mental das pastas</b>, em Resumos.",
-    "The <b>57 equivalences</b> as a graph, Obsidian-style: each <b>service</b> is a node colored by its cloud, each <b>category</b> is a bigger node, and the lines connect whoever does the same job. <b>Drag</b> the nodes, <b>zoom</b> in, <b>search</b> a name and hover a service to see its neighborhood, and <b>click the node to go straight to its page</b> — its lesson, or its row on the three-cloud map. It is the whole dictionary at once, so you see the shape, not just the list. This map is the <b>equivalences folder</b> (with AI, open source and observability); the whole structure — system design, EDA, microservices, GoF, principles, SRE and Rosetta Cast — is in the <b>folder mind map</b>, under Cheat sheets.");
+  $("grafo-lead").innerHTML=L3(
+    "As <b>57 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome — ou um termo como <b>worm</b>, <b>kms</b> e <b>não repúdio</b> — e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista. Este mapa é a <b>pasta das equivalências</b> (com IA, open source e observabilidade); a estrutura inteira — system design, EDA, microsserviços, GoF, princípios, leis, observabilidade e auditoria, SRE e Rosetta Cast — está no <b>mapa mental das pastas</b>, em Resumos.",
+    "The <b>57 equivalences</b> as a graph, Obsidian-style: each <b>service</b> is a node colored by its cloud, each <b>category</b> is a bigger node, and the lines connect whoever does the same job. <b>Drag</b> the nodes, <b>zoom</b> in, <b>search</b> a name — or a term like <b>worm</b>, <b>kms</b> and <b>non-repudiation</b> — and hover a service to see its neighborhood, and <b>click the node to go straight to its page</b> — its lesson, or its row on the three-cloud map. It is the whole dictionary at once, so you see the shape, not just the list. This map is the <b>equivalences folder</b> (with AI, open source and observability); the whole structure — system design, EDA, microservices, GoF, principles, laws, observability and auditing, SRE and Rosetta Cast — is in the <b>folder mind map</b>, under Cheat sheets.",
+    "Las <b>57 equivalencias</b> como un grafo, al estilo de Obsidian: cada <b>servicio</b> es un nodo coloreado por su nube, cada <b>categoría</b> es un nodo mayor, y las líneas ligan a quien hace el mismo trabajo. <b>Arrastra</b> los nodos, haz <b>zoom</b>, <b>busca</b> un nombre — o un término como <b>worm</b>, <b>kms</b> y <b>no repudio</b> — y pasa el mouse sobre un servicio para ver su vecindario, y <b>haz clic en el nodo para ir directo a su página</b>: la lección, o su fila en el mapa de las 3 nubes. Es el diccionario entero de una vez, para ver el dibujo, no solo la lista. Este mapa es la <b>carpeta de las equivalencias</b> (con IA, open source y observabilidad); la estructura entera — system design, EDA, microservicios, GoF, principios, leyes, observabilidad y auditoría, SRE y Rosetta Cast — está en el <b>mapa mental de las carpetas</b>, en Resúmenes.");
   $("grafo-note").innerHTML=t(
     "<b>Como ler o desenho:</b> serviço que aparece em <b>duas categorias</b> (o AWS ElastiCache, por exemplo, é banco de dados e open source) vira um nó só, com duas linhas tracejadas — é o grafo mostrando que a fronteira entre categorias é borrada. E onde uma nuvem <b>não tem equivalente nativo</b>, o nó simplesmente não existe: a ausência também é informação.",
     "<b>How to read the shape:</b> a service that shows up in <b>two categories</b> (AWS ElastiCache, for example, is both database and open source) becomes a single node with two dashed lines — the graph showing that category borders are blurry. And where a cloud has <b>no native equivalent</b>, the node simply does not exist: the absence is information too.");
@@ -13556,8 +13644,9 @@ function renderGrafoLang(){
     "arrastar nó ou fundo · roda do mouse / pinça = zoom · passe o mouse = ver a vizinhança · clique num nó = abrir a página dele · clique no fundo = limpar",
     "drag a node or the background · mouse wheel / pinch = zoom · hover = see the neighborhood · click a node = open its page · click the background = clear");
   var search=$("grafo-search");
-  search.placeholder=t("Buscar no grafo… ex.: s3, aks, fila, bedrock",
-    "Search the graph… e.g. s3, aks, queue, bedrock");
+  search.placeholder=L3("Buscar no grafo… ex.: s3, aks, worm, kms, auditoria",
+    "Search the graph… e.g. s3, aks, worm, kms, audit",
+    "Busca en el grafo… ej. s3, aks, worm, kms, auditoría");
   search.setAttribute("aria-label",t("Buscar no grafo","Search the graph"));
   $("grafo-cat").setAttribute("aria-label",t("Categoria","Category"));
   $("grafo-clouds").setAttribute("aria-label",t("Nuvens visíveis","Visible clouds"));
@@ -13600,6 +13689,21 @@ var CHANGELOG_TAGS={
   lancamento:{pt:"Lançamento",en:"Launch",es:"Lanzamiento"}
 };
 var CHANGELOG=[
+ {v:"2.47.1",tag:"melhoria",
+  date:{pt:"15 dez 2026",en:"Dec 15, 2026",es:"15 dic 2026"},
+  title:{pt:"Mapas mentais e nuvem de palavras auditados com Princípios, Leis e Observabilidade",
+         en:"Mind maps and word cloud audited with Principles, Laws and Observability",
+         es:"Mapas mentales y nube de palabras auditados con Principios, Leyes y Observabilidad"},
+  items:{
+   pt:["<b>Mapa mental das pastas</b> conferido pasta a pasta com os conteúdos novos: <b>Princípios</b> ganhou o nó do <b>guia de decisão</b> que faltava, <b>Observabilidade e auditoria</b> ganhou as <b>equivalências de referência</b> (logs, traces, alertas e tracing) e a sequência voltou a ser a do site — <b>SRE antes de IA, open source e observabilidade</b>. Clicar numa pasta agora lista também os <b>episódios dela em vídeo e áudio</b>, do <b>T1·E25 SOLID</b> ao <b>T1·E35 Observabilidade sem falir</b>, além dos contextos e das lições.",
+       "<b>Mapa mental das equivalências</b>: buscar <b>worm</b>, <b>kms</b>, <b>auditoria</b> ou <b>não repúdio</b> agora acende os nós certos — <b>AWS CloudTrail ⇄ Azure Activity Log ⇄ Google Cloud Audit Logs</b>, <b>AWS KMS ⇄ Azure Key Vault ⇄ Google Cloud KMS</b> e o armazenamento imutável do <b>AWS S3 ⇄ Azure Blob Storage ⇄ Google Cloud Storage</b> — e o painel desses serviços linka a lição de <b>não repúdio</b>, o <b>guia de observabilidade</b> e os episódios <b>T1·E33 a E35</b>. O mapa <b>GoF</b> segue intacto.",
+       "<b>Nuvem de palavras</b> com termos curados novos dos três temas — <b>pirâmide de testes</b>, <b>menor surpresa</b>, <b>design para falha</b>, <b>não-objetivos</b>, <b>timebox</b>, <b>WORM</b>, <b>hash encadeado</b>, <b>métricas RED/USE</b>, <b>mascaramento</b>, <b>runbook</b>, <b>p99</b> e <b>FinOps</b> —, sem palavra genérica e sem duplicar <b>tail sampling</b>; as menções agora contam também a <b>cola de entrevista</b> de cada episódio, e a nuvem da home garante <b>SOLID</b>, <b>Lei de Conway</b>, <b>cardinalidade</b> e <b>não repúdio</b> visíveis. Sem episódio novo: continuam <b>57 equivalências, 201 lições e 35 episódios</b> — a equivalência entre nuvens segue o coração."],
+   en:["<b>Folder mind map</b> checked folder by folder against the new content: <b>Principles</b> gained its missing <b>decision guide</b> node, <b>Observability and auditing</b> gained its <b>reference equivalences</b> (logs, traces, alerts and tracing) and the sequence matches the site again — <b>SRE before AI, open source and observability</b>. Clicking a folder now also lists <b>its episodes in video and audio</b>, from <b>S1·E25 SOLID</b> to <b>S1·E35 Observability without going broke</b>, besides its contexts and lessons.",
+       "<b>Equivalence mind map</b>: searching <b>worm</b>, <b>kms</b>, <b>audit</b> or <b>non-repudiation</b> now lights up the right nodes — <b>AWS CloudTrail ⇄ Azure Activity Log ⇄ Google Cloud Audit Logs</b>, <b>AWS KMS ⇄ Azure Key Vault ⇄ Google Cloud KMS</b> and the immutable storage of <b>AWS S3 ⇄ Azure Blob Storage ⇄ Google Cloud Storage</b> — and those services' panel links the <b>non-repudiation</b> lesson, the <b>observability guide</b> and episodes <b>S1·E33 to E35</b>. The <b>GoF</b> map is untouched.",
+       "<b>Word cloud</b> with new hand-picked terms from the three topics — <b>test pyramid</b>, <b>least surprise</b>, <b>design for failure</b>, <b>non-goals</b>, <b>timebox</b>, <b>WORM</b>, <b>hash chain</b>, <b>RED/USE metrics</b>, <b>masking</b>, <b>runbook</b>, <b>p99</b> and <b>FinOps</b> — no generic words and no duplicated <b>tail sampling</b>; mentions now also count each episode's <b>interview cheat sheet</b>, and the home cloud keeps <b>SOLID</b>, <b>Conway's Law</b>, <b>cardinality</b> and <b>non-repudiation</b> visible. No new episode: still <b>57 equivalences, 201 lessons and 35 episodes</b> — cloud equivalence remains the heart."],
+   es:["<b>Mapa mental de las carpetas</b> revisado carpeta por carpeta con los contenidos nuevos: <b>Principios</b> ganó el nodo de la <b>guía de decisión</b> que faltaba, <b>Observabilidad y auditoría</b> ganó las <b>equivalencias de referencia</b> (logs, traces, alertas y tracing) y la secuencia volvió a ser la del sitio — <b>SRE antes de IA, open source y observabilidad</b>. Hacer clic en una carpeta ahora lista también <b>sus episodios en video y audio</b>, del <b>T1·E25 SOLID</b> al <b>T1·E35 Observabilidad sin quebrar</b>, además de los contextos y las lecciones.",
+       "<b>Mapa mental de las equivalencias</b>: buscar <b>worm</b>, <b>kms</b>, <b>auditoría</b> o <b>no repudio</b> ahora enciende los nodos correctos — <b>AWS CloudTrail ⇄ Azure Activity Log ⇄ Google Cloud Audit Logs</b>, <b>AWS KMS ⇄ Azure Key Vault ⇄ Google Cloud KMS</b> y el almacenamiento inmutable de <b>AWS S3 ⇄ Azure Blob Storage ⇄ Google Cloud Storage</b> — y el panel de esos servicios enlaza la lección de <b>no repudio</b>, la <b>guía de observabilidad</b> y los episodios <b>T1·E33 a E35</b>. El mapa <b>GoF</b> sigue intacto.",
+       "<b>Nube de palabras</b> con términos curados nuevos de los tres temas — <b>pirámide de pruebas</b>, <b>menor sorpresa</b>, <b>diseño para el fallo</b>, <b>no-objetivos</b>, <b>timebox</b>, <b>WORM</b>, <b>hash encadenado</b>, <b>métricas RED/USE</b>, <b>enmascaramiento</b>, <b>runbook</b>, <b>p99</b> y <b>FinOps</b> —, sin palabra genérica y sin duplicar <b>tail sampling</b>; las menciones ahora cuentan también la <b>chuleta de entrevista</b> de cada episodio, y la nube de la home garantiza <b>SOLID</b>, <b>Ley de Conway</b>, <b>cardinalidad</b> y <b>no repudio</b> visibles. Sin episodio nuevo: siguen <b>57 equivalencias, 201 lecciones y 35 episodios</b> — la equivalencia entre nubes sigue siendo el corazón."]}},
  {"v": "2.47", "tag": "conteudo", "date": {"pt": "15 dez 2026", "en": "Dec 15, 2026", "es": "15 dic 2026"}, "title": {"pt": "Episódio novo T1·E35 Observabilidade sem falir: custo, cardinalidade e ruído — fecha a pasta", "en": "New episode S1·E35 Observability without going broke: cost, cardinality and noise — folder closed", "es": "Episodio nuevo T1·E35 Observabilidad sin quebrar: costo, cardinalidad y ruido — cierra la carpeta"}, "items": {"pt": ["<b>Episódio novo do Rosetta Cast: T1·E35 Observabilidade sem falir: custo, cardinalidade e ruído</b>, em áudio e vídeo nos três idiomas, com Rose e Peter, diagramas que acompanham a narração, capítulos, legenda, transcrição, cenários reais e cola da entrevista. A aplicação é pequena, mas a fatura de logs, métricas e traces passou o servidor — e o erro que o cliente relatou não está guardado.", "O bolso em camadas: <b>cardinalidade</b> com <b>user_id</b> virando série temporal (métrica agrega, trace individualiza, exemplar liga os dois); <b>ingestão</b> e amostragem <b>head × tail sampling</b> guardando o erro raro; <b>retenção quente e fria</b> com arquivo consultável; <b>alerta acionável</b> contra a fadiga, com SLO, burn rate, dono e runbook; e <b>custo por sinal</b> com <b>orçamento de observabilidade</b> — nas três nuvens, com <b>AWS CloudWatch</b>, <b>Azure Monitor</b> e <b>Google Cloud Logging</b> e <b>Google Cloud Monitoring</b>, sem amostrar audit trail nem prova.", "Fecha a pasta <b>Observabilidade e auditoria</b>: seguir a operação (E33), provar quem fez (E34) e não falir pagando o sinal (E35). Tudo atualizado junto: banner do episódio novo, busca por <b>cardinalidade</b> trazendo lição, áudio e vídeo, mapa mental das pastas, nuvem de palavras, relacionados das lições de custo e contadores: <b>57 equivalências, 201 lições e 35 episódios</b>. De quebra, o chip de navegação do episódio em EN e ES, que ficava em português, foi corrigido."], "en": ["<b>New Rosetta Cast episode: S1·E35 Observability without going broke: cost, cardinality and noise</b>, in audio and video in all three languages, with Rose and Peter, diagrams following the narration, chapters, captions, transcript, real scenarios and an interview cheat sheet. The application is small, but the bill for logs, metrics and traces passed the server — and the error the customer reported is not stored.", "The wallet in layers: <b>cardinality</b> with <b>user_id</b> becoming a time series (metrics aggregate, traces individualize, exemplars link both); <b>ingestion</b> and <b>head × tail sampling</b> keeping the rare error; <b>hot and cold retention</b> with a queryable archive; <b>actionable alerts</b> against fatigue, with SLO, burn rate, owner and runbook; and <b>cost per signal</b> with an <b>observability budget</b> — across the three clouds, with <b>AWS CloudWatch</b>, <b>Azure Monitor</b> and <b>Google Cloud Logging</b> and <b>Google Cloud Monitoring</b>, without sampling audit trails or proof.", "It closes the <b>Observability and auditing</b> folder: follow the operation (E33), prove who did it (E34) and do not go broke paying for the signal (E35). Everything updated together: new-episode banner, searching <b>cardinality</b> returning lesson, audio and video, folder mind map, word cloud, cost-lesson related links and counters: <b>57 equivalences, 201 lessons and 35 episodes</b>. As a bonus, the episode navigation chip in EN and ES, which stayed in Portuguese, is fixed."], "es": ["<b>Episodio nuevo de Rosetta Cast: T1·E35 Observabilidad sin quebrar: costo, cardinalidad y ruido</b>, en audio y video en los tres idiomas, con Rose y Peter, diagramas que acompañan la narración, capítulos, subtítulos, transcripción, escenarios reales y cola de la entrevista. La aplicación es pequeña, pero la factura de logs, métricas y traces pasó al servidor — y el error que el cliente reportó no está guardado.", "El bolsillo en capas: <b>cardinalidad</b> con <b>user_id</b> volviéndose serie temporal (la métrica agrega, el trace individualiza, el exemplar une los dos); <b>ingestión</b> y muestreo <b>head × tail sampling</b> guardando el error raro; <b>retención caliente y fría</b> con archivo consultable; <b>alerta accionable</b> contra la fatiga, con SLO, burn rate, dueño y runbook; y <b>costo por señal</b> con <b>presupuesto de observabilidad</b> — en las tres nubes, con <b>AWS CloudWatch</b>, <b>Azure Monitor</b> y <b>Google Cloud Logging</b> y <b>Google Cloud Monitoring</b>, sin muestrear audit trail ni prueba.", "Cierra la carpeta <b>Observabilidad y auditoría</b>: seguir la operación (E33), probar quién lo hizo (E34) y no quebrar pagando la señal (E35). Todo actualizado junto: banner del episodio nuevo, búsqueda por <b>cardinalidad</b> trayendo lección, audio y video, mapa mental de las carpetas, nube de palabras, relacionados de las lecciones de costo y contadores: <b>57 equivalencias, 201 lecciones y 35 episodios</b>. De yapa, el chip de navegación del episodio en EN y ES, que quedaba en portugués, fue corregido."]}},
  {"v": "2.46", "tag": "conteudo", "date": {"pt": "15 dez 2026", "en": "Dec 15, 2026", "es": "15 dic 2026"}, "title": {"pt": "Episódio novo T1·E34 Log de não repúdio: provar quem fez, sem poder negar", "en": "New episode S1·E34 Non-repudiation log: prove who did it, with no denying it", "es": "Episodio nuevo T1·E34 Log de no repudio: probar quién lo hizo, sin poder negarlo"}, "items": {"pt": ["<b>Episódio novo do Rosetta Cast: T1·E34 Log de não repúdio: provar quem fez, sem poder negar</b>, em áudio e vídeo nos três idiomas, com Rose e Peter, diagramas que acompanham a narração, capítulos, legenda, transcrição, cenários reais e cola da entrevista. O gerente aprovou o pagamento na sexta e nega na segunda — e o log operacional editável não prova nada.", "A prova em camadas: <b>audit trail</b> de quem fez o quê, quando e com qual permissão; <b>hash encadeado</b> com raiz de Merkle ancorada fora do alcance do suspeito; <b>assinatura</b> com <b>AWS KMS</b>, <b>Azure Key Vault</b> e <b>Google Cloud KMS</b>; e cofre <b>WORM</b> com <b>AWS S3 Object Lock</b> em compliance, <b>Azure Immutable Blob</b> e <b>Google Cloud Storage Bucket Lock</b> em conta separada. Com honestidade: a nuvem audita a nuvem (<b>AWS CloudTrail</b>, <b>Azure Activity Log</b>, <b>Google Cloud Audit Logs</b>), o evento de negócio é seu — e <b>retenção</b>, <b>legal hold</b> e <b>LGPD</b> se resolvem na origem, minimizando o dado pessoal antes de selar.", "Tudo atualizado junto: banner do episódio novo, busca por <b>não repúdio</b> trazendo lição, áudio e vídeo, mapa mental das pastas, nuvem de palavras e contadores: <b>57 equivalências, 201 lições e 34 episódios</b>. O próximo segue anotado: <b>E35, o custo da observabilidade</b>."], "en": ["<b>New Rosetta Cast episode: S1·E34 Non-repudiation log: prove who did it, with no denying it</b>, in audio and video in all three languages, with Rose and Peter, diagrams following the narration, chapters, captions, transcript, real scenarios and an interview cheat sheet. The manager approved the payment on Friday and denies it on Monday — and the editable operational log proves nothing.", "Proof in layers: an <b>audit trail</b> of who did what, when and with which permission; <b>chained hashes</b> with a Merkle root anchored beyond the suspect's reach; <b>signatures</b> with <b>AWS KMS</b>, <b>Azure Key Vault</b> and <b>Google Cloud KMS</b>; and a <b>WORM</b> vault with <b>AWS S3 Object Lock</b> in compliance mode, <b>Azure Immutable Blob</b> and <b>Google Cloud Storage Bucket Lock</b> in a separate account. Honestly: the cloud audits the cloud (<b>AWS CloudTrail</b>, <b>Azure Activity Log</b>, <b>Google Cloud Audit Logs</b>), the business event is yours — and <b>retention</b>, <b>legal hold</b> and <b>privacy law</b> are solved at the source, minimizing personal data before sealing.", "Everything updated together: new-episode banner, searching <b>non-repudiation</b> returning lesson, audio and video, folder mind map, word cloud and counters: <b>57 equivalences, 201 lessons and 34 episodes</b>. Next one remains noted: <b>E35, the cost of observability</b>."], "es": ["<b>Episodio nuevo de Rosetta Cast: T1·E34 Log de no repudio: probar quién lo hizo, sin poder negarlo</b>, en audio y video en los tres idiomas, con Rose y Peter, diagramas que acompañan la narración, capítulos, subtítulos, transcripción, escenarios reales y cola de la entrevista. El gerente aprobó el pago el viernes y lo niega el lunes, y el log operativo editable no prueba nada.", "La prueba en capas: <b>audit trail</b> de quién hizo qué, cuándo y con qué permiso; <b>hash encadenado</b> con raíz de Merkle anclada fuera del alcance del sospechoso; <b>firma</b> con <b>AWS KMS</b>, <b>Azure Key Vault</b> y <b>Google Cloud KMS</b>; y bóveda <b>WORM</b> con <b>AWS S3 Object Lock</b> en compliance, <b>Azure Immutable Blob</b> y <b>Google Cloud Storage Bucket Lock</b> en cuenta separada. Con honestidad: la nube audita la nube (<b>AWS CloudTrail</b>, <b>Azure Activity Log</b>, <b>Google Cloud Audit Logs</b>), el evento de negocio es tuyo, y <b>retención</b>, <b>legal hold</b> y <b>privacidad</b> se resuelven en el origen, minimizando el dato personal antes de sellar.", "Todo actualizado junto: banner del episodio nuevo, búsqueda por <b>no repudio</b> trayendo lección, audio y video, mapa mental de las carpetas, nube de palabras y contadores: <b>57 equivalencias, 201 lecciones y 34 episodios</b>. El próximo sigue anotado: <b>E35, el costo de la observabilidad</b>."]}},
  {"v":"2.45","tag":"conteudo","date":{"pt":"15 dez 2026","en":"Dec 15, 2026","es":"15 dic 2026"},"title":{"pt":"Pasta nova: Observabilidade e auditoria — e T1·E33 Logs e traces: seguir uma requisição de ponta a ponta","en":"New folder: Observability and auditing — and S1·E33 Logs and traces: follow a request end to end","es":"Carpeta nueva: Observabilidad y auditoría — y T1·E33 Logs y traces: seguir una solicitud de punta a punta"},"items":{"pt":["<b>Pasta bônus nova, só com temas principais que caem nas ferramentas das três nuvens: Observabilidade e auditoria</b>, em três contextos. <b>Rastrear a operação</b>: log estruturado, correlation ID e trace context, métricas RED e USE, traces e spans e OpenTelemetry. <b>Prova e confiança</b>: audit trail, log de não repúdio, retenção e legal hold, dado pessoal no log e logs de controle e de dados. <b>Custo e ruído</b>: cardinalidade, tail sampling, tiers de retenção, alerta acionável e FinOps da observabilidade — mais o guia <b>qual sinal usar em qual decisão?</b> São <b>16 lições novas</b>, cada uma com pergunta de decisão, sinal de alerta, trade-off, exemplo nas três nuvens e frase de entrevista; as equivalências de logs, traces e alertas e a lição de tracing entram como referência, sem duplicar.","<b>Episódio novo do Rosetta Cast: T1·E33 Logs e traces: seguir uma requisição de ponta a ponta</b>, em áudio e vídeo nos três idiomas, com Rose e Peter seguindo o pedido entre borda, serviços, fila e worker. Os próximos seguem anotados: <b>E34, o log de não repúdio em episódio separado</b>, e <b>E35, o custo da observabilidade</b>.","Tudo atualizado junto: banner do episódio novo, busca por <b>trace</b> ou <b>correlation</b> trazendo lição, áudio e vídeo, mapa mental das pastas, nuvem de palavras e contadores: <b>57 equivalências, 201 lições e 33 episódios</b>."],"en":["<b>New bonus folder, only with main themes that land on the three clouds’ tools: Observability and auditing</b>, in three contexts. <b>Trace the operation</b>: structured logs, correlation ID and trace context, RED and USE metrics, traces and spans and OpenTelemetry. <b>Proof and trust</b>: audit trail, non-repudiation log, retention and legal hold, personal data in logs and control-plane and data-plane logs. <b>Cost and noise</b>: cardinality, tail sampling, retention tiers, actionable alerts and observability FinOps — plus the guide <b>which signal for which decision?</b> That is <b>16 new lessons</b>, each with a decision question, warning sign, trade-off, three-cloud example and interview line; the logs, traces and alerts equivalences and the tracing lesson come in as references, without duplicating.","<b>New Rosetta Cast episode: S1·E33 Logs and traces: follow a request end to end</b>, in audio and video in all three languages, with Rose and Peter following the order across edge, services, queue and worker. Next ones remain noted: <b>E34, the non-repudiation log in its own episode</b>, and <b>E35, the cost of observability</b>.","Everything updated together: new-episode banner, searching <b>trace</b> or <b>correlation</b> returning lesson, audio and video, folder mind map, word cloud and counters: <b>57 equivalences, 201 lessons and 33 episodes</b>."],"es":["<b>Carpeta bonus nueva, solo con temas principales que caen en las herramientas de las tres nubes: Observabilidad y auditoría</b>, en tres contextos. <b>Rastrear la operación</b>: log estructurado, correlation ID y trace context, métricas RED y USE, traces y spans y OpenTelemetry. <b>Prueba y confianza</b>: audit trail, log de no repudio, retención y legal hold, dato personal en el log y logs de control y de datos. <b>Costo y ruido</b>: cardinalidad, tail sampling, tiers de retención, alerta accionable y FinOps de la observabilidad, más la guía <b>¿qué señal usar en qué decisión?</b> Son <b>16 lecciones nuevas</b>, cada una con pregunta de decisión, señal de alerta, trade-off, ejemplo en las tres nubes y frase de entrevista; las equivalencias de logs, traces y alertas y la lección de tracing entran como referencia, sin duplicar.","<b>Episodio nuevo de Rosetta Cast: T1·E33 Logs y traces: seguir una solicitud de punta a punta</b>, en audio y video en los tres idiomas, con Rose y Peter siguiendo el pedido entre borde, servicios, cola y worker. Los próximos siguen anotados: <b>E34, el log de no repudio en episodio separado</b>, y <b>E35, el costo de la observabilidad</b>.","Todo actualizado junto: banner del episodio nuevo, búsqueda por <b>trace</b> o <b>correlation</b> trayendo lección, audio y video, mapa mental de las carpetas, nube de palabras y contadores: <b>57 equivalencias, 201 lecciones y 33 episodios</b>."]}},
@@ -17307,23 +17411,23 @@ function palIndex(){
     function(){goView("entrevista")});
   add(K.pagina,L3("Mapa mental em grafo","Mind map graph","Mapa mental en grafo"),
     L3("As 57 equivalências como um grafo estilo Obsidian","The 57 equivalences as an Obsidian-style graph","Las 57 equivalencias como un grafo estilo Obsidian"),
-    "grafo graph obsidian mapa mental",
+    "grafo graph obsidian mapa mental worm kms auditoria audit observabilidade nao repudio cloudtrail",
     function(){goView("grafo")});
   add(K.pagina,L3("Mapa mental das pastas","Folder mind map","Mapa mental de las carpetas"),
     L3("A estrutura inteira: equivalências, system design, EDA, microsserviços, GoF, princípios, leis, observabilidade e auditoria, SRE e Rosetta Cast",
        "The whole structure: equivalences, system design, EDA, microservices, GoF, principles, laws, observability and auditing, SRE and Rosetta Cast",
        "La estructura entera: equivalencias, system design, EDA, microservicios, GoF, principios, leyes, observabilidad y auditoría, SRE y Rosetta Cast"),
-    "pastas pastas-mapa estrutura mapa mental grafo obsidian folders carpetas contextos subpastas",
+    "pastas pastas-mapa estrutura mapa mental grafo obsidian folders carpetas contextos subpastas principios leis observabilidade auditoria solid conway cardinalidade",
     function(){goView("pastas-mapa")});
   add(K.pagina,L3("Mapa mental dos design patterns (GoF)","Design patterns (GoF) mind map","Mapa mental de los design patterns (GoF)"),
     L3("Os 23 padrões por família: definição, onde brilha e armadilha","The 23 patterns by family: definition, where it shines and the trap","Los 23 patrones por familia: definición, dónde brilla y la trampa"),
     "gof design patterns padroes mapa mental grafo obsidian criacionais estruturais comportamentais singleton factory strategy observer",
     function(){goView("gof-mapa")});
   add(K.pagina,L3("Nuvem de palavras","Word cloud","Nube de palabras"),
-    L3("Kafka, Saga, JWT, SOLID: toque numa palavra e veja onde ela aparece",
-       "Kafka, Saga, JWT, SOLID: tap a word and see where it appears",
-       "Kafka, Saga, JWT, SOLID: toca una palabra y mira dónde aparece"),
-    "nuvem palavras word cloud nube kafka saga jwt canary termos ocorrencias menciones",
+    L3("Kafka, Saga, SOLID, Lei de Conway, cardinalidade: toque numa palavra e veja onde ela aparece",
+       "Kafka, Saga, SOLID, Conway's Law, cardinality: tap a word and see where it appears",
+       "Kafka, Saga, SOLID, Ley de Conway, cardinalidad: toca una palabra y mira dónde aparece"),
+    "nuvem palavras word cloud nube kafka saga jwt canary solid conway cardinalidade nao repudio correlation worm leis observabilidade principios termos ocorrencias menciones",
     function(){goView("nuvem-palavras")});
   add(K.pagina,L3("Padrões de microsserviços por contexto","Microservices patterns by context","Patrones de microservicios por contexto"),
     L3("Os 23 padrões em cinco contextos: entrada e fronteira, dados e consistência, comunicação e broker, resiliência, migração e operação",
@@ -18931,7 +19035,7 @@ var PASTAS_FOLDERS=[
    desc:["Teoria só aplicada na prática: SOLID, KISS, YAGNI, DRY, coesão, acoplamento, composição, refatoração e as falácias dos sistemas distribuídos — com anti-exemplo, quando não aplicar e o serviço equivalente nas três nuvens.",
          "Theory only applied in practice: SOLID, KISS, YAGNI, DRY, cohesion, coupling, composition, refactoring and the distributed systems fallacies — with anti-example, when not to apply and the equivalent service in the three clouds.",
          "Teoría solo aplicada en la práctica: SOLID, KISS, YAGNI, DRY, cohesión, acoplamiento, composición, refactorización y las falacias de los sistemas distribuidos, con anti-ejemplo, cuándo no aplicar y el servicio equivalente en las tres nubes."],
-   subs:[{subf:29,group:14},{subf:30,group:14},{subf:31,group:14},{subf:32,group:14},{subf:33,group:14}]},
+   subs:[{subf:29,group:14},{subf:30,group:14},{subf:31,group:14},{subf:32,group:14},{subf:33,group:14},{princGuide:true}]},
  {id:"leis",color:"#6b4e9e",
   name:["Leis da engenharia de software","Software engineering laws","Leyes de la ingeniería de software"],
   desc:["As leis que desenham a arquitetura e a decisão em sistema distribuído, em quatro contextos: organização e evolução (Conway, Brooks, Lehman, Gall), contratos e complexidade (Hyrum, Postel, Tesler, Kernighan e Demeter como referência), escala e limites (Amdahl, Pareto, Murphy, Moore) e decisão e incentivos (Goodhart, Hofstadter, Parkinson, Zawinski, Linus) — mais o guia qual lei usar em qual decisão.",
@@ -18943,19 +19047,19 @@ var PASTAS_FOLDERS=[
   desc:["Seguir a operação, provar depois e controlar o custo do sinal, em três contextos: rastrear a operação (log estruturado, correlation ID, RED/USE, traces, OpenTelemetry), prova e confiança (audit trail, não repúdio, retenção, legal hold, dado pessoal) e custo e ruído (cardinalidade, tail sampling, tiers, alerta acionável) — com as equivalências de logs, traces e alertas como referência.",
         "Follow the operation, prove it later and control the cost of signal, in three contexts: trace the operation (structured logs, correlation ID, RED/USE, traces, OpenTelemetry), proof and trust (audit trail, non-repudiation, retention, legal hold, personal data) and cost and noise (cardinality, tail sampling, tiers, actionable alerts) — with the logs, traces and alerts equivalences as references.",
         "Seguir la operación, probar después y controlar el costo de la señal, en tres contextos: rastrear la operación (log estructurado, correlation ID, RED/USE, traces, OpenTelemetry), prueba y confianza (audit trail, no repudio, retención, legal hold, dato personal) y costo y ruido (cardinalidad, tail sampling, tiers, alerta accionable), con las equivalencias de logs, traces y alertas como referencia."],
-  subs:[{subf:38,group:16},{subf:39,group:16},{subf:40,group:16},{obsGuide:true}]},
- {id:"iaoss",color:"#e8a7c8",
-  name:["IA, open source e observabilidade","AI, open source and observability","IA, open source y observabilidad"],
-  desc:["De volta às equivalências, nas pastas próprias: os serviços de IA, o open source gerenciado e a observabilidade — o nome de cada nuvem.",
-        "Back to equivalences, in their own folders: AI services, managed open source and observability — each cloud's name.",
-        "De vuelta a las equivalencias, en sus carpetas propias: los servicios de IA, el open source gestionado y la observabilidad, el nombre de cada nube."],
-  subs:[{modName:"ai"},{modName:"oss"},{modName:"obs"}]},
+  subs:[{subf:38,group:16},{subf:39,group:16},{subf:40,group:16},{obsGuide:true},{obsRef:true}]},
  {id:"sre",color:"#2e7d6b",
   name:["SRE","SRE","SRE"],
   desc:["Cuidar do que roda nas nuvens, por contexto: ferramentas (Terraform, Ansible, Helm, GitOps, CI/CD), tipos de deploy (canary, blue-green e o guia) e conceitos SRE (SLI/SLO, toil, postmortem, chaos, incidentes).",
         "Caring for what runs on the clouds, by context: tools (Terraform, Ansible, Helm, GitOps, CI/CD), deploy types (canary, blue-green and the guide) and SRE concepts (SLI/SLO, toil, postmortem, chaos, incidents).",
         "Cuidar lo que corre en las nubes, por contexto: herramientas (Terraform, Ansible, Helm, GitOps, CI/CD), tipos de despliegue (canary, blue-green y la guía) y conceptos SRE (SLI/SLO, toil, postmortem, chaos, incidentes)."],
   subs:[{subf:26,group:13},{subf:27,group:13},{subf:28,group:13}]},
+ {id:"iaoss",color:"#e8a7c8",
+  name:["IA, open source e observabilidade","AI, open source and observability","IA, open source y observabilidad"],
+  desc:["De volta às equivalências, nas pastas próprias: os serviços de IA, o open source gerenciado e a observabilidade — o nome de cada nuvem.",
+        "Back to equivalences, in their own folders: AI services, managed open source and observability — each cloud's name.",
+        "De vuelta a las equivalencias, en sus carpetas propias: los servicios de IA, el open source gestionado y la observabilidad, el nombre de cada nube."],
+  subs:[{modName:"ai"},{modName:"oss"},{modName:"obs"}]},
  {id:"cast",color:"#f2c879",
   name:["Áudio e vídeo · Rosetta Cast","Audio and video · Rosetta Cast","Audio y video · Rosetta Cast"],
   desc:["O podcast da Rose e do Peter no fim das pastas, agrupado por tema: cada episódio em vídeo com diagramas que acompanham a narração e em áudio para ouvir no caminho.",
@@ -18978,7 +19082,9 @@ function pastasModIndex(sub){
 function pastasSubName(sub){
   if(sub.gofFam!=null)return gofFamName(sub.gofFam);
   if(sub.guide)return L3("Guia · Qual padrão usar?","Guide · Which pattern to use?","Guía · ¿Qué patrón usar?");
+  if(sub.princGuide)return L3("Guia · Qual princípio usar quando?","Guide · Which principle when?","Guía · ¿Qué principio usar cuándo?");
   if(sub.leisGuide)return L3("Guia · Qual lei usar em qual decisão?","Guide · Which law for which decision?","Guía · ¿Qué ley usar en qué decisión?");
+  if(sub.obsRef)return L3("Equivalências de referência","Reference equivalences","Equivalencias de referencia");
   if(sub.obsGuide)return L3("Guia · Qual sinal usar em qual decisão?","Guide · Which signal for which decision?","Guía · ¿Qué señal usar en qué decisión?");
   if(sub.cast)return sub.cast==="video"
     ?L3("Videocast · vídeo","Videocast · video","Videocast · video")
@@ -18994,7 +19100,20 @@ function pastasSubItems(sub){
     .filter(function(p){return p.fam===sub.gofFam})
     .map(function(p){return {kind:"sd",i:p.sd,t:p.name}});
   if(sub.guide)return [{kind:"sd",i:95,t:locSd(95).title}];
+  if(sub.princGuide)return [{kind:"sd",i:145,t:locSd(145).title}];
   if(sub.leisGuide)return [{kind:"sd",i:163,t:locSd(163).title}];
+  if(sub.obsRef){
+    for(var mi2=0;mi2<MODULES.length;mi2++)if(MODULES[mi2].obsaudit){
+      var loc2=locModule(mi2);
+      return MODULES[mi2].items.map(function(it,ii){return {it:it,ii:ii}})
+        .filter(function(x){return x.it.ref})
+        .map(function(x){return {kind:x.it.type,i:x.it.i,
+          t:x.it.type==="lesson"
+            ?titleWithGcp(loc2.items[x.ii].title,x.it.i)
+            :loc2.items[x.ii].title}});
+    }
+    return [];
+  }
   if(sub.obsGuide)return [{kind:"sd",i:179,t:locSd(179).title}];
   if(sub.cast)return [];
   if(sub.sdGroup!=null)return SD_ORDER
@@ -19022,6 +19141,7 @@ function pastasFolderCount(f){
   if(f.id==="ms")return MS_PATTERNS.length+" "+L3("padrões por contexto","patterns by context","patrones por contexto");
   if(f.id==="gof")return "23 "+L3("padrões + o guia","patterns + the guide","patrones + la guía");
   if(f.id==="leis")return L3("18 leis + o guia","18 laws + the guide","18 leyes + la guía");
+  if(f.id==="obs-audit")return L3("16 lições + 4 referências","16 lessons + 4 references","16 lecciones + 4 referencias");
   if(f.id==="cast")return PODCAST_EPISODES.length+" "+L3("episódios em áudio e vídeo","episodes in audio and video","episodios en audio y video");
   var seen={},n=0;
   f.subs.forEach(function(sub){
@@ -19061,6 +19181,8 @@ function buildPastasMapa(){
   addEdge("f:gof","f:arq","rel");
   addEdge("f:obs-audit","f:sre","rel");
   addEdge("f:obs-audit","f:iaoss","rel");
+  addEdge("f:princ","f:gof","rel");
+  addEdge("f:leis","f:dist","rel");
   var svg=$("pastas-svg"),NS="http://www.w3.org/2000/svg";
   function el(tag,attrs,parent){
     var e=document.createElementNS(NS,tag);
@@ -19202,7 +19324,10 @@ function pastasMatches(n){
   var q=PASTASG.searchQ;
   if(!q)return false;
   var hay=pastasNodeName(n);
-  if(n.kind==="folder")hay+=" "+pastasFolder(n.fid).desc.join(" ");
+  if(n.kind==="folder"){hay+=" "+pastasFolder(n.fid).desc.join(" ");
+    hay+=" "+(PASTAS_EPS[n.fid]||[]).map(function(i){
+      return PODCAST_EPISODES[i].pt.title+" "+PODCAST_EPISODES[i].en.title+
+        " "+PODCAST_EPISODES[i].es.title}).join(" ")}
   if(n.kind==="sub")hay+=" "+pastasFolder(n.fid).name.join(" ")+" "+
     pastasSubItems(n.sub).map(function(it){return it.t}).join(" ");
   return rcNorm(hay).indexOf(rcNorm(q))>=0;
@@ -19238,8 +19363,9 @@ function fitPastasMapa(animate){
   if(!w||!h)return;
   var minX=1e9,minY=1e9,maxX=-1e9,maxY=-1e9;
   PASTASG.nodes.forEach(function(n){
-    minX=Math.min(minX,n.x-n.r-58);maxX=Math.max(maxX,n.x+n.r+58);
-    minY=Math.min(minY,n.y-n.r-32);maxY=Math.max(maxY,n.y+n.r+44);
+    var padX=n.kind==="sub"?78:118;
+    minX=Math.min(minX,n.x-n.r-padX);maxX=Math.max(maxX,n.x+n.r+padX);
+    minY=Math.min(minY,n.y-n.r-36);maxY=Math.max(maxY,n.y+n.r+50);
   });
   var k=Math.min(w/(maxX-minX),h/(maxY-minY),1.1);
   tweenPastasMapa(w/2-(minX+maxX)/2*k,h/2-(minY+maxY)/2*k,k,animate);
@@ -19269,6 +19395,28 @@ function selectPastasNode(id,center){
   }
   if(id)rcScrollPanel("pastas-panel");
 }
+var PASTAS_EPS={eq:[0,3,4],sd:[1,2,7],eda:[13],dist:[1,2,7],
+  ms:[8,9,10,11,13,16,17,18,19,20,21,22],auth:[],arq:[5],ddd:[6],
+  gof:[12,14,15],princ:[24,25,26,27],leis:[28,29,30,31],
+  "obs-audit":[32,33,34],sre:[23],iaoss:[]};
+function pastasFolderEpisodesHtml(f){
+  var eps=PASTAS_EPS[f.id]||[];
+  if(!eps.length)return "";
+  return '<div class="gp-h">'+L3("Episódios da pasta · vídeo e áudio",
+    "Folder episodes · video and audio",
+    "Episodios de la carpeta · video y audio")+'</div>'+
+    '<div class="gp-eps">'+eps.map(function(i){
+      var ep=PODCAST_EPISODES[i],loc=pcLoc(ep);
+      var num=(lang==="en"?"S1·E":"T1·E")+(i+1);
+      return '<div class="gp-ep-row">'+
+        '<button type="button" data-pastas-act="ep:video:'+i+'">'+
+        '<span>▶ '+num+" "+esc(loc.title)+'</span>'+
+        '<span aria-hidden="true">→</span></button>'+
+        '<button type="button" class="gp-ep-audio" data-pastas-act="ep:audio:'+i+'"'+
+        ' aria-label="'+esc(L3("Áudio","Audio","Audio")+" "+num+" "+loc.title)+'">🎧 '+
+        L3("Áudio","Audio","Audio")+'</button></div>';
+    }).join("")+'</div>';
+}
 function pastasActionsHtml(actions){
   if(!actions.length)return "";
   return '<div class="gp-actions top">'+actions.map(function(a){
@@ -19292,21 +19440,23 @@ function pastasFolderActions(f){
       {act:"area:video",label:L("▶ Todos os episódios em vídeo","▶ All episodes in video","▶ Todos los episodios en video")},
       {act:"area:audio",label:L("🎧 Todos os episódios em áudio","🎧 All episodes in audio","🎧 Todos los episodios en audio")}];
     case "eda":return [
-      {act:"lesson:sd:12",primary:true,label:L("Abrir a primeira lição","Open the first lesson","Abrir la primera lección")},
-      {act:"ep:video:13",label:L("▶ Vídeo · Arquitetura EDA","▶ Video · EDA architecture","▶ Video · Arquitectura EDA")},
-      {act:"ep:audio:13",label:L("🎧 Áudio · Arquitetura EDA","🎧 Audio · EDA architecture","🎧 Audio · Arquitectura EDA")}];
+      {act:"lesson:sd:12",primary:true,label:L("Abrir a primeira lição","Open the first lesson","Abrir la primera lección")}];
     case "arq":return [
-      {act:"lesson:sd:54",primary:true,label:L("Abrir a primeira lição","Open the first lesson","Abrir la primera lección")},
-      {act:"ep:video:5",label:L("▶ Vídeo · especial Vertical Slice","▶ Video · Vertical Slice special","▶ Video · especial Vertical Slice")},
-      {act:"ep:audio:5",label:L("🎧 Áudio · especial Vertical Slice","🎧 Audio · Vertical Slice special","🎧 Audio · especial Vertical Slice")}];
+      {act:"lesson:sd:54",primary:true,label:L("Abrir a primeira lição","Open the first lesson","Abrir la primera lección")}];
     case "ddd":return [
-      {act:"lesson:sd:62",primary:true,label:L("Abrir a primeira lição","Open the first lesson","Abrir la primera lección")},
-      {act:"ep:video:6",label:L("▶ Vídeo · DDD sem enrolação","▶ Video · DDD without the fluff","▶ Video · DDD sin vueltas")},
-      {act:"ep:audio:6",label:L("🎧 Áudio · DDD sem enrolação","🎧 Audio · DDD without the fluff","🎧 Audio · DDD sin vueltas")}];
+      {act:"lesson:sd:62",primary:true,label:L("Abrir a primeira lição","Open the first lesson","Abrir la primera lección")}];
+    case "princ":return [
+      {act:"lesson:sd:125",primary:true,label:L("Abrir a primeira lição · SOLID","Open the first lesson · SOLID","Abrir la primera lección · SOLID")},
+      {act:"lesson:sd:145",label:L("Qual princípio usar quando? O guia","Which principle when? The guide","¿Qué principio usar cuándo? La guía")}];
+    case "leis":return [
+      {act:"lesson:sd:146",primary:true,label:L("Abrir a primeira lição · Lei de Conway","Open the first lesson · Conway's Law","Abrir la primera lección · Ley de Conway")},
+      {act:"lesson:sd:163",label:L("Qual lei usar em qual decisão? O guia","Which law for which decision? The guide","¿Qué ley usar en qué decisión? La guía")}];
+    case "obs-audit":return [
+      {act:"lesson:sd:164",primary:true,label:L("Abrir a primeira lição · Log estruturado","Open the first lesson · Structured logs","Abrir la primera lección · Log estructurado")},
+      {act:"lesson:sd:179",label:L("Qual sinal usar em qual decisão? O guia","Which signal for which decision? The guide","¿Qué señal usar en qué decisión? La guía")},
+      {act:"view:grafo",label:L("Mapa mental das equivalências · logs, traces e alertas","Equivalence mind map · logs, traces and alerts","Mapa mental de las equivalencias · logs, traces y alertas")}];
     case "sre":return [
-      {act:"lesson:sd:109",primary:true,label:L("Abrir a primeira lição","Open the first lesson","Abrir la primera lección")},
-      {act:"ep:video:23",label:L("▶ Vídeo · Canary ou blue-green?","▶ Video · Canary or blue-green?","▶ Video · ¿Canary o blue-green?")},
-      {act:"ep:audio:23",label:L("🎧 Áudio · Canary ou blue-green?","🎧 Audio · Canary or blue-green?","🎧 Audio · ¿Canary o blue-green?")}];
+      {act:"lesson:sd:109",primary:true,label:L("Abrir a primeira lição","Open the first lesson","Abrir la primera lección")}];
     default:
       var first=pastasSubItems(f.subs[0])[0];
       return first?[{act:"lesson:"+first.kind+":"+first.i,primary:true,
@@ -19343,6 +19493,7 @@ function renderPastasPanel(){
       '<h3>'+esc(f.name[pastasLangIdx()])+'</h3>'+
       '<p class="gp-sub">'+esc(pastasFolderCount(f))+'</p>'+
       pastasActionsHtml(pastasFolderActions(f))+
+      pastasFolderEpisodesHtml(f)+
       '<p class="gof-p">'+esc(f.desc[pastasLangIdx()])+'</p>'+
       '<div class="gp-h">'+L3("Subpastas e contextos","Subfolders and contexts","Subcarpetas y contextos")+'</div>'+
       '<div class="gp-eq">'+f.subs.map(function(sub,si){
@@ -19421,13 +19572,13 @@ function renderPastasLang(){
   if(!$("pastas-title"))return;
   $("pastas-title").textContent=L3("Mapa mental das pastas","Folder mind map","Mapa mental de las carpetas");
   $("pastas-lead").innerHTML=L3(
-    "A <b>estrutura inteira do Rosetta Cloud</b> como um grafo, na sequência das pastas: <b>equivalências</b> primeiro — o coração —, depois o bônus de <b>system design, EDA, sistemas distribuídos, padrões de microsserviços por contexto, autenticação, arquitetura de software, DDD e Design Patterns (GoF)</b>, as pastas de <b>IA, open source e observabilidade</b>, <b>SRE</b> e, no fim, o <b>áudio e vídeo</b> do Rosetta Cast. <b>Clique numa pasta ou subpasta</b>: o painel mostra o que mora nela e os botões para abrir a lição, o mapa ou o episódio.",
-    "The <b>whole Rosetta Cloud structure</b> as a graph, in the folders' sequence: <b>equivalences</b> first — the heart — then the bonus of <b>system design, EDA, distributed systems, microservices patterns by context, authentication, software architecture, DDD and Design Patterns (GoF)</b>, the <b>AI, open source and observability</b> folders, <b>SRE</b> and, at the end, Rosetta Cast <b>audio and video</b>. <b>Click a folder or subfolder</b>: the panel shows what lives in it and the buttons to open the lesson, map or episode.",
-    "La <b>estructura entera de Rosetta Cloud</b> como un grafo, en la secuencia de las carpetas: <b>equivalencias</b> primero — el corazón —, después el bonus de <b>system design, EDA, sistemas distribuidos, patrones de microservicios por contexto, autenticación, arquitectura de software, DDD y Design Patterns (GoF)</b>, las carpetas de <b>IA, open source y observabilidad</b>, <b>SRE</b> y, al final, el <b>audio y video</b> de Rosetta Cast. <b>Haz clic en una carpeta o subcarpeta</b>: el panel muestra lo que vive en ella y los botones para abrir la lección, el mapa o el episodio.");
+    "A <b>estrutura inteira do Rosetta Cloud</b> como um grafo, na sequência das pastas: <b>equivalências</b> primeiro — o coração —, depois o bônus de <b>system design, EDA, sistemas distribuídos, padrões de microsserviços por contexto, autenticação, arquitetura de software, DDD, Design Patterns (GoF), princípios de engenharia de software, leis da engenharia de software e observabilidade e auditoria</b>, <b>SRE</b>, as pastas de <b>IA, open source e observabilidade</b> e, no fim, o <b>áudio e vídeo</b> do Rosetta Cast. <b>Clique numa pasta ou subpasta</b>: o painel mostra o que mora nela — contextos, lições e os <b>episódios em vídeo e áudio</b>.",
+    "The <b>whole Rosetta Cloud structure</b> as a graph, in the folders' sequence: <b>equivalences</b> first — the heart — then the bonus of <b>system design, EDA, distributed systems, microservices patterns by context, authentication, software architecture, DDD, Design Patterns (GoF), software engineering principles, software engineering laws and observability and auditing</b>, <b>SRE</b>, the <b>AI, open source and observability</b> folders and, at the end, Rosetta Cast <b>audio and video</b>. <b>Click a folder or subfolder</b>: the panel shows what lives in it — contexts, lessons and its <b>video and audio episodes</b>.",
+    "La <b>estructura entera de Rosetta Cloud</b> como un grafo, en la secuencia de las carpetas: <b>equivalencias</b> primero — el corazón —, después el bonus de <b>system design, EDA, sistemas distribuidos, patrones de microservicios por contexto, autenticación, arquitectura de software, DDD, Design Patterns (GoF), principios de ingeniería de software, leyes de la ingeniería de software y observabilidad y auditoría</b>, <b>SRE</b>, las carpetas de <b>IA, open source y observabilidad</b> y, al final, el <b>audio y video</b> de Rosetta Cast. <b>Haz clic en una carpeta o subcarpeta</b>: el panel muestra lo que vive en ella — contextos, lecciones y sus <b>episodios en video y audio</b>.");
   $("pastas-search").placeholder=L3(
-    "Buscar pasta… ex.: saga, protocolos, criacionais, sre",
-    "Search folders… e.g.: saga, protocols, creational, sre",
-    "Buscar carpeta… ej.: saga, protocolos, creacionales, sre");
+    "Buscar pasta… ex.: saga, solid, conway, cardinalidade, sre",
+    "Search folders… e.g.: saga, solid, conway, cardinality, sre",
+    "Buscar carpeta… ej.: saga, solid, conway, cardinalidad, sre");
   $("pastas-search").setAttribute("aria-label",L3(
     "Buscar no mapa mental das pastas","Search the folder mind map","Buscar en el mapa mental de las carpetas"));
   $("pastas-hint").textContent=L3(
@@ -19437,9 +19588,9 @@ function renderPastasLang(){
   $("pastas-reorg").textContent=L3("reorganizar","reorganize","reorganizar");
   $("pastas-fit").setAttribute("aria-label",L3("Centralizar o mapa","Center the map","Centrar el mapa"));
   $("pastas-note").innerHTML=L3(
-    "<b>Como ler o desenho:</b> os nós maiores são as <b>pastas</b>, ligados em sequência na ordem em que aparecem no site; os menores são as <b>subpastas e contextos</b> de cada uma — os cinco contextos de microsserviços, as três famílias do GoF, os três contextos de SRE. A equivalência entre nuvens é a primeira pasta e o coração; o resto é o bônus que mostra como usar esses serviços num sistema.",
-    "<b>How to read the drawing:</b> the bigger nodes are the <b>folders</b>, linked in sequence in the order they appear on the site; the smaller ones are each folder's <b>subfolders and contexts</b> — the five microservices contexts, the three GoF families, the three SRE contexts. Cloud equivalence is the first folder and the heart; the rest is the bonus showing how to use those services in a system.",
-    "<b>Cómo leer el dibujo:</b> los nodos mayores son las <b>carpetas</b>, ligadas en secuencia en el orden en que aparecen en el sitio; los menores son las <b>subcarpetas y contextos</b> de cada una: los cinco contextos de microservicios, las tres familias del GoF, los tres contextos de SRE. La equivalencia entre nubes es la primera carpeta y el corazón; el resto es el bonus que muestra cómo usar esos servicios en un sistema.");
+    "<b>Como ler o desenho:</b> os nós maiores são as <b>pastas</b>, ligados em sequência na ordem em que aparecem no site; os menores são as <b>subpastas e contextos</b> de cada uma — os cinco contextos de microsserviços, as três famílias do GoF, os cinco contextos de princípios, os quatro contextos das leis, os três contextos de observabilidade e auditoria e os três de SRE, cada pasta com seu <b>guia de decisão</b>. A equivalência entre nuvens é a primeira pasta e o coração; o resto é o bônus que mostra como usar esses serviços num sistema.",
+    "<b>How to read the drawing:</b> the bigger nodes are the <b>folders</b>, linked in sequence in the order they appear on the site; the smaller ones are each folder's <b>subfolders and contexts</b> — the five microservices contexts, the three GoF families, the five principles contexts, the four laws contexts, the three observability and auditing contexts and the three SRE ones, each folder with its <b>decision guide</b>. Cloud equivalence is the first folder and the heart; the rest is the bonus showing how to use those services in a system.",
+    "<b>Cómo leer el dibujo:</b> los nodos mayores son las <b>carpetas</b>, ligadas en secuencia en el orden en que aparecen en el sitio; los menores son las <b>subcarpetas y contextos</b> de cada una: los cinco contextos de microservicios, las tres familias del GoF, los cinco contextos de principios, los cuatro contextos de las leyes, los tres contextos de observabilidad y auditoría y los tres de SRE, cada carpeta con su <b>guía de decisión</b>. La equivalencia entre nubes es la primera carpeta y el corazón; el resto es el bonus que muestra cómo usar esos servicios en un sistema.");
   if(PASTASG.built){
     PASTASG.nodes.forEach(function(n){
       n.labelEl.textContent=pastasNodeName(n);
@@ -20065,11 +20216,15 @@ var WC_TERMS=[
  {slug:"kiss",theme:2,label:["KISS","KISS","KISS"],re:"\\bkiss\\b"},
  {slug:"yagni",theme:2,label:["YAGNI","YAGNI","YAGNI"],re:"yagni"},
  {slug:"dry",theme:2,label:["DRY","DRY","DRY"],re:"\\bdry\\b"},
- {slug:"coesao-acoplamento",theme:2,label:["coesão e acoplamento","cohesion and coupling","cohesión y acoplamiento"],re:"coesao|acoplamento|cohesion|coupling|cohesion"},
+ {slug:"coesao-acoplamento",theme:2,label:["coesão e acoplamento","cohesion and coupling","cohesión y acoplamiento"],re:"coesao|acoplamento|cohesion|coupling|acoplamiento"},
  {slug:"composicao-heranca",theme:2,label:["composição sobre herança","composition over inheritance","composición sobre herencia"],re:"composicao sobre heranca|composition over inheritance|composicion sobre herencia"},
  {slug:"divida-tecnica",theme:2,label:["dívida técnica","technical debt","deuda técnica"],re:"divida tecnica|technical debt|deuda tecnica"},
  {slug:"refatoracao",theme:2,label:["refatoração","refactoring","refactorización"],re:"refatorac|refactoring|refactorizac"},
  {slug:"falacias-distribuidas",theme:2,label:["falácias distribuídas","distributed fallacies","falacias distribuidas"],re:"falacias|fallacies"},
+ {slug:"piramide-testes",theme:2,label:["pirâmide de testes","test pyramid","pirámide de pruebas"],re:"piramide de testes|test pyramid|piramide de pruebas"},
+ {slug:"otimizacao-prematura",theme:2,label:["otimização prematura","premature optimization","optimización prematura"],re:"otimizacao prematura|premature optimization|optimizacion prematura"},
+ {slug:"menor-surpresa",theme:2,label:["menor surpresa","least surprise","menor sorpresa"],re:"menor surpresa|least surprise|least astonishment|menor sorpresa"},
+ {slug:"design-para-falha",theme:2,label:["design para falha","design for failure","diseño para el fallo"],re:"design para falha|design for failure|desenhe a queda|desenha a queda|disena la caida|disenar la caida|design the fall"},
  {slug:"backpressure",theme:3,label:["backpressure","backpressure","backpressure"],re:"backpressure"},
  {slug:"bff",theme:3,label:["BFF","BFF","BFF"],re:"\\bbff\\b"},
  {slug:"api-gateway",theme:3,label:["API Gateway","API Gateway","API Gateway"],re:"api gateway"},
@@ -20104,7 +20259,7 @@ var WC_TERMS=[
  {slug:"sli-slo",theme:6,label:["SLI/SLO","SLI/SLO","SLI/SLO"],re:"\\bsli\\b|\\bslo\\b|\\bsla\\b"},
  {slug:"error-budget",theme:6,label:["error budget","error budget","error budget"],re:"error budget"},
  {slug:"postmortem",theme:6,label:["postmortem","postmortem","postmortem"],re:"postmortem"},
- {slug:"opentelemetry",theme:6,label:["OpenTelemetry","OpenTelemetry","OpenTelemetry"],re:"opentelemetry"},
+ {slug:"opentelemetry",theme:8,label:["OpenTelemetry","OpenTelemetry","OpenTelemetry"],re:"opentelemetry"},
  {slug:"prometheus",theme:6,label:["Prometheus","Prometheus","Prometheus"],re:"prometheus"},
  {slug:"lei-conway",theme:7,label:["Lei de Conway","Conway's Law","Ley de Conway"],re:"conway"},
  {slug:"lei-brooks",theme:7,label:["Lei de Brooks","Brooks's Law","Ley de Brooks"],re:"brooks"},
@@ -20124,6 +20279,8 @@ var WC_TERMS=[
  {slug:"lei-parkinson",theme:7,label:["Lei de Parkinson","Parkinson's Law","Ley de Parkinson"],re:"parkinson"},
  {slug:"lei-zawinski",theme:7,label:["Lei de Zawinski","Zawinski's Law","Ley de Zawinski"],re:"zawinski"},
  {slug:"lei-linus",theme:7,label:["Lei de Linus","Linus's Law","Ley de Linus"],re:"\\blinus\\b"},
+ {slug:"nao-objetivos",theme:7,label:["não-objetivos","non-goals","no-objetivos"],re:"nao[- ]objetivos|non-goals|no-objetivos|no objetivos"},
+ {slug:"timebox",theme:7,label:["timebox","timebox","timebox"],re:"timebox"},
  {slug:"log-estruturado",theme:8,label:["log estruturado","structured log","log estructurado"],re:"log estruturado|structured log|log estructurado"},
  {slug:"correlation-id",theme:8,label:["correlation ID","correlation ID","correlation ID"],re:"correlation"},
  {slug:"trace-span",theme:8,label:["trace e spans","trace and spans","trace y spans"],re:"\\btrace\\b|\\btraces\\b|\\bspans?\\b"},
@@ -20133,7 +20290,14 @@ var WC_TERMS=[
  {slug:"tail-sampling",theme:8,label:["tail sampling","tail sampling","tail sampling"],re:"tail sampling"},
  {slug:"legal-hold",theme:8,label:["legal hold","legal hold","legal hold"],re:"legal hold"},
  {slug:"alerta-acionavel",theme:8,label:["alerta acionável","actionable alert","alerta accionable"],re:"alerta acionavel|actionable alert|alerta accionable"},
- {slug:"head-tail-sampling",theme:8,label:["head × tail sampling","head × tail sampling","head × tail sampling"],re:"head sampling|tail sampling"}
+ {slug:"head-sampling",theme:8,label:["head sampling","head sampling","head sampling"],re:"head sampling"},
+ {slug:"worm",theme:8,label:["WORM","WORM","WORM"],re:"\\bworm\\b|object lock|immutable blob|bucket lock|armazenamento imutavel|almacenamiento inmutable"},
+ {slug:"hash-encadeado",theme:8,label:["hash encadeado","hash chain","hash encadenado"],re:"hash encadeado|hash chain|hash encadenado|chained hash|hash chaining|merkle"},
+ {slug:"metricas-red-use",theme:8,label:["métricas RED/USE","RED/USE metrics","métricas RED/USE"],re:"metricas red|red metrics|red e use|red and use|red y use|metodo use|use method|red/use"},
+ {slug:"mascaramento",theme:8,label:["mascaramento","masking","enmascaramiento"],re:"mascaramento|mascarar|masking|enmascaramiento|enmascarar"},
+ {slug:"runbook",theme:8,label:["runbook","runbook","runbook"],re:"runbook"},
+ {slug:"p99",theme:8,label:["p99","p99","p99"],re:"\\bp99\\b"},
+ {slug:"finops",theme:8,label:["FinOps","FinOps","FinOps"],re:"finops"}
 ];
 var WC={sel:null,theme:null,expanded:{},caches:{}};
 function wcLangIdx(){return lang==="en"?1:lang==="es"?2:0}
@@ -20182,7 +20346,8 @@ function wcItems(){
     var l=pcLoc(e);
     items.push({kind:"ep",i:i,
       title:"T1·E"+(i+1)+" "+l.title,sub:l.tag,
-      text:wcText([l.tag,l.title,l.desc,l.chapters])});
+      text:wcText([l.tag,l.title,l.desc,l.chapters,
+        e.compare?(e.compare[lang]||e.compare.pt):null])});
   });
   return items;
 }
@@ -20246,9 +20411,19 @@ function wcLegendHTML(){
     }).join("")+'</div>';
 }
 function wcCloudHTML(limit){
-  var terms=wcData().terms.slice()
+  var all=wcData().terms.slice()
     .sort(function(a,b){return b.mentions-a.mentions});
-  if(limit)terms=terms.slice(0,limit);
+  var terms=all;
+  if(limit){
+    terms=all.slice(0,limit);
+    /* a nuvem resumida da home não esconde os temas novos */
+    ["solid","lei-conway","cardinalidade","nao-repudio"].forEach(function(slug){
+      if(!terms.some(function(t){return t.slug===slug})){
+        var extra=all.filter(function(t){return t.slug===slug})[0];
+        if(extra)terms.push(extra);
+      }
+    });
+  }
   return '<div class="wc-cloud">'+wcOrder(terms).map(function(t){
     var s=wcSize(t);
     var w=s>=34?900:s>=26?850:s>=20?800:700;
@@ -20288,9 +20463,9 @@ function wcPanelHTML(){
   var t=WC.sel?wcTerm(WC.sel):null;
   if(!t){
     return '<div class="wc-panel"><p class="wc-hint">'+L3(
-      "Toque numa palavra — <b>Kafka</b>, <b>cache</b>, <b>Saga</b>, <b>canary</b> — e veja <b>onde ela aparece</b>: as lições, os episódios em áudio e vídeo e os blueprints que falam dela. Toque num lugar da lista e você cai direto no assunto.",
-      "Tap a word — <b>Kafka</b>, <b>cache</b>, <b>Saga</b>, <b>canary</b> — and see <b>where it appears</b>: the lessons, the audio and video episodes and the blueprints that talk about it. Tap a place in the list and you land right on the topic.",
-      "Toca una palabra — <b>Kafka</b>, <b>caché</b>, <b>Saga</b>, <b>canary</b> — y mira <b>dónde aparece</b>: las lecciones, los episodios en audio y video y los planos que hablan de ella. Toca un lugar de la lista y caes directo en el tema.")+
+      "Toque numa palavra — <b>Kafka</b>, <b>cache</b>, <b>SOLID</b>, <b>Lei de Conway</b>, <b>cardinalidade</b> — e veja <b>onde ela aparece</b>: as lições, os episódios em áudio e vídeo e os blueprints que falam dela. Toque num lugar da lista e você cai direto no assunto.",
+      "Tap a word — <b>Kafka</b>, <b>cache</b>, <b>SOLID</b>, <b>Conway's Law</b>, <b>cardinality</b> — and see <b>where it appears</b>: the lessons, the audio and video episodes and the blueprints that talk about it. Tap a place in the list and you land right on the topic.",
+      "Toca una palabra — <b>Kafka</b>, <b>caché</b>, <b>SOLID</b>, <b>Ley de Conway</b>, <b>cardinalidad</b> — y mira <b>dónde aparece</b>: las lecciones, los episodios en audio y video y los planos que hablan de ella. Toca un lugar de la lista y caes directo en el tema.")+
       '</p></div>';
   }
   var groups=[
@@ -20398,10 +20573,10 @@ function renderHomeCloud(){
       "Rosetta Cloud, literalmente: uma nuvem de palavras",
       "Rosetta Cloud, literally: a word cloud",
       "Rosetta Cloud, literalmente: una nube de palabras")+'</h2><p>'+L3(
-      "Se o nome é <b>Cloud</b>, que seja nuvem de verdade. Só entraram <b>termos que fazem sentido</b> — <b>Kafka</b>, <b>Saga</b>, <b>JWT</b>, <b>canary</b>, <b>bounded context</b> —, nada de palavra genérica. O <b>tamanho</b> é a quantidade de <b>menções reais</b> nas lições, nos episódios e nos blueprints, e a <b>cor</b> é o tema. Toque numa palavra e veja onde ela aparece.",
-      "If the name is <b>Cloud</b>, let it be a real cloud. Only <b>terms that mean something</b> made it in — <b>Kafka</b>, <b>Saga</b>, <b>JWT</b>, <b>canary</b>, <b>bounded context</b> — no generic words. <b>Size</b> is the number of <b>real mentions</b> across lessons, episodes and blueprints, and <b>color</b> is the theme. Tap a word and see where it appears.",
-      "Si el nombre es <b>Cloud</b>, que sea nube de verdad. Solo entraron <b>términos que tienen sentido</b> — <b>Kafka</b>, <b>Saga</b>, <b>JWT</b>, <b>canary</b>, <b>bounded context</b> —, nada de palabra genérica. El <b>tamaño</b> es la cantidad de <b>menciones reales</b> en las lecciones, los episodios y los planos, y el <b>color</b> es el tema. Toca una palabra y mira dónde aparece.")+
-    '</p>'+wcLegendHTML()+wcCloudHTML(42)+wcPanelHTML()+
+      "Se o nome é <b>Cloud</b>, que seja nuvem de verdade. Só entraram <b>termos que fazem sentido</b> — <b>Kafka</b>, <b>Saga</b>, <b>JWT</b>, <b>canary</b>, <b>bounded context</b>, <b>SOLID</b>, <b>Lei de Conway</b>, <b>cardinalidade</b>, <b>não repúdio</b> —, nada de palavra genérica. O <b>tamanho</b> é a quantidade de <b>menções reais</b> nas lições, nos episódios e nos blueprints, e a <b>cor</b> é o tema. Toque numa palavra e veja onde ela aparece.",
+      "If the name is <b>Cloud</b>, let it be a real cloud. Only <b>terms that mean something</b> made it in — <b>Kafka</b>, <b>Saga</b>, <b>JWT</b>, <b>canary</b>, <b>bounded context</b>, <b>SOLID</b>, <b>Conway's Law</b>, <b>cardinality</b>, <b>non-repudiation</b> — no generic words. <b>Size</b> is the number of <b>real mentions</b> across lessons, episodes and blueprints, and <b>color</b> is the theme. Tap a word and see where it appears.",
+      "Si el nombre es <b>Cloud</b>, que sea nube de verdad. Solo entraron <b>términos que tienen sentido</b> — <b>Kafka</b>, <b>Saga</b>, <b>JWT</b>, <b>canary</b>, <b>bounded context</b>, <b>SOLID</b>, <b>Ley de Conway</b>, <b>cardinalidad</b>, <b>no repudio</b> —, nada de palabra genérica. El <b>tamaño</b> es la cantidad de <b>menciones reales</b> en las lecciones, los episodios y los planos, y el <b>color</b> es el tema. Toca una palabra y mira dónde aparece.")+
+    '</p>'+wcLegendHTML()+wcCloudHTML(54)+wcPanelHTML()+
     '<button type="button" class="wc-open-full" data-wc-open-full="1">'+
     L3("Abrir a nuvem inteira em Resumos →",
        "Open the whole cloud under Cheat sheets →",
@@ -20415,9 +20590,9 @@ function renderCloudPage(){
     L3("Resumos · nuvem de palavras","Cheat sheets · word cloud",
        "Resúmenes · nube de palabras")+'</span><h2>'+
     L3("Nuvem de palavras","Word cloud","Nube de palabras")+'</h2><p>'+L3(
-      "O <b>Rosetta Cloud</b> tem uma nuvem de verdade: <b>"+total+" termos escolhidos a dedo</b> — mensageria, arquitetura, protocolos, segurança, SRE — e <b>nenhuma palavra genérica</b>. O <b>tamanho</b> de cada palavra vem das <b>menções reais</b> no texto das lições, na transcrição dos episódios e nos blueprints, no idioma selecionado; a <b>cor</b> é o tema, e tocar num tema na legenda acende só ele. <b>Clique numa palavra</b> para listar onde ela aparece — lições, episódios em <b>áudio e vídeo</b> e blueprints — e clique num lugar para ir direto ao assunto. Cada palavra tem link próprio, para compartilhar: <b>#/nuvem-de-palavras/kafka</b>.",
-      "<b>Rosetta Cloud</b> has a real cloud: <b>"+total+" hand-picked terms</b> — messaging, architecture, protocols, security, SRE — and <b>no generic words</b>. Each word's <b>size</b> comes from its <b>real mentions</b> in the lesson text, the episode transcripts and the blueprints, in the selected language; <b>color</b> is the theme, and tapping a theme in the legend lights up only that one. <b>Click a word</b> to list where it appears — lessons, <b>audio and video</b> episodes and blueprints — and click a place to go straight to the topic. Every word has its own shareable link: <b>#/nuvem-de-palavras/kafka</b>.",
-      "El <b>Rosetta Cloud</b> tiene una nube de verdad: <b>"+total+" términos elegidos a dedo</b> — mensajería, arquitectura, protocolos, seguridad, SRE — y <b>ninguna palabra genérica</b>. El <b>tamaño</b> de cada palabra viene de las <b>menciones reales</b> en el texto de las lecciones, en la transcripción de los episodios y en los planos, en el idioma seleccionado; el <b>color</b> es el tema, y tocar un tema en la leyenda enciende solo ese. <b>Haz clic en una palabra</b> para listar dónde aparece — lecciones, episodios en <b>audio y video</b> y planos — y haz clic en un lugar para ir directo al tema. Cada palabra tiene su propio enlace para compartir: <b>#/nuvem-de-palavras/kafka</b>.")+
+      "O <b>Rosetta Cloud</b> tem uma nuvem de verdade: <b>"+total+" termos escolhidos a dedo</b> — mensageria, arquitetura, protocolos, segurança, SRE, leis da engenharia, observabilidade e auditoria — e <b>nenhuma palavra genérica</b>. O <b>tamanho</b> de cada palavra vem das <b>menções reais</b> no texto das lições, na transcrição dos episódios e nos blueprints, no idioma selecionado; a <b>cor</b> é o tema, e tocar num tema na legenda acende só ele. <b>Clique numa palavra</b> para listar onde ela aparece — lições, episódios em <b>áudio e vídeo</b> e blueprints — e clique num lugar para ir direto ao assunto. Cada palavra tem link próprio, para compartilhar: <b>#/nuvem-de-palavras/kafka</b>.",
+      "<b>Rosetta Cloud</b> has a real cloud: <b>"+total+" hand-picked terms</b> — messaging, architecture, protocols, security, SRE, software laws, observability and auditing — and <b>no generic words</b>. Each word's <b>size</b> comes from its <b>real mentions</b> in the lesson text, the episode transcripts and the blueprints, in the selected language; <b>color</b> is the theme, and tapping a theme in the legend lights up only that one. <b>Click a word</b> to list where it appears — lessons, <b>audio and video</b> episodes and blueprints — and click a place to go straight to the topic. Every word has its own shareable link: <b>#/nuvem-de-palavras/kafka</b>.",
+      "El <b>Rosetta Cloud</b> tiene una nube de verdad: <b>"+total+" términos elegidos a dedo</b> — mensajería, arquitectura, protocolos, seguridad, SRE, leyes de la ingeniería, observabilidad y auditoría — y <b>ninguna palabra genérica</b>. El <b>tamaño</b> de cada palabra viene de las <b>menciones reales</b> en el texto de las lecciones, en la transcripción de los episodios y en los planos, en el idioma seleccionado; el <b>color</b> es el tema, y tocar un tema en la leyenda enciende solo ese. <b>Haz clic en una palabra</b> para listar dónde aparece — lecciones, episodios en <b>audio y video</b> y planos — y haz clic en un lugar para ir directo al tema. Cada palabra tiene su propio enlace para compartir: <b>#/nuvem-de-palavras/kafka</b>.")+
     '</p></div><div class="wc-card">'+wcLegendHTML()+wcCloudHTML(0)+
     wcPanelHTML()+'</div>'+
     '<div class="note" style="margin-top:18px">'+L3(

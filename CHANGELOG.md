@@ -3,6 +3,12 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.47.1] — 2026-12-15
+
+### Changed
+- Mind maps and word cloud audited against the new Principles, Laws, and Observability and auditing content. The folder mind map now includes the principles decision-guide node and the observability reference equivalences (logs, traces, alerts, and tracing), follows the site sequence with SRE before AI/open source/observability, and lists each folder's episodes in video and audio from T1·E25 to T1·E35. Searching the equivalence mind map for worm, kms, audit, or non-repudiation lights up AWS CloudTrail ⇄ Azure Activity Log ⇄ Google Cloud Audit Logs, AWS KMS ⇄ Azure Key Vault ⇄ Google Cloud KMS, and immutable storage in AWS S3 ⇄ Azure Blob Storage ⇄ Google Cloud Storage, linking the non-repudiation lesson, observability guide, and T1·E33–E35; the GoF map is unchanged.
+- Word cloud refreshed with curated terms from the three topics — test pyramid, least surprise, design for failure, non-goals, timebox, WORM, hash chain, RED/USE metrics, masking, runbook, p99, and FinOps — with no generic words and no duplicated tail sampling. Mentions now include each episode interview cheat sheet, and the home cloud keeps SOLID, Conway's Law, cardinality, and non-repudiation visible. No new episode; counts unchanged at 57 equivalences, 201 lessons, and 35 episodes.
+
 ## [2.47] — 2026-12-15
 
 ### Added

@@ -1,6 +1,6 @@
 # Rosetta Cloud
 
-**Version 2.46** · **Versão 2.46** · [Changelog](CHANGELOG.md)
+**Version 2.47.1** · **Versão 2.47.1** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
@@ -176,11 +176,11 @@ Every service name marked with ↗ opens the official service page on its own cl
 
 ## Mind map
 
-An Obsidian-style interactive graph shows all 57 equivalences at once, with services as nodes colored by cloud (AWS orange, Azure blue, Google Cloud green) around category hubs. Drag nodes, zoom, search a service, filter by cloud or category, and click a node to focus its neighborhood and open its equivalents, official page, and lesson. A **folder mind map** shows the whole site structure as a graph in the same sequence as the folders — equivalences first, then the bonus track (system design, EDA, distributed systems, microservices patterns, authentication, software architecture, software engineering principles, DDD, GoF, AI/open source/observability, SRE) and audio/video at the end — and the equivalence and GoF maps link to it. In the GoF map, clicking a pattern opens its animated lesson and family episode right at the top of the panel.
+An Obsidian-style interactive graph shows all 57 equivalences at once, with services as nodes colored by cloud (AWS orange, Azure blue, Google Cloud green) around category hubs. Drag nodes, zoom, search a service, filter by cloud or category, and click a node to focus its neighborhood and open its equivalents, official page, and lesson. A **folder mind map** shows the whole site structure as a graph in the same sequence as the folders — equivalences first, then the bonus track (system design, EDA, distributed systems, microservices patterns, authentication, software architecture, DDD, GoF, software engineering principles, software engineering laws, observability and auditing, SRE, AI/open source/observability) and audio/video at the end — and the equivalence and GoF maps link to it. Clicking a folder lists its contexts, lessons, and episodes in video and audio, including the principles, laws, and observability episodes. Searching the equivalence map for **worm**, **kms**, **audit**, or **non-repudiation** lights up **AWS CloudTrail ⇄ Azure Activity Log ⇄ Google Cloud Audit Logs**, **AWS KMS ⇄ Azure Key Vault ⇄ Google Cloud KMS**, and immutable storage in **AWS S3 ⇄ Azure Blob Storage ⇄ Google Cloud Storage**, with links to the non-repudiation lesson, the observability guide, and episodes T1·E33–E35. In the GoF map, clicking a pattern opens its animated lesson and family episode right at the top of the panel.
 
 ## Word cloud
 
-Rosetta Cloud, literally: a **word cloud** of curated terms — Kafka, Kubernetes, Saga, JWT, canary, Terraform, and the like, with no generic filler words. Term size follows how often it really appears in the content and color follows the theme. Click a word to list where it occurs — lessons, audio and video episodes, and blueprints — then click an item to jump straight to that subject. It lives on the home page and under Cheat sheets, in PT-BR, EN, and ES.
+Rosetta Cloud, literally: a **word cloud** of curated terms — Kafka, Kubernetes, Saga, JWT, canary, Terraform, test pyramid, least surprise, design for failure, non-goals, timebox, WORM, hash chain, RED/USE metrics, masking, runbook, p99, FinOps, and the like, with no generic filler words. Term size follows how often it really appears in the content, including each episode interview cheat sheet, and color follows the theme. Click a word to list where it occurs — lessons, audio and video episodes, and blueprints — then click an item to jump straight to that subject. It lives on the home page and under Cheat sheets, in PT-BR, EN, and ES; the home cloud keeps SOLID, Conway's Law, cardinality, and non-repudiation visible.
 
 ## Light / Dark theme and concept folders
 
@@ -297,7 +297,7 @@ O Google Cloud está em tudo: cada lição traz o cartão do Google ao lado de A
 - **Aprender** — trilha principal de serviços equivalentes (Rodar a aplicação, Guardar os dados, Conectar tudo) e trilha bônus de system design aplicado, com pastas na barra lateral, progresso e lições animadas passo a passo.
 - **Prática** — quiz com 10 perguntas e 14 desafios de arquitetura.
 - **Plantas** — treze arquiteturas prontas: dez de sistema (e-commerce, chat em tempo real, streaming, pagamentos, aluguel por temporada, feed social, corridas e entregas, venda de ingressos, aluguel de carros e delivery de comida) e três com IA (assistente com RAG, atendimento com agente e documentos inteligentes), bloco a bloco nas três nuvens.
-- **Resumos** — mapa pesquisável dos principais serviços das três nuvens (AWS ⇄ Azure ⇄ Google Cloud), tabela completa com 57 equivalências e cheat sheet dos comandos `aws`, `az` e `gcloud`.
+- **Resumos** — mapa pesquisável dos principais serviços das três nuvens (AWS ⇄ Azure ⇄ Google Cloud), tabela completa com 57 equivalências, cheat sheet dos comandos `aws`, `az` e `gcloud`, mapas mentais das equivalências, das pastas e do GoF, e nuvem de palavras com termos curados de Princípios, Leis e Observabilidade e auditoria.
 
 Destaques: lições de serviços equivalentes (AWS EKS ⇄ Azure AKS ⇄ Google GKE, AWS S3 ⇄ Azure Blob Storage ⇄ Google Cloud Storage, AWS Lambda ⇄ Azure Functions ⇄ Google Cloud Run functions), a animação do EKS ⇄ AKS mostrando falha de pod, recuperação automática e escala de 2 para 5 réplicas, e o bônus de system design com métricas ao vivo.
 
