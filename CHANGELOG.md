@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.47] — 2026-12-15
+
+### Added
+- Rosetta Cast episode **T1·E35 — Observabilidade sem falir: custo, cardinalidade e ruído**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: when the signal bill passes the server — cardinality as the silent multiplier (a user_id label becomes a series), head vs tail sampling so the reported error is the one kept, hot vs cold retention tiers, and alerts that trigger an action instead of noise, with cost per signal and the equivalent levers on AWS, Azure, and Google Cloud, plus an interview cheat sheet and real scenarios, closing the observability and audit folder. Season 1 now has 35 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.46] — 2026-12-15
 
 ### Added
