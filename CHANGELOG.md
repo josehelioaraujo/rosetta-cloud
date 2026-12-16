@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.50] — 2026-12-16
+
+### Added
+- Rosetta Cast episode **T1·E38 — Pagamentos: cobrar uma vez, nem zero nem duas**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: the customer clicks twice, checkout times out after charging, Pix confirms with the order already cancelled and finance does not reconcile with the provider. The whole payment system drawn end to end: idempotency key, payment intent and state machine, authorization and capture, Pix and card, anti-fraud, signed webhook, double-entry ledger, reconciliation, refund and chargeback — with the piece for each role on AWS, Azure, and Google Cloud, and honesty that the payment provider is external on all three clouds, plus an interview cheat sheet and real scenarios, in the real-systems folder. Season 1 now has 38 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.49.1] — 2026-12-16
 
 ### Fixed
