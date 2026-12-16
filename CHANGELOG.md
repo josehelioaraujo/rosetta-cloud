@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.49.1] — 2026-12-16
+
+### Fixed
+- Regression from T1·E37: tapping the new episode's banner or card played only the sound, with no player, counter, diagram, or captions on screen. A broken stretch in how the episode page was assembled interrupted rendering halfway and also took down global search (Search / Ctrl+K) and the banner translation in EN and ES. The episode now opens whole in PT-BR, EN, and ES, searching websocket returns video and audio again, and each part of startup is isolated so an error in one box does not take the others down. The audio parts fallback and MP3 download now live in the source itself, with no publication-time patch. Content and counters preserved: 57 equivalences, 201 lessons, and 37 episodes.
+
 ## [2.49] — 2026-12-16
 
 ### Added
