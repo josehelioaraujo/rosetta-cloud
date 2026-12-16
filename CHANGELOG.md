@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.53] — 2026-12-16
+
+### Added
+- Rosetta Cast episode **T1·E41 — Notificações em escala: um fato, milhões de avisos sem virar spam**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: an order ships, a flight is delayed, a login code is requested — one fact and millions of people to tell, without becoming spam. The whole system drawn end to end: fan-out separating the fact from delivery, per-channel queues with transactional priority, preferences, opt-out and quiet hours, idempotency keys with retry, backoff and DLQ so nobody is alerted twice, token buckets respecting each provider rate limit, and cost per alert making SMS the last resort — with the piece for each role on AWS, Azure, and Google Cloud, and honesty that Google Cloud sells no native email or SMS and no cloud sells the whole system ready-made, plus an interview cheat sheet and real scenarios, in the interview-classics folder. Season 1 now has 41 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.52] — 2026-12-16
 
 ### Added
