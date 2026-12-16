@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.49] — 2026-12-16
+
+### Added
+- Rosetta Cast episode **T1·E37 — Chatbot em tempo real: milhões de conversas sem travar**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: support opens at nine, a hundred thousand customers arrive at once, one person's message lands in another's conversation, replies arrive out of order and whoever closed the app never gets the notice. The whole chat drawn end to end: WebSocket gateway and authenticated session, presence and routing to the right owner, queue with ack and idempotent worker, order by server sequence, push for whoever is offline, NoSQL history and scale, and AI as an optional worker — with the piece for each role on AWS, Azure, and Google Cloud, and honesty where a managed equivalent does not exist, plus an interview cheat sheet and real scenarios, in the real-systems folder. Season 1 now has 37 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.48] — 2026-12-16
 
 ### Added
