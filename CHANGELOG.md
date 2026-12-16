@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.52] — 2026-12-16
+
+### Added
+- Rosetta Cast episode **T1·E40 — Rate limiter: proteger a porta sem expulsar o cliente bom**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: one client hammers the API, a bot scrapes the catalog and the good customer gets a 429 in the middle of checkout. The whole limiter drawn end to end: token bucket, leaky bucket, fixed and sliding windows, counters in Redis with atomic scripts, 429 with Retry-After, fair limits per tenant, and the edge vs origin decision — with the piece for each role on AWS, Azure, and Google Cloud, plus an interview cheat sheet and real scenarios, in the interview-classics folder. Season 1 now has 40 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.51.1] — 2026-12-16
 
 ### Fixed
