@@ -82,6 +82,7 @@ padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
 button,input{font:inherit}
 button{min-height:40px;cursor:pointer}
 .wrap{max-width:1440px;margin:0 auto;padding:0 20px 64px}
+
 /* ---------- top bar ---------- */
 .topbar{position:sticky;top:0;z-index:30;background:rgba(243,240,230,.94);backdrop-filter:blur(8px);
 border-bottom:1px solid var(--line)}
@@ -94,6 +95,7 @@ font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600}
 .tabs button{border:0;background:transparent;padding:9px 15px;border-radius:10px;font-weight:700;color:var(--muted)}
 .tabs button[aria-selected="true"]{background:var(--teal);color:#fff}
 .tabs button:hover:not([aria-selected="true"]){background:var(--paper2);color:var(--ink)}
+
 /* ---------- hero ---------- */
 .hero{padding:34px 0 8px;display:grid;grid-template-columns:1.5fr 1fr;gap:28px;align-items:end}
 .hero h1{font-size:clamp(32px,4.6vw,56px);line-height:1.02;letter-spacing:-.03em;margin:0 0 14px;font-weight:900}
@@ -105,6 +107,7 @@ box-shadow:4px 4px 0 var(--ink)}
 .hero-side .mono{font-family:"IBM Plex Mono",monospace;font-size:13.5px;line-height:1.9}
 .hero-side .mono .a{color:var(--aws);font-weight:600}.hero-side .mono .z{color:var(--azure);font-weight:600}
 .hero-side small{color:var(--muted);display:block;margin-top:8px;line-height:1.45}
+
 /* ---------- lesson picker ---------- */
 .picker{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:26px 0 16px}
 .picker button{text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:14px;
@@ -116,6 +119,7 @@ padding:12px 13px;display:flex;flex-direction:column;gap:3px;min-height:86px}
 .picker .pair .a{color:var(--aws)}.picker .pair .z{color:var(--azure)}.picker .pair .g{color:#137333}
 .mi-gcp{color:#137333;font-weight:800}
 .picker .cat{font-size:12.5px;color:var(--muted)}
+
 /* ---------- stage ---------- */
 .stage-grid{display:grid;grid-template-columns:minmax(0,1fr) 372px;gap:16px;align-items:start}
 .canvas{border:1.5px solid var(--line);border-radius:20px;overflow:hidden;
@@ -132,9 +136,11 @@ font-size:13.5px;display:flex;gap:8px;align-items:center}
 .legend{margin-left:auto;display:flex;gap:14px;font-size:12.5px;color:var(--muted);font-weight:600}
 .legend i{width:10px;height:10px;border-radius:3px;display:inline-block;margin-right:5px;vertical-align:-1px}
 .legend .la{background:var(--aws)}.legend .lz{background:var(--azure)}.legend .lg{background:#2f9e63}
+
 .scene{display:grid;grid-template-columns:250px 1fr;gap:8px;padding:10px 22px 30px;align-items:center}
 .zone-label{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.14em;color:var(--muted);
 text-transform:uppercase;margin:0 0 8px 2px}
+
 /* app phone */
 .phone{background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:0 0 14px;overflow:hidden;
 box-shadow:5px 5px 0 rgba(28,36,32,.9);transition:transform .45s ease}
@@ -151,6 +157,7 @@ font-family:"IBM Plex Mono",monospace;font-size:10px}
 .app-row.on{border-style:solid;border-color:var(--ink);color:var(--ink);background:#fff}
 .app-row.on .dot{background:#bfe3d8;color:var(--teal-dark)}
 .phone .status{margin:10px 16px 0;font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--muted)}
+
 /* cloud cards */
 .clouds{display:grid;grid-template-columns:1fr 40px 1fr 40px 1fr;align-items:stretch}
 .cloud{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:16px 17px;
@@ -185,6 +192,7 @@ opacity:0}
 .flow.live .packet.p2{animation-delay:1.1s;background:var(--aws)}
 @keyframes travel{from{left:0}to{left:calc(100% - 10px)}}
 @media (prefers-reduced-motion:reduce){.flow.live .packet{animation:none;left:45%}.cloud,.phone{transition:none}}
+
 /* ---------- animação AWS EKS ⇄ Azure AKS ---------- */
 .hero-anim-btn{margin-top:14px;width:100%;border:0;background:var(--teal);color:#fff;border-radius:11px;
 padding:12px 16px;font-weight:800;font-size:15px;display:flex;justify-content:space-between;align-items:center;gap:8px}
@@ -337,6 +345,7 @@ line-height:1.75;white-space:pre-wrap;word-break:break-word}
 .anim-pod{animation:none}
 .anim-pod.creating .pod-dot{animation:none}
 }
+
 /* ---------- right rail ---------- */
 .rail{display:grid;gap:14px}
 .step-card{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:20px}
@@ -360,6 +369,7 @@ padding:1px 6px;border-radius:5px}
 font-weight:800;font-size:15px;text-align:left;display:flex;justify-content:space-between;gap:8px;align-items:center}
 .navrow .next:hover{background:var(--teal-dark)}
 .keys{font-size:12px;color:var(--muted);margin:12px 0 0;font-family:"IBM Plex Mono",monospace}
+
 .cli{background:var(--dark);border-radius:18px;overflow:hidden;color:#e8e4d4}
 .cli-head{display:flex;justify-content:space-between;align-items:center;padding:13px 17px 0;
 font-weight:800;font-size:14px}
@@ -367,12 +377,14 @@ font-weight:800;font-size:14px}
 .cli pre{margin:0;padding:12px 17px 17px;font-family:"IBM Plex Mono",monospace;font-size:12.8px;line-height:1.75;
 white-space:pre-wrap;word-break:break-word}
 .cli .ca{color:#f5a35c}.cli .cz{color:#7db9ec}.cli .cm{color:#8b9484}
+
 /* ---------- sections below / other tabs ---------- */
 section.view{display:none}
 section.view.on{display:block}
 .sec-head{margin:44px 0 6px}
 .sec-head h2{font-size:clamp(26px,3.4vw,38px);letter-spacing:-.03em;margin:0 0 8px;font-weight:900}
 .sec-head p{color:var(--muted);line-height:1.6;margin:0;max-width:70ch;font-size:16px}
+
 .searchrow{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 14px;align-items:center}
 .searchrow input{flex:1;min-width:220px;min-height:46px;border:1.5px solid var(--line);border-radius:12px;
 padding:11px 15px;background:var(--card);font-size:15.5px;color:var(--ink)}
@@ -380,6 +392,7 @@ padding:11px 15px;background:var(--card);font-size:15.5px;color:var(--ink)}
 .chips button{border:1.5px solid var(--line);background:var(--card);border-radius:20px;padding:8px 14px;
 font-weight:700;font-size:13.5px;color:var(--muted)}
 .chips button[aria-pressed="true"]{background:var(--dark);color:#fff;border-color:var(--dark)}
+
 .map-table{background:var(--card);border:1.5px solid var(--line);border-radius:18px;overflow:hidden}
 .map-row{display:grid;grid-template-columns:128px 1fr 34px 1fr 34px 1fr 1.25fr;gap:12px;align-items:center;
 padding:14px 18px;border-top:1px solid var(--paper2)}
@@ -398,6 +411,7 @@ place-items:center;font-weight:900;color:var(--muted);justify-self:center}
 .map-row{scroll-margin-top:96px}
 .map-row.hit{background:var(--amber);box-shadow:inset 0 0 0 2px var(--ink)}
 .map-empty{padding:34px;text-align:center;color:var(--muted)}
+
 /* tabela completa */
 .table-tools{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 14px;align-items:center}
 .table-tools input{flex:1;min-width:220px;min-height:46px;border:1.5px solid var(--line);border-radius:12px;
@@ -428,6 +442,7 @@ text-transform:uppercase;color:var(--muted);background:var(--paper2);border-bott
 section.view{display:none!important}
 section.view.on{display:block!important}
 }
+
 /* quiz */
 .quiz-card{background:var(--card);border:1.5px solid var(--ink);border-radius:20px;box-shadow:5px 5px 0 var(--ink);
 padding:26px;max-width:760px;margin-top:24px}
@@ -446,6 +461,7 @@ font-weight:700;font-size:16px;display:flex;justify-content:space-between;gap:10
 .quiz-foot{margin-top:20px;display:flex;gap:10px;align-items:center}
 .quiz-foot .next{border:0;background:var(--teal);color:#fff;border-radius:11px;padding:12px 20px;font-weight:800}
 .quiz-foot .score{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--muted)}
+
 /* cheat */
 .cheat-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
 .cheat{background:var(--dark);border-radius:16px;color:#e8e4d4;overflow:hidden}
@@ -456,6 +472,7 @@ padding:6px 12px;font-family:"IBM Plex Mono",monospace;font-size:11.5px;min-heig
 .cheat pre{margin:0;padding:12px 17px 17px;font-family:"IBM Plex Mono",monospace;font-size:12.6px;
 line-height:1.8;white-space:pre-wrap;word-break:break-word}
 .cheat .ca{color:#f5a35c}.cheat .cz{color:#7db9ec}.cheat .cm{color:#8b9484}
+
 .note{margin-top:26px;background:var(--aws-bg);border:1.5px solid #f0cf9f;border-radius:16px;padding:18px 20px;
 line-height:1.6;font-size:15px}
 .note b{color:#a44a08}
@@ -465,6 +482,7 @@ footer a{color:var(--teal-dark);font-weight:700}
 footer .author{color:var(--ink)}
 footer .author b{letter-spacing:-.01em}
 footer .author a{overflow-wrap:anywhere}
+
 @media (max-width:1080px){
 .picker{grid-template-columns:repeat(3,1fr)}
 .stage-grid{grid-template-columns:1fr}
@@ -546,6 +564,7 @@ box-shadow:2px 2px 0 var(--ink)}
 padding:4px 12px;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;
 box-shadow:2px 2px 0 var(--ink);background:var(--card);white-space:nowrap}
 .pill.green{background:var(--green)} .pill.lav{background:var(--lav)} .pill.amber{background:var(--amber)}
+
 /* ---------- trilha System Design ---------- */
 .sd-grid{display:grid;grid-template-columns:232px minmax(0,1fr) 348px;gap:16px;align-items:start;
 margin-top:22px}
@@ -697,6 +716,7 @@ padding:6px 11px;min-height:36px;font-size:12.3px}
 .sd-timeline{padding-bottom:26px}
 }
 @media (prefers-reduced-motion:reduce){.sd-node{transition:none}}
+
 /* ================= reorganização: Aprender · Prática · Plantas · Resumos ================= */
 .tabs button{display:inline-flex;align-items:center;gap:8px;justify-content:center}
 .tabs button svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.8;
@@ -712,6 +732,7 @@ color:var(--muted);min-height:36px}
 .subnav button[aria-current="true"]{background:var(--card);color:var(--ink);border-color:var(--ink);
 box-shadow:2px 2px 0 var(--ink)}
 .sd-side,.sd-rail{top:138px}
+
 /* curso (página inicial de Aprender) */
 .course-hero{padding:34px 0 4px;display:grid;grid-template-columns:1.5fr 1fr;gap:28px;align-items:end}
 .course-hero h1{font-size:clamp(32px,4.6vw,56px);line-height:1.02;letter-spacing:-.03em;margin:0 0 14px;font-weight:900}
@@ -777,6 +798,7 @@ padding:17px 18px;box-shadow:3px 3px 0 var(--ink);color:var(--ink)}
 stroke-linecap:round;stroke-linejoin:round}
 .area-card b{display:block;font-size:18px;letter-spacing:-.01em;margin:9px 0 5px}
 .area-card span{font-family:"IBM Plex Mono",monospace;font-size:12.6px;line-height:1.65;color:var(--muted)}
+
 /* plantas */
 .planta-folders{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 18px}
 .planta-folder{border:1.5px solid var(--line);border-radius:16px;padding:14px 16px 16px;background:var(--card)}
@@ -816,6 +838,7 @@ padding:7px 10px;margin-top:6px}
 .planta-note h4{margin:0 0 10px;font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em}
 .planta-note ul{margin:0;padding-left:18px;display:grid;gap:8px}
 .planta-note li{font-family:"IBM Plex Mono",monospace;font-size:13px;line-height:1.65;color:#4a5042}
+
 @media (max-width:1080px){
 .course-hero{grid-template-columns:1fr}
 .area-cards{grid-template-columns:repeat(2,1fr)}
@@ -855,6 +878,7 @@ table.eq-table{min-width:720px}
 .quiz-card{padding:20px}
 .legend{display:none}
 }
+
 /* ================= barra lateral: pastas do curso ================= */
 #sidebar{position:fixed;left:0;top:0;bottom:0;width:308px;z-index:60;overflow-y:auto;
 background:#efe9d6;border-right:1.5px solid var(--line);padding:18px 16px 20px;
@@ -961,6 +985,7 @@ body.drawer-open #sidebar{display:flex;animation:drawer-in .28s ease}
 .brand{font-size:16.5px}
 }
 @media (prefers-reduced-motion:reduce){#sidebar,.side-folder .chev{transition:none}body.drawer-open #sidebar{animation:none}}
+
 /* ================= página inicial: o projeto e o propósito ================= */
 button.brand{background:none;border:0;padding:4px 2px;color:var(--ink);text-align:left;min-height:44px}
 .side-areas button.side-home{grid-column:1/-1}
@@ -1090,6 +1115,8 @@ background:var(--green);display:inline-flex;gap:8px;align-items:center;min-heigh
 .hm-index-row .ct{margin-left:auto}
 .hm-ctas .hm-btn{flex:1;justify-content:center}
 }
+
+
 /* ---------- links oficiais + referências ---------- */
 a.svc-link{color:inherit;cursor:pointer;border-radius:4px;
 text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;
@@ -1144,6 +1171,7 @@ text-transform:uppercase;padding:3px 8px;border-radius:6px;background:var(--pape
 .ref-empty{padding:34px;text-align:center;color:var(--muted);background:var(--card);
 border:1.5px solid var(--line);border-radius:18px;margin-top:22px}
 @media (max-width:820px){.ref-grid{grid-template-columns:1fr}}
+
 /* ================= changelog: histórico de versões ================= */
 .version-btn{background:none;border:0;padding:4px 6px;margin:-4px -6px;color:var(--muted);
 font-family:"IBM Plex Mono",monospace;font-size:11.5px;border-radius:8px;text-align:left;
@@ -1202,6 +1230,7 @@ border-radius:2px;background:var(--teal)}
 #changelog[open]{animation:cl-in .22s ease}
 @keyframes cl-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 }
+
 /* ================= mapa mental (grafo estilo Obsidian) ================= */
 .grafo-tools{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:20px 0 12px}
 .grafo-tools input[type="search"]{flex:1;min-width:210px;min-height:46px;border:1.5px solid var(--line);
@@ -1339,6 +1368,7 @@ html[data-theme="dark"] .grafo-panel .gp-tag.gof-fam0{background:#3a2a12;color:#
 html[data-theme="dark"] .grafo-panel .gp-tag.gof-fam1{background:#12303e;color:#7fc3de}
 html[data-theme="dark"] .grafo-panel .gp-tag.gof-fam2{background:#2a2145;color:#bda6f2}
 html[data-theme="dark"] .grafo-panel .gp-tag.gof-fam3{background:#1d3018;color:#9fd08a}
+
 /* ================= tema claro / escuro (topo) + atalhos da página inicial ================= */
 :root{color-scheme:light dark}
 html[data-theme="light"]{color-scheme:light}
@@ -1374,6 +1404,7 @@ display:grid;place-items:center}
 .hm-quick-card .q-ico svg{width:26px;height:26px;stroke:var(--ink);fill:none;stroke-width:1.7;
 stroke-linecap:round;stroke-linejoin:round}
 @media (max-width:680px){.hm-quick{grid-template-columns:1fr}}
+
 /* mapa mental sempre visível: botão no topo + item no menu lateral */
 .top-grafo{margin-left:auto;display:inline-flex;align-items:center;gap:8px;flex:none;
 border:1.5px solid var(--ink);background:var(--lav);color:var(--ink);border-radius:11px;
@@ -1393,6 +1424,7 @@ box-shadow:2.5px 2.5px 0 var(--ink);font-weight:800;color:var(--ink)}
 .top-grafo{padding:7px 10px;font-size:13px;gap:6px}
 .top-grafo svg{width:16px;height:16px}
 }
+
 /* ---------- modo escuro: mesma identidade, papel virado ---------- */
 html[data-theme="dark"]{
 --paper:#151913; --paper2:#22281e; --card:#1d231b; --ink:#ede8d8; --muted:#a9b09c;
@@ -1549,6 +1581,7 @@ html[data-theme="dark"]{--paper:#fff;--paper2:#eee;--card:#fff;--ink:#22271f;
 --muted:#555;--line:#ccc;color-scheme:light}
 html[data-theme="dark"] body{background:#fff}
 }
+
 /* pastas de conceitos do bônus de system design */
 .sd-folders-head{margin:30px 0 4px}
 .sd-folders-head h2{font-size:clamp(24px,3.2vw,34px);letter-spacing:-.03em;margin:0 0 8px;font-weight:900}
@@ -1571,6 +1604,7 @@ border-color:var(--ink);box-shadow:2px 2px 0 var(--ink)}
 .sd-folder-lessons .done-mark{color:var(--green-deep);font-weight:900}
 @media (max-width:1080px){.sd-folders{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.sd-folders{grid-template-columns:1fr}}
+
 /* ================= v2.7: busca global, tradutor, entrevista, links ================= */
 .top-search{margin-left:auto;display:inline-flex;align-items:center;gap:8px;flex:none;
 border:1.5px solid var(--ink);background:var(--card);color:var(--ink);border-radius:11px;
@@ -1592,6 +1626,7 @@ box-shadow:2.5px 2.5px 0 var(--ink);min-height:42px;padding:0}
 .top-search kbd{display:none}
 .top-share{width:38px;height:38px;min-height:38px}
 }
+
 /* paleta de busca global (Ctrl+K) */
 #palette{border:1.5px solid var(--ink);border-radius:18px;background:var(--paper);color:var(--ink);
 box-shadow:6px 6px 0 var(--ink);padding:0;width:min(680px,calc(100vw - 28px));
@@ -1626,9 +1661,11 @@ font-family:"IBM Plex Mono",monospace;font-size:13.5px;line-height:1.7}
 .pal-foot{border-top:1.5px solid var(--line);padding:9px 16px;color:var(--muted);
 font-family:"IBM Plex Mono",monospace;font-size:11.5px;display:flex;gap:16px;flex-wrap:wrap}
 @media (max-width:620px){.pal-item .pal-kind{display:none}.pal-foot{display:none}}
+
 /* cartões rápidos novos da página inicial */
 .hm-quick-card.tradutor{background:var(--green)}
 .hm-quick-card.entrevista{background:var(--pink)}
+
 /* ---------- tradutor de arquitetura ---------- */
 .tr-controls{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0 14px;align-items:start}
 .tr-panel{background:var(--card);border:1.5px solid var(--ink);border-radius:18px;
@@ -1715,6 +1752,7 @@ padding:9px 11px;font-family:"IBM Plex Mono",monospace;font-size:12.3px;line-hei
 .tr-empty{border:1.5px dashed var(--line);border-radius:18px;padding:30px 22px;text-align:center;
 color:var(--muted);font-family:"IBM Plex Mono",monospace;font-size:13.5px;line-height:1.75;background:var(--card)}
 @media (max-width:1080px){.tr-result{grid-template-columns:1fr}.tr-controls{grid-template-columns:1fr}}
+
 /* ---------- modo entrevista ---------- */
 .iv-rules{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 4px}
 .iv-timer{display:flex;align-items:center;gap:12px;margin:14px 0 4px}
@@ -1758,6 +1796,8 @@ padding:4px 0;min-height:36px;text-align:left}
 .iv-rev .iv-rev-link:hover{text-decoration:underline}
 @media (prefers-reduced-motion:reduce){.iv-timer .iv-fill{transition:none}}
 @media print{.top-search,.top-share,#palette{display:none!important}}
+
+
 /* ================= v2.8: modo podcast (Rosetta Cast) ================= */
 .hm-quick-card.videocast{background:var(--lav)}
 .hm-quick-card.podcast{background:var(--amber)}
@@ -1827,6 +1867,7 @@ letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .pc-related button{border:0;background:none;color:var(--teal-dark);font-weight:800;
 font-size:13.5px;padding:6px 2px;min-height:38px;text-align:left}
 .pc-related button:hover{text-decoration:underline}
+
 /* ---------- v2.10: cola da entrevista (comparação no episódio) ---------- */
 .pc-compare{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:20px 22px;margin:16px 0 0}
 .pc-compare h2{margin:6px 0 4px;font-size:clamp(20px,2.6vw,27px);letter-spacing:-.02em;line-height:1.15}
@@ -1937,6 +1978,7 @@ min-height:42px;box-shadow:2.5px 2.5px 0 var(--ink)}
 .planta-podcast{margin-left:0}
 }
 @media print{.pc-season-bar,.pc-controls,.pc-seek,.pc-actions,.pc-suggest{display:none!important}}
+
 /* ================= v2.9: videocast (Rosetta Cast em vídeo) ================= */
 .pc-mode-bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 14px}
 .pc-mode-bar .pc-mode-label{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:700;
@@ -2056,6 +2098,8 @@ margin-bottom:8px}
 .vc-node,.vc-bullets li,.vc-avatar{transition:none}
 }
 @media print{.pc-mode-bar,.vc-wrap{display:none!important}}
+
+
 /* ================= v2.9.2: ícone de vídeo/áudio em cada assunto ================= */
 .pc-ep-actions{display:flex;flex-direction:column;gap:8px;flex:none}
 .pc-ep-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
@@ -2088,6 +2132,7 @@ stroke-linecap:round;stroke-linejoin:round;flex:none}
 stroke-linecap:round;stroke-linejoin:round;vertical-align:-2.5px;margin-right:6px}
 .planta-cast{margin-left:auto}
 .planta-cast .pc-ep-actions{flex-direction:row;flex-wrap:wrap}
+
 /* ---------- v2.10: por que "Rosetta" (a pedra) ---------- */
 .hm-rosetta{margin-top:34px;background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:24px 26px}
 .hm-rosetta h2{margin:12px 0 8px;font-size:clamp(22px,3vw,30px);letter-spacing:-.025em}
@@ -2122,6 +2167,8 @@ border:1.5px solid var(--ink);border-radius:16px;padding:16px;box-shadow:3px 3px
 .planta-cast .pc-ep-actions{width:100%}
 }
 @media print{.pc-ep-actions,.hm-cast{display:none!important}}
+
+
 /* ================= v2.10.1: vídeo impossível de perder no celular ================= */
 .hm-watch-new{margin:18px 0 4px}
 .hm-watch-btn{width:100%;display:flex;align-items:center;gap:16px;text-align:left;
@@ -2191,6 +2238,7 @@ white-space:nowrap}
 body[data-area="video"] .subnav{display:none}
 }
 @media print{.hm-watch-new{display:none!important}}
+
 /* ================= v2.10.2: palco de vídeo que cabe na tela do celular =================
 No celular o palco é um quadro 16:9 de verdade, de ponta a ponta:
 título do capítulo, diagrama, Rose e Peter, legenda e controles
@@ -2212,6 +2260,7 @@ body[data-area="video"] .lang-switch{order:7}
 body[data-area="video"] .lang-switch button{padding:7px 9px;font-size:12px;min-height:38px}
 body[data-area="video"] .theme-switch{order:8}
 body[data-area="video"] .theme-switch button{padding:7px 9px;min-height:38px}
+
 #view-podcast.is-video #podcast-app{padding-top:10px}
 .vc-wrap{margin:0 0 14px}
 .vc-stage{aspect-ratio:16/9;width:calc(100% + 28px);margin-left:-14px;
@@ -2268,6 +2317,7 @@ background:radial-gradient(300px 170px at 50% 30%,rgba(20,26,22,.66),rgba(20,26,
 .vc-play{width:35px;height:35px;min-height:35px}
 .vc-time{font-size:11px}
 }
+
 /* diagramas ricos: trilhas que acendem no ritmo da narração */
 .vc-diagram{display:grid;gap:12px;margin:4px 0 14px;max-width:980px;position:relative}
 .vc-lane{display:flex;align-items:stretch;gap:12px;transition:opacity .35s ease}
@@ -2335,6 +2385,7 @@ text-overflow:ellipsis}
 .vc-caption{height:42px}
 .vc-avatar{width:27px;height:27px}
 }
+
 /* ================= v2.10.3: som garantido, controles que somem,
 diagrama-herói no centro do palco (componentes tipo Mermaid) ================= */
 .vc-stage .vc-scene{flex:1;min-height:0;justify-content:center}
@@ -2471,6 +2522,7 @@ border-radius:11px}
 .vc-stage:fullscreen .vc-dbox .vc-dsub{display:block}
 .vc-stage:fullscreen .vc-host{flex-direction:row}
 }
+
 /* v2.10.3 minimalismo: assistindo, só o palco e um menu */
 body[data-area="video"] .top-search,
 body[data-area="video"] .top-grafo,
@@ -2498,6 +2550,7 @@ box-shadow:3px 3px 0 var(--ink)}
 margin-top:3px;line-height:1.45}
 .creator-note{color:var(--muted);font-size:14px;line-height:1.62;max-width:74ch}
 .creator-watch{margin-top:14px}
+
 /* v2.10.3 palco embutido no celular: alto o bastante para o diagrama respirar */
 @media (max-width:680px){
 .vc-stage{aspect-ratio:auto;height:min(74dvh,660px);min-height:440px}
@@ -2512,6 +2565,7 @@ margin-top:3px;line-height:1.45}
 @media (max-width:680px) and (max-height:700px){
 .vc-stage{height:min(80dvh,660px);min-height:400px}
 }
+
 /* v2.10.3 celular em pé: trilhas em colunas também no palco embutido */
 @media (max-width:680px){
 .vc-stage .vc-diagram{flex-direction:row;gap:10px;align-items:stretch}
@@ -2534,10 +2588,12 @@ transform:translateX(-50%) rotate(90deg)}
 .vc-stage .vc-darrow .vc-packet{left:50%;top:0;margin:-4.5px 0 0 -4.5px}
 .vc-stage .vc-darrow.on .vc-packet{animation:vc-packet-v 1.15s ease-in-out infinite}
 }
+
 @media (max-width:680px){
 .vc-stage .vc-scene h3{white-space:normal;overflow:visible;text-overflow:clip;
 font-size:17.5px;line-height:1.2}
 }
+
 /* ================= v2.11: diagramas legíveis no celular (iPhone),
 pasta Arquitetura EDA + Cenários de uso, relacionados e busca na home ================= */
 /* --- vídeo: nó nunca achata nem corta texto/ícone --- */
@@ -2720,6 +2776,9 @@ font-size:13.5px;min-height:42px;cursor:pointer}
 .hm-eda-links button:hover{border-color:var(--ink)}
 @media (max-width:640px){.hm-eda{padding:18px}}
 @media print{.hm-search,.hm-eda,.rel-box,.pc-scenarios{display:none!important}}
+
+
+
 /* v2.14: pasta Autenticação e Autorização — tabela de serviços */
 .auth-svc{display:grid;gap:8px;margin:14px 0 4px}
 .auth-svc-row{display:grid;grid-template-columns:minmax(130px,.8fr) repeat(3,minmax(0,1fr));gap:8px;
@@ -2804,6 +2863,7 @@ border-radius:11px;box-shadow:2.5px 2.5px 0 var(--ink);padding:10px 15px;font-we
 }
 @media (max-width:390px){.env-form,.env-results{grid-template-columns:1fr}}
 @media print{.env-calc,.hm-dist{display:none!important}}
+
 /* topo minimalista: poucos controles, todos visíveis e tocáveis */
 .topbar-in{gap:9px;flex-wrap:nowrap;padding-top:8px;padding-bottom:8px}
 .topbar-in .brand{flex:none}
@@ -2868,6 +2928,7 @@ body[data-area="video"] .theme-toggle{display:none!important}
 body[data-area="video"] .top-cast-seg{display:inline-flex!important}
 body[data-area="video"] .top-cast-seg .top-cast{display:inline-flex!important;min-height:42px}
 @media print{.top-cast-seg,.lang-select-wrap,.theme-toggle{display:none!important}}
+
 /* ================= v2.36: nuvem de palavras =================
 Rosetta Cloud, literalmente: termos curados (nada genérico), tamanho
 pelas menções reais no conteúdo, cor por tema. Toque numa palavra e
@@ -2982,6 +3043,7 @@ min-height:40px}
 .wc-clear{margin-left:0}
 }
 @media print{.wc-legend,.wc-panel,.wc-open-full{display:none!important}}
+
 </style>
 </head>
 <body>
@@ -3025,7 +3087,7 @@ min-height:40px}
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.49 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.49.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
   <div class="side-lang-wrap">
     <div id="side-lang-menu" hidden role="menu" aria-label="Idioma / Language / Idioma">
       <button type="button" data-lang="pt" role="menuitemradio" aria-checked="true"><span>Português (Brasil)</span><span class="lang-check">✓</span></button>
@@ -3083,7 +3145,7 @@ min-height:40px}
       <div>
         <div class="hm-kicker-row">
           <span class="pill green" id="hm-kicker">Um tradutor entre nuvens</span>
-          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.49 · em evolução contínua <span aria-hidden="true">›</span></button>
+          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.49.1 · em evolução contínua <span aria-hidden="true">›</span></button>
         </div>
         <h1 id="hm-title">Você não precisa reaprender a nuvem.<br>Só <span class="a">traduzir</span> <span class="z">os nomes</span>.</h1>
         <p class="hm-lead" id="hm-lead">O <b>Rosetta Cloud</b> é um projeto de estudos que coloca os serviços da <b>AWS</b>, da <b>Azure</b> e do <b>Google Cloud</b> lado a lado: o mesmo bloco de construção, com o nome que ele tem em cada nuvem. O propósito é simples — quem já conhece uma nuvem não deveria começar do zero na outra, e quem está começando deveria aprender o <b>conceito uma vez</b> e ganhar os outros nomes de quebra.</p>
@@ -3932,7 +3994,7 @@ min-height:40px}
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, três nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button></span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.49 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.49.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a><br><a href="https://www.linkedin.com/in/helio-andrade-b8b5517/" target="_blank" rel="noopener">LinkedIn · linkedin.com/in/helio-andrade-b8b5517</a></span>
   </footer>
 </main>
@@ -4430,6 +4492,7 @@ cli:"<span class='cm'># conectar continua igual nos três</span>\npsql -h &lt;en
 ]
 }
 ];
+
 var MAP=[
 {cat:"Containers",aws:"EKS",awsSub:"Elastic Kubernetes Service",azure:"AKS",azureSub:"Azure Kubernetes Service",gcp:"GKE",gcpSub:"Google Kubernetes Engine",what:"Kubernetes gerenciado: a nuvem cuida do control plane.",lesson:0},
 {cat:"Computação",aws:"EC2",awsSub:"Elastic Compute Cloud",azure:"Azure VM",azureSub:"Virtual Machines",gcp:"Compute Engine",gcpSub:"máquinas virtuais do Google",what:"Máquina virtual: você escolhe tamanho e sistema, e cuida dele.",lesson:1},
@@ -4489,6 +4552,7 @@ var MAP=[
 {"cat": "Identidade", "aws": "Verified Permissions", "awsSub": "autorização fina da aplicação (Cedar)", "azure": "Azure RBAC", "azureSub": "permissões com condições ABAC", "gcp": "Cloud IAM (condições)", "gcpSub": "permissões com condições", "what": "Decidir permissão fina — RBAC, ABAC e relação com o recurso. Só a AWS vende o motor de autorização de aplicação pronto; nas outras, compõe-se com RBAC/condições ou biblioteca própria."},
 {"cat": "Identidade", "aws": "IAM Roles", "awsSub": "identidade da carga, credencial temporária", "azure": "Managed Identity", "azureSub": "identidade gerenciada da carga", "gcp": "Workload Identity Federation", "gcpSub": "federação de identidade da carga", "what": "O serviço prova quem é sem chave guardada: a nuvem emite credencial temporária para a carga (pod, VM, função). Aposenta a chave parada que vaza."}
 ];
+
 var CHEAT=[
 {title:"Quem sou eu / onde estou",code:"<span class='cm'># identidade e conta atuais</span>\n<span class='ca'>aws sts get-caller-identity</span>\n<span class='cz'>az account show</span>\n\n<span class='cm'># trocar de conta/assinatura</span>\n<span class='ca'>aws configure --profile</span> trabalho\n<span class='cz'>az account set</span> --subscription \"Trabalho\""},
 {title:"Kubernetes (AWS EKS ⇄ Azure AKS)",code:"<span class='cm'># conectar o kubectl ao cluster</span>\n<span class='ca'>aws eks update-kubeconfig</span> --name loja\n<span class='cz'>az aks get-credentials</span> \\\n  --resource-group rg-loja --name loja\n\n<span class='cm'># depois disso, kubectl é igual</span>\nkubectl get nodes"},
@@ -4503,6 +4567,7 @@ var CHEAT=[
 {title:"Open source (PostgreSQL/Redis/Kafka ⇄ Azure)",code:"<span class='cm'># open source gerenciado</span>\n<span class='ca'>aws rds describe-db-instances</span>\n<span class='ca'>aws elasticache describe-replication-groups</span>\n<span class='ca'>aws kafka list-clusters</span>\n<span class='cm'># na Azure: PostgreSQL e Redis</span>\n<span class='cz'>az postgres flexible-server list</span> \\\n  --output table\n<span class='cz'>az redis list</span> --output table"},
 {title:"Observabilidade (AWS CloudWatch/X-Ray ⇄ Azure Monitor)",code:"<span class='cm'># logs, traces e alertas</span>\n<span class='ca'>aws logs tail</span> /aws/lambda/confirma --follow\n<span class='ca'>aws xray get-trace-summaries</span> …\n<span class='ca'>aws cloudwatch describe-alarms</span> \\\n  --state-value ALARM\n<span class='cm'># na Azure: logs e alertas</span>\n<span class='cz'>az monitor log-analytics workspace list</span> \\\n  --output table\n<span class='cz'>az monitor metrics alert list</span> \\\n  --resource-group rg-loja --output table"}
 ];
+
 /* ================= links oficiais dos serviços =================
 Nome do serviço -> página oficial na própria nuvem (produto ou docs).
 Usado no mapa, na tabela, nas lições, nas plantas, no bônus e no quiz. */
@@ -4628,11 +4693,13 @@ return esc(tok);
 }).join("");
 return linked?out:esc(name);
 }
+
 /* rotulo do bloco: "AWS · EKS"; se o nome ja traz a nuvem ("AWS EKS", "Azure SQL"), sem duplicar */
 function svcLabel(cloud,name){
 var label=cloud==="gcp"?"Google":SVC_CLOUD_LABEL[cloud];
 return (name.indexOf(label+" ")===0?"":label+" · ")+svcLink(cloud,name);
 }
+
 /* ================= estado ================= */
 var cur={lesson:0,step:0};
 var $=function(id){return document.getElementById(id)};
@@ -4644,6 +4711,7 @@ return {"Problema":"k-problema","Conceito":"k-conceito","AWS":"k-aws","Azure":"k
 "Concepto":"k-conceito","Comparación":"k-comparacao","En la práctica":"k-pratica",
 "Entrevista":"k-entrevista","Interview":"k-entrevista","Armadilha":"k-problema","Trap":"k-problema","Trampa":"k-problema"}[k]||"k-conceito";
 }
+
 /* ================= áreas: Aprender · Prática · Plantas · Resumos ================= */
 var AREAS={
 inicio:{label:"Início",items:[
@@ -4853,9 +4921,9 @@ x.setAttribute("aria-selected",x.dataset.area===areaKey?"true":"false");
 });
 renderSubnav();
 document.querySelector(".subnav").style.display=areaKey==="inicio"?"none":"";
-if(item.blueprint!=null)selectPlanta(item.blueprint);
+if(item.blueprint!=null)rcSafe(function(){selectPlanta(item.blueprint)});
 if(item.mode&&typeof PC!=="undefined")PC.mode=item.mode;
-if(item.episode!=null&&typeof selectEpisode==="function")selectEpisode(item.episode,false);
+if(item.episode!=null&&typeof selectEpisode==="function")rcSafe(function(){selectEpisode(item.episode,false)});
 document.querySelectorAll("section.view").forEach(function(v){
 v.classList.toggle("on",v.id==="view-"+item.view);
 });
@@ -4936,6 +5004,7 @@ document.querySelectorAll("[data-go-view]").forEach(function(b){
 b.addEventListener("click",function(){goView(b.dataset.goView)});
 });
 $("brand-home").addEventListener("click",function(){goView("inicio")});
+
 /* ================= curso: módulos e progresso ================= */
 var MODULES=[
 {name:"01. Rodar a aplicação",color:"#7fb069",desc:"onde o código mora: containers, máquina virtual e função serverless",items:[
@@ -5137,6 +5206,7 @@ $("course-continue-label").textContent=nextItem
 :t("Tudo feito — rever do início","All done — review from the start");
 $("course-continue").onclick=function(){openCourseItem(nextItem||MODULES[0].items[0])};
 }
+
 /* ================= prática: desafios de arquitetura ================= */
 var DESAFIOS=[
 {mod:"Bônus · Escala",q:"A loja vende para o Brasil inteiro, mas as fotos dos produtos carregam devagar para quem está longe do servidor — e a origem recebe o mesmo arquivo milhares de vezes. Qual bloco resolve?",
@@ -5222,6 +5292,7 @@ $("desafio-next").style.display="";
 });
 $("desafio-next").addEventListener("click",function(){desafio.i++;renderDesafio()});
 }
+
 /* ================= plantas ================= */
 var PLANTAS=[
 {name:"E-commerce",title:"E-commerce que aguenta a promoção",
@@ -5470,6 +5541,7 @@ renderSubnav();selectPlanta(i);
 });
 });
 }
+
 /* ================= Google Cloud nas pastas e lições =================
 A terceira nuvem vem do MAP (linha da lição / nome do serviço),
 para lição, pasta, blueprint e bônus falarem a mesma língua. */
@@ -5577,6 +5649,7 @@ return awsName.split(/(\s*(?:\+|\/|→)\s*)/).map(function(tok){
 return /^(\s*(?:\+|\/|→)\s*)$/.test(tok)?tok:gcpToken(tok);
 }).join("");
 }
+
 /* ================= lições ================= */
 function renderPicker(){
 $("picker").innerHTML=LESSONS.map(function(l0,i){
@@ -5674,6 +5747,7 @@ if(!$("view-aprender").classList.contains("on"))return;
 if(e.key==="ArrowRight")next();
 if(e.key==="ArrowLeft")back();
 });
+
 /* ================= mapa ================= */
 var mapCat="Todas";
 function renderChips(){
@@ -5715,6 +5789,7 @@ e.preventDefault();cur.lesson=+a.dataset.lesson;cur.step=0;renderLesson();goView
 });
 }
 $("map-search").addEventListener("input",renderMap);
+
 /* ================= tabela =================
 Gerada da mesma fonte do Mapa (MAP): as 57 equivalências, três nuvens.
 Se o mapa ganhar uma linha, a tabela ganha junto — sem lista paralela. */
@@ -5786,6 +5861,7 @@ var ta=document.createElement("textarea");ta.value=md;document.body.appendChild(
 ta.select();try{document.execCommand("copy")}catch(e){}document.body.removeChild(ta);done();
 }
 });
+
 /* ================= quiz ================= */
 var quiz={qs:[],i:0,score:0,answered:false};
 function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
@@ -5845,6 +5921,7 @@ $("quiz-next").style.display="";
 });
 $("quiz-next").addEventListener("click",function(){quiz.i++;renderQuiz()});
 }
+
 /* ================= cheat ================= */
 function renderCheat(){
 $("cheat-grid").innerHTML=CHEAT.map(function(c,i){
@@ -5866,6 +5943,8 @@ ta.select();try{document.execCommand("copy")}catch(e){}document.body.removeChild
 });
 });
 }
+
+
 /* ================= referências ================= */
 var REF_GROUPS=[
 {id:"comparativos",
@@ -6125,6 +6204,7 @@ document.addEventListener("click",function(e){
 var b=e.target.closest?e.target.closest("[data-go-ref]"):null;
 if(b)goView(b.dataset.goRef);
 });
+
 /* ================= animação AWS EKS ⇄ Azure AKS ================= */
 var ANIM_PHASES=[
 {short:"Tráfego normal",dur:4600,event:"● tudo saudável",tone:"",
@@ -6374,6 +6454,7 @@ if(e.key==="ArrowLeft")$("anim-prev").click();
 });
 updateAnimUI();
 }
+
 /* ================= system design ================= */
 var SD_ICONS={
 user:'<circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c1.4-3.6 4.2-5.4 7.5-5.4s6.1 1.8 7.5 5.4"/>',
@@ -8039,6 +8120,7 @@ if(e.key==="ArrowRight")$("sd-next").click();
 if(e.key==="ArrowLeft")$("sd-back").click();
 });
 }
+
 /* ================= idioma: PT-BR ⇄ English ⇄ Español ================= */
 var lang="pt";
 function t(pt,en){return lang==="en"?en:lang==="es"?(T_ES[pt]!=null?T_ES[pt]:en):pt}
@@ -8143,7 +8225,7 @@ var T_ES={
 "Com IA":"Con IA",
 "arquiteturas clássicas, bloco a bloco":"arquitecturas clásicas, bloque a bloque",
 "o modelo entra no desenho: RAG, agente e documentos":"el modelo entra en el diseño: RAG, agente y documentos",
-"versão 2.49 · Changelog":"versión 2.49 · Changelog",
+"versão 2.49.1 · Changelog":"versión 2.49.1 · Changelog",
 "Mapa mental das equivalências":"Mapa mental de las equivalencias",
 "As <b>57 equivalências</b> como um grafo, no estilo do Obsidian: cada <b>serviço</b> é um nó colorido pela nuvem, cada <b>categoria</b> é um nó maior, e as linhas ligam quem faz o mesmo trabalho. <b>Arraste</b> os nós, dê <b>zoom</b>, <b>busque</b> um nome e passe o mouse num serviço para ver a vizinhança dele, e <b>clique no nó para ir direto à página dele</b> — a lição, ou a linha dele no mapa das 3 nuvens. É o dicionário inteiro de uma vez, para enxergar o desenho, não só a lista. Este mapa é a <b>pasta das equivalências</b> (com IA, open source e observabilidade); a estrutura inteira — system design, EDA, microsserviços, GoF, princípios, leis, observabilidade e auditoria, SRE e Rosetta Cast — está no <b>mapa mental das pastas</b>, em Resumos.":"Las <b>57 equivalencias</b> como un grafo, al estilo de Obsidian: cada <b>servicio</b> es un nodo coloreado por su nube, cada <b>categoría</b> es un nodo más grande, y las líneas conectan a quienes hacen el mismo trabajo. <b>Arrastra</b> los nodos, haz <b>zoom</b>, <b>busca</b> un nombre y pasa el mouse sobre un servicio para ver su vecindario, y <b>haz clic en el nodo para ir directo a su página</b> — su lección, o su fila en el mapa de las 3 nubes. Es el diccionario entero de una vez, para ver el dibujo, no solo la lista. Este mapa es la <b>carpeta de las equivalencias</b> (con IA, open source y observabilidad); la estructura entera — system design, EDA, microservicios, GoF, principios, SRE y Rosetta Cast — está en el <b>mapa mental de las carpetas</b>, en Resúmenes.",
 "<b>Como ler o desenho:</b> serviço que aparece em <b>duas categorias</b> (o AWS ElastiCache, por exemplo, é banco de dados e open source) vira um nó só, com duas linhas tracejadas — é o grafo mostrando que a fronteira entre categorias é borrada. E onde uma nuvem <b>não tem equivalente nativo</b>, o nó simplesmente não existe: a ausência também é informação.":"<b>Cómo leer el dibujo:</b> un servicio que aparece en <b>dos categorías</b> (AWS ElastiCache, por ejemplo, es base de datos y open source) se convierte en un solo nodo, con dos líneas punteadas — es el grafo mostrando que la frontera entre categorías es borrosa. Y donde una nube <b>no tiene equivalente nativo</b>, el nodo simplemente no existe: la ausencia también es información.",
@@ -8191,6 +8273,7 @@ var T_ES={
 "na aplicação":"en la aplicación",
 "Stripe / Adyen (externo)":"Stripe / Adyen (externo)"
 };
+
 var AREAS_EN={
 inicio:{label:"Home",items:["The project"]},
 aprender:{label:"Learn",items:["Course","Equivalent services","AWS EKS ⇄ Azure AKS animation","Bonus: System Design"]},
@@ -8220,6 +8303,7 @@ if(label!=null)return label;
 var pt=AREAS[k]&&AREAS[k].items?AREAS[k].items[i]:null;
 return (pt&&pt.label)||"";
 }
+
 var MODULES_EN=[
 {name:"01. Run the application",desc:"where the code lives: containers, virtual machine and serverless functions",items:[
 ["AWS EKS ⇄ Azure AKS — managed Kubernetes","Service ⇄ · 5 steps"],
@@ -8484,6 +8568,7 @@ return it.type==="lesson"?titleWithGcp(title,it.i):title;
 }
 return it.title;
 }
+
 var MAP_CAT_EN={"Todas":"All","Containers":"Containers","Computação":"Compute",
 "Armazenamento":"Storage","Serverless":"Serverless","Banco de dados":"Database",
 "Rede":"Network","Identidade":"Identity","Mensageria":"Messaging","DevOps":"DevOps",
@@ -8617,12 +8702,14 @@ return {cat:en?e[0]:m.cat,catPt:m.cat,aws:m.aws,awsSub:en?e[1]:m.awsSub,
 azure:m.azure,azureSub:en?e[2]:m.azureSub,gcp:m.gcp,gcpSub:en?e[4]:m.gcpSub,
 what:en?e[3]:m.what,whatPt:m.what,lesson:m.lesson,idx:MAP.indexOf(m)};
 }
+
 var CHEAT_ES=["Quién soy / dónde estoy","Kubernetes (AWS EKS ⇄ Azure AKS)","Máquina virtual (AWS EC2 ⇄ Azure VM)",
 "Objetos (AWS S3 ⇄ Azure Blob)","Funciones (AWS Lambda ⇄ Azure Functions)","El contenedor de todo",
 "Mensajería y correo (AWS SQS/SES ⇄ Azure Service Bus/Communication)",
 "Base de datos y búsqueda (AWS DynamoDB/OpenSearch ⇄ Azure Cosmos DB/AI Search)",
 "Seguridad (AWS Cognito/KMS ⇄ Azure Entra External ID/Key Vault)",
 "IA (AWS Bedrock/Rekognition ⇄ Azure OpenAI/AI Vision)","Open source (PostgreSQL/Redis/Kafka ⇄ Azure)","Observability (AWS CloudWatch/X-Ray ⇄ Azure Monitor)"];
+
 var CHEAT_EN=["Who am I / where am I","Kubernetes (AWS EKS ⇄ Azure AKS)","Virtual machine (AWS EC2 ⇄ Azure VM)",
 "Objects (AWS S3 ⇄ Azure Blob)","Functions (AWS Lambda ⇄ Azure Functions)","The container of everything",
 "Messaging and email (AWS SQS/SES ⇄ Azure Service Bus/Communication)",
@@ -8630,6 +8717,7 @@ var CHEAT_EN=["Who am I / where am I","Kubernetes (AWS EKS ⇄ Azure AKS)","Virt
 "Security (AWS Cognito/KMS ⇄ Azure Entra External ID/Key Vault)",
 "AI (AWS Bedrock/Rekognition ⇄ Azure OpenAI/AI Vision)","Open source (PostgreSQL/Redis/Kafka ⇄ Azure)","Observabilidad (AWS CloudWatch/X-Ray ⇄ Azure Monitor)"];
 function cheatTitle(i){return lang==="pt"?CHEAT[i].title:(lang==="es"?CHEAT_ES:CHEAT_EN)[i]}
+
 /* comentários dos blocos de código */
 var CLI_EN=[
 ["# o mesmo kubectl funciona nos dois:","# the same kubectl works on both:"],
@@ -8897,6 +8985,7 @@ var out=code;
 (lang==="es"?CLI_ES:CLI_EN).forEach(function(pair){out=out.split(pair[0]).join(pair[1])});
 return out;
 }
+
 var LESSONS_EN=[
 {cat:"Containers",title:"Managed Kubernetes",appT:"My store",appS:"3 microservices in containers",
 rows:["api-orders","api-payments","site (frontend)"],
@@ -9513,6 +9602,7 @@ steps:l.steps.map(function(st,j){
 return {kind:e.steps[j][0],scene:st.scene,title:e.steps[j][1],body:e.steps[j][2],cli:st.cli};
 })};
 }
+
 var SD_GROUPS_EN=["Fundamentals","Scale and load balancing","Storage and data","Messaging and communication","Resilience","Security","EDA architecture","Distributed systems & microservices","Authentication & Authorization","Software architecture","Domain-Driven Design","Design Patterns (GoF)","Microservices patterns","SRE","Software engineering principles","Software engineering laws","Observability and auditing"];
 function locSdGroup(gi){return lang==="pt"?SD_GROUPS[gi].name:(lang==="es"?SD_GROUPS_ES:SD_GROUPS_EN)[gi]}
 var SD_EN=[
@@ -11639,6 +11729,7 @@ return {k:es[0],short:es[1],t:es[2],b:es[3],key:es[4],aws:es[5],az:es[6],
 st:stCopy,fl:st.fl,m:(st.m||[]).map(function(v){return vals[v]!=null?vals[v]:v})};
 })};
 }
+
 var ANIM_EN=[
 ["Normal traffic","● all healthy","1 · Normal traffic: 2 replicas sharing the work",
 "Customers visit the store and the <b>load balancer</b> spreads each request between the <b>2 pods</b> of api-orders. If one is busy, the other serves — nobody waits in line. You declared “I want 2 replicas” in the Deployment, and Kubernetes keeps that promise.",
@@ -11689,6 +11780,7 @@ if(lang==="pt")return ph;
 var e=(lang==="es"?ANIM_ES:ANIM_EN)[i];
 return {short:e[0],dur:ph.dur,event:e[1],tone:ph.tone,title:e[2],desc:e[3],aws:e[4],azure:e[5]};
 }
+
 var DESAFIOS_EN=[
 ["Bonus · Scale","The store sells to the whole country, but product photos load slowly for people far from the server — and the origin receives the same file thousands of times. Which block fixes it?",
 ["AWS CloudFront ⇄ Azure Front Door (CDN)","AWS ElastiCache ⇄ Azure Cache for Redis","AWS SQS ⇄ Azure Service Bus (queue)","AWS RDS ⇄ Azure SQL Database"],
@@ -11783,6 +11875,7 @@ if(lang==="pt")return d;
 var e=(lang==="es"?DESAFIOS_ES:DESAFIOS_EN)[i];
 return {mod:e[0],q:e[1],opts:e[2],answer:d.answer,why:e[3]};
 }
+
 var PLANTAS_EN=[
 {title:"E-commerce that survives the sale",
 sub:"The store from the modules, fully assembled: a fast storefront in any city, checkout that never loses an order and product photos that do not weigh on the server.",
@@ -12241,11 +12334,12 @@ return {role:e.blocks[j][0],what:e.blocks[j][1],aws:b.aws,azure:b.azure};
 }),
 decisions:e.decisions,watch:e.watch};
 }
+
 /* textos fixos do HTML: [seletor, índice, HTML em inglês] */
 var STATIC_EN=[
 ["#brand-text",0,"Rosetta <span class=\"hl\">Cloud</span>"],
 ["#hm-kicker",0,"A translator between clouds"],
-["#hm-version-badge",0,"v2.49 · continuously evolving <span aria-hidden=\"true\">›</span>"],
+["#hm-version-badge",0,"v2.49.1 · continuously evolving <span aria-hidden=\"true\">›</span>"],
 ["#hm-feedback",0,"Found a mistake or want a topic? <b>Suggest it here</b> →"],
 ["#hm-title",0,"You do not need to relearn the cloud.<br>Just <span class=\"a\">translate</span> <span class=\"z\">the names</span>."],
 ["#hm-lead",0,"<b>Rosetta Cloud</b> is a study project that puts <b>AWS</b>, <b>Azure</b> and <b>Google Cloud</b> services side by side: the same building block, with the name it has in each cloud. The purpose is simple — whoever already knows one cloud should not start from zero in another, and whoever is starting out should learn the <b>concept once</b> and get the other names for free."],
@@ -12383,7 +12477,7 @@ var STATIC_EN=[
 ["#view-cheat .sec-head p",0,"Everyday commands in both dialects. Notice the pattern: <b>aws &lt;service&gt; &lt;verb&gt;</b> on one side, <b>az &lt;service&gt; &lt;verb&gt;</b> on the other."],
 ["footer > span",0,"Made for learning by comparing: same concept, three names."],
 ["footer > span",1,"Inspired by <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References, blogs and official sources →</button>"],
-["#app-version",0,"Rosetta Cloud · version 2.49 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+["#app-version",0,"Rosetta Cloud · version 2.49.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
 ["#map-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> in its own cloud, in a new tab. Official docs, blogs and comparisons live in <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">References →</button> · Prefer to see the shape? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mind map graph →</button>"],
 ["#table-link-hint",0,"<b>Click the underlined service name</b>, with the <b>↗</b> badge: it opens its <b>official page</b> on AWS, Azure or Google Cloud, in a new tab."],
 ["#view-referencias .sec-head h2",0,"References"],
@@ -12394,7 +12488,7 @@ var STATIC_EN=[
 var STATIC_ES=[
 ["#brand-text",0,"Rosetta <span class=\"hl\">Cloud</span>"],
 ["#hm-kicker",0,"Un traductor entre nubes"],
-["#hm-version-badge",0,"v2.49 · en evolución continua <span aria-hidden=\"true\">›</span>"],
+["#hm-version-badge",0,"v2.49.1 · en evolución continua <span aria-hidden=\"true\">›</span>"],
 ["#hm-feedback",0,"¿Encontraste un error o quieres un tema? <b>Sugiérelo aquí</b> →"],
 ["#hm-title",0,"No necesitas reaprender la nube.<br>Solo <span class=\"a\">traducir</span> <span class=\"z\">los nombres</span>."],
 ["#hm-lead",0,"<b>Rosetta Cloud</b> es un proyecto de estudio que pone los servicios de <b>AWS</b>, <b>Azure</b> y <b>Google Cloud</b> lado a lado: el mismo bloque, con el nombre que tiene en cada nube. El propósito es simple — quien ya conoce una nube no debería empezar de cero en otra, y quien está empezando debería aprender el <b>concepto una vez</b> y llevarse los otros nombres de regalo."],
@@ -12532,7 +12626,7 @@ var STATIC_ES=[
 ["#view-cheat .sec-head p",0,"Los comandos del día a día en los dos dialectos. Fíjate en el patrón: <b>aws &lt;servicio&gt; &lt;verbo&gt;</b> de un lado, <b>az &lt;servicio&gt; &lt;verbo&gt;</b> del otro."],
 ["footer > span",0,"Hecho para estudiar comparando: mismo concepto, tres nombres."],
 ["footer > span",1,"Inspirado en <a href=\"https://designed-to-scale.vercel.app/\" target=\"_blank\" rel=\"noopener\">Designed to Scale</a> · <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias, blogs y fuentes oficiales →</button>"],
-["#app-version",0,"Rosetta Cloud · versión 2.49 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
+["#app-version",0,"Rosetta Cloud · versión 2.49.1 · Changelog <span class=\"cl-arrow\" aria-hidden=\"true\">›</span>"],
 ["#map-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en su propia nube, en una pestaña nueva. La documentación, los blogs y los comparativos oficiales están en <button type=\"button\" class=\"hint-link\" data-go-ref=\"referencias\">Referencias →</button> · ¿Prefieres ver el dibujo? <button type=\"button\" class=\"hint-link\" data-go-ref=\"grafo\">Mapa mental en grafo →</button>"],
 ["#table-link-hint",0,"<b>Haz clic en el nombre subrayado del servicio</b>, con el sello <b>↗</b>: abre su <b>página oficial</b> en AWS, en Azure o en Google Cloud, en una pestaña nueva."],
 ["#view-referencias .sec-head h2",0,"Referencias"],
@@ -12580,6 +12674,7 @@ yaml.innerHTML=lang==="pt" ? yaml.dataset.pt
 .split("# CPU média acima de 70%").join(lang==="es"?"# CPU media sobre 70%":"# average CPU above 70%");
 }
 }
+
 /* ================= barra lateral de pastas ================= */
 var openFolders={0:true},openBpFolders={sistema:false,ia:false},sideSig="",lastActiveKey="";
 function folderSvg(color){
@@ -12625,7 +12720,7 @@ $("side-course-title").textContent=t("Equivalências","Equivalences");
 $("side-course-count").textContent=total+t(" lições"," lessons");
 $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
 $("side-author-label").textContent=t("Feito por","Made by");
-$("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.49 · Changelog","version 2.49 · Changelog")+
+$("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.49.1 · Changelog","version 2.49.1 · Changelog")+
 ' <span class="cl-arrow" aria-hidden="true">›</span>';
 $("side-progress-count").textContent=done+" / "+total;
 $("side-lang-label").textContent=lang==="en"?"English":lang==="es"?"Español":"Português";
@@ -12816,6 +12911,7 @@ applyLang(b.dataset.lang);
 });
 $("lang-select").addEventListener("change",function(){applyLang(this.value)});
 }
+function rcSafe(fn){try{fn()}catch(e){}}
 function applyLang(next){
 if(next===lang)return;
 lang=next;
@@ -12843,16 +12939,16 @@ updateAnimUI();
 buildSdStage();
 renderSdStep();
 renderQuiz();
-if(typeof renderPodcast==="function")renderPodcast();
-if(typeof renderTradutor==="function")renderTradutor();
-if(typeof renderEntrevista==="function")renderEntrevista();
-if(typeof renderHomeCast==="function")renderHomeCast();
-if(typeof renderPalette==="function")renderPalette();
+if(typeof renderHomeCast==="function")rcSafe(renderHomeCast);
+if(typeof renderPodcast==="function")rcSafe(renderPodcast);
+if(typeof renderTradutor==="function")rcSafe(renderTradutor);
+if(typeof renderEntrevista==="function")rcSafe(renderEntrevista);
+if(typeof renderPalette==="function")rcSafe(renderPalette);
 renderSidebar();
 renderChangelog();
 renderGrafoLang();
 renderChromeLang();
-if(typeof renderFeaturesLang==="function")renderFeaturesLang();
+if(typeof renderFeaturesLang==="function")rcSafe(renderFeaturesLang);
 if(typeof renderHomeSearch==="function")renderHomeSearch();
 if(typeof renderHomeEda==="function")renderHomeEda();
 if(typeof renderHomeDist==="function")renderHomeDist();
@@ -12874,6 +12970,7 @@ if(typeof renderCreatorKit==="function"&&typeof creatorMode!=="undefined"&&creat
 renderCreatorKit();
 if(typeof syncHash==="function")syncHash();
 }
+
 /* ================= mapa mental: grafo das equivalências =================
 Nós = serviços (cor da nuvem) + categorias (nós maiores).
 Linhas cheias ligam equivalentes; tracejadas ligam serviço à categoria.
@@ -12886,6 +12983,7 @@ clouds:{aws:true,azure:true,gcp:true},view:{x:0,y:0,k:1},alpha:0,raf:0,running:f
 searchQ:"",interacted:false,pointers:{},drag:null,pan:null,pinch:null,tween:0};
 var GRAFO_REDUCED=window.matchMedia&&
 window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
 function buildGrafo(){
 var cats=[],catIndex={};
 MAP.forEach(function(m){
@@ -13607,6 +13705,7 @@ t("clique para abrir a página dele",
 renderGrafoPanel();
 }
 }
+
 /* ================= changelog: histórico de versões ================= */
 var CHANGELOG_TAGS={
 novo:{pt:"Novo",en:"New",es:"Nuevo"},
@@ -13615,6 +13714,13 @@ melhoria:{pt:"Melhoria",en:"Improvement",es:"Mejora"},
 lancamento:{pt:"Lançamento",en:"Launch",es:"Lanzamiento"}
 };
 var CHANGELOG=[
+{"v":"2.49.1","tag":"melhoria","date":{"pt":"16 dez 2026","en":"Dec 16, 2026","es":"16 dic 2026"},
+"title":{"pt":"Correção: episódio novo abre com player, diagrama e legenda — e a busca global volta",
+"en":"Fix: the new episode opens with player, diagram and captions — and global search is back",
+"es":"Corrección: el episodio nuevo abre con reproductor, diagrama y subtítulos, y la búsqueda global vuelve"},
+"items":{"pt":["<b>Correção da regressão do T1·E37</b>: tocar no <b>banner</b> ou no <b>card</b> do episódio novo tocava só o som e a tela ficava sem <b>player, contador, diagrama e legenda</b>. A causa era um trecho quebrado na montagem da página do episódio, que interrompia a renderização no meio e ainda derrubava a <b>busca global (Buscar / Ctrl+K)</b> e a tradução do banner em <b>EN/ES</b>. Agora o episódio abre inteiro nos três idiomas, a busca por <b>websocket</b> volta a trazer vídeo e áudio, e cada parte da inicialização é isolada: um erro numa caixa não derruba as outras. Conteúdo e contadores preservados: <b>57 equivalências, 201 lições e 37 episódios</b>."],
+"en":["<b>Fix for the S1·E37 regression</b>: tapping the new episode's <b>banner</b> or <b>card</b> played only the sound and the screen had no <b>player, counter, diagram or captions</b>. The cause was a broken stretch in how the episode page was assembled, which interrupted rendering halfway and also took down <b>global search (Search / Ctrl+K)</b> and the banner translation in <b>EN/ES</b>. Now the episode opens whole in all three languages, searching <b>websocket</b> returns video and audio again, and each part of startup is isolated: an error in one box does not take the others down. Content and counters preserved: <b>57 equivalences, 201 lessons and 37 episodes</b>."],
+"es":["<b>Corrección de la regresión del T1·E37</b>: tocar el <b>banner</b> o la <b>tarjeta</b> del episodio nuevo sonaba solo el audio y la pantalla quedaba sin <b>reproductor, contador, diagrama y subtítulos</b>. La causa era un tramo roto al armar la página del episodio, que interrumpía la renderización a la mitad y además tumbaba la <b>búsqueda global (Buscar / Ctrl+K)</b> y la traducción del banner en <b>EN/ES</b>. Ahora el episodio abre entero en los tres idiomas, buscar <b>websocket</b> vuelve a traer video y audio, y cada parte del arranque está aislada: un error en una caja no tumba las demás. Contenido y contadores preservados: <b>57 equivalencias, 201 lecciones y 37 episodios</b>."]}},
 {"v": "2.49", "tag": "conteudo", "date": {"pt": "16 dez 2026", "en": "Dec 16, 2026", "es": "16 dic 2026"}, "title": {"pt": "Episódio novo T1·E37 Chatbot em tempo real: milhões de conversas sem travar", "en": "New episode S1·E37 Real-time chatbot: millions of conversations, no freezing", "es": "Episodio nuevo T1·E37 Chatbot en tiempo real: millones de conversaciones sin trabarse"}, "items": {"pt": ["<b>Episódio novo do Rosetta Cast: T1·E37 Chatbot em tempo real: milhões de conversas sem travar</b>, em áudio e vídeo nos três idiomas, com Rose e Peter, diagramas que acompanham a narração, capítulos, legenda, transcrição, cola da entrevista e cenários relacionados. É o segundo episódio da pasta <b>Sistemas reais</b>: o blueprint do chat desenhado inteiro — <b>gateway WebSocket</b> e sessão autenticada, <b>presença</b> e roteamento em cache, <b>fila</b> com ack, prioridade e worker idempotente, <b>ordem</b> pela sequência do servidor, <b>push</b> para quem está offline, <b>histórico</b> NoSQL particionado por conversa e a <b>IA como worker opcional</b> com fallback humano.", "Cada papel com a peça nas <b>três nuvens</b>, a nuvem antes do nome: <b>AWS API Gateway (WebSocket) ⇄ Azure Web PubSub</b>, <b>AWS ElastiCache ⇄ Azure Cache for Redis ⇄ Google Memorystore</b>, <b>AWS DynamoDB ⇄ Azure Cosmos DB ⇄ Google Firestore</b> — e a honestidade onde o equivalente não existe: o <b>Google Cloud não tem gateway WebSocket gerenciado nativo</b>, então o desenho é <b>Google Cloud Run + Google Memorystore</b>, ou Firebase. O próximo da pasta segue anotado: <b>E38, pagamentos sem cobrar duas vezes</b>.", "Tudo atualizado junto: <b>banner</b> do episódio novo, busca por <b>websocket</b> trazendo episódio em vídeo e áudio, <b>mapa mental das pastas</b>, <b>nuvem de palavras</b> com chatbot, presença e push offline, blueprint do chat com os botões do episódio e contadores: <b>57 equivalências, 201 lições e 37 episódios</b>. De quebra, três correções: buscar <b>worm</b> na <b>tabela</b> agora acha as linhas certas, os rodapés de próximo episódio do <b>E32</b> e do <b>E34</b> foram atualizados e a nuvem de palavras não diz mais <b>1 lugares</b>."], "en": ["<b>New Rosetta Cast episode: S1·E37 Real-time chatbot: millions of conversations, no freezing</b>, in audio and video in all three languages, with Rose and Peter, diagrams following the narration, chapters, captions, transcript, interview cheat sheet and related scenarios. It is the second episode of the <b>Real systems</b> folder: the chat blueprint designed whole — <b>WebSocket gateway</b> and authenticated session, <b>presence</b> and routing in cache, <b>queue</b> with ack, priority and an idempotent worker, <b>order</b> from the server sequence, <b>push</b> for whoever is offline, <b>NoSQL history</b> partitioned by conversation and <b>AI as an optional worker</b> with human fallback.", "Each role with its piece across the <b>three clouds</b>, cloud name first: <b>AWS API Gateway (WebSocket) ⇄ Azure Web PubSub</b>, <b>AWS ElastiCache ⇄ Azure Cache for Redis ⇄ Google Memorystore</b>, <b>AWS DynamoDB ⇄ Azure Cosmos DB ⇄ Google Firestore</b> — with honesty where the equivalent does not exist: <b>Google Cloud has no native managed WebSocket gateway</b>, so the design is <b>Google Cloud Run + Google Memorystore</b>, or Firebase. Next in the folder remains noted: <b>E38, payments without charging twice</b>.", "Everything updated together: new-episode <b>banner</b>, searching <b>websocket</b> returning the episode in video and audio, <b>folder mind map</b>, <b>word cloud</b> with chatbot, presence and offline push, the chat blueprint with the episode buttons and counters: <b>57 equivalences, 201 lessons and 37 episodes</b>. Plus three fixes: searching <b>worm</b> in the <b>table</b> now finds the right rows, the next-episode footers of <b>E32</b> and <b>E34</b> are updated and the word cloud no longer says <b>1 places</b>."], "es": ["<b>Episodio nuevo del Rosetta Cast: T1·E37 Chatbot en tiempo real: millones de conversaciones sin trabarse</b>, en audio y video en los tres idiomas, con Rose y Peter, diagramas que acompañan la narración, capítulos, subtítulos, transcripción, cola de la entrevista y escenarios relacionados. Es el segundo episodio de la carpeta <b>Sistemas reales</b>: el plano del chat diseñado entero — <b>gateway WebSocket</b> y sesión autenticada, <b>presencia</b> y ruteo en caché, <b>cola</b> con ack, prioridad y worker idempotente, <b>orden</b> por la secuencia del servidor, <b>push</b> para quien está offline, <b>historial</b> NoSQL particionado por conversación y la <b>IA como worker opcional</b> con fallback humano.", "Cada papel con la pieza en las <b>tres nubes</b>, la nube antes del nombre: <b>AWS API Gateway (WebSocket) ⇄ Azure Web PubSub</b>, <b>AWS ElastiCache ⇄ Azure Cache for Redis ⇄ Google Memorystore</b>, <b>AWS DynamoDB ⇄ Azure Cosmos DB ⇄ Google Firestore</b> — y la honestidad donde el equivalente no existe: <b>Google Cloud no tiene gateway WebSocket gestionado nativo</b>, así que el diseño es <b>Google Cloud Run + Google Memorystore</b>, o Firebase. El próximo de la carpeta sigue anotado: <b>E38, pagos sin cobrar dos veces</b>.", "Todo actualizado junto: <b>banner</b> del episodio nuevo, buscar <b>websocket</b> trayendo el episodio en video y audio, <b>mapa mental de las carpetas</b>, <b>nube de palabras</b> con chatbot, presencia y push offline, el plano del chat con los botones del episodio y contadores: <b>57 equivalencias, 201 lecciones y 37 episodios</b>. De yapa, tres correcciones: buscar <b>worm</b> en la <b>tabla</b> ahora encuentra las filas correctas, los pies de próximo episodio del <b>E32</b> y del <b>E34</b> fueron actualizados y la nube de palabras ya no dice <b>1 lugares</b>."]}},
 {"v": "2.48", "tag": "conteudo", "date": {"pt": "16 dez 2026", "en": "Dec 16, 2026", "es": "16 dic 2026"}, "title": {"pt": "Pasta nova: Sistemas reais — e T1·E36 E-commerce em escala, do clique ao pedido confirmado", "en": "New folder: Real systems — and S1·E36 E-commerce at scale, from click to confirmed order", "es": "Carpeta nueva: Sistemas reales — y T1·E36 E-commerce en escala, del clic al pedido confirmado"}, "items": {"pt": ["<b>Pasta nova: Sistemas reais</b>, onde os <b>blueprints viram episódio</b> do Rosetta Cast em áudio e vídeo, com a Rose e o Peter desenhando o sistema inteiro. O <b>delivery</b> (T1·E2) entra na pasta e o <b>e-commerce</b> abre a sequência; o próximo já está anotado: <b>chatbot em tempo real</b>. A pasta aparece na <b>home</b>, no agrupamento do cast, no <b>mapa mental das pastas</b> e na <b>busca</b> — buscar <b>checkout</b> acha o episódio em vídeo e áudio.", "<b>Episódio novo T1·E36 E-commerce em escala: do clique ao pedido confirmado</b>, em áudio e vídeo nos três idiomas, com diagramas que acompanham a narração: <b>catálogo, busca, cache e CDN</b> sem derrubar o banco, <b>carrinho</b> como intenção, <b>reserva de estoque atômica com hold</b> sem overselling, <b>checkout idempotente</b> com webhook decidindo o pagamento, <b>pedido com saga e outbox</b>, <b>notificação</b> assíncrona e o pico da <b>Black Friday</b> com sala de espera, fila e degradação graciosa — cola da entrevista e cenários relacionados inclusos.", "Cada papel com a peça nas <b>três nuvens</b>, a nuvem antes do nome: <b>AWS CloudFront ⇄ Azure Front Door ⇄ Google Cloud CDN</b>, <b>AWS EKS ⇄ Azure AKS ⇄ Google GKE</b>, <b>AWS SQS ⇄ Azure Service Bus ⇄ Google Cloud Tasks</b> — e a honestidade onde o equivalente não é idêntico: <b>busca</b> e <b>e-mail</b> mudam de comportamento, e <b>pagamento</b> é provedor externo nas três, sem gateway nativo equivalente. O blueprint de e-commerce ganhou os botões de vídeo e áudio do episódio, e a <b>nuvem de palavras</b> ganhou o tema Sistemas reais: <b>checkout</b>, <b>overselling</b>, <b>reserva de estoque</b>, <b>Black Friday</b>, <b>carrinho</b> e <b>sala de espera</b>."], "en": ["<b>New folder: Real systems</b>, where the <b>blueprints become Rosetta Cast episodes</b> in audio and video, with Rose and Peter designing the whole system. <b>Food delivery</b> (S1·E2) joins the folder and <b>e-commerce</b> opens the sequence; the next one is already noted: <b>real-time chatbot</b>. The folder shows on the <b>home</b>, in the cast grouping, in the <b>folder mind map</b> and in <b>search</b> — searching <b>checkout</b> finds the episode in video and audio.", "<b>New episode S1·E36 E-commerce at scale: from click to confirmed order</b>, in audio and video in all three languages, with diagrams following the narration: <b>catalog, search, cache and CDN</b> without taking the database down, <b>cart</b> as intent, <b>atomic inventory reservation with a hold</b> and no overselling, <b>idempotent checkout</b> with the webhook deciding payment, <b>order with saga and outbox</b>, asynchronous <b>notification</b> and the <b>Black Friday</b> peak with waiting room, queues and graceful degradation — interview cheat sheet and related scenarios included.", "Each role with its piece across the <b>three clouds</b>, cloud name first: <b>AWS CloudFront ⇄ Azure Front Door ⇄ Google Cloud CDN</b>, <b>AWS EKS ⇄ Azure AKS ⇄ Google GKE</b>, <b>AWS SQS ⇄ Azure Service Bus ⇄ Google Cloud Tasks</b> — with honesty where the equivalent is not identical: <b>search</b> and <b>email</b> change behavior, and <b>payment</b> is an external provider in all three, with no native equivalent gateway. The e-commerce blueprint gained the episode's video and audio buttons, and the <b>word cloud</b> gained the Real systems theme: <b>checkout</b>, <b>overselling</b>, <b>inventory reservation</b>, <b>Black Friday</b>, <b>cart</b> and <b>waiting room</b>."], "es": ["<b>Carpeta nueva: Sistemas reales</b>, donde los <b>planos se vuelven episodios</b> del Rosetta Cast en audio y video, con Rose y Peter diseñando el sistema entero. El <b>delivery</b> (T1·E2) entra en la carpeta y el <b>e-commerce</b> abre la secuencia; el próximo ya está anotado: <b>chatbot en tiempo real</b>. La carpeta aparece en la <b>home</b>, en la agrupación del cast, en el <b>mapa mental de las carpetas</b> y en la <b>búsqueda</b>: buscar <b>checkout</b> encuentra el episodio en video y audio.", "<b>Episodio nuevo T1·E36 E-commerce en escala: del clic al pedido confirmado</b>, en audio y video en los tres idiomas, con diagramas que acompañan la narración: <b>catálogo, búsqueda, caché y CDN</b> sin tumbar la base, <b>carrito</b> como intención, <b>reserva de stock atómica con hold</b> sin overselling, <b>checkout idempotente</b> con webhook decidiendo el pago, <b>pedido con saga y outbox</b>, <b>notificación</b> asíncrona y el pico del <b>Black Friday</b> con sala de espera, cola y degradación elegante — cola de la entrevista y escenarios relacionados incluidos.", "Cada papel con la pieza en las <b>tres nubes</b>, la nube antes del nombre: <b>AWS CloudFront ⇄ Azure Front Door ⇄ Google Cloud CDN</b>, <b>AWS EKS ⇄ Azure AKS ⇄ Google GKE</b>, <b>AWS SQS ⇄ Azure Service Bus ⇄ Google Cloud Tasks</b> — y la honestidad donde el equivalente no es idéntico: <b>búsqueda</b> y <b>correo</b> cambian de comportamiento, y el <b>pago</b> es proveedor externo en las tres, sin gateway nativo equivalente. El plano de e-commerce ganó los botones de video y audio del episodio, y la <b>nube de palabras</b> ganó el tema Sistemas reales: <b>checkout</b>, <b>overselling</b>, <b>reserva de stock</b>, <b>Black Friday</b>, <b>carrito</b> y <b>sala de espera</b>."]}},
 {v:"2.47.1",tag:"melhoria",
@@ -14313,6 +14419,8 @@ if(fb)fb.addEventListener("click",function(){pcSuggest("")});
 $("changelog-close").addEventListener("click",function(){dlg.close()});
 dlg.addEventListener("click",function(e){if(e.target===dlg)dlg.close()});
 }
+
+
 /* ================= tema claro / escuro + atalhos da página inicial ================= */
 var themeManual=false;
 function setTheme(mode){
@@ -14375,6 +14483,8 @@ openCourseItem({type:"lesson",i:13});
 });
 renderChromeLang();
 }
+
+
 /* ================= v2.7: links por página, busca global,
 tradutor de arquitetura e modo entrevista ================= */
 var RC_BASE="https://rosetta-cloud.vercel.app/";
@@ -14405,6 +14515,7 @@ if(navigator.clipboard&&navigator.clipboard.writeText){
 navigator.clipboard.writeText(text).then(done,fallback);
 }else fallback();
 }
+
 /* ---------- rotas compartilháveis (hash na URL) ---------- */
 var SD_SLUGS=["requisicao","balanceamento","cache","replicas","filas","cdn",
 "sharding","pubsub","circuit-breaker","rate-limiting","autenticacao","waf-segredos",
@@ -14634,6 +14745,7 @@ var url=RC_BASE+(h==="#/"?"":h);
 if(lang!=="pt")url+=(h==="#/"?"#/":"")+"?lang="+lang;
 return url;
 }
+
 /* ---------- tradutor de arquitetura ---------- */
 /* comando representativo de cada equivalência, nas três CLIs (índice = linha do MAP) */
 var TR_CMD=[
@@ -14959,6 +15071,7 @@ b.addEventListener("click",function(){openLessonAt(+b.dataset.trLesson,0)});
 $("tr-copy-md").addEventListener("click",function(){rcCopy(trMarkdown(),this)});
 $("tr-copy-link").addEventListener("click",function(){rcCopy(shareUrl(),this)});
 }
+
 /* ---------- modo entrevista: 20 perguntas, 30s cada ---------- */
 function ivq(type,review,q,opts,answer,why){
 return {type:type,review:review,q:q,opts:opts,answer:answer,why:why};
@@ -15356,6 +15469,8 @@ if(IV.left<=0){IV.left=0;ivAnswer(null)}
 },100);
 }
 }
+
+
 /* ================= v2.8: modo podcast (Rosetta Cast) =================
 Episódios em temporadas, com áudio gravado nos três idiomas,
 capítulos, transcrição, assuntos futuros e sugestões via GitHub. */
@@ -15404,6 +15519,7 @@ bars+='<i style="height:'+h+'px;animation-delay:'+(i*0.07)+'s"></i>';
 }
 return bars;
 }
+
 /* ================= v2.9: videocast — palco, cenas e kit YouTube =================
 Mesmo áudio do podcast; o palco sincroniza cena, apresentador e legenda
 pela posição no episódio (tempos estimados pelo tamanho de cada fala,
@@ -16070,6 +16186,7 @@ if(c.toBlob)c.toBlob(function(b){
 if(b)vcDownload("rosetta-cast-"+ep.slug+"-"+lang+"-capa.png",b);
 },"image/png");
 }
+
 /* ================= área do criador: kit YouTube (v2.14.2) =================
 Fora da navegação pública: sem link no menu, na home, na busca ou nos
 Relacionados. Só abre pela rota direta #/criador/kit-youtube (ou
@@ -16173,6 +16290,7 @@ if(watch)watch.addEventListener("click",function(){
 openPodcast(+watch.dataset.creatorWatch,false,"video");
 });
 }
+
 function vcCtlSet(hidden,manual){
 PC.ctlHidden=hidden;PC.ctlManual=!!manual;
 var stage=$("vc-stage");if(!stage)return;
@@ -16268,6 +16386,7 @@ pcMediaSession();pcUpdateUI();
 });
 });
 }
+
 /* ---------- v2.9.2: ícone de vídeo/áudio em cada assunto ---------- */
 function pcIcon(mode){
 return mode==="video"
@@ -16325,6 +16444,10 @@ pcPlayEpisode(+parts[0],parts[1]);
 });
 });
 }
+function goRelated(rel){
+var parts=String(rel).split(":");
+relOpen([parts[0],isNaN(+parts[1])?parts[1]:+parts[1]]);
+}
 /* pasta SRE na home */
 function renderHomeSre(){
 var box=$("hm-sre");if(!box)return;
@@ -16354,7 +16477,7 @@ L3("▶ Vídeo · episódio canary ou blue-green →","▶ Video · canary or bl
 L3("🎧 Áudio · episódio canary ou blue-green →","🎧 Audio · canary or blue-green episode →","🎧 Audio · episodio canary o blue-green →")+'</button>'+
 '</div>';
 box.querySelectorAll("[data-rel]").forEach(function(b){
-b.addEventListener("click",function(){goRelated(b.dataset.rel)});
+b.addEventListener("click",function(e){e.stopPropagation();goRelated(b.dataset.rel)});
 });
 }
 /* pasta Princípios na home */
@@ -16400,7 +16523,7 @@ L3("▶ Vídeo · episódio falácias distribuídas →","▶ Video · distribut
 L3("🎧 Áudio · episódio falácias distribuídas →","🎧 Audio · distributed fallacies episode →","🎧 Audio · episodio falacias distribuidas →")+'</button>'+
 '</div>';
 box.querySelectorAll("[data-rel]").forEach(function(b){
-b.addEventListener("click",function(){goRelated(b.dataset.rel)});
+b.addEventListener("click",function(e){e.stopPropagation();goRelated(b.dataset.rel)});
 });
 }
 /* pasta Leis na home */
@@ -16445,7 +16568,7 @@ L3("▶ Vídeo · episódio leis dos contratos e das métricas →","▶ Video �
 L3("🎧 Áudio · episódio leis dos contratos e das métricas →","🎧 Audio · laws of contracts and metrics episode →","🎧 Audio · episodio leyes de los contratos y las métricas →")+'</button>'+
 '</div>';
 box.querySelectorAll("[data-rel]").forEach(function(b){
-b.addEventListener("click",function(){goRelated(b.dataset.rel)});
+b.addEventListener("click",function(e){e.stopPropagation();goRelated(b.dataset.rel)});
 });
 }
 /* pasta Observabilidade e auditoria na home */
@@ -16495,7 +16618,7 @@ L3("▶ Vídeo · T1·E35 observabilidade sem falir →","▶ Video · S1·E35 o
 L3("🎧 Áudio · T1·E35 observabilidade sem falir →","🎧 Audio · S1·E35 observability without going broke →","🎧 Audio · T1·E35 observabilidad sin quebrar →")+'</button>'+
 '</div>';
 box.querySelectorAll("[data-rel]").forEach(function(b){
-b.addEventListener("click",function(){goRelated(b.dataset.rel)});
+b.addEventListener("click",function(e){e.stopPropagation();goRelated(b.dataset.rel)});
 });
 }
 /* pasta Sistemas reais na home: os blueprints virando episódio */
@@ -16586,6 +16709,8 @@ pcEpButtons(i,l.title)+'</article>';
 }).join("");
 pcWirePlayButtons(grid);
 }
+
+
 function pcCompareHTML(ep){
 if(!ep.compare)return "";
 var c=ep.compare[lang]||ep.compare.pt;
@@ -16723,7 +16848,7 @@ L3("Próximo →","Next →","Siguiente →")+'</button>':"")+
 '" step="0.1" value="0" aria-label="'+
 L3("Progresso do episódio","Episode progress","Progreso del episodio")+'">'+
 '<div class="pc-actions">'+
-'<button type="button" class="pc-action" onclick="pcDownload()">'
+'<button type="button" class="pc-action" id="pc-download">'+
 L3("Baixar MP3 ↓","Download MP3 ↓","Descargar MP3 ↓")+'</button>'+
 '<button type="button" class="pc-action" id="pc-copy-link">'+
 L3("Copiar link do episódio","Copy episode link","Copiar enlace del episodio")+'</button>'+
@@ -16826,7 +16951,7 @@ $("pc-sug-topic").value=sugKeep.topic;
 $("pc-sug-why").value=sugKeep.why;
 $("pc-sug-name").value=sugKeep.name;
 }
-pcWire();
+try{pcWire()}catch(e){}
 pcSyncAudio(false);
 /* a grade da home só re-renderiza na home: fora dela, reconstruir
 os 25 cards no meio do clique do banner só pesava a thread
@@ -16901,8 +17026,8 @@ if(PC.fallbackKey!==fbKey&&PC.wantPlay){
 PC.fallbackKey=fbKey;pcPlayWatchStop();
 pcLoadParts(audio,pcEp(),fbKey);return;
 }
-PC.loading=false;PC.playFailed=true;PC.needTap=true;PC.wantPlay=false;
-pcUpdateUI();return;
+PC.loading=false;PC.playFailed=true;PC.needTap=true;
+PC.wantPlay=false;pcUpdateUI();return;
 }
 }
 PC.loading=true;pcUpdateUI();
@@ -16951,9 +17076,30 @@ PC.loading=false;PC.playFailed=true;PC.wantPlay=false;
 pcPlayWatchStop();pcUpdateUI();
 });
 }
+/* ---------- v2.49.1: fallback do áudio em partes ----------
+Se o MP3 direto não carregar (rede, cache frio, arquivo ainda
+subindo), o episódio vem das partes .b64.00..03 ao lado dele e
+toca de um blob — sem recarregar a página nem perder o toque.
+Este código mora na fonte: nada de patch na publicação. */
 function pcKey(ep){return ep.slug+"-"+lang}
-function pcStatus(msg){var b=$("pc-play");if(!b)return;var el=$("pc-load-status");if(!el){el=document.createElement("div");el.id="pc-load-status";el.setAttribute("role","status");el.style.cssText="margin-top:8px;font-weight:700;text-align:center";b.parentNode.appendChild(el)}el.textContent=msg||""}
-function pcSetLoading(on){PC.loading=!!on;var el=$("pc-loading");if(el)el.hidden=!on;pcStatus(on?L3("Carregando áudio, aguarde…","Loading audio, please wait…","Cargando audio, espera…"):"");pcUpdateUI()}
+function pcStatus(msg){
+var b=$("pc-play");if(!b||!b.parentNode)return;
+var el=$("pc-load-status");
+if(!el){
+el=document.createElement("div");el.id="pc-load-status";
+el.setAttribute("role","status");
+el.style.cssText="margin-top:8px;font-weight:700;text-align:center";
+b.parentNode.appendChild(el);
+}
+el.textContent=msg||"";
+}
+function pcSetLoading(on){
+PC.loading=!!on;
+var el=$("pc-loading");if(el)el.hidden=!on;
+pcStatus(on?L3("Carregando áudio, aguarde…","Loading audio, please wait…",
+"Cargando audio, espera…"):"");
+pcUpdateUI();
+}
 function pcFetchAudioBlob(ep){
 var url=pcAudioSrc(ep);
 return fetch(url).then(function(r){
@@ -16978,46 +17124,17 @@ pcSetLoading(true);
 return pcFetchAudioBlob(ep).then(function(blob){
 a.src=URL.createObjectURL(blob);PC.loadedKey=key;PC.loadingKey="";
 a.playbackRate=PC.speed;pcSetLoading(false);
-PC.wantPlay=true;PC.needTap=false;PC.playFailed=false;PC.abortRetries=0;
+PC.wantPlay=true;PC.needTap=false;PC.playFailed=false;
+PC.abortRetries=0;
 pcAttemptPlay(a);pcPlayWatch(a);pcUpdateUI();
 }).catch(function(){
 PC.loadingKey="";PC.loadedKey="";PC.playFailed=true;PC.needTap=true;
 PC.wantPlay=false;pcPlayWatchStop();pcSetLoading(false);
-pcStatus(L3("Não consegui carregar o áudio. Toque no ▶ para tentar de novo.","Could not load the audio. Tap ▶ to retry.","No pude cargar el audio. Toca ▶ para reintentar."));
+pcStatus(L3("Não consegui carregar o áudio. Toque no ▶ para tentar de novo.",
+"Could not load the audio. Tap ▶ to retry.",
+"No pude cargar el audio. Toca ▶ para reintentar."));
 pcUpdateUI();
 });
-}
-function pcLoadAudio(a,ep,wantPlay){
-var key=pcKey(ep);
-if(PC.loadedKey===key&&a.getAttribute("src")){
-if(wantPlay){a.playbackRate=PC.speed;if(!PC.muted){a.muted=false;if(a.volume===0)a.volume=1;}else a.muted=true;a.play().catch(function(){PC.playFailed=true;pcUpdateUI()})}
-return Promise.resolve();
-}
-if(PC.loadingKey===key)return PC.loadingPromise;
-PC.loadingKey=key;pcSetLoading(true);
-if(wantPlay){
-a.src=pcAudioSrc(ep);PC.loadedKey=key;a.playbackRate=PC.speed;if(!PC.muted){a.muted=false;if(a.volume===0)a.volume=1;}else a.muted=true;
-var pr0=a.play();
-if(pr0&&pr0.then){pr0.then(function(){PC.loadingKey="";pcSetLoading(false);pcUpdateUI()}).catch(function(){PC.loadedKey="";pcLoadParts(a,ep,key)})}
-else{PC.loadingKey="";pcSetLoading(false)}
-return Promise.resolve();
-}
-PC.loadingPromise=pcFetchAudioBlob(ep).then(function(blob){
-if(PC.loadingKey!==key)return;
-a.src=URL.createObjectURL(blob);
-PC.loadedKey=key;PC.loadingKey="";
-a.playbackRate=PC.speed;
-pcSetLoading(false);
-if(wantPlay||PC.started){
-var pr=a.play();
-if(pr&&pr.catch)pr.catch(function(){pcUpdateUI()});
-}
-pcUpdateUI();
-}).catch(function(){
-PC.loadingKey="";PC.loadedKey="";pcSetLoading(false);
-var b=$("pc-play");if(b){b.textContent="▶";b.setAttribute("aria-label",L3("Erro ao carregar o áudio. Toque para tentar de novo.","Audio failed to load. Tap to retry.","Error al cargar el audio. Toca para reintentar."))}
-});
-return PC.loadingPromise;
 }
 function pcDownload(){
 var ep=pcEp();
@@ -17026,7 +17143,12 @@ var a=document.createElement("a");
 a.href=URL.createObjectURL(blob);
 a.download="rosetta-cast-"+ep.slug+"-"+lang+".mp3";
 document.body.appendChild(a);a.click();a.remove();
-}).catch(function(){});
+}).catch(function(){
+var a=document.createElement("a");
+a.href=pcAudioSrc(ep);
+a.download="rosetta-cast-"+ep.slug+"-"+lang+".mp3";
+document.body.appendChild(a);a.click();a.remove();
+});
 }
 function pcPlay(audio,forceReload){
 if(!audio)return;
@@ -17043,7 +17165,7 @@ var cur=audio.getAttribute("src")||"";
 var stuck=forceReload||audio.error||audio.networkState===3||
 (wasFailed&&audio.readyState===0&&(audio.currentTime||0)===0&&
 cur.indexOf(src)>=0);
-if(cur.indexOf(src)<0){audio.src=src;PC.loadedKey=pcKey(pcEp());PC.fallbackKey="";}
+if(cur.indexOf(src)<0){audio.src=src;PC.loadedKey=pcKey(pcEp());PC.fallbackKey=""}
 else if(stuck){
 try{audio.pause()}catch(e){}
 audio.src=src;PC.loadedKey=pcKey(pcEp());
@@ -17197,8 +17319,9 @@ lines.push("",L3("Idioma: ","Language: ","Idioma: ")+
 (lang==="en"?"English":lang==="es"?"Español":"Português (Brasil)"));
 return {topic:topic,text:lines.join("\n")};
 }
+function pcOn(id,ev,fn){var el=$(id);if(el)el.addEventListener(ev,fn)}
 function pcWire(){
-var audio=$("pc-audio");
+var audio=$("pc-audio");if(!audio)return;
 document.querySelectorAll("[data-pc-mode]").forEach(function(b){
 b.addEventListener("click",function(){
 if(PC.mode===b.dataset.pcMode)return;
@@ -17207,13 +17330,13 @@ mantendo o episódio (e a reprodução, se estiver tocando) */
 activateItem(b.dataset.pcMode,AREAS[b.dataset.pcMode].items[PC.ep]);
 });
 });
-vcWire(audio);
-$("pc-play").addEventListener("click",function(){pcToggle();pcMediaSession()});
-$("pc-back").addEventListener("click",function(){
+try{vcWire(audio)}catch(e){}
+pcOn("pc-play","click",function(){pcToggle();pcMediaSession()});
+pcOn("pc-back","click",function(){
 audio.currentTime=Math.max(0,(audio.currentTime||0)-15);pcUpdateUI()});
-$("pc-fwd").addEventListener("click",function(){
+pcOn("pc-fwd","click",function(){
 audio.currentTime=Math.min(pcDur(pcEp()),(audio.currentTime||0)+15);pcUpdateUI()});
-$("pc-speed").addEventListener("click",function(){
+pcOn("pc-speed","click",function(){
 var speeds=[1,1.25,1.5,2,0.75];
 PC.speed=speeds[(speeds.indexOf(PC.speed)+1)%speeds.length];
 audio.playbackRate=PC.speed;
@@ -17224,15 +17347,16 @@ if(next)next.addEventListener("click",function(){
 selectEpisode(PC.ep+1,true);
 activateItem(pcArea(),AREAS[pcArea()].items[PC.ep]);
 });
-$("pc-seek").addEventListener("input",function(){
+pcOn("pc-seek","input",function(){
 PC.started=true;
 audio.currentTime=+this.value;
 pcUpdateUI();
 });
-$("pc-copy-link").addEventListener("click",function(){
+pcOn("pc-download","click",function(){pcDownload()});
+pcOn("pc-copy-link","click",function(){
 rcCopy(shareUrl(),this);
 });
-$("pc-tx-toggle").addEventListener("click",function(){
+pcOn("pc-tx-toggle","click",function(){
 PC.showTx=!PC.showTx;renderPodcast();
 });
 pcWirePlayButtons($("podcast-app"));
@@ -17263,7 +17387,7 @@ pcScrollTo($(b.dataset.pcJump));
 document.querySelectorAll("[data-pc-want]").forEach(function(b){
 b.addEventListener("click",function(){pcSuggest(b.dataset.pcWant)});
 });
-$("pc-suggest-form").addEventListener("submit",function(e){
+pcOn("pc-suggest-form","submit",function(e){
 e.preventDefault();
 var s=pcSuggestionText(),msg=$("pc-sug-msg");
 if(!s.topic){
@@ -17281,7 +17405,7 @@ encodeURIComponent("[Sugestão] "+s.topic)+
 "&body="+encodeURIComponent(s.text);
 window.open(url,"_blank","noopener");
 });
-$("pc-sug-copy").addEventListener("click",function(){
+pcOn("pc-sug-copy","click",function(){
 var s=pcSuggestionText(),msg=$("pc-sug-msg");
 if(!s.topic){
 msg.textContent=L3("Escreva o assunto ou o erro primeiro — é o único campo obrigatório.",
@@ -17344,6 +17468,7 @@ pcUpdateUI();
 });
 renderPodcast();
 }
+
 /* ---------- busca global (Ctrl+K) ---------- */
 var PAL={items:[],active:0};
 function palIndex(){
@@ -17669,6 +17794,7 @@ if(cur)ivAnswer(cur.order[n-1]);
 }
 });
 }
+
 /* ---------- textos novos do topo e da página inicial ---------- */
 function renderFeaturesLang(){
 $("top-search-label").textContent=L3("Buscar","Search","Buscar");
@@ -17720,6 +17846,7 @@ $("hm-cast-sub").innerHTML=L3(
 "Os episódios estão agrupados por tema, na mesma sequência das pastas de lições. Cada assunto tem os dois ícones: toque em <b>Vídeo</b> para assistir com cenas e legendas, ou em <b>Áudio</b> para só ouvir. O episódio começa a tocar na hora, já no player.",
 "Episodes are grouped by topic, in the same sequence as the lesson folders. Every topic carries both icons: tap <b>Video</b> to watch with scenes and captions, or <b>Audio</b> to just listen. The episode starts playing right away, in the player.",
 "Los episodios están agrupados por tema, en la misma secuencia de las carpetas de lecciones. Cada tema tiene los dos iconos: toca <b>Video</b> para ver con escenas y subtítulos, o <b>Audio</b> para solo escuchar. El episodio empieza a sonar al instante, ya en el reproductor.");
+
 $("hm-rosetta-tag").textContent=L3("O nome · a Pedra de Roseta","The name · the Rosetta Stone","El nombre · la Piedra de Rosetta");
 $("hm-rosetta-title").textContent=L3("Por que “Rosetta”?","Why “Rosetta”?","¿Por qué “Rosetta”?");
 $("hm-rosetta-p1").innerHTML=L3(
@@ -17761,24 +17888,15 @@ if(IV.state==="playing"&&!IV.answered)IV.keepLeft=IV.left;
 renderEntrevista();
 }
 function initFeatures(){
-initPodcast();
-initPalette();
-renderHomeSearch();
-renderHomeEda();
-renderHomeDist();
-renderHomeMs();
-renderHomeAuth();
-renderHomeArq();
-renderHomeDdd();
-renderHomeGof();
-renderHomePrinc();
-renderHomeLeis();
-renderHomeObs();
-renderHomeSistemas();
-renderHomeSre();
-initGofMapa();
-initPastasMapa();
-renderWordCloud();
+/* cada parte isolada (v2.49.1): um erro numa caixa da home ou no
+player não derruba a busca global nem as outras caixas */
+rcSafe(initPalette);
+rcSafe(initPodcast);
+[renderHomeSearch,renderHomeEda,renderHomeDist,renderHomeMs,
+renderHomeAuth,renderHomeArq,renderHomeDdd,renderHomeGof,
+renderHomePrinc,renderHomeLeis,renderHomeObs,renderHomeSistemas,
+renderHomeSre,initGofMapa,initPastasMapa,renderWordCloud
+].forEach(function(fn){rcSafe(fn)});
 document.addEventListener("click",function(e){
 var b=e.target.closest?e.target.closest("[data-rel]"):null;
 if(!b)return;
@@ -17792,7 +17910,7 @@ btn.classList.add("copied");
 btn.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5 9.5 17.5 19.5 6.5"/></svg>';
 setTimeout(function(){btn.classList.remove("copied");btn.innerHTML=old},1800);
 });
-renderFeaturesLang();
+rcSafe(renderFeaturesLang);
 routingReady=true;
 if(/[?&]criador=(1|true)(&|$)/.test(location.search||"")&&
 (!location.hash||location.hash==="#"||location.hash==="#/")){
@@ -17812,6 +17930,8 @@ window.addEventListener("popstate",function(){
 if(location.hash!==lastRouteHash)applyRoute();
 });
 }
+
+
 /* ================= v2.11: Arquitetura EDA, cenários de uso,
 relacionados por tema e busca global na home ================= */
 var SD_SUBS=[
@@ -18236,6 +18356,8 @@ L3("Abrir a calculadora de dimensionamento →",
 "Open the sizing calculator →",
 "Abrir la calculadora de dimensionamiento →")+'</button>';
 }
+
+
 /* pasta Padrões de microsserviços na home: 5 contextos, referências marcadas */
 function renderHomeMs(){
 var box=$("hm-ms");if(!box)return;
@@ -18267,6 +18389,7 @@ L3("Todos os padrões num lugar só, organizados pelo problema: <b>Entrada e fro
 L3("Episódios dos contextos · áudio e vídeo","Context episodes · audio and video","Episodios de los contextos · audio y video")+
 '</div><div class="hm-eda-links">'+eps+'</div>';
 }
+
 /* pasta Autenticação e Autorização na home: Conceitos + Serviços nas 3 nuvens */
 function renderHomeAuth(){
 var box=$("hm-auth");if(!box)return;
@@ -18314,6 +18437,7 @@ L3("Pasta própria, em duas partes. <b>Conceitos</b>: autenticação × autoriza
 "Carpeta propia, en dos partes. <b>Conceptos</b>: autenticación × autorización, sesión/cookie × token, la anatomía del <b>JWT</b>, los flujos de <b>OAuth 2.0</b> (authorization code + PKCE, client credentials, implicit jubilado), <b>OpenID Connect</b> y el id_token, <b>refresh token</b> con rotación, <b>RBAC × ABAC × ReBAC</b>, SAML/SSO, MFA y passkeys — y la guía <b>¿cuál usar?</b> con las trampas. <b>Servicios en las 3 nubes</b>: la equivalencia de identidad, con página oficial y comando de cada bloque.")+
 '</p>'+subs+table;
 }
+
 /* pasta Arquitetura de software na home */
 function renderHomeArq(){
 var box=$("hm-arq");if(!box)return;
@@ -18342,6 +18466,7 @@ L3("▶ Vídeo · episódio especial Vertical Slice →","▶ Video · Vertical 
 L3("🎧 Áudio · episódio especial Vertical Slice →","🎧 Audio · Vertical Slice special episode →","🎧 Audio · episodio especial Vertical Slice →")+
 '</button></div>';
 }
+
 /* pasta Domain-Driven Design na home */
 function renderHomeDdd(){
 var box=$("hm-ddd");if(!box)return;
@@ -18370,7 +18495,10 @@ L3("▶ Vídeo · episódio especial DDD sem enrolação →","▶ Video · DDD 
 L3("🎧 Áudio · episódio especial DDD sem enrolação →","🎧 Audio · DDD without the fluff special episode →","🎧 Audio · episodio especial DDD sin vueltas →")+
 '</button></div>';
 }
+
+
 var GOF_PATTERNS=[{"name":"Singleton","fam":0,"sd":72,"card":{"pt":["Uma única instância por processo, com um ponto de acesso a ela.","Quando duplicar custa caro ou quebra a regra: configuração, pool, cliente de SDK.","Cliente do AWS S3 / Azure Blob reusado por todo o processo, sem reabrir conexão a cada chamada.","Virar variável global de estado de negócio: teste refém e surpresa em várias réplicas."],"en":["A single instance per process, with one access point to it.","When duplicating is expensive or breaks the rule: configuration, pools, SDK clients.","The AWS S3 / Azure Blob client reused across the whole process, without reopening connections per call.","Becoming a global variable for business state: hostage tests and surprises across replicas."],"es":["Una única instancia por proceso, con un punto de acceso a ella.","Cuando duplicar cuesta caro o rompe la regla: configuración, pool, cliente de SDK.","El cliente de AWS S3 / Azure Blob reutilizado por todo el proceso, sin reabrir conexiones en cada llamada.","Volverse variable global de estado de negocio: pruebas rehenes y sorpresas con varias réplicas."]}},{"name":"Factory Method","fam":0,"sd":73,"card":{"pt":["Um método de criação decide qual objeto concreto nasce; quem usa só conhece a interface.","Quando o tipo varia (canal, formato, provedor) e a criação tem regra.","Notificação por e-mail (AWS SES), push (AWS SNS) ou SMS sem if espalhado pelo fluxo.","Fábrica, interface e classes para um objeto de um tipo só, que nunca varia."],"en":["A creation method decides which concrete object is born; callers only know the interface.","When the type varies (channel, format, provider) and creation has rules.","Notification by email (AWS SES), push (AWS SNS) or SMS without ifs scattered through the flow.","Factory, interface and classes for a single-type object that never varies."],"es":["Un método de creación decide qué objeto concreto nace; quien usa solo conoce la interfaz.","Cuando el tipo varía (canal, formato, proveedor) y la creación tiene regla.","Notificación por e-mail (AWS SES), push (AWS SNS) o SMS sin if esparcido por el flujo.","Fábrica, interfaz y clases para un objeto de un solo tipo, que nunca varía."]}},{"name":"Abstract Factory","fam":0,"sd":74,"card":{"pt":["Cria famílias inteiras de objetos relacionados, sem o cliente conhecer as classes concretas.","Quando misturar famílias é erro: tudo de uma nuvem, tudo de um tema, tudo de um banco.","Kit AWS (S3 + SQS) ou kit Azure (Blob + Service Bus) nascendo coerente de uma fábrica só.","Hierarquia completa para uma família única — e produto novo obriga a mexer em todas as fábricas."],"en":["Creates whole families of related objects, without the client knowing concrete classes.","When mixing families is an error: everything from one cloud, one theme, one database.","An AWS kit (S3 + SQS) or Azure kit (Blob + Service Bus) born coherent from a single factory.","A full hierarchy for a single family — and a new product forces changes in every factory."],"es":["Crea familias enteras de objetos relacionados, sin que el cliente conozca las clases concretas.","Cuando mezclar familias es error: todo de una nube, todo de un tema, todo de una base.","Kit AWS (S3 + SQS) o kit Azure (Blob + Service Bus) naciendo coherente de una sola fábrica.","Jerarquía completa para una familia única — y un producto nuevo obliga a tocar todas las fábricas."]}},{"name":"Builder","fam":0,"sd":75,"card":{"pt":["Monta objeto complexo por etapas nomeadas e valida o conjunto no build().","Quando há muitos parâmetros opcionais, padrões e regras entre campos.","Cliente de SDK da nuvem: região, credencial, retry e timeout, cada um no seu passo.","Builder para classe de três campos — o dobro de código para a mesma criação."],"en":["Assembles a complex object in named stages and validates the set in build().","When there are many optional parameters, defaults and rules between fields.","A cloud SDK client: region, credential, retry and timeout, each in its step.","A builder for a three-field class — twice the code for the same creation."],"es":["Arma un objeto complejo por etapas nombradas y valida el conjunto en build().","Cuando hay muchos parámetros opcionales, defectos y reglas entre campos.","Cliente de SDK de la nube: región, credencial, reintento y timeout, cada uno en su paso.","Builder para clase de tres campos — el doble de código para la misma creación."]}},{"name":"Prototype","fam":0,"sd":76,"card":{"pt":["Objetos novos nascem clonando um exemplar pronto; ajusta-se só a diferença.","Quando criar do zero é caro ou o objeto se repete com ajuste pequeno.","Imagem de máquina clonada (AWS AMI, Azure VM) em vez de instalar tudo de novo.","Cópia rasa: a lista interna continua compartilhada e mexer num clone mexe no outro."],"en":["New objects are born by cloning a ready exemplar; only the difference is tweaked.","When creating from scratch is expensive or the object repeats with a small tweak.","A cloned machine image (AWS AMI, Azure VM) instead of installing everything again.","Shallow copy: the inner list stays shared and touching one clone touches the other."],"es":["Los objetos nuevos nacen clonando un ejemplar listo; se ajusta solo la diferencia.","Cuando crear desde cero es caro o el objeto se repite con ajuste pequeño.","Imagen de máquina clonada (AWS AMI, Azure VM) en vez de instalar todo de nuevo.","Copia superficial: la lista interna sigue compartida y tocar un clon toca el otro."]}},{"name":"Adapter","fam":1,"sd":77,"card":{"pt":["Envolve uma interface incompatível e apresenta a que seu código espera, traduzindo no caminho.","Ao integrar legado, biblioteca ou SDK que você não controla.","Sua interface de armazenamento com adapter para AWS S3 e outro para Azure Blob Storage.","Empilhar adaptador sobre adaptador até ninguém saber onde o dado muda de formato."],"en":["Wraps an incompatible interface and presents the one your code expects, translating along the way.","When integrating legacy, a library or an SDK you do not control.","Your storage interface with an adapter for AWS S3 and another for Azure Blob Storage.","Stacking adapter upon adapter until nobody knows where the data changes format."],"es":["Envuelve una interfaz incompatible y presenta la que tu código espera, traduciendo en el camino.","Al integrar legado, biblioteca o SDK que no controlas.","Tu interfaz de almacenamiento con adapter para AWS S3 y otro para Azure Blob Storage.","Apilar adaptador sobre adaptador hasta que nadie sabe dónde el dato cambia de formato."]}},{"name":"Decorator","fam":1,"sd":78,"card":{"pt":["Envolve o objeto com outro de mesma interface, adicionando comportamento em camadas.","Quando o extra é combinável: cache, log, retry, métrica, middleware.","Repositório com cache (ElastiCache / Cache for Redis) e log, sem o banco saber.","Pilha de camadas com ordem invisível: depurar vira seguir chamada por chamada."],"en":["Wraps the object with another of the same interface, adding behavior in layers.","When the extra is combinable: cache, log, retry, metrics, middleware.","A repository with cache (ElastiCache / Cache for Redis) and log, without the database knowing.","A layer stack with invisible order: debugging means following call by call."],"es":["Envuelve el objeto con otro de la misma interfaz, agregando comportamiento en capas.","Cuando el extra es combinable: caché, log, reintento, métrica, middleware.","Repositorio con caché (ElastiCache / Cache for Redis) y log, sin que la base lo sepa.","Pila de capas con orden invisible: depurar se vuelve seguir llamada por llamada."]}},{"name":"Facade","fam":1,"sd":79,"card":{"pt":["Uma interface simples sobre um subsistema complexo: um método para o caso comum.","Em fluxo com coreografia: checkout, onboarding, migração.","fecharPedido() escondendo estoque, pagamento, nota e e-mail de quem chama.","A fachada crescer até virar objeto-deus, com toda a regra de negócio dentro dela."],"en":["A simple interface over a complex subsystem: one method for the common case.","On flows with choreography: checkout, onboarding, migration.","closeOrder() hiding inventory, payment, invoice and email from the caller.","The facade growing into a god object, with every business rule inside it."],"es":["Una interfaz simple sobre un subsistema complejo: un método para el caso común.","En flujo con coreografía: checkout, onboarding, migración.","cerrarPedido() escondiendo stock, pago, factura y e-mail de quien llama.","La fachada creciendo hasta volverse objeto-dios, con toda la regla de negocio dentro."]}},{"name":"Proxy","fam":1,"sd":80,"card":{"pt":["Mesma interface do objeto real, controlando se, quando e como a chamada chega a ele.","Para lazy loading, cache, permissão e chamada remota com cara de local.","Imagem que só carrega ao rolar; consulta respondida do cache sem ir ao banco.","Esconder custo e falha: a chamada “local” que cruza a rede vira surpresa."],"en":["Same interface as the real object, controlling if, when and how the call reaches it.","For lazy loading, cache, permission and remote calls with a local face.","An image that only loads on scroll; a query answered from cache without the database.","Hiding cost and failure: the “local” call that crosses the network becomes a surprise."],"es":["Misma interfaz del objeto real, controlando si, cuándo y cómo la llamada llega a él.","Para lazy loading, caché, permiso y llamada remota con cara de local.","Imagen que solo carga al desplazar; consulta respondida de la caché sin ir a la base.","Esconder costo y falla: la llamada “local” que cruza la red se vuelve sorpresa."]}},{"name":"Composite","fam":1,"sd":81,"card":{"pt":["Folha e galho com a mesma interface; a operação desce a árvore por recursão.","Em hierarquia de verdade: arquivos, menu, organograma, kit de produtos.","Tamanho da pasta somando filhos que são pastas, sem if de tipo em cada nível.","Forçar árvore em estrutura plana — e método sem sentido na folha."],"en":["Leaf and branch with the same interface; the operation descends the tree by recursion.","On real hierarchies: files, menus, org charts, product kits.","A folder's size summing children that are folders, with no type if per level.","Forcing a tree onto a flat structure — and a meaningless method on the leaf."],"es":["Hoja y rama con la misma interfaz; la operación baja el árbol por recursión.","En jerarquía de verdad: archivos, menú, organigrama, kit de productos.","Tamaño de la carpeta sumando hijos que son carpetas, sin if de tipo en cada nivel.","Forzar árbol en estructura plana — y método sin sentido en la hoja."]}},{"name":"Bridge","fam":1,"sd":82,"card":{"pt":["Separa abstração de implementação, ligadas por composição, para as duas variarem sozinhas.","Quando duas dimensões crescem de forma independente: tipo × canal, uso × provedor.","Alerta urgente/comum por e-mail (SES) ou push (SNS) sem classe por combinação.","Montar as duas hierarquias quando só uma dimensão varia de verdade."],"en":["Separates abstraction from implementation, connected by composition, so both vary on their own.","When two dimensions grow independently: type × channel, usage × provider.","Urgent/normal alert by email (SES) or push (SNS) with no class per combination.","Building both hierarchies when only one dimension truly varies."],"es":["Separa abstracción de implementación, ligadas por composición, para que las dos varíen solas.","Cuando dos dimensiones crecen de forma independiente: tipo × canal, uso × proveedor.","Alerta urgente/común por e-mail (SES) o push (SNS) sin clase por combinación.","Montar las dos jerarquías cuando solo una dimensión varía de verdad."]}},{"name":"Flyweight","fam":1,"sd":83,"card":{"pt":["Estado intrínseco compartilhado num objeto só; o extrínseco fica fora, passado no uso.","Com milhões de objetos parecidos e perfil de memória mostrando o problema.","Caractere de editor e árvore de jogo: poucos tipos compartilhados, posições leves.","Aplicar por elegância, sem medir — e compartilhar objeto mutável."],"en":["Intrinsic state shared in a single object; extrinsic stays outside, passed at use.","With millions of look-alike objects and a memory profile showing the problem.","Editor characters and game trees: few shared types, light positions.","Applying it for elegance, without measuring — and sharing a mutable object."],"es":["Estado intrínseco compartido en un solo objeto; el extrínseco queda fuera, pasado en el uso.","Con millones de objetos parecidos y perfil de memoria mostrando el problema.","Carácter de editor y árbol de juego: pocos tipos compartidos, posiciones livianas.","Aplicarlo por elegancia, sin medir — y compartir un objeto mutable."]}},{"name":"Strategy","fam":2,"sd":84,"card":{"pt":["Cada algoritmo vira uma classe com a mesma interface, trocável em tempo de execução.","Quando a regra varia por contexto: frete, desconto, ordenação, validação.","Cálculo de frete expresso ou econômico sem if encadeado no checkout.","Transformar todo if em estratégia, mesmo o de duas linhas que nunca cresce."],"en":["Each algorithm becomes a class with the same interface, swappable at runtime.","When the rule varies by context: shipping, discount, sorting, validation.","Express or economy shipping calculation with no chained ifs in checkout.","Turning every if into a strategy, even the two-line one that never grows."],"es":["Cada algoritmo se vuelve una clase con la misma interfaz, intercambiable en tiempo de ejecución.","Cuando la regla varía por contexto: envío, descuento, ordenación, validación.","Cálculo de envío exprés o económico sin if encadenado en el checkout.","Transformar todo if en estrategia, incluso el de dos líneas que nunca crece."]}},{"name":"Observer","fam":2,"sd":85,"card":{"pt":["O sujeito avisa observadores inscritos quando algo acontece, sem conhecê-los.","Quando um fato interessa a muitos: pedido confirmado, preço mudou, cadastro novo.","Pedido confirmado avisando e-mail, estoque e fraude sem o publicador conhecer nenhum.","Cascata invisível de eventos e inscrição vazada que nunca é removida."],"en":["The subject notifies subscribed observers when something happens, without knowing them.","When one fact interests many: order confirmed, price changed, new signup.","Order confirmed notifying email, inventory and fraud with the publisher knowing none of them.","An invisible event cascade and leaked subscriptions that are never removed."],"es":["El sujeto avisa a observadores inscritos cuando algo pasa, sin conocerlos.","Cuando un hecho interesa a muchos: pedido confirmado, precio cambió, registro nuevo.","Pedido confirmado avisando e-mail, stock y fraude sin que el publicador conozca a ninguno.","Cascada invisible de eventos e inscripción fugada que nunca se remueve."]}},{"name":"Command","fam":2,"sd":86,"card":{"pt":["O pedido vira objeto com ação e parâmetros: enfileira, registra, repete e desfaz.","Quando o pedido tem vida própria: fila, desfazer, auditoria, CQRS.","Comando de cobrança na fila (SQS / Service Bus) executado depois, com registro.","Encapsular toda chamada em comando, mesmo a que executa na hora e some."],"en":["The request becomes an object with action and parameters: queue, log, retry and undo.","When the request has a life of its own: queue, undo, auditing, CQRS.","A charge command in the queue (SQS / Service Bus) executed later, with a record.","Encapsulating every call in a command, even the one that executes now and vanishes."],"es":["El pedido se vuelve objeto con acción y parámetros: encola, registra, repite y deshace.","Cuando el pedido tiene vida propia: cola, deshacer, auditoría, CQRS.","Comando de cobro en la cola (SQS / Service Bus) ejecutado después, con registro.","Encapsular toda llamada en comando, incluso la que ejecuta en el momento y desaparece."]}},{"name":"Template Method","fam":2,"sd":87,"card":{"pt":["A base fixa o esqueleto e a ordem; a subclasse sobrescreve só os passos variáveis.","Quando o fluxo é estável e o passo varia: importação, relatório, ciclo de vida.","Importar CSV, XML e JSON com o mesmo abrir-validar-processar-fechar.","Variação que não cabe nos passos previstos, obrigando a mexer na base inteira."],"en":["The base fixes the skeleton and order; the subclass overrides only variable steps.","When the flow is stable and the step varies: import, reporting, lifecycles.","Importing CSV, XML and JSON with the same open-validate-process-close.","Variation that does not fit the planned steps, forcing changes across the whole base."],"es":["La base fija el esqueleto y el orden; la subclase sobrescribe solo los pasos variables.","Cuando el flujo es estable y el paso varía: importación, reporte, ciclo de vida.","Importar CSV, XML y JSON con el mismo abrir-validar-procesar-cerrar.","Variación que no cabe en los pasos previstos, obligando a tocar la base entera."]}},{"name":"Chain of Responsibility","fam":2,"sd":88,"card":{"pt":["O pedido percorre tratadores: cada elo resolve se puder ou passa ao próximo.","Em decisão por nível: aprovação, escalação, middleware em camadas.","Desconto aprovado por vendedor, gerente ou diretor sem quem pede conhecer a regra.","Pedido que ninguém resolve caindo no fim da cadeia em silêncio."],"en":["The request travels handlers: each link solves it if it can or passes it on.","On level-based decisions: approval, escalation, layered middleware.","A discount approved by seller, manager or director without the asker knowing the rule.","A request nobody solves falling off the end of the chain in silence."],"es":["El pedido recorre tratadores: cada eslabón resuelve si puede o pasa al siguiente.","En decisión por nivel: aprobación, escalación, middleware en capas.","Descuento aprobado por vendedor, gerente o director sin que quien pide conozca la regla.","Pedido que nadie resuelve cayendo en el fin de la cadena en silencio."]}},{"name":"State","fam":2,"sd":89,"card":{"pt":["Cada estado vira uma classe com seu comportamento e transições válidas.","Em ciclo de vida com regra por fase: pedido, assinatura, aprovação.","Pedido entregue sem cancelar funcionando — transição inválida impossível.","Hierarquia de estados para ligado/desligado sem regra de transição."],"en":["Each state becomes a class with its behavior and valid transitions.","On lifecycles with rules per phase: orders, subscriptions, approvals.","A delivered order with no working cancel — invalid transition impossible.","A state hierarchy for on/off with no transition rule."],"es":["Cada estado se vuelve una clase con su comportamiento y transiciones válidas.","En ciclo de vida con regla por fase: pedido, suscripción, aprobación.","Pedido entregado sin cancelar funcionando — transición inválida imposible.","Jerarquía de estados para encendido/apagado sin regla de transición."]}},{"name":"Iterator","fam":2,"sd":90,"card":{"pt":["Um cursor entrega o próximo item sem expor a estrutura interna da coleção.","Com coleção grande ou remota: paginação, stream, árvore.","Página de banco com cursor (DynamoDB / Cosmos DB), memória constante.","Reinventar o for da linguagem para uma lista simples."],"en":["A cursor delivers the next item without exposing the collection's internal structure.","With large or remote collections: pagination, streams, trees.","A database page with a cursor (DynamoDB / Cosmos DB), constant memory.","Reinventing the language's for loop for a simple list."],"es":["Un cursor entrega el próximo ítem sin exponer la estructura interna de la colección.","Con colección grande o remota: paginación, stream, árbol.","Página de base con cursor (DynamoDB / Cosmos DB), memoria constante.","Reinventar el for del lenguaje para una lista simple."]}},{"name":"Mediator","fam":2,"sd":91,"card":{"pt":["Componentes falam com um coordenador central, não entre si.","Onde a interação é a complexidade: formulário, chat, etapas de fluxo.","Sala de chat distribuindo mensagens; formulário com campos que se afetam.","O mediador acumulando toda a regra até virar objeto-deus."],"en":["Components talk to a central coordinator, not to each other.","Where interaction is the complexity: forms, chat, flow steps.","A chat room distributing messages; a form with fields affecting each other.","The mediator accumulating every rule until it becomes a god object."],"es":["Los componentes hablan con un coordinador central, no entre sí.","Donde la interacción es la complejidad: formulario, chat, etapas de flujo.","Sala de chat distribuyendo mensajes; formulario con campos que se afectan.","El mediador acumulando toda la regla hasta volverse objeto-dios."]}},{"name":"Memento","fam":2,"sd":92,"card":{"pt":["O objeto fotografa o próprio estado; o histórico guarda sem ler e devolve para restaurar.","Onde voltar atrás é requisito: desfazer, rascunho, ponto de retorno.","Snapshot de volume ou banco restaurado sem conhecer o miolo.","Fotografar estado enorme a cada tecla até estourar a memória."],"en":["The object snapshots its own state; history stores without reading and returns it to restore.","Where going back is a requirement: undo, drafts, return points.","A volume or database snapshot restored without knowing the innards.","Snapshotting huge state at every keystroke until memory blows up."],"es":["El objeto fotografía su propio estado; el histórico guarda sin leer y devuelve para restaurar.","Donde volver atrás es requisito: deshacer, borrador, punto de retorno.","Snapshot de volumen o base restaurado sin conocer el interior.","Fotografiar estado enorme en cada tecla hasta reventar la memoria."]}},{"name":"Visitor","fam":2,"sd":93,"card":{"pt":["A operação vira visitante com um método por tipo de nó; os nós só aceitam a visita.","Quando a estrutura é estável e a operação cresce: AST, documento, carrinho.","Imposto, desconto e frete sobre os mesmos itens, cada um um visitante.","Tipo de nó novo toda semana, quebrando todos os visitantes."],"en":["The operation becomes a visitor with one method per node type; nodes only accept the visit.","When the structure is stable and operations grow: ASTs, documents, carts.","Tax, discount and shipping over the same items, each a visitor.","A new node type every week, breaking every visitor."],"es":["La operación se vuelve visitante con un método por tipo de nodo; los nodos solo aceptan la visita.","Cuando la estructura es estable y la operación crece: AST, documento, carrito.","Impuesto, descuento y envío sobre los mismos ítems, cada uno un visitante.","Tipo de nodo nuevo cada semana, rompiendo todos los visitantes."]}},{"name":"Interpreter","fam":2,"sd":94,"card":{"pt":["Cada regra da gramática vira classe de expressão; a regra escrita é avaliada contra o contexto.","Quando a regra é combinável e muda sem deploy: promoção, filtro, aprovação.","“Frete grátis se total > 200 E região = sul” escrita fora do código.","A gramática crescendo até virar um compilador caseiro sem ferramenta."],"en":["Each grammar rule becomes an expression class; the written rule is evaluated against the context.","When the rule is combinable and changes without deploy: promotions, filters, approvals.","“Free shipping if total > 200 AND region = south” written outside the code.","Grammar growing until it becomes a homemade compiler with no tooling."],"es":["Cada regla de la gramática se vuelve clase de expresión; la regla escrita se evalúa contra el contexto.","Cuando la regla es combinable y cambia sin deploy: promoción, filtro, aprobación.","“Envío gratis si total > 200 Y región = sur” escrito fuera del código.","La gramática creciendo hasta volverse un compilador casero sin herramienta."]}},{"name":"Qual padrão usar?","fam":3,"sd":95,"card":{"pt":["O guia das três famílias: criar, montar ou conversar — a pergunta escolhe a família.","Para decidir entre os 23 padrões com o problema na frente, e revisar antes da entrevista.","Mapa mental com nós por família e ligações entre padrões parentes.","Aplicar padrão porque aprendeu o padrão, sem variação real para resolver."],"en":["The three-family guide: creating, assembling or interacting — the question picks the family.","To decide among the 23 patterns with the problem in front of you, and review before the interview.","A mind map with nodes by family and links between related patterns.","Applying a pattern because you learned it, with no real variation to solve."],"es":["La guía de las tres familias: crear, armar o conversar — la pregunta elige la familia.","Para decidir entre los 23 patrones con el problema al frente, y repasar antes de la entrevista.","Mapa mental con nodos por familia y conexiones entre patrones parientes.","Aplicar un patrón porque lo aprendiste, sin variación real para resolver."]}}];
+
 /* ================= mapa mental dos design patterns (GoF) =================
 Nós = 23 padrões coloridos por família + 3 famílias + centro GoF.
 Linhas ligam família ao padrão e padrões parentes entre si.
@@ -18914,6 +19042,7 @@ refreshGofState();renderGofPanel();
 });
 renderGofLang();
 }
+
 /* ================= mapa mental das pastas =================
 A estrutura inteira em grafo: pastas na sequência do site (equivalências
 primeiro, áudio e vídeo no fim) e as subpastas/contextos de cada uma.
@@ -19691,6 +19820,7 @@ if(hit)selectPastasNode(hit.id,true);
 });
 renderPastasLang();
 }
+
 /* pasta Design Patterns (GoF) na home */
 function renderHomeGof(){
 var box=$("hm-gof");if(!box)return;
@@ -19729,6 +19859,7 @@ L3("▶ Vídeo · episódio dos comportamentais →","▶ Video · behavioral ep
 L3("🎧 Áudio · episódio dos comportamentais →","🎧 Audio · behavioral episode →","🎧 Audio · episodio de los de comportamiento →")+'</button>'+
 '</div>';
 }
+
 /* ================= calculadora de dimensionamento (cálculo de envelope) ================= */
 var ENV={
 preset:"exemplo",
@@ -20013,6 +20144,7 @@ behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches
 ?"auto":"smooth"});
 },180);
 }
+
 /* busca global na home, com resultados agrupados por tipo */
 var HM_SEARCH_Q="";
 function hmSearchGroup(kind){
@@ -20136,6 +20268,7 @@ renderHomeSearchResults();
 });
 renderHomeSearchResults();
 }
+
 /* ================= v2.36: nuvem de palavras =================
 Rosetta Cloud, literalmente: uma nuvem de verdade, só com termos que
 fazem sentido — nada de "sistema", "dados" ou "serviço". Cada termo foi
@@ -20593,6 +20726,7 @@ function renderWordCloud(){
 renderHomeCloud();
 renderCloudPage();
 }
+
 /* ================= início ================= */
 captureStatic();
 renderLesson();renderChips();renderMap();renderTable();newQuiz();renderCheat();initAnim();initSd();
