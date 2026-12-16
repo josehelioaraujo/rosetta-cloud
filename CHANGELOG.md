@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.51.1] — 2026-12-16
+
+### Fixed
+- Three fixes for T1·E39: the episode strip at the top, which with 39 chips covered the player when scrolling (especially in audio and on desktop), no longer appears in the audio and video areas at any width — the episode list remains right below the player and in the side menu, and the player never stops hidden behind the header. The E39 chip is now translated in EN and ES instead of falling back to Portuguese. The selected-episode badge now tells the truth: "playing now" only while playing, "paused" when paused, with the equalizer stopped. Content and counters preserved: 57 equivalences, 201 lessons, and 39 episodes.
+
 ## [2.51] — 2026-12-16
 
 ### Added
