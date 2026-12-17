@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.55] — 2026-12-17
+
+### Added
+- Rosetta Cast episode **T1·E42 — Busca com autocomplete: duas letras, dez sugestões, zero espera**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, interleaved in the interview-classics folder: you type two letters and the box already offers ten suggestions before you finish the word. The whole autocomplete drawn end to end: the in-memory prefix trie that already knows the path, top-k precomputed at every node so nobody sorts on each keystroke, ranking by decayed frequency, trend recency and personal history at the edge, debounce with cache and CDN so the short prefix never crosses the ocean, sharding by prefix with an eye on the hot shard, and the index rebuilt from aggregated search logs with privacy and atomic swap — with the piece for each role on AWS, Azure, and Google Cloud (suggester search on AWS OpenSearch Service, Azure AI Search, and Google Vertex AI Search; cache on AWS ElastiCache, Azure Cache for Redis, and Google Memorystore; CDN on AWS CloudFront, Azure Front Door, and Google Cloud CDN; streaming logs on AWS Kinesis, Azure Event Hubs, and Google Pub/Sub), and honesty that the generic suggester exists on all three, but your catalog autocomplete with your ranking is sold ready-made by none. Banner, search, folder map and word cloud updated. Season 1 now has 42 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.54.1] — 2026-12-16
 
 ### Changed
