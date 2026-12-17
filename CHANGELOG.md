@@ -3,6 +3,12 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.54.1] — 2026-12-16
+
+### Changed
+- A chevron on every Rosetta Cast season header, in audio and video: tapping expands or collapses that season's items, with the episode count beside the title. Season 1 starts open; Season 1's next topics, Season 2 and Season 3 start collapsed, so the screen opens much more concise, and the season chips expand the chosen season before scrolling to it. Expanded/collapsed state is kept when switching episode, language and audio/video. In the sidebar, every episode grouping in video and audio got the same chevron and starts collapsed — only the current episode's group opens on its own — and the expand/collapse-all-folders icon takes the groupings along. Content and counters preserved: 57 equivalences, 201 lessons and 41 episodes.
+- Top bar reorganized, no duplication: the horizontal and vertical folder icons moved to the top, beside Rosetta Cloud — on the phone, the horizontal one opens and closes the folders menu. Learn, Practice, Blueprints, Videocast, Podcast and Cheat sheets became a single menu at the top (with Home), showing the current area and opening the options to pick from; the sidebar area grid, the top Audio/Video and Mind map buttons and the duplicated sidebar language picker are gone — every item lives in one place only, in PT-BR, EN and ES.
+
 ## [2.54] — 2026-12-16
 
 ### Changed

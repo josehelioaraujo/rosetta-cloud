@@ -1977,9 +1977,32 @@ html[data-theme="dark"] .pc-tx b.pc-r{color:#f5a35c}
 .pc-eq i:nth-child(1){height:10px}.pc-eq i:nth-child(2){height:16px;animation-delay:.15s}
 .pc-eq i:nth-child(3){height:8px;animation-delay:.3s}
 @media (prefers-reduced-motion:reduce){.pc-eq i{animation:none}}
-.pc-season-head{margin:34px 0 14px}
-.pc-season-head h2{margin:0 0 5px;font-size:clamp(21px,2.8vw,28px);letter-spacing:-.025em}
-.pc-season-head p{margin:0;color:var(--muted);font-size:15px;line-height:1.6;max-width:72ch}
+.pc-season-head{margin:34px 0 4px}
+.pc-season-head h2{margin:0;font-size:clamp(21px,2.8vw,28px);letter-spacing:-.025em}
+.pc-season-sub{margin:0 0 14px;color:var(--muted);font-size:15px;line-height:1.6;max-width:72ch}
+/* v2.54.1: chevron em cada temporada — expandir/recolher os itens
+   para a tela ficar resumida (as futuras já nascem recolhidas) */
+.pc-season-toggle{display:flex;align-items:center;gap:11px;width:100%;
+  background:none;border:0;padding:6px 2px;color:inherit;font:inherit;
+  text-align:left;min-height:48px;cursor:pointer;border-radius:14px}
+.pc-season-toggle:hover{background:var(--paper2)}
+.pc-season-toggle:focus-visible{outline:2.5px solid var(--teal);outline-offset:2px}
+.pc-season-chev{flex:none;width:34px;height:34px;border:1.5px solid var(--ink);
+  border-radius:50%;background:var(--card);display:grid;place-items:center;
+  box-shadow:2px 2px 0 var(--ink)}
+.pc-season-chev svg{width:18px;height:18px;stroke:currentColor;fill:none;
+  stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;
+  transition:transform .25s ease}
+.pc-season-toggle[aria-expanded="false"] .pc-season-chev svg{transform:rotate(-90deg)}
+.pc-season-title{flex:1;min-width:0}
+.pc-season-count{flex:none;font-family:"IBM Plex Mono",monospace;font-size:11.5px;
+  font-weight:700;color:var(--muted);border:1.5px solid var(--line);
+  border-radius:999px;padding:4px 10px;background:var(--paper)}
+.pc-season-body{margin-top:12px}
+.pc-season-body[hidden]{display:none}
+.pc-panel.pc-season>h2{margin:0}
+@media (prefers-reduced-motion:reduce){.pc-season-chev svg{transition:none}}
+@media print{.pc-season-body{display:block!important}.pc-season-chev{display:none}}
 .pc-future-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .pc-future-card{position:relative;background:var(--card);border:1.5px dashed var(--line);
   border-radius:16px;padding:16px;display:flex;flex-direction:column}
@@ -2725,6 +2748,19 @@ body[data-area="criador"] .top-share{display:none!important}
   font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
   color:var(--muted)}
 .side-cast-group{padding:12px 11px 3px}
+/* v2.54.1: chevron em cada agrupamento de episódios da lateral
+   (vídeo e áudio), recolhido por padrão para resumir a tela */
+.side-lessons button.side-cast-group{align-items:center;min-height:40px;
+  padding:8px 11px;font-family:"IBM Plex Mono",monospace;font-size:10.5px;
+  font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.side-cast-group .chev{flex:none;width:14px;text-align:center;font-size:15px;
+  line-height:1;transition:transform .25s ease}
+.side-cast-group[aria-expanded="true"] .chev{transform:rotate(90deg)}
+.side-cast-group-name{flex:1;min-width:0}
+.side-cast-group .count{flex:none;font-size:11.5px;font-weight:400;letter-spacing:0}
+.side-cast-items{display:grid;gap:2px}
+.side-cast-items[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){.side-cast-group .chev{transition:none}}
 .hm-cast-group{grid-column:1/-1;margin-top:12px}
 .hm-cast-group:first-child{margin-top:0}
 .pc-group-head{margin-top:10px}
@@ -3104,28 +3140,69 @@ body[data-area="video"] .subnav,body[data-area="audio"] .subnav{display:none!imp
 .vc-stage,#pc-now{scroll-margin-top:84px}
 .pc-eq.paused i{animation:none}
 
+/* v2.54.1: topo reorganizado, sem itens repetidos — ícones horizontal
+   e vertical junto do Rosetta Cloud; Aprender, Prática, Plantas,
+   Videocast, Podcast e Resumos num único menu de áreas no topo */
+.top-tool{width:42px;height:42px;min-height:42px;flex:none;
+  box-shadow:2px 2px 0 var(--ink)}
+.top-areas-wrap{position:relative;flex:none}
+#top-areas{display:inline-flex;align-items:center;gap:8px;min-height:42px;
+  padding:8px 14px;border:1.5px solid var(--ink);border-radius:999px;
+  background:var(--green);color:var(--ink);box-shadow:2px 2px 0 var(--ink);
+  font-weight:850;font-size:14px;max-width:250px;cursor:pointer}
+#top-areas:hover{box-shadow:3px 3px 0 var(--ink)}
+#top-areas-label{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.top-areas-chev{flex:none;transition:transform .25s ease}
+#top-areas[aria-expanded="true"] .top-areas-chev{transform:rotate(180deg)}
+#top-areas-menu{position:absolute;left:0;top:calc(100% + 8px);z-index:45;
+  width:276px;max-width:calc(100vw - 20px);background:var(--card);
+  border:1.5px solid var(--ink);border-radius:16px;
+  box-shadow:4px 4px 0 var(--ink);padding:6px}
+#top-areas-menu[hidden]{display:none}
+#top-areas-menu button{width:100%;display:flex;align-items:center;gap:11px;
+  background:none;border:0;border-radius:11px;padding:11px 12px;
+  font-weight:750;font-size:15px;color:var(--ink);text-align:left;
+  min-height:48px;cursor:pointer}
+#top-areas-menu button:hover{background:var(--paper2)}
+#top-areas-menu button[aria-current="true"]{background:var(--green)}
+#top-areas-menu button svg{width:20px;height:20px;flex:none;stroke:currentColor;
+  fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.top-area-check{margin-left:auto;font-weight:900}
+#top-areas:focus-visible,#top-areas-menu button:focus-visible,
+.top-tool:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.top-areas-chev{transition:none}}
+@media (max-width:680px){
+  .topbar-in{flex-wrap:wrap;gap:7px;padding:7px 10px}
+  #side-collapse-h{order:1}
+  .brand{order:2;margin-right:auto}
+  #side-collapse-v{order:3}
+  .theme-toggle{order:4}
+  .top-areas-wrap{order:5;flex:1 1 150px;min-width:0}
+  #top-areas{width:100%;max-width:none;justify-content:space-between;
+    min-height:44px}
+  .top-search{order:6}
+  .lang-select-wrap{order:7}
+  .top-share{order:8}
+  /* assistindo: uma fileira só — pastas, marca, expandir e áreas */
+  body[data-area="video"] .topbar-in{flex-wrap:nowrap}
+  body[data-area="video"] .brand{margin-right:0}
+  body[data-area="video"] .top-areas-wrap{flex:1 1 auto;min-width:0}
+}
+/* cabeçalho da lateral numa linha só: título, contagem embaixo, fechar */
+.side-course-head{display:grid;grid-template-columns:auto minmax(0,1fr) auto;
+  column-gap:9px;row-gap:1px;align-items:center;flex-wrap:nowrap}
+.side-course-head .count{grid-column:2;margin-left:0}
+#side-close{grid-column:3;grid-row:1/span 2}
+@media print{.top-tool,.top-areas-wrap{display:none!important}}
 </style>
 </head>
 <body>
 
 <aside id="sidebar" aria-label="Equivalências AWS e Azure">
-  <nav class="tabs side-areas" role="tablist" aria-label="Áreas do site">
-    <button role="tab" class="side-home" data-area="inicio" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5"/><path d="M6.5 9.5V20h11V9.5"/><path d="M10 20v-5h4v5"/></svg><span data-area-label="inicio">Início</span></button>
-    <button role="tab" data-area="aprender" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 18V5.5"/><path d="M20 18H6.5"/></svg><span data-area-label="aprender">Aprender</span></button>
-    <button role="tab" data-area="pratica" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg><span data-area-label="pratica">Prática</span></button>
-    <button role="tab" data-area="plantas" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M3.5 9h17M9 9v11.5M9 15h11.5"/></svg><span data-area-label="plantas">Plantas</span></button>
-    <button role="tab" data-area="video" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10.5 9.5 5 2.5-5 2.5z" fill="currentColor" stroke="none"/></svg><span data-area-label="video">Videocast · vídeo</span></button>
-    <button role="tab" data-area="audio" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l5 4V6l-5 4H4z"/><path d="M15.5 9.5a4 4 0 0 1 0 5M18 7a7.5 7.5 0 0 1 0 10"/></svg><span data-area-label="audio">Podcast · áudio</span></button>
-    <button role="tab" data-area="resumos" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg><span data-area-label="resumos">Resumos</span></button>
-  </nav>
   <div class="side-course-head">
     <svg class="folder-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h5l2 2.5h8A1.5 1.5 0 0 1 21 9v8.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z" fill="#22271f"/></svg>
     <b id="side-course-title">Equivalências</b>
     <span class="count" id="side-course-count"></span>
-    <span class="side-tools">
-      <button id="side-collapse-h" class="side-tool" type="button" aria-pressed="false" aria-label="Recolher a barra lateral (só ícones)" title="Recolher a barra lateral (só ícones)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9.5 4v16"/><path d="m15.5 9-3 3 3 3"/></svg></button>
-      <button id="side-collapse-v" class="side-tool" type="button" aria-pressed="false" aria-label="Expandir todas as pastas" title="Expandir todas as pastas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9.5 6-5.5 6 5.5"/><path d="m6 14.5 6 5.5 6-5.5"/></svg></button>
-    </span>
     <button id="side-close" type="button" aria-label="Fechar menu">✕</button>
   </div>
   <div id="side-tree" aria-label="Módulos e lições"></div>
@@ -3151,33 +3228,28 @@ body[data-area="video"] .subnav,body[data-area="audio"] .subnav{display:none!imp
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.54 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
-  <div class="side-lang-wrap">
-    <div id="side-lang-menu" hidden role="menu" aria-label="Idioma / Language / Idioma">
-      <button type="button" data-lang="pt" role="menuitemradio" aria-checked="true"><span>Português (Brasil)</span><span class="lang-check">✓</span></button>
-      <button type="button" data-lang="en" role="menuitemradio" aria-checked="false"><span>English</span><span class="lang-check"></span></button>
-      <button type="button" data-lang="es" role="menuitemradio" aria-checked="false"><span>Español</span><span class="lang-check"></span></button>
-    </div>
-    <button id="side-lang" type="button" aria-haspopup="menu" aria-expanded="false">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.9 5.2 3.9 8.5s-1.3 6.1-3.9 8.5c-2.6-2.4-3.9-5.2-3.9-8.5S9.4 5.9 12 3.5z"/></svg>
-      <span id="side-lang-label">Português</span><span class="chev" aria-hidden="true">⌃</span>
-    </button>
-  </div>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.54.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
 </aside>
 <div id="side-overlay" hidden></div>
 
 <header class="topbar">
   <div class="topbar-in">
-    <button id="menu-btn" type="button" aria-label="Abrir menu">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
+    <button id="side-collapse-h" class="side-tool top-tool" type="button" aria-pressed="false" aria-label="Recolher a barra lateral (só ícones)" title="Recolher a barra lateral (só ícones)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9.5 4v16"/><path d="m15.5 9-3 3 3 3"/></svg></button>
     <button class="brand" id="brand-home" type="button" aria-label="Rosetta Cloud — página inicial"><span class="mark">⇄</span> <span id="brand-text">Rosetta <span class="hl">Cloud</span></span></button>
-    <button class="top-search" id="top-search" type="button" aria-label="Busca global (Ctrl+K)" title="Busca global (Ctrl+K)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.6-4.6"/></svg><span id="top-search-label">Buscar</span></button>
-    <button class="top-grafo" id="top-grafo" type="button" data-go-view="grafo" aria-current="false" aria-label="Mapa mental" title="Mapa mental"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="6" r="2.6"/><circle cx="18.5" cy="5" r="2.6"/><circle cx="12" cy="12.5" r="3"/><circle cx="5" cy="19" r="2.6"/><circle cx="19" cy="18.5" r="2.6"/><path d="M7.6 7.3 9.8 10M16.2 6.4 14.3 9.8M9.7 14.3 7 17M14.4 14.2l2.4 2.2M8.1 6h7.8"/></svg><span id="top-grafo-label">Mapa mental</span></button>
-    <div class="top-cast-seg" role="group" aria-label="Rosetta Cast: áudio ou vídeo">
-      <button class="top-cast audio" id="top-audio" type="button" data-go-area="audio" aria-current="false" aria-label="Podcast: ouvir os episódios em áudio" title="Podcast · áudio"><span aria-hidden="true">🎧</span><span id="top-audio-label">Áudio</span></button>
-      <button class="top-cast video" id="top-video" type="button" data-go-area="video" aria-current="false" aria-label="Videocast: assistir aos episódios em vídeo" title="Videocast · vídeo"><span aria-hidden="true">▶</span><span id="top-video-label">Vídeo</span></button>
+    <button id="side-collapse-v" class="side-tool top-tool" type="button" aria-pressed="false" aria-label="Expandir todas as pastas" title="Expandir todas as pastas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9.5 6-5.5 6 5.5"/><path d="m6 14.5 6 5.5 6-5.5"/></svg></button>
+    <div class="top-areas-wrap">
+      <button id="top-areas" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="top-areas-menu" aria-label="Áreas do site: Início — abrir o menu de áreas" title="Áreas do site"><span id="top-areas-label">Início</span><span class="top-areas-chev" aria-hidden="true">⌄</span></button>
+      <div id="top-areas-menu" hidden role="menu" aria-label="Áreas do site">
+        <button type="button" role="menuitem" data-top-area="inicio" aria-current="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5"/><path d="M6.5 9.5V20h11V9.5"/><path d="M10 20v-5h4v5"/></svg><span data-top-area-label>Início</span><span class="top-area-check" aria-hidden="true">✓</span></button>
+        <button type="button" role="menuitem" data-top-area="aprender" aria-current="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 18V5.5"/><path d="M20 18H6.5"/></svg><span data-top-area-label>Aprender</span><span class="top-area-check" aria-hidden="true"></span></button>
+        <button type="button" role="menuitem" data-top-area="pratica" aria-current="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg><span data-top-area-label>Prática</span><span class="top-area-check" aria-hidden="true"></span></button>
+        <button type="button" role="menuitem" data-top-area="plantas" aria-current="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M3.5 9h17M9 9v11.5M9 15h11.5"/></svg><span data-top-area-label>Plantas</span><span class="top-area-check" aria-hidden="true"></span></button>
+        <button type="button" role="menuitem" data-top-area="video" aria-current="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10.5 9.5 5 2.5-5 2.5z" fill="currentColor" stroke="none"/></svg><span data-top-area-label>Videocast · vídeo</span><span class="top-area-check" aria-hidden="true"></span></button>
+        <button type="button" role="menuitem" data-top-area="audio" aria-current="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l5 4V6l-5 4H4z"/><path d="M15.5 9.5a4 4 0 0 1 0 5M18 7a7.5 7.5 0 0 1 0 10"/></svg><span data-top-area-label>Podcast · áudio</span><span class="top-area-check" aria-hidden="true"></span></button>
+        <button type="button" role="menuitem" data-top-area="resumos" aria-current="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg><span data-top-area-label>Resumos</span><span class="top-area-check" aria-hidden="true"></span></button>
+      </div>
     </div>
+    <button class="top-search" id="top-search" type="button" aria-label="Busca global (Ctrl+K)" title="Busca global (Ctrl+K)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.6-4.6"/></svg><span id="top-search-label">Buscar</span></button>
     <button class="top-share" id="top-share" type="button" aria-label="Copiar link desta página" title="Copiar link desta página"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7.1 0l2.4-2.4a5 5 0 1 0-7.1-7.1L11 5.9"/><path d="M14 10a5 5 0 0 0-7.1 0L4.5 12.4a5 5 0 1 0 7.1 7.1L13 18.1"/></svg></button>
     <span class="lang-select-wrap">
       <label class="sr-only" for="lang-select" id="lang-select-label">Idioma</label>
@@ -3209,7 +3281,7 @@ body[data-area="video"] .subnav,body[data-area="audio"] .subnav{display:none!imp
       <div>
         <div class="hm-kicker-row">
           <span class="pill green" id="hm-kicker">Um tradutor entre nuvens</span>
-          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.54 · em evolução contínua <span aria-hidden="true">›</span></button>
+          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.54.1 · em evolução contínua <span aria-hidden="true">›</span></button>
         </div>
         <h1 id="hm-title">Você não precisa reaprender a nuvem.<br>Só <span class="a">traduzir</span> <span class="z">os nomes</span>.</h1>
         <p class="hm-lead" id="hm-lead">O <b>Rosetta Cloud</b> é um projeto de estudos que coloca os serviços da <b>AWS</b>, da <b>Azure</b> e do <b>Google Cloud</b> lado a lado: o mesmo bloco de construção, com o nome que ele tem em cada nuvem. O propósito é simples — quem já conhece uma nuvem não deveria começar do zero na outra, e quem está começando deveria aprender o <b>conceito uma vez</b> e ganhar os outros nomes de quebra.</p>
@@ -4059,7 +4131,7 @@ body[data-area="video"] .subnav,body[data-area="audio"] .subnav{display:none!imp
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, três nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button></span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.54 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.54.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a><br><a href="https://www.linkedin.com/in/helio-andrade-b8b5517/" target="_blank" rel="noopener">LinkedIn · linkedin.com/in/helio-andrade-b8b5517</a></span>
   </footer>
 </main>
@@ -4092,16 +4164,16 @@ body[data-area="video"] .subnav,body[data-area="audio"] .subnav{display:none!imp
   </div>
 </dialog>
 
-<script src="assets/data/equivalencias.js?v=2.54"></script>
-<script src="assets/data/estrutura.js?v=2.54"></script>
-<script src="assets/data/system-design.js?v=2.54"></script>
-<script src="assets/data/episodios.js?v=2.54"></script>
-<script src="assets/data/videocast.js?v=2.54"></script>
-<script src="assets/data/changelog.js?v=2.54"></script>
-<script src="assets/data/i18n.js?v=2.54"></script>
+<script src="assets/data/equivalencias.js?v=2.54.1"></script>
+<script src="assets/data/estrutura.js?v=2.54.1"></script>
+<script src="assets/data/system-design.js?v=2.54.1"></script>
+<script src="assets/data/episodios.js?v=2.54.1"></script>
+<script src="assets/data/videocast.js?v=2.54.1"></script>
+<script src="assets/data/changelog.js?v=2.54.1"></script>
+<script src="assets/data/i18n.js?v=2.54.1"></script>
 <script>
 "use strict";
-/* Dados separados em assets/data/*.js (v2.54): scripts clássicos carregados antes deste, definindo os mesmos globais (LESSONS, SD, PODCAST_EPISODES, CHANGELOG, traduções...). Sem módulos, sem framework, sem backend. */
+/* Dados separados em assets/data/*.js (v2.54.1): scripts clássicos carregados antes deste, definindo os mesmos globais (LESSONS, SD, PODCAST_EPISODES, CHANGELOG, traduções...). Sem módulos, sem framework, sem backend. */
 
 
 
@@ -4225,9 +4297,7 @@ function activateItem(areaKey,item){
   }
   currentArea=areaKey;currentItem=item;lastItemByArea[areaKey]=item;
   document.body.dataset.area=areaKey;
-  document.querySelectorAll(".tabs button").forEach(function(x){
-    x.setAttribute("aria-selected",x.dataset.area===areaKey?"true":"false");
-  });
+  if(typeof syncAreasMenu==="function")syncAreasMenu();
   renderSubnav();
   document.querySelector(".subnav").style.display=areaKey==="inicio"?"none":"";
   if(item.blueprint!=null)rcSafe(function(){selectPlanta(item.blueprint)});
@@ -4249,11 +4319,6 @@ function activateItem(areaKey,item){
   if(item.view==="tradutor"&&typeof renderTradutor==="function")renderTradutor();
   if(item.view==="entrevista"&&typeof renderEntrevista==="function")renderEntrevista();
   renderSidebar();
-  var topGrafo=$("top-grafo");
-  if(topGrafo)topGrafo.setAttribute("aria-current",item.view==="grafo"?"true":"false");
-  var topVideo=$("top-video"),topAudio=$("top-audio");
-  if(topVideo)topVideo.setAttribute("aria-current",areaKey==="video"?"true":"false");
-  if(topAudio)topAudio.setAttribute("aria-current",areaKey==="audio"?"true":"false");
   if(item.view==="grafo"||item.view==="gof-mapa"||item.view==="pastas-mapa"){
     /* o grafo aparece de cara: rola até a busca, com o desenho logo abaixo,
        em vez de parar no título e deixar o grafo abaixo da dobra */
@@ -4303,9 +4368,6 @@ function goView(name){
     if(found){activateItem(k,found);return}
   }
 }
-document.querySelectorAll(".tabs button").forEach(function(b){
-  b.addEventListener("click",function(){goArea(b.dataset.area)});
-});
 document.querySelectorAll("[data-go-area]").forEach(function(b){
   b.addEventListener("click",function(){goArea(b.dataset.goArea)});
 });
@@ -6185,6 +6247,9 @@ function applyStatic(){
 
 /* ================= barra lateral de pastas ================= */
 var openFolders={0:true},openBpFolders={sistema:false,ia:false},sideSig="",lastActiveKey="",sideSectionsOpen=true;
+/* v2.54.1: agrupamentos de episódios da lateral recolhidos por
+   padrão; só o grupo do episódio atual abre sozinho */
+var openCastGroups={video:{},audio:{}},lastCastKey="";
 function folderSvg(color){
   return '<svg class="folder-ico" viewBox="0 0 24 24" aria-hidden="true">'+
     '<path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h5l2 2.5h8A1.5 1.5 0 0 1 21 9v8.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z" fill="'+color+'" stroke="#22271f" stroke-width="1.3"/></svg>';
@@ -6218,29 +6283,26 @@ function renderSidebar(){
   var activeKey=active?active.mi+":"+active.ii:"";
   if(active&&activeKey!==lastActiveKey){openFolders[active.mi]=true;lastActiveKey=activeKey}
   if(currentArea==="plantas")openBpFolders[PLANTAS[plantaAtual].group||"sistema"]=true;
-  var sig=[lang,currentArea,currentItem.view,activeKey,done,plantaAtual,JSON.stringify(openFolders),JSON.stringify(openBpFolders),sideSectionsOpen,(typeof PC!=="undefined"?PC.ep:-1)].join("|");
+  if((currentArea==="video"||currentArea==="audio")&&typeof PC!=="undefined"){
+    var castKey=currentArea+":"+PC.ep;
+    if(castKey!==lastCastKey){lastCastKey=castKey;
+      CAST_GROUPS.forEach(function(g,gi){
+        if(g.eps.indexOf(PC.ep)>=0)openCastGroups[currentArea][gi]=true;});
+    }
+  }
+  var sig=[lang,currentArea,currentItem.view,activeKey,done,plantaAtual,JSON.stringify(openFolders),JSON.stringify(openBpFolders),JSON.stringify(openCastGroups),sideSectionsOpen,(typeof PC!=="undefined"?PC.ep:-1)].join("|");
   if(sig===sideSig)return;
   sideSig=sig;
-  document.querySelectorAll("[data-area-label]").forEach(function(el){
-    el.textContent=areaLabel(el.dataset.areaLabel);
-    var btn=el.closest("button");
-    if(btn)btn.title=areaLabel(el.dataset.areaLabel);
-  });
+  syncAreasMenu();
   syncSideTools();
   $("side-course-title").textContent=t("Equivalências","Equivalences");
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.54 · Changelog","version 2.54 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.54.1 · Changelog","version 2.54.1 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
-  $("side-lang-label").textContent=lang==="en"?"English":lang==="es"?"Español":"Português";
   var langSel=$("lang-select");if(langSel)langSel.value=lang;
-  document.querySelectorAll("#side-lang-menu button").forEach(function(b){
-    var on=b.dataset.lang===lang;
-    b.setAttribute("aria-checked",on?"true":"false");
-    b.querySelector(".lang-check").textContent=on?"✓":"";
-  });
   $("side-tree").innerHTML=MODULES.map(function(m0,mi){
     var m=locModule(mi);
     var mDone=m0.items.filter(courseItemDone).length;
@@ -6272,14 +6334,27 @@ function renderSidebar(){
     $("side-tree").innerHTML+=
       '<div class="side-track-label">'+esc(areaLabel(areaKey))+' · Rosetta Cast</div>'+
       '<div class="side-lessons side-resumos'+(sideSectionsOpen?"":" side-sections-closed")+'">'+
-      CAST_GROUPS.map(function(g){
-        return '<div class="side-cast-group">'+esc(castGroupLabel(g))+'</div>'+
+      CAST_GROUPS.map(function(g,gi){
+        var gOpen=!!openCastGroups[areaKey][gi];
+        var gLabel=(gOpen?L3("Recolher","Collapse","Contraer")
+                          :L3("Expandir","Expand","Expandir"))+
+          ": "+castGroupLabel(g);
+        return '<button type="button" class="side-cast-group"'+
+          ' data-cast-group="'+areaKey+':'+gi+'"'+
+          ' aria-expanded="'+gOpen+'"'+
+          ' aria-controls="side-cast-'+areaKey+'-'+gi+'"'+
+          ' aria-label="'+esc(gLabel)+'">'+
+          '<span class="chev" aria-hidden="true">›</span>'+
+          '<span class="side-cast-group-name">'+esc(castGroupLabel(g))+'</span>'+
+          '<span class="count">'+g.eps.length+'</span></button>'+
+          '<div class="side-cast-items" id="side-cast-'+areaKey+'-'+gi+'"'+
+          (gOpen?"":" hidden")+'>'+
           g.eps.map(function(i){
             var isActive=currentArea===areaKey&&typeof PC!=="undefined"&&PC.ep===i;
             return '<button type="button" data-side-cast="'+areaKey+':'+i+'"'+
               ' aria-current="'+!!isActive+'">'+pair[1]+
               '<span>'+esc(areaItemLabel(areaKey,i))+'</span></button>';
-          }).join("");
+          }).join("")+'</div>';
       }).join("")+'</div>';
   });
   /* pastas de plantas: sistema × com IA */
@@ -6335,6 +6410,13 @@ function renderSidebar(){
         ' aria-current="'+!!isActive+'">'+ico+
         '<span>'+esc(areaItemLabel("pratica",i))+'</span></button>';
     }).join("")+'</div>';
+  $("side-tree").querySelectorAll("[data-cast-group]").forEach(function(b){
+    b.addEventListener("click",function(){
+      var parts=b.dataset.castGroup.split(":");
+      openCastGroups[parts[0]][+parts[1]]=!openCastGroups[parts[0]][+parts[1]];
+      renderSidebar();syncSideTools();
+    });
+  });
   $("side-tree").querySelectorAll("[data-side-cast]").forEach(function(b){
     b.addEventListener("click",function(){
       closeDrawer();
@@ -6392,18 +6474,31 @@ function renderSidebar(){
 }
 function sideAllFoldersOpen(){
   return sideSectionsOpen&&openBpFolders.sistema&&openBpFolders.ia&&
-    MODULES.every(function(m,mi){return !!openFolders[mi]});
+    MODULES.every(function(m,mi){return !!openFolders[mi]})&&
+    CAST_GROUPS.every(function(g,gi){
+      return !!openCastGroups.video[gi]&&!!openCastGroups.audio[gi]});
 }
 function syncSideTools(){
   var h=$("side-collapse-h"),v=$("side-collapse-v");
   if(h){
+    var mobile=window.innerWidth<1024;
+    var drawer=document.body.classList.contains("drawer-open");
+    var hidden=document.body.classList.contains("sidebar-hidden");
     var rail=document.body.classList.contains("sidebar-rail");
-    h.setAttribute("aria-pressed",rail?"true":"false");
-    var hl=rail?L3("Expandir a barra lateral","Expand the sidebar",
-                   "Expandir la barra lateral")
-               :L3("Recolher a barra lateral (só ícones)",
-                   "Collapse the sidebar (icons only)",
-                   "Contraer la barra lateral (solo iconos)");
+    h.setAttribute("aria-pressed",
+      ((mobile&&drawer)||(!mobile&&rail))?"true":"false");
+    var hl=mobile
+      ?(drawer?L3("Fechar o menu das pastas","Close the folders menu",
+                  "Cerrar el menú de carpetas")
+              :L3("Abrir o menu das pastas","Open the folders menu",
+                  "Abrir el menú de carpetas"))
+      :hidden?L3("Mostrar a barra lateral","Show the sidebar",
+                 "Mostrar la barra lateral")
+      :rail?L3("Expandir a barra lateral","Expand the sidebar",
+               "Expandir la barra lateral")
+           :L3("Recolher a barra lateral (só ícones)",
+               "Collapse the sidebar (icons only)",
+               "Contraer la barra lateral (solo iconos)");
     h.setAttribute("aria-label",hl);h.title=hl;
   }
   if(v){
@@ -6419,62 +6514,122 @@ function syncSideTools(){
 function closeDrawer(){
   document.body.classList.remove("drawer-open");
   $("side-overlay").hidden=true;
+  syncSideTools();
+}
+/* v2.54.1: menu único de áreas no topo — mostra a área atual e
+   abre Aprender, Prática, Plantas, Videocast, Podcast e Resumos
+   (e o Início) para selecionar, em PT/EN/ES */
+function syncAreasMenu(){
+  var btn=$("top-areas");if(!btn)return;
+  var label=areaLabel(currentArea);
+  $("top-areas-label").textContent=label;
+  btn.setAttribute("aria-label",
+    L3("Áreas do site","Site areas","Áreas del sitio")+": "+label+" — "+
+    L3("abrir o menu de áreas","open the areas menu",
+       "abrir el menú de áreas"));
+  btn.title=L3("Áreas do site","Site areas","Áreas del sitio");
+  var menu=$("top-areas-menu");
+  if(menu)menu.setAttribute("aria-label",
+    L3("Áreas do site","Site areas","Áreas del sitio"));
+  document.querySelectorAll("[data-top-area]").forEach(function(b){
+    var on=b.dataset.topArea===currentArea;
+    b.setAttribute("aria-current",on?"true":"false");
+    var lab=b.querySelector("[data-top-area-label]");
+    if(lab)lab.textContent=areaLabel(b.dataset.topArea);
+    var chk=b.querySelector(".top-area-check");
+    if(chk)chk.textContent=on?"✓":"";
+  });
+}
+function closeAreasMenu(){
+  var m=$("top-areas-menu"),b=$("top-areas");
+  if(m)m.hidden=true;
+  if(b)b.setAttribute("aria-expanded","false");
 }
 function initSidebar(){
-  $("menu-btn").addEventListener("click",function(){
-    if(window.innerWidth>=1024){
-      document.body.classList.remove("sidebar-hidden");
-    }else{
-      document.body.classList.add("drawer-open");
-      $("side-overlay").hidden=false;
-    }
-  });
   $("side-close").addEventListener("click",function(){
-    if(window.innerWidth>=1024)document.body.classList.add("sidebar-hidden");
-    else closeDrawer();
+    if(window.innerWidth>=1024){
+      document.body.classList.add("sidebar-hidden");syncSideTools();
+    }else closeDrawer();
   });
   $("side-overlay").addEventListener("click",closeDrawer);
-  /* v2.54: ícone horizontal recolhe a barra para só ícones no
-     desktop e fecha o menu no celular; o vertical expande ou
-     recolhe todas as pastas (e as listas de cast/resumos/prática) */
+  /* v2.54.1: ícones no topo, junto do Rosetta Cloud — o horizontal
+     abre/fecha o menu das pastas no celular e recolhe a barra para
+     só ícones (ou a mostra de volta) no desktop; o vertical expande
+     ou recolhe todas as pastas e agrupamentos */
   $("side-collapse-h").addEventListener("click",function(){
-    if(window.innerWidth<1024){closeDrawer();return}
-    document.body.classList.toggle("sidebar-rail");
+    if(window.innerWidth<1024){
+      if(document.body.classList.contains("drawer-open"))closeDrawer();
+      else{
+        document.body.classList.add("drawer-open");
+        $("side-overlay").hidden=false;syncSideTools();
+      }
+      return;
+    }
+    if(document.body.classList.contains("sidebar-hidden"))
+      document.body.classList.remove("sidebar-hidden");
+    else document.body.classList.toggle("sidebar-rail");
     syncSideTools();
   });
   $("side-collapse-v").addEventListener("click",function(){
     var target=!sideAllFoldersOpen();
     MODULES.forEach(function(m,mi){openFolders[mi]=target});
     openBpFolders.sistema=target;openBpFolders.ia=target;
+    CAST_GROUPS.forEach(function(g,gi){
+      openCastGroups.video[gi]=target;openCastGroups.audio[gi]=target;});
     sideSectionsOpen=target;
     renderSidebar();syncSideTools();
   });
-  syncSideTools();
+  /* menu único de áreas: abre, seleciona, fecha fora/Esc, setas */
+  var areasBtn=$("top-areas"),areasMenu=$("top-areas-menu");
+  if(areasBtn&&areasMenu){
+    areasBtn.addEventListener("click",function(e){
+      e.stopPropagation();
+      var open=areasMenu.hidden;
+      areasMenu.hidden=!open;
+      areasBtn.setAttribute("aria-expanded",open?"true":"false");
+      if(open){
+        var cur=areasMenu.querySelector('[aria-current="true"]')||
+          areasMenu.querySelector("button");
+        if(cur)cur.focus();
+      }
+    });
+    areasMenu.querySelectorAll("[data-top-area]").forEach(function(b){
+      b.addEventListener("click",function(){
+        closeAreasMenu();closeDrawer();goArea(b.dataset.topArea);
+      });
+    });
+    areasMenu.addEventListener("keydown",function(e){
+      var items=Array.prototype.slice.call(
+        areasMenu.querySelectorAll("[data-top-area]"));
+      var idx=items.indexOf(document.activeElement);
+      if(e.key==="ArrowDown"||e.key==="ArrowUp"){
+        e.preventDefault();
+        var next=e.key==="ArrowDown"
+          ?items[(idx+1)%items.length]
+          :items[(idx-1+items.length)%items.length];
+        if(next)next.focus();
+      }else if(e.key==="Home"){e.preventDefault();items[0].focus()}
+      else if(e.key==="End"){
+        e.preventDefault();items[items.length-1].focus();
+      }else if(e.key==="Escape"){
+        closeAreasMenu();areasBtn.focus();
+      }
+    });
+    document.addEventListener("click",function(e){
+      if(!areasMenu.hidden&&!e.target.closest(".top-areas-wrap"))
+        closeAreasMenu();
+    });
+  }
+  syncSideTools();syncAreasMenu();
+  window.addEventListener("resize",syncSideTools);
   document.addEventListener("keydown",function(e){
-    if(e.key==="Escape"){closeDrawer();$("side-lang-menu").hidden=true}
+    if(e.key==="Escape"){closeDrawer();closeAreasMenu()}
   });
   $("side-progress").addEventListener("click",function(){
     closeDrawer();goView("curso");
   });
-  $("side-lang").addEventListener("click",function(e){
-    e.stopPropagation();
-    var menu=$("side-lang-menu");
-    menu.hidden=!menu.hidden;
-    this.setAttribute("aria-expanded",menu.hidden?"false":"true");
-  });
-  document.addEventListener("click",function(e){
-    if(!$("side-lang-menu").hidden&&!e.target.closest(".side-lang-wrap")){
-      $("side-lang-menu").hidden=true;
-      $("side-lang").setAttribute("aria-expanded","false");
-    }
-  });
-  document.querySelectorAll("#side-lang-menu button").forEach(function(b){
-    b.addEventListener("click",function(){
-      $("side-lang-menu").hidden=true;
-      applyLang(b.dataset.lang);
-    });
-  });
-  $("lang-select").addEventListener("change",function(){applyLang(this.value)});
+  $("lang-select").addEventListener("change",function(){
+    applyLang(this.value)});
 }
 function rcSafe(fn){try{fn()}catch(e){}}
 function applyLang(next){
@@ -7337,11 +7492,6 @@ function renderChromeLang(){
   setTheme(document.documentElement.dataset.theme==="dark"?"dark":"light");
   $("lang-select-label").textContent=L==="en"?"Language":"Idioma";
   $("lang-select").title=L==="en"?"Language":L==="es"?"Idioma":"Idioma";
-  $("top-grafo-label").textContent=
-    L==="en"?"Mind map":"Mapa mental";
-  $("top-grafo").setAttribute("aria-label",
-    L==="en"?"Mind map":"Mapa mental");
-  $("top-grafo").title=L==="en"?"Mind map":"Mapa mental";
   $("hm-cta3").textContent=
     L==="en"?"Mind map graph":L==="es"?"Mapa mental en grafo":"Mapa mental em grafo";
   $("hm-q1-tag").textContent="Cache · Redis / Valkey";
@@ -9444,6 +9594,37 @@ function pcCompareHTML(ep){
       }).join("")+rows+
     '</div><p class="pc-cmp-answer">'+esc(c.answer)+'</p></section>';
 }
+/* v2.54.1: quais temporadas estão expandidas — a Temporada 1 no ar
+   aberta; próximas da T1, Temporada 2 e 3 recolhidas, para a tela
+   nascer resumida. O estado sobrevive a trocar de episódio, de
+   idioma e de áudio/vídeo (renderPodcast reconstrói a página). */
+var PC_SEASONS_OPEN={s1:true,s1next:false,s2:false,s3:false};
+function pcSeasonToggleHTML(key,title,count,bodyId){
+  var open=!!PC_SEASONS_OPEN[key];
+  var label=(open?L3("Recolher","Collapse","Contraer")
+                 :L3("Expandir","Expand","Expandir"))+": "+title;
+  return '<button type="button" class="pc-season-toggle" data-pc-season="'+key+
+    '" aria-expanded="'+open+'" aria-controls="'+bodyId+
+    '" aria-label="'+esc(label)+'">'+
+    '<span class="pc-season-chev" aria-hidden="true">'+
+    '<svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>'+
+    '<span class="pc-season-title">'+title+'</span>'+
+    (count?'<span class="pc-season-count">'+count+" "+
+      L3("episódios","episodes","episodios")+'</span>':"")+
+    '</button>';
+}
+function pcSetSeason(key,open){
+  PC_SEASONS_OPEN[key]=!!open;
+  var btn=document.querySelector('[data-pc-season="'+key+'"]');
+  if(!btn)return;
+  btn.setAttribute("aria-expanded",open?"true":"false");
+  var t=btn.querySelector(".pc-season-title");
+  btn.setAttribute("aria-label",
+    (open?L3("Recolher","Collapse","Contraer")
+         :L3("Expandir","Expand","Expandir"))+": "+(t?t.textContent:""));
+  var body=$(btn.getAttribute("aria-controls"));
+  if(body)body.hidden=!open;
+}
 function renderPodcast(){
   var app=$("podcast-app");if(!app)return;
   var sugKeep=null;
@@ -9495,8 +9676,9 @@ function renderPodcast(){
           pcEpButtons(i,l.title)+'</article>';
       }).join("");
   }).join("");
-  function futureSeason(season,title,sub,status){
-    var cards=PODCAST_FUTURE.filter(function(f){return f.season===season}).map(function(f){
+  function futureSeason(season,key,bodyId,title,sub,status){
+    var items=PODCAST_FUTURE.filter(function(f){return f.season===season});
+    var cards=items.map(function(f){
       var l=f[lang]||f.pt;
       return '<article class="pc-future-card">'+
         '<span class="pc-tag">'+esc(l.tag)+'</span>'+
@@ -9509,8 +9691,12 @@ function renderPodcast(){
           L3("Quero esse episódio →","I want this episode →","Quiero este episodio →")+
         '</button></article>';
     }).join("");
-    return '<div class="pc-season-head"><h2>'+title+'</h2><p>'+sub+'</p></div>'+
-      '<div class="pc-future-grid">'+cards+'</div>';
+    return '<div class="pc-season-head"><h2>'+
+      pcSeasonToggleHTML(key,title,items.length,bodyId)+'</h2></div>'+
+      '<div class="pc-season-body" id="'+bodyId+'"'+
+      (PC_SEASONS_OPEN[key]?"":" hidden")+'>'+
+      '<p class="pc-season-sub">'+sub+'</p>'+
+      '<div class="pc-future-grid">'+cards+'</div></div>';
   }
   app.innerHTML=
     (isVideo?vcStageHTML(ep,loc,times):"")+
@@ -9603,12 +9789,16 @@ function renderPodcast(){
             }).join("")+'</div>'
           :"")+
       '</section>'+
-      '<section class="pc-panel" id="pc-season-1"><h2>'+
-        L3("Temporada 1 · os episódios","Season 1 · the episodes","Temporada 1 · los episodios")+
-        '</h2><div class="pc-eps">'+s1+'</div></section>'+
+      '<section class="pc-panel pc-season" id="pc-season-1"><h2>'+
+        pcSeasonToggleHTML("s1",
+          L3("Temporada 1 · os episódios","Season 1 · the episodes","Temporada 1 · los episodios"),
+          PODCAST_EPISODES.length,"pc-season-1-body")+
+        '</h2><div class="pc-season-body" id="pc-season-1-body"'+
+        (PC_SEASONS_OPEN.s1?"":" hidden")+'>'+
+        '<div class="pc-eps">'+s1+'</div></div></section>'+
     '</div>'+
     '<section id="pc-season-1-future">'+
-      futureSeason(1,
+      futureSeason(1,"s1next","pc-season-1-future-body",
         L3("Temporada 1 · próximos das pastas","Season 1 · next from the folders","Temporada 1 · próximos de las carpetas"),
         L3("Depois do rate limiter intercalado, a fila volta a Sistemas reais: o próximo episódio já está anotado, o feed social — em áudio e vídeo nos três idiomas. Nos Clássicos de entrevista, as notificações em escala esperam a vez.",
            "After the interleaved rate limiter, the queue returns to Real systems: the next episode is already noted, the social feed — in audio and video in all three languages. In Interview classics, notifications at scale await their turn.",
@@ -9616,7 +9806,7 @@ function renderPodcast(){
         L3("Planejado","Planned","Planeado"))+
     '</section>'+
     '<section id="pc-season-2">'+
-      futureSeason(2,
+      futureSeason(2,"s2","pc-season-2-body",
         L3("Temporada 2 · planejada","Season 2 · planned","Temporada 2 · planeada"),
         L3("Os próximos assuntos já estão escolhidos. Toque em “Quero esse episódio” para reforçar o pedido — ou sugira outro tema no fim da página.",
            "The next topics are already chosen. Tap “I want this episode” to back your pick — or suggest another theme at the end of the page.",
@@ -9624,7 +9814,7 @@ function renderPodcast(){
         L3("Planejado","Planned","Planeado"))+
     '</section>'+
     '<section id="pc-season-3">'+
-      futureSeason(3,
+      futureSeason(3,"s3","pc-season-3-body",
         L3("Temporada 3 · no radar","Season 3 · on the radar","Temporada 3 · en el radar"),
         L3("Assuntos mapeados para depois. A ordem pode mudar conforme as sugestões que chegarem.",
            "Topics mapped for later. The order may change with the suggestions that come in.",
@@ -10131,8 +10321,16 @@ function pcWire(){
       pcOpenRelated(pcEp().related[+b.dataset.pcRel]);
     });
   });
+  document.querySelectorAll("[data-pc-season]").forEach(function(b){
+    b.addEventListener("click",function(){
+      pcSetSeason(b.dataset.pcSeason,!PC_SEASONS_OPEN[b.dataset.pcSeason]);
+    });
+  });
   document.querySelectorAll("[data-pc-jump]").forEach(function(b){
     b.addEventListener("click",function(){
+      /* chip da temporada expande os itens dela antes de rolar */
+      var key={"pc-season-1":"s1","pc-season-2":"s2","pc-season-3":"s3"}[b.dataset.pcJump];
+      if(key)pcSetSeason(key,true);
       pcScrollTo($(b.dataset.pcJump));
     });
   });
@@ -10576,12 +10774,6 @@ function renderFeaturesLang(){
     "20 multiple-choice questions, 30 seconds each: direct translation, scenarios, traps and trade-offs. Score, level and error review at the end.",
     "20 preguntas de opción múltiple, 30 segundos cada: traducción directa, escenario, trampa y trade-off. Puntaje, nivel y revisión de errores al final.");
   $("hm-q4-go").textContent=L3("Começar o simulado →","Start the mock interview →","Empezar el simulado →");
-  $("top-video-label").textContent=L3("Vídeo","Video","Video");
-  $("top-audio-label").textContent=L3("Áudio","Audio","Audio");
-  $("top-video").setAttribute("aria-label",L3("Videocast: assistir aos episódios em vídeo","Videocast: watch the episodes in video","Videocast: ver los episodios en video"));
-  $("top-audio").setAttribute("aria-label",L3("Podcast: ouvir os episódios em áudio","Podcast: hear the episodes in audio","Podcast: escuchar los episodios en audio"));
-  $("top-video").title=L3("Videocast · vídeo","Videocast · video","Videocast · video");
-  $("top-audio").title=L3("Podcast · áudio","Podcast · audio","Podcast · audio");
   $("hm-cta4").textContent=L3("Assistir ao videocast","Watch the videocast","Ver el videocast");
   $("hm-cta5").textContent=L3("Ouvir o podcast","Hear the podcast","Escuchar el podcast");
   $("hm-q5-tag").textContent=L3("Videocast · Rosetta Cast em vídeo","Videocast · Rosetta Cast in video","Videocast · Rosetta Cast en video");
