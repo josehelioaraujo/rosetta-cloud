@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.58] — 2026-12-17
+
+### Added
+- Rosetta Cast episode **T1·E45 — Armazenamento tipo Drive: o arquivo inteiro, sem reenviar o arquivo inteiro**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, interleaved in the interview-classics folder: you edit one line in a two-gigabyte document, offline on a plane, on two laptops, and share it with the whole team. The whole design end to end: chunks with hash and dedup so only what changed travels, delta sync, metadata and versions as a tree of pointers, sync with a cursor and offline conflict without losing work, sharing and permissions a link does not replace, and presigned URL and multipart straight to object storage — with the piece for each role on AWS, Azure, and Google Cloud, and honesty that none of them sells the sync ready-made. Banner, search, folder map and word cloud updated. Season 1 now has 45 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.57] — 2026-12-17
 
 ### Added
