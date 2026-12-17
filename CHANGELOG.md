@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.59] — 2026-12-17
+
+### Added
+- Rosetta Cast episode **T1·E46 — Ranking em tempo real: milhões de pontos, um placar vivo**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, interleaved in the interview-classics folder: the match ends, points pour in and the board has to change at once for millions of players, without melting on the top 100. The whole design end to end: a sorted set for the top-K, your own position and your neighbors already ordered in logarithmic time, ties with a declared rule, day/week/season windows as their own keys, idempotent writes with anti-fraud before adding, sharding by league with a merge at the top, and rebuild by replaying the durable facts when memory falls — with the piece for each role on AWS, Azure, and Google Cloud (AWS ElastiCache, Azure Cache for Redis, and Google Memorystore for order; AWS DynamoDB/Aurora, Azure Cosmos DB/Azure SQL, and Google Firestore/Cloud Spanner for facts; AWS Kinesis/MSK, Azure Event Hubs, and Google Pub/Sub for the stream), and honesty that no cloud sells the leaderboard ready-made. Banner, search, folder map and word cloud updated. Season 1 now has 46 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.58] — 2026-12-17
 
 ### Added
