@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="pt-BR" data-theme="light">
+<html lang="pt-BR" data-theme="light" data-contrast="normal">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<script>document.documentElement.dataset.theme=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";</script>
+<script>document.documentElement.dataset.theme=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";try{var rcContrast=localStorage.getItem("rc-contrast");document.documentElement.dataset.contrast=(rcContrast==="strong"||rcContrast==="max"||rcContrast==="normal")?rcContrast:((window.matchMedia&&window.matchMedia("(prefers-contrast: more)").matches)?"strong":"normal");}catch(e){document.documentElement.dataset.contrast="normal"}</script>
 <script>
 /* Vercel Web Analytics: origem do visitante, páginas e episódios mais
    acessados, país e aparelho, no painel da conta Vercel do dono do site.
@@ -3194,16 +3194,153 @@ body[data-area="video"] .subnav,body[data-area="audio"] .subnav{display:none!imp
 .side-course-head .count{grid-column:2;margin-left:0}
 #side-close{grid-column:3;grid-row:1/span 2}
 @media print{.top-tool,.top-areas-wrap{display:none!important}}
+
+/* ================= v2.55.1: menu sem confusão + contraste =================
+   Rosetta Cloud e os ícones horizontal+vertical juntos na lateral,
+   logo acima de Equivalências. No topo, tudo alinhado à esquerda e
+   sempre visível: Início (menu de áreas), Buscar, idioma, contraste
+   e tema — inclusive no videocast e na página inicial. Textos
+   secundários mais escuros por padrão (WCAG) e botão de contraste
+   normal/forte/máximo ao lado do tema, com a escolha guardada. */
+:root{--muted:#454b3c;--line:#c6bda0;--aws:#b44a08;--green-deep:#3f6d27;
+  --side-bg:#efe9d6}
+html[data-theme="dark"]{--muted:#c3c9b4;--line:#4a543e;--ink:#f2eedd;
+  --side-bg:#1a2017}
+html[data-contrast="strong"]{--muted:#2e332a;--ink:#141812;--line:#a89d7d;
+  --teal:#075c4c;--teal-dark:#064e40;--aws:#a44a08;--azure:#0a5aa8;
+  --green-deep:#33541d;--side-bg:#eae2cb}
+html[data-theme="dark"][data-contrast="strong"]{--muted:#dfe3d0;
+  --ink:#f7f4e8;--line:#667257;--paper:#10130e;--paper2:#1c2218;
+  --card:#171c14;--teal:#63d6ba;--teal-dark:#7ff0d4;--aws:#f5a35c;
+  --azure:#7db9ec;--green-deep:#a8dd82;--side-bg:#141a11}
+html[data-contrast="max"]{--muted:#141812;--ink:#000;--line:#6f6650;
+  --paper:#fffdf4;--paper2:#f0ead6;--card:#fff;--teal:#064e40;
+  --teal-dark:#043c31;--aws:#8f3a05;--azure:#084a86;--green:#a9dd82;
+  --green-deep:#274a15;--lav:#d8d0f5;--pink:#f3c9bd;--amber:#f7dfa8;
+  --side-bg:#f5efdc}
+html[data-theme="dark"][data-contrast="max"]{--muted:#f0f0e6;--ink:#fff;
+  --line:#8a8a7a;--paper:#000;--paper2:#141414;--card:#0a0a0a;
+  --teal:#7ff0d4;--teal-dark:#a7f7e3;--aws:#ffb26b;--azure:#9fd0ff;
+  --green:#2f5c1e;--green-deep:#b9ec96;--lav:#2c2752;--pink:#4a2420;
+  --amber:#4a3a12;--dark:#000;--side-bg:#050505}
+html[data-contrast="max"] .topbar{background:var(--paper)}
+#sidebar,html[data-theme="dark"] #sidebar{background:var(--side-bg)}
+/* marca + ícones juntos, fixos no topo da lateral */
+.side-brand-row{position:sticky;top:0;z-index:6;display:flex;
+  align-items:center;gap:8px;margin:-18px -16px 14px;
+  padding:16px 16px 12px;background:var(--side-bg);
+  border-bottom:1.5px solid var(--line)}
+.side-brand-row .brand{flex:1 1 auto;min-width:0;font-size:18.5px;
+  white-space:nowrap;order:0;margin-right:0}
+.side-brand-row .side-tools{margin-left:auto;order:1}
+.side-course-head{grid-template-columns:auto minmax(0,1fr)}
+.side-course-head .count{font-weight:600}
+.side-folder .count,.side-cast-group .count{font-weight:600}
+/* topo: um grupo só, à esquerda, nada solto na direita */
+.topbar-in{max-width:none;margin:0;justify-content:flex-start;gap:8px;
+  flex-wrap:wrap;padding:8px 16px}
+.subnav-in{max-width:none;margin:0;justify-content:flex-start}
+.top-search{margin-left:0}
+.topbar .top-search,.topbar .lang-select-wrap,.topbar .theme-toggle,
+.topbar .contrast-toggle,
+body[data-area] .topbar .top-search,
+body[data-area] .topbar .lang-select-wrap,
+body[data-area] .topbar .theme-toggle,
+body[data-area] .topbar .contrast-toggle{display:inline-flex!important}
+.top-search{width:auto}
+.top-search #top-search-label,
+body[data-area] .topbar #top-search-label{display:inline}
+body[data-area="video"] .topbar-in{flex-wrap:wrap}
+/* botão de abrir as pastas: só quando a lateral não está à vista
+   (celular, ou desktop com a barra escondida) */
+#side-open{display:none;width:42px;height:42px;min-height:42px;flex:none;
+  border:1.5px solid var(--ink);background:var(--card);color:var(--ink);
+  border-radius:11px;box-shadow:2px 2px 0 var(--ink);
+  place-items:center;padding:0}
+#side-open svg{width:20px;height:20px;stroke:currentColor;fill:none;
+  stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+#side-open:hover{background:var(--paper2)}
+#side-open:focus-visible,.contrast-toggle:focus-visible{
+  outline:3px solid var(--teal);outline-offset:2px}
+@media (max-width:1023px){#side-open{display:grid}}
+@media (min-width:1024px){
+  body.sidebar-hidden #side-open{display:grid}
+  /* recolhida (só ícones): marca vira o símbolo, ícones empilham */
+  body.sidebar-rail .side-brand-row{flex-direction:column;
+    margin:-16px -10px 12px;padding:14px 10px 10px;gap:10px}
+  body.sidebar-rail .side-brand-row .brand{flex:none;padding:0;
+    justify-content:center}
+  body.sidebar-rail #brand-text{display:none}
+  body.sidebar-rail .side-tools{margin-left:0}
+}
+/* botão de contraste, ao lado do tema */
+.contrast-toggle{flex:none;align-items:center;gap:7px;min-height:42px;
+  border:1.5px solid var(--ink);background:var(--card);color:var(--ink);
+  border-radius:11px;box-shadow:2px 2px 0 var(--ink);padding:8px 11px;
+  font-weight:800;font-size:13.5px;cursor:pointer}
+.contrast-toggle:hover{background:var(--paper2)}
+.contrast-toggle svg{width:18px;height:18px;flex:none;stroke:currentColor;
+  fill:none;stroke-width:1.9}
+.contrast-toggle .ct-level{font-family:"IBM Plex Mono",monospace;
+  font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+  color:var(--muted)}
+.contrast-toggle[data-level="strong"]{background:var(--amber)}
+.contrast-toggle[data-level="max"]{background:var(--ink);color:var(--paper)}
+.contrast-toggle[data-level="max"] .ct-level{color:var(--paper)}
+/* forte/máximo: secundários ganham peso e os cinzas fixos somem */
+html[data-contrast="strong"] .side-lessons button,
+html[data-contrast="max"] .side-lessons button{color:var(--ink)}
+html[data-contrast="strong"] .anim-yaml .cm,
+html[data-contrast="strong"] .cli .cm,
+html[data-contrast="strong"] .cheat .cm,
+html[data-contrast="max"] .anim-yaml .cm,
+html[data-contrast="max"] .cli .cm,
+html[data-contrast="max"] .cheat .cm{color:#c3cdb6}
+html[data-contrast="max"] .side-folder .count,
+html[data-contrast="max"] .side-course-head .count,
+html[data-contrast="max"] .side-cast-group,
+html[data-contrast="max"] .side-sub,
+html[data-contrast="max"] .side-track-label{color:var(--ink);
+  font-weight:800}
+@media (min-width:681px) and (max-width:900px){.contrast-toggle .ct-label{display:none}}
+@media (max-width:680px){
+  .topbar-in{padding:7px 10px;gap:7px}
+  #side-open{order:1}
+  .top-areas-wrap{order:2;flex:1 1 130px;min-width:0}
+  #top-areas{width:100%;max-width:none;justify-content:space-between;
+    min-height:44px}
+  #top-areas-menu{left:-49px}
+  .top-search{order:3;min-height:44px}
+  .lang-select-wrap{order:4}
+  .lang-select-wrap select{min-height:44px}
+  .contrast-toggle{order:5;min-height:44px;font-size:13px;padding:8px 10px}
+  .theme-toggle{order:6;min-height:44px}
+  .top-share{order:7;width:44px;height:44px;min-height:44px}
+  body[data-area] .topbar .top-search{order:3}
+  body[data-area] .topbar .lang-select-wrap{order:4}
+  body[data-area] .topbar .contrast-toggle{order:5}
+  body[data-area] .topbar .theme-toggle{order:6}
+  .side-brand-row .brand{font-size:17px;gap:7px}
+  .side-brand-row .brand .mark{width:27px;height:27px}
+}
+@media print{#side-open,.contrast-toggle,.top-search,.lang-select-wrap,
+  .theme-toggle{display:none!important}}
 </style>
 </head>
 <body>
 
-<aside id="sidebar" aria-label="Equivalências AWS e Azure">
+<aside id="sidebar" aria-label="Pastas do Rosetta Cloud">
+  <div class="side-brand-row">
+    <button class="brand" id="brand-home" type="button" aria-label="Rosetta Cloud — página inicial"><span class="mark">⇄</span> <span id="brand-text">Rosetta <span class="hl">Cloud</span></span></button>
+    <span class="side-tools">
+      <button id="side-collapse-h" class="side-tool" type="button" aria-pressed="false" aria-label="Recolher a barra lateral (só ícones)" title="Recolher a barra lateral (só ícones)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9.5 4v16"/><path d="m15.5 9-3 3 3 3"/></svg></button>
+      <button id="side-collapse-v" class="side-tool" type="button" aria-pressed="false" aria-label="Expandir todas as pastas" title="Expandir todas as pastas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9.5 6-5.5 6 5.5"/><path d="m6 14.5 6 5.5 6-5.5"/></svg></button>
+    </span>
+  </div>
   <div class="side-course-head">
     <svg class="folder-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h5l2 2.5h8A1.5 1.5 0 0 1 21 9v8.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z" fill="#22271f"/></svg>
     <b id="side-course-title">Equivalências</b>
     <span class="count" id="side-course-count"></span>
-    <button id="side-close" type="button" aria-label="Fechar menu">✕</button>
   </div>
   <div id="side-tree" aria-label="Módulos e lições"></div>
   <button class="side-progress" id="side-progress" type="button">
@@ -3228,15 +3365,13 @@ body[data-area="video"] .subnav,body[data-area="audio"] .subnav{display:none!imp
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.55 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.55.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
 </aside>
 <div id="side-overlay" hidden></div>
 
 <header class="topbar">
   <div class="topbar-in">
-    <button id="side-collapse-h" class="side-tool top-tool" type="button" aria-pressed="false" aria-label="Recolher a barra lateral (só ícones)" title="Recolher a barra lateral (só ícones)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9.5 4v16"/><path d="m15.5 9-3 3 3 3"/></svg></button>
-    <button class="brand" id="brand-home" type="button" aria-label="Rosetta Cloud — página inicial"><span class="mark">⇄</span> <span id="brand-text">Rosetta <span class="hl">Cloud</span></span></button>
-    <button id="side-collapse-v" class="side-tool top-tool" type="button" aria-pressed="false" aria-label="Expandir todas as pastas" title="Expandir todas as pastas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9.5 6-5.5 6 5.5"/><path d="m6 14.5 6 5.5 6-5.5"/></svg></button>
+    <button id="side-open" type="button" aria-expanded="false" aria-controls="sidebar" aria-label="Abrir o menu das pastas" title="Abrir o menu das pastas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h5l2 2.5h8A1.5 1.5 0 0 1 21 9v8.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/></svg></button>
     <div class="top-areas-wrap">
       <button id="top-areas" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="top-areas-menu" aria-label="Áreas do site: Início — abrir o menu de áreas" title="Áreas do site"><span id="top-areas-label">Início</span><span class="top-areas-chev" aria-hidden="true">⌄</span></button>
       <div id="top-areas-menu" hidden role="menu" aria-label="Áreas do site">
@@ -3250,7 +3385,6 @@ body[data-area="video"] .subnav,body[data-area="audio"] .subnav{display:none!imp
       </div>
     </div>
     <button class="top-search" id="top-search" type="button" aria-label="Busca global (Ctrl+K)" title="Busca global (Ctrl+K)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.6-4.6"/></svg><span id="top-search-label">Buscar</span></button>
-    <button class="top-share" id="top-share" type="button" aria-label="Copiar link desta página" title="Copiar link desta página"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7.1 0l2.4-2.4a5 5 0 1 0-7.1-7.1L11 5.9"/><path d="M14 10a5 5 0 0 0-7.1 0L4.5 12.4a5 5 0 1 0 7.1 7.1L13 18.1"/></svg></button>
     <span class="lang-select-wrap">
       <label class="sr-only" for="lang-select" id="lang-select-label">Idioma</label>
       <select id="lang-select" aria-label="Idioma / Language / Idioma" title="Idioma / Language / Idioma">
@@ -3259,6 +3393,11 @@ body[data-area="video"] .subnav,body[data-area="audio"] .subnav{display:none!imp
         <option value="es">ES</option>
       </select><span class="lang-chev" aria-hidden="true">⌄</span>
     </span>
+    <button class="contrast-toggle" id="contrast-toggle" type="button" data-level="normal" aria-label="Contraste do texto: Normal — toque para mudar" title="Contraste do texto: Normal — toque para mudar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17z" fill="currentColor" stroke="none"/></svg>
+      <span class="ct-label" id="contrast-label">Contraste</span>
+      <span class="ct-level" id="contrast-level">Normal</span>
+    </button>
     <button class="theme-toggle" id="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Tema escuro" title="Tema: claro ou escuro">
       <span class="th-name" id="theme-toggle-label">Tema</span>
       <span class="theme-track" aria-hidden="true">
@@ -3267,6 +3406,7 @@ body[data-area="video"] .subnav,body[data-area="audio"] .subnav{display:none!imp
         <span class="theme-knob"></span>
       </span>
     </button>
+    <button class="top-share" id="top-share" type="button" aria-label="Copiar link desta página" title="Copiar link desta página"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7.1 0l2.4-2.4a5 5 0 1 0-7.1-7.1L11 5.9"/><path d="M14 10a5 5 0 0 0-7.1 0L4.5 12.4a5 5 0 1 0 7.1 7.1L13 18.1"/></svg></button>
   </div>
   <div class="subnav"><div class="subnav-in" id="subnav" aria-label="Dentro desta área"></div></div>
 </header>
@@ -3281,7 +3421,7 @@ body[data-area="video"] .subnav,body[data-area="audio"] .subnav{display:none!imp
       <div>
         <div class="hm-kicker-row">
           <span class="pill green" id="hm-kicker">Um tradutor entre nuvens</span>
-          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.55 · em evolução contínua <span aria-hidden="true">›</span></button>
+          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.55.1 · em evolução contínua <span aria-hidden="true">›</span></button>
         </div>
         <h1 id="hm-title">Você não precisa reaprender a nuvem.<br>Só <span class="a">traduzir</span> <span class="z">os nomes</span>.</h1>
         <p class="hm-lead" id="hm-lead">O <b>Rosetta Cloud</b> é um projeto de estudos que coloca os serviços da <b>AWS</b>, da <b>Azure</b> e do <b>Google Cloud</b> lado a lado: o mesmo bloco de construção, com o nome que ele tem em cada nuvem. O propósito é simples — quem já conhece uma nuvem não deveria começar do zero na outra, e quem está começando deveria aprender o <b>conceito uma vez</b> e ganhar os outros nomes de quebra.</p>
@@ -4131,7 +4271,7 @@ body[data-area="video"] .subnav,body[data-area="audio"] .subnav{display:none!imp
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, três nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button></span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.55 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.55.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a><br><a href="https://www.linkedin.com/in/helio-andrade-b8b5517/" target="_blank" rel="noopener">LinkedIn · linkedin.com/in/helio-andrade-b8b5517</a></span>
   </footer>
 </main>
@@ -4164,16 +4304,16 @@ body[data-area="video"] .subnav,body[data-area="audio"] .subnav{display:none!imp
   </div>
 </dialog>
 
-<script src="assets/data/equivalencias.js?v=2.55"></script>
-<script src="assets/data/estrutura.js?v=2.55"></script>
-<script src="assets/data/system-design.js?v=2.55"></script>
-<script src="assets/data/episodios.js?v=2.55"></script>
-<script src="assets/data/videocast.js?v=2.55"></script>
-<script src="assets/data/changelog.js?v=2.55"></script>
-<script src="assets/data/i18n.js?v=2.55"></script>
+<script src="assets/data/equivalencias.js?v=2.55.1"></script>
+<script src="assets/data/estrutura.js?v=2.55.1"></script>
+<script src="assets/data/system-design.js?v=2.55.1"></script>
+<script src="assets/data/episodios.js?v=2.55.1"></script>
+<script src="assets/data/videocast.js?v=2.55.1"></script>
+<script src="assets/data/changelog.js?v=2.55.1"></script>
+<script src="assets/data/i18n.js?v=2.55.1"></script>
 <script>
 "use strict";
-/* Dados separados em assets/data/*.js (v2.55): scripts clássicos carregados antes deste, definindo os mesmos globais (LESSONS, SD, PODCAST_EPISODES, CHANGELOG, traduções...). Sem módulos, sem framework, sem backend. */
+/* Dados separados em assets/data/*.js (v2.55.1): scripts clássicos carregados antes deste, definindo os mesmos globais (LESSONS, SD, PODCAST_EPISODES, CHANGELOG, traduções...). Sem módulos, sem framework, sem backend. */
 
 
 
@@ -6299,7 +6439,7 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.55 · Changelog","version 2.55 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.55.1 · Changelog","version 2.55.1 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   var langSel=$("lang-select");if(langSel)langSel.value=lang;
@@ -6479,7 +6619,21 @@ function sideAllFoldersOpen(){
       return !!openCastGroups.video[gi]&&!!openCastGroups.audio[gi]});
 }
 function syncSideTools(){
-  var h=$("side-collapse-h"),v=$("side-collapse-v");
+  var h=$("side-collapse-h"),v=$("side-collapse-v"),op=$("side-open");
+  var brand=$("brand-home");
+  if(brand)brand.setAttribute("aria-label","Rosetta Cloud — "+
+    L3("página inicial","home page","página de inicio"));
+  var sb=$("sidebar");
+  if(sb)sb.setAttribute("aria-label",
+    L3("Pastas do Rosetta Cloud","Rosetta Cloud folders",
+       "Carpetas de Rosetta Cloud"));
+  if(op){
+    var opLabel=L3("Abrir o menu das pastas","Open the folders menu",
+                   "Abrir el menú de carpetas");
+    op.setAttribute("aria-expanded",
+      document.body.classList.contains("drawer-open")?"true":"false");
+    op.setAttribute("aria-label",opLabel);op.title=opLabel;
+  }
   if(h){
     var mobile=window.innerWidth<1024;
     var drawer=document.body.classList.contains("drawer-open");
@@ -6546,16 +6700,23 @@ function closeAreasMenu(){
   if(b)b.setAttribute("aria-expanded","false");
 }
 function initSidebar(){
-  $("side-close").addEventListener("click",function(){
-    if(window.innerWidth>=1024){
-      document.body.classList.add("sidebar-hidden");syncSideTools();
-    }else closeDrawer();
-  });
   $("side-overlay").addEventListener("click",closeDrawer);
-  /* v2.54.1: ícones no topo, junto do Rosetta Cloud — o horizontal
-     abre/fecha o menu das pastas no celular e recolhe a barra para
-     só ícones (ou a mostra de volta) no desktop; o vertical expande
-     ou recolhe todas as pastas e agrupamentos */
+  /* v2.55.1: Rosetta Cloud e os ícones horizontal+vertical juntos
+     na lateral, acima de Equivalências — o horizontal fecha a
+     gaveta no celular e recolhe a barra para só ícones no desktop;
+     o vertical expande ou recolhe todas as pastas. No topo, o
+     botão das pastas só aparece quando a lateral não está à vista. */
+  var sideOpen=$("side-open");
+  if(sideOpen)sideOpen.addEventListener("click",function(){
+    if(window.innerWidth<1024){
+      document.body.classList.add("drawer-open");
+      $("side-overlay").hidden=false;syncSideTools();
+    }else{
+      document.body.classList.remove("sidebar-hidden");syncSideTools();
+    }
+  });
+  var brandHome=$("brand-home");
+  if(brandHome)brandHome.addEventListener("click",closeDrawer);
   $("side-collapse-h").addEventListener("click",function(){
     if(window.innerWidth<1024){
       if(document.body.classList.contains("drawer-open"))closeDrawer();
@@ -7486,8 +7647,35 @@ function setTheme(mode){
       :L3("Tema claro ligado — toque para escuro","Light theme on — tap for dark","Tema claro activado: toca para oscuro"));
   }
 }
+var CONTRAST_LEVELS=["normal","strong","max"];
+function contrastLevel(){
+  var v=document.documentElement.dataset.contrast;
+  return CONTRAST_LEVELS.indexOf(v)>=0?v:"normal";
+}
+function syncContrast(){
+  var btn=$("contrast-toggle");if(!btn)return;
+  var lv=contrastLevel();
+  var full=lv==="strong"?L3("Forte","Strong","Fuerte")
+          :lv==="max"?L3("Máximo","Maximum","Máximo")
+          :L3("Normal","Normal","Normal");
+  var short=lv==="max"?L3("Máx","Max","Máx"):full;
+  $("contrast-label").textContent=
+    L3("Contraste","Contrast","Contraste");
+  $("contrast-level").textContent=short;
+  btn.dataset.level=lv;
+  var label=L3("Contraste do texto: ","Text contrast: ",
+               "Contraste del texto: ")+full+
+    L3(" — toque para mudar"," — tap to change"," — toca para cambiar");
+  btn.setAttribute("aria-label",label);btn.title=label;
+}
+function setContrast(lv){
+  document.documentElement.dataset.contrast=lv;
+  try{localStorage.setItem("rc-contrast",lv)}catch(e){}
+  syncContrast();
+}
 function renderChromeLang(){
   var L=lang;
+  syncContrast();
   $("theme-toggle-label").textContent=L==="en"?"Theme":"Tema";
   setTheme(document.documentElement.dataset.theme==="dark"?"dark":"light");
   $("lang-select-label").textContent=L==="en"?"Language":"Idioma";
@@ -7519,6 +7707,11 @@ function initTheme(){
   $("theme-toggle").addEventListener("click",function(){
     themeManual=true;
     setTheme(document.documentElement.dataset.theme==="dark"?"light":"dark");
+  });
+  var contrastBtn=$("contrast-toggle");
+  if(contrastBtn)contrastBtn.addEventListener("click",function(){
+    var i=CONTRAST_LEVELS.indexOf(contrastLevel());
+    setContrast(CONTRAST_LEVELS[(i+1)%CONTRAST_LEVELS.length]);
   });
   if(window.matchMedia){
     var mq=window.matchMedia("(prefers-color-scheme: dark)");

@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.55.1] — 2026-12-17
+
+### Changed
+- Menu without the confusion, and text you can actually read. The Rosetta Cloud label moved to the left sidebar, right above the Equivalences folder, with the horizontal and vertical expand/collapse icons together beside it (on the phone they live inside the folders drawer). The top bar is aligned to the left with nothing loose on the right: Home (the areas menu), Search, language, contrast and theme are always visible — on the home page and while watching the videocast too. Secondary text (counts, descriptions, search results) is darker by default in both light and dark themes, and a new Contrast button beside the theme cycles normal → strong → maximum for anyone who has trouble seeing, remembered for the next visits, in PT-BR, EN and ES. Content and counters preserved: 57 equivalences, 201 lessons and 42 episodes.
+
 ## [2.55] — 2026-12-17
 
 ### Added
