@@ -1,6 +1,6 @@
 # Rosetta Cloud
 
-**Version 2.53** · **Versão 2.53** · [Changelog](CHANGELOG.md)
+**Version 2.54** · **Versão 2.54** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
@@ -131,13 +131,13 @@ The full interface and course content are available in **English**, **Português
 ## Tech stack
 
 - **HTML, CSS, and vanilla JavaScript** — no framework, no build step.
-- A single self-contained `index.html`, so the site is fast, portable, and easy to host anywhere.
+- A light `index.html` (HTML, CSS, and the app logic) plus the course data split into classic scripts under `assets/data/` (`equivalencias.js`, `estrutura.js`, `system-design.js`, `episodios.js`, `videocast.js`, `changelog.js`, `i18n.js`), loaded before the main script — still no framework, no modules, and no backend, and each file stays well under hosting upload limits.
 - Animated diagrams built with CSS/SVG-style blocks and request packets, respecting `prefers-reduced-motion`.
 - Responsive layout: fixed course sidebar on desktop, drawer navigation on mobile.
 
 ## Run it locally
 
-Clone the repository and open `index.html`, or serve it with any static server:
+Clone the repository and serve it with any static server (the data files under `assets/data/` are loaded by `index.html`, so serve the folder rather than opening the file alone):
 
 ```bash
 git clone https://github.com/josehelioaraujo/rosetta-cloud.git
@@ -319,7 +319,7 @@ cd rosetta-cloud
 python3 -m http.server 8000
 ```
 
-Depois abra `http://localhost:8000`. Não há build: é um único `index.html` com HTML, CSS e JavaScript.
+Depois abra `http://localhost:8000`. Não há build nem framework: um `index.html` leve (HTML, CSS e a lógica) carrega os dados do curso de scripts clássicos em `assets/data/` (`equivalencias.js`, `estrutura.js`, `system-design.js`, `episodios.js`, `videocast.js`, `changelog.js`, `i18n.js`) — sem módulos e sem backend.
 
 ## Roadmap
 

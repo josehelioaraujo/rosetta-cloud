@@ -3,6 +3,13 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.54] — 2026-12-16
+
+### Changed
+- Infrastructure release, no new episode (57 equivalences, 201 lessons, 41 episodes): the course data moved out of the single `index.html` into classic scripts under `assets/data/` (`equivalencias.js`, `estrutura.js`, `system-design.js`, `episodios.js`, `videocast.js`, `changelog.js`, `i18n.js`), loaded before the main script and defining the same globals — no modules, no framework, no backend. The index dropped from about 5.2 MB to under 1 MB, so publishing no longer hits the ~5 MB upload limit.
+- Two folder icons in the sidebar: the horizontal one collapses the sidebar to icons only (on mobile it closes the menu), and the vertical one expands or collapses every folder at once, keeping the screen concise.
+- Clicking a sidebar, course, or search item now opens that exact subject on screen — cache opens cache — instead of landing on the concepts folder; switching episode or language also stops the previous audio right away.
+
 ## [2.53] — 2026-12-16
 
 ### Added
