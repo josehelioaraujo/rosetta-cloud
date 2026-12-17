@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.57] — 2026-12-17
+
+### Added
+- Rosetta Cast episode **T1·E44 — Cache distribuído: a resposta guardada perto, sem virar mentira**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, interleaved in the interview-classics folder: the viral product page takes a hundred thousand requests a minute and the database melts answering the same question. The whole design end to end: cache-aside and hit ratio, consistent hashing with virtual nodes to rebalance without starting over, replication and failover when a node falls, hot key and cache stampede when everyone wants the same key, TTL with jitter and invalidation without races, and LRU/LFU eviction when memory fills — with the piece for each role on AWS, Azure, and Google Cloud (AWS ElastiCache, Azure Cache for Redis, and Google Memorystore), and honesty that none of them sells your invalidation policy ready-made. Banner, search, folder map and word cloud updated. Season 1 now has 44 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.56] — 2026-12-17
 
 ### Added
