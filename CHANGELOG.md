@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.56] — 2026-12-17
+
+### Added
+- Rosetta Cast episode **T1·E43 — Gerador de IDs únicos: milhões por segundo, nenhum repetido**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, interleaved in the interview-classics folder: every order, photo and message needs a name that never repeats, with hundreds of machines creating at once. The whole design end to end: random UUIDv4 against UUIDv7 and ULID with time up front, the 64-bit Snowflake with timestamp, worker and sequence — 4,096 IDs per millisecond per worker — clock skew and rollback met with waiting or refusal instead of silent duplication, workers leased with expiry, order saving the B-tree index without creating the hot shard, and time and volume leakage separating a sortable internal ID from an opaque public identifier — with the piece for each role on AWS, Azure, and Google Cloud (generator on AWS Lambda/ECS/EKS, Azure Functions/Container Apps/AKS, and Google Cloud Run/GKE; worker lease on AWS DynamoDB, Azure Cosmos DB, and Google Firestore; database on AWS Aurora PostgreSQL, Azure SQL Database, and Google Cloud SQL/Spanner), and honesty that no cloud sells a ready-made Snowflake. Banner, search, folder map and word cloud updated. Season 1 now has 43 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.55.1] — 2026-12-17
 
 ### Changed
