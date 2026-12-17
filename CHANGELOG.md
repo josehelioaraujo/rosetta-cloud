@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.60] — 2026-12-17
+
+### Added
+- Rosetta Cast episode **T1·E47 — Métricas e logs em escala: o sistema que enxerga o sistema**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, interleaved in the interview-classics folder: ten thousand servers spitting signals every few seconds and, at three in the morning, one question — what changed, where and since when. The whole design end to end: an agent with a buffer collecting by push and pull, early aggregation with cardinality under control, a time-partitioned TSDB, tiered retention with downsampling that preserves the peak, structured logs with an inverted index and symptom alerts with burn rate — with the piece for each role on AWS, Azure, and Google Cloud (AWS CloudWatch with AWS CloudWatch Logs and AWS CloudWatch Alarms, Azure Monitor with Azure Log Analytics and Azure Application Insights, and Google Cloud Monitoring with Google Cloud Logging; AWS CloudWatch Agent, Azure Monitor Agent, and Google Ops Agent collecting; AWS Managed Service for Prometheus, Azure Monitor managed Prometheus, and Google Managed Service for Prometheus for those who already speak Prometheus), and honesty that none of them designs your signal policy for you. Banner, search, folder map and word cloud updated. Season 1 now has 47 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.59] — 2026-12-17
 
 ### Added
