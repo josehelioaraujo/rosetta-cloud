@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.66] — 2026-12-18
+
+### Added
+- Rosetta Cast episode **T1·E53 — Bolsa de valores: preço justo, fila justa, microssegundos**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, closing the interview-classics folder: two orders arrive almost together and one executes while the other waits. The whole design end to end: order book with price-time FIFO priority, limit and market orders, a single-threaded matching engine per asset fed by a deterministic sequencer, journal and WAL with replay to recover without losing or duplicating a trade, market data fan-out over multicast and websocket with snapshot and delta, pre-trade risk and kill switch, clearing and settlement off the hot path and latency measured at p99 — with the piece for each role on AWS, Azure, and Google Cloud (engine near the market on AWS EC2 or AWS EKS, Azure VMs or Azure AKS, Google Compute Engine or Google GKE; events on AWS MSK or AWS Kinesis, Azure Event Hubs, Google Cloud Pub/Sub or managed Kafka; accounts on AWS DynamoDB, Azure Cosmos DB, Google Cloud Firestore), and honesty that no cloud sells matching ready-made. Banner, search, folder map and word cloud updated. Season 1 now has 53 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.65] — 2026-12-18
 
 ### Added
