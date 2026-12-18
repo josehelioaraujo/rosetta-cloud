@@ -1,4 +1,4 @@
-/* Rosetta Cloud — dados (v2.64). Script clássico carregado antes do script principal do index.html; define os mesmos globais de antes, sem módulos/framework/backend. */
+/* Rosetta Cloud — dados (v2.65). Script clássico carregado antes do script principal do index.html; define os mesmos globais de antes, sem módulos/framework/backend. */
 var AREAS={
   inicio:{label:"Início",items:[
     {view:"inicio",label:"O projeto"}]},
@@ -75,7 +75,8 @@ var AREAS={
     {view:"podcast",label:"T1·E48 Clássicos de entrevista · Web crawler",episode:47,mode:"video"},
     {view:"podcast",label:"T1·E49 Clássicos de entrevista · Proximidade tipo Yelp",episode:48,mode:"video"},
     {view:"podcast",label:"T1·E50 Sistemas reais · Feed social",episode:49,mode:"video"},
-     {view:"podcast",label:"T1·E51 Sistemas reais · Corridas tipo Uber",episode:50,mode:"video"}]},
+     {view:"podcast",label:"T1·E51 Sistemas reais · Corridas tipo Uber",episode:50,mode:"video"},
+     {view:"podcast",label:"T1·E52 Sistemas reais · Streaming de vídeo",episode:51,mode:"video"}]},
   audio:{label:"Podcast · áudio",items:[
     {view:"podcast",label:"T1·E1 Mensageria com Kafka",episode:0,mode:"audio"},
     {view:"podcast",label:"T1·E2 Blueprint de delivery",episode:1,mode:"audio"},
@@ -126,7 +127,8 @@ var AREAS={
     {view:"podcast",label:"T1·E48 Clássicos de entrevista · Web crawler",episode:47,mode:"audio"},
     {view:"podcast",label:"T1·E49 Clássicos de entrevista · Proximidade tipo Yelp",episode:48,mode:"audio"},
     {view:"podcast",label:"T1·E50 Sistemas reais · Feed social",episode:49,mode:"audio"},
-     {view:"podcast",label:"T1·E51 Sistemas reais · Corridas tipo Uber",episode:50,mode:"audio"}]},
+     {view:"podcast",label:"T1·E51 Sistemas reais · Corridas tipo Uber",episode:50,mode:"audio"},
+     {view:"podcast",label:"T1·E52 Sistemas reais · Streaming de vídeo",episode:51,mode:"audio"}]},
   resumos:{label:"Resumos",items:[
     {view:"mapa",label:"Mapa das 3 nuvens"},
     {view:"grafo",label:"Mapa mental"},{view:"pastas-mapa",label:"Mapa mental das pastas"},{view:"gof-mapa",label:"Mapa mental GoF"},{view:"nuvem-palavras",label:"Nuvem de palavras"},
@@ -164,7 +166,7 @@ var CAST_GROUPS=[
  {label:["Princípios de engenharia de software","Software engineering principles","Principios de ingeniería de software"],eps:[24,25,26,27]},
  {label:["Leis da engenharia de software","Software engineering laws","Leyes de la ingeniería de software"],eps:[28,29,30,31]},
  {label:["Observabilidade e auditoria","Observability and auditing","Observabilidad y auditoría"],eps:[32,33,34]},
- {label:["Sistemas reais","Real systems","Sistemas reales"],eps:[1,35,36,37,49,50]},
+ {label:["Sistemas reais","Real systems","Sistemas reales"],eps:[1,35,36,37,49,50,51]},
  {label:["Clássicos de entrevista","Interview classics","Clásicos de entrevista"],eps:[38,39,40,41,42,43,44,45,46,47,48]},
  {label:["SRE · ferramentas, deploy e confiabilidade","SRE · tools, deploy and reliability","SRE · herramientas, despliegue y confiabilidad"],eps:[23]}
 ];
@@ -386,12 +388,12 @@ var PLANTAS=[
   blocks:[
    {role:"Upload",what:"O vídeo original sobe direto, sem passar pela aplicação.",aws:"S3",azure:"Blob Storage"},
    {role:"Fila de processamento",what:"Cada vídeo novo vira um trabalho na fila.",aws:"SQS",azure:"Service Bus"},
-   {role:"Transcodificação",what:"Workers geram as versões 360p, 720p, 1080p.",aws:"EKS (workers)",azure:"AKS (workers)"},
+   {role:"Transcodificação",what:"A ladder de resoluções e bitrates, fatiada em segmentos HLS/DASH com manifest.",aws:"Elemental MediaConvert",azure:"ffmpeg em Container Apps"},
    {role:"Vídeos prontos",what:"Os pedaços do vídeo, guardados por chave.",aws:"S3",azure:"Blob Storage"},
    {role:"CDN",what:"Entrega os pedaços de um ponto perto de quem assiste.",aws:"CloudFront",azure:"Front Door"},
    {role:"Login e assinatura",what:"Quem pode assistir o quê, sem guardar senha.",aws:"Cognito",azure:"Entra External ID"},
    {role:"Catálogo",what:"Título, duração e onde cada versão mora.",aws:"RDS / DynamoDB",azure:"Azure SQL / Cosmos DB"}],
-  decisions:["Vídeo é arquivo, não dado de banco: o banco guarda só o catálogo e os endereços.","Transcodificar é trabalho pesado e demorado: fila + workers que escalam e depois somem.","Quem assiste nunca fala com a origem: a CDN entrega os pedaços e absorve o pico do lançamento."],
+  decisions:["Vídeo é arquivo, não dado de banco: o banco guarda só o catálogo e os endereços.","Transcodificar é trabalho pesado e demorado: fila + workers que escalam e depois somem. Na Azure, o Media Services foi aposentado: ffmpeg próprio ou parceiro.","Quem assiste nunca fala com a origem: a CDN entrega os pedaços e absorve o pico do lançamento."],
   watch:["Upload grande precisa de retomada (multipart), senão qualquer queda recomeça do zero.","Versão nova do mesmo vídeo pede nome novo ou invalidação na CDN (trilha bônus).","Custo mora na saída de dados: cache longo na borda é o que mantém a conta sob controle."]},
  {name:"Sistema de pagamentos",title:"Sistema de pagamentos que não cobra duas vezes",
   sub:"Cartão, Pix e boleto entrando pelo mesmo cano: a cobrança precisa ser rápida para o cliente e impossível de duplicar — mesmo com clique duplo, retry e queda no meio do caminho.",
