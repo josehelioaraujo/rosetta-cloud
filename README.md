@@ -1,6 +1,6 @@
 # Rosetta Cloud
 
-**Version 2.62** · **Versão 2.62** · [Changelog](CHANGELOG.md)
+**Version 2.62.1** · **Versão 2.62.1** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
@@ -180,7 +180,7 @@ An Obsidian-style interactive graph shows all 57 equivalences at once, with serv
 
 ## Word cloud
 
-Rosetta Cloud, literally: a **word cloud** of curated terms — Kafka, Kubernetes, Saga, JWT, canary, Terraform, test pyramid, least surprise, design for failure, non-goals, timebox, WORM, hash chain, RED/USE metrics, masking, runbook, p99, FinOps, and the like, with no generic filler words. Term size follows how often it really appears in the content, including each episode interview cheat sheet, and color follows the theme. Click a word to list where it occurs — lessons, audio and video episodes, and blueprints — then click an item to jump straight to that subject. It lives on the home page and under Cheat sheets, in PT-BR, EN, and ES; the home cloud keeps SOLID, Conway's Law, cardinality, and non-repudiation visible.
+Rosetta Cloud, literally: a **word cloud** of curated terms — Kafka, Kubernetes, Saga, JWT, canary, Terraform, test pyramid, least surprise, design for failure, non-goals, timebox, WORM, hash chain, RED/USE metrics, masking, runbook, p99, FinOps, and the like, with no generic filler words. Term size follows how often it really appears in the content, including each episode interview cheat sheet, and color follows the theme. Click a word and the page scrolls to a highlighted panel listing where it occurs — lessons, audio and video episodes, and blueprints — then click an item to jump straight to that subject. It lives on the home page and under Cheat sheets, in PT-BR, EN, and ES; the home cloud keeps SOLID, Conway's Law, cardinality, and non-repudiation visible.
 
 ## Light / Dark theme and concept folders
 

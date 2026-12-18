@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.62.1] — 2026-12-18
+
+### Fixed
+- Word-cloud navigation now makes the next step obvious: tapping a word on the home page or under Cheat sheets always scrolls to the occurrence panel and highlights it briefly, with guidance to choose a lesson, episode, or blueprint. Before, when the top of the panel was already partly visible — especially on a phone — the page might not move, making the tap look as if nothing had happened. Clicking an occurrence still opens that exact subject. Counts unchanged at 57 equivalences, 201 lessons, and 49 episodes.
+
 ## [2.62] — 2026-12-18
 
 ### Added

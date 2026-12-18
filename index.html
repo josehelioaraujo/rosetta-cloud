@@ -3325,6 +3325,41 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
 }
 @media print{#side-open,.contrast-toggle,.top-search,.lang-select-wrap,
   .theme-toggle{display:none!important}}
+
+/* ================= v2.62.1.1: nuvem leva até as ocorrências =================
+   Toque numa palavra (home ou Resumos) e a tela rola sempre até o painel
+   de ocorrências, que acende por um instante com a instrução do próximo
+   passo. Antes, se o topo do painel já aparecia um pouco na tela, nada
+   rolava — no iPhone parecia que o toque não tinha feito nada. */
+.wc-panel{scroll-margin-top:110px}
+.wc-panel-selected{border:1.5px solid var(--ink);
+  box-shadow:4px 4px 0 var(--ink);outline:none}
+.wc-panel-selected:focus-visible{outline:3px solid var(--teal);
+  outline-offset:3px}
+@keyframes wc-flash{
+  0%{background:var(--green);box-shadow:0 0 0 5px var(--green),4px 4px 0 var(--ink)}
+  100%{background:var(--paper);box-shadow:4px 4px 0 var(--ink)}}
+.wc-panel.wc-flash{animation:wc-flash 1.6s ease-out 1}
+.wc-next-step{display:flex;align-items:center;gap:10px;margin:14px 0 2px;
+  border:1.5px solid var(--ink);border-radius:13px;background:var(--green);
+  color:var(--ink);padding:11px 14px;font-size:15px;line-height:1.5;
+  font-weight:700}
+.wc-next-step .wc-next-arrow{flex:none;width:30px;height:30px;
+  border:1.5px solid var(--ink);border-radius:50%;background:var(--card);
+  display:grid;place-items:center;font-weight:900;font-size:17px}
+.wc-next-step b{font-weight:900}
+.wc-item .wc-go-arrow{flex:none;font-size:22px;font-weight:900;
+  line-height:1;color:var(--muted);margin-top:6px}
+.wc-item:hover .wc-go-arrow,.wc-item:focus-visible .wc-go-arrow{color:var(--ink)}
+@media (max-width:680px){
+  .wc-panel{scroll-margin-top:176px}
+  .wc-next-step{font-size:14.5px;padding:10px 12px}
+  .wc-item{min-height:56px}
+  .wc-ep .wc-ep-btns button{min-height:44px}
+}
+@media (prefers-reduced-motion:reduce){
+  .wc-panel.wc-flash{animation:none;background:var(--green)}
+}
 </style>
 </head>
 <body>
@@ -3365,7 +3400,7 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.62 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.62.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
 </aside>
 <div id="side-overlay" hidden></div>
 
@@ -3421,7 +3456,7 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
       <div>
         <div class="hm-kicker-row">
           <span class="pill green" id="hm-kicker">Um tradutor entre nuvens</span>
-          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.62 · em evolução contínua <span aria-hidden="true">›</span></button>
+          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.62.1 · em evolução contínua <span aria-hidden="true">›</span></button>
         </div>
         <h1 id="hm-title">Você não precisa reaprender a nuvem.<br>Só <span class="a">traduzir</span> <span class="z">os nomes</span>.</h1>
         <p class="hm-lead" id="hm-lead">O <b>Rosetta Cloud</b> é um projeto de estudos que coloca os serviços da <b>AWS</b>, da <b>Azure</b> e do <b>Google Cloud</b> lado a lado: o mesmo bloco de construção, com o nome que ele tem em cada nuvem. O propósito é simples — quem já conhece uma nuvem não deveria começar do zero na outra, e quem está começando deveria aprender o <b>conceito uma vez</b> e ganhar os outros nomes de quebra.</p>
@@ -4271,7 +4306,7 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, três nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button></span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.62 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.62.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a><br><a href="https://www.linkedin.com/in/helio-andrade-b8b5517/" target="_blank" rel="noopener">LinkedIn · linkedin.com/in/helio-andrade-b8b5517</a></span>
   </footer>
 </main>
@@ -4304,16 +4339,16 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
   </div>
 </dialog>
 
-<script src="assets/data/equivalencias.js?v=2.62"></script>
-<script src="assets/data/estrutura.js?v=2.62"></script>
-<script src="assets/data/system-design.js?v=2.62"></script>
-<script src="assets/data/episodios.js?v=2.62"></script>
-<script src="assets/data/videocast.js?v=2.62"></script>
-<script src="assets/data/changelog.js?v=2.62"></script>
-<script src="assets/data/i18n.js?v=2.62"></script>
+<script src="assets/data/equivalencias.js?v=2.62.1"></script>
+<script src="assets/data/estrutura.js?v=2.62.1"></script>
+<script src="assets/data/system-design.js?v=2.62.1"></script>
+<script src="assets/data/episodios.js?v=2.62.1"></script>
+<script src="assets/data/videocast.js?v=2.62.1"></script>
+<script src="assets/data/changelog.js?v=2.62.1"></script>
+<script src="assets/data/i18n.js?v=2.62.1"></script>
 <script>
 "use strict";
-/* Dados separados em assets/data/*.js (v2.62): scripts clássicos carregados antes deste, definindo os mesmos globais (LESSONS, SD, PODCAST_EPISODES, CHANGELOG, traduções...). Sem módulos, sem framework, sem backend. */
+/* Dados separados em assets/data/*.js (v2.62.1): scripts clássicos carregados antes deste, definindo os mesmos globais (LESSONS, SD, PODCAST_EPISODES, CHANGELOG, traduções...). Sem módulos, sem framework, sem backend. */
 
 
 
@@ -6439,7 +6474,7 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.62 · Changelog","version 2.62 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.62.1 · Changelog","version 2.62.1 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   var langSel=$("lang-select");if(langSel)langSel.value=lang;
@@ -13689,7 +13724,7 @@ function wcLegendHTML(){
         esc(wcThemeLabel(ti))+'</button>';
     }).join("")+'</div>';
 }
-function wcCloudHTML(limit){
+function wcCloudHTML(limit,panelId){
   var all=wcData().terms.slice()
     .sort(function(a,b){return b.mentions-a.mentions});
   var terms=all;
@@ -13709,8 +13744,14 @@ function wcCloudHTML(limit){
     return '<button type="button" class="wc-word wc-t'+t.theme+
       (WC.theme!=null&&WC.theme!==t.theme?" wc-dim":"")+
       '" style="--s:'+s+';font-weight:'+w+'" data-wc-term="'+t.slug+
-      '" aria-pressed="'+(WC.sel===t.slug)+'" title="'+
-      esc(wcLabel(t)+" · "+wcMentionsText(t))+'">'+
+      '" aria-pressed="'+(WC.sel===t.slug)+'"'+
+      (panelId?' aria-controls="'+panelId+'"':"")+' title="'+
+      esc(wcLabel(t)+" · "+wcMentionsText(t)+" · "+L3(
+        "toque para ver as ocorrências","tap to see where it appears",
+        "toca para ver dónde aparece"))+'" aria-label="'+
+      esc(wcLabel(t)+" · "+wcMentionsText(t)+" · "+L3(
+        "toque para ver as ocorrências","tap to see where it appears",
+        "toca para ver dónde aparece"))+'">'+
       esc(wcLabel(t))+'</button>';
   }).join("")+'</div>';
 }
@@ -13725,23 +13766,31 @@ function wcItemHTML(place){
     return '<div class="wc-ep"><b>'+esc(it.title)+'</b><small>'+
       esc(it.sub)+' · ×'+place.count+'</small>'+
       '<div class="wc-ep-btns">'+
-      '<button type="button" data-wc-go="video:'+it.i+'">▶ '+
+      '<button type="button" data-wc-go="video:'+it.i+'" aria-label="'+
+        esc(L3("Abrir o vídeo de ","Open the video of ",
+               "Abrir el video de ")+it.title)+'">▶ '+
         L3("Vídeo","Video","Video")+'</button>'+
-      '<button type="button" data-wc-go="audio:'+it.i+'">🎧 '+
+      '<button type="button" data-wc-go="audio:'+it.i+'" aria-label="'+
+        esc(L3("Abrir o áudio de ","Open the audio of ",
+               "Abrir el audio de ")+it.title)+'">🎧 '+
         L3("Áudio","Audio","Audio")+'</button>'+
       '</div></div>';
   }
   return '<button type="button" class="wc-item" data-wc-go="'+
-    it.kind+':'+it.i+'"><span class="wc-kind">'+esc(wcKindLabel(it))+
+    it.kind+':'+it.i+'" aria-label="'+
+    esc(L3("Abrir ","Open ","Abrir ")+it.title)+'">'+
+    '<span class="wc-kind">'+esc(wcKindLabel(it))+
     '</span><span class="wc-main"><b>'+esc(it.title)+'</b><small>'+
     esc(it.sub)+'</small></span><span class="wc-x" title="'+
     esc(L3("menções neste lugar","mentions in this place",
-           "menciones en este lugar"))+'">×'+place.count+'</span></button>';
+           "menciones en este lugar"))+'">×'+place.count+'</span>'+
+    '<span class="wc-go-arrow" aria-hidden="true">›</span></button>';
 }
-function wcPanelHTML(){
+function wcPanelHTML(panelId){
   var t=WC.sel?wcTerm(WC.sel):null;
   if(!t){
-    return '<div class="wc-panel"><p class="wc-hint">'+L3(
+    return '<div class="wc-panel"'+(panelId?' id="'+panelId+'"':"")+
+      '><p class="wc-hint">'+L3(
       "Toque numa palavra — <b>Kafka</b>, <b>cache</b>, <b>SOLID</b>, <b>Lei de Conway</b>, <b>cardinalidade</b>, <b>ledger</b> — e veja <b>onde ela aparece</b>: as lições, os episódios em áudio e vídeo e os blueprints que falam dela. Toque num lugar da lista e você cai direto no assunto.",
       "Tap a word — <b>Kafka</b>, <b>cache</b>, <b>SOLID</b>, <b>Conway's Law</b>, <b>cardinality</b>, <b>ledger</b> — and see <b>where it appears</b>: the lessons, the audio and video episodes and the blueprints that talk about it. Tap a place in the list and you land right on the topic.",
       "Toca una palabra — <b>Kafka</b>, <b>caché</b>, <b>SOLID</b>, <b>Ley de Conway</b>, <b>cardinalidad</b>, <b>ledger</b> — y mira <b>dónde aparece</b>: las lecciones, los episodios en audio y video y los planos que hablan de ella. Toca un lugar de la lista y caes directo en el tema.")+
@@ -13758,13 +13807,24 @@ function wcPanelHTML(){
      places:t.places.filter(function(p){return p.item.kind==="planta"})}
   ].filter(function(g){return g.places.length});
   var cap=8;
-  return '<div class="wc-panel">'+
+  return '<div class="wc-panel wc-panel-selected" tabindex="-1"'+
+    (panelId?' id="'+panelId+'"':"")+' aria-label="'+
+    esc(L3("Ocorrências de ","Where ","Dónde aparece ")+wcLabel(t)+
+      L3(": toque numa ocorrência para abrir o assunto exato",
+         " appears: tap a place to open the exact topic",
+         ": toca una aparición para abrir el tema exacto"))+'">'+
     '<div class="wc-panel-head"><h3 class="wc-t'+t.theme+'">'+
       esc(wcLabel(t))+'</h3>'+
       '<span class="wc-count"><b>'+esc(wcMentionsText(t))+'</b> · '+
       esc(wcThemeLabel(t.theme))+'</span>'+
       '<button type="button" class="wc-clear" data-wc-clear="1">'+
       L3("Limpar","Clear","Limpiar")+'</button></div>'+
+    '<p class="wc-next-step" role="status">'+
+      '<span class="wc-next-arrow" aria-hidden="true">↓</span><span>'+L3(
+        "<b>Agora toque numa ocorrência abaixo</b> para abrir o <b>assunto exato</b> — a lição, o episódio em vídeo ou áudio, ou o blueprint.",
+        "<b>Now tap a place below</b> to open the <b>exact topic</b> — the lesson, the video or audio episode, or the blueprint.",
+        "<b>Ahora toca una aparición abajo</b> para abrir el <b>tema exacto</b>: la lección, el episodio en video o audio, o el plano.")+
+      '</span></p>'+
     '<div class="wc-groups">'+groups.map(function(g){
       var open=!!WC.expanded[g.id];
       var shown=open?g.places:g.places.slice(0,cap);
@@ -13793,9 +13853,11 @@ function wcWire(root){
       renderWordCloud();
       if(currentItem&&currentItem.view==="nuvem-palavras"&&
          typeof syncHash==="function")syncHash();
-      var again=root.querySelector('[data-wc-term="'+slug+'"]');
-      if(again)again.focus({preventScroll:true});
-      if(WC.sel)wcScrollPanel(root);
+      if(WC.sel){wcScrollPanel(root)}
+      else{
+        var again=root.querySelector('[data-wc-term="'+slug+'"]');
+        if(again)again.focus({preventScroll:true});
+      }
     });
   });
   root.querySelectorAll("[data-wc-theme]").forEach(function(b){
@@ -13835,14 +13897,30 @@ function wcWire(root){
   });
 }
 function wcScrollPanel(root){
-  var panel=root.querySelector(".wc-panel");
+  var panel=root.querySelector(".wc-panel-selected")||
+    root.querySelector(".wc-panel");
   if(!panel)return;
-  var r=panel.getBoundingClientRect();
-  if(r.top>window.innerHeight-140||r.bottom<120){
-    panel.scrollIntoView({block:"start",
-      behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches
-        ?"auto":"smooth"});
-  }
+  /* foco no painel (leitor de tela e teclado caem nas ocorrências),
+     sem deixar o navegador rolar por conta própria no iPhone */
+  try{panel.focus({preventScroll:true})}catch(e){panel.focus()}
+  panel.classList.remove("wc-flash");
+  void panel.offsetWidth;
+  panel.classList.add("wc-flash");
+  window.setTimeout(function(){panel.classList.remove("wc-flash")},1800);
+  var reduced=window.matchMedia(
+    "(prefers-reduced-motion: reduce)").matches;
+  /* rola sempre — mesmo se o topo do painel já aparecia um pouco —
+     parando logo abaixo do cabeçalho fixo, seja qual for a altura
+     dele no aparelho */
+  window.requestAnimationFrame(function(){
+    window.requestAnimationFrame(function(){
+      var header=document.querySelector(".topbar");
+      var offset=(header?header.offsetHeight:0)+12;
+      var y=panel.getBoundingClientRect().top+window.scrollY-offset;
+      window.scrollTo({top:Math.max(0,y),
+        behavior:reduced?"auto":"smooth"});
+    });
+  });
 }
 function renderHomeCloud(){
   var box=$("hm-cloud");if(!box)return;
@@ -13852,10 +13930,10 @@ function renderHomeCloud(){
       "Rosetta Cloud, literalmente: uma nuvem de palavras",
       "Rosetta Cloud, literally: a word cloud",
       "Rosetta Cloud, literalmente: una nube de palabras")+'</h2><p>'+L3(
-      "Se o nome é <b>Cloud</b>, que seja nuvem de verdade. Só entraram <b>termos que fazem sentido</b> — <b>Kafka</b>, <b>Saga</b>, <b>JWT</b>, <b>canary</b>, <b>bounded context</b>, <b>SOLID</b>, <b>Lei de Conway</b>, <b>cardinalidade</b>, <b>não repúdio</b>, <b>ledger</b> —, nada de palavra genérica. O <b>tamanho</b> é a quantidade de <b>menções reais</b> nas lições, nos episódios e nos blueprints, e a <b>cor</b> é o tema. Toque numa palavra e veja onde ela aparece.",
-      "If the name is <b>Cloud</b>, let it be a real cloud. Only <b>terms that mean something</b> made it in — <b>Kafka</b>, <b>Saga</b>, <b>JWT</b>, <b>canary</b>, <b>bounded context</b>, <b>SOLID</b>, <b>Conway's Law</b>, <b>cardinality</b>, <b>non-repudiation</b>, <b>ledger</b> — no generic words. <b>Size</b> is the number of <b>real mentions</b> across lessons, episodes and blueprints, and <b>color</b> is the theme. Tap a word and see where it appears.",
-      "Si el nombre es <b>Cloud</b>, que sea nube de verdad. Solo entraron <b>términos que tienen sentido</b> — <b>Kafka</b>, <b>Saga</b>, <b>JWT</b>, <b>canary</b>, <b>bounded context</b>, <b>SOLID</b>, <b>Ley de Conway</b>, <b>cardinalidad</b>, <b>no repudio</b>, <b>ledger</b> —, nada de palabra genérica. El <b>tamaño</b> es la cantidad de <b>menciones reales</b> en las lecciones, los episodios y los planos, y el <b>color</b> es el tema. Toca una palabra y mira dónde aparece.")+
-    '</p>'+wcLegendHTML()+wcCloudHTML(54)+wcPanelHTML()+
+      "Se o nome é <b>Cloud</b>, que seja nuvem de verdade. Só entraram <b>termos que fazem sentido</b> — <b>Kafka</b>, <b>Saga</b>, <b>JWT</b>, <b>canary</b>, <b>bounded context</b>, <b>SOLID</b>, <b>Lei de Conway</b>, <b>cardinalidade</b>, <b>não repúdio</b>, <b>ledger</b> —, nada de palavra genérica. O <b>tamanho</b> é a quantidade de <b>menções reais</b> nas lições, nos episódios e nos blueprints, e a <b>cor</b> é o tema. <b>Toque numa palavra</b>: a tela rola até as <b>ocorrências</b> dela; aí <b>toque numa ocorrência</b> para abrir o <b>assunto exato</b>.",
+      "If the name is <b>Cloud</b>, let it be a real cloud. Only <b>terms that mean something</b> made it in — <b>Kafka</b>, <b>Saga</b>, <b>JWT</b>, <b>canary</b>, <b>bounded context</b>, <b>SOLID</b>, <b>Conway's Law</b>, <b>cardinality</b>, <b>non-repudiation</b>, <b>ledger</b> — no generic words. <b>Size</b> is the number of <b>real mentions</b> across lessons, episodes and blueprints, and <b>color</b> is the theme. <b>Tap a word</b>: the screen scrolls to <b>where it appears</b>; then <b>tap a place</b> to open the <b>exact topic</b>.",
+      "Si el nombre es <b>Cloud</b>, que sea nube de verdad. Solo entraron <b>términos que tienen sentido</b> — <b>Kafka</b>, <b>Saga</b>, <b>JWT</b>, <b>canary</b>, <b>bounded context</b>, <b>SOLID</b>, <b>Ley de Conway</b>, <b>cardinalidad</b>, <b>no repudio</b>, <b>ledger</b> —, nada de palabra genérica. El <b>tamaño</b> es la cantidad de <b>menciones reales</b> en las lecciones, los episodios y los planos, y el <b>color</b> es el tema. <b>Toca una palabra</b>: la pantalla baja hasta <b>dónde aparece</b>; después <b>toca una aparición</b> para abrir el <b>tema exacto</b>.")+
+    '</p>'+wcLegendHTML()+wcCloudHTML(54,"wc-panel-home")+wcPanelHTML("wc-panel-home")+
     '<button type="button" class="wc-open-full" data-wc-open-full="1">'+
     L3("Abrir a nuvem inteira em Resumos →",
        "Open the whole cloud under Cheat sheets →",
@@ -13869,11 +13947,11 @@ function renderCloudPage(){
     L3("Resumos · nuvem de palavras","Cheat sheets · word cloud",
        "Resúmenes · nube de palabras")+'</span><h2>'+
     L3("Nuvem de palavras","Word cloud","Nube de palabras")+'</h2><p>'+L3(
-      "O <b>Rosetta Cloud</b> tem uma nuvem de verdade: <b>"+total+" termos escolhidos a dedo</b> — mensageria, arquitetura, protocolos, segurança, SRE, leis da engenharia, observabilidade e auditoria — e <b>nenhuma palavra genérica</b>. O <b>tamanho</b> de cada palavra vem das <b>menções reais</b> no texto das lições, na transcrição dos episódios e nos blueprints, no idioma selecionado; a <b>cor</b> é o tema, e tocar num tema na legenda acende só ele. <b>Clique numa palavra</b> para listar onde ela aparece — lições, episódios em <b>áudio e vídeo</b> e blueprints — e clique num lugar para ir direto ao assunto. Cada palavra tem link próprio, para compartilhar: <b>#/nuvem-de-palavras/kafka</b>.",
-      "<b>Rosetta Cloud</b> has a real cloud: <b>"+total+" hand-picked terms</b> — messaging, architecture, protocols, security, SRE, software laws, observability and auditing — and <b>no generic words</b>. Each word's <b>size</b> comes from its <b>real mentions</b> in the lesson text, the episode transcripts and the blueprints, in the selected language; <b>color</b> is the theme, and tapping a theme in the legend lights up only that one. <b>Click a word</b> to list where it appears — lessons, <b>audio and video</b> episodes and blueprints — and click a place to go straight to the topic. Every word has its own shareable link: <b>#/nuvem-de-palavras/kafka</b>.",
-      "El <b>Rosetta Cloud</b> tiene una nube de verdad: <b>"+total+" términos elegidos a dedo</b> — mensajería, arquitectura, protocolos, seguridad, SRE, leyes de la ingeniería, observabilidad y auditoría — y <b>ninguna palabra genérica</b>. El <b>tamaño</b> de cada palabra viene de las <b>menciones reales</b> en el texto de las lecciones, en la transcripción de los episodios y en los planos, en el idioma seleccionado; el <b>color</b> es el tema, y tocar un tema en la leyenda enciende solo ese. <b>Haz clic en una palabra</b> para listar dónde aparece — lecciones, episodios en <b>audio y video</b> y planos — y haz clic en un lugar para ir directo al tema. Cada palabra tiene su propio enlace para compartir: <b>#/nuvem-de-palavras/kafka</b>.")+
-    '</p></div><div class="wc-card">'+wcLegendHTML()+wcCloudHTML(0)+
-    wcPanelHTML()+'</div>'+
+      "O <b>Rosetta Cloud</b> tem uma nuvem de verdade: <b>"+total+" termos escolhidos a dedo</b> — mensageria, arquitetura, protocolos, segurança, SRE, leis da engenharia, observabilidade e auditoria — e <b>nenhuma palavra genérica</b>. O <b>tamanho</b> de cada palavra vem das <b>menções reais</b> no texto das lições, na transcrição dos episódios e nos blueprints, no idioma selecionado; a <b>cor</b> é o tema, e tocar num tema na legenda acende só ele. <b>Clique numa palavra</b> e a tela rola até as <b>ocorrências</b> dela — lições, episódios em <b>áudio e vídeo</b> e blueprints; aí <b>clique numa ocorrência</b> para ir direto ao <b>assunto exato</b>. Cada palavra tem link próprio, para compartilhar: <b>#/nuvem-de-palavras/kafka</b>.",
+      "<b>Rosetta Cloud</b> has a real cloud: <b>"+total+" hand-picked terms</b> — messaging, architecture, protocols, security, SRE, software laws, observability and auditing — and <b>no generic words</b>. Each word's <b>size</b> comes from its <b>real mentions</b> in the lesson text, the episode transcripts and the blueprints, in the selected language; <b>color</b> is the theme, and tapping a theme in the legend lights up only that one. <b>Click a word</b> and the screen scrolls to <b>where it appears</b> — lessons, <b>audio and video</b> episodes and blueprints; then <b>click a place</b> to go straight to the <b>exact topic</b>. Every word has its own shareable link: <b>#/nuvem-de-palavras/kafka</b>.",
+      "El <b>Rosetta Cloud</b> tiene una nube de verdad: <b>"+total+" términos elegidos a dedo</b> — mensajería, arquitectura, protocolos, seguridad, SRE, leyes de la ingeniería, observabilidad y auditoría — y <b>ninguna palabra genérica</b>. El <b>tamaño</b> de cada palabra viene de las <b>menciones reales</b> en el texto de las lecciones, en la transcripción de los episodios y en los planos, en el idioma seleccionado; el <b>color</b> es el tema, y tocar un tema en la leyenda enciende solo ese. <b>Haz clic en una palabra</b> y la pantalla baja hasta <b>dónde aparece</b>: lecciones, episodios en <b>audio y video</b> y planos; después <b>haz clic en una aparición</b> para ir directo al <b>tema exacto</b>. Cada palabra tiene su propio enlace para compartir: <b>#/nuvem-de-palavras/kafka</b>.")+
+    '</p></div><div class="wc-card">'+wcLegendHTML()+wcCloudHTML(0,"wc-panel-page")+
+    wcPanelHTML("wc-panel-page")+'</div>'+
     '<div class="note" style="margin-top:18px">'+L3(
       "<b>Como ler a nuvem:</b> palavra grande é palavra que o site repete em muitos lugares — <b>cache</b> e <b>Kafka</b> moram em dezenas de lições, episódios e blueprints. Palavra pequena não é menos importante: <b>bounded context</b> e <b>Strangler Fig</b> aparecem pouco porque são assuntos de nicho, com lição e episódio próprios. O <b>×N</b> em cada lugar da lista é quantas vezes o termo é mencionado ali.",
       "<b>How to read the cloud:</b> a big word is one the site repeats in many places — <b>cache</b> and <b>Kafka</b> live in dozens of lessons, episodes and blueprints. A small word is not less important: <b>bounded context</b> and <b>Strangler Fig</b> appear rarely because they are niche topics, with their own lesson and episode. The <b>×N</b> on each place in the list is how many times the term is mentioned there.",
