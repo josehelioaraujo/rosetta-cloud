@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.66.1] — 2026-12-18
+
+### Added
+- Discreet trilingual links to the companion [Mapa das Equivalências — Três Nuvens](https://mapa-equivalencias-tres-nuvens.vercel.app) from the equivalence table, the three-cloud map, and the footer, so visitors can open the visual map and download its PDFs. Counts unchanged at 57 equivalences, 201 lessons, and 53 episodes.
+
 ## [2.66] — 2026-12-18
 
 ### Added

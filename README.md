@@ -1,10 +1,12 @@
 # Rosetta Cloud
 
-**Version 2.66** · **Versão 2.66** · [Changelog](CHANGELOG.md)
+**Version 2.66.1** · **Versão 2.66.1** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
 > **Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)**
+>
+> **Equivalence map with downloadable PDFs: [mapa-equivalencias-tres-nuvens.vercel.app](https://mapa-equivalencias-tres-nuvens.vercel.app)**
 
 **Rosetta Cloud** is an interactive, trilingual (English / Português / Español) course about **equivalent cloud services** on **AWS**, **Microsoft Azure**, and **Google Cloud** — 57 equivalences, 201 lessons, and 13 blueprints — side by side, step by step, with animated diagrams. System design is the bonus track: how those services come together to build a real system in each cloud.
 
