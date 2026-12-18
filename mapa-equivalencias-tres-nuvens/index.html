@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Mapa das Equivalências — Três Nuvens</title>
+<meta name="description" content="As 57 equivalências de serviços entre AWS, Azure e Google Cloud, pelo conceito. Site e PDF completo de Hélio Andrade, criador do Rosetta Cloud.">
+<style>
+:root{--bg:#f4f6f9;--surface:#fff;--ink:#101828;--muted:#344054;--line:#cbd5e1;--navy:#0b2a4a;--navy2:#123f6b;--aws:#9a3412;--awsbg:#fff3e8;--azure:#075985;--azurebg:#e8f3fc;--gcp:#166534;--gcpbg:#e9f7ee;--accent:#0b2a4a;--focus:#b45309}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--surface:#131e30;--ink:#f8fafc;--muted:#dbe4f0;--line:#3b4c63;--navy:#0e2c4d;--aws:#fdba74;--awsbg:#3a2413;--azure:#7dd3fc;--azurebg:#123047;--gcp:#86efac;--gcpbg:#14301f;--accent:#7dd3fc;--focus:#fbbf24}}
+body.hc{--bg:#fff;--surface:#fff;--ink:#000;--muted:#111;--line:#111;--aws:#7c2d12;--azure:#003a5c;--gcp:#064e1f;--awsbg:#fff;--azurebg:#fff;--gcpbg:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:var(--accent)}:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+button,input,select{min-height:44px;font:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+.hero{background:linear-gradient(150deg,var(--navy),var(--navy2));color:#fff;padding:44px 0 36px}
+.kicker{letter-spacing:.14em;font-size:.78rem;font-weight:700;text-transform:uppercase;color:#bfdbfe;margin:0 0 10px}
+h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.08;margin:0 0 14px;max-width:16ch}
+.lead{font-size:clamp(1.02rem,2.6vw,1.25rem);color:#e2e8f0;max-width:62ch;margin:0 0 24px}
+.heroGrid{display:grid;grid-template-columns:1.5fr 1fr;gap:28px;align-items:end}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:14px}
+.stat b{display:block;font-size:1.7rem;line-height:1}.stat span{color:#dbeafe;font-size:.9rem}
+.dl{display:inline-flex;align-items:center;gap:10px;background:#f59e0b;color:#1c1005;font-weight:800;text-decoration:none;padding:15px 22px;border-radius:14px;font-size:1.05rem;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.dl:hover{background:#fbbf24}.dlNote{color:#dbeafe;font-size:.92rem;margin:10px 0 0}
+.dlNote code{color:#fff;font-size:.86em;overflow-wrap:anywhere}
+.dlRow{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.dlOpen{display:inline-flex;align-items:center;gap:8px;background:transparent;color:#fff;font-weight:700;text-decoration:none;padding:14px 20px;border-radius:14px;border:2px solid rgba(255,255,255,.65);font-size:1.02rem}
+.dlOpen:hover{border-color:#fff;background:rgba(255,255,255,.12)}
+.dl[aria-busy="true"]{opacity:.75;pointer-events:none}
+#dlToast{position:fixed;left:16px;right:16px;bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:20;max-width:560px;margin:0 auto;background:var(--navy);color:#fff;border:1.5px solid rgba(255,255,255,.5);border-radius:14px;padding:14px 18px;font-weight:600;box-shadow:0 12px 32px rgba(0,0,0,.4)}
+#dlToast[hidden]{display:none}
+section{padding:34px 0 6px}h2{font-size:clamp(1.4rem,4vw,2rem);margin:0 0 8px}
+.sub{color:var(--muted);max-width:70ch;margin:0 0 18px}
+.read{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.read article,.chap{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
+.read h3{margin:0 0 6px;font-size:1.05rem}.read p{margin:0;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.legend span{font-weight:700;padding:8px 14px;border-radius:999px;border:1.5px solid}
+.lg-aws{color:var(--aws);background:var(--awsbg);border-color:var(--aws)}
+.lg-azure{color:var(--azure);background:var(--azurebg);border-color:var(--azure)}
+.lg-gcp{color:var(--gcp);background:var(--gcpbg);border-color:var(--gcp)}
+.chaps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.chap b{display:block}.chap span{color:var(--muted);font-size:.92rem}
+.tools{position:sticky;top:0;z-index:5;background:var(--bg);padding:16px 0 12px;border-bottom:1px solid var(--line)}
+.toolRow{display:flex;gap:10px;flex-wrap:wrap}
+.search{flex:1 1 260px;padding:11px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink)}
+select{padding:11px;border:1.5px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink)}
+.hcBtn{padding:11px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-weight:700;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600;min-height:40px}
+.chip[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.count{font-weight:700;margin:18px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;padding-bottom:10px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.cardTop{display:flex;justify-content:space-between;gap:10px;align-items:start}
+.cat{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.num{color:var(--muted);font-weight:700}
+.card h3{margin:0;font-size:1.12rem;line-height:1.3}
+.what{margin:0;color:var(--muted)}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.svc div{border-radius:12px;padding:11px;border:1.5px solid}
+.svc small{display:block;font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:.7rem}
+.svc b{display:block;margin:3px 0;line-height:1.25;overflow-wrap:anywhere}
+.svc span{font-size:.85rem;color:var(--muted);display:block;line-height:1.35}
+.s-aws{background:var(--awsbg);border-color:var(--aws)}.s-aws small{color:var(--aws)}
+.s-azure{background:var(--azurebg);border-color:var(--azure)}.s-azure small{color:var(--azure)}
+.s-gcp{background:var(--gcpbg);border-color:var(--gcp)}.s-gcp small{color:var(--gcp)}
+.svc .dash b{font-size:1.3rem}
+body[data-focus="aws"] .s-azure,body[data-focus="aws"] .s-gcp,body[data-focus="azure"] .s-aws,body[data-focus="azure"] .s-gcp,body[data-focus="gcp"] .s-aws,body[data-focus="gcp"] .s-azure{opacity:.45}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.links a{text-decoration:none;font-weight:700;border:1.5px solid var(--line);padding:9px 13px;border-radius:10px;min-height:42px;display:inline-flex;align-items:center;background:var(--surface)}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:16px;padding:28px;text-align:center;color:var(--muted)}
+.author{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+.author h2{margin-bottom:4px}.author p{color:var(--muted);margin:4px 0}
+footer{color:var(--muted);font-size:.92rem;padding:30px 0 44px}
+@media(max-width:820px){.heroGrid,.read,.chaps,.grid{grid-template-columns:1fr}.svc{grid-template-columns:1fr}.author{grid-template-columns:1fr}.stats{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:520px){.stats{grid-template-columns:repeat(2,1fr)}.dl,.dlOpen{width:100%;justify-content:center;text-align:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<style>
+/* v1.0 — mapa mental */
+h1,h2,.node b,.centerNode b{font-family:Georgia,"Times New Roman",serif}
+.hero{padding:0 0 40px;background:linear-gradient(160deg,#081c33,#0d335c 62%,#11406e)}
+.topbar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.28);color:#e2e8f0;font-size:.95rem}
+.topbar .who b{color:#fff;font-size:1.02rem}
+.ver{display:inline-block;background:#f59e0b;color:#1c1005;font-weight:800;border-radius:999px;padding:3px 11px;margin-left:8px;font-size:.85rem;vertical-align:2px}
+.topbar nav{display:flex;flex-wrap:wrap;gap:6px 16px}
+.topbar nav a{color:#bfdbfe;font-weight:700;text-decoration:none;padding:6px 2px}
+.topbar nav a:hover{color:#fff;text-decoration:underline}
+.heroHead{padding:34px 0 8px;max-width:820px}
+.heroHead h1{max-width:18ch}
+.byline{color:#dbeafe;margin:0 0 22px;font-size:1.02rem}
+.byline b{color:#fff}
+.mindmap{position:relative;height:580px;margin:26px 0 8px;border:1.5px solid rgba(255,255,255,.35);border-radius:24px;background-color:rgba(4,18,36,.55);background-image:radial-gradient(rgba(191,219,254,.22) 1.2px,transparent 1.3px);background-size:26px 26px;overflow:hidden}
+.mindmap svg{position:absolute;inset:0;width:100%;height:100%}
+.mindmap svg path{fill:none;stroke-width:3;stroke-linecap:round;opacity:.9}
+.node{position:absolute;transform:translate(-50%,-50%);z-index:2;max-width:228px;width:max-content;min-width:150px;text-align:center;background:#fff;color:#0b2a4a;border:2.5px solid #0b2a4a;border-radius:18px;padding:12px 16px;cursor:pointer;box-shadow:0 10px 26px rgba(0,0,0,.35);line-height:1.3}
+.node b{display:block;font-size:1.06rem}
+.node span{display:block;font-size:.84rem;color:#334155;font-weight:600;margin-top:2px}
+.node:hover{border-color:#f59e0b}
+.node[aria-pressed="true"]{background:#f59e0b;border-color:#fff;color:#1c1005}
+.node[aria-pressed="true"] span{color:#3a2703}
+.centerNode{position:absolute;left:50%;top:47%;transform:translate(-50%,-50%);z-index:3;width:min(300px,44vw);text-align:center;background:#f59e0b;color:#1c1005;border:3px solid #fff;border-radius:50% / 42%;padding:30px 34px;box-shadow:0 16px 40px rgba(0,0,0,.45)}
+.centerNode small{display:block;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.72rem}
+.centerNode b{display:block;font-size:1.5rem;line-height:1.15;margin:4px 0}
+.centerNode span{font-weight:700;font-size:.92rem}
+.node.cloud{min-width:168px;color:#fff}
+.node.cloud span{color:#fff;opacity:.92}
+.node.c-aws{background:#9a3412;border-color:#fdba74}
+.node.c-azure{background:#075985;border-color:#7dd3fc}
+.node.c-gcp{background:#166534;border-color:#86efac}
+.node.cloud[aria-pressed="true"]{outline:3px solid #fff;outline-offset:2px}
+.mapHint{color:#bfdbfe;font-size:.94rem;margin:10px 2px 0}
+.heroFoot{display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:start;margin-top:24px}
+.files{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.file{background:var(--surface);border:1.5px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.file .tag{font-weight:800;letter-spacing:.1em;font-size:.78rem;text-transform:uppercase;color:var(--muted)}
+.file h3{margin:0;font-size:1.15rem;line-height:1.3}
+.file p{margin:0;color:var(--muted)}
+.file code{font-size:.8rem;overflow-wrap:anywhere;color:var(--muted)}
+.file .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.file .dl{padding:12px 16px;font-size:.98rem}
+.file .open{display:inline-flex;align-items:center;font-weight:700;text-decoration:none;border:1.5px solid var(--line);border-radius:14px;padding:11px 15px;color:var(--ink)}
+.refs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ref{background:var(--surface);border:1.5px solid var(--line);border-radius:18px;padding:20px}
+.ref h3{margin:0 0 10px}
+.ref ul{margin:0;padding-left:20px;display:grid;gap:9px}
+.ref li{color:var(--muted)}
+.ref a{font-weight:700}
+.change{background:var(--surface);border:1.5px solid var(--line);border-radius:18px;padding:20px 24px}
+.change ul{margin:8px 0 0;padding-left:20px;display:grid;gap:7px;color:var(--muted)}
+.change b{color:var(--ink)}
+@media(max-width:1000px){.node{min-width:128px;max-width:190px;padding:10px 12px}.node b{font-size:.98rem}.centerNode{width:min(260px,40vw);padding:24px 26px}.centerNode b{font-size:1.28rem}}
+@media(max-width:820px){
+ .heroFoot,.files,.refs{grid-template-columns:1fr}
+ .mindmap{height:auto;display:flex;flex-wrap:wrap;gap:10px;padding:16px;align-items:stretch}
+ .mindmap svg{display:none}
+ .centerNode{position:static;transform:none;width:100%;border-radius:22px;padding:20px}
+ .node{position:static;transform:none;flex:1 1 44%;max-width:none;min-width:0}
+ .node.cloud{flex:1 1 28%;min-width:0;padding:10px 6px}
+ .node.cloud b{font-size:.95rem}
+}
+@media(prefers-color-scheme:dark){.node{background:#16283f;color:#f8fafc;border-color:#7dd3fc}.node span{color:#dbe4f0}}
+body.hc .mindmap{background:#fff;border-color:#000}
+body.hc .node{background:#fff;color:#000;border-color:#000}
+body.hc .node span{color:#111}
+body.hc .centerNode{background:#fff;color:#000;border-color:#000}
+body.hc .mapHint{color:#000}
+</style>
+</head>
+<body data-focus="all">
+<header class="hero"><div class="wrap">
+<div class="topbar">
+<div class="who">por <b>Hélio Andrade</b><span class="ver">v1.0 · dezembro de 2026</span></div>
+<nav aria-label="Referências do autor">
+<a href="https://rosetta-cloud.vercel.app" target="_blank" rel="noopener">Rosetta Cloud ↗</a>
+<a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">GitHub ↗</a>
+<a href="https://www.linkedin.com/in/helio-andrade-b8b5517" target="_blank" rel="noopener">LinkedIn ↗</a>
+</nav>
+</div>
+<div class="heroHead">
+<p class="kicker">Arquitetura de Sistemas em Escala · Mapas mentais</p>
+<h1>Mapa das Equivalências nas Três Nuvens</h1>
+<p class="lead">O mesmo conceito, os três nomes: todos os serviços do Rosetta Cloud lado a lado em <strong>AWS</strong>, <strong>Azure</strong> e <strong>Google Cloud</strong> — com o traço honesto (—) onde não há equivalente nativo.</p>
+<p class="byline">Um mapa mental de <b>Hélio Andrade</b>, criador do <a href="https://rosetta-cloud.vercel.app" target="_blank" rel="noopener" style="color:#bfdbfe;font-weight:700">Rosetta Cloud</a>. Toque num ramo para filtrar as 57 equivalências.</p>
+</div>
+
+<div class="mindmap" role="group" aria-label="Mapa mental: nó central, três nuvens e seis ramos de categorias clicáveis">
+<svg viewBox="0 0 1200 580" preserveAspectRatio="none" aria-hidden="true">
+<path d="M600,273 C500,190 380,120 264,82" stroke="#fb923c"/>
+<path d="M600,273 C600,190 600,130 600,70" stroke="#38bdf8"/>
+<path d="M600,273 C700,190 820,120 936,82" stroke="#4ade80"/>
+<path d="M600,273 C460,250 300,240 156,244" stroke="#fbbf24"/>
+<path d="M600,273 C460,330 300,400 156,418" stroke="#fbbf24"/>
+<path d="M600,273 C520,400 450,480 384,516" stroke="#fbbf24"/>
+<path d="M600,273 C740,250 900,240 1044,244" stroke="#fbbf24"/>
+<path d="M600,273 C740,330 900,400 1044,418" stroke="#fbbf24"/>
+<path d="M600,273 C680,400 750,480 816,516" stroke="#fbbf24"/>
+</svg>
+<div class="centerNode"><small>Conceito primeiro</small><b>57 equivalências</b><span>o mesmo trabalho, três nomes</span></div>
+<button type="button" class="node cloud c-aws" style="left:22%;top:14%" data-cloud="aws" aria-pressed="false"><b>AWS</b><span>Amazon Web Services</span></button>
+<button type="button" class="node cloud c-azure" style="left:50%;top:12%" data-cloud="azure" aria-pressed="false"><b>Azure</b><span>Microsoft Azure</span></button>
+<button type="button" class="node cloud c-gcp" style="left:78%;top:14%" data-cloud="gcp" aria-pressed="false"><b>Google Cloud</b><span>Google Cloud Platform</span></button>
+<button type="button" class="node" style="left:13%;top:42%" data-cats="Computação,Containers,Armazenamento,Serverless" aria-pressed="false"><b>Fundação</b><span>computação · containers · armazenamento</span></button>
+<button type="button" class="node" style="left:13%;top:72%" data-cats="Banco de dados" aria-pressed="false"><b>Dados e cache</b><span>bancos relacionais, NoSQL, busca</span></button>
+<button type="button" class="node" style="left:32%;top:89%" data-cats="Rede,Mensageria,Comunicação,API" aria-pressed="false"><b>Rede e mensageria</b><span>rede · filas · eventos · APIs</span></button>
+<button type="button" class="node" style="left:87%;top:42%" data-cats="Identidade,Segurança" aria-pressed="false"><b>Identidade e segurança</b><span>quem pode, e como proteger</span></button>
+<button type="button" class="node" style="left:87%;top:72%" data-cats="IA" aria-pressed="false"><b>Inteligência artificial</b><span>modelos, visão, documentos, fala</span></button>
+<button type="button" class="node" style="left:68%;top:89%" data-cats="Observabilidade,DevOps,Open source" aria-pressed="false"><b>Observabilidade e open source</b><span>logs · traces · Kafka · Redis</span></button>
+</div>
+<p class="mapHint">Cada ramo filtra a lista abaixo; cada nuvem coloca os serviços dela em foco. Toque de novo no ramo para limpar o filtro.</p>
+
+<div class="heroFoot">
+<div>
+<div class="dlRow">
+<a class="dl" href="assets/01-mapa-equivalencias-aws-azure-google-completo.pdf" download="01-mapa-equivalencias-aws-azure-google-completo.pdf" data-file="assets/01-mapa-equivalencias-aws-azure-google-completo.pdf" data-name="01-mapa-equivalencias-aws-azure-google-completo.pdf" data-title="Mapa das Equivalências — edição completa (21 páginas)">⬇ Baixar PDF completo</a>
+<a class="dlOpen" href="assets/01-mapa-equivalencias-aws-azure-google-completo.pdf" target="_blank" rel="noopener">Abrir o PDF ↗</a>
+</div>
+<p class="dlNote"><strong>v1.0 · dezembro de 2026</strong> · edição completa · 21 páginas numeradas · sumário e índice alfabético clicáveis · 643 KB<br>Arquivo: <code>01-mapa-equivalencias-aws-azure-google-completo.pdf</code><br>No celular, “Baixar” abre as opções do aparelho: escolha <strong>Salvar em Arquivos</strong> para guardar o PDF. Os três arquivos estão na seção <a href="#baixar" style="color:#fff;font-weight:700">Baixar os arquivos</a>.</p>
+</div>
+<div class="stats" aria-label="Números da edição">
+<div class="stat"><b>57</b><span>equivalências</span></div>
+<div class="stat"><b>15</b><span>categorias</span></div>
+<div class="stat"><b>21</b><span>páginas no PDF</span></div>
+<div class="stat"><b>222</b><span>verbetes no índice</span></div>
+</div>
+</div>
+</div></header>
+
+<main class="wrap">
+<section aria-labelledby="baixar">
+<h2 id="baixar">Baixar os arquivos</h2>
+<p class="sub">Três arquivos, três nomes — <strong>v1.0, dezembro de 2026</strong>. No celular, “Baixar” abre as opções do aparelho: escolha <strong>Salvar em Arquivos</strong>. “Abrir” mostra o PDF na hora, sem guardar.</p>
+<div class="files">
+<article class="file">
+<span class="tag">01 · Edição completa</span>
+<h3>Mapa das Equivalências — AWS, Azure e Google Cloud</h3>
+<p>As 57 equivalências em 21 páginas numeradas, com sumário e índice alfabético clicáveis e links para o Rosetta Cloud.</p>
+<code>01-mapa-equivalencias-aws-azure-google-completo.pdf · 643 KB</code>
+<div class="row">
+<a class="dl" href="assets/01-mapa-equivalencias-aws-azure-google-completo.pdf" download="01-mapa-equivalencias-aws-azure-google-completo.pdf" data-file="assets/01-mapa-equivalencias-aws-azure-google-completo.pdf" data-name="01-mapa-equivalencias-aws-azure-google-completo.pdf" data-title="Mapa das Equivalências — edição completa (21 páginas)">⬇ Baixar</a>
+<a class="open" href="assets/01-mapa-equivalencias-aws-azure-google-completo.pdf" target="_blank" rel="noopener">Abrir ↗</a>
+</div>
+</article>
+<article class="file">
+<span class="tag">02 · Amostras de mapas mentais</span>
+<h3>Kubernetes nas três nuvens · Mensageria, cache e CAP</h3>
+<p>Dois mapas mentais completos, um por página, com ramos por cor, armadilhas, frase de decisão e links clicáveis.</p>
+<code>02-mapas-mentais-kubernetes-mensageria-amostras.pdf · 364 KB</code>
+<div class="row">
+<a class="dl" href="assets/02-mapas-mentais-kubernetes-mensageria-amostras.pdf" download="02-mapas-mentais-kubernetes-mensageria-amostras.pdf" data-file="assets/02-mapas-mentais-kubernetes-mensageria-amostras.pdf" data-name="02-mapas-mentais-kubernetes-mensageria-amostras.pdf" data-title="Mapas Mentais — amostras: Kubernetes e Mensageria">⬇ Baixar</a>
+<a class="open" href="assets/02-mapas-mentais-kubernetes-mensageria-amostras.pdf" target="_blank" rel="noopener">Abrir ↗</a>
+</div>
+</article>
+<article class="file">
+<span class="tag">03 · Amostra do ebook</span>
+<h3>Arquitetura de Sistemas em Escala</h3>
+<p>Amostra do livro de Hélio Andrade: system design, sistemas distribuídos e decisões de arquitetura nas três nuvens.</p>
+<code>03-arquitetura-sistemas-escala-amostra-ebook.pdf · 218 KB</code>
+<div class="row">
+<a class="dl" href="assets/03-arquitetura-sistemas-escala-amostra-ebook.pdf" download="03-arquitetura-sistemas-escala-amostra-ebook.pdf" data-file="assets/03-arquitetura-sistemas-escala-amostra-ebook.pdf" data-name="03-arquitetura-sistemas-escala-amostra-ebook.pdf" data-title="Arquitetura de Sistemas em Escala — amostra do ebook">⬇ Baixar</a>
+<a class="open" href="assets/03-arquitetura-sistemas-escala-amostra-ebook.pdf" target="_blank" rel="noopener">Abrir ↗</a>
+</div>
+</article>
+</div>
+</section>
+
+<section aria-labelledby="ler">
+<h2 id="ler">Como ler este mapa</h2>
+<p class="sub">O conceito vem primeiro; o nome comercial, depois. É assim que a equivalência continua verdadeira mesmo quando o provedor renomeia o serviço.</p>
+<div class="read">
+<article><h3>1 · Comece pelo trabalho</h3><p>Cada cartão descreve primeiro o que precisa ser feito — guardar objetos, segurar conexões, vigiar a conta — e só então os três nomes.</p></article>
+<article><h3>2 · Compare os três nomes</h3><p>AWS, Azure e Google Cloud sempre na mesma ordem e nas mesmas cores, para o olho aprender o padrão e achar o par em segundos.</p></article>
+<article><h3>3 · Respeite o traço</h3><p>Onde aparece <strong>—</strong>, não há equivalente nativo: o cartão diz o que se usa no lugar, sem forçar uma equivalência que não existe.</p></article>
+</div>
+<div class="legend"><span class="lg-aws">AWS</span><span class="lg-azure">Azure</span><span class="lg-gcp">Google Cloud</span><span style="border-color:var(--line)">— sem equivalente nativo</span></div>
+</section>
+
+<section aria-labelledby="pdf">
+<h2 id="pdf">O que tem no PDF completo</h2>
+<p class="sub">Capa, folha de título, sumário clicável, método de leitura, os seis capítulos abaixo, índice alfabético de serviços e conceitos (páginas 17–19), referências oficiais (página 20) e contracapa — tudo com páginas numeradas e links clicáveis para o Rosetta Cloud.</p>
+<div class="chaps">
+<div class="chap"><b>1 · Fundação</b><span>Computação, containers e armazenamento · 11 equivalências · págs. 5–6</span></div>
+<div class="chap"><b>2 · Dados e cache</b><span>8 equivalências · págs. 7–8</span></div>
+<div class="chap"><b>3 · Rede, mensageria e integração</b><span>10 equivalências · págs. 9–10</span></div>
+<div class="chap"><b>4 · Identidade e segurança</b><span>9 equivalências · págs. 11–12</span></div>
+<div class="chap"><b>5 · Inteligência artificial</b><span>9 equivalências · págs. 13–14</span></div>
+<div class="chap"><b>6 · Observabilidade e open source</b><span>10 equivalências · págs. 15–16</span></div>
+</div>
+<p style="margin-top:18px"><a class="dl" href="assets/01-mapa-equivalencias-aws-azure-google-completo.pdf" download="01-mapa-equivalencias-aws-azure-google-completo.pdf">⬇ Baixar o PDF (21 páginas)</a></p>
+</section>
+
+<section aria-labelledby="mapa">
+<h2 id="mapa">As 57 equivalências</h2>
+<p class="sub">Busque pelo nome em qualquer nuvem — “S3”, “Cosmos”, “GKE”, “kafka” — ou filtre por categoria. Cada cartão abre a mesma equivalência no Rosetta Cloud e, quando existe, a lição animada.</p>
+<div class="tools">
+<div class="toolRow">
+<input class="search" id="q" type="search" placeholder="Buscar serviço ou conceito… (ex.: S3, Cosmos, kafka)" aria-label="Buscar serviço ou conceito">
+<select id="cloud" aria-label="Nuvem em foco">
+<option value="all">Todas as nuvens</option>
+<option value="aws">Foco: AWS</option>
+<option value="azure">Foco: Azure</option>
+<option value="gcp">Foco: Google Cloud</option>
+<option value="dash">Só com — (sem equivalente)</option>
+</select>
+<button class="hcBtn" id="hc" type="button" aria-pressed="false">Alto contraste</button>
+</div>
+<div class="chips" id="chips" role="group" aria-label="Filtrar por categoria"></div>
+</div>
+<p class="count" id="count" aria-live="polite"></p>
+<div class="grid" id="grid"></div>
+<div class="empty" id="empty" hidden>Nenhuma equivalência encontrada com esse filtro. <button class="hcBtn" id="clear" type="button">Limpar busca e filtros</button></div>
+</section>
+
+<section aria-labelledby="refs">
+<h2 id="refs">Referências</h2>
+<p class="sub">Este mapa é a porta de entrada. Aprofunde no Rosetta Cloud — lições animadas, tabela de equivalências e o podcast/videocast Rosetta Cast — e confirme limites e preços atuais na documentação oficial de cada nuvem.</p>
+<div class="refs">
+<div class="ref">
+<h3>Rosetta Cloud, por Hélio Andrade</h3>
+<ul>
+<li><a href="https://rosetta-cloud.vercel.app" target="_blank" rel="noopener">Site do Rosetta Cloud ↗</a> — equivalências, lições, prática e Rosetta Cast em PT-BR, EN e ES.</li>
+<li><a href="https://rosetta-cloud.vercel.app/#/mapa/eks" target="_blank" rel="noopener">Mapa de equivalências ↗</a> — cada cartão desta página abre a mesma equivalência lá (exemplo: Kubernetes gerenciado).</li>
+<li><a href="https://rosetta-cloud.vercel.app/#/licao/eks" target="_blank" rel="noopener">Lições animadas ↗</a> — o conceito explicado passo a passo, com as três nuvens lado a lado.</li>
+<li><a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">GitHub do autor ↗</a> · <a href="https://www.linkedin.com/in/helio-andrade-b8b5517" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+</ul>
+</div>
+<div class="ref">
+<h3>Documentação oficial das nuvens</h3>
+<ul>
+<li><a href="https://docs.aws.amazon.com/" target="_blank" rel="noopener">AWS Documentation ↗</a> — guias oficiais dos serviços Amazon Web Services.</li>
+<li><a href="https://learn.microsoft.com/azure/" target="_blank" rel="noopener">Microsoft Learn — Azure ↗</a> — documentação oficial do Microsoft Azure.</li>
+<li><a href="https://cloud.google.com/docs" target="_blank" rel="noopener">Google Cloud Documentation ↗</a> — documentação oficial do Google Cloud.</li>
+<li>Equivalência aqui é funcional — quem faz o mesmo trabalho —, não identidade de recursos, limites ou preços.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="versao">
+<h2 id="versao">Versão e histórico</h2>
+<p class="sub">Site e arquivos versionados juntos: o número no topo da página é o da edição que você está lendo e baixando.</p>
+<div class="change">
+<b>v1.0 · dezembro de 2026</b> — lançamento
+<ul>
+<li>Mapa mental interativo: nó central, três nuvens e seis ramos de categorias filtrando as 57 equivalências.</li>
+<li>PDF completo de 21 páginas numeradas, com sumário, índice alfabético de 222 verbetes e links clicáveis.</li>
+<li>Amostras dos mapas mentais (Kubernetes; Mensageria, cache e CAP) e do ebook <em>Arquitetura de Sistemas em Escala</em>.</li>
+<li>Busca por nome em qualquer nuvem, filtro por categoria, foco por nuvem e modo de alto contraste.</li>
+</ul>
+</div>
+</section>
+
+<section aria-labelledby="autor">
+<div class="author">
+<div>
+<h2 id="autor">Hélio Andrade</h2>
+<p>Criador do <a href="https://rosetta-cloud.vercel.app" target="_blank" rel="noopener">Rosetta Cloud</a> — o site que ensina os mesmos serviços nas três nuvens, com lições animadas e o podcast/videocast Rosetta Cast.</p>
+<p><a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a> · <a href="https://www.linkedin.com/in/helio-andrade-b8b5517" target="_blank" rel="noopener">LinkedIn</a></p>
+</div>
+<a class="dl" href="assets/01-mapa-equivalencias-aws-azure-google-completo.pdf" download="01-mapa-equivalencias-aws-azure-google-completo.pdf">⬇ Baixar PDF completo</a>
+</div>
+</section>
+</main>
+<footer><div class="wrap">
+<p>Material educacional independente, sem afiliação com Amazon Web Services, Microsoft ou Google. Os nomes dos serviços pertencem aos respectivos provedores e são citados apenas para identificação e comparação. Equivalência aqui é funcional — quem faz o mesmo trabalho —, não identidade de recursos, limites ou preços, que mudam com o tempo e devem ser conferidos na documentação oficial de cada nuvem.</p>
+<p><strong>Mapa das Equivalências nas Três Nuvens · v1.0, dezembro de 2026</strong><br>Autor: <strong>Hélio Andrade</strong> · <a href="https://rosetta-cloud.vercel.app" target="_blank" rel="noopener">rosetta-cloud.vercel.app</a> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a> · <a href="https://www.linkedin.com/in/helio-andrade-b8b5517" target="_blank" rel="noopener">LinkedIn</a></p>
+</div></footer>
+<div id="dlToast" role="status" aria-live="polite" hidden></div>
+<script>
+var DATA=[{"cat":"Containers","aws":"EKS","awsSub":"Elastic Kubernetes Service","azure":"AKS","azureSub":"Azure Kubernetes Service","gcp":"GKE","gcpSub":"Google Kubernetes Engine","what":"Kubernetes gerenciado: a nuvem cuida do control plane.","lesson":0,"mapa":"https://rosetta-cloud.vercel.app/#/mapa/eks","licao":"https://rosetta-cloud.vercel.app/#/licao/eks","licaoTitulo":"Kubernetes gerenciado"},{"cat":"Computação","aws":"EC2","awsSub":"Elastic Compute Cloud","azure":"Azure VM","azureSub":"Virtual Machines","gcp":"Compute Engine","gcpSub":"máquinas virtuais do Google","what":"Máquina virtual: você escolhe tamanho e sistema, e cuida dele.","lesson":1,"mapa":"https://rosetta-cloud.vercel.app/#/mapa/ec2","licao":"https://rosetta-cloud.vercel.app/#/licao/ec2","licaoTitulo":"Máquina virtual"},{"cat":"Armazenamento","aws":"S3","awsSub":"Simple Storage Service","azure":"Blob Storage","azureSub":"dentro de uma storage account","gcp":"Cloud Storage","gcpSub":"buckets de objetos","what":"Armazenamento de objetos: arquivos guardados por chave, via HTTP.","lesson":2,"mapa":"https://rosetta-cloud.vercel.app/#/mapa/s3","licao":"https://rosetta-cloud.vercel.app/#/licao/s3","licaoTitulo":"Armazenamento de objetos"},{"cat":"Serverless","aws":"Lambda","awsSub":"funções por evento","azure":"Azure Functions","azureSub":"funções por trigger","gcp":"Cloud Run functions","gcpSub":"funções por evento","what":"Código que roda quando um evento acontece; paga por execução.","lesson":3,"mapa":"https://rosetta-cloud.vercel.app/#/mapa/lambda","licao":"https://rosetta-cloud.vercel.app/#/licao/lambda","licaoTitulo":"Funções serverless"},{"cat":"Banco de dados","aws":"RDS","awsSub":"Postgres, MySQL, SQL Server…","azure":"Azure SQL","azureSub":"ou Azure Database for PostgreSQL","gcp":"Cloud SQL","gcpSub":"Postgres, MySQL, SQL Server","what":"Banco relacional gerenciado: backup e patch por conta da nuvem.","lesson":4,"mapa":"https://rosetta-cloud.vercel.app/#/mapa/rds","licao":"https://rosetta-cloud.vercel.app/#/licao/rds","licaoTitulo":"Banco relacional gerenciado"},{"cat":"Rede","aws":"VPC","awsSub":"Virtual Private Cloud","azure":"VNet","azureSub":"Virtual Network","gcp":"VPC","gcpSub":"Virtual Private Cloud, rede global","what":"Sua rede privada na nuvem: CIDR, subnets e regras de acesso.","lesson":5,"mapa":"https://rosetta-cloud.vercel.app/#/mapa/vpc","licao":"https://rosetta-cloud.vercel.app/#/licao/vpc","licaoTitulo":"Rede privada virtual"},{"cat":"Containers","aws":"ECS / Fargate","awsSub":"containers sem Kubernetes","azure":"Container Apps","azureSub":"containers serverless","gcp":"Cloud Run","gcpSub":"containers serverless","what":"Rodar containers sem administrar cluster nem máquina.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/ecs-fargate","licao":null,"licaoTitulo":null},{"cat":"Containers","aws":"ECR","awsSub":"Elastic Container Registry","azure":"ACR","azureSub":"Azure Container Registry","gcp":"Artifact Registry","gcpSub":"registro de imagens e pacotes","what":"Registro privado das imagens dos seus containers.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/ecr","licao":null,"licaoTitulo":null},{"cat":"Armazenamento","aws":"EBS","awsSub":"Elastic Block Store","azure":"Managed Disks","azureSub":"discos gerenciados","gcp":"Persistent Disk","gcpSub":"disco anexado à VM","what":"O disco que você anexa a uma máquina virtual.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/ebs","licao":null,"licaoTitulo":null},{"cat":"Armazenamento","aws":"EFS","awsSub":"Elastic File System","azure":"Azure Files","azureSub":"compartilhamento SMB/NFS","gcp":"Filestore","gcpSub":"NFS gerenciado","what":"Pasta de rede compartilhada entre várias máquinas.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/efs","licao":null,"licaoTitulo":null},{"cat":"Banco de dados","aws":"DynamoDB","awsSub":"NoSQL chave-valor","azure":"Cosmos DB","azureSub":"NoSQL multi-modelo","gcp":"Firestore","gcpSub":"NoSQL de documentos","what":"Banco NoSQL que escala horizontalmente com latência baixa.","lesson":11,"mapa":"https://rosetta-cloud.vercel.app/#/mapa/dynamodb","licao":"https://rosetta-cloud.vercel.app/#/licao/dynamodb","licaoTitulo":"Banco NoSQL"},{"cat":"Banco de dados","aws":"ElastiCache","awsSub":"Redis gerenciado","azure":"Azure Cache for Redis","azureSub":"Redis gerenciado","gcp":"Memorystore","gcpSub":"Redis gerenciado","what":"Cache em memória para acelerar leituras repetidas.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/elasticache","licao":null,"licaoTitulo":null},{"cat":"Banco de dados","aws":"OpenSearch","awsSub":"busca e análise de texto","azure":"Azure AI Search","azureSub":"busca gerenciada","gcp":"Vertex AI Search","gcpSub":"busca gerenciada do Google","what":"Busca de verdade: texto livre, filtro por cidade, preço e data, e ranking — o que um LIKE no banco relacional não aguenta.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/opensearch","licao":null,"licaoTitulo":null},{"cat":"Banco de dados","aws":"Aurora","awsSub":"Postgres/MySQL distribuído","azure":"Azure Cosmos DB for PostgreSQL","azureSub":"Postgres distribuído","gcp":"Cloud Spanner","gcpSub":"SQL global distribuído","what":"Banco relacional que escala além de uma máquina só, para quando a réplica de leitura não basta.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/aurora","licao":null,"licaoTitulo":null},{"cat":"Banco de dados","aws":"Redshift","awsSub":"data warehouse","azure":"Synapse Analytics","azureSub":"analytics e warehouse","gcp":"BigQuery","gcpSub":"warehouse serverless","what":"Analisar milhões de linhas para relatório e ranking, longe do banco que atende o cliente: consulta pesada não trava a loja.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/redshift","licao":null,"licaoTitulo":null},{"cat":"Rede","aws":"Route 53","awsSub":"DNS + registro de domínio","azure":"Azure DNS","azureSub":"hospedagem de DNS","gcp":"Cloud DNS","gcpSub":"hospedagem de DNS","what":"Traduz nome de domínio em endereço IP.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/route-53","licao":null,"licaoTitulo":null},{"cat":"Rede","aws":"CloudFront","awsSub":"CDN global","azure":"Front Door","azureSub":"CDN + balanceamento global","gcp":"Cloud CDN","gcpSub":"CDN global do Google","what":"Entrega conteúdo de um ponto perto do usuário.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/cloudfront","licao":null,"licaoTitulo":null},{"cat":"Rede","aws":"ALB","awsSub":"Application Load Balancer","azure":"Application Gateway","azureSub":"balanceador L7","gcp":"Cloud Load Balancing","gcpSub":"balanceador global L7","what":"Distribui o tráfego HTTP entre os servidores.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/alb","licao":null,"licaoTitulo":null},{"cat":"Identidade","aws":"IAM","awsSub":"usuários, roles e policies","azure":"Entra ID + RBAC","azureSub":"identidade + permissões","gcp":"Cloud IAM","gcpSub":"contas Google + permissões","what":"Quem pode fazer o quê. Na Azure, identidade e permissão são peças separadas.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/iam","licao":null,"licaoTitulo":null},{"cat":"Mensageria","aws":"SQS","awsSub":"Simple Queue Service","azure":"Service Bus","azureSub":"filas e tópicos","gcp":"Cloud Tasks","gcpSub":"fila de tarefas com retry","what":"Fila de mensagens para desacoplar quem produz de quem consome.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/sqs","licao":null,"licaoTitulo":null},{"cat":"Mensageria","aws":"SNS / EventBridge","awsSub":"pub/sub e eventos","azure":"Event Grid","azureSub":"eventos pub/sub","gcp":"Eventarc","gcpSub":"roteamento de eventos","what":"Publicar um evento e avisar vários interessados de uma vez.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/sns-eventbridge","licao":null,"licaoTitulo":null},{"cat":"Mensageria","aws":"Kinesis","awsSub":"streaming de dados","azure":"Event Hubs","azureSub":"ingestão de eventos","gcp":"Pub/Sub","gcpSub":"streaming de mensagens","what":"Receber milhões de eventos por segundo em fluxo contínuo.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/kinesis","licao":null,"licaoTitulo":null},{"cat":"Mensageria","aws":"API Gateway (WebSocket)","awsSub":"conexões em tempo real","azure":"Azure Web PubSub","azureSub":"WebSockets gerenciados","gcp":"—","gcpSub":"sem equivalente nativo: Cloud Run + Redis","what":"Segurar milhares de conexões abertas para chat, feed ao vivo e localização — sem o servidor da aplicação cuidar disso.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/api-gateway-websocket","licao":null,"licaoTitulo":null},{"cat":"Comunicação","aws":"SES","awsSub":"Simple Email Service","azure":"Communication Services","azureSub":"e-mail transacional gerenciado","gcp":"—","gcpSub":"sem equivalente nativo: SendGrid (Marketplace)","what":"E-mail que o sistema manda sozinho: confirmação de pedido, recibo, recuperação de senha — com reputação e anti-spam cuidados.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/ses","licao":null,"licaoTitulo":null},{"cat":"Comunicação","aws":"SNS (push)","awsSub":"push para iOS e Android","azure":"Notification Hubs","azureSub":"push em escala","gcp":"Firebase Cloud Messaging","gcpSub":"push do Google/Firebase","what":"Notificação push no celular, mesmo com o app fechado: “seu motorista chegou”, “sua reserva foi confirmada”.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/sns-push","licao":null,"licaoTitulo":null},{"cat":"DevOps","aws":"CloudFormation","awsSub":"infra como código (YAML/JSON)","azure":"Bicep / ARM","azureSub":"infra como código","gcp":"Terraform","gcpSub":"infra como código, recomendado pelo Google","what":"Descrever a infraestrutura num arquivo e criá-la com um comando.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/cloudformation","licao":null,"licaoTitulo":null},{"cat":"DevOps","aws":"CodePipeline","awsSub":"CI/CD da AWS","azure":"Azure Pipelines","azureSub":"CI/CD do Azure DevOps","gcp":"Cloud Build","gcpSub":"CI/CD do Google Cloud","what":"Build, teste e deploy automáticos a cada commit.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/codepipeline","licao":null,"licaoTitulo":null},{"cat":"Segurança","aws":"Secrets Manager","awsSub":"segredos e senhas","azure":"Key Vault","azureSub":"segredos, chaves e certificados","gcp":"Secret Manager","gcpSub":"segredos e senhas","what":"Guardar senhas e chaves fora do código, com acesso controlado.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/secrets-manager","licao":null,"licaoTitulo":null},{"cat":"Segurança","aws":"Cognito","awsSub":"login dos clientes do app","azure":"Entra External ID","azureSub":"login dos clientes (ex-Azure AD B2C)","gcp":"Firebase Authentication","gcpSub":"login do Firebase / Identity Platform","what":"Cadastro, login social, MFA e recuperação de senha de milhões de usuários — sem você guardar senha. Não confundir com IAM/Entra ID, que é a equipe e a infraestrutura.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/cognito","licao":null,"licaoTitulo":null},{"cat":"Segurança","aws":"WAF","awsSub":"Web Application Firewall","azure":"Azure WAF","azureSub":"no Front Door / App Gateway","gcp":"Cloud Armor","gcpSub":"proteção na borda","what":"Bloquear na borda o ataque web conhecido: injeção de SQL, bots testando cartão, força bruta no login — antes de chegar na aplicação.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/waf","licao":null,"licaoTitulo":null},{"cat":"Segurança","aws":"KMS","awsSub":"Key Management Service","azure":"Key Vault (chaves)","azureSub":"chaves de criptografia","gcp":"Cloud KMS","gcpSub":"chaves de criptografia","what":"Criar e guardar as chaves que criptografam disco, banco e backup. Segredo (senha) é um cofre; chave de criptografia é outro trabalho.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/kms","licao":null,"licaoTitulo":null},{"cat":"Segurança","aws":"GuardDuty","awsSub":"detecção de ameaças","azure":"Defender for Cloud","azureSub":"Microsoft Defender for Cloud","gcp":"Security Command Center","gcpSub":"postura e ameaças","what":"Vigiar a conta e avisar o comportamento estranho: chave vazada, mineração de cripto, acesso de lugar impossível.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/guardduty","licao":null,"licaoTitulo":null},{"cat":"Observabilidade","aws":"CloudWatch","awsSub":"métricas, logs e alarmes","azure":"Azure Monitor","azureSub":"métricas, logs e alertas","gcp":"Cloud Monitoring","gcpSub":"métricas, logs e alertas","what":"Enxergar o que está acontecendo e ser avisado quando quebra.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/cloudwatch","licao":null,"licaoTitulo":null},{"cat":"Observabilidade","aws":"CloudTrail","awsSub":"auditoria de chamadas de API","azure":"Activity Log","azureSub":"auditoria de operações","gcp":"Cloud Audit Logs","gcpSub":"auditoria de operações","what":"Registro de quem fez o quê na conta, e quando.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/cloudtrail","licao":null,"licaoTitulo":null},{"cat":"API","aws":"API Gateway","awsSub":"porta de entrada das APIs","azure":"API Management","azureSub":"gateway + portal de APIs","gcp":"Apigee","gcpSub":"gateway + portal de APIs","what":"Publicar APIs com autenticação, limite de uso e versão.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/api-gateway","licao":null,"licaoTitulo":null},{"cat":"IA","aws":"Bedrock","awsSub":"modelos de vários fornecedores","azure":"Azure OpenAI","azureSub":"modelos OpenAI na Azure","gcp":"Vertex AI","gcpSub":"modelos Gemini e parceiros","what":"IA generativa gerenciada: chamar um modelo de linguagem pronto por API, pagando por token — com guardrails e RAG em volta.","lesson":6,"mapa":"https://rosetta-cloud.vercel.app/#/mapa/bedrock","licao":"https://rosetta-cloud.vercel.app/#/licao/bedrock","licaoTitulo":"IA generativa"},{"cat":"IA","aws":"SageMaker","awsSub":"treinar e publicar modelos","azure":"Azure Machine Learning","azureSub":"workspace de ML","gcp":"Vertex AI (treino)","gcpSub":"treino e endpoints","what":"Machine learning com os seus dados: preparar, treinar, registrar, publicar endpoint e monitorar o modelo.","lesson":7,"mapa":"https://rosetta-cloud.vercel.app/#/mapa/sagemaker","licao":"https://rosetta-cloud.vercel.app/#/licao/sagemaker","licaoTitulo":"Machine learning"},{"cat":"IA","aws":"Rekognition","awsSub":"visão, moderação e vídeo","azure":"AI Vision","azureSub":"Azure AI Vision","gcp":"Vision AI","gcpSub":"análise de imagem","what":"Visão computacional pronta: etiquetas, texto na imagem, moderação de conteúdo e análise de vídeo por chamada de API.","lesson":8,"mapa":"https://rosetta-cloud.vercel.app/#/mapa/rekognition","licao":"https://rosetta-cloud.vercel.app/#/licao/rekognition","licaoTitulo":"Visão computacional e reconhecimento facial"},{"cat":"IA","aws":"Rekognition (rostos)","awsSub":"comparar e buscar rostos","azure":"AI Face","azureSub":"Azure AI Face","gcp":"Vision AI (rostos)","gcpSub":"detecção de rostos","what":"Reconhecimento facial: detectar rostos, comparar duas fotos e identificar pessoas cadastradas. Dado biométrico — consentimento e retenção curta.","lesson":8,"mapa":"https://rosetta-cloud.vercel.app/#/mapa/rekognition-rostos","licao":"https://rosetta-cloud.vercel.app/#/licao/rekognition","licaoTitulo":"Visão computacional e reconhecimento facial"},{"cat":"IA","aws":"Textract","awsSub":"texto, tabelas e formulários","azure":"AI Document Intelligence","azureSub":"Azure AI Document Intelligence","gcp":"Document AI","gcpSub":"leitura de documentos","what":"Ler documento de verdade: nota, contrato e formulário virando dado estruturado, com confiança por campo.","lesson":9,"mapa":"https://rosetta-cloud.vercel.app/#/mapa/textract","licao":"https://rosetta-cloud.vercel.app/#/licao/textract","licaoTitulo":"Ler documentos"},{"cat":"IA","aws":"Transcribe + Polly","awsSub":"ouvir e falar","azure":"AI Speech","azureSub":"Azure AI Speech","gcp":"Speech-to-Text + Text-to-Speech","gcpSub":"fala do Google Cloud","what":"Fala e áudio: transcrever voz em texto, sintetizar texto em voz, traduzir fala e identificar quem está falando.","lesson":10,"mapa":"https://rosetta-cloud.vercel.app/#/mapa/transcribe-polly","licao":"https://rosetta-cloud.vercel.app/#/licao/transcribe-polly","licaoTitulo":"Fala e áudio"},{"cat":"IA","aws":"Comprehend","awsSub":"sentimento, entidades e tópicos","azure":"AI Language","azureSub":"Azure AI Language","gcp":"Natural Language AI","gcpSub":"análise de texto","what":"Entender texto pronto: sentimento da avaliação, entidades citadas, idioma e frases-chave, sem treinar modelo.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/comprehend","licao":null,"licaoTitulo":null},{"cat":"IA","aws":"Translate","awsSub":"tradução automática","azure":"AI Translator","azureSub":"Azure AI Translator","gcp":"Cloud Translation","gcpSub":"tradução do Google","what":"Traduzir texto e documento entre idiomas por API, para a loja vender e atender em outro país.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/translate","licao":null,"licaoTitulo":null},{"cat":"IA","aws":"Bedrock Knowledge Bases","awsSub":"RAG com os seus documentos","azure":"AI Search (vetores)","azureSub":"Azure AI Search vetorial","gcp":"Vertex AI Search","gcpSub":"busca e RAG do Google","what":"A memória do assistente: documentos viram vetores (embeddings) e a pergunta busca os trechos certos antes de o modelo responder — o coração do RAG.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/bedrock-knowledge-bases","licao":null,"licaoTitulo":null},{"cat":"Open source","aws":"RDS PostgreSQL","awsSub":"ou Aurora PostgreSQL","azure":"Database for PostgreSQL","azureSub":"Azure Database for PostgreSQL","gcp":"Cloud SQL / AlloyDB","gcpSub":"PostgreSQL do Google","what":"PostgreSQL de verdade, operado pela nuvem: mesmo SQL e extensões, backup e failover gerenciados.","lesson":12,"mapa":"https://rosetta-cloud.vercel.app/#/mapa/rds-postgresql","licao":"https://rosetta-cloud.vercel.app/#/licao/rds-postgresql","licaoTitulo":"PostgreSQL gerenciado"},{"cat":"Open source","aws":"ElastiCache","awsSub":"Redis / Valkey gerenciado","azure":"Cache for Redis","azureSub":"Azure Cache for Redis","gcp":"Memorystore","gcpSub":"Redis gerenciado","what":"Redis/Valkey em memória para cache, sessão e ranking — o mesmo protocolo e os mesmos comandos.","lesson":13,"mapa":"https://rosetta-cloud.vercel.app/#/mapa/elasticache","licao":"https://rosetta-cloud.vercel.app/#/licao/elasticache","licaoTitulo":"Redis / Valkey gerenciado"},{"cat":"Open source","aws":"MSK","awsSub":"Apache Kafka gerenciado","azure":"Event Hubs (Kafka)","azureSub":"endpoint compatível com Kafka","gcp":"Managed Kafka","gcpSub":"Managed Service for Apache Kafka","what":"O rio de eventos do Kafka: tópicos que guardam e deixam reler. Na Azure é compatibilidade de protocolo, não o Kafka aberto.","lesson":14,"mapa":"https://rosetta-cloud.vercel.app/#/mapa/msk","licao":"https://rosetta-cloud.vercel.app/#/licao/msk","licaoTitulo":"Apache Kafka gerenciado"},{"cat":"Open source","aws":"Amazon MQ","awsSub":"RabbitMQ gerenciado","azure":"—","azureSub":"sem RabbitMQ nativo: Service Bus ou AKS","gcp":"—","gcpSub":"sem RabbitMQ nativo: Pub/Sub ou GKE","what":"RabbitMQ: a exchange roteia a mensagem para a fila certa, com ack, prioridade, retry e dead-letter. Só a AWS opera o RabbitMQ aberto gerenciado; na Azure e no Google, o papel é do serviço nativo — ou você roda o broker no Kubernetes.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/amazon-mq","licao":null,"licaoTitulo":null},{"cat":"Open source","aws":"Managed Prometheus","awsSub":"+ Amazon Managed Grafana","azure":"Monitor Prometheus","azureSub":"Azure Monitor + Managed Grafana","gcp":"Managed Prometheus","gcpSub":"Google Cloud Managed Prometheus","what":"Métricas com Prometheus e painéis com Grafana, gerenciados: PromQL e dashboards se reaproveitam entre nuvens.","lesson":15,"mapa":"https://rosetta-cloud.vercel.app/#/mapa/managed-prometheus","licao":"https://rosetta-cloud.vercel.app/#/licao/managed-prometheus","licaoTitulo":"Prometheus e Grafana gerenciados"},{"cat":"Observabilidade","aws":"CloudWatch Logs","awsSub":"logs centralizados","azure":"Monitor Logs","azureSub":"Azure Monitor Logs (Log Analytics)","gcp":"Cloud Logging","gcpSub":"logs do Google Cloud","what":"O diário de bordo único: logs de todos os serviços, estruturados e pesquisáveis num lugar só.","lesson":16,"mapa":"https://rosetta-cloud.vercel.app/#/mapa/cloudwatch-logs","licao":"https://rosetta-cloud.vercel.app/#/licao/cloudwatch-logs","licaoTitulo":"Logs centralizados"},{"cat":"Observabilidade","aws":"X-Ray","awsSub":"traces com OpenTelemetry","azure":"Application Insights","azureSub":"Azure Monitor Application Insights","gcp":"Cloud Trace","gcpSub":"traces do Google Cloud","what":"Seguir uma requisição por todos os serviços e ver onde o tempo e o erro moram — instrumentado com OpenTelemetry.","lesson":17,"mapa":"https://rosetta-cloud.vercel.app/#/mapa/x-ray","licao":"https://rosetta-cloud.vercel.app/#/licao/x-ray","licaoTitulo":"Traces com OpenTelemetry"},{"cat":"Observabilidade","aws":"CloudWatch Alarms","awsSub":"+ SNS para avisar","azure":"Monitor Alerts","azureSub":"Azure Monitor Alerts + Action Groups","gcp":"Cloud Monitoring Alerts","gcpSub":"alertas do Google Cloud","what":"A regra que vigia o sinal e acorda a pessoa certa: erro, latência, fila crescendo, certificado vencendo.","lesson":18,"mapa":"https://rosetta-cloud.vercel.app/#/mapa/cloudwatch-alarms","licao":"https://rosetta-cloud.vercel.app/#/licao/cloudwatch-alarms","licaoTitulo":"Alertas e incidentes"},{"cat":"Banco de dados","aws":"RDS MySQL","awsSub":"ou Aurora MySQL","azure":"Database for MySQL","azureSub":"Azure Database for MySQL","gcp":"Cloud SQL MySQL","gcpSub":"MySQL do Google","what":"MySQL gerenciado: o motor aberto clássico da web, com backup, réplica e failover por conta da nuvem.","lesson":19,"mapa":"https://rosetta-cloud.vercel.app/#/mapa/rds-mysql","licao":"https://rosetta-cloud.vercel.app/#/licao/rds-aurora","licaoTitulo":"PostgreSQL, MySQL e SQL Server"},{"cat":"Banco de dados","aws":"RDS SQL Server","awsSub":"SQL Server com licença","azure":"Azure SQL Database","azureSub":"SQL Server como serviço","gcp":"Cloud SQL SQL Server","gcpSub":"SQL Server do Google","what":"SQL Server gerenciado: na Azure é o motor da casa; na AWS roda no RDS, com a licença Microsoft na fatura.","lesson":19,"mapa":"https://rosetta-cloud.vercel.app/#/mapa/rds-sql-server","licao":"https://rosetta-cloud.vercel.app/#/licao/rds-aurora","licaoTitulo":"PostgreSQL, MySQL e SQL Server"},{"cat":"Identidade","aws":"IAM Identity Center","awsSub":"SSO da equipe (ex-AWS SSO)","azure":"Entra ID","azureSub":"SSO e identidade da equipe","gcp":"Cloud Identity","gcpSub":"identidade e SSO do Google","what":"Login único da equipe e acesso à nuvem, com MFA e federação SAML/OIDC. Não confundir com o login do cliente do app (Cognito/Entra External ID).","mapa":"https://rosetta-cloud.vercel.app/#/mapa/iam-identity-center","licao":null,"licaoTitulo":null},{"cat":"Identidade","aws":"Verified Permissions","awsSub":"autorização fina da aplicação (Cedar)","azure":"Azure RBAC","azureSub":"permissões com condições ABAC","gcp":"Cloud IAM (condições)","gcpSub":"permissões com condições","what":"Decidir permissão fina — RBAC, ABAC e relação com o recurso. Só a AWS vende o motor de autorização de aplicação pronto; nas outras, compõe-se com RBAC/condições ou biblioteca própria.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/verified-permissions","licao":null,"licaoTitulo":null},{"cat":"Identidade","aws":"IAM Roles","awsSub":"identidade da carga, credencial temporária","azure":"Managed Identity","azureSub":"identidade gerenciada da carga","gcp":"Workload Identity Federation","gcpSub":"federação de identidade da carga","what":"O serviço prova quem é sem chave guardada: a nuvem emite credencial temporária para a carga (pod, VM, função). Aposenta a chave parada que vaza.","mapa":"https://rosetta-cloud.vercel.app/#/mapa/iam-roles","licao":null,"licaoTitulo":null}];
+var cat='Todas';var catSet=null;
+function clearBranches(){[].forEach.call(document.querySelectorAll('.node[data-cats]'),function(n){n.setAttribute('aria-pressed','false')})}
+function clearClouds(){[].forEach.call(document.querySelectorAll('.node[data-cloud]'),function(n){n.setAttribute('aria-pressed','false')})}
+function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function title(m){if(m.licaoTitulo)return m.licaoTitulo;var t=m.what.split(':')[0];return t.length<=64?t:m.aws+' ⇄ '+m.azure+' ⇄ '+m.gcp}
+var cats=['Todas'];DATA.forEach(function(m){if(cats.indexOf(m.cat)<0)cats.push(m.cat)});
+var chips=document.getElementById('chips');
+cats.forEach(function(c){var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=c;b.setAttribute('aria-pressed',c==='Todas'?'true':'false');
+b.onclick=function(){cat=c;catSet=null;clearBranches();[].forEach.call(chips.children,function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});render()};chips.appendChild(b)});
+function svc(cls,label,name,sub,prefix){var dash=name==='—';
+return '<div class="'+cls+(dash?' dash':'')+'"><small>'+label+'</small><b>'+(dash?'—':esc(name.indexOf(prefix)===0?name:prefix+' '+name))+'</b><span>'+esc(sub||'')+'</span></div>'}
+function render(){
+var q=norm(document.getElementById('q').value.trim());
+var cloud=document.getElementById('cloud').value;
+document.body.setAttribute('data-focus',cloud==='dash'?'all':cloud);
+var list=DATA.map(function(m,i){return{m:m,i:i}}).filter(function(x){var m=x.m;
+if(catSet){if(catSet.indexOf(m.cat)<0)return false}else if(cat!=='Todas'&&m.cat!==cat)return false;
+if(cloud==='dash'&&m.aws!=='—'&&m.azure!=='—'&&m.gcp!=='—')return false;
+if(!q)return true;
+var hay=norm([m.cat,m.aws,m.awsSub,m.azure,m.azureSub,m.gcp,m.gcpSub,m.what,m.licaoTitulo||''].join(' '));
+return q.split(/\s+/).every(function(w){return hay.indexOf(w)>=0})});
+document.getElementById('count').textContent=list.length===57?'Mostrando as 57 equivalências':('Mostrando '+list.length+' de 57 equivalências');
+document.getElementById('empty').hidden=list.length>0;
+document.getElementById('grid').innerHTML=list.map(function(x){var m=x.m;
+var links='<a href="'+m.mapa+'" target="_blank" rel="noopener">Abrir no mapa ↗</a>';
+if(m.licao)links+='<a href="'+m.licao+'" target="_blank" rel="noopener">Lição: '+esc(m.licaoTitulo)+' ↗</a>';
+return '<article class="card"><div class="cardTop"><span class="cat">'+esc(m.cat)+'</span><span class="num">#'+(x.i+1)+'</span></div>'
++'<h3>'+esc(title(m))+'</h3><p class="what">'+esc(m.what)+'</p><div class="svc">'
++svc('s-aws','AWS',m.aws,m.awsSub,'AWS')+svc('s-azure','Azure',m.azure,m.azureSub,'Azure')+svc('s-gcp','Google Cloud',m.gcp,m.gcpSub,'Google')
++'</div><div class="links">'+links+'</div></article>'}).join('');
+}
+document.getElementById('q').addEventListener('input',render);
+document.getElementById('cloud').addEventListener('change',render);
+document.getElementById('clear').onclick=function(){document.getElementById('q').value='';document.getElementById('cloud').value='all';cat='Todas';catSet=null;clearBranches();clearClouds();
+[].forEach.call(chips.children,function(x,i){x.setAttribute('aria-pressed',i===0?'true':'false')});render()};
+document.getElementById('hc').onclick=function(){var on=document.body.classList.toggle('hc');this.setAttribute('aria-pressed',on?'true':'false')};
+render();
+
+/* Mapa mental: ramos filtram por grupo de categorias; nuvens dão foco. */
+(function(){
+function goMap(){var el=document.getElementById('mapa');var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+el.scrollIntoView({behavior:still?'auto':'smooth',block:'start'});}
+[].forEach.call(document.querySelectorAll('.node[data-cats]'),function(node){
+var set=node.getAttribute('data-cats').split(',');
+var n=DATA.filter(function(m){return set.indexOf(m.cat)>=0}).length;
+var span=node.querySelector('span');if(span)span.textContent+=' · '+n+' equivalências';
+node.addEventListener('click',function(){
+if(node.getAttribute('aria-pressed')==='true'){catSet=null;cat='Todas';clearBranches();
+[].forEach.call(chips.children,function(x,i){x.setAttribute('aria-pressed',i===0?'true':'false')});render();return;}
+clearBranches();node.setAttribute('aria-pressed','true');catSet=set;cat='Todas';
+[].forEach.call(chips.children,function(x){x.setAttribute('aria-pressed','false')});
+render();goMap();});});
+[].forEach.call(document.querySelectorAll('.node[data-cloud]'),function(node){
+var key=node.getAttribute('data-cloud');
+var n=DATA.filter(function(m){return m[key]!=='—'}).length;
+var span=node.querySelector('span');if(span)span.textContent+=' · '+n+' serviços';
+node.addEventListener('click',function(){
+var sel=document.getElementById('cloud');
+if(node.getAttribute('aria-pressed')==='true'){sel.value='all';clearClouds();render();return;}
+clearClouds();node.setAttribute('aria-pressed','true');sel.value=key;render();goMap();});});
+document.getElementById('cloud').addEventListener('change',function(){
+var v=this.value;clearClouds();
+[].forEach.call(document.querySelectorAll('.node[data-cloud]'),function(node){
+if(node.getAttribute('data-cloud')===v)node.setAttribute('aria-pressed','true')});});
+})();
+
+/* Download do PDF: dentro do visualizador do celular, o link de download
+   comum é bloqueado em silêncio. Entregamos o arquivo pela folha de
+   compartilhar do aparelho (Salvar em Arquivos) e, onde ela não existe,
+   por um download via blob — sempre com aviso na tela. */
+(function(){
+var DEFAULT_FILE='assets/01-mapa-equivalencias-aws-azure-google-completo.pdf';
+var DEFAULT_NAME='01-mapa-equivalencias-aws-azure-google-completo.pdf';
+var toast=document.getElementById('dlToast');
+var toastTimer=null;
+function say(msg,sticky){
+  toast.textContent=msg;toast.hidden=false;
+  if(toastTimer)clearTimeout(toastTimer);
+  if(!sticky)toastTimer=setTimeout(function(){toast.hidden=true},7000);
+}
+var cache={};
+function loadPdf(url,name,title){
+  if(cache[url])return cache[url].promise;
+  var entry={url:url,name:name,title:title,file:null,blob:null,promise:null};
+  entry.promise=fetch(url).then(function(r){
+    if(!r.ok)throw new Error('HTTP '+r.status);
+    return r.blob();
+  }).then(function(blob){
+    entry.blob=blob;
+    try{entry.file=new File([blob],name,{type:'application/pdf'});}catch(e){entry.file=null;}
+    return entry;
+  });
+  entry.promise.catch(function(){delete cache[url];});
+  cache[url]=entry;
+  return entry.promise;
+}
+function btnInfo(btn){
+  return{url:btn.getAttribute('data-file')||DEFAULT_FILE,
+    name:btn.getAttribute('data-name')||DEFAULT_NAME,
+    title:btn.getAttribute('data-title')||'Mapa das Equivalências — Três Nuvens (v1.0)'};
+}
+/* Pré-carrega em segundo plano para o toque abrir a folha de compartilhar
+   sem espera (o iPhone exige o gesto ainda "fresco"). */
+function preload(){
+  var seen={};
+  [].forEach.call(document.querySelectorAll('a.dl'),function(btn){
+    var i=btnInfo(btn);if(seen[i.url])return;seen[i.url]=1;loadPdf(i.url,i.name,i.title);});
+}
+if(window.requestIdleCallback){requestIdleCallback(preload,{timeout:4000});}
+else{setTimeout(preload,1500);}
+
+function canShareFile(entry){
+  return !!(entry.file&&navigator.share&&navigator.canShare&&navigator.canShare({files:[entry.file]}));
+}
+function blobDownload(entry){
+  var url=URL.createObjectURL(entry.blob);
+  var a=document.createElement('a');
+  a.href=url;a.download=entry.name;
+  document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(url)},60000);
+}
+function deliver(entry){
+  if(canShareFile(entry)){
+    say('Abrindo as opções do aparelho… escolha “Salvar em Arquivos” para guardar '+entry.name+'.',true);
+    navigator.share({files:[entry.file],title:entry.title}).then(function(){
+      say('Pronto! Se escolheu “Salvar em Arquivos”, '+entry.name+' já está guardado no aparelho.');
+    },function(err){
+      if(err&&err.name==='AbortError'){say('Download cancelado. Toque em “Baixar” quando quiser tentar de novo.');}
+      else{blobDownload(entry);say('Baixando '+entry.name+'… se nada aparecer, use o botão “Abrir” ao lado.');}
+    });
+    return;
+  }
+  blobDownload(entry);
+  say('Baixando '+entry.name+'…');
+}
+[].forEach.call(document.querySelectorAll('a.dl'),function(btn){
+  btn.addEventListener('click',function(ev){
+    ev.preventDefault();
+    var i=btnInfo(btn);
+    var entry=cache[i.url];
+    if(entry&&entry.blob){deliver(entry);return;}
+    btn.setAttribute('aria-busy','true');
+    say('Preparando '+i.name+'…',true);
+    loadPdf(i.url,i.name,i.title).then(function(e){
+      btn.removeAttribute('aria-busy');
+      deliver(e);
+    },function(){
+      btn.removeAttribute('aria-busy');
+      say('Não consegui preparar o arquivo agora. Confira a conexão e toque em “Baixar” de novo, ou use o botão “Abrir” ao lado.');
+    });
+  });
+});
+})();
+</script>
+</body>
+</html>
