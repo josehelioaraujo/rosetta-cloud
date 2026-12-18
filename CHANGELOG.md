@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.61] — 2026-12-17
+
+### Added
+- Rosetta Cast episode **T1·E48 — Web crawler: ler a web inteira sem derrubar ninguém**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, interleaved in the interview-classics folder: billions of pages changing every day and a robot that must read them without becoming an attack. The whole design end to end: a BFS frontier with priority and aging, politeness with robots.txt and a per-domain clock, dedup of normalized URLs with a Bloom filter and content hash, link extraction with the raw page kept for reprocessing, adaptive recrawl for freshness and the infinite-calendar traps — with the piece for each role on AWS, Azure, and Google Cloud (AWS SQS, Azure Queue Storage, and Google Cloud Pub/Sub in the frontier queue; AWS Lambda, Azure Functions, and Google Cloud Run visiting and extracting; AWS S3, Azure Blob Storage, and Google Cloud Storage keeping the raw pages), and honesty that no cloud sells a ready-made crawler or its manners. Banner, search, folder map and word cloud updated. Season 1 now has 48 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.60] — 2026-12-17
 
 ### Added
