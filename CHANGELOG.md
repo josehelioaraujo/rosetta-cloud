@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.63.1] — 2026-12-18
+
+### Fixed
+- Search and word cloud now go straight to the main topic on tap: tapping a home search chip (for example **kafka**) or a word-cloud word on the home page or under Cheat sheets navigates directly to that term's curated main destination — the preferred lesson, or the episode/blueprint for that subject — instead of only filling the search field or opening an occurrence panel off-screen on a phone. Typed search still shows results to choose from, and the per-word link (`#/nuvem-de-palavras/kafka`) still lists every place the word appears. No new episode: **T1·E50 Feed social** stays live and counts are unchanged at 57 equivalences, 201 lessons, and 50 episodes.
+
 ## [2.63] — 2026-12-18
 
 ### Added

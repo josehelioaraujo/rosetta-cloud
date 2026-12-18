@@ -3360,6 +3360,50 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
 @media (prefers-reduced-motion:reduce){
   .wc-panel.wc-flash{animation:none;background:var(--green)}
 }
+
+/* ================= v2.63.1: painel abre logo abaixo do toque =================
+   No iPhone, tocar no chip "kafka" da busca só preenchia o campo: os
+   resultados nasciam depois de TODOS os chips, fora da tela, sem rolar
+   nem destacar — parecia que nada tinha acontecido. Agora o painel de
+   resultados/ocorrências abre imediatamente abaixo do chip ou da
+   palavra tocada (busca, nuvem da home e nuvem de Resumos), aceso e
+   com a instrução do próximo passo, sem depender de rolar a página. */
+.hm-search-chips button,.wc-word{touch-action:manipulation;
+  -webkit-tap-highlight-color:transparent}
+.hm-search-chips button[aria-pressed="true"]{background:var(--green);
+  border-color:var(--ink);box-shadow:2px 2px 0 var(--ink);font-weight:850}
+.hm-search-results{border:1.5px solid var(--ink);border-radius:16px;
+  background:var(--paper);box-shadow:4px 4px 0 var(--ink);
+  padding:6px 14px 14px;margin-top:14px;scroll-margin-top:176px}
+.hm-search-chips>.hm-search-results{flex:1 1 100%;width:100%;
+  margin-top:4px;text-align:left}
+.hm-search-chips .hm-sr-item{border-radius:13px;padding:12px 14px;
+  font-size:inherit;font-weight:inherit;min-height:56px}
+.hm-sr-head{display:flex;align-items:center;gap:10px;margin:12px 0 2px;
+  border:1.5px solid var(--ink);border-radius:13px;background:var(--green);
+  color:var(--ink);padding:11px 14px;font-size:15px;line-height:1.5;
+  font-weight:700}
+.hm-sr-head .hm-sr-arrow{flex:none;width:30px;height:30px;
+  border:1.5px solid var(--ink);border-radius:50%;background:var(--card);
+  display:grid;place-items:center;font-weight:900;font-size:17px}
+@keyframes hm-sr-flash{
+  0%{background:var(--green);box-shadow:0 0 0 5px var(--green),4px 4px 0 var(--ink)}
+  100%{background:var(--paper);box-shadow:4px 4px 0 var(--ink)}}
+.hm-search-results.hm-sr-flash{animation:hm-sr-flash 1.6s ease-out 1}
+.wc-cloud>.wc-panel{flex:1 1 100%;width:100%;text-align:left;
+  margin:12px 0 10px}
+.wc-word[aria-pressed="true"]{background:var(--green);
+  box-shadow:inset 0 0 0 1.5px var(--ink),2px 2px 0 var(--ink)}
+@media (max-width:680px){
+  .hm-search-chips button{min-height:44px;font-size:13.5px;padding:8px 14px}
+  .hm-search-results{padding:4px 12px 12px}
+  .hm-sr-head{font-size:14.5px;padding:10px 12px}
+  .hm-sr-item{min-height:56px}
+  .wc-word{min-height:44px}
+}
+@media (prefers-reduced-motion:reduce){
+  .hm-search-results.hm-sr-flash{animation:none;background:var(--green)}
+}
 </style>
 </head>
 <body>
@@ -3400,7 +3444,7 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.63 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.63.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
 </aside>
 <div id="side-overlay" hidden></div>
 
@@ -3456,7 +3500,7 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
       <div>
         <div class="hm-kicker-row">
           <span class="pill green" id="hm-kicker">Um tradutor entre nuvens</span>
-          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.63 · em evolução contínua <span aria-hidden="true">›</span></button>
+          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.63.1 · em evolução contínua <span aria-hidden="true">›</span></button>
         </div>
         <h1 id="hm-title">Você não precisa reaprender a nuvem.<br>Só <span class="a">traduzir</span> <span class="z">os nomes</span>.</h1>
         <p class="hm-lead" id="hm-lead">O <b>Rosetta Cloud</b> é um projeto de estudos que coloca os serviços da <b>AWS</b>, da <b>Azure</b> e do <b>Google Cloud</b> lado a lado: o mesmo bloco de construção, com o nome que ele tem em cada nuvem. O propósito é simples — quem já conhece uma nuvem não deveria começar do zero na outra, e quem está começando deveria aprender o <b>conceito uma vez</b> e ganhar os outros nomes de quebra.</p>
@@ -4306,7 +4350,7 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, três nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button></span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.63 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.63.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a><br><a href="https://www.linkedin.com/in/helio-andrade-b8b5517/" target="_blank" rel="noopener">LinkedIn · linkedin.com/in/helio-andrade-b8b5517</a></span>
   </footer>
 </main>
@@ -4339,16 +4383,16 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
   </div>
 </dialog>
 
-<script src="assets/data/equivalencias.js?v=2.63"></script>
-<script src="assets/data/estrutura.js?v=2.63"></script>
-<script src="assets/data/system-design.js?v=2.63"></script>
-<script src="assets/data/episodios.js?v=2.63"></script>
-<script src="assets/data/videocast.js?v=2.63"></script>
-<script src="assets/data/changelog.js?v=2.63"></script>
-<script src="assets/data/i18n.js?v=2.63"></script>
+<script src="assets/data/equivalencias.js?v=2.63.1"></script>
+<script src="assets/data/estrutura.js?v=2.63.1"></script>
+<script src="assets/data/system-design.js?v=2.63.1"></script>
+<script src="assets/data/episodios.js?v=2.63.1"></script>
+<script src="assets/data/videocast.js?v=2.63.1"></script>
+<script src="assets/data/changelog.js?v=2.63.1"></script>
+<script src="assets/data/i18n.js?v=2.63.1"></script>
 <script>
 "use strict";
-/* Dados separados em assets/data/*.js (v2.63): scripts clássicos carregados antes deste, definindo os mesmos globais (LESSONS, SD, PODCAST_EPISODES, CHANGELOG, traduções...). Sem módulos, sem framework, sem backend. */
+/* Dados separados em assets/data/*.js (v2.63.1): scripts clássicos carregados antes deste, definindo os mesmos globais (LESSONS, SD, PODCAST_EPISODES, CHANGELOG, traduções...). Sem módulos, sem framework, sem backend. */
 
 
 
@@ -6476,7 +6520,7 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.63 · Changelog","version 2.63 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.63.1 · Changelog","version 2.63.1 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   var langSel=$("lang-select");if(langSel)langSel.value=lang;
@@ -13288,6 +13332,31 @@ function openEnvelopeCalc(){
 
 /* busca global na home, com resultados agrupados por tipo */
 var HM_SEARCH_Q="";
+var HM_SEARCH_ANCHOR=null;
+/* v2.63.1: chip da busca tambem vai DIRETO ao assunto principal;
+   a busca digitada continua mostrando resultados normalmente */
+var HM_CHIP_DEST={
+ "idempotencia":["sd",17],"idempotency":["sd",17],"checkout":["video",35],
+ "coreografia":["sd",12],"choreography":["sd",12],"chatbot":["video",36],
+ "websocket":["sd",39],"kafka":["lesson",14],"rabbitmq":["video",4],
+ "cenarios de uso":["sd",21],"use scenarios":["sd",21],
+ "escenarios de uso":["sd",21],"calculo de envelope":["sd",29],
+ "back-of-the-envelope":["sd",29],"bff":["sd",30],"cap":["sd",35],
+ "pacelc":["sd",36],"outbox":["sd",14],"design patterns":["sd",95],
+ "singleton":["sd",72],"strategy":["sd",84],"solid":["video",24],
+ "kiss":["sd",130],"yagni":["sd",131],"ids unicos":["video",42],
+ "unique ids":["video",42],"snowflake":["video",42],"uuid":["video",42],
+ "cache distribuido":["video",43],"distributed cache":["video",43],
+ "consistent hashing":["video",43],
+ "armazenamento tipo drive":["video",44],"drive-style storage":["video",44],
+ "almacenamiento tipo drive":["video",44],"dedup":["video",44],
+ "delta sync":["video",44],"web crawler":["video",47],
+ "frontier":["video",47],"robots.txt":["video",47],
+ "bloom filter":["video",47]};
+function hmChipDest(chip){
+  return HM_CHIP_DEST[rcNorm(chip)]||null;
+}
+
 function hmSearchGroup(kind){
   var k=rcNorm(kind);
   if(/cenario|scenario|escenario/.test(k))return 0;
@@ -13323,8 +13392,14 @@ function renderHomeSearchResults(){
   if(!q){box.hidden=true;box.innerHTML="";return}
   var items=hmSearchResults(q);
   box.hidden=false;
+  var head='<p class="hm-sr-head" role="status">'+
+    '<span class="hm-sr-arrow" aria-hidden="true">↓</span><span>'+L3(
+      "<b>Resultados para “"+esc(q)+"”</b> — toque num resultado abaixo para abrir o <b>assunto exato</b>.",
+      "<b>Results for “"+esc(q)+"”</b> — tap a result below to open the <b>exact topic</b>.",
+      "<b>Resultados para “"+esc(q)+"”</b>: toca un resultado abajo para abrir el <b>tema exacto</b>.")+
+    '</span></p>';
   if(!items.length){
-    box.innerHTML='<p class="hm-sr-empty">'+
+    box.innerHTML=head+'<p class="hm-sr-empty">'+
       L3("Nada com esse nome por aqui. Tente “idempotência”, “kafka”, “coreografia”, “chatbot”, “redis” ou o nome de um serviço.",
          "Nothing by that name here. Try “idempotency”, “kafka”, “choreography”, “chatbot”, “redis” or a service name.",
          "Nada con ese nombre por aquí. Prueba “idempotencia”, “kafka”, “coreografía”, “chatbot”, “redis” o el nombre de un servicio.")+'</p>';
@@ -13339,7 +13414,7 @@ function renderHomeSearchResults(){
     L3("Referências","References","Referencias"),
     L3("Páginas","Pages","Páginas")];
   var seen={};
-  box.innerHTML=labels.map(function(label,gi){
+  box.innerHTML=head+labels.map(function(label,gi){
     var inGroup=items.filter(function(it){return hmSearchGroup(it.kind)===gi})
       .filter(function(it){
         var key=it.kind+"|"+it.title;
@@ -13361,6 +13436,43 @@ function renderHomeSearchResults(){
     });
   });
 }
+/* o painel de resultados mora logo abaixo do chip tocado (dentro da
+   fileira de chips, ocupando a largura toda); digitando no campo, ele
+   volta para logo abaixo dos chips */
+function hmPlaceResults(anchorBtn){
+  var box=$("hm-search"),results=$("hm-search-results");
+  if(!box||!results)return;
+  var chips=box.querySelector(".hm-search-chips");
+  if(anchorBtn&&chips&&anchorBtn.parentNode===chips){
+    chips.insertBefore(results,anchorBtn.nextSibling);
+  }else if(chips&&results.parentNode!==box){
+    box.insertBefore(results,chips.nextSibling);
+  }
+}
+function hmRevealResults(anchorBtn){
+  var results=$("hm-search-results");if(!results||results.hidden)return;
+  results.classList.remove("hm-sr-flash");
+  void results.offsetWidth;
+  results.classList.add("hm-sr-flash");
+  window.setTimeout(function(){
+    results.classList.remove("hm-sr-flash")},1800);
+  var reveal=function(){
+    var header=document.querySelector(".topbar");
+    var offset=(header?header.offsetHeight:0)+12;
+    var top=results.getBoundingClientRect().top;
+    /* so rola se o painel nasceu fora da vista (chip no fim da tela
+       do iPhone); rolagem direta, sem smooth que o iOS interrompe */
+    if(top<offset||top>window.innerHeight*0.55){
+      var anchorTop=anchorBtn?anchorBtn.getBoundingClientRect().top:top;
+      window.scrollTo({top:Math.max(0,anchorTop+window.scrollY-offset),
+        behavior:"auto"});
+    }
+  };
+  window.requestAnimationFrame(function(){
+    window.requestAnimationFrame(reveal)});
+  /* o Safari do iPhone redimensiona a vista ao fechar o teclado */
+  window.setTimeout(reveal,160);
+}
 function renderHomeSearch(){
   var box=$("hm-search");if(!box)return;
   var chips=[
@@ -13378,9 +13490,9 @@ function renderHomeSearch(){
   box.innerHTML='<label for="hm-search-input">'+
     L3("Buscar no Rosetta Cloud","Search Rosetta Cloud","Buscar en Rosetta Cloud")+
     '</label><p class="hm-search-sub">'+
-    L3("Lições, cenários de uso, episódios em áudio e vídeo, blueprints, serviços e referências — digite e toque no resultado.",
-       "Lessons, use scenarios, audio and video episodes, blueprints, services and references — type and tap a result.",
-       "Lecciones, escenarios de uso, episodios en audio y video, planos, servicios y referencias: escribe y toca un resultado.")+
+    L3("Lições, cenários de uso, episódios em áudio e vídeo, blueprints, serviços e referências — toque num chip e vá direto ao assunto principal, ou digite para buscar.",
+       "Lessons, use scenarios, audio and video episodes, blueprints, services and references — tap a chip to go straight to its main topic, or type to search.",
+       "Lecciones, escenarios de uso, episodios en audio y video, planos, servicios y referencias: toca un chip e irás directo al tema principal, o escribe para buscar.")+
     '</p><div class="hm-search-field">'+
     '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.6-4.6"/></svg>'+
     '<input id="hm-search-input" type="search" autocomplete="off" value="'+
@@ -13390,26 +13502,49 @@ function renderHomeSearch(){
            "Ej.: idempotencia, coreografía, chatbot, kafka, redis…"))+
     '" aria-label="'+esc(L3("Busca global","Global search","Búsqueda global"))+'"></div>'+
     '<div class="hm-search-chips">'+chips.map(function(c){
-      return '<button type="button" data-hm-chip="'+esc(c)+'">'+esc(c)+'</button>';
+      var dest=hmChipDest(c);
+      return '<button type="button" data-hm-chip="'+esc(c)+'"'+
+        (dest?' aria-label="'+esc(c+" — "+L3(
+          "ir direto para ","go straight to ","ir directo a ")+
+          relTitle(dest))+'" title="'+esc(L3(
+          "Ir direto para ","Go straight to ","Ir directo a ")+
+          relTitle(dest))+'"':"")+'>'+esc(c)+'</button>';
     }).join("")+'</div><div class="hm-search-results" id="hm-search-results" hidden></div>';
   var input=$("hm-search-input");
   input.addEventListener("input",function(){
-    HM_SEARCH_Q=input.value;renderHomeSearchResults();
+    HM_SEARCH_Q=input.value;HM_SEARCH_ANCHOR=null;
+    hmPlaceResults(null);
+    renderHomeSearchResults();
   });
   input.addEventListener("keydown",function(e){
     if(e.key==="Enter"){
       var first=$("hm-search-results").querySelector("[data-hm-sr]");
       if(first)first.click();
     }
-    if(e.key==="Escape"){HM_SEARCH_Q="";input.value="";renderHomeSearchResults()}
+    if(e.key==="Escape"){HM_SEARCH_Q="";HM_SEARCH_ANCHOR=null;input.value="";
+      hmPlaceResults(null);renderHomeSearchResults()}
   });
   box.querySelectorAll("[data-hm-chip]").forEach(function(b){
-    b.addEventListener("click",function(){
+    b.addEventListener("click",function(e){
+      e.preventDefault();
+      var inp=$("hm-search-input");if(inp)inp.blur();
+      var dest=hmChipDest(b.dataset.hmChip);
+      if(dest){relOpen(dest);return}
+      /* fallback sem destino curado: resultados logo abaixo do chip */
       HM_SEARCH_Q=b.dataset.hmChip;
-      var inp=$("hm-search-input");if(inp)inp.value=HM_SEARCH_Q;
+      HM_SEARCH_ANCHOR=HM_SEARCH_Q;
+      if(inp)inp.value=HM_SEARCH_Q;
+      hmPlaceResults(b);
       renderHomeSearchResults();
+      hmRevealResults(b);
     });
   });
+  if(HM_SEARCH_ANCHOR){
+    var anchorBtn=null;
+    box.querySelectorAll("[data-hm-chip]").forEach(function(b){
+      if(b.dataset.hmChip===HM_SEARCH_ANCHOR)anchorBtn=b});
+    hmPlaceResults(anchorBtn);
+  }
   renderHomeSearchResults();
 }
 
@@ -13624,6 +13759,61 @@ var WC_TERMS=[
   {slug:"raio-expande",theme:10,label:["raio que expande","expanding radius","radio que se expande"],re:"raio que expande|expanding radius|radio que se expande|haversine"},
   {slug:"aberto-agora",theme:10,label:["aberto agora","open now","abierto ahora"],re:"aberto agora|open now|abierto ahora"},
 ];
+/* v2.63.1: destino principal curado de cada palavra — tocar na
+   palavra (home ou Resumos) navega DIRETO a licao/episodio/blueprint
+   principal do termo, sem painel intermediario de ocorrencias.
+   O painel continua existindo na rota da palavra
+   (#/nuvem-de-palavras/kafka), como fallback e link compartilhavel. */
+var WC_DEST={
+ "kubernetes":["lesson", 0], "cache":["sd", 2], "redis":["lesson", 13], "cdn":["sd", 5],
+ "load-balancer":["sd", 1], "sharding":["sd", 6], "replicas":["sd", 3], "rate-limiting":["sd", 9],
+ "kafka":["lesson", 14], "rabbitmq":["video", 4], "pub-sub":["sd", 7], "dlq":["sd", 18],
+ "outbox":["sd", 14], "idempotencia":["sd", 17], "schema-registry":["sd", 16], "cdc":["sd", 15],
+ "saga":["sd", 12], "cqrs":["sd", 60], "event-sourcing":["video", 18], "ddd":["sd", 70],
+ "bounded-context":["sd", 63], "vertical-slice":["sd", 58], "strangler-fig":["sd", 104], "coreografia-orquestracao":["sd", 12],
+ "monolito-modular":["sd", 59], "singleton":["sd", 72], "strategy":["sd", 84], "observer":["sd", 85],
+ "decorator":["sd", 78], "factory-method":["sd", 73], "solid":["video", 24], "kiss":["sd", 130],
+ "yagni":["sd", 131], "dry":["sd", 132], "coesao-acoplamento":["sd", 134], "composicao-heranca":["sd", 136],
+ "divida-tecnica":["sd", 140], "refatoracao":["sd", 139], "falacias-distribuidas":["sd", 142], "piramide-testes":["sd", 141],
+ "otimizacao-prematura":["sd", 133], "menor-surpresa":["sd", 138], "design-para-falha":["sd", 143], "backpressure":["sd", 144],
+ "bff":["sd", 30], "api-gateway":["sd", 31], "service-mesh":["sd", 105], "sidecar":["sd", 105],
+ "circuit-breaker":["sd", 8], "bulkhead":["sd", 101], "retry-backoff":["sd", 100], "grpc":["sd", 41],
+ "websockets":["sd", 39], "webhooks":["sd", 40], "jwt":["sd", 46], "oauth":["sd", 47],
+ "oidc":["sd", 48], "rbac":["sd", 50], "waf":["sd", 11], "passkeys":["sd", 51],
+ "cap":["sd", 35], "pacelc":["sd", 36], "consistencia-eventual":["sd", 34], "postgresql":["lesson", 12],
+ "nosql":["lesson", 11], "rag":["planta", 10], "embeddings":["planta", 10], "canary":["sd", 114],
+ "blue-green":["sd", 115], "feature-flags":["sd", 118], "terraform":["sd", 109], "ansible":["sd", 110],
+ "helm":["sd", 111], "gitops":["sd", 112], "sli-slo":["sd", 120], "error-budget":["sd", 120],
+ "postmortem":["sd", 122], "opentelemetry":["sd", 168], "prometheus":["lesson", 15], "lei-conway":["sd", 146],
+ "lei-brooks":["sd", 147], "lei-lehman":["sd", 148], "lei-gall":["sd", 149], "lei-hyrum":["sd", 150],
+ "lei-postel":["sd", 151], "lei-tesler":["sd", 152], "lei-kernighan":["sd", 153], "lei-demeter":["sd", 137],
+ "lei-amdahl":["sd", 154], "lei-pareto":["sd", 155], "lei-murphy":["sd", 156], "lei-moore":["sd", 157],
+ "lei-goodhart":["sd", 158], "lei-hofstadter":["sd", 159], "lei-parkinson":["sd", 160], "lei-zawinski":["sd", 161],
+ "lei-linus":["sd", 162], "nao-objetivos":["sd", 28], "timebox":["sd", 28], "log-estruturado":["sd", 164],
+ "correlation-id":["sd", 165], "trace-span":["sd", 167], "audit-trail":["sd", 169], "nao-repudio":["sd", 170],
+ "cardinalidade":["sd", 174], "tail-sampling":["sd", 175], "legal-hold":["sd", 171], "alerta-acionavel":["sd", 177],
+ "head-sampling":["sd", 175], "worm":["sd", 170], "hash-encadeado":["sd", 170], "metricas-red-use":["sd", 166],
+ "mascaramento":["sd", 172], "runbook":["sd", 177], "p99":["sd", 167], "finops":["sd", 178],
+ "checkout":["video", 35], "overselling":["video", 35], "reserva-estoque":["video", 35], "black-friday":["video", 35],
+ "carrinho":["video", 35], "sala-de-espera":["planta", 8], "chatbot":["video", 36], "presenca":["video", 36],
+ "push-offline":["video", 40], "ledger":["video", 37], "reconciliacao":["video", 37], "chargeback":["video", 37],
+ "pix":["video", 37], "autorizacao-captura":["video", 37], "antifraude":["sd", 27], "feed-social":["video", 49],
+ "fan-out-hibrido":["video", 49], "celebridade-hot-user":["video", 49], "timeline-cache":["video", 49], "cursor-feed":["video", 49],
+ "contadores-fragmentados":["video", 49], "base62":["video", 38], "encurtador-url":["video", 38], "redirect-301-302":["video", 38],
+ "colisao-hash":["video", 38], "analytics-cliques":["video", 38], "rate-limiter":["video", 39], "token-bucket":["video", 39],
+ "leaky-bucket":["video", 39], "sliding-window":["video", 39], "retry-after":["video", 39], "fail-open-closed":["video", 39],
+ "notificacoes-em-escala":["video", 40], "fan-out":["video", 40], "opt-out":["video", 40], "push-email-sms":["video", 40],
+ "busca-autocomplete":["video", 41], "trie-prefixo":["video", 41], "top-k":["video", 41], "debounce":["video", 41],
+ "gerador-ids-unicos":["video", 42], "snowflake":["video", 42], "uuidv7-ulid":["video", 42], "clock-skew-rollback":["video", 42],
+ "b-tree":["lesson", 12], "cache-distribuido":["video", 43], "consistent-hashing":["video", 43], "hot-key-stampede":["video", 43],
+ "ttl-jitter-eviction":["video", 43], "armazenamento-drive":["video", 44], "chunks-dedup":["video", 44], "delta-sync":["video", 44],
+ "presigned-multipart":["video", 44], "ranking-tempo-real":["video", 45], "sorted-set":["video", 45], "metricas-logs-escala":["video", 46],
+ "tsdb-downsampling":["video", 46], "push-pull":["video", 49], "posicao-vizinhos":["video", 48], "janelas-temporadas":["video", 45],
+ "web-crawler":["video", 47], "url-frontier":["video", 47], "politeness-robots":["video", 47], "bloom-filter":["video", 47],
+ "proximidade-yelp":["video", 48], "geohash":["video", 48], "quadtree-s2-h3":["video", 48], "vizinhos-borda":["video", 48],
+ "raio-expande":["video", 48], "aberto-agora":["video", 48]
+};
+function wcDest(slug){return WC_DEST[slug]||null}
 var WC={sel:null,theme:null,expanded:{},caches:{}};
 function wcLangIdx(){return lang==="en"?1:lang==="es"?2:0}
 function wcLabel(term){return term.label[wcLangIdx()]}
@@ -13750,22 +13940,33 @@ function wcCloudHTML(limit,panelId){
       }
     });
   }
-  return '<div class="wc-cloud">'+wcOrder(terms).map(function(t){
+  var renderedSel=false;
+  var words=wcOrder(terms).map(function(t){
     var s=wcSize(t);
     var w=s>=34?900:s>=26?850:s>=20?800:700;
-    return '<button type="button" class="wc-word wc-t'+t.theme+
+    var html='<button type="button" class="wc-word wc-t'+t.theme+
       (WC.theme!=null&&WC.theme!==t.theme?" wc-dim":"")+
       '" style="--s:'+s+';font-weight:'+w+'" data-wc-term="'+t.slug+
       '" aria-pressed="'+(WC.sel===t.slug)+'"'+
       (panelId?' aria-controls="'+panelId+'"':"")+' title="'+
-      esc(wcLabel(t)+" · "+wcMentionsText(t)+" · "+L3(
-        "toque para ver as ocorrências","tap to see where it appears",
-        "toca para ver dónde aparece"))+'" aria-label="'+
-      esc(wcLabel(t)+" · "+wcMentionsText(t)+" · "+L3(
-        "toque para ver as ocorrências","tap to see where it appears",
-        "toca para ver dónde aparece"))+'">'+
+      esc(wcLabel(t)+" · "+wcMentionsText(t)+" · "+(wcDest(t.slug)
+        ?L3("toque para ir direto para ","tap to go straight to ",
+            "toca para ir directo a ")+relTitle(wcDest(t.slug))
+        :L3("toque para ver as ocorrências","tap to see where it appears",
+            "toca para ver dónde aparece")))+'" aria-label="'+
+      esc(wcLabel(t)+" · "+wcMentionsText(t)+" · "+(wcDest(t.slug)
+        ?L3("toque para ir direto para ","tap to go straight to ",
+            "toca para ir directo a ")+relTitle(wcDest(t.slug))
+        :L3("toque para ver as ocorrências","tap to see where it appears",
+            "toca para ver dónde aparece")))+'">'+
       esc(wcLabel(t))+'</button>';
-  }).join("")+'</div>';
+    /* v2.63.1: o painel abre logo abaixo da palavra tocada, nao no
+       fim da nuvem — no iPhone ninguem precisa cacar as ocorrencias */
+    if(WC.sel===t.slug){renderedSel=true;html+=wcPanelHTML(panelId)}
+    return html;
+  }).join("");
+  return '<div class="wc-cloud">'+words+'</div>'+
+    (renderedSel?"":wcPanelHTML(panelId));
 }
 function wcKindLabel(item){
   if(item.kind==="sd")return relKindLabel(["sd",item.i]);
@@ -13803,9 +14004,9 @@ function wcPanelHTML(panelId){
   if(!t){
     return '<div class="wc-panel"'+(panelId?' id="'+panelId+'"':"")+
       '><p class="wc-hint">'+L3(
-      "Toque numa palavra — <b>Kafka</b>, <b>cache</b>, <b>SOLID</b>, <b>Lei de Conway</b>, <b>cardinalidade</b>, <b>ledger</b> — e veja <b>onde ela aparece</b>: as lições, os episódios em áudio e vídeo e os blueprints que falam dela. Toque num lugar da lista e você cai direto no assunto.",
-      "Tap a word — <b>Kafka</b>, <b>cache</b>, <b>SOLID</b>, <b>Conway's Law</b>, <b>cardinality</b>, <b>ledger</b> — and see <b>where it appears</b>: the lessons, the audio and video episodes and the blueprints that talk about it. Tap a place in the list and you land right on the topic.",
-      "Toca una palabra — <b>Kafka</b>, <b>caché</b>, <b>SOLID</b>, <b>Ley de Conway</b>, <b>cardinalidad</b>, <b>ledger</b> — y mira <b>dónde aparece</b>: las lecciones, los episodios en audio y video y los planos que hablan de ella. Toca un lugar de la lista y caes directo en el tema.")+
+      "Toque numa palavra — <b>Kafka</b>, <b>cache</b>, <b>SOLID</b>, <b>Lei de Conway</b>, <b>cardinalidade</b>, <b>ledger</b> — e caia <b>direto no assunto principal</b> dela: a lição, o episódio ou o blueprint daquele termo.",
+      "Tap a word — <b>Kafka</b>, <b>cache</b>, <b>SOLID</b>, <b>Conway's Law</b>, <b>cardinality</b>, <b>ledger</b> — and land <b>straight on its main topic</b>: the lesson, episode or blueprint for that term.",
+      "Toca una palabra — <b>Kafka</b>, <b>caché</b>, <b>SOLID</b>, <b>Ley de Conway</b>, <b>cardinalidad</b>, <b>ledger</b> — y cae <b>directo en su tema principal</b>: la lección, el episodio o el plano de ese término.")+
       '</p></div>';
   }
   var groups=[
@@ -13858,8 +14059,12 @@ function wcPanelHTML(panelId){
 function wcWire(root){
   if(!root)return;
   root.querySelectorAll("[data-wc-term]").forEach(function(b){
-    b.addEventListener("click",function(){
+    b.addEventListener("click",function(e){
+      e.preventDefault();
       var slug=b.dataset.wcTerm;
+      var dest=wcDest(slug);
+      if(dest){relOpen(dest);return}
+      /* fallback sem destino curado: painel de ocorrencias */
       WC.sel=WC.sel===slug?null:slug;
       WC.expanded={};
       renderWordCloud();
@@ -13883,10 +14088,13 @@ function wcWire(root){
   });
   root.querySelectorAll("[data-wc-clear]").forEach(function(b){
     b.addEventListener("click",function(){
+      var slug=WC.sel;
       WC.sel=null;WC.expanded={};
       renderWordCloud();
       if(currentItem&&currentItem.view==="nuvem-palavras"&&
          typeof syncHash==="function")syncHash();
+      var again=slug?root.querySelector('[data-wc-term="'+slug+'"]'):null;
+      if(again)again.focus({preventScroll:true});
     });
   });
   root.querySelectorAll("[data-wc-more]").forEach(function(b){
@@ -13921,18 +14129,25 @@ function wcScrollPanel(root){
   window.setTimeout(function(){panel.classList.remove("wc-flash")},1800);
   var reduced=window.matchMedia(
     "(prefers-reduced-motion: reduce)").matches;
-  /* rola sempre — mesmo se o topo do painel já aparecia um pouco —
-     parando logo abaixo do cabeçalho fixo, seja qual for a altura
-     dele no aparelho */
+  /* v2.63.1: o painel ja nasce logo abaixo da palavra tocada; a
+     rolagem e so o empurrao final quando ele nasce fora da vista
+     (palavra no fim da tela do iPhone). No celular a rolagem e
+     direta — o smooth era interrompido e parecia que nada abriu. */
+  var reveal=function(){
+    var header=document.querySelector(".topbar");
+    var offset=(header?header.offsetHeight:0)+12;
+    var top=panel.getBoundingClientRect().top;
+    if(top<offset||top>window.innerHeight*0.55){
+      var word=WC.sel?root.querySelector(
+        '[data-wc-term="'+WC.sel+'"]'):null;
+      var anchorTop=word?word.getBoundingClientRect().top:top;
+      window.scrollTo({top:Math.max(0,anchorTop+window.scrollY-offset),
+        behavior:(reduced||window.innerWidth<=680)?"auto":"smooth"});
+    }
+  };
   window.requestAnimationFrame(function(){
-    window.requestAnimationFrame(function(){
-      var header=document.querySelector(".topbar");
-      var offset=(header?header.offsetHeight:0)+12;
-      var y=panel.getBoundingClientRect().top+window.scrollY-offset;
-      window.scrollTo({top:Math.max(0,y),
-        behavior:reduced?"auto":"smooth"});
-    });
-  });
+    window.requestAnimationFrame(reveal)});
+  window.setTimeout(reveal,160);
 }
 function renderHomeCloud(){
   var box=$("hm-cloud");if(!box)return;
@@ -13942,10 +14157,10 @@ function renderHomeCloud(){
       "Rosetta Cloud, literalmente: uma nuvem de palavras",
       "Rosetta Cloud, literally: a word cloud",
       "Rosetta Cloud, literalmente: una nube de palabras")+'</h2><p>'+L3(
-      "Se o nome é <b>Cloud</b>, que seja nuvem de verdade. Só entraram <b>termos que fazem sentido</b> — <b>Kafka</b>, <b>Saga</b>, <b>JWT</b>, <b>canary</b>, <b>bounded context</b>, <b>SOLID</b>, <b>Lei de Conway</b>, <b>cardinalidade</b>, <b>não repúdio</b>, <b>ledger</b> —, nada de palavra genérica. O <b>tamanho</b> é a quantidade de <b>menções reais</b> nas lições, nos episódios e nos blueprints, e a <b>cor</b> é o tema. <b>Toque numa palavra</b>: a tela rola até as <b>ocorrências</b> dela; aí <b>toque numa ocorrência</b> para abrir o <b>assunto exato</b>.",
-      "If the name is <b>Cloud</b>, let it be a real cloud. Only <b>terms that mean something</b> made it in — <b>Kafka</b>, <b>Saga</b>, <b>JWT</b>, <b>canary</b>, <b>bounded context</b>, <b>SOLID</b>, <b>Conway's Law</b>, <b>cardinality</b>, <b>non-repudiation</b>, <b>ledger</b> — no generic words. <b>Size</b> is the number of <b>real mentions</b> across lessons, episodes and blueprints, and <b>color</b> is the theme. <b>Tap a word</b>: the screen scrolls to <b>where it appears</b>; then <b>tap a place</b> to open the <b>exact topic</b>.",
-      "Si el nombre es <b>Cloud</b>, que sea nube de verdad. Solo entraron <b>términos que tienen sentido</b> — <b>Kafka</b>, <b>Saga</b>, <b>JWT</b>, <b>canary</b>, <b>bounded context</b>, <b>SOLID</b>, <b>Ley de Conway</b>, <b>cardinalidad</b>, <b>no repudio</b>, <b>ledger</b> —, nada de palabra genérica. El <b>tamaño</b> es la cantidad de <b>menciones reales</b> en las lecciones, los episodios y los planos, y el <b>color</b> es el tema. <b>Toca una palabra</b>: la pantalla baja hasta <b>dónde aparece</b>; después <b>toca una aparición</b> para abrir el <b>tema exacto</b>.")+
-    '</p>'+wcLegendHTML()+wcCloudHTML(54,"wc-panel-home")+wcPanelHTML("wc-panel-home")+
+      "Se o nome é <b>Cloud</b>, que seja nuvem de verdade. Só entraram <b>termos que fazem sentido</b> — <b>Kafka</b>, <b>Saga</b>, <b>JWT</b>, <b>canary</b>, <b>bounded context</b>, <b>SOLID</b>, <b>Lei de Conway</b>, <b>cardinalidade</b>, <b>não repúdio</b>, <b>ledger</b> —, nada de palavra genérica. O <b>tamanho</b> é a quantidade de <b>menções reais</b> nas lições, nos episódios e nos blueprints, e a <b>cor</b> é o tema. <b>Toque numa palavra</b> e você vai <b>direto ao assunto principal</b> dela — a lição ou o episódio daquele termo, sem painel no meio.",
+      "If the name is <b>Cloud</b>, let it be a real cloud. Only <b>terms that mean something</b> made it in — <b>Kafka</b>, <b>Saga</b>, <b>JWT</b>, <b>canary</b>, <b>bounded context</b>, <b>SOLID</b>, <b>Conway's Law</b>, <b>cardinality</b>, <b>non-repudiation</b>, <b>ledger</b> — no generic words. <b>Size</b> is the number of <b>real mentions</b> across lessons, episodes and blueprints, and <b>color</b> is the theme. <b>Tap a word</b> and you go <b>straight to its main topic</b> — the lesson or episode for that term, with no panel in between.",
+      "Si el nombre es <b>Cloud</b>, que sea nube de verdad. Solo entraron <b>términos que tienen sentido</b> — <b>Kafka</b>, <b>Saga</b>, <b>JWT</b>, <b>canary</b>, <b>bounded context</b>, <b>SOLID</b>, <b>Ley de Conway</b>, <b>cardinalidad</b>, <b>no repudio</b>, <b>ledger</b> —, nada de palabra genérica. El <b>tamaño</b> es la cantidad de <b>menciones reales</b> en las lecciones, los episodios y los planos, y el <b>color</b> es el tema. <b>Toca una palabra</b> e irás <b>directo a su tema principal</b>: la lección o el episodio de ese término, sin panel en el medio.")+
+    '</p>'+wcLegendHTML()+wcCloudHTML(54,"wc-panel-home")+
     '<button type="button" class="wc-open-full" data-wc-open-full="1">'+
     L3("Abrir a nuvem inteira em Resumos →",
        "Open the whole cloud under Cheat sheets →",
@@ -13959,11 +14174,11 @@ function renderCloudPage(){
     L3("Resumos · nuvem de palavras","Cheat sheets · word cloud",
        "Resúmenes · nube de palabras")+'</span><h2>'+
     L3("Nuvem de palavras","Word cloud","Nube de palabras")+'</h2><p>'+L3(
-      "O <b>Rosetta Cloud</b> tem uma nuvem de verdade: <b>"+total+" termos escolhidos a dedo</b> — mensageria, arquitetura, protocolos, segurança, SRE, leis da engenharia, observabilidade e auditoria — e <b>nenhuma palavra genérica</b>. O <b>tamanho</b> de cada palavra vem das <b>menções reais</b> no texto das lições, na transcrição dos episódios e nos blueprints, no idioma selecionado; a <b>cor</b> é o tema, e tocar num tema na legenda acende só ele. <b>Clique numa palavra</b> e a tela rola até as <b>ocorrências</b> dela — lições, episódios em <b>áudio e vídeo</b> e blueprints; aí <b>clique numa ocorrência</b> para ir direto ao <b>assunto exato</b>. Cada palavra tem link próprio, para compartilhar: <b>#/nuvem-de-palavras/kafka</b>.",
-      "<b>Rosetta Cloud</b> has a real cloud: <b>"+total+" hand-picked terms</b> — messaging, architecture, protocols, security, SRE, software laws, observability and auditing — and <b>no generic words</b>. Each word's <b>size</b> comes from its <b>real mentions</b> in the lesson text, the episode transcripts and the blueprints, in the selected language; <b>color</b> is the theme, and tapping a theme in the legend lights up only that one. <b>Click a word</b> and the screen scrolls to <b>where it appears</b> — lessons, <b>audio and video</b> episodes and blueprints; then <b>click a place</b> to go straight to the <b>exact topic</b>. Every word has its own shareable link: <b>#/nuvem-de-palavras/kafka</b>.",
-      "El <b>Rosetta Cloud</b> tiene una nube de verdad: <b>"+total+" términos elegidos a dedo</b> — mensajería, arquitectura, protocolos, seguridad, SRE, leyes de la ingeniería, observabilidad y auditoría — y <b>ninguna palabra genérica</b>. El <b>tamaño</b> de cada palabra viene de las <b>menciones reales</b> en el texto de las lecciones, en la transcripción de los episodios y en los planos, en el idioma seleccionado; el <b>color</b> es el tema, y tocar un tema en la leyenda enciende solo ese. <b>Haz clic en una palabra</b> y la pantalla baja hasta <b>dónde aparece</b>: lecciones, episodios en <b>audio y video</b> y planos; después <b>haz clic en una aparición</b> para ir directo al <b>tema exacto</b>. Cada palabra tiene su propio enlace para compartir: <b>#/nuvem-de-palavras/kafka</b>.")+
+      "O <b>Rosetta Cloud</b> tem uma nuvem de verdade: <b>"+total+" termos escolhidos a dedo</b> — mensageria, arquitetura, protocolos, segurança, SRE, leis da engenharia, observabilidade e auditoria — e <b>nenhuma palavra genérica</b>. O <b>tamanho</b> de cada palavra vem das <b>menções reais</b> no texto das lições, na transcrição dos episódios e nos blueprints, no idioma selecionado; a <b>cor</b> é o tema, e tocar num tema na legenda acende só ele. <b>Toque numa palavra</b> e você vai <b>direto ao assunto principal</b> dela — a lição, o episódio em <b>vídeo</b> ou o blueprint daquele termo, sem painel no meio. Quem quiser ver <b>todos os lugares</b> onde a palavra aparece usa o link próprio dela, para compartilhar: <b>#/nuvem-de-palavras/kafka</b>.",
+      "<b>Rosetta Cloud</b> has a real cloud: <b>"+total+" hand-picked terms</b> — messaging, architecture, protocols, security, SRE, software laws, observability and auditing — and <b>no generic words</b>. Each word's <b>size</b> comes from its <b>real mentions</b> in the lesson text, the episode transcripts and the blueprints, in the selected language; <b>color</b> is the theme, and tapping a theme in the legend lights up only that one. <b>Tap a word</b> and you go <b>straight to its main topic</b> — the lesson, the <b>video</b> episode or the blueprint for that term, with no panel in between. To see <b>every place</b> the word appears, use its own shareable link: <b>#/nuvem-de-palavras/kafka</b>.",
+      "El <b>Rosetta Cloud</b> tiene una nube de verdad: <b>"+total+" términos elegidos a dedo</b> — mensajería, arquitectura, protocolos, seguridad, SRE, leyes de la ingeniería, observabilidad y auditoría — y <b>ninguna palabra genérica</b>. El <b>tamaño</b> de cada palabra viene de las <b>menciones reales</b> en el texto de las lecciones, en la transcripción de los episodios y en los planos, en el idioma seleccionado; el <b>color</b> es el tema, y tocar un tema en la leyenda enciende solo ese. <b>Toca una palabra</b> e irás <b>directo a su tema principal</b>: la lección, el episodio en <b>video</b> o el plano de ese término, sin panel en el medio. Para ver <b>todos los lugares</b> donde aparece la palabra, usa su propio enlace para compartir: <b>#/nuvem-de-palavras/kafka</b>.")+
     '</p></div><div class="wc-card">'+wcLegendHTML()+wcCloudHTML(0,"wc-panel-page")+
-    wcPanelHTML("wc-panel-page")+'</div>'+
+    '</div>'+
     '<div class="note" style="margin-top:18px">'+L3(
       "<b>Como ler a nuvem:</b> palavra grande é palavra que o site repete em muitos lugares — <b>cache</b> e <b>Kafka</b> moram em dezenas de lições, episódios e blueprints. Palavra pequena não é menos importante: <b>bounded context</b> e <b>Strangler Fig</b> aparecem pouco porque são assuntos de nicho, com lição e episódio próprios. O <b>×N</b> em cada lugar da lista é quantas vezes o termo é mencionado ali.",
       "<b>How to read the cloud:</b> a big word is one the site repeats in many places — <b>cache</b> and <b>Kafka</b> live in dozens of lessons, episodes and blueprints. A small word is not less important: <b>bounded context</b> and <b>Strangler Fig</b> appear rarely because they are niche topics, with their own lesson and episode. The <b>×N</b> on each place in the list is how many times the term is mentioned there.",
