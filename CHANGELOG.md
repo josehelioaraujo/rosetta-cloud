@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.62] — 2026-12-18
+
+### Added
+- Rosetta Cast episode **T1·E49 — Proximidade tipo Yelp: perto de mim, aberto agora**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, interleaved in the interview-classics folder: millions of places around the world and one street-level question — what is near me, open right now. The whole design end to end: geohash turning into a prefix, quadtree, S2 and H3 slicing the map into cells, border neighbors with a radius that expands until the page fills, ranking that mixes distance, weighted ratings and open-now, cache per cell and sharding by city — with the piece for each role on AWS, Azure, and Google Cloud (AWS DynamoDB and AWS OpenSearch Service, Azure Cosmos DB and Azure AI Search, Google Cloud Firestore with geohash in a field and Google BigQuery GIS for analytics), and honesty that no cloud sells a ready-made Yelp. Banner, search, folder map and word cloud updated. Season 1 now has 49 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.61] — 2026-12-17
 
 ### Added
