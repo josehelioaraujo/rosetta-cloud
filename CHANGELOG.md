@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.63] — 2026-12-18
+
+### Added
+- Rosetta Cast episode **T1·E50 — Feed social: a linha do tempo pronta antes do clique**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, back in the real-systems folder: one person posts to a hundred followers and another to fifty million, and the timeline has to be ready before the tap. The whole design end to end: fan-out on write, on read, and the hybrid that saves the celebrity, a timeline cache of references with two-stage ranking and a stable cursor, media on CDN, sharded counters, moderation before amplification, and honest consistency for delete and block — with the piece for each role on AWS, Azure, and Google Cloud (posts and graph on AWS DynamoDB, Azure Cosmos DB, and Google Cloud Firestore; timeline cache on AWS ElastiCache, Azure Cache for Redis, and Google Cloud Memorystore; fan-out on AWS SQS, Azure Service Bus, and Google Cloud Pub/Sub; media on AWS S3 and AWS CloudFront, Azure Blob Storage and Azure Front Door, and Google Cloud Storage and Google Cloud CDN; search on AWS OpenSearch Service, Azure AI Search, and Google Cloud Vertex AI Search), and honesty that no cloud sells the feed ready-made. Banner, search, folder map and word cloud updated. Season 1 now has 50 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.62.1] — 2026-12-18
 
 ### Fixed
