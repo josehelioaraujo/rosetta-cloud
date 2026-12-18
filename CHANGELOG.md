@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.65] — 2026-12-18
+
+### Added
+- Rosetta Cast episode **T1·E52 — Streaming de vídeo: apertar o play e começar já**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, in the real-systems folder: press play and the film starts in a second, on any screen and any network. The whole design end to end: resumable chunked upload straight to object storage with metadata — never video bytes — in the database, transcoding into a ladder of resolutions and bitrates sliced into HLS/DASH segments with a manifest, a CDN near the user with adaptive bitrate, DRM by license, subtitles and thumbnails, live versus VOD with chosen latency, search, recommendations, QoE measured in the player and egress cost — with the piece for each role on AWS, Azure, and Google Cloud (AWS S3, AWS Elemental MediaConvert and AWS CloudFront; Azure Blob Storage and Azure Front Door; Google Cloud Storage, Google Transcoder API and Google Cloud CDN), and honesty that Azure Media Services was retired, so transcoding on Azure becomes your own ffmpeg or a partner. Banner, search, streaming blueprint, folder map and word cloud updated. Season 1 now has 52 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.64] — 2026-12-18
 
 ### Added
