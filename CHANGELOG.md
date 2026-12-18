@@ -3,6 +3,14 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.64] — 2026-12-18
+
+### Added
+- Rosetta Cast episode **T1·E51 — Corridas tipo Uber: o motorista certo, a poucos minutos**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, in the real-systems folder: a passenger taps to request and, within seconds, a nearby driver accepts. The whole design end to end: high-frequency GPS location in geohash cells with border neighbors, matching by ETA with offer, timeout and an atomic accept so the same car is never promised twice, the ride as a state machine with websocket tracking, dynamic pricing with a cap, payment, cancellation, fraud and scale per city — with the piece for each role on AWS, Azure, and Google Cloud (ride on AWS DynamoDB, Azure Cosmos DB, and Google Cloud Firestore; hot location on AWS ElastiCache, Azure Cache for Redis, and Google Cloud Memorystore; events on AWS SQS, Azure Service Bus, and Google Cloud Pub/Sub; real time with AWS AppSync or Amazon API Gateway WebSocket and Azure SignalR Service), and honesty that Google Cloud has no direct real-time equivalent — Firebase listeners or your own websocket, with Google Maps Platform as a maps product under its own key and quota — and no cloud sells Uber ready-made. Banner, search, rides blueprint, folder map and word cloud updated. Season 1 now has 51 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
+### Changed
+- Episode cards now fill the screen: the Season 1 list in Videocast and Podcast, and the home-page cards, use almost the full available width in a 2-to-3-column grid depending on screen size, with more compact cards and legible Video/Audio buttons; on phones, one full-width column.
+
 ## [2.63.1] — 2026-12-18
 
 ### Fixed
