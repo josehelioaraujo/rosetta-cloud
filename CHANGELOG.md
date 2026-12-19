@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.73] — 2026-12-19
+
+### Added
+- Rosetta Cast episode **T1·E60 — Busca full-text: o índice remissivo dos milhões de documentos**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, interleaved in the interview-classics folder: ten million products and two words in the search box, so Rose and Peter design full-text search end to end — inverted index with posting lists, the same analyzer on write and query, BM25 with per-field weights, asynchronous indexing through outbox and queue from the database that remains the truth, immutable segments with merge, shards with replicas and scatter-gather, permission filtering inside the query and an alias to reindex without downtime — with AWS OpenSearch Service, Azure AI Search, and Google Vertex AI Search named, and honesty that no cloud sells relevance ready-made. Banner, search, folder map and word cloud updated. Season 1 now has 60 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.72] — 2026-12-19
 
 ### Added
