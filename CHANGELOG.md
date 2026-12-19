@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.68] — 2026-12-18
+
+### Added
+- Rosetta Cast episode **T1·E55 — Upload de arquivos grandes: bytes no object storage, metadados no banco**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, in the real-systems folder: a large file should never travel through your server or live inside the relational database. The whole design end to end: the browser uploads straight to object storage with a short-lived signed URL and resumable multipart with checksum, only metadata and status live in the relational database, quarantine with validation and antivirus before anything is trusted, thumbnails and processing as an async pipeline, signed CDN delivery, lifecycle and storage cost, and idempotency and cleanup of orphaned uploads — with the piece for each role on AWS, Azure, and Google Cloud (AWS S3, Azure Blob Storage, Google Cloud Storage), and honesty that no cloud sells the upload pipeline ready-made. Banner, search, folder map and word cloud updated. Season 1 now has 55 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.67] — 2026-12-18
 
 ### Added
