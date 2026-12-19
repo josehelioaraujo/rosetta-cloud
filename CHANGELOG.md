@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.70] — 2026-12-19
+
+### Added
+- Rosetta Cast episode **T1·E57 — Aluguel de carros: você reserva uma categoria, não um carro**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, in the real-systems folder: availability search by city, date and category as an approximate cached read, the reservation decided in a transaction so the last unit never goes to two people, dynamic price locked at booking, deposit as a card pre-authorization, photo inspection at pickup and return, one-way return moving the inventory, and the bill closing days later when fines and tolls arrive — with the piece for each role on AWS, Azure, and Google Cloud, and honesty that no cloud sells the rental company ready-made. Banner, search, folder map and word cloud updated. Season 1 now has 57 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.69] — 2026-12-19
 
 ### Added
