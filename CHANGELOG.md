@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.67] — 2026-12-18
+
+### Added
+- Rosetta Cast episode **T1·E54 — Reservas tipo Airbnb: buscar é leitura, reservar é promessa**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, in the real-systems folder: searching availability is a read, but booking is a promise two guests cannot both receive. The whole design end to end: availability search over a calendar index with geo filtering, preventing double booking with a short-lived hold and an atomic confirmation against the calendar, the reservation state machine from hold to confirmed, paid, cancelled or expired, pricing with fees and cancellation policy, payment capture and refunds, reviews and trust between guest and host, messaging, and photos served through a CDN — with the piece for each role on AWS, Azure, and Google Cloud, and honesty that no cloud sells Airbnb ready-made. Banner, search, folder map and word cloud updated. Season 1 now has 54 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.66.1] — 2026-12-18
 
 ### Added
