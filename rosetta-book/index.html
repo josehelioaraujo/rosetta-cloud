@@ -1,0 +1,768 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="data:," />
+    <title>Rosetta Book — Clube do livro de engenharia de software</title>
+    <meta name="description" content="Rosetta Book, o clube do livro da família Rosetta: os 20 livros mais renomados de arquitetura, código e sistemas, com videocast comentando os ensinamentos de cada capítulo." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <style>
+      :root{
+        --bg:#0b0e15; --bg2:#0e1220; --panel:#141a2a; --panel2:#1a2136;
+        --line:#232c45; --line-soft:#1b2338;
+        --text:#eef1f8; --muted:#a7b0c6; --faint:#7c87a3;
+        --amber:#e9b44c; --amber-ink:#1a1405;
+        --radius:16px;
+      }
+      *{box-sizing:border-box}
+      html{scroll-behavior:smooth}
+      body{
+        margin:0; background:
+          radial-gradient(900px 480px at 85% -120px, rgba(233,180,76,.10), transparent 60%),
+          radial-gradient(800px 520px at -10% 0%, rgba(90,110,255,.10), transparent 55%),
+          linear-gradient(180deg,var(--bg2),var(--bg) 340px);
+        color:var(--text);
+        font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+        -webkit-font-smoothing:antialiased;
+        padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+      }
+      button,input{font:inherit}
+      button{min-height:2.25rem}
+      .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+
+      /* ---------- Hero ---------- */
+      header.hero{padding:clamp(36px,7vw,72px) 0 8px}
+      .shelf-mark{display:flex;align-items:flex-end;gap:5px;margin-bottom:22px}
+      .shelf-mark i{display:block;width:9px;border-radius:2px 2px 0 0}
+      .shelf-mark i:nth-child(1){height:34px;background:#2dd4bf}
+      .shelf-mark i:nth-child(2){height:42px;background:#e9b44c}
+      .shelf-mark i:nth-child(3){height:30px;background:#f472b6}
+      .shelf-mark i:nth-child(4){height:46px;background:#818cf8}
+      .shelf-mark i:nth-child(5){height:36px;background:#38bdf8}
+      .shelf-mark i:nth-child(6){height:28px;background:#4ade80;transform:rotate(9deg);transform-origin:bottom left;margin-left:4px}
+      h1{
+        margin:0;font-size:clamp(2.1rem,6vw,4rem);line-height:1.02;font-weight:900;
+        letter-spacing:-.02em;max-width:15ch;text-wrap:balance;
+      }
+      h1 .hl{color:var(--amber)}
+      .subtitle{margin:16px 0 0;font-size:clamp(1.02rem,2.4vw,1.3rem);line-height:1.45;color:var(--muted);max-width:56ch}
+      .stats{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:26px;font-family:"IBM Plex Mono",monospace;font-size:.86rem;color:var(--faint)}
+      .stats b{color:var(--text);font-weight:600}
+
+      /* ---------- Busca e filtros ---------- */
+      .toolbar{margin-top:34px}
+      .search{position:relative;max-width:640px}
+      .search svg{position:absolute;left:16px;top:50%;translate:0 -50%;width:20px;height:20px;color:var(--faint);pointer-events:none}
+      .search input{
+        width:100%;min-height:54px;padding:0 48px 0 48px;border-radius:14px;
+        border:1px solid var(--line);background:rgba(20,26,42,.85);color:var(--text);
+        font-size:1rem;outline:none;transition:border-color .15s, box-shadow .15s;
+      }
+      .search input::placeholder{color:var(--faint)}
+      .search input:focus{border-color:var(--amber);box-shadow:0 0 0 3px rgba(233,180,76,.22)}
+      .search .clear{
+        position:absolute;right:6px;top:50%;translate:0 -50%;width:40px;height:40px;
+        border:0;border-radius:10px;background:transparent;color:var(--muted);
+        font-size:1.15rem;cursor:pointer;display:none;align-items:center;justify-content:center;
+      }
+      .search.has-text .clear{display:flex}
+      .search .clear:hover{color:var(--text);background:var(--panel2)}
+      .filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+      .chip{
+        display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;
+        border:1px solid var(--line);background:var(--panel);color:var(--muted);
+        font-size:.92rem;font-weight:600;cursor:pointer;transition:all .15s;
+      }
+      .chip .dot{width:8px;height:8px;border-radius:50%;background:var(--c,#94a3b8);flex:none}
+      .chip .n{font-family:"IBM Plex Mono",monospace;font-size:.78rem;color:var(--faint)}
+      .chip:hover{border-color:#33406a;color:var(--text)}
+      .chip[aria-pressed="true"]{background:var(--c,#e9b44c);border-color:transparent;color:#10131d}
+      .chip[aria-pressed="true"] .dot{background:rgba(16,19,29,.55)}
+      .chip[aria-pressed="true"] .n{color:rgba(16,19,29,.65)}
+      .result-line{margin:22px 0 0;color:var(--faint);font-size:.95rem}
+      .result-line b{color:var(--text)}
+
+      /* ---------- Grade de livros ---------- */
+      main{padding:18px 0 64px}
+      .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(248px,1fr));gap:20px}
+      .card{
+        display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line-soft);
+        border-radius:var(--radius);overflow:hidden;cursor:pointer;text-align:left;
+        transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;
+      }
+      .card:hover{transform:translateY(-4px);border-color:#33406a;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+      .card:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+      .card-body{display:flex;flex-direction:column;gap:6px;padding:16px 18px 18px;flex:1}
+      .card-meta{display:flex;align-items:center;justify-content:space-between;gap:8px}
+      .tag{
+        display:inline-flex;align-items:center;gap:6px;font-size:.74rem;font-weight:700;
+        letter-spacing:.04em;text-transform:uppercase;color:var(--c,#cbd5e1);
+      }
+      .tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c,#cbd5e1)}
+      .rank{font-family:"IBM Plex Mono",monospace;font-size:.78rem;color:var(--faint)}
+      .card h2{margin:2px 0 0;font-size:1.13rem;line-height:1.25;font-weight:800;letter-spacing:-.01em}
+      .author{margin:0;color:var(--muted);font-size:.92rem;line-height:1.35}
+      .short{
+        margin:4px 0 0;color:var(--muted);font-size:.94rem;line-height:1.5;
+        display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+      }
+      .more{margin-top:auto;padding-top:12px;color:var(--amber);font-weight:700;font-size:.9rem;display:inline-flex;align-items:center;gap:6px}
+      .more svg{width:15px;height:15px;transition:translate .15s}
+      .card:hover .more svg{translate:3px 0}
+
+      /* Livros em breve */
+      .card.soon{cursor:default}
+      .card.soon:hover{transform:none;border-color:var(--line-soft);box-shadow:none}
+      .card.soon .cover{filter:saturate(.4) brightness(.72)}
+      .card.soon h2,.card.soon .author,.card.soon .short{opacity:.72}
+      .soon-badge{
+        position:absolute;top:12px;right:12px;z-index:2;
+        background:rgba(10,13,22,.82);border:1px solid rgba(255,255,255,.28);color:#e8ecf6;
+        font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:600;
+        letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:999px;
+        backdrop-filter:blur(3px);
+      }
+      .more.soon-text{color:var(--faint)}
+      .avail-badge{
+        position:absolute;top:12px;right:12px;z-index:2;
+        background:var(--amber);color:var(--amber-ink);
+        font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:600;
+        letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:999px;
+      }
+
+      /* Destaque: livro 13 */
+      .featured{margin:6px 0 30px}
+      .featured-label{
+        display:flex;align-items:center;gap:12px;margin:0 0 14px;
+        font-family:"IBM Plex Mono",monospace;font-size:.8rem;font-weight:600;
+        letter-spacing:.14em;text-transform:uppercase;color:var(--amber);
+      }
+      .featured-label::after{content:"";flex:1;height:1px;background:var(--line)}
+      .featured-card{
+        display:grid;grid-template-columns:minmax(260px,420px) 1fr;overflow:hidden;
+        background:linear-gradient(120deg,var(--panel2),var(--panel));
+        border:1px solid #4a3d1c;border-radius:20px;cursor:pointer;text-align:left;width:100%;
+        color:var(--text);padding:0;transition:border-color .18s,box-shadow .18s,transform .18s;
+      }
+      .featured-card:hover{border-color:var(--amber);box-shadow:0 22px 50px rgba(0,0,0,.5);transform:translateY(-3px)}
+      .featured-card:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+      .featured-card .cover{aspect-ratio:auto;min-height:100%}
+      .featured-body{padding:clamp(20px,3.5vw,36px);display:flex;flex-direction:column;gap:8px}
+      .featured-body h2{margin:2px 0 0;font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1.12;font-weight:900;letter-spacing:-.015em}
+      .featured-body .author{font-size:1.02rem}
+      .featured-body .desc{margin:6px 0 0;color:var(--muted);line-height:1.65;font-size:1rem;max-width:62ch}
+      .featured-cta{
+        margin-top:auto;padding-top:18px;display:inline-flex;align-items:center;gap:8px;
+        color:var(--amber);font-weight:800;font-size:1rem;
+      }
+      .featured-cta svg{width:17px;height:17px}
+      @media (max-width:640px){
+        .featured-card{grid-template-columns:1fr}
+        .featured-card .cover{min-height:160px}
+      }
+
+      /* ---------- Capas geradas ---------- */
+      .cover{
+        position:relative;aspect-ratio:16/10;overflow:hidden;flex:none;
+        background:linear-gradient(135deg,var(--c1),var(--c2));
+        color:#fff;display:flex;flex-direction:column;justify-content:space-between;
+        padding:18px 20px 16px 26px;
+      }
+      .cover::before{ /* lombada */
+        content:"";position:absolute;inset:0 auto 0 0;width:12px;
+        background:linear-gradient(90deg,rgba(0,0,0,.38),rgba(255,255,255,.14) 55%,rgba(0,0,0,.22));
+      }
+      .cover::after{content:"";position:absolute;inset:0;opacity:.5;pointer-events:none}
+      .cover[data-motif="grid"]::after{background-image:linear-gradient(rgba(255,255,255,.16) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.16) 1px,transparent 1px);background-size:26px 26px;mask-image:linear-gradient(115deg,transparent 30%,#000)}
+      .cover[data-motif="rings"]::after{background:repeating-radial-gradient(circle at 88% -10%,transparent 0 22px,rgba(255,255,255,.20) 22px 23.5px)}
+      .cover[data-motif="diag"]::after{background:repeating-linear-gradient(115deg,transparent 0 18px,rgba(255,255,255,.13) 18px 19.5px)}
+      .cover[data-motif="dots"]::after{background-image:radial-gradient(rgba(255,255,255,.35) 1.6px,transparent 1.7px);background-size:18px 18px;mask-image:linear-gradient(100deg,transparent 35%,#000)}
+      .cover[data-motif="bars"]::after{background:repeating-linear-gradient(90deg,transparent 0 34px,rgba(255,255,255,.14) 34px 48px)}
+      .cover[data-motif="blocks"]::after{background:
+        linear-gradient(rgba(255,255,255,.16),rgba(255,255,255,.16)) right 18px top 16px/64px 64px no-repeat,
+        linear-gradient(rgba(0,0,0,.18),rgba(0,0,0,.18)) right 52px top 50px/64px 64px no-repeat,
+        linear-gradient(rgba(255,255,255,.10),rgba(255,255,255,.10)) right 86px top 84px/64px 64px no-repeat}
+      .cover .c-cat{position:relative;z-index:1;font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+      .cover .c-title{position:relative;z-index:1;margin-top:8px;font-size:clamp(1.25rem,2.2vw,1.5rem);font-weight:900;line-height:1.12;letter-spacing:-.015em;max-width:13ch;text-wrap:balance;text-shadow:0 2px 14px rgba(0,0,0,.25)}
+      .cover .c-author{position:relative;z-index:1;font-size:.82rem;font-weight:600;opacity:.92}
+      .cover .c-year{position:absolute;right:16px;bottom:14px;z-index:1;font-family:"IBM Plex Mono",monospace;font-size:.72rem;opacity:.75}
+
+      /* ---------- Estado vazio ---------- */
+      .empty{display:none;text-align:center;padding:64px 20px;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted)}
+      .empty.show{display:block}
+      .empty h2{margin:0 0 8px;color:var(--text);font-size:1.3rem}
+      .empty p{margin:0 0 20px}
+      .btn{
+        border:0;border-radius:12px;padding:12px 20px;background:var(--amber);color:var(--amber-ink);
+        font-weight:800;cursor:pointer;min-height:44px;
+      }
+      .btn:hover{filter:brightness(1.07)}
+
+      footer{border-top:1px solid var(--line-soft);padding:26px 0 34px;color:var(--faint);font-size:.9rem}
+      footer p{margin:0;max-width:70ch;line-height:1.55}
+
+      /* ---------- Modal ---------- */
+      dialog{
+        border:1px solid var(--line);border-radius:20px;background:var(--bg2);color:var(--text);
+        padding:0;width:min(880px,calc(100vw - 28px));max-height:calc(100dvh - 40px);
+        box-shadow:0 32px 90px rgba(0,0,0,.65);
+      }
+      dialog::backdrop{background:rgba(4,6,12,.72);backdrop-filter:blur(4px)}
+      dialog[open]{animation:pop .2s ease}
+      @keyframes pop{from{opacity:0;transform:translateY(10px) scale(.985)}to{opacity:1;transform:none}}
+      .modal{display:grid;grid-template-columns:300px 1fr;max-height:calc(100dvh - 40px)}
+      .modal .cover{aspect-ratio:auto;min-height:100%;padding:26px 24px 22px 34px}
+      .modal .cover .c-title{font-size:2rem;max-width:11ch}
+      .modal-body{overflow-y:auto;padding:30px 32px 34px;position:relative}
+      .modal-close{
+        position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;
+        border:1px solid var(--line);background:var(--panel);color:var(--muted);
+        font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:2;
+      }
+      .modal-close:hover{color:var(--text);border-color:#33406a}
+      .modal-body h2{margin:6px 44px 0 0;font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.15;font-weight:900;letter-spacing:-.015em}
+      .modal-author{margin:8px 0 0;color:var(--muted);font-size:1.02rem}
+      .modal-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+      .pill{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:.82rem;font-weight:600;color:var(--muted)}
+      .pill b{color:var(--text);font-weight:700}
+      .modal-body h3{margin:26px 0 8px;font-size:.82rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--amber)}
+      .modal-body p{margin:0;color:#cfd7ea;line-height:1.68;font-size:1rem}
+      .learn{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+      .learn li{position:relative;padding-left:26px;color:#cfd7ea;line-height:1.55}
+      .learn li::before{
+        content:"";position:absolute;left:2px;top:.52em;width:8px;height:8px;border-radius:2px;
+        background:var(--amber);rotate:45deg;
+      }
+      .audience{
+        margin-top:8px;background:var(--panel);border:1px solid var(--line-soft);
+        border-radius:12px;padding:14px 16px;
+      }
+
+      @media (max-width:640px){
+        .grid{grid-template-columns:repeat(2,1fr);gap:12px}
+        .card-body{padding:12px 13px 14px}
+        .card h2{font-size:.98rem}
+        .author{font-size:.82rem}
+        .short{font-size:.85rem;-webkit-line-clamp:3}
+        .cover{padding:12px 12px 12px 20px}
+        .cover .c-title{font-size:1.02rem}
+        .cover .c-author{display:none}
+        .cover .c-year{display:none}
+        .modal{grid-template-columns:1fr}
+        .modal .cover{min-height:170px}
+        .modal .cover .c-title{font-size:1.55rem;max-width:16ch}
+        .modal-body{padding:22px 20px 28px}
+      }
+      @media (max-width:380px){
+        .grid{grid-template-columns:1fr}
+        .cover{aspect-ratio:16/8}
+      }
+      @media (prefers-reduced-motion:reduce){
+        *{animation:none!important;transition:none!important}
+        html{scroll-behavior:auto}
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="hero">
+        <div class="shelf-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <h1>Rosetta <span class="hl">Book</span></h1>
+        <p class="subtitle">O clube do livro da família Rosetta: os 20 livros mais renomados para estudar arquitetura, código e sistemas — com videocast comentando os ensinamentos de cada capítulo.</p>
+        <div class="stats" aria-label="Resumo do Rosetta Book">
+          <span><b>20</b> clássicos</span>
+          <span><b>8</b> temas</span>
+          <span><b>1</b> disponível · <b>19</b> em breve</span>
+          <span>videocast <b>capítulo a capítulo</b></span>
+        </div>
+
+        <div class="toolbar">
+          <div class="search" id="searchBox">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+            <input id="search" type="search" placeholder="Buscar por título ou autor…" aria-label="Buscar por título ou autor" autocomplete="off" />
+            <button class="clear" id="clearSearch" type="button" aria-label="Limpar busca">✕</button>
+          </div>
+          <div class="filters" id="filters" role="group" aria-label="Filtrar por tema"></div>
+          <p class="result-line" id="resultLine" aria-live="polite"></p>
+        </div>
+      </header>
+
+      <main>
+        <section class="featured" id="featured" aria-label="Livro em destaque"></section>
+        <div class="grid" id="grid"></div>
+        <div class="empty" id="empty">
+          <h2>Nenhum livro encontrado</h2>
+          <p>Tente outro título ou autor, ou limpe os filtros para ver a estante inteira do clube.</p>
+          <button class="btn" id="resetAll" type="button">Mostrar todos os livros</button>
+        </div>
+      </main>
+
+      <footer>
+        <p>O Rosetta Book é o clube do livro da família Rosetta. Começamos pelo livro 13, Designing Data-Intensive Applications, já completo com resumo, principais aprendizados e para quem é indicado. Em breve, o videocast comenta os ensinamentos de cada capítulo — e os outros 19 clássicos da estante chegam na sequência.</p>
+      </footer>
+    </div>
+
+    <dialog id="bookDialog" aria-labelledby="modalTitle">
+      <div class="modal" id="modalContent"></div>
+    </dialog>
+
+    <script>
+      var CATEGORIES = {
+        "Código Limpo":   "#2dd4bf",
+        "Arquitetura":    "#a78bfa",
+        "Design Patterns":"#fbbf24",
+        "DDD":            "#fb7185",
+        "Dados":          "#38bdf8",
+        "Microsserviços": "#4ade80",
+        "Gestão":         "#fb923c",
+        "Algoritmos":     "#60a5fa"
+      };
+
+      var BOOKS = [
+        {
+          title:"Clean Code", author:"Robert C. Martin", cat:"Código Limpo", year:2008,
+          c1:"#0f766e", c2:"#134e4a", motif:"grid",
+          short:"O manual definitivo de código legível: nomes claros, funções pequenas e o hábito de deixar o código melhor do que encontrou.",
+          full:"Robert C. Martin, o Uncle Bob, reúne décadas de prática em regras concretas para escrever código que outras pessoas — incluindo você daqui a seis meses — conseguem ler, entender e modificar sem medo. O livro alterna princípios e estudos de caso de refatoração, mostrando passo a passo como transformar código confuso em código expressivo, e defende que a qualidade do código é responsabilidade profissional de quem o escreve, não um luxo para quando sobra tempo.",
+          learn:[
+            "Nomes que revelam intenção eliminam a maioria dos comentários",
+            "Funções devem fazer uma única coisa, em um único nível de abstração",
+            "A regra do escoteiro: deixe o código um pouco melhor do que encontrou",
+            "Tratamento de erros, testes limpos e formatação também são design"
+          ],
+          audience:"Desenvolvedores de qualquer nível que querem escrever código profissional e fácil de manter — especialmente quem trabalha em equipe e revisa código alheio."
+        },
+        {
+          title:"Clean Architecture", author:"Robert C. Martin", cat:"Arquitetura", year:2017,
+          c1:"#6d28d9", c2:"#312e81", motif:"rings",
+          short:"Como organizar sistemas para que regras de negócio não dependam de frameworks, bancos de dados ou da interface.",
+          full:"A obra que popularizou a Arquitetura Limpa mostra como separar o sistema em camadas concêntricas — entidades, casos de uso, adaptadores e frameworks — com as dependências sempre apontando para dentro. Uncle Bob revisita SOLID, princípios de componentes e estilos arquiteturais para defender um objetivo prático: adiar decisões de infraestrutura, testar a lógica de negócio isolada e trocar detalhes (web, banco, fila) sem reescrever o coração do sistema.",
+          learn:[
+            "A regra da dependência: o código interno nunca conhece o externo",
+            "Frameworks e bancos de dados são detalhes, não o centro do sistema",
+            "Casos de uso explícitos tornam o sistema gritar o seu propósito",
+            "SOLID aplicado a componentes e fronteiras entre módulos"
+          ],
+          audience:"Quem já domina o código do dia a dia e quer dar o passo para projetar sistemas inteiros, ou sofre com aplicações acopladas ao framework."
+        },
+        {
+          title:"The Pragmatic Programmer", author:"Andrew Hunt e David Thomas", cat:"Código Limpo", year:1999,
+          c1:"#b45309", c2:"#7c2d12", motif:"diag",
+          short:"O clássico da atitude profissional: automação, aprendizado contínuo e responsabilidade pelo próprio trabalho.",
+          full:"Mais do que técnicas, Hunt e Thomas ensinam uma postura: pensar criticamente sobre o próprio trabalho, automatizar tudo que se repete, investir na própria caixa de ferramentas e tratar a carreira como um portfólio de conhecimento. Da metáfora das janelas quebradas ao princípio DRY e às balas traçantes, o livro virou referência de maturidade profissional e ganhou edição comemorativa de 20 anos em 2019, atualizada para a era da nuvem e do ágil.",
+          learn:[
+            "DRY: cada conhecimento deve ter uma única representação no sistema",
+            "Não viva com janelas quebradas — corrija a desordem antes que ela se espalhe",
+            "Automatize builds, testes e tarefas repetitivas sem piedade",
+            "Aprenda uma linguagem nova por ano e trate conhecimento como investimento"
+          ],
+          audience:"Desenvolvedores em início de carreira que querem acelerar a maturidade, e veteranos que buscam revisitar os fundamentos da profissão."
+        },
+        {
+          title:"Refactoring", author:"Martin Fowler", cat:"Código Limpo", year:1999,
+          c1:"#0e7490", c2:"#164e63", motif:"blocks",
+          short:"O catálogo de transformações seguras para melhorar o design do código sem mudar seu comportamento.",
+          full:"Fowler deu nome e método a uma prática que todo bom programador fazia intuitivamente: melhorar a estrutura interna do código em passos pequenos e seguros, sempre apoiado por testes. O livro cataloga dezenas de refatorações nomeadas — extrair função, mover campo, substituir condicional por polimorfismo — e ensina a reconhecer os code smells que indicam onde mexer. A segunda edição, de 2018, reescreveu os exemplos em JavaScript.",
+          learn:[
+            "Refatorar é mudar a estrutura sem mudar o comportamento observável",
+            "Passos pequenos e testes frequentes tornam a mudança segura",
+            "Code smells como função longa e inveja de recursos apontam o caminho",
+            "Um vocabulário comum de refatorações melhora a conversa da equipe"
+          ],
+          audience:"Quem mantém código legado ou quer evoluir sistemas sem reescrevê-los do zero, com segurança e método."
+        },
+        {
+          title:"Design Patterns", author:"Erich Gamma, Richard Helm, Ralph Johnson e John Vlissides", cat:"Design Patterns", year:1994,
+          c1:"#92400e", c2:"#451a03", motif:"blocks",
+          short:"O livro da Gang of Four que catalogou 23 padrões de projeto orientados a objetos e criou um vocabulário comum.",
+          full:"O famoso livro da Gang of Four apresentou 23 soluções recorrentes para problemas de design orientado a objetos — Singleton, Factory, Observer, Strategy, Decorator e outros — organizadas em padrões de criação, estrutura e comportamento. Mais do que as receitas, seu legado foi dar à profissão uma linguagem compartilhada: dizer Observer comunica em uma palavra uma estrutura inteira. Continua sendo a referência original, mesmo que hoje alguns padrões sejam resolvidos pela própria linguagem.",
+          learn:[
+            "Programe para interfaces, não para implementações",
+            "Prefira composição a herança para ganhar flexibilidade",
+            "Os 23 padrões clássicos e quando cada um se aplica",
+            "Padrões são vocabulário de design, não código para copiar"
+          ],
+          audience:"Desenvolvedores orientados a objetos que querem entender a origem dos padrões citados em entrevistas, frameworks e revisões de código."
+        },
+        {
+          title:"Domain-Driven Design", author:"Eric Evans", cat:"DDD", year:2003,
+          c1:"#9f1239", c2:"#4c0519", motif:"rings",
+          short:"O livro azul que ensinou a modelar software a partir da linguagem e das regras do negócio.",
+          full:"Eric Evans mostrou que os sistemas mais difíceis não falham por tecnologia, mas por não entenderem o domínio que representam. O DDD propõe construir, junto com especialistas do negócio, uma linguagem ubíqua compartilhada entre conversa e código, e organizar sistemas complexos em contextos delimitados com modelos próprios. Conceitos como entidade, objeto de valor, agregado e repositório nasceram aqui e influenciaram profundamente a arquitetura moderna, incluindo microsserviços.",
+          learn:[
+            "Linguagem ubíqua: o código fala os termos do negócio, sem tradução",
+            "Contextos delimitados dividem sistemas grandes em modelos coerentes",
+            "Agregados protegem invariantes e definem fronteiras de consistência",
+            "O modelo de domínio é o coração do software, não o banco de dados"
+          ],
+          audience:"Arquitetos e desenvolvedores seniores lidando com regras de negócio complexas, sistemas legados confusos ou desenho de microsserviços."
+        },
+        {
+          title:"Implementing Domain-Driven Design", author:"Vaughn Vernon", cat:"DDD", year:2013,
+          c1:"#be123c", c2:"#500724", motif:"diag",
+          short:"O livro vermelho que traduz o DDD de Evans em prática, com exemplos completos e foco em agregados e eventos.",
+          full:"Se o livro de Evans é a teoria, o de Vernon é a oficina. Com um estudo de caso contínuo, ele mostra como aplicar DDD de verdade: desenhar agregados pequenos, usar eventos de domínio, integrar contextos com mapas de contexto e lidar com consistência eventual. Vernon também conecta DDD a arquitetura hexagonal, CQRS e event sourcing, tornando a obra a ponte mais usada entre o conceito e o código em produção.",
+          learn:[
+            "Agregados pequenos, referenciados por identidade, escalam melhor",
+            "Eventos de domínio comunicam mudanças entre contextos",
+            "Mapas de contexto explicitam como os modelos se relacionam",
+            "Consistência eventual é uma ferramenta de design, não um defeito"
+          ],
+          audience:"Quem leu (ou tentou ler) Evans e quer ver o DDD funcionando em código real, com decisões e trade-offs explícitos."
+        },
+        {
+          title:"Code Complete", author:"Steve McConnell", cat:"Código Limpo", year:1993,
+          c1:"#166534", c2:"#052e16", motif:"grid",
+          short:"A enciclopédia da construção de software: da nomeação de variáveis ao gerenciamento da complexidade.",
+          full:"Steve McConnell escreveu o tratado mais completo sobre a atividade de construir software: design de rotinas e classes, variáveis, estruturas de controle, depuração, testes e integração. A tese central é que o maior inimigo é a complexidade, e que cada técnica do livro existe para gerenciá-la. Mesmo décadas depois, com exemplos em várias linguagens, segue sendo a referência mais abrangente sobre o ofício de programar bem.",
+          learn:[
+            "Gerenciar complexidade é o imperativo técnico número um",
+            "Construção é a maior parte do esforço — e onde a qualidade se decide",
+            "Programação defensiva: proteja o código de entradas inválidas",
+            "Revisões e inspeções encontram defeitos que testes não pegam"
+          ],
+          audience:"Desenvolvedores que querem uma formação sólida e completa no ofício, e líderes técnicos que buscam referência para padrões de equipe."
+        },
+        {
+          title:"The Mythical Man-Month", author:"Frederick P. Brooks Jr.", cat:"Gestão", year:1975,
+          c1:"#9a3412", c2:"#431407", motif:"bars",
+          short:"Por que adicionar pessoas a um projeto atrasado o atrasa ainda mais — o clássico eterno da gestão de software.",
+          full:"Escrito a partir da experiência de Brooks gerenciando o OS/360 na IBM, o livro formulou a lei que leva seu nome: adicionar pessoas a um projeto de software atrasado só o atrasa mais, porque comunicação e treinamento consomem o ganho. Brooks também distinguiu complexidade essencial de acidental no famoso ensaio No Silver Bullet e defendeu a integridade conceitual como a qualidade mais importante de um sistema. Meio século depois, continua assustadoramente atual.",
+          learn:[
+            "A lei de Brooks: gente nova em projeto atrasado atrasa mais",
+            "Não existe bala de prata contra a complexidade essencial",
+            "Integridade conceitual vale mais que funcionalidades extras",
+            "Planeje descartar a primeira versão — você vai descartá-la de qualquer forma"
+          ],
+          audience:"Gestores, tech leads e qualquer pessoa que estima prazos ou monta equipes e quer entender por que projetos de software atrasam."
+        },
+        {
+          title:"Software Architecture in Practice", author:"Len Bass, Paul Clements e Rick Kazman", cat:"Arquitetura", year:1998,
+          c1:"#4338ca", c2:"#1e1b4b", motif:"dots",
+          short:"A referência acadêmica e prática sobre atributos de qualidade e como a arquitetura os entrega — ou os sabota.",
+          full:"Bass, Clements e Kazman tratam arquitetura como a disciplina de satisfazer atributos de qualidade: desempenho, disponibilidade, segurança, modificabilidade, testabilidade. O livro apresenta táticas arquiteturais concretas para cada atributo, métodos de avaliação como o ATAM e a relação entre arquitetura e ciclo de vida do produto. É o texto que fundamenta o vocabulário usado em decisões arquiteturais sérias e em certificações da área.",
+          learn:[
+            "Arquitetura é sobre atributos de qualidade, não só sobre funcionalidades",
+            "Táticas concretas para disponibilidade, desempenho e segurança",
+            "Avaliar trade-offs cedo custa ordens de magnitude menos",
+            "Documentar decisões e cenários torna a arquitetura discutível e evolutiva"
+          ],
+          audience:"Arquitetos de software e estudantes de pós-graduação que querem rigor conceitual para justificar decisões de arquitetura."
+        },
+        {
+          title:"Fundamentals of Software Architecture", author:"Mark Richards e Neal Ford", cat:"Arquitetura", year:2020,
+          c1:"#7c3aed", c2:"#2e1065", motif:"grid",
+          short:"O guia moderno e acessível para pensar como arquiteto: estilos, trade-offs e a primeira lei da arquitetura.",
+          full:"Richards e Ford destilam a prática moderna de arquitetura em linguagem direta: estilos arquiteturais (monolito modular, microsserviços, orientado a eventos, serverless), características arquiteturais, componentização e governança leve com funções de aptidão. A frase que resume o livro virou mantra da área: tudo em arquitetura é trade-off — e se você acha que encontrou algo que não é, provavelmente ainda não identificou o trade-off.",
+          learn:[
+            "Tudo em arquitetura é trade-off; analise, não decida por moda",
+            "Características arquiteturais devem ser poucas, explícitas e mensuráveis",
+            "Estilos arquiteturais comparados com honestidade, sem torcida",
+            "Funções de aptidão protegem a arquitetura ao longo do tempo"
+          ],
+          audience:"Desenvolvedores seniores migrando para arquitetura e arquitetos que querem um mapa atualizado e pragmático da disciplina."
+        },
+        {
+          title:"Building Microservices", author:"Sam Newman", cat:"Microsserviços", year:2015,
+          c1:"#15803d", c2:"#052e16", motif:"blocks",
+          short:"O guia de referência para desenhar, decompor e operar microsserviços sem cair nas armadilhas distribuídas.",
+          full:"Sam Newman explica microsserviços como serviços pequenos, autônomos e alinhados a capacidades de negócio — e dedica tanto espaço aos custos quanto aos benefícios: complexidade distribuída, consistência de dados, testes, implantação e observabilidade. A segunda edição, de 2021, ampliou os temas de migração de monolitos e operação. É o livro que ensina a pergunta certa: não como fazer microsserviços, mas se eles valem a pena para o seu contexto.",
+          learn:[
+            "Modele serviços em torno de capacidades de negócio, não de camadas técnicas",
+            "Banco de dados compartilhado destrói a autonomia do serviço",
+            "Monolito primeiro: decomponha quando a dor for real e conhecida",
+            "Observabilidade e implantação independente são pré-requisitos, não extras"
+          ],
+          audience:"Equipes avaliando ou já operando microsserviços, e arquitetos que precisam decidir entre monolito modular e distribuição."
+        },
+        {
+          title:"Designing Data-Intensive Applications", author:"Martin Kleppmann", cat:"Dados", year:2017,
+          c1:"#0369a1", c2:"#082f49", motif:"rings",
+          short:"O livro do javali: replicação, particionamento, transações e os trade-offs por trás de todo sistema de dados.",
+          full:"Conhecido como DDIA, é provavelmente o livro técnico mais influente da última década. Kleppmann disseca como bancos de dados e sistemas distribuídos realmente funcionam por dentro: modelos de dados, mecanismos de armazenamento, replicação, particionamento, transações, consenso e processamento de streams. Com rigor e clareza raros, ele dá ao leitor o modelo mental para escolher tecnologias de dados pelos trade-offs certos — e para brilhar em entrevistas de system design.",
+          learn:[
+            "Confiabilidade, escalabilidade e manutenibilidade guiam o design de dados",
+            "Replicação e particionamento sempre trocam consistência por disponibilidade ou latência",
+            "Transações e isolamento têm níveis com garantias e custos bem diferentes",
+            "Sistemas orientados a eventos e logs unificam dados em movimento e em repouso"
+          ],
+          audience:"Engenheiros de backend e dados, e quem se prepara para entrevistas de arquitetura de sistemas em escala."
+        },
+        {
+          title:"Patterns of Enterprise Application Architecture", author:"Martin Fowler", cat:"Arquitetura", year:2002,
+          c1:"#5b21b6", c2:"#170b36", motif:"diag",
+          short:"O catálogo de Fowler dos padrões que vivem dentro dos frameworks: ORM, camadas, sessões e distribuição.",
+          full:"Fowler catalogou os padrões que estruturam aplicações corporativas: camadas de apresentação, domínio e fonte de dados; Active Record, Data Mapper, Repository, Unit of Work, Identity Map e dezenas de outros. Muitos viraram recursos padrão de frameworks como Rails, Hibernate e Entity Framework — ler o livro é entender o que essas ferramentas fazem por você e quando o padrão atrapalha mais do que ajuda.",
+          learn:[
+            "Separe apresentação, domínio e fonte de dados com fronteiras claras",
+            "Active Record e Data Mapper resolvem o mesmo problema com trade-offs opostos",
+            "Unit of Work e Identity Map mantêm consistência dentro da transação",
+            "Distribuir objetos é caro: projete interfaces remotas grossas, não finas"
+          ],
+          audience:"Desenvolvedores backend que usam ORMs e frameworks web e querem entender — e questionar — a arquitetura por baixo deles."
+        },
+        {
+          title:"Working Effectively with Legacy Code", author:"Michael Feathers", cat:"Código Limpo", year:2004,
+          c1:"#115e59", c2:"#042f2e", motif:"bars",
+          short:"Como domar código sem testes: criar costuras, quebrar dependências e mudar sistemas antigos com segurança.",
+          full:"Feathers redefine legado de forma brutal e útil: código legado é código sem testes. A partir daí, apresenta técnicas para colocar sistemas antigos sob teste — encontrar costuras (seams), quebrar dependências, usar objetos falsos — e só então refatorar com segurança. É o manual de sobrevivência de quem herdou um sistema que ninguém entende, mas que paga as contas da empresa.",
+          learn:[
+            "Código legado é código sem testes, tenha a idade que tiver",
+            "Costuras permitem mudar comportamento sem editar o código no lugar",
+            "Quebre dependências primeiro; refatore depois, sob proteção de testes",
+            "Testes de caracterização documentam o comportamento atual antes da mudança"
+          ],
+          audience:"Quem mantém sistemas antigos e críticos e precisa evolui-los sem quebrar produção — ou seja, quase todo mundo."
+        },
+        {
+          title:"The Art of Computer Programming", author:"Donald Knuth", cat:"Algoritmos", year:1968,
+          c1:"#1d4ed8", c2:"#172554", motif:"dots",
+          short:"A obra monumental de Knuth sobre algoritmos fundamentais, referência máxima da ciência da computação.",
+          full:"Desde 1968, Donald Knuth constrói a enciclopédia definitiva dos algoritmos: estruturas de dados, ordenação, busca, aritmética, combinatória e muito mais, com análise matemática rigorosa de cada método. Os volumes publicados são leitura de uma vida inteira e referência permanente para quem quer entender computação em profundidade — o próprio Knuth oferece recompensa a quem encontrar erros nos livros.",
+          learn:[
+            "Análise rigorosa de algoritmos: corretude e custo, provados",
+            "Estruturas de dados fundamentais em profundidade incomparável",
+            "Ordenação e busca dissecadas até o último detalhe",
+            "A matemática discreta que sustenta a ciência da computação"
+          ],
+          audience:"Estudantes e pesquisadores de computação e engenheiros que buscam a referência definitiva, para consultar por toda a carreira."
+        },
+        {
+          title:"Introduction to Algorithms", author:"Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest e Clifford Stein", cat:"Algoritmos", year:1990,
+          c1:"#2563eb", c2:"#111c3f", motif:"grid",
+          short:"O CLRS: o livro-texto de algoritmos das universidades do mundo todo, da ordenação aos grafos e NP-completude.",
+          full:"Conhecido pelas iniciais dos autores, o CLRS é o texto padrão dos cursos de algoritmos: análise assintótica, divisão e conquista, programação dinâmica, algoritmos gulosos, grafos, fluxo em redes e NP-completude, tudo com pseudocódigo claro e provas acessíveis. É ao mesmo tempo livro de estudo para entrevistas técnicas e referência de consulta para problemas reais de desempenho.",
+          learn:[
+            "Notação assintótica para comparar algoritmos sem depender de máquina",
+            "Divisão e conquista, programação dinâmica e gulosos como caixa de ferramentas",
+            "Grafos: busca, caminhos mínimos, fluxo máximo e seus usos",
+            "Reconhecer problemas NP-completos antes de perder semanas neles"
+          ],
+          audience:"Estudantes de computação e profissionais se preparando para entrevistas técnicas ou resolvendo problemas de desempenho."
+        },
+        {
+          title:"Release It!", author:"Michael T. Nygard", cat:"Arquitetura", year:2007,
+          c1:"#86198f", c2:"#3b0764", motif:"diag",
+          short:"Design para produção: circuit breakers, timeouts e os padrões de estabilidade que evitam quedas em cascata.",
+          full:"Nygard parte de uma verdade incômoda: sistemas falham em produção por integrações, não por lógica de negócio. O livro apresenta os antipadrões que derrubam sistemas — chamadas sem timeout, filas infinitas, cascatas de falha — e os padrões de estabilidade que os contêm, popularizando o circuit breaker. A segunda edição, de 2018, atualizou tudo para nuvem, contêineres e microsserviços.",
+          learn:[
+            "Toda chamada remota precisa de timeout — sem exceção",
+            "Circuit breakers impedem que uma falha vire queda em cascata",
+            "Bulkheads isolam recursos para que um problema não afunde o navio todo",
+            "Projete para a falha: ela é questão de quando, não de se"
+          ],
+          audience:"Engenheiros backend, SREs e arquitetos responsáveis por sistemas que precisam continuar de pé quando as dependências caem."
+        },
+        {
+          title:"Site Reliability Engineering", author:"Betsy Beyer, Chris Jones, Jennifer Petoff e Niall Richard Murphy", cat:"Gestão", year:2016,
+          c1:"#c2410c", c2:"#431407", motif:"rings",
+          short:"O livro do Google que definiu SRE: SLOs, orçamentos de erro e confiabilidade tratada como engenharia.",
+          full:"Escrito pela equipe que inventou a disciplina no Google, o livro apresenta SRE como o que acontece quando engenheiros de software projetam a operação: objetivos de nível de serviço (SLOs), orçamentos de erro que equilibram velocidade e confiabilidade, eliminação de trabalho manual repetitivo, monitoramento com sinais dourados e cultura de post-mortem sem culpa. Mudou como a indústria inteira pensa disponibilidade.",
+          learn:[
+            "SLOs e orçamentos de erro transformam confiabilidade em decisão de produto",
+            "Trabalho manual repetitivo (toil) deve ser automatizado ou eliminado",
+            "Os quatro sinais dourados: latência, tráfego, erros e saturação",
+            "Post-mortems sem culpa convertem incidentes em aprendizado"
+          ],
+          audience:"Engenheiros de plataforma, DevOps e gestores de operação que querem confiabilidade mensurável em vez de heroísmo."
+        },
+        {
+          title:"Accelerate", author:"Nicole Forsgren, Jez Humble e Gene Kim", cat:"Gestão", year:2018,
+          c1:"#ea580c", c2:"#431407", motif:"bars",
+          short:"A ciência por trás do DevOps: as métricas e práticas que realmente preveem desempenho de entrega e da empresa.",
+          full:"Baseado em anos de pesquisa com dezenas de milhares de profissionais (o programa DORA), Accelerate prova com estatística o que a comunidade DevOps intuía: velocidade e estabilidade não são opostos — equipes de elite entregam mais rápido e quebram menos. O livro define as quatro métricas-chave de entrega e as capacidades técnicas, de processo e culturais que as melhoram, ligando desempenho de software a resultados de negócio.",
+          learn:[
+            "As quatro métricas DORA: frequência, lead time, taxa de falha e restauração",
+            "Velocidade e estabilidade andam juntas nas equipes de elite",
+            "Entrega contínua e arquitetura fracamente acoplada preveem desempenho",
+            "Cultura generativa e segurança psicológica são fatores mensuráveis"
+          ],
+          audience:"Líderes de engenharia e equipes DevOps que precisam de evidências — não de opinião — para investir em práticas de entrega."
+        }
+      ];
+
+      var ACTIVE_IDX = 12; /* livro 13: Designing Data-Intensive Applications */
+      var state = { query:"", cat:"Todos" };
+      var grid = document.getElementById("grid");
+      var empty = document.getElementById("empty");
+      var resultLine = document.getElementById("resultLine");
+      var searchInput = document.getElementById("search");
+      var searchBox = document.getElementById("searchBox");
+      var dialog = document.getElementById("bookDialog");
+      var modalContent = document.getElementById("modalContent");
+
+      function norm(s){
+        return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+      }
+      function esc(s){
+        return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+      }
+      function coverHTML(book, badge){
+        return '<div class="cover" data-motif="' + book.motif + '" style="--c1:' + book.c1 + ';--c2:' + book.c2 + '" aria-hidden="true">' +
+          (badge || "") +
+          '<div><div class="c-cat">' + esc(book.cat) + '</div>' +
+          '<div class="c-title">' + esc(book.title) + '</div></div>' +
+          '<div class="c-author">' + esc(book.author) + '</div>' +
+          '<div class="c-year">' + book.year + '</div>' +
+        '</div>';
+      }
+
+      function filtered(){
+        var q = norm(state.query.trim());
+        return BOOKS.filter(function(b){
+          if (state.cat !== "Todos" && b.cat !== state.cat) return false;
+          if (!q) return true;
+          return norm(b.title).indexOf(q) !== -1 || norm(b.author).indexOf(q) !== -1;
+        });
+      }
+
+      function renderFeatured(){
+        var b = BOOKS[ACTIVE_IDX];
+        var show = !state.query.trim() && (state.cat === "Todos" || state.cat === b.cat);
+        var el = document.getElementById("featured");
+        el.style.display = show ? "" : "none";
+        if (!show) { el.innerHTML = ""; return; }
+        el.innerHTML =
+          '<p class="featured-label">Primeiro livro do clube · Livro 13</p>' +
+          '<button type="button" class="featured-card" id="featuredCard" ' +
+            'aria-label="Ver detalhes de ' + esc(b.title) + ', de ' + esc(b.author) + '">' +
+            coverHTML(b, '<span class="avail-badge">Disponível</span>') +
+            '<span class="featured-body">' +
+              '<span class="tag" style="--c:' + CATEGORIES[b.cat] + '">' + esc(b.cat) + ' · ' + b.year + '</span>' +
+              '<h2>' + esc(b.title) + '</h2>' +
+              '<span class="author">por ' + esc(b.author) + '</span>' +
+              '<span class="desc">' + esc(b.short) + ' Resumo completo, principais aprendizados e para quem é indicado, já disponíveis — e o videocast comentando capítulo a capítulo vem aí.</span>' +
+              '<span class="featured-cta">Abrir o livro <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>' +
+            '</span></button>';
+        document.getElementById("featuredCard").addEventListener("click", function(){ openBook(ACTIVE_IDX); });
+      }
+
+      function render(){
+        renderFeatured();
+        var list = filtered();
+        grid.innerHTML = list.map(function(b){
+          var idx = BOOKS.indexOf(b);
+          var active = idx === ACTIVE_IDX;
+          var head = active
+            ? '<article class="card" data-idx="' + idx + '" tabindex="0" role="button" ' +
+              'aria-label="Ver detalhes de ' + esc(b.title) + ', de ' + esc(b.author) + '">'
+            : '<article class="card soon" data-idx="' + idx + '" ' +
+              'aria-label="' + esc(b.title) + ', de ' + esc(b.author) + ' — em breve">';
+          var badge = active
+            ? '<span class="avail-badge">Disponível</span>'
+            : '<span class="soon-badge">Em breve</span>';
+          var foot = active
+            ? '<span class="more">Ver detalhes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>'
+            : '<span class="more soon-text">Em breve</span>';
+          return head +
+            coverHTML(b, badge) +
+            '<div class="card-body">' +
+              '<div class="card-meta"><span class="tag" style="--c:' + CATEGORIES[b.cat] + '">' + esc(b.cat) + '</span>' +
+              '<span class="rank">#' + String(idx + 1).padStart(2,"0") + '</span></div>' +
+              '<h2>' + esc(b.title) + '</h2>' +
+              '<p class="author">' + esc(b.author) + '</p>' +
+              '<p class="short">' + esc(b.short) + '</p>' +
+              foot +
+            '</div></article>';
+        }).join("");
+        empty.classList.toggle("show", list.length === 0);
+        grid.style.display = list.length === 0 ? "none" : "";
+        var label = list.length === 1 ? "livro" : "livros";
+        var scope = state.cat === "Todos" ? "na estante do clube" : 'em <b>' + esc(state.cat) + '</b>';
+        resultLine.innerHTML = "Mostrando <b>" + list.length + "</b> " + label + " " + scope +
+          (state.query.trim() ? ' para “<b>' + esc(state.query.trim()) + '</b>”' : "") + ".";
+      }
+
+      function renderFilters(){
+        var cats = ["Todos"].concat(Object.keys(CATEGORIES));
+        document.getElementById("filters").innerHTML = cats.map(function(cat){
+          var n = cat === "Todos" ? BOOKS.length : BOOKS.filter(function(b){ return b.cat === cat; }).length;
+          var color = cat === "Todos" ? "#e9b44c" : CATEGORIES[cat];
+          return '<button type="button" class="chip" data-cat="' + esc(cat) + '" style="--c:' + color + '" ' +
+            'aria-pressed="' + (state.cat === cat) + '">' +
+            '<span class="dot"></span>' + esc(cat) + '<span class="n">' + n + '</span></button>';
+        }).join("");
+      }
+
+      function openBook(idx){
+        if (idx !== ACTIVE_IDX) return; /* demais livros: em breve */
+        var b = BOOKS[idx];
+        modalContent.innerHTML =
+          coverHTML(b) +
+          '<div class="modal-body">' +
+            '<button type="button" class="modal-close" id="modalClose" aria-label="Fechar detalhes">✕</button>' +
+            '<span class="tag" style="--c:' + CATEGORIES[b.cat] + '">' + esc(b.cat) + '</span>' +
+            '<h2 id="modalTitle">' + esc(b.title) + '</h2>' +
+            '<p class="modal-author">por ' + esc(b.author) + '</p>' +
+            '<div class="modal-meta">' +
+              '<span class="pill">Tema: <b>' + esc(b.cat) + '</b></span>' +
+              '<span class="pill">Publicado em <b>' + b.year + '</b></span>' +
+              '<span class="pill">Posição na estante: <b>#' + String(idx + 1).padStart(2,"0") + '</b></span>' +
+            '</div>' +
+            '<h3>Resumo completo</h3><p>' + esc(b.full) + '</p>' +
+            '<h3>Principais aprendizados</h3>' +
+            '<ul class="learn">' + b.learn.map(function(item){ return "<li>" + esc(item) + "</li>"; }).join("") + '</ul>' +
+            '<h3>Para quem é indicado</h3>' +
+            '<div class="audience"><p>' + esc(b.audience) + '</p></div>' +
+            '<h3>Videocast do clube</h3>' +
+            '<div class="audience"><p>Em breve no Rosetta Book: episódios em vídeo comentando os ensinamentos de cada capítulo deste livro, um a um.</p></div>' +
+          '</div>';
+        if (!dialog.open) dialog.showModal();
+        document.getElementById("modalClose").addEventListener("click", function(){ dialog.close(); });
+        document.getElementById("modalClose").focus();
+      }
+
+      grid.addEventListener("click", function(e){
+        var card = e.target.closest(".card");
+        if (card) openBook(Number(card.dataset.idx));
+      });
+      grid.addEventListener("keydown", function(e){
+        var card = e.target.closest(".card");
+        if (card && (e.key === "Enter" || e.key === " ")) {
+          e.preventDefault();
+          openBook(Number(card.dataset.idx));
+        }
+      });
+
+      document.getElementById("filters").addEventListener("click", function(e){
+        var chip = e.target.closest(".chip");
+        if (!chip) return;
+        state.cat = chip.dataset.cat;
+        renderFilters();
+        render();
+      });
+
+      searchInput.addEventListener("input", function(){
+        state.query = searchInput.value;
+        searchBox.classList.toggle("has-text", searchInput.value.length > 0);
+        render();
+      });
+      document.getElementById("clearSearch").addEventListener("click", function(){
+        searchInput.value = "";
+        state.query = "";
+        searchBox.classList.remove("has-text");
+        render();
+        searchInput.focus();
+      });
+      document.getElementById("resetAll").addEventListener("click", function(){
+        searchInput.value = "";
+        state.query = "";
+        state.cat = "Todos";
+        searchBox.classList.remove("has-text");
+        renderFilters();
+        render();
+      });
+
+      dialog.addEventListener("click", function(e){
+        if (e.target === dialog) dialog.close();
+      });
+
+      renderFilters();
+      render();
+    </script>
+  </body>
+</html>
