@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.72] — 2026-12-19
+
+### Added
+- Rosetta Cast episode **T1·E59 — Fila de mensagens do zero: produzir rápido, consumir no seu ritmo**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, interleaved in the interview-classics folder: checkout approved and still needs the invoice, stock, email and carrier notice, so Rose and Peter design the message queue from scratch — message as a versioned-schema contract, ack and visibility timeout so a crashed consumer does not lose work, retry with backoff and a DLQ with a reason, ordering per key, idempotency in the consumer and lag as the queen metric — with the piece for each role on AWS, Azure, and Google Cloud, and honesty that no cloud sells your queue semantics ready-made. Banner, search, folder map and word cloud updated. Season 1 now has 59 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.71] — 2026-12-19
 
 ### Added
