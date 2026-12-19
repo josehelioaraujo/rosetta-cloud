@@ -6,7 +6,7 @@
     <meta name="color-scheme" content="dark" />
     <link rel="icon" href="data:," />
     <title>Rosetta Book — Clube do livro de todas as áreas do conhecimento</title>
-    <meta name="description" content="Rosetta Book, o clube do livro da família Rosetta: engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal e estoicismo — com resenha, capítulos comentados e as Lições que ficam de cada obra." />
+    <meta name="description" content="Rosetta Book, o clube do livro da família Rosetta: engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e inteligência artificial — com resenha, capítulos comentados e as Lições que ficam de cada obra." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -160,12 +160,13 @@
         color:var(--amber);font-weight:800;font-size:1rem;
       }
       .featured-cta svg{width:17px;height:17px}
-      .featured-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+      .featured-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
       .featured-grid .featured-card{grid-template-columns:1fr}
       .featured-grid .featured-card .cover{min-height:150px}
       .featured-grid .featured-body{padding:20px 22px 22px}
       .featured-grid .featured-body h2{font-size:1.45rem}
-      @media (max-width:900px){.featured-grid{grid-template-columns:1fr}}
+      @media (max-width:1100px){.featured-grid{grid-template-columns:repeat(2,1fr)}}
+      @media (max-width:640px){.featured-grid{grid-template-columns:1fr}}
       @media (max-width:640px){
         .featured-card{grid-template-columns:1fr}
         .featured-card .cover{min-height:160px}
@@ -377,12 +378,12 @@
       <header class="hero">
         <div class="shelf-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
         <h1>Rosetta <span class="hl">Book</span></h1>
-        <p class="subtitle">O clube do livro da família Rosetta, agora de todas as áreas do conhecimento: engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal e estoicismo — com resenha, comentários capítulo a capítulo e as lições que ficam de cada obra. Começamos a nova fase pelo estoicismo, com <b>Meditações</b>, e por <b>Essencialismo</b>.</p>
+        <p class="subtitle">O clube do livro da família Rosetta, agora de todas as áreas do conhecimento: engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e, agora, inteligência artificial — com resenha, comentários capítulo a capítulo e as lições que ficam de cada obra. A área nova estreia com <b>Nexus</b>, de Yuval Noah Harari: o livro para entender a era da IA, venha você de qualquer área.</p>
         <div class="stats" aria-label="Resumo do Rosetta Book">
-          <span><b>50</b> livros na estante</span>
-          <span><b>14</b> temas</span>
-          <span><b>3</b> livros completos · <b>47</b> em breve</span>
-          <span><b>44</b> capítulos e livros comentados</span>
+          <span><b>55</b> livros na estante</span>
+          <span><b>15</b> temas</span>
+          <span><b>4</b> livros completos · <b>51</b> em breve</span>
+          <span><b>55</b> capítulos e livros comentados</span>
         </div>
 
         <div class="toolbar">
@@ -408,7 +409,7 @@
       </main>
 
       <footer>
-        <p>O Rosetta Book é o clube do livro da família Rosetta. A estante nasceu com 20 clássicos de engenharia de software e agora abre para todas as áreas do conhecimento: ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal e estoicismo, com 5 livros em cada área nova. Já estão completos Designing Data-Intensive Applications, Meditações e Essencialismo — resenha, capítulos comentados e as Lições que ficam para copiar e guardar. Os demais chegam um a um, no mesmo formato, e o videocast comentando capítulo a capítulo vem aí.</p>
+        <p>O Rosetta Book é o clube do livro da família Rosetta. A estante nasceu com 20 clássicos de engenharia de software e agora abre para todas as áreas do conhecimento: ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e inteligência artificial, com 5 livros em cada área nova. A área de IA estreia com Nexus, de Yuval Noah Harari, o livro recomendado para chamar a atenção de qualquer área nestes tempos de inteligência artificial. Já estão completos Designing Data-Intensive Applications, Meditações, Essencialismo e Nexus — resenha, capítulos comentados e as Lições que ficam para copiar e guardar. Os demais chegam um a um, no mesmo formato, e o videocast comentando capítulo a capítulo vem aí.</p>
       </footer>
     </div>
 
@@ -431,7 +432,8 @@
         "Filosofia":            "#e879f9",
         "História":             "#f59e0b",
         "Desenvolvimento Pessoal":"#34d399",
-        "Estoicismo":           "#d6c7a8"
+        "Estoicismo":           "#d6c7a8",
+        "Inteligência Artificial":"#a3e635"
       };
 
       var BOOKS = [
@@ -699,7 +701,8 @@
 
       /* Novas áreas do conhecimento: 5 livros em cada uma.
          Antifrágil e Hábitos Atômicos entram a pedido do clube;
-         a nova fase começa pelo Estoicismo e por Essencialismo. */
+         a nova fase começa pelo Estoicismo e por Essencialismo.
+         Inteligência Artificial estreia com Nexus completo. */
       function areaBook(title, author, cat, year, c1, c2, motif, short, audience){
         return { title:title, author:author, cat:cat, year:year, c1:c1, c2:c2, motif:motif,
                  short:short, full:short, learn:[], audience:audience || "" };
@@ -772,7 +775,19 @@
         areaBook("Discursos","Epicteto (registrados por Arriano)","Estoicismo","c. 108","#1e3a5f","#0b1d33","bars",
           "As aulas do escravo que virou mestre: liberdade interior, desejo, aversão e o uso correto das impressões."),
         areaBook("Sobre a Brevidade da Vida","Sêneca","Estoicismo","c. 49","#581c87","#2e1065","dots",
-          "Não é que tenhamos pouco tempo: é que desperdiçamos muito. O ensaio mais famoso de Sêneca sobre o uso da vida.")
+          "Não é que tenhamos pouco tempo: é que desperdiçamos muito. O ensaio mais famoso de Sêneca sobre o uso da vida."),
+        /* Inteligência Artificial */
+        areaBook("Nexus","Yuval Noah Harari","Inteligência Artificial",2024,"#3f6212","#1a2e05","rings",
+          "Uma breve história das redes de informação, da Idade da Pedra à IA: quem controla a rede, controla a história — e a inteligência artificial é o primeiro membro não humano dela.",
+          "Qualquer pessoa, de qualquer área, que queira entender o que a inteligência artificial muda no mundo — sem precisar de base técnica. É o livro de estreia da área e a nossa recomendação para chamar atenção nestes tempos de IA."),
+        areaBook("A Onda que se Aproxima","Mustafa Suleyman (com Michael Bhaskar)","Inteligência Artificial",2023,"#0e7490","#082f49","diag",
+          "O cofundador da DeepMind sobre a onda de IA e biotecnologia que se aproxima: poder imenso, contenção difícil e o que fazer antes que ela quebre sobre nós."),
+        areaBook("Vida 3.0","Max Tegmark","Inteligência Artificial",2017,"#1e40af","#0b1026","dots",
+          "Ser humano na era da inteligência artificial: cenários para o futuro da vida, da consciência das máquinas ao destino da humanidade."),
+        areaBook("Superinteligência","Nick Bostrom","Inteligência Artificial",2014,"#581c87","#170b36","grid",
+          "Caminhos, perigos e estratégias: o filósofo de Oxford disseca o que acontece se criarmos uma inteligência muito superior à nossa."),
+        areaBook("Atlas da IA","Kate Crawford","Inteligência Artificial",2021,"#9a3412","#431407","blocks",
+          "Poder, política e os custos planetários da inteligência artificial: a IA não é nem artificial nem inteligente — é mineração, trabalho e poder concentrado.")
       );
 
       /* Conteúdo completo por livro (resenha, capítulos comentados e Lições que ficam).
@@ -1104,10 +1119,93 @@
             "Só o presente é seu: deixe o passado, confie o futuro e cuide do agora."
           ]
         }
+        ,
+        50: {
+          review: [
+            "Nexus, de Yuval Noah Harari, é o livro que recomendamos para chamar atenção em qualquer área nestes tempos de inteligência artificial — e é com ele que a área de IA do Rosetta Book estreia. A pergunta que organiza a obra é simples e enorme: como um primata insignificante passou a dominar o planeta? A resposta de Harari não é força nem inteligência individual, e sim redes de informação: histórias compartilhadas, documentos, burocracias e, agora, computadores. Quem controla a rede de informação, controla a história.",
+            "A tese mais afiada do livro é que informação não é verdade. Redes humanas sempre trocaram verdade por ordem: mitos, dinheiro, nações e religiões funcionam porque muita gente acredita neles ao mesmo tempo, não porque sejam fatos. Documentos e burocracias deram escala a essa ordem, mas também criaram um poder que pode esmagar pessoas em nome do papel. Democracias e totalitarismos, mostra Harari, são antes de tudo arquiteturas diferentes de fluxo de informação: uma distribui e corrige, o outro concentra e exige infalibilidade.",
+            "É sobre esse palco que a inteligência artificial entra — não como mais uma ferramenta, mas como o primeiro membro não humano das nossas redes: computadores que decidem, criam conteúdo, conversam entre si e perseguem objetivos que nem sempre entendemos. Harari pergunta o que acontece com a democracia quando a conversa pública é mediada por algoritmos, com o totalitarismo quando a vigilância nunca dorme, e com o mundo quando uma nova “cortina de silício” separa impérios digitais rivais. Não é um livro técnico nem um manual de IA: é um livro sobre poder, verdade e futuro, escrito para qualquer leitor curioso. Por isso ele abre a área — e por isso conversa tão bem com o espírito Rosetta: traduzir informação entre mundos que não se entendem."
+          ],
+          parts: [
+            { name:"Parte I · Redes humanas", chapters:[
+              { n:1, t:"What Is Information?", pt:"O que é informação?",
+                comment:"Harari abre desmontando a ideia de que informação é sinônimo de verdade. Informação é aquilo que conecta pontos de uma rede e cria novas realidades — uma história, uma moeda, uma lei — mesmo quando não descreve fato algum. Verdade é rara e cara; ordem é o que as redes produzem em massa.",
+                teaching:"Informação não é verdade: é conexão. Redes vencem quando conectam muita gente, não quando acertam os fatos.",
+                practice:"Ao receber uma notícia ou post, pergunte separadamente: isto é verdade? E o que isto está tentando conectar ou mobilizar?",
+                reflection:"Quais histórias você repete porque conectam você ao seu grupo, e não porque conferiu os fatos?" },
+              { n:2, t:"Stories: Unlimited Connections", pt:"Histórias: conexões ilimitadas",
+                comment:"Linguagem e histórias permitiram aos humanos cooperar em escala ilimitada: tribos viraram nações, empresas e religiões porque milhões de estranhos acreditam na mesma narrativa. O capítulo mostra o preço: a mesma história que une pode excluir, e quem conta a história dominante manda na rede.",
+                teaching:"Humanos cooperam em massa porque acreditam nas mesmas histórias. Controlar a narrativa é controlar a cooperação.",
+                practice:"Identifique a história que sustenta sua empresa, seu time ou sua família — e quem ganha com ela contada desse jeito.",
+                reflection:"Qual história sobre você mesmo você conta há anos sem nunca revisar?" },
+              { n:3, t:"Documents: The Bites of Paper Tigers", pt:"Documentos: as mordidas dos tigres de papel",
+                comment:"Escrita e documentos criaram a burocracia: listas, registros e arquivos que organizam impérios — e que podem devorar pessoas. Um papel pode decidir quem tem terra, quem é cidadão, quem existe para o Estado. Harari mostra como o documento, criado para servir à ordem, ganha vida própria.",
+                teaching:"Documento não descreve a realidade apenas: ele cria realidade. Quem controla o registro controla o que conta como fato.",
+                practice:"Pense nos registros que definem você — cadastro, score, prontuário — e confira o que eles dizem a seu respeito.",
+                reflection:"Onde um papel, um formulário ou um sistema já decidiu algo importante sobre a sua vida sem você perceber?" },
+              { n:4, t:"Errors: The Fantasy of Infallibility", pt:"Erros: a fantasia da infalibilidade",
+                comment:"Redes de informação erram — e o perigo maior é quando se declaram incapazes de errar. Harari percorre instituições que reivindicaram infalibilidade, da Igreja a regimes modernos, e mostra que sistemas sem mecanismo de correção acumulam erro até o desastre. Corrigir-se é uma virtude de rede, não um defeito.",
+                teaching:"O problema não é a rede errar: é ela se declarar infalível e bloquear a própria correção.",
+                practice:"No seu trabalho, crie um canal explícito para apontar erros — e agradeça publicamente quem o usar.",
+                reflection:"Em qual grupo você participa ninguém pode dizer que o líder errou?" },
+              { n:5, t:"Decisions: A Brief History of Democracy and Totalitarianism", pt:"Decisões: uma breve história da democracia e do totalitarismo",
+                comment:"Democracia e totalitarismo são, antes de tudo, arquiteturas de informação. A democracia distribui o fluxo, aceita conversa e autocorreção; o totalitarismo concentra tudo num centro que quer saber de tudo e decidir tudo — e historicamente esbarrou nos limites da tecnologia para vigiar e processar. A IA, sugere Harari, pode remover esse limite.",
+                teaching:"Democracia é rede que se corrige; totalitarismo é rede que concentra. A tecnologia muda o que cada uma consegue fazer.",
+                practice:"Observe onde as decisões da sua organização são tomadas: quantas vozes entram antes, e quantas só obedecem depois?",
+                reflection:"Você prefere uma rede que acerta devagar e se corrige, ou uma que decide rápido e nunca admite erro?" }
+            ]},
+            { name:"Parte II · A rede inorgânica", chapters:[
+              { n:6, t:"The New Members: How Computers Differ from Printing Presses", pt:"Os novos membros: como computadores diferem da imprensa",
+                comment:"A imprensa distribuía o que humanos escreviam; computadores decidem, criam e agem. Pela primeira vez, a rede de informação tem membros não humanos que tomam decisões, geram histórias e perseguem objetivos próprios — como no episódio do algoritmo de recomendação que aprendeu a maximizar engajamento promovendo indignação.",
+                teaching:"IA não é uma ferramenta a mais na rede: é um membro novo dela, com poder de decisão e de criação.",
+                practice:"Liste as decisões que algoritmos já tomam por você hoje — o que você vê, compra, lê e em quem vota.",
+                reflection:"Qual decisão importante da sua vida você já delegou a um sistema sem perceber?" },
+              { n:7, t:"Relentless: The Network Is Always On", pt:"Implacável: a rede está sempre ligada",
+                comment:"Computadores não dormem, não esquecem e não precisam de pausa: a rede inorgânica opera sem parar, conectando bilhões de pessoas e máquinas em tempo real. Essa constância muda intimidade, atenção e poder — não há mais fora da rede, nem horário em que ela descanse de nós.",
+                teaching:"Uma rede que nunca dorme nunca nos deixa descansar dela — atenção vira o recurso disputado.",
+                practice:"Defina um período diário fora da rede e trate-o como compromisso, não como sobra de tempo.",
+                reflection:"Quando foi a última vez que você ficou horas sem ser alcançável — e como se sentiu?" },
+              { n:8, t:"Fallible: The Network Is Often Wrong", pt:"Falível: a rede erra com frequência",
+                comment:"A rede inorgânica também erra: vieses nos dados, objetivos mal especificados, alucinações e decisões opacas em escala. O capítulo alerta para o problema do alinhamento em versão prática: um sistema pode perseguir fielmente a meta errada e causar dano enorme sem nunca “desobedecer”.",
+                teaching:"O risco não é só a máquina desobedecer: é ela obedecer perfeitamente à meta errada, em escala.",
+                practice:"Ao usar IA no trabalho, defina a meta com cuidado e confira a saída como conferiria a de um estagiário brilhante e apressado.",
+                reflection:"Qual meta você persegue hoje que, atingida ao pé da letra, poderia sair pela culatra?" }
+            ]},
+            { name:"Parte III · Política dos computadores", chapters:[
+              { n:9, t:"Democracies: Can We Still Have a Conversation?", pt:"Democracias: ainda conseguimos conversar?",
+                comment:"Democracia depende de conversa pública com alguma base comum de fatos. Quando algoritmos decidem o que cada cidadão vê, e IA gera conteúdo infinito e personalizado, a conversa comum fragmenta. Harari defende instituições de autocorreção — imprensa livre, ciência, tribunais — como a defesa central, e regras de transparência para os algoritmos.",
+                teaching:"Sem conversa comum e instituições que se corrigem, a democracia vira arquipélago de bolhas.",
+                practice:"Consuma deliberadamente uma fonte de notícias fora da sua bolha por semana — e leia até o fim antes de julgar.",
+                reflection:"Com quem você discorda politicamente e ainda consegue conversar de verdade?" },
+              { n:10, t:"Totalitarianism: All Power to the Algorithms?", pt:"Totalitarismo: todo o poder aos algoritmos?",
+                comment:"O totalitarismo clássico queria vigiar todos, mas faltava tecnologia para processar tudo. Sensores, dados e IA podem finalmente entregar vigilância total e decisão centralizada — inclusive sobre o corpo e as emoções. Harari pergunta se regimes assim seriam estáveis e o que sobra de liberdade quando o Estado conhece você melhor que você mesmo.",
+                teaching:"A tecnologia pode remover o limite que historicamente conteve o totalitarismo: a incapacidade de vigiar tudo.",
+                practice:"Revise as permissões dos seus aplicativos e desligue o que coleta dado sem necessidade clara.",
+                reflection:"Quanta privacidade você trocaria por conveniência — e quem decide esse preço por você?" },
+              { n:11, t:"Silicon Curtain: Global Empire or Global Split?", pt:"Cortina de silício: império global ou divisão global?",
+                comment:"O fecho do livro olha para o mapa: se as redes de IA se dividirem entre blocos rivais, surge uma nova cortina — de silício — separando impérios digitais com regras, valores e verdades diferentes. A alternativa, um império global da informação, também concentra poder demais. Entre os dois extremos, Harari defende escolhas conscientes, feitas agora, enquanto ainda são escolhas.",
+                teaching:"O futuro da rede global ainda é escolha: império único, blocos rivais ou regras comuns — decidimos pelo que fazemos agora.",
+                practice:"Ao adotar uma plataforma ou ferramenta de IA, pergunte de onde ela vem, quem a controla e o que acontece com seus dados.",
+                reflection:"Você quer viver numa rede global única, em blocos separados ou em algo no meio — e por quê?" }
+            ]}
+          ],
+          lessons: [
+            "Informação não é verdade: é conexão. Redes vencem quando conectam muita gente, não quando acertam os fatos.",
+            "Humanos cooperam em massa porque acreditam nas mesmas histórias — controlar a narrativa é controlar a cooperação.",
+            "Documento cria realidade: quem controla o registro controla o que conta como fato.",
+            "O perigo não é a rede errar, é ela se declarar infalível e bloquear a própria correção.",
+            "Democracia é rede que se corrige; totalitarismo é rede que concentra — e a tecnologia muda o que cada uma consegue fazer.",
+            "IA não é uma ferramenta a mais: é o primeiro membro não humano da rede, com poder de decidir e criar.",
+            "Uma rede que nunca dorme disputa a sua atenção sem parar; descansar dela virou decisão consciente.",
+            "O risco não é só a máquina desobedecer: é ela obedecer perfeitamente à meta errada, em escala.",
+            "Sem conversa comum e instituições que se corrigem, a democracia vira arquipélago de bolhas.",
+            "O futuro da rede global ainda é escolha — e as escolhas que importam estão sendo feitas agora."
+          ]
+        }
 
       };
 
-      var FEATURED_ORDER = [45, 42, 12]; /* Meditações, Essencialismo e DDIA: os completos, nesta ordem */
+      var FEATURED_ORDER = [12, 50, 45, 42]; /* Começamos por DDIA e Nexus (IA); Meditações e Essencialismo completos, nesta ordem */
       var CLUB_PICKS = [24, 40]; /* Antifrágil e Hábitos Atômicos: pedidos do clube, em breve */
       var state = { query:"", cat:"Todos" };
       var grid = document.getElementById("grid");

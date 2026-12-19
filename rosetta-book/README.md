@@ -1,12 +1,13 @@
 # Rosetta Book
 
-**Versão 1.2 · dezembro de 2026**
+**Versão 1.3 · dezembro de 2026**
 
-O clube do livro da família Rosetta: 50 livros em várias áreas do conhecimento — engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal e estoicismo — com busca por título ou autor, filtros por área e tema e resenhas originais.
+O clube do livro da família Rosetta: 55 livros em várias áreas do conhecimento — engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e inteligência artificial — com busca por título ou autor, filtros por área e tema e resenhas originais.
 
-Na v1.2, três livros estão completos no formato do clube — resenha, capítulos comentados e as **Lições que ficam**, os ensinamentos para copiar e guardar:
+Na v1.3, quatro livros estão completos no formato do clube — resenha, capítulos comentados e as **Lições que ficam**, os ensinamentos para copiar e guardar:
 
 - *Designing Data-Intensive Applications* (Martin Kleppmann), com exemplo nas três nuvens e como cada tema cai na entrevista;
+- *Nexus* (Yuval Noah Harari), abrindo a área de inteligência artificial;
 - *Meditações* (Marco Aurélio), abrindo a área de estoicismo;
 - *Essencialismo* (Greg McKeown).
 
