@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.69] — 2026-12-19
+
+### Added
+- Rosetta Cast episode **T1·E56 — Venda de ingressos: cem mil pessoas, um assento**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, in the real-systems folder: a fair virtual waiting room, seat map with expiring hold and no double-selling, payment with timeout and release, anti-bot and antifraud, ticket issuance with QR validation, refunds and notifications — with the piece for each role on AWS, Azure, and Google Cloud, and honesty that no cloud sells the ticketing platform ready-made. Banner, search, folder map and word cloud updated. Season 1 now has 56 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.68] — 2026-12-18
 
 ### Added
