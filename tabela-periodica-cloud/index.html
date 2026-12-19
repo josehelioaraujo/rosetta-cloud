@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="description" content="Tabela periódica dos serviços de nuvem: escolha AWS, Azure ou Google Cloud, busque por nome, abreviatura, categoria ou equivalente e clique num elemento para ver os equivalentes nas outras nuvens e abrir a referência oficial de cada fabricante." />
+    <meta name="description" content="Tabela periódica dos serviços de nuvem, no formato da tabela dos elementos químicos: uma caixinha por serviço, símbolo de 3 letras, cor por categoria do serviço (bancos de dados, filas e mensageria, armazenamento…). Escolha AWS, Azure ou Google Cloud, busque e clique numa caixinha para ver os equivalentes e a referência oficial." />
     <link rel="icon" href="data:," />
     <title>Tabela Periódica Cloud</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -17,16 +17,15 @@
     <style>
       :root{
         color-scheme: light dark;
-        --bg:#edf1f4; --surface:#ffffff; --surface2:#f7f9fb; --ink:#13202c; --muted:#43566a;
-        --line:#c9d4de; --accent:#e8590c; --accent-ink:#ffffff; --focus:#1864ab;
-        --tilemix:13%; --tileline:58%; --shadow:0 10px 28px rgba(19,32,44,.10);
-        --aws:#e8590c; --azure:#0078d4; --gcp:#1a73e8;
-        --mark:#ffe066;
+        --bg:#edf1f4; --surface:#ffffff; --surface2:#f7f9fb; --ink:#13202c; --muted:#3d5268;
+        --line:#c3d0dc; --accent:#e8590c; --focus:#1864ab;
+        --tilemix:14%; --tileline:62%; --shadow:0 10px 28px rgba(19,32,44,.10);
+        --aws:#e8590c; --azure:#0078d4; --gcp:#1a73e8; --mark:#ffe066;
       }
       @media (prefers-color-scheme: dark){
         :root{
           --bg:#0b1118; --surface:#141f2a; --surface2:#101922; --ink:#eef4f9; --muted:#b8c7d6;
-          --line:#2b3c4d; --focus:#74c0fc; --tilemix:24%; --tileline:72%;
+          --line:#2b3c4d; --focus:#74c0fc; --tilemix:26%; --tileline:74%;
           --shadow:0 12px 30px rgba(0,0,0,.38); --mark:#8a6d00;
         }
       }
@@ -40,153 +39,214 @@
           linear-gradient(color-mix(in srgb,var(--ink) 5%,transparent) 1px,transparent 1px),
           linear-gradient(90deg,color-mix(in srgb,var(--ink) 5%,transparent) 1px,transparent 1px),
           var(--bg);
-        background-size:34px 34px;
-        line-height:1.45;
+        background-size:34px 34px; line-height:1.45;
       }
       a{color:inherit}
       button{font:inherit;cursor:pointer;color:inherit}
-      :focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:6px}
-      .wrap{max-width:1240px;margin:0 auto;padding:22px 18px 34px}
+      :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+      .wrap{max-width:1320px;margin:0 auto;padding:16px 16px 34px}
+      .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+      [hidden]{display:none!important}
+      mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
 
-      /* ---------- hero ---------- */
-      .hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(280px,.85fr);gap:28px;align-items:center;padding:14px 0 22px}
-      .hero h1{font-size:clamp(2rem,5.2vw,3.55rem);line-height:1.02;letter-spacing:-.025em;margin:0 0 14px;font-weight:900}
-      .hero h1 .hl{color:var(--accent)}
-      .hero p.lead{font-size:clamp(1rem,2vw,1.16rem);color:var(--muted);margin:0 0 18px;max-width:42rem}
-      .poster-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 16px}
-      .poster-btn{text-decoration:none;display:inline-flex;align-items:center;gap:8px;box-shadow:var(--shadow)}
-      .poster-row span{color:var(--muted);font-size:.88rem;font-weight:600}
-      .stats{display:flex;flex-wrap:wrap;gap:10px}
-      @media (max-width:560px){ .mosaic .mt{min-height:82px} .hero{padding-top:4px} }
-      .stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:9px 14px;box-shadow:var(--shadow)}
-      .stat b{font-family:"IBM Plex Mono",monospace;font-size:1.25rem;display:block;line-height:1.1}
-      .stat span{font-size:.8rem;color:var(--muted);font-weight:600}
-      .mosaic{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;transform:rotate(-1.2deg)}
-      .mosaic .mt{border-radius:12px;padding:10px 11px;min-height:104px;border:1.5px solid var(--c);
-        background:color-mix(in srgb,var(--c) var(--tilemix),var(--surface));display:flex;flex-direction:column}
-      .mosaic .mt:nth-child(2){transform:translateY(14px)} .mosaic .mt:nth-child(5){transform:translateY(14px)}
-      .mosaic .n{font-family:"IBM Plex Mono",monospace;font-size:.72rem;color:var(--muted);font-weight:700}
-      .mosaic .s{font-size:1.55rem;font-weight:900;color:var(--c);line-height:1.15;letter-spacing:-.02em}
-      .mosaic .nm{font-size:.78rem;font-weight:700;line-height:1.25;margin-top:auto}
-      @media (max-width:820px){ .hero{grid-template-columns:1fr} .mosaic{max-width:430px} }
+      .sample-bar{display:flex;align-items:baseline;gap:8px 14px;flex-wrap:wrap;background:var(--surface);
+        border:1.5px dashed var(--accent);border-radius:12px;padding:10px 14px;box-shadow:var(--shadow)}
+      .sample-bar b{font-size:.98rem;white-space:nowrap}
+      .sample-bar span{color:var(--muted);font-size:.9rem;font-weight:600}
 
-      /* ---------- cloud selector ---------- */
-      .step-label{font-weight:800;font-size:1.06rem;margin:6px 0 12px;display:flex;align-items:center;gap:10px}
-      .step-label .badge{font-family:"IBM Plex Mono",monospace;background:var(--ink);color:var(--bg);border-radius:8px;
-        width:1.7rem;height:1.7rem;display:inline-flex;align-items:center;justify-content:center;font-size:.92rem;flex:none}
-      .clouds{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-      @media (max-width:720px){ .clouds{grid-template-columns:1fr} }
-      .cloud-card{text-align:left;background:var(--surface);border:2px solid var(--line);border-radius:18px;
-        padding:18px 18px 16px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:border-color .15s,transform .15s}
-      .cloud-card::before{content:"";position:absolute;inset:0 0 auto 0;height:7px;background:var(--cc)}
-      .cloud-card:hover{border-color:var(--cc);transform:translateY(-2px)}
-      .cloud-card[aria-pressed="true"]{border-color:var(--cc);background:color-mix(in srgb,var(--cc) 8%,var(--surface))}
-      .cloud-card .cname{font-size:1.5rem;font-weight:900;letter-spacing:-.02em;margin:4px 0 2px}
-      .cloud-card .cname i{font-style:normal;color:var(--cc)}
-      .cloud-card .ctag{color:var(--muted);font-size:.92rem;margin:0 0 12px;min-height:2.6em}
-      .cloud-card .cmeta{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
-      .cloud-card .count{font-family:"IBM Plex Mono",monospace;font-size:.82rem;font-weight:700;color:var(--muted)}
-      .cloud-card .go{font-weight:800;color:var(--cc);font-size:.95rem}
-      .cloud-card[aria-pressed="true"] .go::before{content:"● "}
+      /* ---------- compact header ---------- */
+      .top{display:flex;align-items:flex-end;justify-content:space-between;gap:16px 28px;flex-wrap:wrap;padding:18px 2px 14px}
+      .top h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.04;letter-spacing:-.025em;margin:0 0 6px;font-weight:900}
+      .top h1 .hl{color:var(--accent)}
+      .top p{margin:0;color:var(--muted);max-width:46rem;font-size:1rem}
+      .stats{display:flex;gap:8px;flex-wrap:wrap}
+      .stat{background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:7px 13px;text-align:center}
+      .stat b{font-family:"IBM Plex Mono",monospace;font-size:1.15rem;display:block;line-height:1.1}
+      .stat span{font-size:.74rem;color:var(--muted);font-weight:700}
 
-      /* ---------- gate / placeholder ---------- */
-      .gate{margin-top:26px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}
-      .gate h2{margin:0 0 6px;font-size:1.18rem}
-      .gate p{color:var(--muted);margin:0 0 16px;max-width:52rem}
-      .families{display:flex;flex-wrap:wrap;gap:8px}
-      .fam{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--surface2);
-        border-radius:999px;padding:6px 12px;font-size:.86rem;font-weight:700}
-      .fam .dot{width:.72rem;height:.72rem;border-radius:3px;background:var(--c);flex:none}
-      .fam small{font-family:"IBM Plex Mono",monospace;color:var(--muted);font-weight:700}
-      .how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
-      @media (max-width:720px){ .how{grid-template-columns:1fr} }
-      .how div{border-top:3px solid var(--accent);padding-top:10px}
-      .how b{display:block;margin-bottom:3px}
-      .how span{color:var(--muted);font-size:.92rem}
-
-      /* ---------- toolbar ---------- */
-      .table-zone{margin-top:28px}
-      .toolbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 88%,transparent);
-        backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
-        padding:12px 0 10px;border-bottom:1px solid var(--line)}
-      .toolbar-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-      .seg{display:flex;background:var(--surface);border:1.5px solid var(--line);border-radius:12px;padding:3px;gap:3px}
-      .seg button{border:0;background:transparent;border-radius:9px;padding:7px 13px;font-weight:800;font-size:.92rem;min-height:2.5rem}
-      .seg button[aria-pressed="true"]{background:var(--cc,var(--accent));color:#fff}
-      .searchbox{flex:1 1 260px;position:relative}
+      /* ---------- controls ---------- */
+      .toolbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 90%,transparent);
+        backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:10px 0 9px;border-bottom:1px solid var(--line)}
+      .toolbar-row{display:flex;gap:10px;flex-wrap:wrap;align-items:stretch}
+      .seg{display:flex;gap:8px;flex:1 1 380px}
+      .seg button{flex:1;border:2px solid var(--line);background:var(--surface);border-radius:13px;
+        padding:8px 10px 7px;text-align:center;transition:border-color .15s,background .15s}
+      .seg button .cn{display:block;font-weight:900;font-size:1.06rem;letter-spacing:-.01em;line-height:1.15}
+      .seg button .cc{display:block;font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:700;color:var(--muted)}
+      .seg button:hover{border-color:var(--cc)}
+      .seg button[aria-pressed="true"]{background:var(--cc);border-color:var(--cc);color:#fff}
+      .seg button[aria-pressed="true"] .cc{color:rgba(255,255,255,.85)}
+      .searchbox{flex:1.25 1 280px;position:relative;display:flex}
       .searchbox svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:19px;height:19px;color:var(--muted);pointer-events:none}
-      .searchbox input{width:100%;font:inherit;font-size:1rem;padding:12px 44px 12px 41px;border-radius:12px;
-        border:1.5px solid var(--line);background:var(--surface);color:var(--ink);min-height:3rem}
+      .searchbox input{width:100%;font:inherit;font-size:1rem;padding:12px 44px 12px 41px;border-radius:13px;
+        border:2px solid var(--line);background:var(--surface);color:var(--ink)}
       .searchbox input::placeholder{color:var(--muted)}
       .searchbox input::-webkit-search-cancel-button{display:none}
       .searchbox .clear{position:absolute;right:5px;top:50%;transform:translateY(-50%);width:2.4rem;height:2.4rem;
-        border:0;border-radius:9px;background:transparent;font-size:1.15rem;color:var(--muted);display:none}
+        border:0;border-radius:9px;background:transparent;font-size:1.1rem;color:var(--muted);display:none}
       .searchbox.has-q .clear{display:block}
-      .result-line{margin:10px 2px 0;color:var(--muted);font-size:.92rem}
+      .result-line{margin:8px 2px 0;color:var(--muted);font-size:.9rem}
       .result-line b{color:var(--ink)}
-      .legend{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+      .legend-title{font-size:1.05rem;margin:18px 0 0;letter-spacing:-.01em}
+      .legend-sub{margin:3px 0 0;color:var(--muted);font-size:.9rem;max-width:52rem}
+      .cat-head{display:none}
+      .legend{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 4px}
       .chip{display:inline-flex;align-items:center;gap:7px;border:1.5px solid var(--line);background:var(--surface);
         border-radius:999px;padding:6px 12px;font-size:.85rem;font-weight:700;min-height:2.4rem}
       .chip .dot{width:.7rem;height:.7rem;border-radius:3px;background:var(--c,#888);flex:none}
       .chip small{font-family:"IBM Plex Mono",monospace;color:var(--muted)}
-      .chip[aria-pressed="true"]{border-color:var(--c,var(--ink));background:color-mix(in srgb,var(--c,var(--ink)) 16%,var(--surface))}
+      .chip[aria-pressed="true"]{border-color:var(--c,var(--ink));background:color-mix(in srgb,var(--c,var(--ink)) 18%,var(--surface))}
       .chip[aria-pressed="true"] small{color:inherit}
 
-      /* ---------- periodic grid ---------- */
-      .cat-block{margin-top:26px}
-      .cat-head{display:flex;align-items:center;gap:11px;margin-bottom:12px}
-      .cat-head .sw{width:1.05rem;height:1.05rem;border-radius:4px;background:var(--c);flex:none}
-      .cat-head h3{margin:0;font-size:1.12rem;letter-spacing:-.01em}
-      .cat-head .cnt{font-family:"IBM Plex Mono",monospace;color:var(--muted);font-size:.82rem;font-weight:700}
-      .cat-head .rule{flex:1;height:1px;background:var(--line)}
-      .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
-      @media (max-width:560px){ .grid{grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px} }
-      .tile{position:relative;border-radius:14px;border:1.5px solid color-mix(in srgb,var(--c) var(--tileline),var(--surface));
+      .empty{margin-top:14px;background:var(--surface);border:1.5px dashed var(--accent);border-radius:14px;padding:16px 18px}
+      .empty b{display:block;margin-bottom:2px}
+      .empty span{color:var(--muted);font-size:.93rem}
+      .btn{border:0;border-radius:11px;padding:10px 16px;font-weight:800;background:var(--accent);color:#fff;min-height:2.8rem;margin-top:10px}
+
+      /* ---------- the periodic table itself ---------- */
+      .poster{margin-top:14px;background:var(--surface);border:1px solid var(--line);border-radius:18px;
+        padding:16px 16px 12px;box-shadow:var(--shadow)}
+      .poster-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px 18px;flex-wrap:wrap;margin-bottom:10px}
+      .poster-head h2{margin:0;font-size:clamp(1.25rem,2.6vw,1.7rem);letter-spacing:-.02em;font-weight:900}
+      .poster-head h2 .hl{color:var(--accent)}
+      .poster-head > span{color:var(--muted);font-size:.88rem;font-weight:600}
+      .groups{display:grid;grid-template-columns:repeat(18,minmax(0,1fr));gap:3px;margin-bottom:4px}
+      .groups span{text-align:center;font-family:"IBM Plex Mono",monospace;font-size:.66rem;font-weight:700;color:var(--muted)}
+      .ptable{display:grid;grid-template-columns:repeat(18,minmax(0,1fr));
+        grid-template-rows:repeat(5,auto) 18px auto;gap:3px}
+      .tile{position:relative;aspect-ratio:4/5;border-radius:6px;padding:4px 3px 3px;
+        border:1.5px solid color-mix(in srgb,var(--c) var(--tileline),var(--surface));
         background:color-mix(in srgb,var(--c) var(--tilemix),var(--surface));
-        min-height:158px;padding:10px 11px 9px;display:flex;flex-direction:column;transition:transform .13s,box-shadow .13s}
-      @media (max-width:560px){ .tile{min-height:146px;padding:9px 9px 8px} }
-      .tile:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
-      .tile .main{position:absolute;inset:0;border-radius:14px;z-index:1;border:0;background:transparent;padding:0}
-      .tile .top{display:flex;justify-content:space-between;align-items:flex-start;gap:6px}
-      .tile .num{font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:.78rem;color:var(--muted)}
-      .tile .ext{font-size:.8rem;color:var(--muted);font-weight:700}
-      .tile .sym{font-size:1.9rem;font-weight:900;letter-spacing:-.03em;line-height:1.12;color:var(--c);word-break:break-word}
-      .tile .sym.long{font-size:1.42rem}
-      .tile .name{font-weight:800;font-size:.92rem;line-height:1.22;margin-top:2px}
-      .tile .sub{color:var(--muted);font-size:.76rem;line-height:1.3;margin-top:2px;
-        display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-      .tile .eq{margin-top:auto;padding-top:7px;border-top:1px dashed color-mix(in srgb,var(--c) 45%,var(--surface));
-        font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:700;color:var(--muted);line-height:1.45}
-      .tile .eq b{color:var(--ink)}
-      .tile .info{position:relative;z-index:0;width:2.15rem;height:2.15rem;flex:none;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
-        border:1.5px solid color-mix(in srgb,var(--c) 60%,var(--surface));background:var(--surface);
-        font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:.9rem;line-height:1;color:var(--c)}
-      .tile:hover .info{background:var(--c);color:#fff}
+        display:flex;flex-direction:column;align-items:center;text-align:center;overflow:hidden;
+        transition:opacity .18s,box-shadow .15s,transform .15s}
+      .tile:hover{transform:translateY(-2px);box-shadow:var(--shadow);z-index:2}
+      .tile .trow{width:100%;display:flex;justify-content:space-between;align-items:flex-start;gap:2px;line-height:1}
+      .tile .num{font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:.66rem;color:var(--muted)}
+      .tile .cloudtag{font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:.54rem;letter-spacing:.02em;color:var(--muted)}
+      .tile .sym{font-size:1.3rem;font-weight:900;letter-spacing:-.03em;line-height:1.14;color:var(--c);margin-top:1px}
+      .tile .name{font-size:.57rem;font-weight:700;line-height:1.16;margin-top:1px;overflow-wrap:anywhere;
+        display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
       .tile.gap{border-style:dashed;background:var(--surface2)}
       .tile.gap .sym{color:var(--muted)}
-
+      .tile.dim{opacity:.14;filter:saturate(.25)}
+      .tile.hit{box-shadow:inset 0 0 0 2px var(--c)}
       .tile.flash{animation:flash 1.6s ease}
       @keyframes flash{0%,55%{box-shadow:0 0 0 4px var(--accent)}100%{box-shadow:0 0 0 0 transparent}}
-      mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}
-      .empty{margin-top:30px;background:var(--surface);border:1.5px dashed var(--line);border-radius:16px;
-        padding:30px 22px;text-align:center}
-      .empty h3{margin:0 0 6px}
-      .empty p{color:var(--muted);margin:0 auto 16px;max-width:34rem}
-      .btn{border:0;border-radius:11px;padding:11px 18px;font-weight:800;background:var(--accent);color:#fff;min-height:2.9rem}
-      .btn.ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
 
-      /* ---------- dialog ---------- */
+      /* anatomy panel sitting in the empty top-middle, like on a chemistry poster */
+      .anatomy{border:1.5px solid var(--line);border-radius:12px;background:var(--surface2);
+        padding:14px 18px;display:flex;gap:20px;align-items:center;overflow:hidden}
+      .anatomy .sample{flex:none;width:104px;aspect-ratio:4/5;border-radius:8px;padding:7px 6px;
+        border:2px solid color-mix(in srgb,var(--c) var(--tileline),var(--surface));
+        background:color-mix(in srgb,var(--c) var(--tilemix),var(--surface));
+        display:flex;flex-direction:column;align-items:center;text-align:center}
+      .anatomy .sample .trow{width:100%;display:flex;justify-content:space-between;line-height:1}
+      .anatomy .sample .num{font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:.78rem;color:var(--muted)}
+      .anatomy .sample .cloudtag{font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:.64rem;color:var(--muted)}
+      .anatomy .sample .sym{font-size:2.1rem;font-weight:900;color:var(--c);line-height:1.15;letter-spacing:-.03em}
+      .anatomy .sample .name{font-size:.72rem;font-weight:700;line-height:1.2}
+      .anatomy h3{margin:0 0 7px;font-size:1.02rem;letter-spacing:-.01em}
+      .anatomy ul{margin:0;padding:0;list-style:none;color:var(--muted);font-size:.9rem;display:grid;gap:3px}
+      .anatomy li b{color:var(--ink)}
+      .f-label{display:flex;align-items:center;justify-content:flex-end;text-align:right;
+        font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:700;color:var(--muted);padding-right:8px}
+      .poster-foot{margin:12px 2px 4px;color:var(--muted);font-size:.9rem}
+      .poster-foot b{color:var(--ink)}
+
+      /* ---------- view toggle: complete table vs readable by category ---------- */
+      .view-toggle{display:flex;gap:4px;background:var(--surface2);border:1.5px solid var(--line);
+        border-radius:999px;padding:4px}
+      .view-toggle button{border:0;background:transparent;border-radius:999px;padding:7px 15px;
+        font-weight:800;font-size:.9rem;color:var(--muted);min-height:2.5rem;white-space:nowrap}
+      .view-toggle button[aria-pressed="true"]{background:var(--accent);color:#fff}
+      .view-hint{margin:0 2px 10px;color:var(--muted);font-size:.9rem}
+      .view-hint b{color:var(--ink)}
+      .anatomy-mini{display:none;margin:0}
+
+      /* readable view: big boxes wrapped under category headings, at any width */
+      body.view-readable .groups{display:none}
+      body.view-readable .ptable{grid-template-columns:repeat(9,minmax(0,1fr));grid-template-rows:none;gap:5px}
+      body.view-readable .tile,body.view-readable .anatomy,body.view-readable .f-label{grid-row:auto!important;grid-column:auto!important}
+      body.view-readable .anatomy{grid-column:1/-1!important}
+      body.view-readable .f-label{grid-column:1/-1!important;justify-content:flex-start;text-align:left;padding:8px 2px 0}
+      body.view-readable .cat-head{display:flex;align-items:center;gap:8px;grid-column:1/-1;margin-top:12px;
+        font-weight:900;font-size:.98rem;letter-spacing:-.01em}
+      body.view-readable .cat-head .dot{width:.75rem;height:.75rem;border-radius:3px;background:var(--c);flex:none}
+      body.view-readable .cat-head small{font-family:"IBM Plex Mono",monospace;color:var(--muted);font-weight:700}
+      body.view-readable .tile{aspect-ratio:1/1.12;padding:6px 5px 5px;border-radius:8px}
+      body.view-readable .tile .num{font-size:.74rem}
+      body.view-readable .tile .cloudtag{font-size:.62rem}
+      body.view-readable .tile .sym{font-size:1.65rem}
+      body.view-readable .tile .name{font-size:.76rem}
+
+      @media (max-width:1020px){
+        body.view-readable .ptable{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+        /* complete view: the whole 18-group chemical table fitted to the
+           screen width — every box visible at once, no sideways scroll */
+        body.view-complete .ptable{gap:2px;grid-template-rows:repeat(5,auto) 10px auto}
+        body.view-complete .groups{gap:2px;margin-bottom:3px}
+        body.view-complete .groups span{font-size:.52rem}
+        body.view-complete .tile{min-height:0;aspect-ratio:4/5.2;padding:1px 0;border-radius:3px;border-width:1px}
+        body.view-complete .tile:hover{transform:none}
+        body.view-complete .tile .cloudtag,body.view-complete .tile .name{display:none}
+        body.view-complete .tile .trow{justify-content:center}
+        body.view-complete .tile .num{font-size:clamp(5px,1.45vw,11px)}
+        body.view-complete .tile .sym{font-size:clamp(6.5px,2.02vw,18px);font-weight:800;letter-spacing:-.06em;margin-top:0;white-space:nowrap}
+        body.view-complete .f-label{font-size:clamp(5px,1.5vw,11px);padding-right:2px}
+        body.view-complete .anatomy{padding:6px 8px;border-radius:8px;justify-content:center;text-align:center}
+        body.view-complete .anatomy .sample,body.view-complete .anatomy .anatomy-text{display:none}
+        body.view-complete .anatomy-mini{display:block;color:var(--muted);font-weight:700;
+          font-size:clamp(8px,2.3vw,15px);line-height:1.4}
+        body.view-complete .anatomy-mini b{color:var(--ink)}
+      }
+      /* landscape phone / tablet: complete table is wide enough for names too */
+      @media (min-width:700px) and (max-width:1020px){
+        body.view-complete .tile .name{display:-webkit-box;font-size:.5rem}
+        body.view-complete .tile .sym{font-size:1.05rem}
+      }
+      @media (max-width:620px){
+        .wrap{padding:12px 10px 30px}
+        .top{padding:12px 2px 10px}
+        .top h1{font-size:1.55rem;margin:0}
+        .top p,.stats{display:none}
+        .toolbar{position:static}
+        .anatomy ul li:nth-child(3),.anatomy ul li:nth-child(4){display:none}
+        .poster{padding:12px 8px 10px;border-radius:14px}
+        .view-toggle{width:100%}
+        .view-toggle button{flex:1;padding:7px 6px}
+        body.view-readable .ptable{grid-template-columns:repeat(4,minmax(0,1fr))}
+        body.view-readable .tile .sym{font-size:1.5rem}
+        body.view-readable .tile .name{font-size:.7rem}
+        .anatomy{gap:14px;padding:12px 14px}
+        .anatomy .sample{width:84px}
+        .anatomy .sample .sym{font-size:1.7rem}
+        .anatomy ul{font-size:.84rem}
+        .seg{flex-basis:100%}
+        .searchbox{flex-basis:100%}
+      }
+
+      .how{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+      @media (max-width:720px){ .how{grid-template-columns:1fr} }
+      .how div{border-top:3px solid var(--accent);padding-top:10px}
+      .how b{display:block;margin-bottom:3px}
+      .how span{color:var(--muted);font-size:.93rem}
+      footer{margin-top:36px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:.92rem}
+      footer p{margin:0 0 8px;max-width:58rem}
+      footer a{font-weight:800;color:var(--ink)}
+
+      /* ---------- detail dialog ---------- */
       dialog{border:0;border-radius:20px;background:var(--surface);color:var(--ink);padding:0;
         width:min(640px,calc(100vw - 28px));max-height:calc(100dvh - 40px);box-shadow:0 24px 60px rgba(0,0,0,.35)}
       dialog::backdrop{background:rgba(8,15,22,.55);backdrop-filter:blur(3px)}
       .dlg{padding:22px;overflow:auto;max-height:calc(100dvh - 40px)}
       .dlg-head{display:flex;gap:16px;align-items:flex-start}
-      .dlg-tile{flex:none;width:104px;min-height:104px;border-radius:14px;padding:10px;
-        border:1.5px solid color-mix(in srgb,var(--c) var(--tileline),var(--surface));
-        background:color-mix(in srgb,var(--c) var(--tilemix),var(--surface));display:flex;flex-direction:column}
-      .dlg-tile .num{font-family:"IBM Plex Mono",monospace;font-size:.75rem;font-weight:700;color:var(--muted)}
-      .dlg-tile .sym{font-size:2rem;font-weight:900;color:var(--c);line-height:1.1;letter-spacing:-.03em;word-break:break-word}
-      .dlg-tile .sym.long{font-size:1.45rem}
+      .dlg-tile{flex:none;width:104px;aspect-ratio:4/5;border-radius:10px;padding:9px 7px;
+        border:2px solid color-mix(in srgb,var(--c) var(--tileline),var(--surface));
+        background:color-mix(in srgb,var(--c) var(--tilemix),var(--surface));
+        display:flex;flex-direction:column;align-items:center;text-align:center}
+      .dlg-tile .num{font-family:"IBM Plex Mono",monospace;font-size:.74rem;font-weight:700;color:var(--muted)}
+      .dlg-tile .sym{font-size:2.05rem;font-weight:900;color:var(--c);line-height:1.14;letter-spacing:-.03em}
+      .dlg-tile .name{font-size:.72rem;font-weight:700;line-height:1.2}
       .dlg h2{margin:0 0 3px;font-size:1.45rem;letter-spacing:-.02em;line-height:1.15}
       .dlg .catline{font-weight:800;color:var(--c);font-size:.9rem}
       .dlg .what{color:var(--muted);margin:12px 0 4px}
@@ -207,101 +267,75 @@
       .eq-card .official{background:var(--cc);color:#fff}
       .eq-card .see{background:var(--surface);border:1.5px solid var(--line);color:var(--ink)}
       .eq-card.gapcard{border-style:dashed}
-
-      footer{margin-top:44px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.92rem}
-      footer p{margin:0 0 8px;max-width:56rem}
-      footer a{font-weight:800;color:var(--ink)}
-      .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-      [hidden]{display:none!important}
     </style>
   </head>
-  <body>
+  <body class="view-complete">
     <main class="wrap">
-      <section class="hero">
-        <div>
-          <h1>A tabela periódica<br />dos serviços de <span class="hl">nuvem</span></h1>
-          <p class="lead">Cada serviço é um elemento: símbolo, número e cor da família. Escolha a nuvem, encontre o elemento — pelo nome, pela abreviatura ou pelo equivalente nas outras nuvens — e clique num elemento para ver os equivalentes nas outras nuvens, com a referência oficial de cada fabricante.</p>
-          <div class="poster-row">
-            <a class="btn poster-btn" href="assets/06-tabela-periodica-cloud-poster.pdf" download="06-tabela-periodica-cloud-poster.pdf">⬇ Baixar pôster PDF imprimível</a>
-            <span>A3 paisagem · as 57 posições nas 3 nuvens · por Hélio Andrade</span>
-          </div>
-          <div class="stats">
-            <div class="stat"><b>57</b><span>posições na tabela</span></div>
-            <div class="stat"><b>15</b><span>famílias de serviço</span></div>
-            <div class="stat"><b>3</b><span>nuvens, mesmo mapa</span></div>
-          </div>
-        </div>
-        <div class="mosaic" aria-hidden="true">
-          <div class="mt" style="--c:#1864ab"><span class="n">2</span><span class="s">EKS</span><span class="nm">Kubernetes · AWS</span></div>
-          <div class="mt" style="--c:#1864ab"><span class="n">2</span><span class="s">AKS</span><span class="nm">Kubernetes · Azure</span></div>
-          <div class="mt" style="--c:#1864ab"><span class="n">2</span><span class="s">GKE</span><span class="nm">Kubernetes · Google</span></div>
-          <div class="mt" style="--c:#2b8a3e"><span class="n">6</span><span class="s">S3</span><span class="nm">Objetos · AWS</span></div>
-          <div class="mt" style="--c:#a61e4d"><span class="n">5</span><span class="s">λ</span><span class="nm">Lambda · AWS</span></div>
-          <div class="mt" style="--c:#364fc7"><span class="n">14</span><span class="s">BQ</span><span class="nm">BigQuery · Google</span></div>
-        </div>
-      </section>
 
-      <h2 class="step-label"><span class="badge">1</span> Escolha a nuvem</h2>
-      <div class="clouds" role="group" aria-label="Escolher a nuvem da tabela">
-        <button type="button" class="cloud-card" data-cloud="aws" aria-pressed="false" style="--cc:var(--aws)">
-          <div class="cname">Amazon <i>AWS</i></div>
-          <p class="ctag">A nuvem dos nomes próprios: EC2, S3, Lambda, DynamoDB…</p>
-          <div class="cmeta"><span class="count" data-count="aws"></span><span class="go">Ver a tabela →</span></div>
-        </button>
-        <button type="button" class="cloud-card" data-cloud="azure" aria-pressed="false" style="--cc:var(--azure)">
-          <div class="cname">Microsoft <i>Azure</i></div>
-          <p class="ctag">Nomes descritivos e a identidade do Entra ID no centro.</p>
-          <div class="cmeta"><span class="count" data-count="azure"></span><span class="go">Ver a tabela →</span></div>
-        </button>
-        <button type="button" class="cloud-card" data-cloud="gcp" aria-pressed="false" style="--cc:var(--gcp)">
-          <div class="cname"><i>Google</i> Cloud</div>
-          <p class="ctag">Quase tudo começa com “Cloud” — e o BigQuery é a estrela.</p>
-          <div class="cmeta"><span class="count" data-count="gcp"></span><span class="go">Ver a tabela →</span></div>
-        </button>
+      <header class="top">
+        <div>
+          <h1>Cada serviço, <span class="hl">um elemento</span></h1>
+          <p>A tabela periódica dos serviços de nuvem: 57 posições fixas, como os elementos químicos. Troque de nuvem e as caixinhas ficam no mesmo lugar — muda o símbolo: a posição 2 é <b>EKS</b> na AWS, <b>AKS</b> na Azure e <b>GKE</b> no Google. Clique numa caixinha para ver os equivalentes e a referência oficial.</p>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>57</b><span>posições</span></div>
+          <div class="stat"><b>15</b><span>categorias (cores)</span></div>
+          <div class="stat"><b>3</b><span>nuvens</span></div>
+        </div>
+      </header>
+
+      <div class="toolbar">
+        <div class="toolbar-row">
+          <div class="seg" role="group" aria-label="Escolher a nuvem da tabela">
+            <button type="button" data-cloud="aws" aria-pressed="true" style="--cc:var(--aws)"><span class="cn">AWS</span><span class="cc" data-count="aws"></span></button>
+            <button type="button" data-cloud="azure" aria-pressed="false" style="--cc:var(--azure)"><span class="cn">Azure</span><span class="cc" data-count="azure"></span></button>
+            <button type="button" data-cloud="gcp" aria-pressed="false" style="--cc:var(--gcp)"><span class="cn">Google</span><span class="cc" data-count="gcp"></span></button>
+          </div>
+          <div class="searchbox" id="searchbox">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+            <label class="sr" for="q">Buscar elemento</label>
+            <input id="q" type="search" autocomplete="off" placeholder="Buscar: nome, símbolo, categoria ou equivalente… (ex.: AKS, banco, fila)" />
+            <button type="button" class="clear" id="clearQ" aria-label="Limpar busca">✕</button>
+          </div>
+        </div>
+        <p class="result-line" id="resultLine" aria-live="polite"></p>
       </div>
 
-      <section class="gate" id="gate">
-        <h2>As 15 famílias da tabela</h2>
-        <p>Como na tabela química, a cor diz a família do elemento. O número de cada posição é o mesmo nas três nuvens: o elemento 2 é Kubernetes gerenciado em qualquer uma delas — muda o símbolo (EKS, AKS, GKE). Onde uma nuvem não tem serviço nativo para aquela posição, o bloco aparece tracejado, sem fingir equivalência.</p>
-        <div class="families" id="families"></div>
-        <div class="how">
-          <div><b>1 · Escolha a nuvem</b><span>AWS, Azure ou Google Cloud — a tabela inteira troca de símbolos.</span></div>
-          <div><b>2 · Busque ou filtre</b><span>Por nome, abreviatura, categoria ou pelo equivalente: buscar “AKS” na AWS encontra o EKS.</span></div>
-          <div><b>3 · Clique no elemento</b><span>Mostra os equivalentes nas outras duas nuvens, cada um com seu link oficial — além da referência do fabricante da nuvem escolhida.</span></div>
+      <div class="empty" id="empty" hidden>
+        <b>Nenhum elemento encontrado</b>
+        <span>Tente o nome do equivalente em outra nuvem, o símbolo ou a categoria — por exemplo “GKE”, “Lam”, “banco” ou “fila”.</span><br />
+        <button type="button" class="btn" id="resetFilters">Limpar busca e filtros</button>
+      </div>
+
+
+      <section class="poster" aria-label="Tabela periódica dos serviços">
+        <div class="poster-head">
+          <h2 id="tableTitle">A tabela da <span class="hl">Amazon AWS</span></h2>
+          <div class="view-toggle" role="group" aria-label="Como ver a tabela">
+            <button type="button" data-view="complete" aria-pressed="true">Tabela completa</button>
+            <button type="button" data-view="readable" aria-pressed="false">Legível por categoria</button>
+          </div>
         </div>
+        <p class="view-hint" id="viewHint"></p>
+        <div class="groups" id="groups" aria-hidden="true"></div>
+        <div class="ptable" id="tableBody"></div>
+        <p class="poster-foot"><b>Como ler:</b> número no canto = posição (a mesma nas três nuvens) · símbolo grande = abreviatura de 3 letras do serviço · nome embaixo · cor = categoria por tipo de serviço (bancos de dados, filas e mensageria, armazenamento, rede…). Caixinha tracejada (∅) = a nuvem não tem serviço nativo para aquela posição. <b>Clique numa caixinha</b> para abrir a ficha com os equivalentes nas outras nuvens e o link oficial de cada fabricante.</p>
       </section>
 
-      <section class="table-zone" id="tableZone" hidden>
-        <h2 class="step-label"><span class="badge">2</span> <span id="tableTitle">A tabela</span></h2>
-        <div class="toolbar">
-          <div class="toolbar-row">
-            <div class="seg" role="group" aria-label="Trocar de nuvem">
-              <button type="button" data-cloud="aws" aria-pressed="false" style="--cc:var(--aws)">AWS</button>
-              <button type="button" data-cloud="azure" aria-pressed="false" style="--cc:var(--azure)">Azure</button>
-              <button type="button" data-cloud="gcp" aria-pressed="false" style="--cc:var(--gcp)">Google</button>
-            </div>
-            <div class="searchbox" id="searchbox">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
-              <label class="sr" for="q">Buscar elemento</label>
-              <input id="q" type="search" autocomplete="off" placeholder="Buscar: nome, abreviatura, categoria ou equivalente… (ex.: AKS, cache, fila)" />
-              <button type="button" class="clear" id="clearQ" aria-label="Limpar busca">✕</button>
-            </div>
-          </div>
-          <p class="result-line" id="resultLine" aria-live="polite"></p>
-        </div>
-        <div class="legend" id="legend" role="group" aria-label="Filtrar por família"></div>
-        <div id="tableBody"></div>
-        <div class="empty" id="empty" hidden>
-          <h3>Nenhum elemento encontrado</h3>
-          <p id="emptyText">Tente o nome do equivalente em outra nuvem, a abreviatura ou a família — por exemplo “GKE”, “λ”, “mensageria” ou “cache”.</p>
-          <button type="button" class="btn" id="resetFilters">Limpar busca e filtros</button>
-        </div>
+      <h2 class="legend-title">Categorias por tipo de serviço</h2>
+      <p class="legend-sub">A cor de cada caixinha é a sua categoria: bancos de dados, filas e mensageria, armazenamento, rede, segurança… Toque numa categoria para destacar só os serviços dela na tabela.</p>
+      <div class="legend" id="legend" role="group" aria-label="Destacar uma categoria de serviço"></div>
+
+
+      <section class="how">
+        <div><b>Mesma posição, outro símbolo</b><span>Como trocar de elemento sem mudar a tabela: a posição 6 é S3b na AWS, Blo na Azure e GCS no Google — armazenamento de objetos nas três.</span></div>
+        <div><b>Busca pelo equivalente</b><span>Buscar “AKS” com a AWS selecionada destaca o EKS. Filtrar por categoria (banco, fila…) apaga o resto da tabela, sem tirar nenhuma caixinha do lugar.</span></div>
+        <div><b>Sem equivalente honesto</b><span>Onde a nuvem não tem o serviço nativo, a caixinha aparece tracejada com ∅ — e a ficha indica a alternativa usual, sem fingir equivalência.</span></div>
       </section>
 
       <footer>
-        <p><b>Como ler:</b> número = posição (a mesma nas três nuvens) · símbolo = abreviatura do serviço · cor = família · rodapé do bloco = símbolos equivalentes nas outras nuvens. Clicar no bloco abre a ficha do elemento: equivalentes nas outras duas nuvens e referência oficial de cada fabricante, em nova guia.</p>
-        <p>Equivalência aqui é <b>mesmo papel</b>, não serviço idêntico — limites, preço e detalhes mudam de nuvem para nuvem. Bloco tracejado (∅) significa: sem serviço nativo; a ficha indica a alternativa usual.</p>
-        <p><a href="assets/06-tabela-periodica-cloud-poster.pdf" download="06-tabela-periodica-cloud-poster.pdf">⬇ Baixar o pôster PDF imprimível (A3)</a> — as 57 posições nas três nuvens, para colar na parede.</p>
+        <p>Equivalência aqui é <b>mesmo papel</b>, não serviço idêntico — limites, preço e detalhes mudam de nuvem para nuvem.</p>
+        <p><b>Pôster PDF imprimível (A3):</b> <a href="assets/06-tabela-periodica-cloud-poster.pdf" download>Baixar 06-tabela-periodica-cloud-poster.pdf</a> — as três nuvens no formato da tabela periódica.</p>
         <p>Um experimento de <b>Hélio Andrade</b>, nascido do <a href="https://rosetta-cloud.vercel.app/" target="_blank" rel="noopener">Rosetta Cloud</a> — onde cada equivalência vira lição, áudio e vídeo nas três nuvens.</p>
       </footer>
     </main>
@@ -313,9 +347,9 @@
     <script>
       "use strict";
       var CLOUDS = {
-        aws:   { label: "AWS",          full: "Amazon AWS",      color: "var(--aws)" },
-        azure: { label: "Azure",        full: "Microsoft Azure", color: "var(--azure)" },
-        gcp:   { label: "Google Cloud", full: "Google Cloud",    color: "var(--gcp)" }
+        aws:   { label: "AWS",          full: "Amazon AWS",      color: "var(--aws)",   accent: "#e8590c" },
+        azure: { label: "Azure",        full: "Microsoft Azure", color: "var(--azure)", accent: "#0078d4" },
+        gcp:   { label: "Google Cloud", full: "Google Cloud",    color: "var(--gcp)",   accent: "#1a73e8" }
       };
       var CAT_ORDER = ["Computação","Containers","Serverless","Armazenamento","Banco de dados","Rede","API","Mensageria","Comunicação","Identidade","Segurança","Observabilidade","DevOps","IA","Open source"];
       var CAT_COLORS = {
@@ -324,10 +358,30 @@
         "Comunicação":"#0b7285","Identidade":"#5c940d","Segurança":"#c92a2a","Observabilidade":"#1098ad",
         "DevOps":"#3b5bdb","IA":"#e64980","Open source":"#66a80f"
       };
+      /* Nome exibido de cada categoria (por tipo de serviço) + sinônimos de busca. */
+      var CAT_LABEL = {
+        "Computação":"Computação","Containers":"Containers","Serverless":"Serverless",
+        "Armazenamento":"Armazenamento","Banco de dados":"Bancos de dados","Rede":"Rede",
+        "API":"API","Mensageria":"Filas e mensageria","Comunicação":"E-mail e push",
+        "Identidade":"Identidade e acesso","Segurança":"Segurança",
+        "Observabilidade":"Observabilidade","DevOps":"DevOps","IA":"Inteligência artificial (IA)",
+        "Open source":"Open source gerenciado"
+      };
+      var CAT_SYN = {
+        "Computação":"vm maquina virtual compute","Containers":"kubernetes docker",
+        "Serverless":"funcoes serverless","Armazenamento":"storage objetos disco arquivos bucket",
+        "Banco de dados":"bancos database","Rede":"network dns cdn balanceador",
+        "API":"gateway","Mensageria":"fila filas queue mensagens eventos pub sub streaming",
+        "Comunicação":"email e-mail push notificacao","Identidade":"acesso login sso permissao",
+        "Segurança":"segredos criptografia ameacas","Observabilidade":"logs metricas alertas monitoramento",
+        "DevOps":"ci cd pipeline deploy","IA":"inteligencia artificial machine learning llm",
+        "Open source":"codigo aberto"
+      };
+      function catLabel(cat){ return CAT_LABEL[cat] || cat; }
       /* Dados: as 57 equivalências do Rosetta Cloud, com links oficiais dos fabricantes. */
-      var DATA = [{"n":1,"cat":"Computação","what":"Máquina virtual: você escolhe tamanho e sistema, e cuida dele.","aws":{"name":"EC2","sub":"Elastic Compute Cloud","sym":"EC2","url":"https://aws.amazon.com/ec2/"},"azure":{"name":"Azure VM","sub":"Virtual Machines","sym":"VM","url":"https://azure.microsoft.com/en-us/products/virtual-machines"},"gcp":{"name":"Compute Engine","sub":"máquinas virtuais do Google","sym":"GCE","url":"https://cloud.google.com/compute"}},{"n":2,"cat":"Containers","what":"Kubernetes gerenciado: a nuvem cuida do control plane.","aws":{"name":"EKS","sub":"Elastic Kubernetes Service","sym":"EKS","url":"https://aws.amazon.com/eks/"},"azure":{"name":"AKS","sub":"Azure Kubernetes Service","sym":"AKS","url":"https://azure.microsoft.com/en-us/products/kubernetes-service"},"gcp":{"name":"GKE","sub":"Google Kubernetes Engine","sym":"GKE","url":"https://cloud.google.com/kubernetes-engine"}},{"n":3,"cat":"Containers","what":"Rodar containers sem administrar cluster nem máquina.","aws":{"name":"ECS / Fargate","sub":"containers sem Kubernetes","sym":"ECS","url":"https://aws.amazon.com/ecs/"},"azure":{"name":"Container Apps","sub":"containers serverless","sym":"CApps","url":"https://azure.microsoft.com/en-us/products/container-apps"},"gcp":{"name":"Cloud Run","sub":"containers serverless","sym":"Run","url":"https://cloud.google.com/run"}},{"n":4,"cat":"Containers","what":"Registro privado das imagens dos seus containers.","aws":{"name":"ECR","sub":"Elastic Container Registry","sym":"ECR","url":"https://aws.amazon.com/ecr/"},"azure":{"name":"ACR","sub":"Azure Container Registry","sym":"ACR","url":"https://azure.microsoft.com/en-us/products/container-registry"},"gcp":{"name":"Artifact Registry","sub":"registro de imagens e pacotes","sym":"AR","url":"https://cloud.google.com/artifact-registry"}},{"n":5,"cat":"Serverless","what":"Código que roda quando um evento acontece; paga por execução.","aws":{"name":"Lambda","sub":"funções por evento","sym":"λ","url":"https://aws.amazon.com/lambda/"},"azure":{"name":"Azure Functions","sub":"funções por trigger","sym":"Func","url":"https://azure.microsoft.com/en-us/products/functions"},"gcp":{"name":"Cloud Run functions","sub":"funções por evento","sym":"Fn","url":"https://cloud.google.com/functions"}},{"n":6,"cat":"Armazenamento","what":"Armazenamento de objetos: arquivos guardados por chave, via HTTP.","aws":{"name":"S3","sub":"Simple Storage Service","sym":"S3","url":"https://aws.amazon.com/s3/"},"azure":{"name":"Blob Storage","sub":"dentro de uma storage account","sym":"Blob","url":"https://azure.microsoft.com/en-us/products/storage/blobs"},"gcp":{"name":"Cloud Storage","sub":"buckets de objetos","sym":"GCS","url":"https://cloud.google.com/storage"}},{"n":7,"cat":"Armazenamento","what":"O disco que você anexa a uma máquina virtual.","aws":{"name":"EBS","sub":"Elastic Block Store","sym":"EBS","url":"https://aws.amazon.com/ebs/"},"azure":{"name":"Managed Disks","sub":"discos gerenciados","sym":"Disk","url":"https://azure.microsoft.com/en-us/products/storage/disks"},"gcp":{"name":"Persistent Disk","sub":"disco anexado à VM","sym":"PD","url":"https://cloud.google.com/persistent-disk"}},{"n":8,"cat":"Armazenamento","what":"Pasta de rede compartilhada entre várias máquinas.","aws":{"name":"EFS","sub":"Elastic File System","sym":"EFS","url":"https://aws.amazon.com/efs/"},"azure":{"name":"Azure Files","sub":"compartilhamento SMB/NFS","sym":"Files","url":"https://azure.microsoft.com/en-us/products/storage/files"},"gcp":{"name":"Filestore","sub":"NFS gerenciado","sym":"File","url":"https://cloud.google.com/filestore"}},{"n":9,"cat":"Banco de dados","what":"Banco relacional gerenciado: backup e patch por conta da nuvem.","aws":{"name":"RDS","sub":"Postgres, MySQL, SQL Server…","sym":"RDS","url":"https://aws.amazon.com/rds/"},"azure":{"name":"Azure SQL","sub":"ou Azure Database for PostgreSQL","sym":"SQL","url":"https://azure.microsoft.com/en-us/products/azure-sql/database"},"gcp":{"name":"Cloud SQL","sub":"Postgres, MySQL, SQL Server","sym":"SQL","url":"https://cloud.google.com/sql"}},{"n":10,"cat":"Banco de dados","what":"Banco NoSQL que escala horizontalmente com latência baixa.","aws":{"name":"DynamoDB","sub":"NoSQL chave-valor","sym":"DDB","url":"https://aws.amazon.com/dynamodb/"},"azure":{"name":"Cosmos DB","sub":"NoSQL multi-modelo","sym":"Cosmos","url":"https://azure.microsoft.com/en-us/products/cosmos-db"},"gcp":{"name":"Firestore","sub":"NoSQL de documentos","sym":"Fire","url":"https://cloud.google.com/firestore"}},{"n":11,"cat":"Banco de dados","what":"Cache em memória para acelerar leituras repetidas.","aws":{"name":"ElastiCache","sub":"Redis gerenciado","sym":"ElC","url":"https://aws.amazon.com/elasticache/"},"azure":{"name":"Azure Cache for Redis","sub":"Redis gerenciado","sym":"Redis","url":"https://azure.microsoft.com/en-us/products/cache"},"gcp":{"name":"Memorystore","sub":"Redis gerenciado","sym":"Memo","url":"https://cloud.google.com/memorystore"}},{"n":12,"cat":"Banco de dados","what":"Busca de verdade: texto livre, filtro por cidade, preço e data, e ranking — o que um LIKE no banco relacional não aguenta.","aws":{"name":"OpenSearch","sub":"busca e análise de texto","sym":"OS","url":"https://aws.amazon.com/opensearch-service/"},"azure":{"name":"Azure AI Search","sub":"busca gerenciada","sym":"AIS","url":"https://azure.microsoft.com/en-us/products/ai-services/ai-search"},"gcp":{"name":"Vertex AI Search","sub":"busca gerenciada do Google","sym":"VSearch","url":"https://cloud.google.com/vertex-ai-search"}},{"n":13,"cat":"Banco de dados","what":"Banco relacional que escala além de uma máquina só, para quando a réplica de leitura não basta.","aws":{"name":"Aurora","sub":"Postgres/MySQL distribuído","sym":"Au","url":"https://aws.amazon.com/rds/aurora/"},"azure":{"name":"Azure Cosmos DB for PostgreSQL","sub":"Postgres distribuído","sym":"CosPg","url":"https://learn.microsoft.com/en-us/azure/cosmos-db/postgresql/"},"gcp":{"name":"Cloud Spanner","sub":"SQL global distribuído","sym":"Span","url":"https://cloud.google.com/spanner"}},{"n":14,"cat":"Banco de dados","what":"Analisar milhões de linhas para relatório e ranking, longe do banco que atende o cliente: consulta pesada não trava a loja.","aws":{"name":"Redshift","sub":"data warehouse","sym":"Rs","url":"https://aws.amazon.com/redshift/"},"azure":{"name":"Synapse Analytics","sub":"analytics e warehouse","sym":"Syn","url":"https://azure.microsoft.com/en-us/products/synapse-analytics"},"gcp":{"name":"BigQuery","sub":"warehouse serverless","sym":"BQ","url":"https://cloud.google.com/bigquery"}},{"n":15,"cat":"Banco de dados","what":"MySQL gerenciado: o motor aberto clássico da web, com backup, réplica e failover por conta da nuvem.","aws":{"name":"RDS MySQL","sub":"ou Aurora MySQL","sym":"My","url":"https://aws.amazon.com/rds/mysql/"},"azure":{"name":"Database for MySQL","sub":"Azure Database for MySQL","sym":"My","url":"https://azure.microsoft.com/en-us/products/mysql"},"gcp":{"name":"Cloud SQL MySQL","sub":"MySQL do Google","sym":"My","url":"https://cloud.google.com/sql/mysql"}},{"n":16,"cat":"Banco de dados","what":"SQL Server gerenciado: na Azure é o motor da casa; na AWS roda no RDS, com a licença Microsoft na fatura.","aws":{"name":"RDS SQL Server","sub":"SQL Server com licença","sym":"MSSQL","url":"https://aws.amazon.com/rds/sqlserver/"},"azure":{"name":"Azure SQL Database","sub":"SQL Server como serviço","sym":"SQL","url":"https://azure.microsoft.com/en-us/products/azure-sql/database"},"gcp":{"name":"Cloud SQL SQL Server","sub":"SQL Server do Google","sym":"MSSQL","url":"https://cloud.google.com/sql/sqlserver"}},{"n":17,"cat":"Rede","what":"Sua rede privada na nuvem: CIDR, subnets e regras de acesso.","aws":{"name":"VPC","sub":"Virtual Private Cloud","sym":"VPC","url":"https://aws.amazon.com/vpc/"},"azure":{"name":"VNet","sub":"Virtual Network","sym":"VNet","url":"https://azure.microsoft.com/en-us/products/virtual-network"},"gcp":{"name":"VPC","sub":"Virtual Private Cloud, rede global","sym":"VPC","url":"https://cloud.google.com/vpc"}},{"n":18,"cat":"Rede","what":"Traduz nome de domínio em endereço IP.","aws":{"name":"Route 53","sub":"DNS + registro de domínio","sym":"R53","url":"https://aws.amazon.com/route53/"},"azure":{"name":"Azure DNS","sub":"hospedagem de DNS","sym":"DNS","url":"https://azure.microsoft.com/en-us/products/dns"},"gcp":{"name":"Cloud DNS","sub":"hospedagem de DNS","sym":"DNS","url":"https://cloud.google.com/dns"}},{"n":19,"cat":"Rede","what":"Entrega conteúdo de um ponto perto do usuário.","aws":{"name":"CloudFront","sub":"CDN global","sym":"Cf","url":"https://aws.amazon.com/cloudfront/"},"azure":{"name":"Front Door","sub":"CDN + balanceamento global","sym":"FD","url":"https://azure.microsoft.com/en-us/products/frontdoor"},"gcp":{"name":"Cloud CDN","sub":"CDN global do Google","sym":"CDN","url":"https://cloud.google.com/cdn"}},{"n":20,"cat":"Rede","what":"Distribui o tráfego HTTP entre os servidores.","aws":{"name":"ALB","sub":"Application Load Balancer","sym":"ALB","url":"https://aws.amazon.com/elasticloadbalancing/"},"azure":{"name":"Application Gateway","sub":"balanceador L7","sym":"AppGW","url":"https://azure.microsoft.com/en-us/products/application-gateway"},"gcp":{"name":"Cloud Load Balancing","sub":"balanceador global L7","sym":"LB","url":"https://cloud.google.com/load-balancing"}},{"n":21,"cat":"API","what":"Publicar APIs com autenticação, limite de uso e versão.","aws":{"name":"API Gateway","sub":"porta de entrada das APIs","sym":"APIGW","url":"https://aws.amazon.com/api-gateway/"},"azure":{"name":"API Management","sub":"gateway + portal de APIs","sym":"APIM","url":"https://azure.microsoft.com/en-us/products/api-management"},"gcp":{"name":"Apigee","sub":"gateway + portal de APIs","sym":"Api","url":"https://cloud.google.com/apigee"}},{"n":22,"cat":"Mensageria","what":"Fila de mensagens para desacoplar quem produz de quem consome.","aws":{"name":"SQS","sub":"Simple Queue Service","sym":"SQS","url":"https://aws.amazon.com/sqs/"},"azure":{"name":"Service Bus","sub":"filas e tópicos","sym":"SBus","url":"https://azure.microsoft.com/en-us/products/service-bus"},"gcp":{"name":"Cloud Tasks","sub":"fila de tarefas com retry","sym":"Tasks","url":"https://cloud.google.com/tasks"}},{"n":23,"cat":"Mensageria","what":"Publicar um evento e avisar vários interessados de uma vez.","aws":{"name":"SNS / EventBridge","sub":"pub/sub e eventos","sym":"SNS","url":"https://aws.amazon.com/sns/"},"azure":{"name":"Event Grid","sub":"eventos pub/sub","sym":"EGrid","url":"https://azure.microsoft.com/en-us/products/event-grid"},"gcp":{"name":"Eventarc","sub":"roteamento de eventos","sym":"Ev","url":"https://cloud.google.com/eventarc"}},{"n":24,"cat":"Mensageria","what":"Receber milhões de eventos por segundo em fluxo contínuo.","aws":{"name":"Kinesis","sub":"streaming de dados","sym":"Ki","url":"https://aws.amazon.com/kinesis/"},"azure":{"name":"Event Hubs","sub":"ingestão de eventos","sym":"EHubs","url":"https://azure.microsoft.com/en-us/products/event-hubs"},"gcp":{"name":"Pub/Sub","sub":"streaming de mensagens","sym":"PS","url":"https://cloud.google.com/pubsub"}},{"n":25,"cat":"Mensageria","what":"Segurar milhares de conexões abertas para chat, feed ao vivo e localização — sem o servidor da aplicação cuidar disso.","aws":{"name":"API Gateway (WebSocket)","sub":"conexões em tempo real","sym":"WS","url":"https://aws.amazon.com/api-gateway/"},"azure":{"name":"Azure Web PubSub","sub":"WebSockets gerenciados","sym":"PubSub","url":"https://azure.microsoft.com/en-us/products/web-pubsub"},"gcp":{"name":"—","sub":"sem equivalente nativo: Cloud Run + Redis","sym":"∅","url":null}},{"n":26,"cat":"Comunicação","what":"E-mail que o sistema manda sozinho: confirmação de pedido, recibo, recuperação de senha — com reputação e anti-spam cuidados.","aws":{"name":"SES","sub":"Simple Email Service","sym":"SES","url":"https://aws.amazon.com/ses/"},"azure":{"name":"Communication Services","sub":"e-mail transacional gerenciado","sym":"Comm","url":"https://azure.microsoft.com/en-us/products/communication-services"},"gcp":{"name":"—","sub":"sem equivalente nativo: SendGrid (Marketplace)","sym":"∅","url":null}},{"n":27,"cat":"Comunicação","what":"Notificação push no celular, mesmo com o app fechado: “seu motorista chegou”, “sua reserva foi confirmada”.","aws":{"name":"SNS (push)","sub":"push para iOS e Android","sym":"Push","url":"https://aws.amazon.com/sns/"},"azure":{"name":"Notification Hubs","sub":"push em escala","sym":"Notif","url":"https://azure.microsoft.com/en-us/products/notification-hubs"},"gcp":{"name":"Firebase Cloud Messaging","sub":"push do Google/Firebase","sym":"FCM","url":"https://firebase.google.com/products/cloud-messaging"}},{"n":28,"cat":"Identidade","what":"Quem pode fazer o quê. Na Azure, identidade e permissão são peças separadas.","aws":{"name":"IAM","sub":"usuários, roles e policies","sym":"IAM","url":"https://aws.amazon.com/iam/"},"azure":{"name":"Entra ID + RBAC","sub":"identidade + permissões","sym":"Entra","url":"https://www.microsoft.com/en-us/security/business/microsoft-entra"},"gcp":{"name":"Cloud IAM","sub":"contas Google + permissões","sym":"IAM","url":"https://cloud.google.com/iam"}},{"n":29,"cat":"Identidade","what":"Login único da equipe e acesso à nuvem, com MFA e federação SAML/OIDC. Não confundir com o login do cliente do app (Cognito/Entra External ID).","aws":{"name":"IAM Identity Center","sub":"SSO da equipe (ex-AWS SSO)","sym":"SSO","url":"https://aws.amazon.com/iam/identity-center/"},"azure":{"name":"Entra ID","sub":"SSO e identidade da equipe","sym":"Entra","url":"https://www.microsoft.com/en-us/security/business/microsoft-entra"},"gcp":{"name":"Cloud Identity","sub":"identidade e SSO do Google","sym":"Id","url":"https://cloud.google.com/identity"}},{"n":30,"cat":"Identidade","what":"Decidir permissão fina — RBAC, ABAC e relação com o recurso. Só a AWS vende o motor de autorização de aplicação pronto; nas outras, compõe-se com RBAC/condições ou biblioteca própria.","aws":{"name":"Verified Permissions","sub":"autorização fina da aplicação (Cedar)","sym":"VP","url":"https://aws.amazon.com/verified-permissions/"},"azure":{"name":"Azure RBAC","sub":"permissões com condições ABAC","sym":"RBAC","url":"https://learn.microsoft.com/en-us/azure/role-based-access-control/overview"},"gcp":{"name":"Cloud IAM (condições)","sub":"permissões com condições","sym":"IAM-C","url":"https://cloud.google.com/iam"}},{"n":31,"cat":"Identidade","what":"O serviço prova quem é sem chave guardada: a nuvem emite credencial temporária para a carga (pod, VM, função). Aposenta a chave parada que vaza.","aws":{"name":"IAM Roles","sub":"identidade da carga, credencial temporária","sym":"Role","url":"https://aws.amazon.com/iam/"},"azure":{"name":"Managed Identity","sub":"identidade gerenciada da carga","sym":"MI","url":"https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview"},"gcp":{"name":"Workload Identity Federation","sub":"federação de identidade da carga","sym":"WIF","url":"https://cloud.google.com/iam/docs/workload-identity-federation"}},{"n":32,"cat":"Segurança","what":"Guardar senhas e chaves fora do código, com acesso controlado.","aws":{"name":"Secrets Manager","sub":"segredos e senhas","sym":"Sec","url":"https://aws.amazon.com/secrets-manager/"},"azure":{"name":"Key Vault","sub":"segredos, chaves e certificados","sym":"KV","url":"https://azure.microsoft.com/en-us/products/key-vault"},"gcp":{"name":"Secret Manager","sub":"segredos e senhas","sym":"Sec","url":"https://cloud.google.com/secret-manager"}},{"n":33,"cat":"Segurança","what":"Cadastro, login social, MFA e recuperação de senha de milhões de usuários — sem você guardar senha. Não confundir com IAM/Entra ID, que é a equipe e a infraestrutura.","aws":{"name":"Cognito","sub":"login dos clientes do app","sym":"Cog","url":"https://aws.amazon.com/cognito/"},"azure":{"name":"Entra External ID","sub":"login dos clientes (ex-Azure AD B2C)","sym":"ExtID","url":"https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-external-id"},"gcp":{"name":"Firebase Authentication","sub":"login do Firebase / Identity Platform","sym":"FBAuth","url":"https://firebase.google.com/products/auth"}},{"n":34,"cat":"Segurança","what":"Bloquear na borda o ataque web conhecido: injeção de SQL, bots testando cartão, força bruta no login — antes de chegar na aplicação.","aws":{"name":"WAF","sub":"Web Application Firewall","sym":"WAF","url":"https://aws.amazon.com/waf/"},"azure":{"name":"Azure WAF","sub":"no Front Door / App Gateway","sym":"WAF","url":"https://azure.microsoft.com/en-us/products/web-application-firewall"},"gcp":{"name":"Cloud Armor","sub":"proteção na borda","sym":"Armor","url":"https://cloud.google.com/armor"}},{"n":35,"cat":"Segurança","what":"Criar e guardar as chaves que criptografam disco, banco e backup. Segredo (senha) é um cofre; chave de criptografia é outro trabalho.","aws":{"name":"KMS","sub":"Key Management Service","sym":"KMS","url":"https://aws.amazon.com/kms/"},"azure":{"name":"Key Vault (chaves)","sub":"chaves de criptografia","sym":"KV-K","url":"https://azure.microsoft.com/en-us/products/key-vault"},"gcp":{"name":"Cloud KMS","sub":"chaves de criptografia","sym":"KMS","url":"https://cloud.google.com/kms"}},{"n":36,"cat":"Segurança","what":"Vigiar a conta e avisar o comportamento estranho: chave vazada, mineração de cripto, acesso de lugar impossível.","aws":{"name":"GuardDuty","sub":"detecção de ameaças","sym":"GD","url":"https://aws.amazon.com/guardduty/"},"azure":{"name":"Defender for Cloud","sub":"Microsoft Defender for Cloud","sym":"Def","url":"https://azure.microsoft.com/en-us/products/defender-for-cloud"},"gcp":{"name":"Security Command Center","sub":"postura e ameaças","sym":"SCC","url":"https://cloud.google.com/security-command-center"}},{"n":37,"cat":"Observabilidade","what":"Enxergar o que está acontecendo e ser avisado quando quebra.","aws":{"name":"CloudWatch","sub":"métricas, logs e alarmes","sym":"CW","url":"https://aws.amazon.com/cloudwatch/"},"azure":{"name":"Azure Monitor","sub":"métricas, logs e alertas","sym":"Mon","url":"https://azure.microsoft.com/en-us/products/monitor"},"gcp":{"name":"Cloud Monitoring","sub":"métricas, logs e alertas","sym":"Mon","url":"https://cloud.google.com/monitoring"}},{"n":38,"cat":"Observabilidade","what":"Registro de quem fez o quê na conta, e quando.","aws":{"name":"CloudTrail","sub":"auditoria de chamadas de API","sym":"CT","url":"https://aws.amazon.com/cloudtrail/"},"azure":{"name":"Activity Log","sub":"auditoria de operações","sym":"ActLog","url":"https://learn.microsoft.com/en-us/azure/azure-monitor/essentials/activity-log"},"gcp":{"name":"Cloud Audit Logs","sub":"auditoria de operações","sym":"Audit","url":"https://cloud.google.com/logging"}},{"n":39,"cat":"Observabilidade","what":"O diário de bordo único: logs de todos os serviços, estruturados e pesquisáveis num lugar só.","aws":{"name":"CloudWatch Logs","sub":"logs centralizados","sym":"Logs","url":"https://aws.amazon.com/cloudwatch/"},"azure":{"name":"Monitor Logs","sub":"Azure Monitor Logs (Log Analytics)","sym":"Logs","url":"https://azure.microsoft.com/en-us/products/monitor"},"gcp":{"name":"Cloud Logging","sub":"logs do Google Cloud","sym":"Logs","url":"https://cloud.google.com/logging"}},{"n":40,"cat":"Observabilidade","what":"Seguir uma requisição por todos os serviços e ver onde o tempo e o erro moram — instrumentado com OpenTelemetry.","aws":{"name":"X-Ray","sub":"traces com OpenTelemetry","sym":"XR","url":"https://aws.amazon.com/xray/"},"azure":{"name":"Application Insights","sub":"Azure Monitor Application Insights","sym":"AppIn","url":"https://azure.microsoft.com/en-us/products/monitor"},"gcp":{"name":"Cloud Trace","sub":"traces do Google Cloud","sym":"Trace","url":"https://cloud.google.com/trace"}},{"n":41,"cat":"Observabilidade","what":"A regra que vigia o sinal e acorda a pessoa certa: erro, latência, fila crescendo, certificado vencendo.","aws":{"name":"CloudWatch Alarms","sub":"+ SNS para avisar","sym":"Alarm","url":"https://aws.amazon.com/cloudwatch/"},"azure":{"name":"Monitor Alerts","sub":"Azure Monitor Alerts + Action Groups","sym":"Alert","url":"https://azure.microsoft.com/en-us/products/monitor"},"gcp":{"name":"Cloud Monitoring Alerts","sub":"alertas do Google Cloud","sym":"Alert","url":"https://cloud.google.com/monitoring"}},{"n":42,"cat":"DevOps","what":"Descrever a infraestrutura num arquivo e criá-la com um comando.","aws":{"name":"CloudFormation","sub":"infra como código (YAML/JSON)","sym":"CFn","url":"https://aws.amazon.com/cloudformation/"},"azure":{"name":"Bicep / ARM","sub":"infra como código","sym":"Bicep","url":"https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview"},"gcp":{"name":"Terraform","sub":"infra como código, recomendado pelo Google","sym":"TF","url":"https://cloud.google.com/terraform"}},{"n":43,"cat":"DevOps","what":"Build, teste e deploy automáticos a cada commit.","aws":{"name":"CodePipeline","sub":"CI/CD da AWS","sym":"CP","url":"https://aws.amazon.com/codepipeline/"},"azure":{"name":"Azure Pipelines","sub":"CI/CD do Azure DevOps","sym":"Pipe","url":"https://azure.microsoft.com/en-us/products/devops/pipelines"},"gcp":{"name":"Cloud Build","sub":"CI/CD do Google Cloud","sym":"Build","url":"https://cloud.google.com/build"}},{"n":44,"cat":"IA","what":"IA generativa gerenciada: chamar um modelo de linguagem pronto por API, pagando por token — com guardrails e RAG em volta.","aws":{"name":"Bedrock","sub":"modelos de vários fornecedores","sym":"Bed","url":"https://aws.amazon.com/bedrock/"},"azure":{"name":"Azure OpenAI","sub":"modelos OpenAI na Azure","sym":"OAI","url":"https://azure.microsoft.com/en-us/products/ai-services/openai-service"},"gcp":{"name":"Vertex AI","sub":"modelos Gemini e parceiros","sym":"Vx","url":"https://cloud.google.com/vertex-ai"}},{"n":45,"cat":"IA","what":"Machine learning com os seus dados: preparar, treinar, registrar, publicar endpoint e monitorar o modelo.","aws":{"name":"SageMaker","sub":"treinar e publicar modelos","sym":"SMk","url":"https://aws.amazon.com/sagemaker/"},"azure":{"name":"Azure Machine Learning","sub":"workspace de ML","sym":"ML","url":"https://azure.microsoft.com/en-us/products/machine-learning"},"gcp":{"name":"Vertex AI (treino)","sub":"treino e endpoints","sym":"Vx-ML","url":"https://cloud.google.com/vertex-ai"}},{"n":46,"cat":"IA","what":"Visão computacional pronta: etiquetas, texto na imagem, moderação de conteúdo e análise de vídeo por chamada de API.","aws":{"name":"Rekognition","sub":"visão, moderação e vídeo","sym":"Rek","url":"https://aws.amazon.com/rekognition/"},"azure":{"name":"AI Vision","sub":"Azure AI Vision","sym":"Vis","url":"https://azure.microsoft.com/en-us/products/ai-services/ai-vision"},"gcp":{"name":"Vision AI","sub":"análise de imagem","sym":"Vis","url":"https://cloud.google.com/vision"}},{"n":47,"cat":"IA","what":"Reconhecimento facial: detectar rostos, comparar duas fotos e identificar pessoas cadastradas. Dado biométrico — consentimento e retenção curta.","aws":{"name":"Rekognition (rostos)","sub":"comparar e buscar rostos","sym":"Face","url":"https://aws.amazon.com/rekognition/"},"azure":{"name":"AI Face","sub":"Azure AI Face","sym":"Face","url":"https://learn.microsoft.com/en-us/azure/ai-services/face/overview-identity"},"gcp":{"name":"Vision AI (rostos)","sub":"detecção de rostos","sym":"Face","url":"https://cloud.google.com/vision"}},{"n":48,"cat":"IA","what":"Ler documento de verdade: nota, contrato e formulário virando dado estruturado, com confiança por campo.","aws":{"name":"Textract","sub":"texto, tabelas e formulários","sym":"Tex","url":"https://aws.amazon.com/textract/"},"azure":{"name":"AI Document Intelligence","sub":"Azure AI Document Intelligence","sym":"DocAI","url":"https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence"},"gcp":{"name":"Document AI","sub":"leitura de documentos","sym":"DocAI","url":"https://cloud.google.com/document-ai"}},{"n":49,"cat":"IA","what":"Fala e áudio: transcrever voz em texto, sintetizar texto em voz, traduzir fala e identificar quem está falando.","aws":{"name":"Transcribe + Polly","sub":"ouvir e falar","sym":"Voz","url":"https://aws.amazon.com/transcribe/"},"azure":{"name":"AI Speech","sub":"Azure AI Speech","sym":"Speech","url":"https://azure.microsoft.com/en-us/products/ai-services/ai-speech"},"gcp":{"name":"Speech-to-Text + Text-to-Speech","sub":"fala do Google Cloud","sym":"Voz","url":"https://cloud.google.com/speech-to-text"}},{"n":50,"cat":"IA","what":"Entender texto pronto: sentimento da avaliação, entidades citadas, idioma e frases-chave, sem treinar modelo.","aws":{"name":"Comprehend","sub":"sentimento, entidades e tópicos","sym":"Cmp","url":"https://aws.amazon.com/comprehend/"},"azure":{"name":"AI Language","sub":"Azure AI Language","sym":"Lang","url":"https://azure.microsoft.com/en-us/products/ai-services/ai-language"},"gcp":{"name":"Natural Language AI","sub":"análise de texto","sym":"NL","url":"https://cloud.google.com/natural-language"}},{"n":51,"cat":"IA","what":"Traduzir texto e documento entre idiomas por API, para a loja vender e atender em outro país.","aws":{"name":"Translate","sub":"tradução automática","sym":"Trl","url":"https://aws.amazon.com/translate/"},"azure":{"name":"AI Translator","sub":"Azure AI Translator","sym":"Trl","url":"https://azure.microsoft.com/en-us/products/ai-services/ai-translator"},"gcp":{"name":"Cloud Translation","sub":"tradução do Google","sym":"Trl","url":"https://cloud.google.com/translate"}},{"n":52,"cat":"IA","what":"A memória do assistente: documentos viram vetores (embeddings) e a pergunta busca os trechos certos antes de o modelo responder — o coração do RAG.","aws":{"name":"Bedrock Knowledge Bases","sub":"RAG com os seus documentos","sym":"KB","url":"https://aws.amazon.com/bedrock/knowledge-bases/"},"azure":{"name":"AI Search (vetores)","sub":"Azure AI Search vetorial","sym":"Vec","url":"https://azure.microsoft.com/en-us/products/ai-services/ai-search"},"gcp":{"name":"Vertex AI Search","sub":"busca e RAG do Google","sym":"VSearch","url":"https://cloud.google.com/vertex-ai-search"}},{"n":53,"cat":"Open source","what":"PostgreSQL de verdade, operado pela nuvem: mesmo SQL e extensões, backup e failover gerenciados.","aws":{"name":"RDS PostgreSQL","sub":"ou Aurora PostgreSQL","sym":"Pg","url":"https://aws.amazon.com/rds/postgresql/"},"azure":{"name":"Database for PostgreSQL","sub":"Azure Database for PostgreSQL","sym":"Pg","url":"https://azure.microsoft.com/en-us/products/postgresql"},"gcp":{"name":"Cloud SQL / AlloyDB","sub":"PostgreSQL do Google","sym":"Alloy","url":"https://cloud.google.com/sql"}},{"n":54,"cat":"Open source","what":"Redis/Valkey em memória para cache, sessão e ranking — o mesmo protocolo e os mesmos comandos.","aws":{"name":"ElastiCache","sub":"Redis / Valkey gerenciado","sym":"ElC","url":"https://aws.amazon.com/elasticache/"},"azure":{"name":"Cache for Redis","sub":"Azure Cache for Redis","sym":"Redis","url":"https://azure.microsoft.com/en-us/products/cache"},"gcp":{"name":"Memorystore","sub":"Redis gerenciado","sym":"Memo","url":"https://cloud.google.com/memorystore"}},{"n":55,"cat":"Open source","what":"O rio de eventos do Kafka: tópicos que guardam e deixam reler. Na Azure é compatibilidade de protocolo, não o Kafka aberto.","aws":{"name":"MSK","sub":"Apache Kafka gerenciado","sym":"MSK","url":"https://aws.amazon.com/msk/"},"azure":{"name":"Event Hubs (Kafka)","sub":"endpoint compatível com Kafka","sym":"Kafka","url":"https://azure.microsoft.com/en-us/products/event-hubs"},"gcp":{"name":"Managed Kafka","sub":"Managed Service for Apache Kafka","sym":"Kafka","url":"https://cloud.google.com/products/managed-service-for-apache-kafka"}},{"n":56,"cat":"Open source","what":"RabbitMQ: a exchange roteia a mensagem para a fila certa, com ack, prioridade, retry e dead-letter. Só a AWS opera o RabbitMQ aberto gerenciado; na Azure e no Google, o papel é do serviço nativo — ou você roda o broker no Kubernetes.","aws":{"name":"Amazon MQ","sub":"RabbitMQ gerenciado","sym":"MQ","url":"https://aws.amazon.com/amazon-mq/features/"},"azure":{"name":"—","sub":"sem RabbitMQ nativo: Service Bus ou AKS","sym":"∅","url":null},"gcp":{"name":"—","sub":"sem RabbitMQ nativo: Pub/Sub ou GKE","sym":"∅","url":null}},{"n":57,"cat":"Open source","what":"Métricas com Prometheus e painéis com Grafana, gerenciados: PromQL e dashboards se reaproveitam entre nuvens.","aws":{"name":"Managed Prometheus","sub":"+ Amazon Managed Grafana","sym":"Prom","url":"https://aws.amazon.com/prometheus/"},"azure":{"name":"Monitor Prometheus","sub":"Azure Monitor + Managed Grafana","sym":"Prom","url":"https://azure.microsoft.com/en-us/products/monitor"},"gcp":{"name":"Managed Prometheus","sub":"Google Cloud Managed Prometheus","sym":"Prom","url":"https://cloud.google.com/stackdriver/docs/managed-prometheus"}}];
+      var DATA = [{"n":1,"cat":"Computação","what":"Máquina virtual: você escolhe tamanho e sistema, e cuida dele.","aws":{"name":"EC2","sub":"Elastic Compute Cloud","sym":"EC2","url":"https://aws.amazon.com/ec2/"},"azure":{"name":"Azure VM","sub":"Virtual Machines","sym":"AVM","url":"https://azure.microsoft.com/en-us/products/virtual-machines"},"gcp":{"name":"Compute Engine","sub":"máquinas virtuais do Google","sym":"GCE","url":"https://cloud.google.com/compute"}},{"n":2,"cat":"Containers","what":"Kubernetes gerenciado: a nuvem cuida do control plane.","aws":{"name":"EKS","sub":"Elastic Kubernetes Service","sym":"EKS","url":"https://aws.amazon.com/eks/"},"azure":{"name":"AKS","sub":"Azure Kubernetes Service","sym":"AKS","url":"https://azure.microsoft.com/en-us/products/kubernetes-service"},"gcp":{"name":"GKE","sub":"Google Kubernetes Engine","sym":"GKE","url":"https://cloud.google.com/kubernetes-engine"}},{"n":3,"cat":"Containers","what":"Rodar containers sem administrar cluster nem máquina.","aws":{"name":"ECS / Fargate","sub":"containers sem Kubernetes","sym":"ECS","url":"https://aws.amazon.com/ecs/"},"azure":{"name":"Container Apps","sub":"containers serverless","sym":"CAp","url":"https://azure.microsoft.com/en-us/products/container-apps"},"gcp":{"name":"Cloud Run","sub":"containers serverless","sym":"Run","url":"https://cloud.google.com/run"}},{"n":4,"cat":"Containers","what":"Registro privado das imagens dos seus containers.","aws":{"name":"ECR","sub":"Elastic Container Registry","sym":"ECR","url":"https://aws.amazon.com/ecr/"},"azure":{"name":"ACR","sub":"Azure Container Registry","sym":"ACR","url":"https://azure.microsoft.com/en-us/products/container-registry"},"gcp":{"name":"Artifact Registry","sub":"registro de imagens e pacotes","sym":"Art","url":"https://cloud.google.com/artifact-registry"}},{"n":5,"cat":"Serverless","what":"Código que roda quando um evento acontece; paga por execução.","aws":{"name":"Lambda","sub":"funções por evento","sym":"Lam","url":"https://aws.amazon.com/lambda/"},"azure":{"name":"Azure Functions","sub":"funções por trigger","sym":"Fun","url":"https://azure.microsoft.com/en-us/products/functions"},"gcp":{"name":"Cloud Run functions","sub":"funções por evento","sym":"Fnc","url":"https://cloud.google.com/functions"}},{"n":6,"cat":"Armazenamento","what":"Armazenamento de objetos: arquivos guardados por chave, via HTTP.","aws":{"name":"S3","sub":"Simple Storage Service","sym":"S3b","url":"https://aws.amazon.com/s3/"},"azure":{"name":"Blob Storage","sub":"dentro de uma storage account","sym":"Blo","url":"https://azure.microsoft.com/en-us/products/storage/blobs"},"gcp":{"name":"Cloud Storage","sub":"buckets de objetos","sym":"GCS","url":"https://cloud.google.com/storage"}},{"n":7,"cat":"Armazenamento","what":"O disco que você anexa a uma máquina virtual.","aws":{"name":"EBS","sub":"Elastic Block Store","sym":"EBS","url":"https://aws.amazon.com/ebs/"},"azure":{"name":"Managed Disks","sub":"discos gerenciados","sym":"Dsk","url":"https://azure.microsoft.com/en-us/products/storage/disks"},"gcp":{"name":"Persistent Disk","sub":"disco anexado à VM","sym":"PeD","url":"https://cloud.google.com/persistent-disk"}},{"n":8,"cat":"Armazenamento","what":"Pasta de rede compartilhada entre várias máquinas.","aws":{"name":"EFS","sub":"Elastic File System","sym":"EFS","url":"https://aws.amazon.com/efs/"},"azure":{"name":"Azure Files","sub":"compartilhamento SMB/NFS","sym":"Fil","url":"https://azure.microsoft.com/en-us/products/storage/files"},"gcp":{"name":"Filestore","sub":"NFS gerenciado","sym":"Fst","url":"https://cloud.google.com/filestore"}},{"n":9,"cat":"Banco de dados","what":"Banco relacional gerenciado: backup e patch por conta da nuvem.","aws":{"name":"RDS","sub":"Postgres, MySQL, SQL Server…","sym":"RDS","url":"https://aws.amazon.com/rds/"},"azure":{"name":"Azure SQL","sub":"ou Azure Database for PostgreSQL","sym":"SQL","url":"https://azure.microsoft.com/en-us/products/azure-sql/database"},"gcp":{"name":"Cloud SQL","sub":"Postgres, MySQL, SQL Server","sym":"SQL","url":"https://cloud.google.com/sql"}},{"n":10,"cat":"Banco de dados","what":"Banco NoSQL que escala horizontalmente com latência baixa.","aws":{"name":"DynamoDB","sub":"NoSQL chave-valor","sym":"DDB","url":"https://aws.amazon.com/dynamodb/"},"azure":{"name":"Cosmos DB","sub":"NoSQL multi-modelo","sym":"Cos","url":"https://azure.microsoft.com/en-us/products/cosmos-db"},"gcp":{"name":"Firestore","sub":"NoSQL de documentos","sym":"Fir","url":"https://cloud.google.com/firestore"}},{"n":11,"cat":"Banco de dados","what":"Cache em memória para acelerar leituras repetidas.","aws":{"name":"ElastiCache","sub":"Redis gerenciado","sym":"ElC","url":"https://aws.amazon.com/elasticache/"},"azure":{"name":"Azure Cache for Redis","sub":"Redis gerenciado","sym":"Red","url":"https://azure.microsoft.com/en-us/products/cache"},"gcp":{"name":"Memorystore","sub":"Redis gerenciado","sym":"Mem","url":"https://cloud.google.com/memorystore"}},{"n":12,"cat":"Banco de dados","what":"Busca de verdade: texto livre, filtro por cidade, preço e data, e ranking — o que um LIKE no banco relacional não aguenta.","aws":{"name":"OpenSearch","sub":"busca e análise de texto","sym":"OpS","url":"https://aws.amazon.com/opensearch-service/"},"azure":{"name":"Azure AI Search","sub":"busca gerenciada","sym":"AIS","url":"https://azure.microsoft.com/en-us/products/ai-services/ai-search"},"gcp":{"name":"Vertex AI Search","sub":"busca gerenciada do Google","sym":"VAS","url":"https://cloud.google.com/vertex-ai-search"}},{"n":13,"cat":"Banco de dados","what":"Banco relacional que escala além de uma máquina só, para quando a réplica de leitura não basta.","aws":{"name":"Aurora","sub":"Postgres/MySQL distribuído","sym":"Aur","url":"https://aws.amazon.com/rds/aurora/"},"azure":{"name":"Azure Cosmos DB for PostgreSQL","sub":"Postgres distribuído","sym":"CoP","url":"https://learn.microsoft.com/en-us/azure/cosmos-db/postgresql/"},"gcp":{"name":"Cloud Spanner","sub":"SQL global distribuído","sym":"Spa","url":"https://cloud.google.com/spanner"}},{"n":14,"cat":"Banco de dados","what":"Analisar milhões de linhas para relatório e ranking, longe do banco que atende o cliente: consulta pesada não trava a loja.","aws":{"name":"Redshift","sub":"data warehouse","sym":"Rsh","url":"https://aws.amazon.com/redshift/"},"azure":{"name":"Synapse Analytics","sub":"analytics e warehouse","sym":"Syn","url":"https://azure.microsoft.com/en-us/products/synapse-analytics"},"gcp":{"name":"BigQuery","sub":"warehouse serverless","sym":"BiQ","url":"https://cloud.google.com/bigquery"}},{"n":15,"cat":"Banco de dados","what":"MySQL gerenciado: o motor aberto clássico da web, com backup, réplica e failover por conta da nuvem.","aws":{"name":"RDS MySQL","sub":"ou Aurora MySQL","sym":"MyS","url":"https://aws.amazon.com/rds/mysql/"},"azure":{"name":"Database for MySQL","sub":"Azure Database for MySQL","sym":"MyS","url":"https://azure.microsoft.com/en-us/products/mysql"},"gcp":{"name":"Cloud SQL MySQL","sub":"MySQL do Google","sym":"MyS","url":"https://cloud.google.com/sql/mysql"}},{"n":16,"cat":"Banco de dados","what":"SQL Server gerenciado: na Azure é o motor da casa; na AWS roda no RDS, com a licença Microsoft na fatura.","aws":{"name":"RDS SQL Server","sub":"SQL Server com licença","sym":"SqS","url":"https://aws.amazon.com/rds/sqlserver/"},"azure":{"name":"Azure SQL Database","sub":"SQL Server como serviço","sym":"SqS","url":"https://azure.microsoft.com/en-us/products/azure-sql/database"},"gcp":{"name":"Cloud SQL SQL Server","sub":"SQL Server do Google","sym":"SqS","url":"https://cloud.google.com/sql/sqlserver"}},{"n":17,"cat":"Rede","what":"Sua rede privada na nuvem: CIDR, subnets e regras de acesso.","aws":{"name":"VPC","sub":"Virtual Private Cloud","sym":"VPC","url":"https://aws.amazon.com/vpc/"},"azure":{"name":"VNet","sub":"Virtual Network","sym":"VNe","url":"https://azure.microsoft.com/en-us/products/virtual-network"},"gcp":{"name":"VPC","sub":"Virtual Private Cloud, rede global","sym":"VPC","url":"https://cloud.google.com/vpc"}},{"n":18,"cat":"Rede","what":"Traduz nome de domínio em endereço IP.","aws":{"name":"Route 53","sub":"DNS + registro de domínio","sym":"R53","url":"https://aws.amazon.com/route53/"},"azure":{"name":"Azure DNS","sub":"hospedagem de DNS","sym":"DNS","url":"https://azure.microsoft.com/en-us/products/dns"},"gcp":{"name":"Cloud DNS","sub":"hospedagem de DNS","sym":"DNS","url":"https://cloud.google.com/dns"}},{"n":19,"cat":"Rede","what":"Entrega conteúdo de um ponto perto do usuário.","aws":{"name":"CloudFront","sub":"CDN global","sym":"CFr","url":"https://aws.amazon.com/cloudfront/"},"azure":{"name":"Front Door","sub":"CDN + balanceamento global","sym":"FDr","url":"https://azure.microsoft.com/en-us/products/frontdoor"},"gcp":{"name":"Cloud CDN","sub":"CDN global do Google","sym":"CDN","url":"https://cloud.google.com/cdn"}},{"n":20,"cat":"Rede","what":"Distribui o tráfego HTTP entre os servidores.","aws":{"name":"ALB","sub":"Application Load Balancer","sym":"ALB","url":"https://aws.amazon.com/elasticloadbalancing/"},"azure":{"name":"Application Gateway","sub":"balanceador L7","sym":"AGW","url":"https://azure.microsoft.com/en-us/products/application-gateway"},"gcp":{"name":"Cloud Load Balancing","sub":"balanceador global L7","sym":"CLB","url":"https://cloud.google.com/load-balancing"}},{"n":21,"cat":"API","what":"Publicar APIs com autenticação, limite de uso e versão.","aws":{"name":"API Gateway","sub":"porta de entrada das APIs","sym":"APG","url":"https://aws.amazon.com/api-gateway/"},"azure":{"name":"API Management","sub":"gateway + portal de APIs","sym":"APM","url":"https://azure.microsoft.com/en-us/products/api-management"},"gcp":{"name":"Apigee","sub":"gateway + portal de APIs","sym":"Apg","url":"https://cloud.google.com/apigee"}},{"n":22,"cat":"Mensageria","what":"Fila de mensagens para desacoplar quem produz de quem consome.","aws":{"name":"SQS","sub":"Simple Queue Service","sym":"SQS","url":"https://aws.amazon.com/sqs/"},"azure":{"name":"Service Bus","sub":"filas e tópicos","sym":"SBu","url":"https://azure.microsoft.com/en-us/products/service-bus"},"gcp":{"name":"Cloud Tasks","sub":"fila de tarefas com retry","sym":"Tas","url":"https://cloud.google.com/tasks"}},{"n":23,"cat":"Mensageria","what":"Publicar um evento e avisar vários interessados de uma vez.","aws":{"name":"SNS / EventBridge","sub":"pub/sub e eventos","sym":"SNS","url":"https://aws.amazon.com/sns/"},"azure":{"name":"Event Grid","sub":"eventos pub/sub","sym":"EGr","url":"https://azure.microsoft.com/en-us/products/event-grid"},"gcp":{"name":"Eventarc","sub":"roteamento de eventos","sym":"Arc","url":"https://cloud.google.com/eventarc"}},{"n":24,"cat":"Mensageria","what":"Receber milhões de eventos por segundo em fluxo contínuo.","aws":{"name":"Kinesis","sub":"streaming de dados","sym":"Kin","url":"https://aws.amazon.com/kinesis/"},"azure":{"name":"Event Hubs","sub":"ingestão de eventos","sym":"EHu","url":"https://azure.microsoft.com/en-us/products/event-hubs"},"gcp":{"name":"Pub/Sub","sub":"streaming de mensagens","sym":"PuS","url":"https://cloud.google.com/pubsub"}},{"n":25,"cat":"Mensageria","what":"Segurar milhares de conexões abertas para chat, feed ao vivo e localização — sem o servidor da aplicação cuidar disso.","aws":{"name":"API Gateway (WebSocket)","sub":"conexões em tempo real","sym":"WSo","url":"https://aws.amazon.com/api-gateway/"},"azure":{"name":"Azure Web PubSub","sub":"WebSockets gerenciados","sym":"WPu","url":"https://azure.microsoft.com/en-us/products/web-pubsub"},"gcp":{"name":"—","sub":"sem equivalente nativo: Cloud Run + Redis","sym":"∅","url":null}},{"n":26,"cat":"Comunicação","what":"E-mail que o sistema manda sozinho: confirmação de pedido, recibo, recuperação de senha — com reputação e anti-spam cuidados.","aws":{"name":"SES","sub":"Simple Email Service","sym":"SES","url":"https://aws.amazon.com/ses/"},"azure":{"name":"Communication Services","sub":"e-mail transacional gerenciado","sym":"Com","url":"https://azure.microsoft.com/en-us/products/communication-services"},"gcp":{"name":"—","sub":"sem equivalente nativo: SendGrid (Marketplace)","sym":"∅","url":null}},{"n":27,"cat":"Comunicação","what":"Notificação push no celular, mesmo com o app fechado: “seu motorista chegou”, “sua reserva foi confirmada”.","aws":{"name":"SNS (push)","sub":"push para iOS e Android","sym":"Pus","url":"https://aws.amazon.com/sns/"},"azure":{"name":"Notification Hubs","sub":"push em escala","sym":"NHu","url":"https://azure.microsoft.com/en-us/products/notification-hubs"},"gcp":{"name":"Firebase Cloud Messaging","sub":"push do Google/Firebase","sym":"FCM","url":"https://firebase.google.com/products/cloud-messaging"}},{"n":28,"cat":"Identidade","what":"Quem pode fazer o quê. Na Azure, identidade e permissão são peças separadas.","aws":{"name":"IAM","sub":"usuários, roles e policies","sym":"IAM","url":"https://aws.amazon.com/iam/"},"azure":{"name":"Entra ID + RBAC","sub":"identidade + permissões","sym":"Ent","url":"https://www.microsoft.com/en-us/security/business/microsoft-entra"},"gcp":{"name":"Cloud IAM","sub":"contas Google + permissões","sym":"IAM","url":"https://cloud.google.com/iam"}},{"n":29,"cat":"Identidade","what":"Login único da equipe e acesso à nuvem, com MFA e federação SAML/OIDC. Não confundir com o login do cliente do app (Cognito/Entra External ID).","aws":{"name":"IAM Identity Center","sub":"SSO da equipe (ex-AWS SSO)","sym":"SSO","url":"https://aws.amazon.com/iam/identity-center/"},"azure":{"name":"Entra ID","sub":"SSO e identidade da equipe","sym":"Ent","url":"https://www.microsoft.com/en-us/security/business/microsoft-entra"},"gcp":{"name":"Cloud Identity","sub":"identidade e SSO do Google","sym":"CId","url":"https://cloud.google.com/identity"}},{"n":30,"cat":"Identidade","what":"Decidir permissão fina — RBAC, ABAC e relação com o recurso. Só a AWS vende o motor de autorização de aplicação pronto; nas outras, compõe-se com RBAC/condições ou biblioteca própria.","aws":{"name":"Verified Permissions","sub":"autorização fina da aplicação (Cedar)","sym":"VPe","url":"https://aws.amazon.com/verified-permissions/"},"azure":{"name":"Azure RBAC","sub":"permissões com condições ABAC","sym":"RBA","url":"https://learn.microsoft.com/en-us/azure/role-based-access-control/overview"},"gcp":{"name":"Cloud IAM (condições)","sub":"permissões com condições","sym":"ICo","url":"https://cloud.google.com/iam"}},{"n":31,"cat":"Identidade","what":"O serviço prova quem é sem chave guardada: a nuvem emite credencial temporária para a carga (pod, VM, função). Aposenta a chave parada que vaza.","aws":{"name":"IAM Roles","sub":"identidade da carga, credencial temporária","sym":"Rol","url":"https://aws.amazon.com/iam/"},"azure":{"name":"Managed Identity","sub":"identidade gerenciada da carga","sym":"MId","url":"https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview"},"gcp":{"name":"Workload Identity Federation","sub":"federação de identidade da carga","sym":"WIF","url":"https://cloud.google.com/iam/docs/workload-identity-federation"}},{"n":32,"cat":"Segurança","what":"Guardar senhas e chaves fora do código, com acesso controlado.","aws":{"name":"Secrets Manager","sub":"segredos e senhas","sym":"Sec","url":"https://aws.amazon.com/secrets-manager/"},"azure":{"name":"Key Vault","sub":"segredos, chaves e certificados","sym":"KVa","url":"https://azure.microsoft.com/en-us/products/key-vault"},"gcp":{"name":"Secret Manager","sub":"segredos e senhas","sym":"Sec","url":"https://cloud.google.com/secret-manager"}},{"n":33,"cat":"Segurança","what":"Cadastro, login social, MFA e recuperação de senha de milhões de usuários — sem você guardar senha. Não confundir com IAM/Entra ID, que é a equipe e a infraestrutura.","aws":{"name":"Cognito","sub":"login dos clientes do app","sym":"Cog","url":"https://aws.amazon.com/cognito/"},"azure":{"name":"Entra External ID","sub":"login dos clientes (ex-Azure AD B2C)","sym":"Ext","url":"https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-external-id"},"gcp":{"name":"Firebase Authentication","sub":"login do Firebase / Identity Platform","sym":"FBA","url":"https://firebase.google.com/products/auth"}},{"n":34,"cat":"Segurança","what":"Bloquear na borda o ataque web conhecido: injeção de SQL, bots testando cartão, força bruta no login — antes de chegar na aplicação.","aws":{"name":"WAF","sub":"Web Application Firewall","sym":"WAF","url":"https://aws.amazon.com/waf/"},"azure":{"name":"Azure WAF","sub":"no Front Door / App Gateway","sym":"WAF","url":"https://azure.microsoft.com/en-us/products/web-application-firewall"},"gcp":{"name":"Cloud Armor","sub":"proteção na borda","sym":"Arm","url":"https://cloud.google.com/armor"}},{"n":35,"cat":"Segurança","what":"Criar e guardar as chaves que criptografam disco, banco e backup. Segredo (senha) é um cofre; chave de criptografia é outro trabalho.","aws":{"name":"KMS","sub":"Key Management Service","sym":"KMS","url":"https://aws.amazon.com/kms/"},"azure":{"name":"Key Vault (chaves)","sub":"chaves de criptografia","sym":"KVk","url":"https://azure.microsoft.com/en-us/products/key-vault"},"gcp":{"name":"Cloud KMS","sub":"chaves de criptografia","sym":"KMS","url":"https://cloud.google.com/kms"}},{"n":36,"cat":"Segurança","what":"Vigiar a conta e avisar o comportamento estranho: chave vazada, mineração de cripto, acesso de lugar impossível.","aws":{"name":"GuardDuty","sub":"detecção de ameaças","sym":"GuD","url":"https://aws.amazon.com/guardduty/"},"azure":{"name":"Defender for Cloud","sub":"Microsoft Defender for Cloud","sym":"Def","url":"https://azure.microsoft.com/en-us/products/defender-for-cloud"},"gcp":{"name":"Security Command Center","sub":"postura e ameaças","sym":"SCC","url":"https://cloud.google.com/security-command-center"}},{"n":37,"cat":"Observabilidade","what":"Enxergar o que está acontecendo e ser avisado quando quebra.","aws":{"name":"CloudWatch","sub":"métricas, logs e alarmes","sym":"CWa","url":"https://aws.amazon.com/cloudwatch/"},"azure":{"name":"Azure Monitor","sub":"métricas, logs e alertas","sym":"Mon","url":"https://azure.microsoft.com/en-us/products/monitor"},"gcp":{"name":"Cloud Monitoring","sub":"métricas, logs e alertas","sym":"Mon","url":"https://cloud.google.com/monitoring"}},{"n":38,"cat":"Observabilidade","what":"Registro de quem fez o quê na conta, e quando.","aws":{"name":"CloudTrail","sub":"auditoria de chamadas de API","sym":"CTr","url":"https://aws.amazon.com/cloudtrail/"},"azure":{"name":"Activity Log","sub":"auditoria de operações","sym":"ALo","url":"https://learn.microsoft.com/en-us/azure/azure-monitor/essentials/activity-log"},"gcp":{"name":"Cloud Audit Logs","sub":"auditoria de operações","sym":"Aud","url":"https://cloud.google.com/logging"}},{"n":39,"cat":"Observabilidade","what":"O diário de bordo único: logs de todos os serviços, estruturados e pesquisáveis num lugar só.","aws":{"name":"CloudWatch Logs","sub":"logs centralizados","sym":"Log","url":"https://aws.amazon.com/cloudwatch/"},"azure":{"name":"Monitor Logs","sub":"Azure Monitor Logs (Log Analytics)","sym":"Log","url":"https://azure.microsoft.com/en-us/products/monitor"},"gcp":{"name":"Cloud Logging","sub":"logs do Google Cloud","sym":"Log","url":"https://cloud.google.com/logging"}},{"n":40,"cat":"Observabilidade","what":"Seguir uma requisição por todos os serviços e ver onde o tempo e o erro moram — instrumentado com OpenTelemetry.","aws":{"name":"X-Ray","sub":"traces com OpenTelemetry","sym":"XRa","url":"https://aws.amazon.com/xray/"},"azure":{"name":"Application Insights","sub":"Azure Monitor Application Insights","sym":"AIn","url":"https://azure.microsoft.com/en-us/products/monitor"},"gcp":{"name":"Cloud Trace","sub":"traces do Google Cloud","sym":"Tra","url":"https://cloud.google.com/trace"}},{"n":41,"cat":"Observabilidade","what":"A regra que vigia o sinal e acorda a pessoa certa: erro, latência, fila crescendo, certificado vencendo.","aws":{"name":"CloudWatch Alarms","sub":"+ SNS para avisar","sym":"Alm","url":"https://aws.amazon.com/cloudwatch/"},"azure":{"name":"Monitor Alerts","sub":"Azure Monitor Alerts + Action Groups","sym":"Alm","url":"https://azure.microsoft.com/en-us/products/monitor"},"gcp":{"name":"Cloud Monitoring Alerts","sub":"alertas do Google Cloud","sym":"Alm","url":"https://cloud.google.com/monitoring"}},{"n":42,"cat":"DevOps","what":"Descrever a infraestrutura num arquivo e criá-la com um comando.","aws":{"name":"CloudFormation","sub":"infra como código (YAML/JSON)","sym":"CFo","url":"https://aws.amazon.com/cloudformation/"},"azure":{"name":"Bicep / ARM","sub":"infra como código","sym":"Bic","url":"https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview"},"gcp":{"name":"Terraform","sub":"infra como código, recomendado pelo Google","sym":"Ter","url":"https://cloud.google.com/terraform"}},{"n":43,"cat":"DevOps","what":"Build, teste e deploy automáticos a cada commit.","aws":{"name":"CodePipeline","sub":"CI/CD da AWS","sym":"CPi","url":"https://aws.amazon.com/codepipeline/"},"azure":{"name":"Azure Pipelines","sub":"CI/CD do Azure DevOps","sym":"Pip","url":"https://azure.microsoft.com/en-us/products/devops/pipelines"},"gcp":{"name":"Cloud Build","sub":"CI/CD do Google Cloud","sym":"Bui","url":"https://cloud.google.com/build"}},{"n":44,"cat":"IA","what":"IA generativa gerenciada: chamar um modelo de linguagem pronto por API, pagando por token — com guardrails e RAG em volta.","aws":{"name":"Bedrock","sub":"modelos de vários fornecedores","sym":"Bed","url":"https://aws.amazon.com/bedrock/"},"azure":{"name":"Azure OpenAI","sub":"modelos OpenAI na Azure","sym":"OAI","url":"https://azure.microsoft.com/en-us/products/ai-services/openai-service"},"gcp":{"name":"Vertex AI","sub":"modelos Gemini e parceiros","sym":"Vtx","url":"https://cloud.google.com/vertex-ai"}},{"n":45,"cat":"IA","what":"Machine learning com os seus dados: preparar, treinar, registrar, publicar endpoint e monitorar o modelo.","aws":{"name":"SageMaker","sub":"treinar e publicar modelos","sym":"SMk","url":"https://aws.amazon.com/sagemaker/"},"azure":{"name":"Azure Machine Learning","sub":"workspace de ML","sym":"AML","url":"https://azure.microsoft.com/en-us/products/machine-learning"},"gcp":{"name":"Vertex AI (treino)","sub":"treino e endpoints","sym":"VML","url":"https://cloud.google.com/vertex-ai"}},{"n":46,"cat":"IA","what":"Visão computacional pronta: etiquetas, texto na imagem, moderação de conteúdo e análise de vídeo por chamada de API.","aws":{"name":"Rekognition","sub":"visão, moderação e vídeo","sym":"Rek","url":"https://aws.amazon.com/rekognition/"},"azure":{"name":"AI Vision","sub":"Azure AI Vision","sym":"Vis","url":"https://azure.microsoft.com/en-us/products/ai-services/ai-vision"},"gcp":{"name":"Vision AI","sub":"análise de imagem","sym":"Vis","url":"https://cloud.google.com/vision"}},{"n":47,"cat":"IA","what":"Reconhecimento facial: detectar rostos, comparar duas fotos e identificar pessoas cadastradas. Dado biométrico — consentimento e retenção curta.","aws":{"name":"Rekognition (rostos)","sub":"comparar e buscar rostos","sym":"Fac","url":"https://aws.amazon.com/rekognition/"},"azure":{"name":"AI Face","sub":"Azure AI Face","sym":"Fac","url":"https://learn.microsoft.com/en-us/azure/ai-services/face/overview-identity"},"gcp":{"name":"Vision AI (rostos)","sub":"detecção de rostos","sym":"Fac","url":"https://cloud.google.com/vision"}},{"n":48,"cat":"IA","what":"Ler documento de verdade: nota, contrato e formulário virando dado estruturado, com confiança por campo.","aws":{"name":"Textract","sub":"texto, tabelas e formulários","sym":"Tex","url":"https://aws.amazon.com/textract/"},"azure":{"name":"AI Document Intelligence","sub":"Azure AI Document Intelligence","sym":"Doc","url":"https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence"},"gcp":{"name":"Document AI","sub":"leitura de documentos","sym":"Doc","url":"https://cloud.google.com/document-ai"}},{"n":49,"cat":"IA","what":"Fala e áudio: transcrever voz em texto, sintetizar texto em voz, traduzir fala e identificar quem está falando.","aws":{"name":"Transcribe + Polly","sub":"ouvir e falar","sym":"Voz","url":"https://aws.amazon.com/transcribe/"},"azure":{"name":"AI Speech","sub":"Azure AI Speech","sym":"Spe","url":"https://azure.microsoft.com/en-us/products/ai-services/ai-speech"},"gcp":{"name":"Speech-to-Text + Text-to-Speech","sub":"fala do Google Cloud","sym":"Voz","url":"https://cloud.google.com/speech-to-text"}},{"n":50,"cat":"IA","what":"Entender texto pronto: sentimento da avaliação, entidades citadas, idioma e frases-chave, sem treinar modelo.","aws":{"name":"Comprehend","sub":"sentimento, entidades e tópicos","sym":"Cmp","url":"https://aws.amazon.com/comprehend/"},"azure":{"name":"AI Language","sub":"Azure AI Language","sym":"Lan","url":"https://azure.microsoft.com/en-us/products/ai-services/ai-language"},"gcp":{"name":"Natural Language AI","sub":"análise de texto","sym":"NLa","url":"https://cloud.google.com/natural-language"}},{"n":51,"cat":"IA","what":"Traduzir texto e documento entre idiomas por API, para a loja vender e atender em outro país.","aws":{"name":"Translate","sub":"tradução automática","sym":"Trn","url":"https://aws.amazon.com/translate/"},"azure":{"name":"AI Translator","sub":"Azure AI Translator","sym":"Trn","url":"https://azure.microsoft.com/en-us/products/ai-services/ai-translator"},"gcp":{"name":"Cloud Translation","sub":"tradução do Google","sym":"Trn","url":"https://cloud.google.com/translate"}},{"n":52,"cat":"IA","what":"A memória do assistente: documentos viram vetores (embeddings) e a pergunta busca os trechos certos antes de o modelo responder — o coração do RAG.","aws":{"name":"Bedrock Knowledge Bases","sub":"RAG com os seus documentos","sym":"KBa","url":"https://aws.amazon.com/bedrock/knowledge-bases/"},"azure":{"name":"AI Search (vetores)","sub":"Azure AI Search vetorial","sym":"Vec","url":"https://azure.microsoft.com/en-us/products/ai-services/ai-search"},"gcp":{"name":"Vertex AI Search","sub":"busca e RAG do Google","sym":"VAS","url":"https://cloud.google.com/vertex-ai-search"}},{"n":53,"cat":"Open source","what":"PostgreSQL de verdade, operado pela nuvem: mesmo SQL e extensões, backup e failover gerenciados.","aws":{"name":"RDS PostgreSQL","sub":"ou Aurora PostgreSQL","sym":"PgS","url":"https://aws.amazon.com/rds/postgresql/"},"azure":{"name":"Database for PostgreSQL","sub":"Azure Database for PostgreSQL","sym":"PgS","url":"https://azure.microsoft.com/en-us/products/postgresql"},"gcp":{"name":"Cloud SQL / AlloyDB","sub":"PostgreSQL do Google","sym":"Aly","url":"https://cloud.google.com/sql"}},{"n":54,"cat":"Open source","what":"Redis/Valkey em memória para cache, sessão e ranking — o mesmo protocolo e os mesmos comandos.","aws":{"name":"ElastiCache","sub":"Redis / Valkey gerenciado","sym":"ElC","url":"https://aws.amazon.com/elasticache/"},"azure":{"name":"Cache for Redis","sub":"Azure Cache for Redis","sym":"Red","url":"https://azure.microsoft.com/en-us/products/cache"},"gcp":{"name":"Memorystore","sub":"Redis gerenciado","sym":"Mem","url":"https://cloud.google.com/memorystore"}},{"n":55,"cat":"Open source","what":"O rio de eventos do Kafka: tópicos que guardam e deixam reler. Na Azure é compatibilidade de protocolo, não o Kafka aberto.","aws":{"name":"MSK","sub":"Apache Kafka gerenciado","sym":"MSK","url":"https://aws.amazon.com/msk/"},"azure":{"name":"Event Hubs (Kafka)","sub":"endpoint compatível com Kafka","sym":"Kaf","url":"https://azure.microsoft.com/en-us/products/event-hubs"},"gcp":{"name":"Managed Kafka","sub":"Managed Service for Apache Kafka","sym":"Kaf","url":"https://cloud.google.com/products/managed-service-for-apache-kafka"}},{"n":56,"cat":"Open source","what":"RabbitMQ: a exchange roteia a mensagem para a fila certa, com ack, prioridade, retry e dead-letter. Só a AWS opera o RabbitMQ aberto gerenciado; na Azure e no Google, o papel é do serviço nativo — ou você roda o broker no Kubernetes.","aws":{"name":"Amazon MQ","sub":"RabbitMQ gerenciado","sym":"AMQ","url":"https://aws.amazon.com/amazon-mq/features/"},"azure":{"name":"—","sub":"sem RabbitMQ nativo: Service Bus ou AKS","sym":"∅","url":null},"gcp":{"name":"—","sub":"sem RabbitMQ nativo: Pub/Sub ou GKE","sym":"∅","url":null}},{"n":57,"cat":"Open source","what":"Métricas com Prometheus e painéis com Grafana, gerenciados: PromQL e dashboards se reaproveitam entre nuvens.","aws":{"name":"Managed Prometheus","sub":"+ Amazon Managed Grafana","sym":"Pro","url":"https://aws.amazon.com/prometheus/"},"azure":{"name":"Monitor Prometheus","sub":"Azure Monitor + Managed Grafana","sym":"Pro","url":"https://azure.microsoft.com/en-us/products/monitor"},"gcp":{"name":"Managed Prometheus","sub":"Google Cloud Managed Prometheus","sym":"Pro","url":"https://cloud.google.com/stackdriver/docs/managed-prometheus"}}];
 
-      var state = { cloud: null, q: "", cat: null };
+      var state = { cloud: "aws", q: "", cat: null, view: "complete" };
       var $ = function (s, r) { return (r || document).querySelector(s); };
       var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
 
@@ -340,13 +394,28 @@
         return DATA.filter(function(r){ return r[cloud].name !== "—"; }).length;
       }
       function haystack(row){
-        var parts = [row.cat, row.what, String(row.n)];
+        var parts = [row.cat, catLabel(row.cat), CAT_SYN[row.cat] || "", row.what, String(row.n)];
         ["aws","azure","gcp"].forEach(function(c){
           parts.push(CLOUDS[c].label, CLOUDS[c].full, row[c].name, row[c].sym);
         });
         return norm(parts.join(" "));
       }
       DATA.forEach(function(r){ r._hay = haystack(r); });
+
+      /* Posição de cada elemento no desenho da tabela química (18 grupos):
+         período 1: 1 e 2 nos cantos; períodos 2–3: 2 à esquerda, 6 à direita;
+         períodos 4–5: linha cheia; 55–57 no bloco destacado, como os lantanídeos. */
+      function pos(n){
+        if (n === 1) return [1, 1];
+        if (n === 2) return [1, 18];
+        if (n <= 4)  return [2, n - 2];
+        if (n <= 10) return [2, 13 + (n - 5)];
+        if (n <= 12) return [3, n - 10];
+        if (n <= 18) return [3, 13 + (n - 13)];
+        if (n <= 36) return [4, n - 18];
+        if (n <= 54) return [5, n - 36];
+        return [7, 4 + (n - 55)];
+      }
 
       function highlight(text){
         var q = state.q.trim();
@@ -355,54 +424,74 @@
         if (idx < 0) return esc(text);
         return esc(text.slice(0, idx)) + "<mark>" + esc(text.slice(idx, idx + q.length)) + "</mark>" + esc(text.slice(idx + q.length));
       }
+      function displayName(svc){
+        if (svc.name === "—") return "sem equivalente nativo";
+        return svc.name === svc.sym ? svc.sub : svc.name;
+      }
 
-      /* counts on selector cards + family legend on the gate */
+      /* counts on the cloud selector + group numbers 1–18 */
       ["aws","azure","gcp"].forEach(function(c){
         var gaps = DATA.length - nativeCount(c);
         $("[data-count='" + c + "']").textContent =
-          nativeCount(c) + " elementos" + (gaps ? " · " + gaps + (gaps === 1 ? " lacuna" : " lacunas") : " · sem lacunas");
+          nativeCount(c) + " elementos" + (gaps ? " · " + gaps + " ∅" : "");
       });
-      $("#families").innerHTML = CAT_ORDER.map(function(cat){
-        var n = DATA.filter(function(r){ return r.cat === cat; }).length;
-        return '<span class="fam" style="--c:' + CAT_COLORS[cat] + '"><span class="dot"></span>' +
-          esc(cat) + " <small>" + n + "</small></span>";
-      }).join("");
+      var groupsHtml = "";
+      for (var g = 1; g <= 18; g++) groupsHtml += "<span>" + g + "</span>";
+      $("#groups").innerHTML = groupsHtml;
 
       function renderLegend(){
         var html = '<button type="button" class="chip" data-cat="" aria-pressed="' + (!state.cat) + '" style="--c:var(--ink)">' +
-          "Todas as famílias <small>" + DATA.length + "</small></button>";
+          "Todas as categorias <small>" + DATA.length + "</small></button>";
         html += CAT_ORDER.map(function(cat){
           var n = DATA.filter(function(r){ return r.cat === cat; }).length;
           return '<button type="button" class="chip" data-cat="' + esc(cat) + '" aria-pressed="' + (state.cat === cat) +
-            '" style="--c:' + CAT_COLORS[cat] + '"><span class="dot"></span>' + esc(cat) + " <small>" + n + "</small></button>";
+            '" style="--c:' + CAT_COLORS[cat] + '"><span class="dot"></span>' + esc(catLabel(cat)) + " <small>" + n + "</small></button>";
         }).join("");
         $("#legend").innerHTML = html;
         $$("#legend .chip").forEach(function(chip){
           chip.addEventListener("click", function(){
             state.cat = chip.getAttribute("data-cat") || null;
             render();
+            $(".poster").scrollIntoView({ behavior: "smooth", block: "start" });
           });
         });
       }
 
-      function tileHTML(row){
+      function anatomyHTML(){
+        var row = DATA[1], svc = row[state.cloud]; /* posição 2: Kubernetes gerenciado */
+        return '<div class="anatomy" style="--c:' + CAT_COLORS[row.cat] + ';grid-row:1/4;grid-column:4/13">' +
+          '<div class="sample"><span class="trow"><span class="num">' + row.n + '</span>' +
+          '<span class="cloudtag">' + CLOUDS[state.cloud].label.toUpperCase() + '</span></span>' +
+          '<span class="sym">' + esc(svc.sym) + '</span>' +
+          '<span class="name">' + esc(displayName(svc)) + "</span></div>" +
+          '<p class="anatomy-mini"><b>57 elementos · 15 categorias</b><br>número = posição · símbolo = serviço<br>cor = categoria · toque numa caixinha</p>' +
+          '<div class="anatomy-text"><h3>Anatomia de uma caixinha</h3><ul>' +
+          "<li><b>Número no canto</b> — a posição, igual nas três nuvens</li>" +
+          "<li><b>Símbolo grande</b> — abreviatura de 3 letras do serviço</li>" +
+          "<li><b>Nome embaixo</b> — o serviço da nuvem escolhida</li>" +
+          "<li><b>Cor</b> — a categoria por tipo de serviço (aqui, " + esc(catLabel(row.cat)) + ")</li>" +
+          "<li><b>Clique</b> — equivalentes nas outras nuvens + link oficial</li>" +
+          "</ul></div></div>";
+      }
+
+      function tileHTML(row, filtering){
         var cloud = state.cloud, svc = row[cloud], gap = svc.name === "—";
-        var others = ["aws","azure","gcp"].filter(function(c){ return c !== cloud; });
-        var eq = others.map(function(c){
-          var o = row[c];
-          return CLOUDS[c].label + " <b>" + highlight(o.name === "—" ? "∅" : o.sym) + "</b>";
-        }).join(" · ");
-        var symCls = svc.sym.length > 4 ? "sym long" : "sym";
-        var inner =
-          '<div class="top"><span class="num">' + row.n + '</span>' +
-            '<span class="info" aria-hidden="true">i</span></div>' +
-          '<div class="' + symCls + '">' + highlight(svc.sym) + "</div>" +
-          '<div class="name">' + highlight(gap ? "Sem equivalente nativo" : svc.name) + "</div>" +
-          '<div class="sub">' + esc(svc.sub) + "</div>" +
-          '<div class="eq">⇄ ' + eq + "</div>";
-        return '<article class="tile' + (gap ? " gap" : "") + '" id="tile-' + row.n + '" style="--c:' + CAT_COLORS[row.cat] + '">' +
-          '<button type="button" class="main" data-info="' + row.n + '" aria-label="Ver equivalentes e referências oficiais: ' +
-            esc(gap ? row.cat + ", sem equivalente nativo na " + CLOUDS[cloud].label : CLOUDS[cloud].label + " " + svc.name) + '"></button>' + inner + "</article>";
+        var p = pos(row.n);
+        var cls = "tile" + (gap ? " gap" : "") +
+          (filtering ? (matches(row) ? " hit" : " dim") : "");
+        var others = ["aws","azure","gcp"].filter(function(c){ return c !== cloud; })
+          .map(function(c){ return CLOUDS[c].label + " " + (row[c].name === "—" ? "∅" : row[c].sym); }).join(" · ");
+        return '<button type="button" class="' + cls + '" id="tile-' + row.n + '" data-info="' + row.n + '"' +
+          ' style="--c:' + CAT_COLORS[row.cat] + ";grid-row:" + p[0] + ";grid-column:" + p[1] + '"' +
+          ' title="' + esc((gap ? "Sem equivalente nativo" : CLOUDS[cloud].label + " " + svc.name) +
+            " · categoria: " + catLabel(row.cat) + " · equivalentes: " + others) + '"' +
+          ' aria-label="Posição ' + row.n + ", " + esc(catLabel(row.cat)) + ": " +
+            esc(gap ? "sem equivalente nativo na " + CLOUDS[cloud].label : CLOUDS[cloud].label + " " + svc.name) +
+            '. Ver equivalentes e referências oficiais">' +
+          '<span class="trow"><span class="num">' + row.n + '</span>' +
+          '<span class="cloudtag">' + CLOUDS[cloud].label.toUpperCase() + "</span></span>" +
+          '<span class="sym">' + highlight(svc.sym) + "</span>" +
+          '<span class="name">' + highlight(displayName(svc)) + "</span></button>";
       }
 
       function matches(row){
@@ -416,28 +505,38 @@
       }
 
       function render(){
-        if (!state.cloud) return;
         renderLegend();
+        var filtering = !!(state.cat || state.q.trim());
         var visible = DATA.filter(matches);
-        var html = "";
-        CAT_ORDER.forEach(function(cat){
-          var rows = visible.filter(function(r){ return r.cat === cat; });
-          if (!rows.length) return;
-          html += '<section class="cat-block" style="--c:' + CAT_COLORS[cat] + '">' +
-            '<div class="cat-head"><span class="sw"></span><h3>' + esc(cat) + '</h3>' +
-            '<span class="cnt">' + rows.length + (rows.length === 1 ? " elemento" : " elementos") + '</span><span class="rule"></span></div>' +
-            '<div class="grid">' + rows.map(tileHTML).join("") + "</div></section>";
+        var html = anatomyHTML();
+        var prevCat = null;
+        DATA.forEach(function(row){
+          if (row.cat !== prevCat) {
+            prevCat = row.cat;
+            var catN = DATA.filter(function(r){ return r.cat === row.cat; }).length;
+            html += '<div class="cat-head" style="--c:' + CAT_COLORS[row.cat] + '"><span class="dot"></span>' +
+              esc(catLabel(row.cat)) + " <small>" + catN + (catN === 1 ? " serviço" : " serviços") + "</small></div>";
+          }
+          if (row.n === 55) {
+            html += '<div class="f-label" style="grid-row:7;grid-column:1/span 3">bloco destacado · open source →</div>';
+          }
+          html += tileHTML(row, filtering);
         });
         $("#tableBody").innerHTML = html;
         $("#empty").hidden = visible.length > 0;
         var bits = [];
-        bits.push("<b>" + visible.length + "</b> de " + DATA.length + " posições na <b>" + CLOUDS[state.cloud].full + "</b>");
-        if (state.cat) bits.push("família <b>" + esc(state.cat) + "</b>");
-        if (state.q.trim()) bits.push('busca por “<b>' + esc(state.q.trim()) + "</b>” — nome, abreviatura, categoria e equivalentes");
-        $("#resultLine").innerHTML = bits.join(" · ") + ". Clique num bloco para ver os equivalentes e os links oficiais.";
+        if (filtering) {
+          bits.push("<b>" + visible.length + "</b> de " + DATA.length + " caixinhas destacadas na <b>" +
+            CLOUDS[state.cloud].full + "</b> — o resto fica apagado, sem sair do lugar");
+        } else {
+          bits.push("<b>" + DATA.length + " posições</b> na <b>" + CLOUDS[state.cloud].full +
+            "</b> — clique numa caixinha para ver os equivalentes e os links oficiais");
+        }
+        if (state.cat) bits.push("categoria <b>" + esc(catLabel(state.cat)) + "</b>");
+        if (state.q.trim()) bits.push('busca por “<b>' + esc(state.q.trim()) + "</b>”");
+        $("#resultLine").innerHTML = bits.join(" · ") + ".";
         $$("[data-info]").forEach(function(btn){
-          btn.addEventListener("click", function(ev){
-            ev.preventDefault(); ev.stopPropagation();
+          btn.addEventListener("click", function(){
             openDetail(Number(btn.getAttribute("data-info")));
           });
         });
@@ -445,26 +544,17 @@
 
       function selectCloud(cloud, scroll){
         state.cloud = cloud;
-        document.documentElement.style.setProperty("--accent",
-          cloud === "aws" ? "#e8590c" : cloud === "azure" ? "#0078d4" : "#1a73e8");
+        document.documentElement.style.setProperty("--accent", CLOUDS[cloud].accent);
         $$("[data-cloud]").forEach(function(b){
           b.setAttribute("aria-pressed", String(b.getAttribute("data-cloud") === cloud));
-          if (b.classList.contains("cloud-card")) {
-            $(".go", b).textContent = b.getAttribute("data-cloud") === cloud ? "Tabela atual" : "Ver a tabela →";
-          }
         });
-        $("#gate").hidden = true;
-        $("#tableZone").hidden = false;
-        $("#tableTitle").textContent = "A tabela da " + CLOUDS[cloud].full;
+        $("#tableTitle").innerHTML = 'A tabela da <span class="hl">' + CLOUDS[cloud].full + "</span>";
         render();
-        if (scroll) $("#tableZone").scrollIntoView({ behavior: "smooth", block: "start" });
+        if (scroll) $(".poster").scrollIntoView({ behavior: "smooth", block: "start" });
       }
 
       $$("[data-cloud]").forEach(function(b){
-        b.addEventListener("click", function(){
-          var first = !state.cloud;
-          selectCloud(b.getAttribute("data-cloud"), first || b.classList.contains("cloud-card"));
-        });
+        b.addEventListener("click", function(){ selectCloud(b.getAttribute("data-cloud"), false); });
       });
 
       var qInput = $("#q");
@@ -484,7 +574,7 @@
         render(); qInput.focus();
       });
       document.addEventListener("keydown", function(ev){
-        if (ev.key === "/" && state.cloud && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) {
+        if (ev.key === "/" && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) {
           ev.preventDefault(); qInput.focus();
         }
       });
@@ -516,10 +606,11 @@
         $("#dlgBody").innerHTML =
           '<div style="--c:' + CAT_COLORS[row.cat] + '">' +
           '<div class="dlg-head">' +
-            '<div class="dlg-tile"><span class="num">' + row.n + " · " + CLOUDS[cloud].label + '</span>' +
-            '<span class="' + (svc.sym.length > 4 ? "sym long" : "sym") + '">' + esc(svc.sym) + "</span></div>" +
+            '<div class="dlg-tile"><span class="num">' + row.n + " · " + CLOUDS[cloud].label.toUpperCase() + '</span>' +
+            '<span class="sym">' + esc(svc.sym) + '</span>' +
+            '<span class="name">' + esc(displayName(svc)) + "</span></div>" +
             "<div><h2 id=\"dlgName\">" + esc(gap ? "Sem equivalente nativo" : svc.name) + "</h2>" +
-            '<div class="catline">' + esc(row.cat) + " · elemento " + row.n + "</div>" +
+            '<div class="catline">Categoria: ' + esc(catLabel(row.cat)) + " · elemento " + row.n + "</div>" +
             '<p class="what">' + esc(row.what) + "</p></div>" +
             '<button type="button" class="close" id="dlgClose" aria-label="Fechar ficha">✕</button>' +
           "</div>" +
@@ -547,6 +638,28 @@
       dlg.addEventListener("click", function(ev){
         if (ev.target === dlg) dlg.close();
       });
+
+      /* ---------- complete table vs readable by category ---------- */
+      var VIEW_HINTS = {
+        complete: "A <b>tabela inteira numa tela só</b>, como a dos elementos químicos — 18 grupos, lacunas no topo e bloco destacado embaixo. Toque numa caixinha para a ficha, ou mude para <b>Legível</b> para ver os nomes grandes. Virar o celular de lado aumenta tudo.",
+        readable: "Caixinhas grandes, <b>agrupadas por categoria</b> (bancos de dados, filas e mensageria, armazenamento…). Mude para <b>Tabela completa</b> para ver o desenho inteiro de uma vez."
+      };
+      function setView(view){
+        state.view = view;
+        document.body.classList.toggle("view-complete", view === "complete");
+        document.body.classList.toggle("view-readable", view === "readable");
+        $$("[data-view]").forEach(function(b){
+          b.setAttribute("aria-pressed", String(b.getAttribute("data-view") === view));
+        });
+        $("#viewHint").innerHTML = VIEW_HINTS[view];
+      }
+      $$("[data-view]").forEach(function(b){
+        b.addEventListener("click", function(){ setView(b.getAttribute("data-view")); });
+      });
+      setView("complete");
+
+      /* Abre direto na tabela, com a AWS selecionada. */
+      selectCloud("aws", false);
     </script>
   </body>
 </html>
