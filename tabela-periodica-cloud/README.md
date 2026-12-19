@@ -1,6 +1,6 @@
 # Tabela Periódica Cloud
 
-**Versão 1.1 · dezembro de 2026**
+**Versão 1.1.1 · dezembro de 2026** (1.1.1: correção de overflow horizontal no celular — a tabela completa cabe na largura da tela)
 
 Serviços de AWS, Azure e Google Cloud organizados como uma tabela periódica: formato clássico da tabela periódica dos elementos químicos: caixinhas encostadas em 18 grupos, símbolo de 3 letras, 57 posições categorizadas por tipo de serviço em 15 famílias coloridas (bancos de dados, filas e mensageria etc.); troque de nuvem e o símbolo muda no mesmo lugar, busque por nome, abreviatura, categoria ou equivalente, e clique num elemento para ver a referência oficial do fabricante e os equivalentes nas outras nuvens.
 

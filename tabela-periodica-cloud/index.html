@@ -267,6 +267,33 @@
       .eq-card .official{background:var(--cc);color:#fff}
       .eq-card .see{background:var(--surface);border:1.5px solid var(--line);color:var(--ink)}
       .eq-card.gapcard{border-style:dashed}
+
+      /* ---------- anti-overflow (iPhone): nothing may widen the page ---------- */
+      html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+      html,body{max-width:100%;overflow-x:clip}
+      body{width:100%}
+      .wrap{width:100%;min-width:0}
+      .top,.toolbar,.poster,.how,footer,.toolbar-row,.poster-head,.legend{min-width:0;max-width:100%}
+      .seg,.searchbox,.view-toggle{min-width:0;max-width:100%}
+      .seg button,.searchbox input,.view-toggle button{min-width:0}
+      .groups,.ptable{width:100%;min-width:0}
+      .tile,.anatomy{min-width:0}
+      .chip{max-width:100%;white-space:normal;text-align:left}
+      .view-hint,.poster-foot,.legend-sub,.how span,footer p{overflow-wrap:break-word}
+      footer a{overflow-wrap:anywhere}
+      @media (max-width:620px){
+        .wrap{padding-left:8px;padding-right:8px}
+        .poster{padding-left:6px;padding-right:6px}
+        .poster-head h2{flex:1 1 100%}
+        .view-toggle{flex:1 1 100%;width:100%}
+        .view-toggle button{flex:1 1 0;white-space:normal;line-height:1.15;font-size:.82rem;padding:7px 4px}
+        .seg button{padding-left:4px;padding-right:4px}
+        .seg button .cn{font-size:.95rem}
+        body.view-complete .groups,body.view-complete .ptable{gap:1px}
+        body.view-complete .tile .sym{font-size:clamp(6px,1.9vw,18px)}
+        body.view-complete .anatomy-mini{font-size:clamp(7.5px,2.15vw,15px)}
+        .view-hint{font-size:.88rem}
+      }
     </style>
   </head>
   <body class="view-complete">
