@@ -133,10 +133,42 @@
       .tile.flash{animation:flash 1.6s ease}
       @keyframes flash{0%,55%{box-shadow:0 0 0 4px var(--accent)}100%{box-shadow:0 0 0 0 transparent}}
 
-      /* anatomy panel sitting in the empty top-middle, like on a chemistry poster */
-      .anatomy{border:1.5px solid var(--line);border-radius:12px;background:var(--surface2);
-        padding:14px 18px;display:flex;gap:20px;align-items:center;overflow:hidden}
-      .anatomy .sample{flex:none;width:104px;aspect-ratio:4/5;border-radius:8px;padding:7px 6px;
+      /* hover de cada elemento: detalhes do serviço sem abrir a ficha */
+      .tile-tip{position:fixed;z-index:60;width:min(308px,calc(100vw - 16px));pointer-events:none;
+        background:var(--surface);border:1.5px solid var(--c,var(--line));border-radius:14px;
+        box-shadow:0 18px 44px rgba(8,15,22,.28);padding:13px 15px 11px;
+        opacity:0;visibility:hidden;transform:translateY(3px);
+        transition:opacity .14s,transform .14s,visibility .14s}
+      .tile-tip.show{opacity:1;visibility:visible;transform:none}
+      .tile-tip .tt-head{display:flex;align-items:center;gap:8px;font-family:"IBM Plex Mono",monospace;
+        font-size:.72rem;font-weight:700;color:var(--muted)}
+      .tile-tip .tt-cat{color:var(--c)}
+      .tile-tip .tt-sym{margin-left:auto;font-size:1.05rem;font-weight:900;color:var(--c);letter-spacing:-.02em}
+      .tile-tip .tt-name{font-size:1.12rem;font-weight:900;letter-spacing:-.015em;line-height:1.2;margin-top:3px}
+      .tile-tip .tt-sub{color:var(--muted);font-size:.86rem;font-weight:600}
+      .tile-tip .tt-what{margin:7px 0 0;font-size:.9rem;color:var(--ink)}
+      .tile-tip .tt-eq{margin-top:9px;padding-top:8px;border-top:1px solid var(--line);
+        font-size:.86rem;color:var(--muted)}
+      .tile-tip .tt-eq b{color:var(--ink)}
+      .tile-tip .tt-hint{margin-top:5px;font-size:.78rem;font-weight:700;color:var(--muted)}
+
+      /* legenda sob demanda: botão "Como ler" + popover em hover/toque,
+         em vez do quadro cinza ocupando o meio da tabela */
+      .poster-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;min-width:0}
+      .howto{position:relative;flex:none}
+      .howto-btn{border:1.5px solid var(--line);background:var(--surface2);border-radius:999px;
+        padding:7px 14px;font-weight:800;font-size:.9rem;color:var(--muted);min-height:2.5rem;white-space:nowrap}
+      .howto-btn:hover,.howto.open .howto-btn{color:var(--ink);border-color:var(--accent)}
+      .howto-pop{position:absolute;top:100%;right:0;z-index:40;width:min(400px,calc(100vw - 36px));
+        padding-top:8px;opacity:0;visibility:hidden;transform:translateY(-4px);
+        transition:opacity .16s,transform .16s,visibility .16s;pointer-events:none}
+      .howto.open .howto-pop{opacity:1;visibility:visible;transform:none;pointer-events:auto}
+      @media (hover:hover) and (pointer:fine){
+        .howto:hover .howto-pop{opacity:1;visibility:visible;transform:none;pointer-events:auto}
+      }
+      .anatomy{border:1.5px solid var(--line);border-radius:14px;background:var(--surface);
+        box-shadow:var(--shadow);padding:16px 18px;display:flex;gap:18px;align-items:center}
+      .anatomy .sample{flex:none;width:96px;aspect-ratio:4/5;border-radius:8px;padding:7px 6px;
         border:2px solid color-mix(in srgb,var(--c) var(--tileline),var(--surface));
         background:color-mix(in srgb,var(--c) var(--tilemix),var(--surface));
         display:flex;flex-direction:column;align-items:center;text-align:center}
@@ -161,13 +193,11 @@
       .view-toggle button[aria-pressed="true"]{background:var(--accent);color:#fff}
       .view-hint{margin:0 2px 10px;color:var(--muted);font-size:.9rem}
       .view-hint b{color:var(--ink)}
-      .anatomy-mini{display:none;margin:0}
 
       /* readable view: big boxes wrapped under category headings, at any width */
       body.view-readable .groups{display:none}
       body.view-readable .ptable{grid-template-columns:repeat(9,minmax(0,1fr));grid-template-rows:none;gap:5px}
-      body.view-readable .tile,body.view-readable .anatomy,body.view-readable .f-label{grid-row:auto!important;grid-column:auto!important}
-      body.view-readable .anatomy{grid-column:1/-1!important}
+      body.view-readable .tile,body.view-readable .f-label{grid-row:auto!important;grid-column:auto!important}
       body.view-readable .f-label{grid-column:1/-1!important;justify-content:flex-start;text-align:left;padding:8px 2px 0}
       body.view-readable .cat-head{display:flex;align-items:center;gap:8px;grid-column:1/-1;margin-top:12px;
         font-weight:900;font-size:.98rem;letter-spacing:-.01em}
@@ -193,11 +223,6 @@
         body.view-complete .tile .num{font-size:clamp(5px,1.45vw,11px)}
         body.view-complete .tile .sym{font-size:clamp(6.5px,2.02vw,18px);font-weight:800;letter-spacing:-.06em;margin-top:0;white-space:nowrap}
         body.view-complete .f-label{font-size:clamp(5px,1.5vw,11px);padding-right:2px}
-        body.view-complete .anatomy{padding:6px 8px;border-radius:8px;justify-content:center;text-align:center}
-        body.view-complete .anatomy .sample,body.view-complete .anatomy .anatomy-text{display:none}
-        body.view-complete .anatomy-mini{display:block;color:var(--muted);font-weight:700;
-          font-size:clamp(8px,2.3vw,15px);line-height:1.4}
-        body.view-complete .anatomy-mini b{color:var(--ink)}
       }
       /* landscape phone / tablet: complete table is wide enough for names too */
       @media (min-width:700px) and (max-width:1020px){
@@ -210,15 +235,16 @@
         .top h1{font-size:1.55rem;margin:0}
         .top p,.stats{display:none}
         .toolbar{position:static}
-        .anatomy ul li:nth-child(3),.anatomy ul li:nth-child(4){display:none}
         .poster{padding:12px 8px 10px;border-radius:14px}
-        .view-toggle{width:100%}
+        .poster-actions{width:100%}
+        .poster-actions .view-toggle{flex:1}
+        .howto-pop{left:0;right:auto}
         .view-toggle button{flex:1;padding:7px 6px}
         body.view-readable .ptable{grid-template-columns:repeat(4,minmax(0,1fr))}
         body.view-readable .tile .sym{font-size:1.5rem}
         body.view-readable .tile .name{font-size:.7rem}
         .anatomy{gap:14px;padding:12px 14px}
-        .anatomy .sample{width:84px}
+        .anatomy .sample{width:76px}
         .anatomy .sample .sym{font-size:1.7rem}
         .anatomy ul{font-size:.84rem}
         .seg{flex-basis:100%}
@@ -268,31 +294,39 @@
       .eq-card .see{background:var(--surface);border:1.5px solid var(--line);color:var(--ink)}
       .eq-card.gapcard{border-style:dashed}
 
-      /* ---------- anti-overflow (iPhone): nothing may widen the page ---------- */
+      /* ---------- contenção horizontal (iPhone/Safari) ----------
+         Nada pode alargar a página além da tela: fontes reais (Archivo)
+         são mais largas que o fallback, e botões nowrap em flex
+         empurravam o layout para fora da direita no celular. */
       html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-      html,body{max-width:100%;overflow-x:clip}
-      body{width:100%}
-      .wrap{width:100%;min-width:0}
-      .top,.toolbar,.poster,.how,footer,.toolbar-row,.poster-head,.legend{min-width:0;max-width:100%}
-      .seg,.searchbox,.view-toggle{min-width:0;max-width:100%}
-      .seg button,.searchbox input,.view-toggle button{min-width:0}
-      .groups,.ptable{width:100%;min-width:0}
-      .tile,.anatomy{min-width:0}
-      .chip{max-width:100%;white-space:normal;text-align:left}
-      .view-hint,.poster-foot,.legend-sub,.how span,footer p{overflow-wrap:break-word}
-      footer a{overflow-wrap:anywhere}
+      html,body{max-width:100%;overflow-x:hidden;overflow-x:clip}
+      .wrap{width:100%}
+      img,svg,input,button{max-width:100%}
+      .top>*,.toolbar-row>*,.poster-head>*,.anatomy>*,.dlg-head>*,
+      .seg button,.searchbox input,.view-toggle button,.chip,.stat{min-width:0}
+      .sample-bar b{white-space:normal}
+      .view-toggle{max-width:100%}
+      .view-toggle button{flex:1 1 0;white-space:normal;overflow-wrap:break-word;line-height:1.2}
+      .groups,.ptable{width:100%}
+      .tile{min-width:0;min-height:0}
+      .how{grid-template-columns:repeat(3,minmax(0,1fr))}
+      @media (max-width:720px){ .how{grid-template-columns:minmax(0,1fr)} }
+      .how>*{min-width:0}
+      h1,h2,.top p,.result-line,.legend-sub,.view-hint,.poster-foot,
+      .how span,footer p,.eq-card,.dlg .what{overflow-wrap:break-word}
       @media (max-width:620px){
         .wrap{padding-left:8px;padding-right:8px}
         .poster{padding-left:6px;padding-right:6px}
-        .poster-head h2{flex:1 1 100%}
-        .view-toggle{flex:1 1 100%;width:100%}
-        .view-toggle button{flex:1 1 0;white-space:normal;line-height:1.15;font-size:.82rem;padding:7px 4px}
+        .view-toggle button{font-size:.85rem;padding:7px 4px}
         .seg button{padding-left:4px;padding-right:4px}
-        .seg button .cn{font-size:.95rem}
-        body.view-complete .groups,body.view-complete .ptable{gap:1px}
-        body.view-complete .tile .sym{font-size:clamp(6px,1.9vw,18px)}
-        body.view-complete .anatomy-mini{font-size:clamp(7.5px,2.15vw,15px)}
-        .view-hint{font-size:.88rem}
+        .seg button .cn{font-size:.98rem}
+        .seg button .cc{font-size:.66rem;overflow-wrap:break-word}
+        .searchbox input{padding-left:38px;padding-right:38px}
+        .chip{font-size:.8rem;padding:6px 10px}
+        dialog{width:calc(100vw - 20px)}
+        .dlg{padding:16px}
+        .dlg-tile{width:84px}
+        .dlg h2{font-size:1.25rem}
       }
     </style>
   </head>
@@ -338,15 +372,21 @@
       <section class="poster" aria-label="Tabela periódica dos serviços">
         <div class="poster-head">
           <h2 id="tableTitle">A tabela da <span class="hl">Amazon AWS</span></h2>
-          <div class="view-toggle" role="group" aria-label="Como ver a tabela">
-            <button type="button" data-view="complete" aria-pressed="true">Tabela completa</button>
-            <button type="button" data-view="readable" aria-pressed="false">Legível por categoria</button>
+          <div class="poster-actions">
+            <div class="howto" id="howto">
+              <button type="button" class="howto-btn" id="howtoBtn" aria-expanded="false" aria-controls="howtoPop">ⓘ Como ler</button>
+              <div class="howto-pop" id="howtoPop" role="note" aria-label="Legenda: como ler uma caixinha"></div>
+            </div>
+            <div class="view-toggle" role="group" aria-label="Como ver a tabela">
+              <button type="button" data-view="complete" aria-pressed="true">Tabela completa</button>
+              <button type="button" data-view="readable" aria-pressed="false">Legível por categoria</button>
+            </div>
           </div>
         </div>
         <p class="view-hint" id="viewHint"></p>
         <div class="groups" id="groups" aria-hidden="true"></div>
         <div class="ptable" id="tableBody"></div>
-        <p class="poster-foot"><b>Como ler:</b> número no canto = posição (a mesma nas três nuvens) · símbolo grande = abreviatura de 3 letras do serviço · nome embaixo · cor = categoria por tipo de serviço (bancos de dados, filas e mensageria, armazenamento, rede…). Caixinha tracejada (∅) = a nuvem não tem serviço nativo para aquela posição. <b>Clique numa caixinha</b> para abrir a ficha com os equivalentes nas outras nuvens e o link oficial de cada fabricante.</p>
+        <p class="poster-foot">Caixinha tracejada (∅) = a nuvem não tem serviço nativo para aquela posição. A legenda completa está em <b>ⓘ Como ler</b>, no topo da tabela.</p>
       </section>
 
       <h2 class="legend-title">Categorias por tipo de serviço</h2>
@@ -366,6 +406,8 @@
         <p>Um experimento de <b>Hélio Andrade</b>, nascido do <a href="https://rosetta-cloud.vercel.app/" target="_blank" rel="noopener">Rosetta Cloud</a> — onde cada equivalência vira lição, áudio e vídeo nas três nuvens.</p>
       </footer>
     </main>
+
+    <div class="tile-tip" id="tileTip" aria-hidden="true"></div>
 
     <dialog id="dlg" aria-labelledby="dlgName">
       <div class="dlg" id="dlgBody"></div>
@@ -486,17 +528,17 @@
 
       function anatomyHTML(){
         var row = DATA[1], svc = row[state.cloud]; /* posição 2: Kubernetes gerenciado */
-        return '<div class="anatomy" style="--c:' + CAT_COLORS[row.cat] + ';grid-row:1/4;grid-column:4/13">' +
+        return '<div class="anatomy" style="--c:' + CAT_COLORS[row.cat] + '">' +
           '<div class="sample"><span class="trow"><span class="num">' + row.n + '</span>' +
           '<span class="cloudtag">' + CLOUDS[state.cloud].label.toUpperCase() + '</span></span>' +
           '<span class="sym">' + esc(svc.sym) + '</span>' +
           '<span class="name">' + esc(displayName(svc)) + "</span></div>" +
-          '<p class="anatomy-mini"><b>57 elementos · 15 categorias</b><br>número = posição · símbolo = serviço<br>cor = categoria · toque numa caixinha</p>' +
           '<div class="anatomy-text"><h3>Anatomia de uma caixinha</h3><ul>' +
           "<li><b>Número no canto</b> — a posição, igual nas três nuvens</li>" +
           "<li><b>Símbolo grande</b> — abreviatura de 3 letras do serviço</li>" +
           "<li><b>Nome embaixo</b> — o serviço da nuvem escolhida</li>" +
           "<li><b>Cor</b> — a categoria por tipo de serviço (aqui, " + esc(catLabel(row.cat)) + ")</li>" +
+          "<li><b>Tracejada (∅)</b> — sem serviço nativo naquela nuvem</li>" +
           "<li><b>Clique</b> — equivalentes nas outras nuvens + link oficial</li>" +
           "</ul></div></div>";
       }
@@ -506,12 +548,8 @@
         var p = pos(row.n);
         var cls = "tile" + (gap ? " gap" : "") +
           (filtering ? (matches(row) ? " hit" : " dim") : "");
-        var others = ["aws","azure","gcp"].filter(function(c){ return c !== cloud; })
-          .map(function(c){ return CLOUDS[c].label + " " + (row[c].name === "—" ? "∅" : row[c].sym); }).join(" · ");
         return '<button type="button" class="' + cls + '" id="tile-' + row.n + '" data-info="' + row.n + '"' +
           ' style="--c:' + CAT_COLORS[row.cat] + ";grid-row:" + p[0] + ";grid-column:" + p[1] + '"' +
-          ' title="' + esc((gap ? "Sem equivalente nativo" : CLOUDS[cloud].label + " " + svc.name) +
-            " · categoria: " + catLabel(row.cat) + " · equivalentes: " + others) + '"' +
           ' aria-label="Posição ' + row.n + ", " + esc(catLabel(row.cat)) + ": " +
             esc(gap ? "sem equivalente nativo na " + CLOUDS[cloud].label : CLOUDS[cloud].label + " " + svc.name) +
             '. Ver equivalentes e referências oficiais">' +
@@ -535,7 +573,8 @@
         renderLegend();
         var filtering = !!(state.cat || state.q.trim());
         var visible = DATA.filter(matches);
-        var html = anatomyHTML();
+        $("#howtoPop").innerHTML = anatomyHTML();
+        var html = "";
         var prevCat = null;
         DATA.forEach(function(row){
           if (row.cat !== prevCat) {
@@ -564,10 +603,54 @@
         $("#resultLine").innerHTML = bits.join(" · ") + ".";
         $$("[data-info]").forEach(function(btn){
           btn.addEventListener("click", function(){
+            hideTileTip();
             openDetail(Number(btn.getAttribute("data-info")));
           });
+          btn.addEventListener("mouseenter", function(){
+            if (window.matchMedia("(hover:hover) and (pointer:fine)").matches) showTileTip(btn);
+          });
+          btn.addEventListener("mouseleave", hideTileTip);
+          btn.addEventListener("focus", function(){
+            if (btn.matches(":focus-visible")) showTileTip(btn);
+          });
+          btn.addEventListener("blur", hideTileTip);
         });
       }
+
+      /* ---------- hover com os detalhes de cada elemento ---------- */
+      var tileTip = $("#tileTip");
+      function hideTileTip(){ tileTip.classList.remove("show"); }
+      function showTileTip(btn){
+        var row = DATA.filter(function(r){ return r.n === Number(btn.getAttribute("data-info")); })[0];
+        if (!row) return;
+        var cloud = state.cloud, svc = row[cloud], gap = svc.name === "—";
+        var eq = ["aws","azure","gcp"].filter(function(c){ return c !== cloud; }).map(function(c){
+          var o = row[c];
+          return o.name === "—"
+            ? CLOUDS[c].label + " <b>∅</b>"
+            : CLOUDS[c].label + " <b>" + esc(o.name === o.sym ? o.sym : o.name) + "</b>";
+        }).join(" · ");
+        tileTip.style.setProperty("--c", CAT_COLORS[row.cat]);
+        tileTip.innerHTML =
+          '<div class="tt-head"><span>elemento ' + row.n + '</span>' +
+          '<span class="tt-cat">' + esc(catLabel(row.cat)) + "</span>" +
+          '<span class="tt-sym">' + esc(svc.sym) + "</span></div>" +
+          '<div class="tt-name">' + esc(gap ? "∅ Sem equivalente nativo" : CLOUDS[cloud].label + " " + svc.name) + "</div>" +
+          (svc.sub && svc.sub !== svc.name ? '<div class="tt-sub">' + esc(svc.sub) + "</div>" : "") +
+          '<p class="tt-what">' + esc(row.what) + "</p>" +
+          '<div class="tt-eq">Equivalentes: ' + eq + "</div>" +
+          '<div class="tt-hint">Clique para a ficha completa e os links oficiais</div>';
+        /* posiciona acima da caixinha (ou abaixo, se não couber), sem sair da tela */
+        tileTip.classList.add("show");
+        var r = btn.getBoundingClientRect(), tw = tileTip.offsetWidth, th = tileTip.offsetHeight;
+        var left = Math.max(8, Math.min(r.left + r.width / 2 - tw / 2, window.innerWidth - tw - 8));
+        var top = r.top - th - 10;
+        if (top < 8) top = Math.min(r.bottom + 10, window.innerHeight - th - 8);
+        tileTip.style.left = left + "px";
+        tileTip.style.top = Math.max(8, top) + "px";
+      }
+      window.addEventListener("scroll", hideTileTip, { passive: true });
+      window.addEventListener("resize", hideTileTip);
 
       function selectCloud(cloud, scroll){
         state.cloud = cloud;
@@ -685,7 +768,24 @@
       });
       setView("complete");
 
-      /* Abre direto na tabela, com a AWS selecionada. */
+      /* Legenda em hover (desktop) ou toque (celular), sem ocupar a tabela. */
+      var howto = $("#howto"), howtoBtn = $("#howtoBtn");
+      function setHowto(open){
+        howto.classList.toggle("open", open);
+        howtoBtn.setAttribute("aria-expanded", String(open));
+      }
+      howtoBtn.addEventListener("click", function(ev){
+        ev.stopPropagation();
+        setHowto(!howto.classList.contains("open"));
+      });
+      document.addEventListener("click", function(ev){
+        if (!howto.contains(ev.target)) setHowto(false);
+      });
+      document.addEventListener("keydown", function(ev){
+        if (ev.key === "Escape") setHowto(false);
+      });
+
+      /* A amostra abre direto na tabela, com a AWS selecionada. */
       selectCloud("aws", false);
     </script>
   </body>
