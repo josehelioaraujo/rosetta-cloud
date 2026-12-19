@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.74] — 2026-12-19
+
+### Added
+- Rosetta Cast episode **T1·E61 — Contador de visualizações: somar um, milhões de vezes**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, interleaved in the interview-classics folder: a video goes viral and a hundred thousand people press play in the same minute, so Rose and Peter design the view counter end to end — what counts as a view, the event before the sum so play never waits, workers aggregating in batches with write combining, deduplication and HyperLogLog, a sharded hot counter, cached reads with measured lag, rollup, top-K and antifraud before adding — with the piece for each role on AWS, Azure, and Google Cloud, and honesty that no cloud sells the counter ready-made. Banner, search, folder map and word cloud updated. Season 1 now has 61 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.73] — 2026-12-19
 
 ### Added
