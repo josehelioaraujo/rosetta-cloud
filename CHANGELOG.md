@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.71] — 2026-12-19
+
+### Added
+- Rosetta Cast episode **T1·E58 — Agendador distribuído: milhões de tarefas, um relógio só**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, interleaved in the interview-classics folder: millions of "do this later" tasks, each with its own time. The whole design end to end: schedule is not execution — every firing is an occurrence with its own identity and state; each occurrence has exactly one owner, claimed with a lease and conditional write so the same charge never runs twice; the midnight and month-turn peaks; late jobs with a declared policy; retry with a limit and a DLQ; idempotency so the effect happens once even when delivery repeats; and the system able to say how late it is — with the piece for each role on AWS, Azure, and Google Cloud, and honesty that no cloud sells the distributed scheduler ready-made. Banner, search, folder map and word cloud updated. Season 1 now has 58 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.70] — 2026-12-19
 
 ### Added
