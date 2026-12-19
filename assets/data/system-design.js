@@ -1,4 +1,4 @@
-/* Rosetta Cloud — dados (v2.68). Script clássico carregado antes do script principal do index.html; define os mesmos globais de antes, sem módulos/framework/backend. */
+/* Rosetta Cloud — dados (v2.69). Script clássico carregado antes do script principal do index.html; define os mesmos globais de antes, sem módulos/framework/backend. */
 var SD_ICONS={
  user:'<circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c1.4-3.6 4.2-5.4 7.5-5.4s6.1 1.8 7.5 5.4"/>',
  globe:'<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.9 5.2 3.9 8.5s-1.3 6.1-3.9 8.5c-2.6-2.4-3.9-5.2-3.9-8.5S9.4 5.9 12 3.5z"/>',
@@ -1465,7 +1465,7 @@ var PLANTA_RELATED={
  5:[["video",49],["audio",49],["sd",19],["sd",7],["sd",2]],
  6:[["video",50],["audio",50],["sd",23],["sd",25],["sd",26]],
  7:[["video",1],["sd",23],["sd",4]],
- 8:[["sd",9],["sd",4],["sd",17]],
+ 8:[["video",55],["audio",55],["sd",9],["sd",4],["sd",17]],
  9:[["sd",23],["sd",21]],
  10:[["lesson",6],["planta",12]],
  11:[["sd",22],["planta",10]],
