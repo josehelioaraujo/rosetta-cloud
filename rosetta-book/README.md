@@ -1,8 +1,10 @@
 # Rosetta Book
 
-**Versão 1.0 · dezembro de 2026**
+**Versão 1.1 · dezembro de 2026**
 
-O clube do livro da família Rosetta: os 20 livros mais renomados para estudar arquitetura, código e sistemas, com busca por título ou autor, filtros por tema e resenhas originais. Começando por *Designing Data-Intensive Applications* (Martin Kleppmann), com videocast capítulo a capítulo em breve; os demais títulos entram um a um.
+O clube do livro da família Rosetta: os 20 livros mais renomados para estudar arquitetura, código e sistemas, com busca por título ou autor, filtros por tema e resenhas originais.
+
+Na v1.1, *Designing Data-Intensive Applications* (Martin Kleppmann) está completo: resenha, os 12 capítulos comentados com exemplo nas três nuvens e como cada tema cai na entrevista, e as **Lições que ficam** — os ensinamentos do livro para copiar e guardar. Os demais títulos entram um a um, no mesmo formato, e o videocast comentando capítulo a capítulo vem aí.
 
 - Site: https://rosetta-book.vercel.app
 - Rosetta Cloud: https://rosetta-cloud.vercel.app

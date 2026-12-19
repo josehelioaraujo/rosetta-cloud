@@ -6,7 +6,7 @@
     <meta name="color-scheme" content="dark" />
     <link rel="icon" href="data:," />
     <title>Rosetta Book — Clube do livro de engenharia de software</title>
-    <meta name="description" content="Rosetta Book, o clube do livro da família Rosetta: os 20 livros mais renomados de arquitetura, código e sistemas, com videocast comentando os ensinamentos de cada capítulo." />
+    <meta name="description" content="Rosetta Book, o clube do livro da família Rosetta: os 20 livros mais renomados de arquitetura, código e sistemas, com resenha, capítulos comentados nas três nuvens e as Lições que ficam de cada obra." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -208,16 +208,16 @@
       /* ---------- Modal ---------- */
       dialog{
         border:1px solid var(--line);border-radius:20px;background:var(--bg2);color:var(--text);
-        padding:0;width:min(880px,calc(100vw - 28px));max-height:calc(100dvh - 40px);
+        padding:0;width:min(1020px,calc(100vw - 28px));max-height:calc(100dvh - 40px);
         box-shadow:0 32px 90px rgba(0,0,0,.65);
       }
       dialog::backdrop{background:rgba(4,6,12,.72);backdrop-filter:blur(4px)}
       dialog[open]{animation:pop .2s ease}
       @keyframes pop{from{opacity:0;transform:translateY(10px) scale(.985)}to{opacity:1;transform:none}}
-      .modal{display:grid;grid-template-columns:300px 1fr;max-height:calc(100dvh - 40px)}
-      .modal .cover{aspect-ratio:auto;min-height:100%;padding:26px 24px 22px 34px}
-      .modal .cover .c-title{font-size:2rem;max-width:11ch}
-      .modal-body{overflow-y:auto;padding:30px 32px 34px;position:relative}
+      .modal{display:block;max-height:calc(100dvh - 40px);overflow-y:auto}
+      .modal .cover{aspect-ratio:auto;min-height:210px;padding:26px 32px 22px 40px}
+      .modal .cover .c-title{font-size:2.1rem;max-width:18ch}
+      .modal-body{padding:30px clamp(20px,4.5vw,44px) 40px;position:relative;max-width:860px;margin:0 auto}
       .modal-close{
         position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;
         border:1px solid var(--line);background:var(--panel);color:var(--muted);
@@ -241,6 +241,82 @@
         margin-top:8px;background:var(--panel);border:1px solid var(--line-soft);
         border-radius:12px;padding:14px 16px;
       }
+      .review p + p{margin-top:14px}
+      .section-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:34px}
+      .section-head h3{margin:0}
+      .ghost-btn{
+        border:1px solid var(--line);background:var(--panel);color:var(--muted);
+        border-radius:999px;padding:8px 14px;font-size:.86rem;font-weight:700;cursor:pointer;min-height:40px;
+      }
+      .ghost-btn:hover{color:var(--text);border-color:#33406a}
+      .part-label{
+        margin:24px 0 10px;font-family:"IBM Plex Mono",monospace;font-size:.78rem;font-weight:600;
+        letter-spacing:.12em;text-transform:uppercase;color:var(--faint);
+        display:flex;align-items:center;gap:12px;
+      }
+      .part-label::after{content:"";flex:1;height:1px;background:var(--line-soft)}
+      .chapter{border:1px solid var(--line-soft);border-radius:14px;background:var(--panel);margin-bottom:10px;overflow:hidden}
+      .chapter-head{
+        width:100%;display:flex;align-items:center;gap:14px;text-align:left;cursor:pointer;
+        background:transparent;border:0;color:var(--text);padding:15px 18px;min-height:56px;
+      }
+      .chapter-head:hover{background:var(--panel2)}
+      .chapter-num{
+        flex:none;width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;
+        background:rgba(233,180,76,.14);color:var(--amber);
+        font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:.92rem;
+      }
+      .chapter-titles{flex:1;min-width:0}
+      .chapter-titles b{display:block;font-size:1.02rem;line-height:1.3}
+      .chapter-titles span{display:block;color:var(--faint);font-size:.88rem;line-height:1.4;margin-top:2px}
+      .chev{flex:none;width:20px;height:20px;color:var(--muted);transition:rotate .18s ease}
+      .chapter.open .chev{rotate:180deg}
+      .chapter-panel{display:none;padding:4px 18px 20px 68px}
+      .chapter.open .chapter-panel{display:block}
+      .chapter-panel h4{
+        margin:18px 0 6px;font-size:.76rem;font-weight:800;letter-spacing:.1em;
+        text-transform:uppercase;color:var(--amber);
+      }
+      .chapter-panel h4:first-child{margin-top:6px}
+      .teaching{
+        background:rgba(233,180,76,.08);border:1px solid rgba(233,180,76,.28);
+        border-radius:12px;padding:13px 16px;
+      }
+      .teaching p{color:#f3e5c3;font-weight:600}
+      .clouds{display:grid;gap:8px;margin-top:2px}
+      .cloud-row{display:grid;grid-template-columns:118px 1fr;gap:12px;align-items:baseline}
+      .cloud-name{font-family:"IBM Plex Mono",monospace;font-size:.8rem;font-weight:600;white-space:nowrap}
+      .cloud-name.aws{color:#fbbf24}.cloud-name.azure{color:#38bdf8}.cloud-name.gcp{color:#4ade80}
+      .cloud-row p{font-size:.96rem}
+      .interview-q{font-style:italic;color:#e6ebf7}
+      .lessons{display:grid;gap:10px;margin-top:14px}
+      .lesson{
+        display:flex;gap:14px;align-items:flex-start;background:var(--panel);
+        border:1px solid var(--line-soft);border-radius:14px;padding:16px 18px;
+      }
+      .lesson-num{
+        flex:none;font-family:"IBM Plex Mono",monospace;color:var(--amber);
+        font-weight:600;font-size:.9rem;padding-top:2px;
+      }
+      .lesson p{flex:1}
+      .copy-btn{
+        flex:none;display:inline-flex;align-items:center;gap:7px;cursor:pointer;
+        border:1px solid var(--line);background:var(--panel2);color:var(--muted);
+        border-radius:10px;padding:9px 13px;font-size:.86rem;font-weight:700;min-height:40px;
+        transition:color .15s,border-color .15s,background .15s;
+      }
+      .copy-btn svg{width:15px;height:15px;flex:none}
+      .copy-btn:hover{color:var(--text);border-color:#33406a}
+      .copy-btn.copied{background:var(--amber);border-color:transparent;color:var(--amber-ink)}
+      .copy-all{
+        display:inline-flex;align-items:center;gap:8px;cursor:pointer;border:0;
+        background:var(--amber);color:var(--amber-ink);border-radius:12px;
+        padding:12px 18px;font-weight:800;min-height:46px;margin-top:16px;
+      }
+      .copy-all svg{width:16px;height:16px}
+      .copy-all:hover{filter:brightness(1.07)}
+      .copy-all.copied{background:#4ade80}
+      .copy-status{margin-left:12px;color:var(--faint);font-size:.9rem}
 
       @media (max-width:640px){
         .grid{grid-template-columns:repeat(2,1fr);gap:12px}
@@ -253,9 +329,15 @@
         .cover .c-author{display:none}
         .cover .c-year{display:none}
         .modal{grid-template-columns:1fr}
-        .modal .cover{min-height:170px}
+        .modal .cover{min-height:170px;padding:20px 20px 18px 28px}
         .modal .cover .c-title{font-size:1.55rem;max-width:16ch}
-        .modal-body{padding:22px 20px 28px}
+        .modal-body{padding:22px 18px 30px}
+        .chapter-panel{padding:4px 16px 18px}
+        .chapter-head{padding:14px 14px;gap:11px}
+        .cloud-row{grid-template-columns:1fr;gap:2px}
+        .lesson{flex-wrap:wrap;padding:14px 15px}
+        .lesson p{flex:1 1 calc(100% - 40px)}
+        .copy-btn{margin-left:34px}
       }
       @media (max-width:380px){
         .grid{grid-template-columns:1fr}
@@ -272,12 +354,12 @@
       <header class="hero">
         <div class="shelf-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
         <h1>Rosetta <span class="hl">Book</span></h1>
-        <p class="subtitle">O clube do livro da família Rosetta: os 20 livros mais renomados para estudar arquitetura, código e sistemas — com videocast comentando os ensinamentos de cada capítulo.</p>
+        <p class="subtitle">O clube do livro da família Rosetta: os 20 livros mais renomados para estudar arquitetura, código e sistemas — com resenha, comentários capítulo a capítulo e as lições que ficam de cada obra.</p>
         <div class="stats" aria-label="Resumo do Rosetta Book">
           <span><b>20</b> clássicos</span>
           <span><b>8</b> temas</span>
-          <span><b>1</b> disponível · <b>19</b> em breve</span>
-          <span>videocast <b>capítulo a capítulo</b></span>
+          <span><b>1</b> livro completo · <b>19</b> em breve</span>
+          <span><b>12</b> capítulos comentados</span>
         </div>
 
         <div class="toolbar">
@@ -302,7 +384,7 @@
       </main>
 
       <footer>
-        <p>O Rosetta Book é o clube do livro da família Rosetta. Começamos pelo livro 13, Designing Data-Intensive Applications, já completo com resumo, principais aprendizados e para quem é indicado. Em breve, o videocast comenta os ensinamentos de cada capítulo — e os outros 19 clássicos da estante chegam na sequência.</p>
+        <p>O Rosetta Book é o clube do livro da família Rosetta. Começamos pelo livro 13, Designing Data-Intensive Applications, já completo: resenha, os 12 capítulos comentados com exemplo nas três nuvens e como cada tema cai na entrevista, e as Lições que ficam para copiar e guardar. Os outros 19 clássicos da estante chegam um a um, no mesmo formato — e o videocast comentando capítulo a capítulo vem aí.</p>
       </footer>
     </div>
 
@@ -585,6 +667,122 @@
         }
       ];
 
+      /* Conteúdo completo por livro (resenha, capítulos comentados e Lições que ficam).
+         Os demais livros entram um a um neste mesmo formato. */
+      var BOOK_DETAILS = {
+        12: {
+          review: [
+            "Conhecido como DDIA — ou “o livro do javali”, pela capa —, Designing Data-Intensive Applications é provavelmente o livro técnico mais influente da última década. Martin Kleppmann disseca como bancos de dados e sistemas distribuídos realmente funcionam por dentro: modelos de dados, mecanismos de armazenamento, replicação, particionamento, transações, consenso e processamento de batch e de stream. Não é um manual de uma ferramenta específica: é o mapa dos trade-offs que existem por baixo de todas elas.",
+            "A força do livro está no método. Cada capítulo apresenta um problema real, mostra as soluções que a indústria inventou, compara os custos de cada uma com honestidade e só então tira a conclusão. Kleppmann não vende bala de prata: replicação compra disponibilidade cobrando consistência; particionamento compra escala cobrando simplicidade de consulta; transação forte compra correção cobrando latência. Quem termina o livro para de perguntar “qual banco é o melhor?” e passa a perguntar “qual trade-off o meu sistema aguenta?”.",
+            "Não é leitura leve — são mais de 600 páginas densas, com referências acadêmicas de verdade. Mas é leitura que se paga: o vocabulário que ele ensina (quórum, linearizabilidade, write skew, hot partition, dado derivado) é exatamente o vocabulário das entrevistas de system design e das decisões sérias de arquitetura. Nossa recomendação no clube: leia na ordem, um capítulo por vez, e volte aos capítulos 5 a 9 sempre que um sistema distribuído seu se comportar de um jeito estranho. Quase sempre, a explicação está lá."
+          ],
+          parts: [
+            { name:"Parte I · Fundamentos dos sistemas de dados", chapters:[
+              { n:1, t:"Reliable, Scalable, and Maintainable Applications", pt:"Aplicações confiáveis, escaláveis e fáceis de manter",
+                comment:"Kleppmann abre o livro separando três qualidades que costumam ser confundidas: confiabilidade (funcionar mesmo quando algo falha), escalabilidade (aguentar o crescimento da carga) e manutenibilidade (continuar fácil de mudar). O capítulo também ensina a descrever carga com parâmetros concretos — requisições por segundo, proporção de leitura e escrita, tamanho dos dados — e a medir desempenho por percentis (p95, p99), não por média, porque é a cauda lenta que o usuário sente.",
+                teaching:"Escalabilidade não é um número: é a resposta do sistema a um parâmetro de carga que você precisa nomear antes de otimizar qualquer coisa.",
+                clouds:["AWS CloudWatch para percentis de latência e Auto Scaling reagindo à carga medida, não ao achismo.",
+                        "Azure Monitor e Application Insights para enxergar a cauda lenta; Virtual Machine Scale Sets para crescer com a demanda.",
+                        "Google Cloud Monitoring e Managed Instance Groups (ou Cloud Run) com escala automática guiada por métricas."],
+                interview:"“Como você sabe se o sistema aguenta a Black Friday?” — responda nomeando os parâmetros de carga, os percentis que vai observar e onde o sistema degrada primeiro. Quem responde só “coloco mais servidores” não leu este capítulo." },
+              { n:2, t:"Data Models and Query Languages", pt:"Modelos de dados e linguagens de consulta",
+                comment:"Relacional, documento ou grafo? O capítulo compara os três modelos sem torcida: o relacional vence em junções e normalização; o documento vence quando os dados nascem juntos e são lidos juntos; o grafo vence quando as relações são o centro da consulta. Kleppmann também mostra a diferença entre schema-on-write e schema-on-read e por que linguagens declarativas (SQL) envelhecem melhor que as imperativas.",
+                teaching:"Modele os dados pela forma como eles são acessados: o modelo certo é o que torna a consulta mais frequente simples e barata.",
+                clouds:["AWS Aurora e RDS para o relacional; DynamoDB para documento/chave-valor em escala; Neptune para grafos.",
+                        "Azure SQL Database para o relacional; Cosmos DB cobre documento, chave-valor e grafo (Gremlin) no mesmo serviço.",
+                        "Google Cloud SQL e Spanner para o relacional; Firestore e Bigtable para documento e coluna larga."],
+                interview:"“Você usaria SQL ou NoSQL para este sistema?” — a resposta forte compara padrões de acesso, junções e consistência. A resposta fraca escolhe pelo hype." },
+              { n:3, t:"Storage and Retrieval", pt:"Armazenamento e recuperação",
+                comment:"Aqui o livro abre o capô do banco de dados: como LSM-trees e SSTables otimizam escrita, como B-trees otimizam leitura, para que servem WAL, índices secundários e por que bancos analíticos (OLAP) guardam dados em colunas enquanto os transacionais (OLTP) guardam em linhas. É o capítulo que explica por que “coloca um índice” tem custo e por que escrita rápida quase sempre cobra na leitura — ou o contrário.",
+                teaching:"Todo mecanismo de armazenamento é uma troca entre custo de escrita, custo de leitura e espaço em disco. Índice não é grátis: é uma estrutura que você paga para manter.",
+                clouds:["AWS EBS gp3 para o disco do OLTP; Redshift e Athena sobre S3 para o OLAP colunar.",
+                        "Azure Managed Disks para o transacional; Synapse Analytics para o analítico em larga escala.",
+                        "Google Persistent Disk para o OLTP; BigQuery como o exemplo clássico de armazenamento colunar serverless."],
+                interview:"“Por que a consulta ficou lenta depois que a tabela cresceu?” — fale de índice, seletividade, leitura sequencial versus aleatória e do custo de manter índices em escrita pesada." },
+              { n:4, t:"Encoding and Evolution", pt:"Codificação e evolução",
+                comment:"Sistemas vivos mudam: campos novos aparecem, consumidores antigos continuam rodando, e deploy não acontece em todo lugar ao mesmo tempo. O capítulo compara JSON, Protobuf, Thrift e Avro pelo que realmente importa em produção — compatibilidade para frente e para trás — e mostra como dados fluem entre banco, serviços e filas sem quebrar quem ainda não atualizou.",
+                teaching:"Evolução de schema é contrato: quem produz e quem consome precisam tolerar a versão um do outro, nos dois sentidos.",
+                clouds:["AWS Glue Schema Registry valida e versiona schemas de eventos no Kinesis e no MSK.",
+                        "Azure Schema Registry, no Event Hubs, faz o mesmo papel para eventos em Avro e JSON Schema.",
+                        "Google Pub/Sub com schemas versionados rejeita mensagem fora do contrato antes de ela envenenar o consumidor."],
+                interview:"“Como você muda o formato de um evento sem derrubar os consumidores?” — compatibilidade para frente e para trás, campos opcionais com padrão e deploy em etapas." }
+            ]},
+            { name:"Parte II · Dados distribuídos", chapters:[
+              { n:5, t:"Replication", pt:"Replicação",
+                comment:"Copiar dados para várias máquinas compra disponibilidade e proximidade do usuário — e cobra em consistência. O capítulo percorre líder-seguidores, multi-líder e replicação sem líder, e cataloga as anomalias do atraso de replicação: ler a própria escrita e não vê-la, ver o tempo andar para trás, quóruns de leitura e escrita. É a base para entender qualquer banco multi-região.",
+                teaching:"Replicação assíncrona significa aceitar janelas em que réplicas discordam. O trabalho do arquiteto é decidir onde essa discordância é tolerável — e onde não é.",
+                clouds:["AWS RDS Multi-AZ e réplicas de leitura; DynamoDB Global Tables replica entre regiões com conflito resolvido por último a escrever.",
+                        "Azure SQL com geo-replicação ativa; Cosmos DB multi-região com níveis de consistência configuráveis.",
+                        "Google Cloud SQL com alta disponibilidade regional; Spanner replica entre regiões mantendo consistência forte."],
+                interview:"“O usuário atualizou o perfil e a tela mostrou o dado antigo. O que aconteceu?” — atraso de replicação. A correção: ler do líder, read-your-writes ou consistência de sessão." },
+              { n:6, t:"Partitioning", pt:"Particionamento",
+                comment:"Quando um nó só não basta, os dados são fatiados entre máquinas — por faixa de chave ou por hash. O capítulo mostra o preço: consultas que viram varredura em todas as partições, índices secundários locais versus globais, rebalanceamento sem downtime e o pesadelo da hot partition, quando uma celebridade (ou um tenant gigante) concentra a carga numa fatia só.",
+                teaching:"A chave de partição é uma decisão de arquitetura disfarçada de detalhe: ela define o que escala, o que fica lento e o que quebra no pico.",
+                clouds:["AWS DynamoDB: a partition key distribui a carga; chave mal escolhida vira throttling mesmo com capacidade sobrando.",
+                        "Azure Cosmos DB: a partition key define também o teto de RU/s por partição lógica.",
+                        "Google Bigtable ordena pela row key (faixa); Spanner fatia e rebalanceia splits automaticamente."],
+                interview:"“Como você escolheria a chave de partição deste sistema?” — cardinalidade, distribuição de acesso, consultas mais frequentes e o que acontece com o maior cliente." },
+              { n:7, t:"Transactions", pt:"Transações",
+                comment:"Kleppmann desmistifica o ACID letra por letra e sobe a escada dos níveis de isolamento: read committed, snapshot isolation, serializável. Com exemplos que ficam na memória — os dois médicos de plantão, a reserva duplicada, o saldo que some — ele mostra anomalias como write skew e por que “usamos transações” não significa automaticamente “estamos corretos”.",
+                teaching:"Transação é ferramenta de correção com custo de desempenho: escolha o nível de isolamento pela anomalia que o seu negócio não pode tolerar, não pelo padrão do banco.",
+                clouds:["AWS Aurora e RDS expõem os níveis clássicos de isolamento; DynamoDB oferece transações ACID entre itens.",
+                        "Azure SQL Database trabalha com snapshot isolation e os níveis ANSI configuráveis por sessão.",
+                        "Google Cloud SQL segue o modelo relacional; Spanner entrega consistência externa, o degrau mais forte da escada."],
+                interview:"“Dois usuários reservando o último assento ao mesmo tempo: como você evita a venda dupla?” — isolamento, lock, restrição única ou escrita condicional; o importante é nomear a anomalia." },
+              { n:8, t:"The Trouble with Distributed Systems", pt:"O problema com sistemas distribuídos",
+                comment:"O capítulo mais humilde do livro: em sistema distribuído, falha é parcial — a rede atrasa, o relógio mente, o processo pausa no garbage collector e acorda achando que ainda é o líder. Timeout não diz se a operação aconteceu; diz apenas que você não sabe. Daí nascem idempotência, fencing tokens e a regra de que a verdade é definida por quórum, não por um nó confiante.",
+                teaching:"Em sistema distribuído, “não respondeu” não significa “não aconteceu”. Projete cada operação para poder ser repetida sem duplicar o efeito.",
+                clouds:["AWS: zonas de disponibilidade isolam falhas; SQS entrega pelo menos uma vez — consumidor idempotente é obrigatório.",
+                        "Azure: zonas e regiões com failover; Service Bus também exige deduplicação e idempotência no consumidor.",
+                        "Google Cloud: zonas independentes por região; Pub/Sub entrega pelo menos uma vez, com chave de ordenação opcional."],
+                interview:"“O retry da cobrança pode cobrar duas vezes?” — timeout ambíguo, chave de idempotência e fencing: é aqui que o candidato sênior se separa do júnior." },
+              { n:9, t:"Consistency and Consensus", pt:"Consistência e consenso",
+                comment:"Linearizabilidade, ordenação causal, consenso com Paxos e Raft, eleição de líder e a diferença entre commit em duas fases e consenso de verdade. O capítulo fecha a parte distribuída mostrando que consistência forte é possível — ela só cobra latência e disponibilidade, e por isso deve ser comprada pontualmente, onde o negócio exige, e não no sistema inteiro por reflexo.",
+                teaching:"Consistência forte é uma compra local: pague por ela nas operações que exigem uma única verdade, e deixe o resto fluir com consistência eventual.",
+                clouds:["AWS DynamoDB oferece leitura fortemente consistente opcional, cobrando o dobro de capacidade de leitura.",
+                        "Azure Cosmos DB expõe cinco níveis de consistência, de forte a eventual, por conta ou por requisição.",
+                        "Google Spanner usa TrueTime para consistência externa global; Firestore entrega consistência forte nas consultas."],
+                interview:"“Onde este sistema precisa de consistência forte?” — a resposta boa aponta operações específicas (saldo, estoque, reserva) e aceita eventual no resto, com o custo explicado." }
+            ]},
+            { name:"Parte III · Dados derivados", chapters:[
+              { n:10, t:"Batch Processing", pt:"Processamento em lote",
+                comment:"Do pipe do Unix ao MapReduce e aos motores de dataflow, o capítulo mostra o batch como a arte de transformar grandes volumes com entrada e saída imutáveis: se der errado, roda de novo. Joins distribuídos, ordenação externa e a ideia de que reprocessar o passado é um recurso — não um acidente — preparam o terreno para tudo que hoje chamamos de plataforma de dados.",
+                teaching:"Saída imutável e reprocessável transforma erro em inconveniente, não em desastre: você corrige o código e roda o lote outra vez.",
+                clouds:["AWS Glue e EMR processam o lago no S3; Athena consulta o resultado sem servidor.",
+                        "Azure Data Factory orquestra e Synapse (Spark) processa os lotes sobre o Data Lake Storage.",
+                        "Google Dataproc e Dataflow em modo batch; BigQuery absorve boa parte do trabalho analítico."],
+                interview:"“Relatório diário sobre 10 TB, e o mês passado precisa ser recalculado. Como você desenha?” — particionamento por data, idempotência do lote e reprocessamento sem efeito colateral." },
+              { n:11, t:"Stream Processing", pt:"Processamento de streams",
+                comment:"Se batch é dado em repouso, stream é dado em movimento: eventos, change data capture, logs como fonte de verdade, janelas de tempo, joins entre fluxos e a verdade sobre “exactly-once” — que na prática é at-least-once mais idempotência, ou transação entre entrada e saída. O capítulo conecta fila, banco e processamento numa visão só: tudo é log.",
+                teaching:"Evento é fato que já aconteceu: quem guarda o log de eventos consegue reconstruir qualquer estado derivado, a qualquer momento.",
+                clouds:["AWS Kinesis ou MSK (Kafka) como log; Managed Service for Apache Flink processa com estado e janelas.",
+                        "Azure Event Hubs ingere o fluxo; Stream Analytics processa com janelas e joins temporais.",
+                        "Google Pub/Sub ingere; Dataflow processa em streaming com watermarks para eventos atrasados."],
+                interview:"“Dashboard em tempo real com eventos atrasados e duplicados: como você trata?” — tempo do evento versus tempo de processamento, watermark, deduplicação e janela com tolerância." },
+              { n:12, t:"The Future of Data Systems", pt:"O futuro dos sistemas de dados",
+                comment:"O fecho do livro amarra a tese: sistemas modernos são compostos de dados derivados — índices, caches, visões materializadas, modelos — alimentados por um log de verdade. Kleppmann discute “desmontar” o banco de dados em peças especializadas, sincronização entre sistemas e, com rara franqueza para um livro técnico, ética: privacidade, consentimento e o poder que concentramos ao coletar dados de todo mundo.",
+                teaching:"Separe a fonte da verdade dos dados derivados: o que pode ser reconstruído não precisa ser protegido como se fosse insubstituível.",
+                clouds:["AWS DMS faz CDC do banco transacional para o lago; Lake Formation governa quem acessa o quê.",
+                        "Azure Data Factory move e transforma; Microsoft Purview cataloga e governa os dados.",
+                        "Google Datastream replica mudanças em tempo real para o BigQuery; Dataplex organiza a governança."],
+                interview:"“Como você desenharia nossa plataforma de dados para evoluir por cinco anos?” — fonte da verdade, derivados reconstruíveis, contratos de schema e governança desde o primeiro dia." }
+            ]}
+          ],
+          lessons: [
+            "Não existe “o melhor banco de dados”: existe o trade-off que o seu sistema aguenta pagar.",
+            "Descreva a carga com parâmetros e meça latência por percentis (p95, p99) — a média esconde exatamente quem sofre.",
+            "Modele os dados pela consulta mais frequente: o modelo certo torna o acesso comum simples e barato.",
+            "Índice não é grátis: toda estrutura que acelera a leitura cobra na escrita e no disco.",
+            "Replicação compra disponibilidade e proximidade, e cobra em consistência — decida onde a discordância entre réplicas é tolerável.",
+            "A chave de partição é arquitetura, não detalhe: ela decide o que escala e onde nasce a hot partition.",
+            "Transação é ferramenta de correção com custo: escolha o isolamento pela anomalia que o negócio não tolera, não pelo padrão do banco.",
+            "“Não respondeu” não significa “não aconteceu”: toda operação distribuída precisa poder ser repetida sem duplicar o efeito.",
+            "Consistência forte se compra pontualmente, onde existe uma única verdade; no resto, consistência eventual bem desenhada vence.",
+            "Guarde a fonte da verdade como log de eventos e trate o resto como dado derivado: o que pode ser reconstruído pode ser corrigido."
+          ]
+        }
+      };
+
       var ACTIVE_IDX = 12; /* livro 13: Designing Data-Intensive Applications */
       var state = { query:"", cat:"Todos" };
       var grid = document.getElementById("grid");
@@ -635,8 +833,8 @@
               '<span class="tag" style="--c:' + CATEGORIES[b.cat] + '">' + esc(b.cat) + ' · ' + b.year + '</span>' +
               '<h2>' + esc(b.title) + '</h2>' +
               '<span class="author">por ' + esc(b.author) + '</span>' +
-              '<span class="desc">' + esc(b.short) + ' Resumo completo, principais aprendizados e para quem é indicado, já disponíveis — e o videocast comentando capítulo a capítulo vem aí.</span>' +
-              '<span class="featured-cta">Abrir o livro <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>' +
+              '<span class="desc">' + esc(b.short) + ' Resenha completa, os 12 capítulos comentados com exemplo nas três nuvens e as Lições que ficam, prontas para copiar.</span>' +
+              '<span class="featured-cta">Abrir a resenha e os capítulos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>' +
             '</span></button>';
         document.getElementById("featuredCard").addEventListener("click", function(){ openBook(ACTIVE_IDX); });
       }
@@ -656,7 +854,7 @@
             ? '<span class="avail-badge">Disponível</span>'
             : '<span class="soon-badge">Em breve</span>';
           var foot = active
-            ? '<span class="more">Ver detalhes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>'
+            ? '<span class="more">Resenha e capítulos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>'
             : '<span class="more soon-text">Em breve</span>';
           return head +
             coverHTML(b, badge) +
@@ -688,13 +886,113 @@
         }).join("");
       }
 
+      var COPY_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
+      var CHECK_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+      var CHEV_ICON = '<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
+      var CLOUD_NAMES = ["AWS", "Azure", "Google Cloud"];
+      var CLOUD_CLASSES = ["aws", "azure", "gcp"];
+
+      function chapterHTML(ch, open){
+        return '<div class="chapter' + (open ? " open" : "") + '">' +
+          '<button type="button" class="chapter-head" aria-expanded="' + open + '" ' +
+            'aria-label="Capítulo ' + ch.n + ': ' + esc(ch.pt) + '">' +
+            '<span class="chapter-num">' + ch.n + '</span>' +
+            '<span class="chapter-titles"><b>' + esc(ch.pt) + '</b><span>' + esc(ch.t) + '</span></span>' +
+            CHEV_ICON +
+          '</button>' +
+          '<div class="chapter-panel">' +
+            '<h4>Comentário do clube</h4><p>' + esc(ch.comment) + '</p>' +
+            '<h4>Ensinamento do capítulo</h4><div class="teaching"><p>' + esc(ch.teaching) + '</p></div>' +
+            '<h4>Nas três nuvens</h4><div class="clouds">' +
+              ch.clouds.map(function(text, i){
+                return '<div class="cloud-row"><span class="cloud-name ' + CLOUD_CLASSES[i] + '">' +
+                  CLOUD_NAMES[i] + '</span><p>' + esc(text) + '</p></div>';
+              }).join("") +
+            '</div>' +
+            '<h4>Como cai na entrevista</h4><p>' + esc(ch.interview) + '</p>' +
+          '</div></div>';
+      }
+
+      function copyText(text, btn, statusEl){
+        function done(ok){
+          if (!btn) return;
+          var original = btn.innerHTML;
+          btn.classList.toggle("copied", ok);
+          btn.innerHTML = ok ? CHECK_ICON + "Copiado" : "Não foi possível copiar";
+          if (statusEl) statusEl.textContent = ok ? "Pronto para colar onde quiser." : "Selecione o texto e copie manualmente.";
+          setTimeout(function(){
+            btn.classList.remove("copied");
+            btn.innerHTML = original;
+            if (statusEl) statusEl.textContent = "";
+          }, 2200);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ fallback(); });
+        } else { fallback(); }
+        function fallback(){
+          var ta = document.createElement("textarea");
+          ta.value = text;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          var ok = false;
+          try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+          document.body.removeChild(ta);
+          done(ok);
+        }
+      }
+
       function openBook(idx){
         if (idx !== ACTIVE_IDX) return; /* demais livros: em breve */
         var b = BOOKS[idx];
+        var d = BOOK_DETAILS[idx];
+        var totalChapters = d ? d.parts.reduce(function(sum, p){ return sum + p.chapters.length; }, 0) : 0;
+
+        var reviewHTML = d
+          ? '<h3>Resenha do clube</h3><div class="review">' +
+              d.review.map(function(p){ return "<p>" + esc(p) + "</p>"; }).join("") + '</div>'
+          : '<h3>Resenha do clube</h3><p>' + esc(b.full) + '</p>';
+
+        var chaptersHTML = "";
+        if (d) {
+          var first = true;
+          chaptersHTML =
+            '<div class="section-head"><h3>Capítulos comentados · ' + totalChapters + '</h3>' +
+            '<button type="button" class="ghost-btn" id="toggleChapters">Expandir todos</button></div>' +
+            d.parts.map(function(part){
+              return '<p class="part-label">' + esc(part.name) + '</p>' +
+                part.chapters.map(function(ch){
+                  var html = chapterHTML(ch, first);
+                  first = false;
+                  return html;
+                }).join("");
+            }).join("");
+        }
+
+        var lessonsHTML = "";
+        if (d) {
+          lessonsHTML =
+            '<div class="section-head"><h3>Lições que ficam</h3></div>' +
+            '<p>Os ensinamentos do livro que vale guardar — copie uma a uma ou leve todas de uma vez para as suas anotações.</p>' +
+            '<div class="lessons">' +
+              d.lessons.map(function(lesson, i){
+                return '<div class="lesson"><span class="lesson-num">' + String(i + 1).padStart(2, "0") + '</span>' +
+                  '<p>' + esc(lesson) + '</p>' +
+                  '<button type="button" class="copy-btn" data-copy-lesson="' + i + '" ' +
+                    'aria-label="Copiar a lição ' + (i + 1) + '">' + COPY_ICON + 'Copiar</button></div>';
+              }).join("") +
+            '</div>' +
+            '<button type="button" class="copy-all" id="copyAllLessons">' + COPY_ICON +
+              'Copiar todas as lições</button>' +
+            '<span class="copy-status" id="copyStatus" aria-live="polite"></span>';
+        }
+
         modalContent.innerHTML =
           coverHTML(b) +
           '<div class="modal-body">' +
-            '<button type="button" class="modal-close" id="modalClose" aria-label="Fechar detalhes">✕</button>' +
+            '<button type="button" class="modal-close" id="modalClose" aria-label="Fechar">✕</button>' +
             '<span class="tag" style="--c:' + CATEGORIES[b.cat] + '">' + esc(b.cat) + '</span>' +
             '<h2 id="modalTitle">' + esc(b.title) + '</h2>' +
             '<p class="modal-author">por ' + esc(b.author) + '</p>' +
@@ -702,18 +1000,60 @@
               '<span class="pill">Tema: <b>' + esc(b.cat) + '</b></span>' +
               '<span class="pill">Publicado em <b>' + b.year + '</b></span>' +
               '<span class="pill">Posição na estante: <b>#' + String(idx + 1).padStart(2,"0") + '</b></span>' +
+              (d ? '<span class="pill"><b>' + totalChapters + '</b> capítulos comentados</span>' +
+                   '<span class="pill"><b>' + d.lessons.length + '</b> lições que ficam</span>' : '') +
             '</div>' +
-            '<h3>Resumo completo</h3><p>' + esc(b.full) + '</p>' +
-            '<h3>Principais aprendizados</h3>' +
-            '<ul class="learn">' + b.learn.map(function(item){ return "<li>" + esc(item) + "</li>"; }).join("") + '</ul>' +
+            reviewHTML +
             '<h3>Para quem é indicado</h3>' +
             '<div class="audience"><p>' + esc(b.audience) + '</p></div>' +
+            chaptersHTML +
+            lessonsHTML +
             '<h3>Videocast do clube</h3>' +
-            '<div class="audience"><p>Em breve no Rosetta Book: episódios em vídeo comentando os ensinamentos de cada capítulo deste livro, um a um.</p></div>' +
+            '<div class="audience"><p>Em breve no Rosetta Book: Rose e Peter comentando os ensinamentos de cada capítulo deste livro em vídeo, um episódio por capítulo — direto ao ponto, sem repetir a história da Pedra de Roseta.</p></div>' +
           '</div>';
+
         if (!dialog.open) dialog.showModal();
+        modalContent.scrollTop = 0;
         document.getElementById("modalClose").addEventListener("click", function(){ dialog.close(); });
         document.getElementById("modalClose").focus();
+
+        modalContent.querySelectorAll(".chapter-head").forEach(function(head){
+          head.addEventListener("click", function(){
+            var chapter = head.parentElement;
+            var open = chapter.classList.toggle("open");
+            head.setAttribute("aria-expanded", open);
+          });
+        });
+
+        var toggleBtn = document.getElementById("toggleChapters");
+        if (toggleBtn) {
+          toggleBtn.addEventListener("click", function(){
+            var chapters = modalContent.querySelectorAll(".chapter");
+            var anyClosed = Array.prototype.some.call(chapters, function(c){
+              return !c.classList.contains("open");
+            });
+            chapters.forEach(function(c){
+              c.classList.toggle("open", anyClosed);
+              c.querySelector(".chapter-head").setAttribute("aria-expanded", anyClosed);
+            });
+            toggleBtn.textContent = anyClosed ? "Recolher todos" : "Expandir todos";
+          });
+        }
+
+        if (d) {
+          modalContent.querySelectorAll("[data-copy-lesson]").forEach(function(btn){
+            btn.addEventListener("click", function(){
+              var lesson = d.lessons[Number(btn.dataset.copyLesson)];
+              copyText(lesson, btn, document.getElementById("copyStatus"));
+            });
+          });
+          document.getElementById("copyAllLessons").addEventListener("click", function(){
+            var text = "Lições que ficam — " + b.title + " (" + b.author + ")\n\n" +
+              d.lessons.map(function(lesson, i){ return (i + 1) + ". " + lesson; }).join("\n") +
+              "\n\nRosetta Book — o clube do livro da família Rosetta";
+            copyText(text, this, document.getElementById("copyStatus"));
+          });
+        }
       }
 
       grid.addEventListener("click", function(e){
