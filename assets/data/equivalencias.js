@@ -1,4 +1,4 @@
-/* Rosetta Cloud — dados (v2.67). Script clássico carregado antes do script principal do index.html; define os mesmos globais de antes, sem módulos/framework/backend. */
+/* Rosetta Cloud — dados (v2.68). Script clássico carregado antes do script principal do index.html; define os mesmos globais de antes, sem módulos/framework/backend. */
 var LESSONS=[
 {
  cat:"Containers", title:"Kubernetes gerenciado", concept:"Rodar containers sem cuidar do plano de controle",
