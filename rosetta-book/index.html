@@ -307,12 +307,7 @@
         border-radius:12px;padding:13px 16px;
       }
       .teaching p{color:#f3e5c3;font-weight:600}
-      .clouds{display:grid;gap:8px;margin-top:2px}
-      .cloud-row{display:grid;grid-template-columns:118px 1fr;gap:12px;align-items:baseline}
-      .cloud-name{font-family:"IBM Plex Mono",monospace;font-size:.8rem;font-weight:600;white-space:nowrap}
-      .cloud-name.aws{color:#fbbf24}.cloud-name.azure{color:#38bdf8}.cloud-name.gcp{color:#4ade80}
-      .cloud-row p{font-size:.96rem}
-      .interview-q{font-style:italic;color:#e6ebf7}
+      .reflection-q{font-style:italic;color:#e6ebf7}
       .lessons{display:grid;gap:10px;margin-top:14px}
       .lesson{
         display:flex;gap:14px;align-items:flex-start;background:var(--panel);
@@ -358,7 +353,6 @@
         .modal-body{padding:22px 18px 30px}
         .chapter-panel{padding:4px 16px 18px}
         .chapter-head{padding:14px 14px;gap:11px}
-        .cloud-row{grid-template-columns:1fr;gap:2px}
         .lesson{flex-wrap:wrap;padding:14px 15px}
         .lesson p{flex:1 1 calc(100% - 40px)}
         .copy-btn{margin-left:34px}
@@ -378,7 +372,7 @@
       <header class="hero">
         <div class="shelf-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
         <h1>Rosetta <span class="hl">Book</span></h1>
-        <p class="subtitle">O clube do livro da família Rosetta, agora de todas as áreas do conhecimento: engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e, agora, inteligência artificial — com resenha, comentários capítulo a capítulo e as lições que ficam de cada obra. A área nova estreia com <b>Nexus</b>, de Yuval Noah Harari: o livro para entender a era da IA, venha você de qualquer área.</p>
+        <p class="subtitle">O clube do livro da família Rosetta, agora de todas as áreas do conhecimento: engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e, agora, inteligência artificial — com resenha, comentários capítulo a capítulo e as lições que ficam de cada obra. Os ensinamentos são agnósticos e abrangentes: valem para qualquer ferramenta, empresa, área do conhecimento e momento da vida — não ficam presos a um fornecedor, a uma tecnologia ou a uma situação só. A área nova estreia com <b>Nexus</b>, de Yuval Noah Harari: o livro para entender a era da IA, venha você de qualquer área.</p>
         <div class="stats" aria-label="Resumo do Rosetta Book">
           <span><b>55</b> livros na estante</span>
           <span><b>15</b> temas</span>
@@ -409,7 +403,7 @@
       </main>
 
       <footer>
-        <p>O Rosetta Book é o clube do livro da família Rosetta. A estante nasceu com 20 clássicos de engenharia de software e agora abre para todas as áreas do conhecimento: ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e inteligência artificial, com 5 livros em cada área nova. A área de IA estreia com Nexus, de Yuval Noah Harari, o livro recomendado para chamar a atenção de qualquer área nestes tempos de inteligência artificial. Já estão completos Designing Data-Intensive Applications, Meditações, Essencialismo e Nexus — resenha, capítulos comentados e as Lições que ficam para copiar e guardar. Os demais chegam um a um, no mesmo formato, e o videocast comentando capítulo a capítulo vem aí.</p>
+        <p>O Rosetta Book é o clube do livro da família Rosetta. A estante nasceu com 20 clássicos de engenharia de software e agora abre para todas as áreas do conhecimento: ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e inteligência artificial, com 5 livros em cada área nova. A área de IA estreia com Nexus, de Yuval Noah Harari, o livro recomendado para chamar a atenção de qualquer área nestes tempos de inteligência artificial. Já estão completos Designing Data-Intensive Applications, Meditações, Essencialismo e Nexus — resenha, capítulos comentados com ensinamento, aplicação prática em qualquer contexto e uma pergunta para refletir, além das Lições que ficam para copiar e guardar. Tudo de forma agnóstica e abrangente, para o aprendizado servir muito além de uma ferramenta ou de um momento específico. Os demais chegam um a um, no mesmo formato, e o videocast comentando capítulo a capítulo vem aí.</p>
       </footer>
     </div>
 
@@ -500,7 +494,7 @@
             "Os 23 padrões clássicos e quando cada um se aplica",
             "Padrões são vocabulário de design, não código para copiar"
           ],
-          audience:"Desenvolvedores orientados a objetos que querem entender a origem dos padrões citados em entrevistas, frameworks e revisões de código."
+          audience:"Desenvolvedores orientados a objetos que querem entender a origem dos padrões que aparecem em frameworks, bibliotecas e revisões de código — e reconhecer quando um padrão ajuda e quando só complica."
         },
         {
           title:"Domain-Driven Design", author:"Eric Evans", cat:"DDD", year:2003,
@@ -597,14 +591,14 @@
           title:"Designing Data-Intensive Applications", author:"Martin Kleppmann", cat:"Dados", year:2017,
           c1:"#0369a1", c2:"#082f49", motif:"rings",
           short:"O livro do javali: replicação, particionamento, transações e os trade-offs por trás de todo sistema de dados.",
-          full:"Conhecido como DDIA, é provavelmente o livro técnico mais influente da última década. Kleppmann disseca como bancos de dados e sistemas distribuídos realmente funcionam por dentro: modelos de dados, mecanismos de armazenamento, replicação, particionamento, transações, consenso e processamento de streams. Com rigor e clareza raros, ele dá ao leitor o modelo mental para escolher tecnologias de dados pelos trade-offs certos — e para brilhar em entrevistas de system design.",
+          full:"Conhecido como DDIA, é provavelmente o livro técnico mais influente da última década. Kleppmann disseca como bancos de dados e sistemas distribuídos realmente funcionam por dentro: modelos de dados, mecanismos de armazenamento, replicação, particionamento, transações, consenso e processamento de streams. Com rigor e clareza raros, ele dá ao leitor um modelo mental duradouro para escolher tecnologias de dados pelos trade-offs certos, em qualquer empresa, ferramenta ou escala.",
           learn:[
             "Confiabilidade, escalabilidade e manutenibilidade guiam o design de dados",
             "Replicação e particionamento sempre trocam consistência por disponibilidade ou latência",
             "Transações e isolamento têm níveis com garantias e custos bem diferentes",
             "Sistemas orientados a eventos e logs unificam dados em movimento e em repouso"
           ],
-          audience:"Engenheiros de backend e dados, e quem se prepara para entrevistas de arquitetura de sistemas em escala."
+          audience:"Engenheiros, arquitetos, cientistas de dados, líderes técnicos e qualquer pessoa curiosa sobre como os sistemas que usamos todos os dias guardam, copiam e processam informação em escala."
         },
         {
           title:"Patterns of Enterprise Application Architecture", author:"Martin Fowler", cat:"Arquitetura", year:2002,
@@ -649,14 +643,14 @@
           title:"Introduction to Algorithms", author:"Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest e Clifford Stein", cat:"Algoritmos", year:1990,
           c1:"#2563eb", c2:"#111c3f", motif:"grid",
           short:"O CLRS: o livro-texto de algoritmos das universidades do mundo todo, da ordenação aos grafos e NP-completude.",
-          full:"Conhecido pelas iniciais dos autores, o CLRS é o texto padrão dos cursos de algoritmos: análise assintótica, divisão e conquista, programação dinâmica, algoritmos gulosos, grafos, fluxo em redes e NP-completude, tudo com pseudocódigo claro e provas acessíveis. É ao mesmo tempo livro de estudo para entrevistas técnicas e referência de consulta para problemas reais de desempenho.",
+          full:"Conhecido pelas iniciais dos autores, o CLRS é o texto padrão dos cursos de algoritmos: análise assintótica, divisão e conquista, programação dinâmica, algoritmos gulosos, grafos, fluxo em redes e NP-completude, tudo com pseudocódigo claro e provas acessíveis. É ao mesmo tempo livro de estudo, referência de consulta para problemas reais de desempenho e base para pensar com rigor sobre qualquer problema computacional.",
           learn:[
             "Notação assintótica para comparar algoritmos sem depender de máquina",
             "Divisão e conquista, programação dinâmica e gulosos como caixa de ferramentas",
             "Grafos: busca, caminhos mínimos, fluxo máximo e seus usos",
             "Reconhecer problemas NP-completos antes de perder semanas neles"
           ],
-          audience:"Estudantes de computação e profissionais se preparando para entrevistas técnicas ou resolvendo problemas de desempenho."
+          audience:"Estudantes de computação, profissionais de qualquer área que lidam com problemas de desempenho e curiosos que querem a base matemática e prática dos algoritmos."
         },
         {
           title:"Release It!", author:"Michael T. Nygard", cat:"Arquitetura", year:2007,
@@ -797,98 +791,74 @@
           review: [
             "Conhecido como DDIA — ou “o livro do javali”, pela capa —, Designing Data-Intensive Applications é provavelmente o livro técnico mais influente da última década. Martin Kleppmann disseca como bancos de dados e sistemas distribuídos realmente funcionam por dentro: modelos de dados, mecanismos de armazenamento, replicação, particionamento, transações, consenso e processamento de batch e de stream. Não é um manual de uma ferramenta específica: é o mapa dos trade-offs que existem por baixo de todas elas.",
             "A força do livro está no método. Cada capítulo apresenta um problema real, mostra as soluções que a indústria inventou, compara os custos de cada uma com honestidade e só então tira a conclusão. Kleppmann não vende bala de prata: replicação compra disponibilidade cobrando consistência; particionamento compra escala cobrando simplicidade de consulta; transação forte compra correção cobrando latência. Quem termina o livro para de perguntar “qual banco é o melhor?” e passa a perguntar “qual trade-off o meu sistema aguenta?”.",
-            "Não é leitura leve — são mais de 600 páginas densas, com referências acadêmicas de verdade. Mas é leitura que se paga: o vocabulário que ele ensina (quórum, linearizabilidade, write skew, hot partition, dado derivado) é exatamente o vocabulário das entrevistas de system design e das decisões sérias de arquitetura. Nossa recomendação no clube: leia na ordem, um capítulo por vez, e volte aos capítulos 5 a 9 sempre que um sistema distribuído seu se comportar de um jeito estranho. Quase sempre, a explicação está lá."
+            "Não é leitura leve — são mais de 600 páginas densas, com referências acadêmicas de verdade. Mas é leitura que se paga: o vocabulário que ele ensina (quórum, linearizabilidade, write skew, hot partition, dado derivado) é o vocabulário das decisões sérias sobre dados — em bancos, hospitais, comércios, governos, plataformas digitais e qualquer sistema do qual pessoas dependem. Nossa recomendação no clube: leia na ordem, um capítulo por vez, e volte aos capítulos 5 a 9 sempre que um sistema distribuído seu se comportar de um jeito estranho. Quase sempre, a explicação está lá."
           ],
           parts: [
             { name:"Parte I · Fundamentos dos sistemas de dados", chapters:[
               { n:1, t:"Reliable, Scalable, and Maintainable Applications", pt:"Aplicações confiáveis, escaláveis e fáceis de manter",
                 comment:"Kleppmann abre o livro separando três qualidades que costumam ser confundidas: confiabilidade (funcionar mesmo quando algo falha), escalabilidade (aguentar o crescimento da carga) e manutenibilidade (continuar fácil de mudar). O capítulo também ensina a descrever carga com parâmetros concretos — requisições por segundo, proporção de leitura e escrita, tamanho dos dados — e a medir desempenho por percentis (p95, p99), não por média, porque é a cauda lenta que o usuário sente.",
                 teaching:"Escalabilidade não é um número: é a resposta do sistema a um parâmetro de carga que você precisa nomear antes de otimizar qualquer coisa.",
-                clouds:["AWS CloudWatch para percentis de latência e Auto Scaling reagindo à carga medida, não ao achismo.",
-                        "Azure Monitor e Application Insights para enxergar a cauda lenta; Virtual Machine Scale Sets para crescer com a demanda.",
-                        "Google Cloud Monitoring e Managed Instance Groups (ou Cloud Run) com escala automática guiada por métricas."],
-                interview:"“Como você sabe se o sistema aguenta a Black Friday?” — responda nomeando os parâmetros de carga, os percentis que vai observar e onde o sistema degrada primeiro. Quem responde só “coloco mais servidores” não leu este capítulo." },
+                practice:"Numa loja em dia de promoção, num hospital em plantão cheio ou num serviço público em dia de prazo final, a pergunta é a mesma: qual carga cresce, onde ela aperta primeiro e quem sente a lentidão? Meça percentis (p95, p99), não médias, e prepare a degradação graciosa antes do pico — vale para qualquer infraestrutura, própria ou contratada.",
+                reflection:"Onde uma média bonita está escondendo a experiência ruim de uma minoria — clientes, pacientes, alunos, cidadãos? Qual parâmetro de carga você ainda não nomeou?" },
               { n:2, t:"Data Models and Query Languages", pt:"Modelos de dados e linguagens de consulta",
                 comment:"Relacional, documento ou grafo? O capítulo compara os três modelos sem torcida: o relacional vence em junções e normalização; o documento vence quando os dados nascem juntos e são lidos juntos; o grafo vence quando as relações são o centro da consulta. Kleppmann também mostra a diferença entre schema-on-write e schema-on-read e por que linguagens declarativas (SQL) envelhecem melhor que as imperativas.",
                 teaching:"Modele os dados pela forma como eles são acessados: o modelo certo é o que torna a consulta mais frequente simples e barata.",
-                clouds:["AWS Aurora e RDS para o relacional; DynamoDB para documento/chave-valor em escala; Neptune para grafos.",
-                        "Azure SQL Database para o relacional; Cosmos DB cobre documento, chave-valor e grafo (Gremlin) no mesmo serviço.",
-                        "Google Cloud SQL e Spanner para o relacional; Firestore e Bigtable para documento e coluna larga."],
-                interview:"“Você usaria SQL ou NoSQL para este sistema?” — a resposta forte compara padrões de acesso, junções e consistência. A resposta fraca escolhe pelo hype." },
+                practice:"Um cadastro de clientes pede relações e relatórios cruzados; um prontuário ou um pedido completo pede o documento inteiro de uma vez; uma rede de amizades, rotas ou recomendações pede grafo. A escolha nasce do padrão de acesso, não da moda — e pode combinar modelos diferentes no mesmo sistema, cada um onde rende melhor.",
+                reflection:"Quais são as três perguntas que o seu sistema mais responde — e o modelo de dados atual torna essas perguntas simples ou sofridas?" },
               { n:3, t:"Storage and Retrieval", pt:"Armazenamento e recuperação",
                 comment:"Aqui o livro abre o capô do banco de dados: como LSM-trees e SSTables otimizam escrita, como B-trees otimizam leitura, para que servem WAL, índices secundários e por que bancos analíticos (OLAP) guardam dados em colunas enquanto os transacionais (OLTP) guardam em linhas. É o capítulo que explica por que “coloca um índice” tem custo e por que escrita rápida quase sempre cobra na leitura — ou o contrário.",
                 teaching:"Todo mecanismo de armazenamento é uma troca entre custo de escrita, custo de leitura e espaço em disco. Índice não é grátis: é uma estrutura que você paga para manter.",
-                clouds:["AWS EBS gp3 para o disco do OLTP; Redshift e Athena sobre S3 para o OLAP colunar.",
-                        "Azure Managed Disks para o transacional; Synapse Analytics para o analítico em larga escala.",
-                        "Google Persistent Disk para o OLTP; BigQuery como o exemplo clássico de armazenamento colunar serverless."],
-                interview:"“Por que a consulta ficou lenta depois que a tabela cresceu?” — fale de índice, seletividade, leitura sequencial versus aleatória e do custo de manter índices em escrita pesada." },
+                practice:"Um caixa de supermercado precisa gravar vendas sem parar; um relatório mensal precisa varrer milhões de linhas; uma busca precisa encontrar um registro entre bilhões. Cada uso pede uma estrutura de armazenamento diferente, e todo índice criado para acelerar uma consulta cobra seu preço em cada escrita.",
+                reflection:"Qual consulta lenta você tenta resolver “na força” quando o problema é a estrutura onde os dados moram? E quais índices você mantém sem saber quem os usa?" },
               { n:4, t:"Encoding and Evolution", pt:"Codificação e evolução",
                 comment:"Sistemas vivos mudam: campos novos aparecem, consumidores antigos continuam rodando, e deploy não acontece em todo lugar ao mesmo tempo. O capítulo compara JSON, Protobuf, Thrift e Avro pelo que realmente importa em produção — compatibilidade para frente e para trás — e mostra como dados fluem entre banco, serviços e filas sem quebrar quem ainda não atualizou.",
                 teaching:"Evolução de schema é contrato: quem produz e quem consome precisam tolerar a versão um do outro, nos dois sentidos.",
-                clouds:["AWS Glue Schema Registry valida e versiona schemas de eventos no Kinesis e no MSK.",
-                        "Azure Schema Registry, no Event Hubs, faz o mesmo papel para eventos em Avro e JSON Schema.",
-                        "Google Pub/Sub com schemas versionados rejeita mensagem fora do contrato antes de ela envenenar o consumidor."],
-                interview:"“Como você muda o formato de um evento sem derrubar os consumidores?” — compatibilidade para frente e para trás, campos opcionais com padrão e deploy em etapas." }
+                practice:"Um aplicativo antigo no celular de alguém, um parceiro que integra uma vez por ano, um arquivo guardado por uma década: todos precisam continuar entendendo os dados depois que o formato muda. Campos novos opcionais, valores padrão sensatos e tolerância ao desconhecido mantêm o sistema vivo enquanto ele evolui.",
+                reflection:"Se amanhã você mudasse o formato de uma informação importante, quem quebraria — e você saberia antes ou só depois?" }
             ]},
             { name:"Parte II · Dados distribuídos", chapters:[
               { n:5, t:"Replication", pt:"Replicação",
                 comment:"Copiar dados para várias máquinas compra disponibilidade e proximidade do usuário — e cobra em consistência. O capítulo percorre líder-seguidores, multi-líder e replicação sem líder, e cataloga as anomalias do atraso de replicação: ler a própria escrita e não vê-la, ver o tempo andar para trás, quóruns de leitura e escrita. É a base para entender qualquer banco multi-região.",
                 teaching:"Replicação assíncrona significa aceitar janelas em que réplicas discordam. O trabalho do arquiteto é decidir onde essa discordância é tolerável — e onde não é.",
-                clouds:["AWS RDS Multi-AZ e réplicas de leitura; DynamoDB Global Tables replica entre regiões com conflito resolvido por último a escrever.",
-                        "Azure SQL com geo-replicação ativa; Cosmos DB multi-região com níveis de consistência configuráveis.",
-                        "Google Cloud SQL com alta disponibilidade regional; Spanner replica entre regiões mantendo consistência forte."],
-                interview:"“O usuário atualizou o perfil e a tela mostrou o dado antigo. O que aconteceu?” — atraso de replicação. A correção: ler do líder, read-your-writes ou consistência de sessão." },
+                practice:"Saldo bancário, estoque de uma loja, agenda de um consultório, vaga numa turma: copiar a informação para perto de quem usa acelera e protege contra falhas, mas cria janelas em que cópias discordam. O desenho certo decide, caso a caso, onde a discordância é só um incômodo e onde ela vira prejuízo ou risco.",
+                reflection:"Em quais informações da sua vida ou do seu trabalho você aceita ver um dado de minutos atrás — e em quais isso seria inaceitável?" },
               { n:6, t:"Partitioning", pt:"Particionamento",
                 comment:"Quando um nó só não basta, os dados são fatiados entre máquinas — por faixa de chave ou por hash. O capítulo mostra o preço: consultas que viram varredura em todas as partições, índices secundários locais versus globais, rebalanceamento sem downtime e o pesadelo da hot partition, quando uma celebridade (ou um tenant gigante) concentra a carga numa fatia só.",
                 teaching:"A chave de partição é uma decisão de arquitetura disfarçada de detalhe: ela define o que escala, o que fica lento e o que quebra no pico.",
-                clouds:["AWS DynamoDB: a partition key distribui a carga; chave mal escolhida vira throttling mesmo com capacidade sobrando.",
-                        "Azure Cosmos DB: a partition key define também o teto de RU/s por partição lógica.",
-                        "Google Bigtable ordena pela row key (faixa); Spanner fatia e rebalanceia splits automaticamente."],
-                interview:"“Como você escolheria a chave de partição deste sistema?” — cardinalidade, distribuição de acesso, consultas mais frequentes e o que acontece com o maior cliente." },
+                practice:"Dividir por região, por cliente, por data ou por faixa de código: toda divisão cria um “maior pedaço” que pode concentrar a carga — a cidade grande, o cliente gigante, o dia de pico. Particionar bem é antecipar esse desequilíbrio, não descobrir no dia em que ele derruba o serviço.",
+                reflection:"Quem é o “maior cliente” do seu sistema — a pessoa, a cidade ou o dia que concentra tudo — e o que acontece quando ele aparece de uma vez?" },
               { n:7, t:"Transactions", pt:"Transações",
                 comment:"Kleppmann desmistifica o ACID letra por letra e sobe a escada dos níveis de isolamento: read committed, snapshot isolation, serializável. Com exemplos que ficam na memória — os dois médicos de plantão, a reserva duplicada, o saldo que some — ele mostra anomalias como write skew e por que “usamos transações” não significa automaticamente “estamos corretos”.",
                 teaching:"Transação é ferramenta de correção com custo de desempenho: escolha o nível de isolamento pela anomalia que o seu negócio não pode tolerar, não pelo padrão do banco.",
-                clouds:["AWS Aurora e RDS expõem os níveis clássicos de isolamento; DynamoDB oferece transações ACID entre itens.",
-                        "Azure SQL Database trabalha com snapshot isolation e os níveis ANSI configuráveis por sessão.",
-                        "Google Cloud SQL segue o modelo relacional; Spanner entrega consistência externa, o degrau mais forte da escada."],
-                interview:"“Dois usuários reservando o último assento ao mesmo tempo: como você evita a venda dupla?” — isolamento, lock, restrição única ou escrita condicional; o importante é nomear a anomalia." },
+                practice:"O último assento do voo, a última unidade do estoque, o plantão que não pode ficar vazio, a transferência entre duas contas: sempre que duas ações simultâneas disputam a mesma verdade, é preciso uma regra que impeça o resultado impossível. Nem tudo precisa dessa proteção máxima — mas o que precisa, precisa de verdade.",
+                reflection:"Qual regra do seu mundo “nunca pode ser quebrada” — e hoje ela é garantida pelo sistema ou só pela boa vontade de quem opera?" },
               { n:8, t:"The Trouble with Distributed Systems", pt:"O problema com sistemas distribuídos",
                 comment:"O capítulo mais humilde do livro: em sistema distribuído, falha é parcial — a rede atrasa, o relógio mente, o processo pausa no garbage collector e acorda achando que ainda é o líder. Timeout não diz se a operação aconteceu; diz apenas que você não sabe. Daí nascem idempotência, fencing tokens e a regra de que a verdade é definida por quórum, não por um nó confiante.",
                 teaching:"Em sistema distribuído, “não respondeu” não significa “não aconteceu”. Projete cada operação para poder ser repetida sem duplicar o efeito.",
-                clouds:["AWS: zonas de disponibilidade isolam falhas; SQS entrega pelo menos uma vez — consumidor idempotente é obrigatório.",
-                        "Azure: zonas e regiões com failover; Service Bus também exige deduplicação e idempotência no consumidor.",
-                        "Google Cloud: zonas independentes por região; Pub/Sub entrega pelo menos uma vez, com chave de ordenação opcional."],
-                interview:"“O retry da cobrança pode cobrar duas vezes?” — timeout ambíguo, chave de idempotência e fencing: é aqui que o candidato sênior se separa do júnior." },
+                practice:"Uma cobrança repetida, um pedido enviado duas vezes, uma mensagem que chega fora de ordem, um relógio adiantado: falhas parciais acontecem em qualquer rede, empresa ou país. Sistemas bem desenhados assumem a repetição e o atraso desde o início, com chaves de idempotência e confirmações claras, em vez de torcer para nada falhar.",
+                reflection:"Se a mesma ação fosse executada duas vezes no seu sistema — ou na sua rotina — o resultado seria o mesmo ou viraria duplicidade e prejuízo?" },
               { n:9, t:"Consistency and Consensus", pt:"Consistência e consenso",
                 comment:"Linearizabilidade, ordenação causal, consenso com Paxos e Raft, eleição de líder e a diferença entre commit em duas fases e consenso de verdade. O capítulo fecha a parte distribuída mostrando que consistência forte é possível — ela só cobra latência e disponibilidade, e por isso deve ser comprada pontualmente, onde o negócio exige, e não no sistema inteiro por reflexo.",
                 teaching:"Consistência forte é uma compra local: pague por ela nas operações que exigem uma única verdade, e deixe o resto fluir com consistência eventual.",
-                clouds:["AWS DynamoDB oferece leitura fortemente consistente opcional, cobrando o dobro de capacidade de leitura.",
-                        "Azure Cosmos DB expõe cinco níveis de consistência, de forte a eventual, por conta ou por requisição.",
-                        "Google Spanner usa TrueTime para consistência externa global; Firestore entrega consistência forte nas consultas."],
-                interview:"“Onde este sistema precisa de consistência forte?” — a resposta boa aponta operações específicas (saldo, estoque, reserva) e aceita eventual no resto, com o custo explicado." }
+                practice:"Nem toda verdade precisa ser instantânea: curtidas e contadores podem atrasar segundos; saldo, estoque e reserva, não. Comprar consistência forte só onde ela importa economiza tempo, dinheiro e complexidade para todo o resto — em sistemas pequenos e em plataformas globais.",
+                reflection:"Onde você está pagando caro por uma certeza imediata de que ninguém precisa — e onde está economizando justamente na verdade que não pode atrasar?" }
             ]},
             { name:"Parte III · Dados derivados", chapters:[
               { n:10, t:"Batch Processing", pt:"Processamento em lote",
                 comment:"Do pipe do Unix ao MapReduce e aos motores de dataflow, o capítulo mostra o batch como a arte de transformar grandes volumes com entrada e saída imutáveis: se der errado, roda de novo. Joins distribuídos, ordenação externa e a ideia de que reprocessar o passado é um recurso — não um acidente — preparam o terreno para tudo que hoje chamamos de plataforma de dados.",
                 teaching:"Saída imutável e reprocessável transforma erro em inconveniente, não em desastre: você corrige o código e roda o lote outra vez.",
-                clouds:["AWS Glue e EMR processam o lago no S3; Athena consulta o resultado sem servidor.",
-                        "Azure Data Factory orquestra e Synapse (Spark) processa os lotes sobre o Data Lake Storage.",
-                        "Google Dataproc e Dataflow em modo batch; BigQuery absorve boa parte do trabalho analítico."],
-                interview:"“Relatório diário sobre 10 TB, e o mês passado precisa ser recalculado. Como você desenha?” — particionamento por data, idempotência do lote e reprocessamento sem efeito colateral." },
+                practice:"Fechar a folha de pagamento, recalcular impostos do ano passado, reconstruir relatórios depois de corrigir uma regra: quando a entrada é preservada e o processamento pode ser refeito, errar deixa de ser catástrofe. O mesmo vale para planilhas, pesquisas e arquivos pessoais bem guardados.",
+                reflection:"Se você descobrisse hoje um erro de meses atrás nos seus dados, conseguiria recalcular tudo do zero — ou o passado já foi sobrescrito?" },
               { n:11, t:"Stream Processing", pt:"Processamento de streams",
                 comment:"Se batch é dado em repouso, stream é dado em movimento: eventos, change data capture, logs como fonte de verdade, janelas de tempo, joins entre fluxos e a verdade sobre “exactly-once” — que na prática é at-least-once mais idempotência, ou transação entre entrada e saída. O capítulo conecta fila, banco e processamento numa visão só: tudo é log.",
                 teaching:"Evento é fato que já aconteceu: quem guarda o log de eventos consegue reconstruir qualquer estado derivado, a qualquer momento.",
-                clouds:["AWS Kinesis ou MSK (Kafka) como log; Managed Service for Apache Flink processa com estado e janelas.",
-                        "Azure Event Hubs ingere o fluxo; Stream Analytics processa com janelas e joins temporais.",
-                        "Google Pub/Sub ingere; Dataflow processa em streaming com watermarks para eventos atrasados."],
-                interview:"“Dashboard em tempo real com eventos atrasados e duplicados: como você trata?” — tempo do evento versus tempo de processamento, watermark, deduplicação e janela com tolerância." },
+                practice:"Fraude detectada na hora, trânsito recalculado em tempo real, estoque atualizado a cada venda, alerta de saúde no momento do risco: tratar informação como fluxo de fatos permite reagir enquanto ainda importa — e guardar o histórico para entender depois como se chegou até ali.",
+                reflection:"Quais decisões suas hoje esperam o relatório do dia seguinte, mas valeriam muito mais se fossem tomadas no momento em que o fato acontece?" },
               { n:12, t:"The Future of Data Systems", pt:"O futuro dos sistemas de dados",
                 comment:"O fecho do livro amarra a tese: sistemas modernos são compostos de dados derivados — índices, caches, visões materializadas, modelos — alimentados por um log de verdade. Kleppmann discute “desmontar” o banco de dados em peças especializadas, sincronização entre sistemas e, com rara franqueza para um livro técnico, ética: privacidade, consentimento e o poder que concentramos ao coletar dados de todo mundo.",
                 teaching:"Separe a fonte da verdade dos dados derivados: o que pode ser reconstruído não precisa ser protegido como se fosse insubstituível.",
-                clouds:["AWS DMS faz CDC do banco transacional para o lago; Lake Formation governa quem acessa o quê.",
-                        "Azure Data Factory move e transforma; Microsoft Purview cataloga e governa os dados.",
-                        "Google Datastream replica mudanças em tempo real para o BigQuery; Dataplex organiza a governança."],
-                interview:"“Como você desenharia nossa plataforma de dados para evoluir por cinco anos?” — fonte da verdade, derivados reconstruíveis, contratos de schema e governança desde o primeiro dia." }
+                practice:"Prontuários, históricos escolares, registros financeiros, arquivos de família: a fonte da verdade bem guardada permite reconstruir relatórios, índices, buscas e modelos quantas vezes for preciso. E quanto mais dados concentramos sobre pessoas, maior a responsabilidade de proteger, limitar e prestar contas do uso.",
+                reflection:"Quais informações você guarda como se fossem insubstituíveis, mas poderia reconstruir — e quais você trata como descartáveis, mas são a única cópia da verdade?" }
             ]}
           ],
           lessons: [
@@ -1358,20 +1328,9 @@
       var COPY_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
       var CHECK_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
       var CHEV_ICON = '<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
-      var CLOUD_NAMES = ["AWS", "Azure", "Google Cloud"];
-      var CLOUD_CLASSES = ["aws", "azure", "gcp"];
-
       function chapterHTML(ch, open){
-        var middle = ch.clouds
-          ? '<h4>Nas três nuvens</h4><div class="clouds">' +
-              ch.clouds.map(function(text, i){
-                return '<div class="cloud-row"><span class="cloud-name ' + CLOUD_CLASSES[i] + '">' +
-                  CLOUD_NAMES[i] + '</span><p>' + esc(text) + '</p></div>';
-              }).join("") +
-            '</div>' +
-            '<h4>Como cai na entrevista</h4><p>' + esc(ch.interview) + '</p>'
-          : '<h4>Na prática</h4><p>' + esc(ch.practice) + '</p>' +
-            '<h4>Para refletir</h4><p class="interview-q">' + esc(ch.reflection) + '</p>';
+        var middle = '<h4>Na prática, em qualquer contexto</h4><p>' + esc(ch.practice) + '</p>' +
+          '<h4>Para refletir e aplicar</h4><p class="reflection-q">' + esc(ch.reflection) + '</p>';
         return '<div class="chapter' + (open ? " open" : "") + '">' +
           '<button type="button" class="chapter-head" aria-expanded="' + open + '" ' +
             'aria-label="' + esc(ch.pt) + '">' +
@@ -1448,7 +1407,7 @@
         if (d) {
           lessonsHTML =
             '<div class="section-head"><h3>Lições que ficam</h3></div>' +
-            '<p>Os ensinamentos do livro que vale guardar — copie uma a uma ou leve todas de uma vez para as suas anotações.</p>' +
+            '<p>Os ensinamentos do livro que vale guardar, escritos de forma agnóstica e abrangente para servirem em qualquer contexto — copie uma a uma ou leve todas de uma vez para as suas anotações.</p>' +
             '<div class="lessons">' +
               d.lessons.map(function(lesson, i){
                 return '<div class="lesson"><span class="lesson-num">' + String(i + 1).padStart(2, "0") + '</span>' +
