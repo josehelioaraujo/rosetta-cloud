@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="dark" />
     <link rel="icon" href="data:," />
-    <title>Rosetta Book — Clube do livro de engenharia de software</title>
-    <meta name="description" content="Rosetta Book, o clube do livro da família Rosetta: os 20 livros mais renomados de arquitetura, código e sistemas, com resenha, capítulos comentados nas três nuvens e as Lições que ficam de cada obra." />
+    <title>Rosetta Book — Clube do livro de todas as áreas do conhecimento</title>
+    <meta name="description" content="Rosetta Book, o clube do livro da família Rosetta: engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal e estoicismo — com resenha, capítulos comentados e as Lições que ficam de cada obra." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -160,10 +160,33 @@
         color:var(--amber);font-weight:800;font-size:1rem;
       }
       .featured-cta svg{width:17px;height:17px}
+      .featured-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+      .featured-grid .featured-card{grid-template-columns:1fr}
+      .featured-grid .featured-card .cover{min-height:150px}
+      .featured-grid .featured-body{padding:20px 22px 22px}
+      .featured-grid .featured-body h2{font-size:1.45rem}
+      @media (max-width:900px){.featured-grid{grid-template-columns:1fr}}
       @media (max-width:640px){
         .featured-card{grid-template-columns:1fr}
         .featured-card .cover{min-height:160px}
       }
+
+      .picks{margin:0 0 30px}
+      .picks-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+      .pick-card{
+        display:grid;grid-template-columns:minmax(170px,240px) 1fr;overflow:hidden;width:100%;
+        background:var(--panel);border:1px solid var(--line);border-radius:20px;cursor:pointer;
+        text-align:left;color:var(--text);padding:0;transition:border-color .18s,transform .18s;
+      }
+      .pick-card:hover{border-color:var(--amber);transform:translateY(-3px)}
+      .pick-card:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+      .pick-card .cover{aspect-ratio:auto;min-height:100%}
+      .pick-body{padding:20px 22px;display:flex;flex-direction:column;gap:6px}
+      .pick-body h2{margin:2px 0 0;font-size:1.35rem;line-height:1.15;font-weight:900}
+      .pick-body .desc{margin:4px 0 0;color:var(--muted);line-height:1.55;font-size:.95rem}
+      .pick-cta{margin-top:auto;padding-top:12px;color:var(--amber);font-weight:800;font-size:.92rem}
+      @media (max-width:900px){.picks-grid{grid-template-columns:1fr}}
+      @media (max-width:520px){.pick-card{grid-template-columns:1fr}.pick-card .cover{min-height:140px}}
 
       /* ---------- Capas geradas ---------- */
       .cover{
@@ -354,18 +377,18 @@
       <header class="hero">
         <div class="shelf-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
         <h1>Rosetta <span class="hl">Book</span></h1>
-        <p class="subtitle">O clube do livro da família Rosetta: os 20 livros mais renomados para estudar arquitetura, código e sistemas — com resenha, comentários capítulo a capítulo e as lições que ficam de cada obra.</p>
+        <p class="subtitle">O clube do livro da família Rosetta, agora de todas as áreas do conhecimento: engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal e estoicismo — com resenha, comentários capítulo a capítulo e as lições que ficam de cada obra. Começamos a nova fase pelo estoicismo, com <b>Meditações</b>, e por <b>Essencialismo</b>.</p>
         <div class="stats" aria-label="Resumo do Rosetta Book">
-          <span><b>20</b> clássicos</span>
-          <span><b>8</b> temas</span>
-          <span><b>1</b> livro completo · <b>19</b> em breve</span>
-          <span><b>12</b> capítulos comentados</span>
+          <span><b>50</b> livros na estante</span>
+          <span><b>14</b> temas</span>
+          <span><b>3</b> livros completos · <b>47</b> em breve</span>
+          <span><b>44</b> capítulos e livros comentados</span>
         </div>
 
         <div class="toolbar">
           <div class="search" id="searchBox">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
-            <input id="search" type="search" placeholder="Buscar por título ou autor…" aria-label="Buscar por título ou autor" autocomplete="off" />
+            <input id="search" type="search" placeholder="Buscar por título, autor ou área…" aria-label="Buscar por título, autor ou área" autocomplete="off" />
             <button class="clear" id="clearSearch" type="button" aria-label="Limpar busca">✕</button>
           </div>
           <div class="filters" id="filters" role="group" aria-label="Filtrar por tema"></div>
@@ -374,7 +397,8 @@
       </header>
 
       <main>
-        <section class="featured" id="featured" aria-label="Livro em destaque"></section>
+        <section class="featured" id="featured" aria-label="Livros completos em destaque"></section>
+        <section class="picks" id="clubPicks" aria-label="Pedidos do clube"></section>
         <div class="grid" id="grid"></div>
         <div class="empty" id="empty">
           <h2>Nenhum livro encontrado</h2>
@@ -384,7 +408,7 @@
       </main>
 
       <footer>
-        <p>O Rosetta Book é o clube do livro da família Rosetta. Começamos pelo livro 13, Designing Data-Intensive Applications, já completo: resenha, os 12 capítulos comentados com exemplo nas três nuvens e como cada tema cai na entrevista, e as Lições que ficam para copiar e guardar. Os outros 19 clássicos da estante chegam um a um, no mesmo formato — e o videocast comentando capítulo a capítulo vem aí.</p>
+        <p>O Rosetta Book é o clube do livro da família Rosetta. A estante nasceu com 20 clássicos de engenharia de software e agora abre para todas as áreas do conhecimento: ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal e estoicismo, com 5 livros em cada área nova. Já estão completos Designing Data-Intensive Applications, Meditações e Essencialismo — resenha, capítulos comentados e as Lições que ficam para copiar e guardar. Os demais chegam um a um, no mesmo formato, e o videocast comentando capítulo a capítulo vem aí.</p>
       </footer>
     </div>
 
@@ -401,7 +425,13 @@
         "Dados":          "#38bdf8",
         "Microsserviços": "#4ade80",
         "Gestão":         "#fb923c",
-        "Algoritmos":     "#60a5fa"
+        "Algoritmos":     "#60a5fa",
+        "Ciência e Tecnologia": "#22d3ee",
+        "Finanças e Negócios":  "#facc15",
+        "Filosofia":            "#e879f9",
+        "História":             "#f59e0b",
+        "Desenvolvimento Pessoal":"#34d399",
+        "Estoicismo":           "#d6c7a8"
       };
 
       var BOOKS = [
@@ -667,6 +697,84 @@
         }
       ];
 
+      /* Novas áreas do conhecimento: 5 livros em cada uma.
+         Antifrágil e Hábitos Atômicos entram a pedido do clube;
+         a nova fase começa pelo Estoicismo e por Essencialismo. */
+      function areaBook(title, author, cat, year, c1, c2, motif, short, audience){
+        return { title:title, author:author, cat:cat, year:year, c1:c1, c2:c2, motif:motif,
+                 short:short, full:short, learn:[], audience:audience || "" };
+      }
+      BOOKS.push(
+        /* Ciência e Tecnologia */
+        areaBook("Sapiens","Yuval Noah Harari","Ciência e Tecnologia",2014,"#155e75","#082f49","rings",
+          "Uma breve história da humanidade: como um primata insignificante passou a dominar o planeta com mitos compartilhados, dinheiro e impérios."),
+        areaBook("Uma Breve História do Tempo","Stephen Hawking","Ciência e Tecnologia",1988,"#1e3a8a","#0b1026","dots",
+          "Do Big Bang aos buracos negros: Hawking explica o universo para leigos sem abrir mão do rigor."),
+        areaBook("O Gene Egoísta","Richard Dawkins","Ciência e Tecnologia",1976,"#166534","#052e16","grid",
+          "A evolução vista pelo ângulo do gene: somos máquinas de sobrevivência construídas para propagar replicadores."),
+        areaBook("Rápido e Devagar","Daniel Kahneman","Ciência e Tecnologia",2011,"#7c2d12","#431407","diag",
+          "Os dois sistemas da mente — o intuitivo e o preguiçoso analítico — e os vieses que sabotam nossas decisões."),
+        areaBook("Antifrágil","Nassim Nicholas Taleb","Ciência e Tecnologia",2012,"#111827","#000000","bars",
+          "Coisas que ganham com o caos: por que alguns sistemas, pessoas e ideias ficam mais fortes com desordem, erro e volatilidade."),
+        /* Finanças e Negócios */
+        areaBook("Pai Rico, Pai Pobre","Robert T. Kiyosaki","Finanças e Negócios",1997,"#713f12","#422006","bars",
+          "Ativos colocam dinheiro no bolso, passivos tiram: a lição de educação financeira que a escola não ensina."),
+        areaBook("A Psicologia Financeira","Morgan Housel","Finanças e Negócios",2020,"#065f46","#022c22","rings",
+          "Fazer bem com dinheiro tem menos a ver com inteligência e mais a ver com comportamento, paciência e margem para o erro."),
+        areaBook("O Investidor Inteligente","Benjamin Graham","Finanças e Negócios",1949,"#374151","#111827","grid",
+          "A bíblia do investimento em valor: margem de segurança, o Sr. Mercado e a diferença entre investir e especular."),
+        areaBook("Empresas Feitas para Vencer","Jim Collins","Finanças e Negócios",2001,"#7f1d1d","#450a0a","blocks",
+          "O que separa empresas boas de empresas excelentes: liderança nível 5, as pessoas certas e o volante que gira por anos."),
+        areaBook("A Startup Enxuta","Eric Ries","Finanças e Negócios",2011,"#0f766e","#042f2e","diag",
+          "Construir, medir, aprender: o método para validar ideias rápido, com produto mínimo viável e pivôs sem drama."),
+        /* Filosofia */
+        areaBook("A República","Platão","Filosofia","c. 375 a.C.","#581c87","#2e1065","rings",
+          "O diálogo fundador sobre justiça, a cidade ideal, a alegoria da caverna e o que significa conhecer de verdade."),
+        areaBook("Ética a Nicômaco","Aristóteles","Filosofia","c. 340 a.C.","#713f12","#291002","grid",
+          "A felicidade como vida bem vivida: virtude é hábito, e o meio-termo entre dois excessos é o caminho."),
+        areaBook("Assim Falou Zaratustra","Friedrich Nietzsche","Filosofia",1883,"#111827","#1f2937","diag",
+          "O super-homem, o eterno retorno e a morte de Deus, em prosa poética que virou manifesto da filosofia moderna."),
+        areaBook("O Mundo de Sofia","Jostein Gaarder","Filosofia",1991,"#9d174d","#500724","dots",
+          "Um romance que é também um curso de história da filosofia, dos pré-socráticos ao existencialismo."),
+        areaBook("Sobre a Liberdade","John Stuart Mill","Filosofia",1859,"#1e40af","#172554","bars",
+          "O ensaio clássico em defesa da liberdade individual: o único limite é o dano ao outro."),
+        /* História */
+        areaBook("Armas, Germes e Aço","Jared Diamond","História",1997,"#78350f","#451a03","blocks",
+          "Por que alguns povos conquistaram outros? Geografia, plantas, animais e doenças — não inteligência — explicam o destino dos continentes."),
+        areaBook("Homo Deus","Yuval Noah Harari","História",2015,"#312e81","#111827","rings",
+          "Depois de vencer fome, peste e guerra, a humanidade persegue imortalidade, felicidade e o posto de deus."),
+        areaBook("A Era dos Extremos","Eric Hobsbawm","História",1994,"#7f1d1d","#1c0a0a","diag",
+          "O breve século XX, de 1914 a 1991: guerras mundiais, revoluções, o boom do pós-guerra e o fim das certezas."),
+        areaBook("1499: O Brasil Antes de Cabral","Reinaldo José Lopes","História",2017,"#14532d","#052e16","dots",
+          "O Brasil que já existia antes de 1500: povos, cidades, arte rupestre e uma pré-história muito mais rica do que se conta."),
+        areaBook("Escravidão","Laurentino Gomes","História",2019,"#292524","#0c0a09","bars",
+          "A história da escravidão no Brasil contada com documentos e viagens: o crime que moldou o país por mais de três séculos."),
+        /* Desenvolvimento Pessoal */
+        areaBook("Hábitos Atômicos","James Clear","Desenvolvimento Pessoal",2018,"#0e7490","#164e63","grid",
+          "Pequenas melhorias de 1% ao dia, compostas pelo tempo: o sistema para construir bons hábitos e largar os ruins."),
+        areaBook("O Poder do Hábito","Charles Duhigg","Desenvolvimento Pessoal",2012,"#b45309","#451a03","rings",
+          "O loop do hábito — deixa, rotina, recompensa — e como empresas e pessoas usam esse mecanismo para mudar."),
+        areaBook("Essencialismo","Greg McKeown","Desenvolvimento Pessoal",2014,"#365314","#1a2e05","dots",
+          "A busca disciplinada por menos, porém melhor: se não é um sim óbvio, é um não. O livro para quem faz de tudo e avança pouco.",
+          "Quem vive ocupado, diz sim para tudo e termina o dia com a sensação de não ter avançado no que importa — profissionais, líderes e estudantes sobrecarregados."),
+        areaBook("A Sutil Arte de Ligar o F*da-se","Mark Manson","Desenvolvimento Pessoal",2016,"#ea580c","#7c2d12","diag",
+          "Um antídoto ao otimismo tóxico: escolha bem com o que se importar, porque você vai se importar com alguma coisa."),
+        areaBook("Como Fazer Amigos e Influenciar Pessoas","Dale Carnegie","Desenvolvimento Pessoal",1936,"#854d0e","#422006","blocks",
+          "O clássico das relações humanas: interesse genuíno, escuta e reconhecimento como ferramentas de influência."),
+        /* Estoicismo */
+        areaBook("Meditações","Marco Aurélio","Estoicismo","c. 180","#57534e","#1c1917","rings",
+          "O diário do imperador filósofo: notas para si mesmo sobre o que depende de nós, a brevidade da vida e a calma diante do caos.",
+          "Quem quer começar no estoicismo pela fonte mais famosa — e qualquer pessoa que precise de calma, foco e perspectiva diante de problemas que não controla."),
+        areaBook("Cartas a Lucílio","Sêneca","Estoicismo","c. 65","#713f12","#291002","diag",
+          "124 cartas de um mestre a um amigo: tempo, morte, amizade, riqueza e como viver bem, em conselhos diretos e atemporais."),
+        areaBook("Manual de Epicteto","Epicteto (organizado por Arriano)","Estoicismo","c. 125","#334155","#0f172a","grid",
+          "O Enchiridion: o manual de bolso do estoicismo, começando pela distinção entre o que depende e o que não depende de nós."),
+        areaBook("Discursos","Epicteto (registrados por Arriano)","Estoicismo","c. 108","#1e3a5f","#0b1d33","bars",
+          "As aulas do escravo que virou mestre: liberdade interior, desejo, aversão e o uso correto das impressões."),
+        areaBook("Sobre a Brevidade da Vida","Sêneca","Estoicismo","c. 49","#581c87","#2e1065","dots",
+          "Não é que tenhamos pouco tempo: é que desperdiçamos muito. O ensaio mais famoso de Sêneca sobre o uso da vida.")
+      );
+
       /* Conteúdo completo por livro (resenha, capítulos comentados e Lições que ficam).
          Os demais livros entram um a um neste mesmo formato. */
       var BOOK_DETAILS = {
@@ -781,9 +889,226 @@
             "Guarde a fonte da verdade como log de eventos e trate o resto como dado derivado: o que pode ser reconstruído pode ser corrigido."
           ]
         }
+        ,
+        42: {
+          unit:"capítulos",
+          review: [
+            "Essencialismo, de Greg McKeown, parte de uma observação simples e incômoda: quase tudo é ruído, e quase nada é essencial. O problema de quem vive ocupado não é falta de tempo — é ter dito sim para coisas demais, até não sobrar energia para o pouco que realmente importa. A proposta do livro é a busca disciplinada por menos, porém melhor: explorar muitas opções, eliminar as que não são essenciais e executar o restante com o mínimo de atrito.",
+            "O método se organiza em quatro movimentos. Primeiro, a essência: escolha é um poder, praticamente tudo é desimportante e trade-offs são inevitáveis — a pergunta não é como fazer tudo, e sim qual problema você quer ter. Depois, explorar: criar espaço para pensar, olhar para o que importa, brincar, dormir e selecionar com critérios extremos — se não é um “sim, com certeza!”, é um não. Em seguida, eliminar: esclarecer o propósito, ousar dizer não com elegância, descomprometer-se do que já não faz sentido, editar sem piedade e impor limites. Por fim, executar: criar margem, remover obstáculos, comemorar pequenas vitórias, usar a rotina a seu favor e perguntar, sempre, o que é importante agora.",
+            "Não é um livro de produtividade no sentido de fazer mais em menos tempo; é quase o contrário. McKeown argumenta que o essencialista produz mais justamente porque tenta menos coisas — e que dizer não a uma boa oportunidade é o preço de dizer sim à excelente. Para quem acumula projetos, reuniões e compromissos e termina a semana exausto sem ter avançado no que importa, é leitura que reorganiza a agenda e, com ela, a vida."
+          ],
+          parts: [
+            { name:"Parte I · Essência — a mentalidade do essencialista", chapters:[
+              { n:1, t:"The Essentialist", pt:"O essencialista",
+                comment:"McKeown abre contrastando dois modos de viver: o não essencialista, que tenta fazer tudo e avança um milímetro em todas as direções, e o essencialista, que investe a energia em poucas coisas e avança quilômetros nelas. A imagem do livro é a de círculos de esforço: disperso, nada sai do lugar; concentrado, o progresso é visível.",
+                teaching:"Se você não prioriza a sua vida, outra pessoa vai priorizar por você.",
+                practice:"Liste tudo o que está consumindo seu tempo hoje e marque o que, se sumisse, ninguém notaria em um mês.",
+                reflection:"Em quantas direções a sua energia está dividida agora — e qual delas mereceria quase tudo?" },
+              { n:2, t:"Choose: The Invincible Power of Choice", pt:"Escolha: o poder invencível de escolher",
+                comment:"Escolher é um poder que enfraquece quando não é exercitado. Quem se sente sem opção, na prática, entregou a escolha aos outros: às demandas, ao chefe, à caixa de entrada. O capítulo separa opções (coisas) de escolha (o ato) — podem tirar suas opções, mas não a sua capacidade de escolher como responder.",
+                teaching:"Não escolher também é uma escolha — só que feita pelos outros.",
+                practice:"Antes de aceitar o próximo pedido, pergunte: “estou escolhendo isto ou só reagindo?”.",
+                reflection:"Qual compromisso atual você assumiu sem nunca ter escolhido de verdade?" },
+              { n:3, t:"Discern: The Unimportance of Practically Everything", pt:"Discernir: a desimportância de praticamente tudo",
+                comment:"Apoiado no princípio de Pareto, McKeown defende que a maior parte do esforço produz pouco resultado, e uma fração minúscula das atividades produz quase tudo. O trabalho do essencialista não é fazer mais: é discernir, entre os muitos triviais, os poucos vitais.",
+                teaching:"Quase tudo é ruído. Seu trabalho é encontrar o sinal.",
+                practice:"Identifique os 20% das suas atividades que geram 80% do resultado e proteja esse tempo primeiro na agenda.",
+                reflection:"Se só pudesse manter três atividades da sua semana, quais seriam?" },
+              { n:4, t:"Trade-off: Which Problem Do I Want?", pt:"Trade-off: qual problema eu quero ter?",
+                comment:"Não dá para ter tudo: cada sim carrega um não embutido, queira você enxergar ou não. O não essencialista finge que trade-offs não existem e paga o preço sem escolher; o essencialista olha para eles de frente e pergunta qual problema prefere ter.",
+                teaching:"A pergunta certa não é “como faço tudo?”, e sim “qual problema eu escolho?”.",
+                practice:"Ao dizer sim para algo novo, nomeie em voz alta o que vai sair da agenda para caber.",
+                reflection:"Qual “sim” recente custou mais caro do que você imaginava?" }
+            ]},
+            { name:"Parte II · Explorar — separar os poucos vitais dos muitos triviais", chapters:[
+              { n:5, t:"Escape: The Perks of Being Unavailable", pt:"Escapar: as vantagens de estar indisponível",
+                comment:"Para discernir o essencial é preciso espaço — e espaço não aparece sozinho numa agenda lotada. McKeown defende criar, deliberadamente, tempo de pensar: afastar-se das demandas para enxergar o quadro inteiro, como faziam os grandes pensadores que protegiam horas de solidão.",
+                teaching:"Sem espaço para pensar, você só reage. Com espaço, você escolhe.",
+                practice:"Bloqueie 30 minutos por semana, sem tela e sem reunião, só para pensar no que importa.",
+                reflection:"Quando foi a última vez que você teve tempo de pensar sem ser interrompido?" },
+              { n:6, t:"Look: See What Really Matters", pt:"Olhar: ver o que realmente importa",
+                comment:"Explorar não é coletar mais informação: é enxergar o padrão por trás dela. O capítulo ensina a procurar o ponto principal da história, manter um diário de observações e ficar atento ao que foge do normal — é ali que costuma estar o essencial escondido.",
+                teaching:"Quem só coleta dados afoga em detalhes; quem procura o padrão enxerga a decisão.",
+                practice:"Ao fim do dia, anote em uma frase qual foi o fato mais importante — não o mais barulhento.",
+                reflection:"Nos seus projetos atuais, qual é o ponto principal que os detalhes estão escondendo?" },
+              { n:7, t:"Play: Embrace the Wisdom of Your Inner Child", pt:"Brincar: a sabedoria da criança interior",
+                comment:"Brincar não é o oposto de trabalhar: é um acelerador de criatividade, aprendizado e resiliência. McKeown mostra como o jogo amplia as opções que enxergamos e reduz o estresse que estreita a mente — e como adultos desaprendem isso justamente quando mais precisam.",
+                teaching:"A mente que brinca enxerga saídas que a mente tensa não vê.",
+                practice:"Reserve um tempo sem objetivo produtivo: um hobby, um jogo, uma caminhada sem destino.",
+                reflection:"O que você fazia por prazer e abandonou quando a agenda apertou?" },
+              { n:8, t:"Sleep: Protect the Asset", pt:"Dormir: proteja o ativo",
+                comment:"O ativo mais importante que você tem é você mesmo — e sono é a manutenção dele. McKeown reúne evidências de que dormir bem melhora decisão, criatividade e desempenho mais do que qualquer hora extra acordado, e trata o sono como investimento, não como recompensa.",
+                teaching:"Dormir não é perder tempo de produção; é proteger a máquina que produz.",
+                practice:"Defina um horário de dormir como compromisso fixo e trate-o como reunião com o chefe.",
+                reflection:"Quantas decisões ruins recentes você tomou cansado?" },
+              { n:9, t:"Select: The Power of Extreme Criteria", pt:"Selecionar: o poder dos critérios extremos",
+                comment:"O capítulo mais citado do livro: use critérios extremos para decidir. Liste o que uma oportunidade precisa ter para ser um “sim, com certeza!”; se ela não passa no teste, a resposta é não — mesmo sendo boa. Critério frouxo enche a vida de coisas medianas.",
+                teaching:"Se não é um sim óbvio, é um não.",
+                practice:"Para a próxima oportunidade, escreva três critérios mínimos e um critério ideal; só aceite se passar em todos.",
+                reflection:"Qual compromisso mediano está ocupando o lugar de um excelente?" }
+            ]},
+            { name:"Parte III · Eliminar — cortar os muitos triviais", chapters:[
+              { n:10, t:"Clarify: One Decision That Makes a Thousand", pt:"Esclarecer: uma decisão que vale por mil",
+                comment:"Propósito vago gera decisões vagas. McKeown defende uma intenção essencial: uma frase concreta, inspiradora e mensurável que, uma vez definida, responde sozinha a centenas de perguntas futuras — porque cada pedido passa a ser testado contra ela.",
+                teaching:"Uma intenção clara decide por você mil vezes.",
+                practice:"Escreva em uma frase o que você quer alcançar neste ano e cole onde você decide coisas.",
+                reflection:"Sua intenção atual é concreta o bastante para dizer não por você?" },
+              { n:11, t:"Dare: The Power of a Graceful “No”", pt:"Ousar: o poder de um “não” elegante",
+                comment:"Dizer não é desconfortável, e é exatamente por isso que quase ninguém diz. O capítulo mostra que o não elegante separa a decisão da relação: recusa-se o pedido, não a pessoa — com clareza, respeito e, quando possível, uma alternativa.",
+                teaching:"Um não claro agora vale mais que um sim ressentido depois.",
+                practice:"Prepare sua frase padrão: “não vou conseguir assumir isso, porque estou focado em X; posso ajudar indicando Y”.",
+                reflection:"Para quem você tem dito sim por medo de decepcionar?" },
+              { n:12, t:"Uncommit: Win Big by Cutting Your Losses", pt:"Descomprometer-se: corte as perdas",
+                comment:"Continuar num projeto ruim só porque já investiu nele é a falácia do custo afundado. McKeown ensina a perguntar: “se eu não estivesse nisso, entraria agora?” — e a tratar o descompromisso como vitória, não como fracasso.",
+                teaching:"O tempo já gasto não volta; o que você protege é o tempo que ainda tem.",
+                practice:"Revise um compromisso antigo com a pergunta: “se fosse hoje, eu começaria?”. Se não, planeje a saída.",
+                reflection:"O que você mantém só porque já investiu demais para largar?" },
+              { n:13, t:"Edit: The Invisible Art", pt:"Editar: a arte invisível",
+                comment:"Editores de cinema e de texto sabem: cortar o bom para revelar o ótimo. Aplicado à vida, editar é remover atividades, palavras e compromissos que não servem ao essencial — e resistir à tentação de preencher o espaço liberado com mais ruído.",
+                teaching:"Editar não é perder: é revelar o que estava escondido no excesso.",
+                practice:"Corte uma reunião recorrente, uma assinatura e um compromisso desta semana.",
+                reflection:"Se a sua agenda fosse um texto, quais parágrafos um editor cortaria?" },
+              { n:14, t:"Limit: The Freedom of Setting Boundaries", pt:"Limitar: a liberdade de pôr limites",
+                comment:"Limites não aprisionam: libertam. Quem não define os próprios limites vira o limite dos outros — disponível para tudo, dono de nada. McKeown mostra que estabelecer fronteiras claras, e comunicá-las, protege o essencial sem precisar negociar cada pedido.",
+                teaching:"Limite claro é liberdade; limite nenhum é servidão às demandas alheias.",
+                practice:"Defina e comunique um limite simples: horário de responder mensagens, por exemplo.",
+                reflection:"Qual limite, se existisse, devolveria suas noites ou fins de semana?" }
+            ]},
+            { name:"Parte IV · Executar — tornar o essencial quase sem esforço", chapters:[
+              { n:15, t:"Buffer: The Unfair Advantage", pt:"Margem: a vantagem injusta",
+                comment:"Imprevistos não são exceção: são a regra. O essencialista cria margem — de tempo, de dinheiro, de energia — antes de precisar dela, planejando para o pior caso em vez de torcer pelo melhor. É a vantagem de quem nunca é pego de surpresa.",
+                teaching:"Quem planeja sem margem planeja para dar errado.",
+                practice:"Some 50% à sua estimativa de tempo da próxima tarefa importante.",
+                reflection:"Onde a falta de margem tem transformado imprevisto pequeno em crise?" },
+              { n:16, t:"Subtract: Bring Forth More by Removing Obstacles", pt:"Subtrair: remover obstáculos em vez de empurrar mais",
+                comment:"Em vez de forçar mais esforço, o essencialista procura o obstáculo que trava o essencial e o remove. Uma única barreira retirada pode destravar mais progresso que semanas de empurrão — é a lógica de consertar o gargalo, não de gritar com o sistema.",
+                teaching:"Antes de empurrar mais forte, tire a pedra do caminho.",
+                practice:"Pergunte: “o que, se removido, tornaria o essencial fácil?” — e remova isso primeiro.",
+                reflection:"Qual obstáculo pequeno está travando seu projeto mais importante?" },
+              { n:17, t:"Progress: The Power of Small Wins", pt:"Progresso: o poder das pequenas vitórias",
+                comment:"Pequenas vitórias visíveis motivam mais que grandes metas distantes. McKeown defende começar ridiculamente pequeno, registrar o progresso e deixar o impulso trabalhar a seu favor — o essencial avança um passo de cada vez, todos os dias.",
+                teaching:"Progresso pequeno e constante vence esforço heroico e raro.",
+                practice:"Quebre a meta essencial no menor passo possível e faça só ele hoje.",
+                reflection:"Qual passo tão pequeno que seria vergonha não dar você pode dar agora?" },
+              { n:18, t:"Flow: The Genius of Routine", pt:"Fluxo: o gênio da rotina",
+                comment:"Rotina bem desenhada torna o essencial automático: quando o comportamento certo vira padrão, você gasta energia executando, não decidindo. McKeown mostra como desenhar rotinas que carregam o essencial sem depender de força de vontade.",
+                teaching:"Força de vontade falha; rotina bem desenhada, não.",
+                practice:"Ancore o hábito essencial num gatilho que já existe: depois do café, antes do banho, ao fechar o notebook.",
+                reflection:"Qual rotina atual trabalha contra o que você diz que importa?" },
+              { n:19, t:"Focus: What's Important Now?", pt:"Foco: o que é importante agora?",
+                comment:"O passado já foi e o futuro ainda não chegou: o único lugar onde o essencial acontece é o agora. O capítulo ensina a voltar ao presente com uma pergunta simples — o que é importante agora? — e a proteger esse momento das distrações que o fragmentam.",
+                teaching:"Foco é responder, a cada momento: o que é importante agora?",
+                practice:"Quando se pegar disperso, pare e responda por escrito à pergunta do capítulo antes de continuar.",
+                reflection:"Neste exato momento, o que é importante — e o que você está fazendo em vez disso?" },
+              { n:20, t:"Be: The Essentialist Life", pt:"Ser: a vida essencialista",
+                comment:"O fecho do livro troca o fazer pelo ser: essencialismo não é uma técnica que se aplica de vez em quando, é uma identidade. Quando viver com menos, porém melhor, vira quem você é, as decisões difíceis ficam simples — e a vida, mais leve e mais significativa.",
+                teaching:"Essencialismo não é o que você faz; é quem você se torna.",
+                practice:"Escolha uma área da vida e aplique o ciclo completo — explorar, eliminar, executar — por 30 dias.",
+                reflection:"Se sua vida fosse só o essencial, o que sobraria nela?" }
+            ]}
+          ],
+          lessons: [
+            "Se você não prioriza a sua vida, outra pessoa vai priorizar por você.",
+            "Quase tudo é ruído: o trabalho é discernir os poucos vitais entre os muitos triviais.",
+            "Se não é um sim óbvio, é um não — critérios extremos protegem a agenda do mediano.",
+            "Trade-offs são inevitáveis: a pergunta não é como fazer tudo, e sim qual problema você escolhe ter.",
+            "Sem espaço para pensar, você só reage; crie tempo de escapar das demandas para enxergar o essencial.",
+            "Sono protege o ativo mais importante que você tem: você mesmo.",
+            "Uma intenção essencial clara decide por você mil vezes.",
+            "Um não elegante recusa o pedido, não a pessoa — e vale mais que um sim ressentido.",
+            "O tempo já investido não volta: descomprometer-se do que não faz sentido é vitória, não fracasso.",
+            "Crie margem, remova obstáculos e avance em pequenas vitórias: o essencial deve ser quase sem esforço."
+          ]
+        },
+        45: {
+          unit:"livros",
+          review: [
+            "Meditações é o diário de Marco Aurélio, imperador de Roma entre 161 e 180, escrito para si mesmo — nunca para publicação — durante campanhas militares e noites de insônia no palácio. São doze livros de notas curtas em que o homem mais poderoso do mundo se lembra, repetidamente, do que o estoicismo ensina: só depende de nós o nosso juízo; tudo muda e passa depressa; a morte é natural; nascemos para viver com os outros e para a justiça.",
+            "Não espere um tratado com começo, meio e fim. Os livros voltam aos mesmos temas como quem treina um músculo: a brevidade da vida, a irritação com as pessoas difíceis, a tentação da fama, o medo da morte. É justamente essa repetição que faz a força da obra — Marco Aurélio não está ensinando filosofia, está praticando. O Livro I, uma lista de agradecimentos a família, mestres e deuses, mostra de onde veio seu caráter; dos Livros II a XII, ele se corrige em voz alta, com uma honestidade que nenhum ghost-writer produziria.",
+            "Para começar no estoicismo, é a porta mais famosa — e talvez a melhor. Não porque seja o texto mais sistemático (esse papel é de Epicteto e Sêneca, também na nossa estante), mas porque mostra a filosofia funcionando na vida de alguém com problemas reais, poder real e tentações reais. Leia devagar, poucos trechos por dia: Meditações não foi feito para ser terminado, foi feito para ser revisitado."
+          ],
+          parts: [
+            { name:"Os doze livros das Meditações", chapters:[
+              { n:1, t:"Livro I · Dívidas e gratidão", pt:"O que aprendi com cada um",
+                comment:"O livro mais diferente dos doze: Marco Aurélio lista o que deve ao avô, à mãe, aos mestres — Rústico, que lhe apresentou Epicteto —, ao pai adotivo Antonino Pio e aos deuses. É uma genealogia moral: antes de se corrigir, ele reconhece quem o formou.",
+                teaching:"Caráter não nasce pronto: é herdado, aprendido e agradecido.",
+                practice:"Escreva sua própria lista: o que você aprendeu com cada pessoa importante da sua vida?",
+                reflection:"Quem são os mestres que moldaram quem você é — e você já agradeceu?" },
+              { n:2, t:"Livro II · Começar o dia", pt:"Gente difícil e tempo curto",
+                comment:"Escrito em campanha, o Livro II abre com o exercício matinal estoico: hoje vou encontrar pessoas ingratas, arrogantes e desonestas — e elas agem assim por ignorância do bem, não por maldade contra mim. Somos parentes pela razão; não faz sentido odiar quem compartilha a mesma natureza. E o tempo é curto: cada ato, como se fosse o último.",
+                teaching:"Prepare-se para as pessoas difíceis antes de encontrá-las; a surpresa é metade da irritação.",
+                practice:"Ao acordar, antecipe os atritos prováveis do dia e decida de antemão como vai responder.",
+                reflection:"Qual pessoa difícil você enfrenta sem preparo, todos os dias?" },
+              { n:3, t:"Livro III · Não adiar", pt:"A mente também envelhece",
+                comment:"Marco Aurélio lembra que não é só o corpo que falha com a idade: a mente também pode perder lucidez antes do fim. Por isso, não adiar o essencial. O livro traz ainda o método de analisar cada coisa por suas partes e o conselho de guardar a filosofia à mão, como o médico guarda seus instrumentos.",
+                teaching:"Não adie viver bem: a mente que você tem hoje é a melhor que terá.",
+                practice:"Faça hoje, em versão pequena, algo importante que você vem adiando há meses.",
+                reflection:"O que você está adiando como se tivesse tempo infinito?" },
+              { n:4, t:"Livro IV · O refúgio interior", pt:"Tire a opinião e some a queixa",
+                comment:"O livro do retiro interior: ninguém precisa de casa de campo para ter paz, porque o refúgio mais tranquilo é a própria mente. Daqui vem a fórmula central do estoicismo — tire a opinião de que foi prejudicado, e o prejuízo desaparece; as coisas não nos ferem, nosso juízo sobre elas, sim. E a imagem do promontório que resiste às ondas sem se mover.",
+                teaching:"Você não controla o que acontece; controla o juízo que faz do que acontece.",
+                practice:"Diante de um aborrecimento, separe o fato (“o voo atrasou”) do juízo (“meu dia acabou”).",
+                reflection:"Qual queixa sua sobrevive só porque você alimenta a opinião por trás dela?" },
+              { n:5, t:"Livro V · Levantar e trabalhar", pt:"O obstáculo vira caminho",
+                comment:"O livro de levantar da cama sem vontade: nasci para trabalhar como ser humano, não para ficar sob as cobertas. Marco Aurélio também formula aqui a ideia que o mundo moderno resumiu como “o obstáculo é o caminho”: a mente transforma cada impedimento em matéria-prima para a virtude, como o fogo consome o que jogam nele.",
+                teaching:"O obstáculo não bloqueia o caminho; ele é o material do caminho.",
+                practice:"Pegue o maior impedimento atual e pergunte: que virtude ele me obriga a praticar?",
+                reflection:"Qual problema você trata como interrupção da vida, em vez de parte dela?" },
+              { n:6, t:"Livro VI · Ver as coisas como são", pt:"Sem o brilho que pomos nelas",
+                comment:"Desnudar as aparências: a comida requintada é animal morto, o vinho é suco de uva fermentado, a púrpura imperial é pelo de ovelha tingido. Marco Aurélio usa essa técnica para não ser escravizado pelo luxo nem pela fama — e lembra que a melhor vingança é não se parecer com quem nos ofendeu.",
+                teaching:"Chame as coisas pelo nome simples e elas perdem o poder de te escravizar.",
+                practice:"Descreva um desejo de consumo sem adjetivos: o que ele é, materialmente?",
+                reflection:"O que você persegue pelo brilho, e não pela coisa em si?" },
+              { n:7, t:"Livro VII · Amar até quem erra", pt:"Tudo está entrelaçado",
+                comment:"O livro mais longo, cheio de citações de poetas e filósofos. Os temas: nada é novo sob o sol, todas as coisas estão ligadas numa teia só, e quem erra, erra por ignorância — merece compaixão, não ódio. A fonte do bem, repete Marco Aurélio, está dentro de nós, se soubermos cavar.",
+                teaching:"Quem erra, erra por não saber; compaixão lúcida vence a raiva.",
+                practice:"Na próxima ofensa, pergunte antes de reagir: o que essa pessoa ignora para agir assim?",
+                reflection:"De quem você guarda mágoa como se a pessoa tivesse escolhido te ferir?" },
+              { n:8, t:"Livro VIII · Uma coisa de cada vez", pt:"O pepino amargo",
+                comment:"Não se afligir com a vida inteira de uma vez: basta lidar com o problema presente, um por um. E o famoso pepino: “o pepino está amargo? Jogue fora. Há espinhos no caminho? Desvie. Só isso — não acrescente ‘por que isso existe no mundo?’”. O livro também traz a cidadela interior que nenhuma adversidade alcança.",
+                teaching:"Resolva o problema que está na frente; não carregue a vida inteira de uma vez.",
+                practice:"Liste suas preocupações e ataque só a primeira, hoje. As outras esperam a vez.",
+                reflection:"Qual peso você carrega inteiro quando só precisava carregar um pedaço?" },
+              { n:9, t:"Livro IX · Justiça e natureza", pt:"A injustiça fere quem a comete",
+                comment:"Injustiça e mentira são impiedade, porque rompem a ordem que liga os seres racionais. Marco Aurélio também aceita a morte como parte da natureza — não um mal, mas uma mudança, como a estação que vira — e questiona o que pedimos aos deuses: em vez de pedir que algo aconteça ou não aconteça, pedir coragem para não temer nem desejar.",
+                teaching:"Quem comete injustiça fere a si mesmo primeiro; você, cuide da sua parte.",
+                practice:"Troque um pedido (“que isso não aconteça”) por um preparo (“que eu saiba lidar se acontecer”).",
+                reflection:"Você tem pedido aos outros — ou à vida — o que deveria construir em si?" },
+              { n:10, t:"Livro X · Conversa com a alma", pt:"Seja bom, em vez de falar sobre isso",
+                comment:"Marco Aurélio conversa com a própria alma e cobra dela o que promete: quando você vai ser simples, inteira, contente com o presente? O livro insiste em aceitar o que o destino traz como matéria de trabalho e resume a ética estoica numa frase prática: não discuta mais o que é um homem bom; seja um.",
+                teaching:"Pare de discutir o que é ser bom. Seja.",
+                practice:"Troque um plano de “um dia eu vou” por uma ação boa e concreta ainda hoje.",
+                reflection:"Onde você fala sobre virtude em vez de praticá-la?" },
+              { n:11, t:"Livro XI · Nove regras contra a ira", pt:"Como lidar com quem nos ofende",
+                comment:"O livro mais prático para relações: Marco Aurélio lista nove considerações para não se irritar com as pessoas — somos feitos uns para os outros; elas agem pelo que julgam certo; se erram, ensine sem raiva; lembre que você também erra; a vida é curta demais para mágoa. Inclui ainda lembranças de Epicteto, seu mestre maior.",
+                teaching:"A ira nasce de esquecer que o outro age pelo que julga certo — como você.",
+                practice:"Antes de responder a uma provocação, passe pelas nove regras mentalmente. Responda depois.",
+                reflection:"Qual mágoa antiga custaria menos se você a soltasse hoje?" },
+              { n:12, t:"Livro XII · A despedida", pt:"Só o presente é seu",
+                comment:"O fecho da obra: deixe o passado, confie o futuro, cuide do presente — o único tempo que é realmente seu. Marco Aurélio se pergunta por que damos tanto valor à opinião alheia e tão pouco à nossa, e encerra com a imagem do ator que sai de cena: quem o chamou para o palco decide a hora da saída; a nós cabe sair em paz, sem raiva do diretor.",
+                teaching:"Só o presente é seu. O resto é memória ou imaginação.",
+                practice:"Faça uma coisa importante agora, sem consultar a opinião de ninguém antes.",
+                reflection:"Se a peça terminasse hoje, você sairia de cena em paz com o que fez?" }
+            ]}
+          ],
+          lessons: [
+            "Só depende de nós o nosso juízo: as coisas não nos ferem, nossa opinião sobre elas, sim.",
+            "Prepare-se de manhã para as pessoas difíceis; elas erram por ignorância, não por maldade contra você.",
+            "O tempo é curto e a mente também envelhece: não adie viver bem.",
+            "O refúgio mais tranquilo não é um lugar — é a própria mente, quando ela está em ordem.",
+            "O obstáculo vira caminho: a mente transforma impedimento em matéria-prima para a virtude.",
+            "Chame as coisas pelo nome simples, sem o brilho que pomos nelas, e elas perdem o poder sobre você.",
+            "A melhor vingança é não se parecer com quem te ofendeu.",
+            "Não carregue a vida inteira de uma vez: resolva o problema presente, um por um.",
+            "Não discuta mais o que é um homem bom; seja um.",
+            "Só o presente é seu: deixe o passado, confie o futuro e cuide do agora."
+          ]
+        }
+
       };
 
-      var ACTIVE_IDX = 12; /* livro 13: Designing Data-Intensive Applications */
+      var FEATURED_ORDER = [45, 42, 12]; /* Meditações, Essencialismo e DDIA: os completos, nesta ordem */
+      var CLUB_PICKS = [24, 40]; /* Antifrágil e Hábitos Atômicos: pedidos do clube, em breve */
       var state = { query:"", cat:"Todos" };
       var grid = document.getElementById("grid");
       var empty = document.getElementById("empty");
@@ -814,29 +1139,75 @@
         return BOOKS.filter(function(b){
           if (state.cat !== "Todos" && b.cat !== state.cat) return false;
           if (!q) return true;
-          return norm(b.title).indexOf(q) !== -1 || norm(b.author).indexOf(q) !== -1;
+          return norm(b.title).indexOf(q) !== -1 || norm(b.author).indexOf(q) !== -1 || norm(b.cat).indexOf(q) !== -1;
         });
       }
 
+      function chapterCount(idx){
+        var d = BOOK_DETAILS[idx];
+        return d ? d.parts.reduce(function(sum, p){ return sum + p.chapters.length; }, 0) : 0;
+      }
+
       function renderFeatured(){
-        var b = BOOKS[ACTIVE_IDX];
-        var show = !state.query.trim() && (state.cat === "Todos" || state.cat === b.cat);
         var el = document.getElementById("featured");
-        el.style.display = show ? "" : "none";
-        if (!show) { el.innerHTML = ""; return; }
-        el.innerHTML =
-          '<p class="featured-label">Primeiro livro do clube · Livro 13</p>' +
-          '<button type="button" class="featured-card" id="featuredCard" ' +
-            'aria-label="Ver detalhes de ' + esc(b.title) + ', de ' + esc(b.author) + '">' +
-            coverHTML(b, '<span class="avail-badge">Disponível</span>') +
-            '<span class="featured-body">' +
-              '<span class="tag" style="--c:' + CATEGORIES[b.cat] + '">' + esc(b.cat) + ' · ' + b.year + '</span>' +
-              '<h2>' + esc(b.title) + '</h2>' +
-              '<span class="author">por ' + esc(b.author) + '</span>' +
-              '<span class="desc">' + esc(b.short) + ' Resenha completa, os 12 capítulos comentados com exemplo nas três nuvens e as Lições que ficam, prontas para copiar.</span>' +
-              '<span class="featured-cta">Abrir a resenha e os capítulos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>' +
-            '</span></button>';
-        document.getElementById("featuredCard").addEventListener("click", function(){ openBook(ACTIVE_IDX); });
+        var picksEl = document.getElementById("clubPicks");
+        var show = !state.query.trim();
+        var featured = FEATURED_ORDER.filter(function(idx){
+          return state.cat === "Todos" || BOOKS[idx].cat === state.cat;
+        });
+        el.style.display = show && featured.length ? "" : "none";
+        if (show && featured.length) {
+          el.innerHTML =
+            '<p class="featured-label">Disponíveis agora · resenha, capítulos e Lições que ficam</p>' +
+            '<div class="featured-grid">' + featured.map(function(idx){
+              var b = BOOKS[idx];
+              var d = BOOK_DETAILS[idx];
+              return '<button type="button" class="featured-card" data-featured="' + idx + '" ' +
+                'aria-label="Ver detalhes de ' + esc(b.title) + ', de ' + esc(b.author) + '">' +
+                coverHTML(b, '<span class="avail-badge">Disponível</span>') +
+                '<span class="featured-body">' +
+                  '<span class="tag" style="--c:' + CATEGORIES[b.cat] + '">' + esc(b.cat) + ' · ' + b.year + '</span>' +
+                  '<h2>' + esc(b.title) + '</h2>' +
+                  '<span class="author">por ' + esc(b.author) + '</span>' +
+                  '<span class="desc">' + esc(b.short) + ' Resenha completa, ' + chapterCount(idx) + ' ' +
+                    (d.unit || "capítulos") + ' comentados e as Lições que ficam, prontas para copiar.</span>' +
+                  '<span class="featured-cta">Abrir a resenha e os capítulos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>' +
+                '</span></button>';
+            }).join("") + '</div>';
+          el.querySelectorAll("[data-featured]").forEach(function(card){
+            card.addEventListener("click", function(){ openBook(Number(card.dataset.featured)); });
+          });
+        } else { el.innerHTML = ""; }
+
+        var picks = CLUB_PICKS.filter(function(idx){
+          return state.cat === "Todos" || BOOKS[idx].cat === state.cat;
+        });
+        picksEl.style.display = show && picks.length ? "" : "none";
+        if (show && picks.length) {
+          picksEl.innerHTML =
+            '<p class="featured-label">Pedidos do clube · próximos da fila</p>' +
+            '<div class="picks-grid">' + picks.map(function(idx){
+              var b = BOOKS[idx];
+              return '<button type="button" class="pick-card" data-pick="' + idx + '" ' +
+                'aria-label="' + esc(b.title) + ', de ' + esc(b.author) + ' — em breve. Ver a área ' + esc(b.cat) + ' na estante">' +
+                coverHTML(b, '<span class="soon-badge">Em breve</span>') +
+                '<span class="pick-body">' +
+                  '<span class="tag" style="--c:' + CATEGORIES[b.cat] + '">' + esc(b.cat) + ' · ' + b.year + '</span>' +
+                  '<h2>' + esc(b.title) + '</h2>' +
+                  '<span class="author">por ' + esc(b.author) + '</span>' +
+                  '<span class="desc">' + esc(b.short) + '</span>' +
+                  '<span class="pick-cta">Na estante, em breve · ver a área ' + esc(b.cat) + ' →</span>' +
+                '</span></button>';
+            }).join("") + '</div>';
+          picksEl.querySelectorAll("[data-pick]").forEach(function(card){
+            card.addEventListener("click", function(){
+              state.cat = BOOKS[Number(card.dataset.pick)].cat;
+              renderFilters();
+              render();
+              document.getElementById("grid").scrollIntoView({ behavior:"smooth", block:"start" });
+            });
+          });
+        } else { picksEl.innerHTML = ""; }
       }
 
       function render(){
@@ -844,7 +1215,7 @@
         var list = filtered();
         grid.innerHTML = list.map(function(b){
           var idx = BOOKS.indexOf(b);
-          var active = idx === ACTIVE_IDX;
+          var active = !!BOOK_DETAILS[idx];
           var head = active
             ? '<article class="card" data-idx="' + idx + '" tabindex="0" role="button" ' +
               'aria-label="Ver detalhes de ' + esc(b.title) + ', de ' + esc(b.author) + '">'
@@ -893,9 +1264,19 @@
       var CLOUD_CLASSES = ["aws", "azure", "gcp"];
 
       function chapterHTML(ch, open){
+        var middle = ch.clouds
+          ? '<h4>Nas três nuvens</h4><div class="clouds">' +
+              ch.clouds.map(function(text, i){
+                return '<div class="cloud-row"><span class="cloud-name ' + CLOUD_CLASSES[i] + '">' +
+                  CLOUD_NAMES[i] + '</span><p>' + esc(text) + '</p></div>';
+              }).join("") +
+            '</div>' +
+            '<h4>Como cai na entrevista</h4><p>' + esc(ch.interview) + '</p>'
+          : '<h4>Na prática</h4><p>' + esc(ch.practice) + '</p>' +
+            '<h4>Para refletir</h4><p class="interview-q">' + esc(ch.reflection) + '</p>';
         return '<div class="chapter' + (open ? " open" : "") + '">' +
           '<button type="button" class="chapter-head" aria-expanded="' + open + '" ' +
-            'aria-label="Capítulo ' + ch.n + ': ' + esc(ch.pt) + '">' +
+            'aria-label="' + esc(ch.pt) + '">' +
             '<span class="chapter-num">' + ch.n + '</span>' +
             '<span class="chapter-titles"><b>' + esc(ch.pt) + '</b><span>' + esc(ch.t) + '</span></span>' +
             CHEV_ICON +
@@ -903,13 +1284,7 @@
           '<div class="chapter-panel">' +
             '<h4>Comentário do clube</h4><p>' + esc(ch.comment) + '</p>' +
             '<h4>Ensinamento do capítulo</h4><div class="teaching"><p>' + esc(ch.teaching) + '</p></div>' +
-            '<h4>Nas três nuvens</h4><div class="clouds">' +
-              ch.clouds.map(function(text, i){
-                return '<div class="cloud-row"><span class="cloud-name ' + CLOUD_CLASSES[i] + '">' +
-                  CLOUD_NAMES[i] + '</span><p>' + esc(text) + '</p></div>';
-              }).join("") +
-            '</div>' +
-            '<h4>Como cai na entrevista</h4><p>' + esc(ch.interview) + '</p>' +
+            middle +
           '</div></div>';
       }
 
@@ -945,7 +1320,7 @@
       }
 
       function openBook(idx){
-        if (idx !== ACTIVE_IDX) return; /* demais livros: em breve */
+        if (!BOOK_DETAILS[idx]) return; /* demais livros: em breve */
         var b = BOOKS[idx];
         var d = BOOK_DETAILS[idx];
         var totalChapters = d ? d.parts.reduce(function(sum, p){ return sum + p.chapters.length; }, 0) : 0;
@@ -959,7 +1334,7 @@
         if (d) {
           var first = true;
           chaptersHTML =
-            '<div class="section-head"><h3>Capítulos comentados · ' + totalChapters + '</h3>' +
+            '<div class="section-head"><h3>' + (d.unit === "livros" ? "Livros comentados" : "Capítulos comentados") + ' · ' + totalChapters + '</h3>' +
             '<button type="button" class="ghost-btn" id="toggleChapters">Expandir todos</button></div>' +
             d.parts.map(function(part){
               return '<p class="part-label">' + esc(part.name) + '</p>' +
@@ -998,9 +1373,9 @@
             '<p class="modal-author">por ' + esc(b.author) + '</p>' +
             '<div class="modal-meta">' +
               '<span class="pill">Tema: <b>' + esc(b.cat) + '</b></span>' +
-              '<span class="pill">Publicado em <b>' + b.year + '</b></span>' +
+              '<span class="pill">Ano: <b>' + b.year + '</b></span>' +
               '<span class="pill">Posição na estante: <b>#' + String(idx + 1).padStart(2,"0") + '</b></span>' +
-              (d ? '<span class="pill"><b>' + totalChapters + '</b> capítulos comentados</span>' +
+              (d ? '<span class="pill"><b>' + totalChapters + '</b> ' + (d.unit || "capítulos") + ' comentados</span>' +
                    '<span class="pill"><b>' + d.lessons.length + '</b> lições que ficam</span>' : '') +
             '</div>' +
             reviewHTML +

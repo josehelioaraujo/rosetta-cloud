@@ -1,10 +1,16 @@
 # Rosetta Book
 
-**Versão 1.1 · dezembro de 2026**
+**Versão 1.2 · dezembro de 2026**
 
-O clube do livro da família Rosetta: os 20 livros mais renomados para estudar arquitetura, código e sistemas, com busca por título ou autor, filtros por tema e resenhas originais.
+O clube do livro da família Rosetta: 50 livros em várias áreas do conhecimento — engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal e estoicismo — com busca por título ou autor, filtros por área e tema e resenhas originais.
 
-Na v1.1, *Designing Data-Intensive Applications* (Martin Kleppmann) está completo: resenha, os 12 capítulos comentados com exemplo nas três nuvens e como cada tema cai na entrevista, e as **Lições que ficam** — os ensinamentos do livro para copiar e guardar. Os demais títulos entram um a um, no mesmo formato, e o videocast comentando capítulo a capítulo vem aí.
+Na v1.2, três livros estão completos no formato do clube — resenha, capítulos comentados e as **Lições que ficam**, os ensinamentos para copiar e guardar:
+
+- *Designing Data-Intensive Applications* (Martin Kleppmann), com exemplo nas três nuvens e como cada tema cai na entrevista;
+- *Meditações* (Marco Aurélio), abrindo a área de estoicismo;
+- *Essencialismo* (Greg McKeown).
+
+*Antifrágil* (Nassim Taleb) e *Hábitos Atômicos* (James Clear) já estão visíveis na estante. Os demais títulos entram um a um, no mesmo formato, e o videocast comentando capítulo a capítulo vem aí.
 
 - Site: https://rosetta-book.vercel.app
 - Rosetta Cloud: https://rosetta-cloud.vercel.app
