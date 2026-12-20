@@ -1,4 +1,4 @@
-/* Rosetta Cloud — dados (v2.74). Script clássico carregado antes do script principal do index.html; define os mesmos globais de antes, sem módulos/framework/backend. */
+/* Rosetta Cloud — dados (v2.74.1). Script clássico carregado antes do script principal do index.html; define os mesmos globais de antes, sem módulos/framework/backend. */
 var AREAS={
   inicio:{label:"Início",items:[
     {view:"inicio",label:"O projeto"}]},
