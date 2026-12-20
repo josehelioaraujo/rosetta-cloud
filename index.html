@@ -1715,92 +1715,120 @@ html[data-theme="dark"] .grafo-hint{background:rgba(29,35,27,.92)}
 .hm-quick-card.tradutor{background:var(--green)}
 .hm-quick-card.entrevista{background:var(--pink)}
 
-/* ---------- tradutor de arquitetura ---------- */
-.tr-controls{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0 14px;align-items:start}
-.tr-panel{background:var(--card);border:1.5px solid var(--ink);border-radius:18px;
-  box-shadow:4px 4px 0 var(--ink);padding:18px}
-.tr-panel h3{margin:0 0 4px;font-size:18px;letter-spacing:-.02em}
-.tr-panel .tr-sub{margin:0 0 14px;color:var(--muted);font-family:"IBM Plex Mono",monospace;
-  font-size:12.8px;line-height:1.65}
-.tr-clouds{display:flex;border:1.5px solid var(--ink);border-radius:11px;overflow:hidden;
-  background:var(--paper);box-shadow:2.5px 2.5px 0 var(--ink);margin-bottom:14px}
-.tr-clouds button{flex:1;border:0;background:transparent;padding:10px 6px;font-weight:800;
-  font-size:13.5px;color:var(--muted);min-height:44px}
+/* ---------- tradutor de arquitetura (compacto; tradução sempre visível) ---------- */
+#view-tradutor .sec-head h2{font-size:clamp(21px,2.4vw,27px);margin-bottom:4px}
+#view-tradutor .sec-head p{font-size:13.5px;line-height:1.55;max-width:78ch}
+#view-tradutor .note{font-size:12px;line-height:1.6;padding:10px 14px;margin-top:14px}
+.tr-layout{display:grid;grid-template-columns:minmax(320px,5fr) minmax(0,7fr);
+  grid-template-areas:"origin result" "picker result";gap:12px;margin:14px 0 4px;align-items:start}
+.tr-origin{grid-area:origin}.tr-picker-panel{grid-area:picker}
+.tr-panel{background:var(--card);border:1.5px solid var(--ink);border-radius:14px;
+  box-shadow:3px 3px 0 var(--ink);padding:13px 14px}
+.tr-panel h3{margin:0 0 3px;font-size:15px;letter-spacing:-.01em}
+.tr-panel .tr-sub{margin:0 0 10px;color:var(--muted);font-size:12.5px;line-height:1.5}
+.tr-clouds{display:flex;border:1.5px solid var(--ink);border-radius:10px;overflow:hidden;
+  background:var(--paper);margin-bottom:10px}
+.tr-clouds button{flex:1;border:0;background:transparent;padding:7px 4px;font-weight:800;
+  font-size:12.5px;color:var(--muted);min-height:36px}
 .tr-clouds button[aria-pressed="true"]{color:var(--ink)}
-.tr-clouds button[data-cloud="aws"][aria-pressed="true"]{background:var(--aws-bg)}
-.tr-clouds button[data-cloud="azure"][aria-pressed="true"]{background:var(--azure-bg)}
-.tr-clouds button[data-cloud="gcp"][aria-pressed="true"]{background:#e6f4ea}
-html[data-theme="dark"] .tr-clouds button[data-cloud="gcp"][aria-pressed="true"]{background:#17301f}
-.tr-presets{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.tr-clouds button[data-tr-cloud="aws"][aria-pressed="true"]{background:var(--aws-bg)}
+.tr-clouds button[data-tr-cloud="azure"][aria-pressed="true"]{background:var(--azure-bg)}
+.tr-clouds button[data-tr-cloud="gcp"][aria-pressed="true"]{background:#e6f4ea}
+html[data-theme="dark"] .tr-clouds button[data-tr-cloud="gcp"][aria-pressed="true"]{background:#17301f}
+.tr-presets{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
 .tr-presets button{border:1.5px solid var(--line);background:var(--card);color:var(--ink);
-  border-radius:16px;padding:8px 13px;font-weight:700;font-size:13px;min-height:40px}
+  border-radius:14px;padding:5px 10px;font-weight:700;font-size:12px;min-height:32px}
 .tr-presets button:hover{border-color:var(--ink)}
-.tr-panel textarea{width:100%;border:1.5px solid var(--line);border-radius:12px;background:var(--paper);
-  color:var(--ink);padding:12px 14px;font-family:"IBM Plex Mono",monospace;font-size:13.5px;
-  line-height:1.6;min-height:96px;resize:vertical}
+.tr-panel textarea{width:100%;border:1.5px solid var(--line);border-radius:10px;background:var(--paper);
+  color:var(--ink);padding:8px 11px;font-family:"IBM Plex Mono",monospace;font-size:12.5px;
+  line-height:1.55;min-height:58px;resize:vertical}
 .tr-panel textarea:focus{outline:2px solid var(--green-deep);outline-offset:1px}
-.tr-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}
-.tr-btn{border:1.5px solid var(--ink);background:var(--green);color:var(--ink);border-radius:11px;
-  padding:11px 17px;font-weight:800;font-size:14px;box-shadow:3px 3px 0 var(--ink);
-  font-family:"IBM Plex Mono",monospace;min-height:46px}
-.tr-btn:hover{box-shadow:4px 4px 0 var(--ink)}
-.tr-btn.ghost{background:var(--card)}
-.tr-miss{margin-top:12px;background:var(--amber);border:1.5px solid var(--ink);border-radius:12px;
-  padding:11px 14px;font-family:"IBM Plex Mono",monospace;font-size:12.8px;line-height:1.65}
-.tr-picker{max-height:420px;overflow-y:auto;padding-right:2px}
-.tr-pick-group{margin-bottom:12px}
-.tr-pick-group>small{display:block;font-family:"IBM Plex Mono",monospace;font-size:10.5px;
-  letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 7px}
-.tr-pick-row{display:flex;flex-wrap:wrap;gap:7px}
-.tr-pick{border:1.5px solid var(--line);background:var(--paper);color:var(--ink);border-radius:16px;
-  padding:8px 13px;font-weight:700;font-size:13px;min-height:40px;display:inline-flex;gap:7px;align-items:center}
+.tr-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+.tr-btn{border:1.5px solid var(--ink);background:var(--green);color:var(--ink);border-radius:10px;
+  padding:8px 14px;font-weight:800;font-size:13px;box-shadow:2.5px 2.5px 0 var(--ink);
+  font-family:"IBM Plex Mono",monospace;min-height:38px}
+.tr-btn.ghost{background:var(--card);box-shadow:none;font-size:12px;padding:7px 11px;min-height:34px}
+.tr-picker{max-height:300px;overflow-y:auto;padding-right:2px}
+.tr-pick-group{margin-bottom:9px}
+.tr-pick-group>small{display:block;font-family:"IBM Plex Mono",monospace;font-size:10px;
+  letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0 0 5px}
+.tr-pick-row{display:flex;flex-wrap:wrap;gap:6px}
+.tr-pick-wrap{display:inline-flex}
+.tr-pick{border:1.5px solid var(--line);background:var(--paper);color:var(--ink);border-radius:14px;
+  padding:5px 10px;font-weight:700;font-size:12px;min-height:32px;display:inline-flex;gap:6px;align-items:center}
 .tr-pick:hover{border-color:var(--ink)}
 .tr-pick[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink);
-  box-shadow:2px 2px 0 var(--green-deep)}
-.tr-pick .dot{width:9px;height:9px;border-radius:3px;flex:none}
+  border-radius:14px 0 0 14px;padding-right:7px}
+.tr-pick .dot{width:8px;height:8px;border-radius:3px;flex:none}
 .tr-pick .dot.aws{background:var(--aws)}.tr-pick .dot.azure{background:var(--azure)}.tr-pick .dot.gcp{background:#2f9e63}
-.tr-summary{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:22px 0 12px}
-.tr-summary h3{margin:0;font-size:clamp(20px,2.6vw,26px);letter-spacing:-.02em}
-.tr-summary .tr-count{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--muted)}
-.tr-summary .spacer{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
-.tr-result{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;align-items:start}
-.tr-col{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:16px}
-.tr-col.origin{border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink)}
-.tr-col-head{display:flex;align-items:center;gap:9px;margin-bottom:6px;flex-wrap:wrap}
-.tr-col-head .tag{font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:700;
-  letter-spacing:.12em;padding:3px 9px;border-radius:6px;text-transform:uppercase}
-.tr-col.aws .tag{background:var(--aws-bg);color:#a44a08}
-.tr-col.azure .tag{background:var(--azure-bg);color:#0a4d87}
-.tr-col.gcp .tag{background:#e6f4ea;color:#137333}
-html[data-theme="dark"] .tr-col.aws .tag{color:#f5a35c}
-html[data-theme="dark"] .tr-col.azure .tag{color:#7db9ec}
-html[data-theme="dark"] .tr-col.gcp .tag{background:#17301f;color:#5fce8f}
-.tr-col-head b{font-size:17px;letter-spacing:-.01em}
-.tr-col-head .origin-badge{font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:700;
-  background:var(--green);border:1.5px solid var(--ink);border-radius:12px;padding:2px 9px}
-.tr-col-head .copy-col{margin-left:auto;border:1.5px solid var(--line);background:var(--paper);
-  color:var(--ink);border-radius:9px;padding:6px 11px;font-weight:700;font-size:12px;min-height:36px}
-.tr-col-head .copy-col:hover{border-color:var(--ink)}
-.tr-item{border-top:1.5px dashed var(--line);padding:13px 0 4px}
-.tr-item:first-of-type{border-top:0}
-.tr-item .tr-cat{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.1em;
+.tr-pick-remove{border:1.5px solid var(--ink);border-left:0;background:var(--ink);color:var(--paper);
+  border-radius:0 14px 14px 0;padding:5px 9px 5px 5px;font-weight:900;font-size:13px;min-height:32px;line-height:1}
+.tr-pick-remove:hover{color:#ffb3a0}
+/* resultado: fixo ao lado no desktop, grudado no topo no celular */
+.tr-result-wrap{grid-area:result;position:sticky;top:var(--tr-top,118px);z-index:5;
+  max-height:calc(100dvh - var(--tr-top,118px) - 14px);overflow-y:auto;background:var(--card);
+  border:1.5px solid var(--ink);border-radius:14px;box-shadow:3px 3px 0 var(--ink);padding:12px 14px}
+.tr-summary{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 8px}
+.tr-summary h3{margin:0;font-size:16px;letter-spacing:-.01em}
+.tr-summary .tr-count{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--muted)}
+.tr-summary .spacer{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+.tr-feedback{margin:0 0 9px;background:var(--green);border:1.5px solid var(--ink);border-radius:10px;
+  padding:8px 11px;font-size:12.5px;line-height:1.6;color:var(--ink)}
+.tr-feedback ul{margin:4px 0 0;padding-left:17px}
+.tr-miss{margin:0 0 9px;background:var(--amber);border:1.5px solid var(--ink);border-radius:10px;
+  padding:8px 11px;font-size:12.5px;line-height:1.6;color:var(--ink)}
+.tr-head-row,.tr-row-cells{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.tr-head-row{padding:6px 0;border-top:1.5px solid var(--line);border-bottom:1.5px solid var(--line)}
+.tr-head-cell{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0}
+.tr-head-cell .tag{font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:700;
+  letter-spacing:.1em;padding:2px 7px;border-radius:6px;text-transform:uppercase}
+.tr-head-cell.aws .tag{background:var(--aws-bg);color:#a44a08}
+.tr-head-cell.azure .tag{background:var(--azure-bg);color:#0a4d87}
+.tr-head-cell.gcp .tag{background:#e6f4ea;color:#137333}
+html[data-theme="dark"] .tr-head-cell.aws .tag{color:#f5a35c}
+html[data-theme="dark"] .tr-head-cell.azure .tag{color:#7db9ec}
+html[data-theme="dark"] .tr-head-cell.gcp .tag{background:#17301f;color:#5fce8f}
+.tr-head-cell b{font-size:12px}
+.tr-head-cell .origin-badge{font-family:"IBM Plex Mono",monospace;font-size:9.5px;font-weight:700;
+  background:var(--green);border:1.5px solid var(--ink);border-radius:10px;padding:1px 7px}
+.tr-head-cell .copy-col{margin-left:auto;border:1.5px solid var(--line);background:var(--paper);
+  color:var(--ink);border-radius:8px;padding:3px 8px;font-weight:700;font-size:11px;min-height:28px}
+.tr-row{border-bottom:1.5px dashed var(--line);padding:9px 6px;border-radius:8px}
+.tr-row:last-child{border-bottom:0}
+.tr-row.tr-flash{background:var(--green);transition:background .3s}
+.tr-row-top{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:5px}
+.tr-row .tr-cat{font-family:"IBM Plex Mono",monospace;font-size:9.5px;letter-spacing:.09em;
   text-transform:uppercase;color:var(--muted)}
-.tr-item .tr-name{font-size:17px;font-weight:900;letter-spacing:-.015em;line-height:1.25;margin:3px 0 2px}
-.tr-col.aws .tr-name{color:#a44a08}.tr-col.azure .tr-name{color:#0a4d87}.tr-col.gcp .tr-name{color:#137333}
-html[data-theme="dark"] .tr-col.aws .tr-name{color:#f5a35c}
-html[data-theme="dark"] .tr-col.azure .tr-name{color:#7db9ec}
-html[data-theme="dark"] .tr-col.gcp .tr-name{color:#5fce8f}
-.tr-item .tr-sub2{color:var(--muted);font-size:12.5px;font-weight:600;line-height:1.4}
-.tr-item .tr-what{color:var(--muted);font-size:13px;line-height:1.55;margin:7px 0 0}
-.tr-item code.cmd{display:block;margin-top:9px;background:var(--paper2);border:1.5px solid var(--line);
-  border-radius:10px;padding:9px 11px;font-family:"IBM Plex Mono",monospace;font-size:12px;
-  line-height:1.55;overflow-wrap:anywhere;color:var(--ink)}
-.tr-item .tr-lesson{display:inline-block;margin-top:8px;color:var(--teal-dark);font-weight:800;font-size:13px}
-.tr-none{margin-top:9px;background:var(--amber);border:1.5px solid var(--ink);border-radius:10px;
-  padding:9px 11px;font-family:"IBM Plex Mono",monospace;font-size:12.3px;line-height:1.6}
-.tr-empty{border:1.5px dashed var(--line);border-radius:18px;padding:30px 22px;text-align:center;
-  color:var(--muted);font-family:"IBM Plex Mono",monospace;font-size:13.5px;line-height:1.75;background:var(--card)}
-@media (max-width:1080px){.tr-result{grid-template-columns:1fr}.tr-controls{grid-template-columns:1fr}}
+.tr-row .tr-lesson{margin-left:auto;color:var(--teal-dark);font-weight:800;font-size:12px;
+  background:none;border:0;padding:2px 0;text-align:right}
+.tr-cell{min-width:0}
+.tr-cell .tr-name{font-size:14px;font-weight:900;letter-spacing:-.01em;line-height:1.3;overflow-wrap:anywhere}
+.tr-cell.aws .tr-name{color:#a44a08}.tr-cell.azure .tr-name{color:#0a4d87}.tr-cell.gcp .tr-name{color:#137333}
+html[data-theme="dark"] .tr-cell.aws .tr-name{color:#f5a35c}
+html[data-theme="dark"] .tr-cell.azure .tr-name{color:#7db9ec}
+html[data-theme="dark"] .tr-cell.gcp .tr-name{color:#5fce8f}
+.tr-cell .tr-sub2{color:var(--muted);font-size:11.5px;font-weight:600;line-height:1.4}
+.tr-cell code.cmd{display:block;margin-top:5px;background:var(--paper2);border:1px solid var(--line);
+  border-radius:8px;padding:5px 7px;font-family:"IBM Plex Mono",monospace;font-size:10.5px;
+  line-height:1.5;overflow-wrap:anywhere;color:var(--ink)}
+.tr-cell .tr-none{margin-top:4px;background:var(--amber);border:1.5px solid var(--ink);border-radius:8px;
+  padding:6px 8px;font-size:11.5px;line-height:1.5;color:var(--ink)}
+.tr-row .tr-what{color:var(--muted);font-size:12px;line-height:1.5;margin:6px 0 0}
+.tr-empty{border:1.5px dashed var(--line);border-radius:12px;padding:16px 14px;text-align:center;
+  color:var(--muted);font-size:12.5px;line-height:1.65;background:var(--paper)}
+@media (max-width:1080px){
+  .tr-layout{grid-template-columns:1fr;grid-template-areas:"origin" "result" "picker"}
+  .tr-result-wrap{max-height:min(46dvh,calc(100dvh - var(--tr-top,112px) - 12px))}
+  .tr-picker{max-height:none;overflow:visible}
+}
+@media (max-width:560px){
+  .tr-head-row,.tr-row-cells{gap:7px}
+  .tr-cell .tr-name{font-size:12.5px}
+  .tr-cell .tr-sub2{display:none}
+  .tr-cell code.cmd{font-size:9.5px;padding:4px 5px}
+  .tr-head-cell .copy-col{display:none}
+  .tr-summary .spacer{margin-left:0}
+}
 
 /* ---------- modo entrevista ---------- */
 .iv-rules{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 4px}
@@ -3473,7 +3501,7 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.74 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.74.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
 </aside>
 <div id="side-overlay" hidden></div>
 
@@ -3529,7 +3557,7 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
       <div>
         <div class="hm-kicker-row">
           <span class="pill green" id="hm-kicker">Um tradutor entre nuvens</span>
-          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.74 · em evolução contínua <span aria-hidden="true">›</span></button>
+          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.74.1 · em evolução contínua <span aria-hidden="true">›</span></button>
         </div>
         <h1 id="hm-title">Você não precisa reaprender a nuvem.<br>Só <span class="a">traduzir</span> <span class="z">os nomes</span>.</h1>
         <p class="hm-lead" id="hm-lead">O <b>Rosetta Cloud</b> é um projeto de estudos que coloca os serviços da <b>AWS</b>, da <b>Azure</b> e do <b>Google Cloud</b> lado a lado: o mesmo bloco de construção, com o nome que ele tem em cada nuvem. O propósito é simples — quem já conhece uma nuvem não deveria começar do zero na outra, e quem está começando deveria aprender o <b>conceito uma vez</b> e ganhar os outros nomes de quebra.</p>
@@ -4353,7 +4381,7 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
     <div class="sec-head">
       <span class="pill green" id="tr-kicker">Resumos · ferramenta</span>
       <h2 id="tr-title">Tradutor de arquitetura</h2>
-      <p id="tr-lead">A promessa do Rosetta virando ferramenta: escolha a nuvem de origem, <b>selecione ou cole os serviços</b> que a sua arquitetura usa — por exemplo <b>AWS EKS, AWS S3, AWS SQS e AWS RDS</b> — e veja a mesma arquitetura traduzida para as outras duas nuvens, com <b>link oficial</b>, o que cada bloco faz e o <b>comando equivalente</b> em <b>aws</b>, <b>az</b> e <b>gcloud</b>.</p>
+      <p id="tr-lead"><b>Pra que serve:</b> você tem uma arquitetura numa nuvem e quer saber como ela fica nas outras. Monte a lista de serviços — <b>tocando nos nomes</b> ou <b>colando a sua lista</b> — e a tradução <b>aparece na hora</b> no painel ao lado (no celular, grudado no topo), com link oficial e comando equivalente.</p>
     </div>
     <div id="tradutor-app"></div>
     <div class="note" id="tr-note"><b>Equivalente é o papel, não a promessa de migração sem dor:</b> rede, identidade, preço e detalhes de operação mudam — cada lição mostra onde a analogia quebra. E onde uma nuvem <b>não tem equivalente nativo</b>, o tradutor marca isso em vez de forçar o par.</div>
@@ -4379,7 +4407,7 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, três nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button> · <a href="https://mapa-equivalencias-tres-nuvens.vercel.app" target="_blank" rel="noopener">Mapa das Equivalências — Três Nuvens ↗</a> (PDFs para baixar)</span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.74 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.74.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a><br><a href="https://www.linkedin.com/in/helio-andrade-b8b5517/" target="_blank" rel="noopener">LinkedIn · linkedin.com/in/helio-andrade-b8b5517</a></span>
   </footer>
 </main>
@@ -4412,16 +4440,16 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
   </div>
 </dialog>
 
-<script src="assets/data/equivalencias.js?v=2.74"></script>
-<script src="assets/data/estrutura.js?v=2.74"></script>
-<script src="assets/data/system-design.js?v=2.74"></script>
-<script src="assets/data/episodios.js?v=2.74"></script>
-<script src="assets/data/videocast.js?v=2.74"></script>
-<script src="assets/data/changelog.js?v=2.74"></script>
-<script src="assets/data/i18n.js?v=2.74"></script>
+<script src="assets/data/equivalencias.js?v=2.74.1"></script>
+<script src="assets/data/estrutura.js?v=2.74.1"></script>
+<script src="assets/data/system-design.js?v=2.74.1"></script>
+<script src="assets/data/episodios.js?v=2.74.1"></script>
+<script src="assets/data/videocast.js?v=2.74.1"></script>
+<script src="assets/data/changelog.js?v=2.74.1"></script>
+<script src="assets/data/i18n.js?v=2.74.1"></script>
 <script>
 "use strict";
-/* Dados separados em assets/data/*.js (v2.74): scripts clássicos carregados antes deste, definindo os mesmos globais (LESSONS, SD, PODCAST_EPISODES, CHANGELOG, traduções...). Sem módulos, sem framework, sem backend. */
+/* Dados separados em assets/data/*.js (v2.74.1): scripts clássicos carregados antes deste, definindo os mesmos globais (LESSONS, SD, PODCAST_EPISODES, CHANGELOG, traduções...). Sem módulos, sem framework, sem backend. */
 
 
 
@@ -6553,7 +6581,7 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.74 · Changelog","version 2.74 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.74.1 · Changelog","version 2.74.1 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   var langSel=$("lang-select");if(langSel)langSel.value=lang;
@@ -8159,7 +8187,7 @@ var TR_CMD=[
  ["aws rds describe-db-instances","az sql db list --server <servidor> --resource-group <grupo>","gcloud sql instances list"]
 ];
 var TR_CLOUDS=["aws","azure","gcp"];
-var TR={cloud:"aws",selected:[0,2,19,4],miss:[],paste:""};
+var TR={cloud:"aws",selected:[0,2,19,4],miss:[],paste:"",feedback:null};
 var TR_PRESETS=[
  {id:"loja",rows:[0,2,4,45,19,16,28],
   label:{pt:"Loja típica",en:"Typical store",es:"Tienda típica"}},
@@ -8189,27 +8217,34 @@ function trServiceName(cloud,row){
   if(cloud==="gcp")prefix="Google";
   return name.indexOf(prefix)===0?name:prefix+" "+name;
 }
-function trFindRow(token){
-  var q=rcNorm(token).replace(/^(aws|azure|google cloud|google|amazon|microsoft)\s+/,"");
-  if(!q)return -1;
-  if(TR_ALIAS[q]!=null)return TR_ALIAS[q];
-  var best=-1,bestLen=0;
+function trFindRowInfo(token){
+  var raw=rcNorm(token);
+  var prefixCloud=null;
+  var pm=raw.match(/^(aws|amazon|azure|microsoft|google cloud|google|gcp)\s+/);
+  if(pm)prefixCloud=(pm[1]==="aws"||pm[1]==="amazon")?"aws":
+    (pm[1]==="azure"||pm[1]==="microsoft")?"azure":"gcp";
+  var q=raw.replace(/^(aws|azure|google cloud|google|amazon|microsoft|gcp)\s+/,"");
+  if(!q)return null;
+  if(TR_ALIAS[q]!=null)return {i:TR_ALIAS[q],owner:null,prefixCloud:prefixCloud};
+  var best=-1,bestLen=0,bestCloud=null;
   MAP.forEach(function(m,i){
-    [m.aws,m.azure,m.gcp].forEach(function(name){
+    TR_CLOUDS.forEach(function(cloud){
+      var name=m[cloud];
       if(!name||name==="—")return;
       var n=rcNorm(name).replace(/^(aws|azure|google cloud|google|amazon|microsoft)\s+/,"");
-      if(n===q&&n.length>bestLen){best=i;bestLen=n.length}
+      if(n===q&&n.length>bestLen){best=i;bestLen=n.length;bestCloud=cloud}
     });
   });
-  if(best>=0)return best;
+  if(best>=0)return {i:best,owner:bestCloud,prefixCloud:prefixCloud};
   MAP.forEach(function(m,i){
-    [m.aws,m.azure,m.gcp].forEach(function(name){
+    TR_CLOUDS.forEach(function(cloud){
+      var name=m[cloud];
       if(!name||name==="—")return;
       var n=rcNorm(name);
-      if(q.length>=3&&n.indexOf(q)>=0&&n.length>bestLen){best=i;bestLen=n.length}
+      if(q.length>=3&&n.indexOf(q)>=0&&n.length>bestLen){best=i;bestLen=n.length;bestCloud=cloud}
     });
   });
-  return best;
+  return best>=0?{i:best,owner:bestCloud,prefixCloud:prefixCloud}:null;
 }
 function trParsePaste(text){
   var tokens=String(text||"").split(/[\n,;]+/).map(function(x){return x.trim()})
@@ -8221,13 +8256,52 @@ function trParsePaste(text){
       if(x.trim())expanded.push(x.trim());
     });
   });
-  var found=[],miss=[];
+  var found=[],miss=[],notes=[];
   expanded.forEach(function(tok){
-    var i=trFindRow(tok);
-    if(i>=0){if(found.indexOf(i)<0)found.push(i)}
-    else miss.push(tok);
+    var info=trFindRowInfo(tok);
+    if(info){
+      if(found.indexOf(info.i)<0)found.push(info.i);
+      /* "Azure RDS": RDS é da AWS — traduz mesmo assim e avisa a correção */
+      if(info.owner&&info.prefixCloud&&info.owner!==info.prefixCloud){
+        notes.push({typed:tok,correct:trServiceName(info.owner,MAP[info.i]),
+          owner:info.owner});
+      }
+    }else miss.push(tok);
   });
-  return {found:found,miss:miss};
+  return {found:found,miss:miss,notes:notes};
+}
+function trHighlightItem(i,noScroll){
+  trChromeTop();
+  var wrap=document.querySelector(".tr-result-wrap");
+  var row=document.querySelector('[data-tr-item="'+i+'"]');
+  if(!wrap||!row)return;
+  if(!noScroll)wrap.scrollTop=Math.max(0,row.offsetTop-52);
+  row.classList.add("tr-flash");
+  setTimeout(function(){row.classList.remove("tr-flash")},1600);
+}
+function trChromeTop(){
+  var bar=document.querySelector(".topbar");
+  var top=(bar?bar.offsetHeight:110)+8;
+  var app=$("tradutor-app");
+  if(app)app.style.setProperty("--tr-top",top+"px");
+  return top;
+}
+function trRevealResult(){
+  var wrap=document.querySelector(".tr-result-wrap");
+  if(!wrap)return;
+  var top=trChromeTop();
+  var rect=wrap.getBoundingClientRect();
+  if(rect.top>window.innerHeight*0.55||rect.top<top-2){
+    var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({top:window.scrollY+rect.top-top,behavior:reduce?"auto":"smooth"});
+  }
+}
+function trRerenderKeepPicker(){
+  var pk=document.querySelector(".tr-picker");
+  var st=pk?pk.scrollTop:0;
+  renderTradutor();
+  var pk2=document.querySelector(".tr-picker");
+  if(pk2)pk2.scrollTop=st;
 }
 function trPickerRows(){
   /* um botão por serviço da nuvem de origem; duplicatas (ElastiCache em
@@ -8264,12 +8338,13 @@ function trMarkdown(){
 function renderTradutor(){
   var app=$("tradutor-app");
   if(!app)return;
+  trChromeTop();
   $("tr-kicker").textContent=L3("Resumos · ferramenta","Cheat sheets · tool","Resúmenes · herramienta");
   $("tr-title").textContent=L3("Tradutor de arquitetura","Architecture translator","Traductor de arquitectura");
   $("tr-lead").innerHTML=L3(
-    "A promessa do Rosetta virando ferramenta: escolha a nuvem de origem, <b>selecione ou cole os serviços</b> que a sua arquitetura usa — por exemplo <b>AWS EKS, AWS S3, AWS SQS e AWS RDS</b> — e veja a mesma arquitetura traduzida para as outras duas nuvens, com <b>link oficial</b>, o que cada bloco faz e o <b>comando equivalente</b> em <b>aws</b>, <b>az</b> e <b>gcloud</b>.",
-    "The Rosetta promise turned into a tool: pick the source cloud, <b>select or paste the services</b> your architecture uses — for example <b>AWS EKS, AWS S3, AWS SQS and AWS RDS</b> — and see the same architecture translated to the other two clouds, with the <b>official link</b>, what each block does and the <b>equivalent command</b> in <b>aws</b>, <b>az</b> and <b>gcloud</b>.",
-    "La promesa de Rosetta convertida en herramienta: elige la nube de origen, <b>selecciona o pega los servicios</b> que usa tu arquitectura — por ejemplo <b>AWS EKS, AWS S3, AWS SQS y AWS RDS</b> — y mira la misma arquitectura traducida a las otras dos nubes, con <b>enlace oficial</b>, qué hace cada bloque y el <b>comando equivalente</b> en <b>aws</b>, <b>az</b> y <b>gcloud</b>.");
+    "<b>Pra que serve:</b> você tem uma arquitetura numa nuvem e quer saber como ela fica nas outras. Monte a lista de serviços — <b>tocando nos nomes</b> ou <b>colando a sua lista</b> — e a tradução <b>aparece na hora</b> no painel ao lado (no celular, grudado no topo), com link oficial e comando equivalente.",
+    "<b>What it is for:</b> you have an architecture on one cloud and want to know what it looks like on the others. Build the service list — <b>tap the names</b> or <b>paste your list</b> — and the translation <b>shows up instantly</b> in the panel beside it (on phones, pinned to the top), with official links and equivalent commands.",
+    "<b>Para qué sirve:</b> tienes una arquitectura en una nube y quieres saber cómo queda en las otras. Arma la lista de servicios — <b>tocando los nombres</b> o <b>pegando tu lista</b> — y la traducción <b>aparece al instante</b> en el panel de al lado (en el celular, fijado arriba), con enlace oficial y comando equivalente.");
   $("tr-note").innerHTML=L3(
     "<b>Equivalente é o papel, não a promessa de migração sem dor:</b> rede, identidade, preço e detalhes de operação mudam — cada lição mostra onde a analogia quebra. E onde uma nuvem <b>não tem equivalente nativo</b>, o tradutor marca isso em vez de forçar o par.",
     "<b>Equivalent means the role, not a painless migration:</b> networking, identity, price and operational details change — each lesson shows where the analogy breaks. And where a cloud has <b>no native equivalent</b>, the translator flags it instead of forcing the pair.",
@@ -8288,57 +8363,99 @@ function renderTradutor(){
     return '<div class="tr-pick-group"><small>'+esc(mapCatLabel(c))+'</small>'+
       '<div class="tr-pick-row">'+byCat[c].map(function(i){
         var on=TR.selected.indexOf(i)>=0;
-        return '<button type="button" class="tr-pick" data-tr-pick="'+i+
-          '" aria-pressed="'+on+'"><span class="dot '+TR.cloud+'" aria-hidden="true"></span>'+
-          esc(trServiceName(TR.cloud,MAP[i]))+'</button>';
+        var name=esc(trServiceName(TR.cloud,MAP[i]));
+        var main='<button type="button" class="tr-pick" data-tr-pick="'+i+
+          '" aria-pressed="'+on+'" aria-label="'+name+" — "+(on
+            ?L3("ver a tradução deste bloco","see this block’s translation","ver la traducción de este bloque")
+            :L3("adicionar à arquitetura","add to the architecture","agregar a la arquitectura"))+
+          '" title="'+(on
+            ?L3("Ver a tradução deste bloco","See this block’s translation","Ver la traducción de este bloque")
+            :L3("Adicionar à arquitetura","Add to the architecture","Agregar a la arquitectura"))+
+          '"><span class="dot '+TR.cloud+'" aria-hidden="true"></span>'+
+          (on?"✓ ":"")+name+'</button>';
+        if(!on)return main;
+        return '<span class="tr-pick-wrap">'+main+
+          '<button type="button" class="tr-pick-remove" data-tr-remove="'+i+
+          '" aria-label="'+L3("Tirar ","Remove ","Quitar ")+name+
+          L3(" da lista"," from the list"," de la lista")+'" title="'+
+          L3("Tirar da lista","Remove from the list","Quitar de la lista")+'">×</button></span>';
       }).join("")+'</div></div>';
   }).join("");
   var result;
   if(!TR.selected.length){
     result='<div class="tr-empty">'+L3(
-      "Nenhum serviço selecionado ainda.<br>Toque nos nomes ao lado, cole a sua lista ou comece por um exemplo — a tradução aparece aqui, nas três nuvens.",
-      "No service selected yet.<br>Tap the names, paste your list or start from an example — the translation shows up here, in all three clouds.",
-      "Ningún servicio seleccionado todavía.<br>Toca los nombres, pega tu lista o empieza por un ejemplo: la traducción aparece aquí, en las tres nubes.")+'</div>';
+      "Nenhum serviço na lista ainda.<br>Toque num nome em <b>Monte a arquitetura</b> ou cole a sua lista — a tradução nas três nuvens aparece aqui na hora.",
+      "No service in the list yet.<br>Tap a name in <b>Build the architecture</b> or paste your list — the translation in all three clouds shows up here instantly.",
+      "Ningún servicio en la lista todavía.<br>Toca un nombre en <b>Arma la arquitectura</b> o pega tu lista: la traducción en las tres nubes aparece aquí al instante.")+'</div>';
   }else{
-    result='<div class="tr-result">'+TR_CLOUDS.map(function(cloud){
+    var headRow='<div class="tr-head-row">'+TR_CLOUDS.map(function(cloud){
       var cli=cloud==="aws"?"aws":cloud==="azure"?"az":"gcloud";
-      return '<article class="tr-col '+cloud+(cloud===TR.cloud?" origin":"")+'">'+
-        '<div class="tr-col-head"><span class="tag">'+SVC_CLOUD_LABEL[cloud]+'</span>'+
+      return '<div class="tr-head-cell '+cloud+'"><span class="tag">'+SVC_CLOUD_LABEL[cloud]+'</span>'+
         '<b>'+cli+'</b>'+
         (cloud===TR.cloud?'<span class="origin-badge">'+L3("origem","source","origen")+'</span>':"")+
         '<button type="button" class="copy-col" data-tr-copy-col="'+cloud+'">'+
-          L3("copiar comandos","copy commands","copiar comandos")+'</button></div>'+
-        TR.selected.map(function(i){
-          var m=locMap(MAP[i]),raw=MAP[i],name=trServiceName(cloud,raw);
-          var sub=cloud==="aws"?m.awsSub:cloud==="azure"?m.azureSub:m.gcpSub;
-          var cmd=TR_CMD[i]?TR_CMD[i][TR_CLOUDS.indexOf(cloud)]:"";
-          var head='<div class="tr-item"><span class="tr-cat">'+esc(m.cat)+'</span>';
-          if(!name){
-            return head+'<div class="tr-name">'+SVC_CLOUD_LABEL[cloud]+' —</div>'+
-              '<div class="tr-none">'+L3(
-                "Sem equivalente nativo nesta nuvem — a ausência também é informação: aqui entraria um serviço de terceiro ou outra peça do desenho.",
-                "No native equivalent in this cloud — the absence is information too: a third-party service or another piece of the design would go here.",
-                "Sin equivalente nativo en esta nube: la ausencia también es información; aquí entraría un servicio de terceros u otra pieza del diseño.")+
-              '</div><p class="tr-what">'+esc(m.what)+'</p></div>';
-          }
-          return head+'<div class="tr-name">'+svcLink(cloud,raw[cloud])+'</div>'+
-            '<div class="tr-sub2">'+esc(sub)+'</div>'+
-            '<p class="tr-what">'+esc(m.what)+'</p>'+
-            (cmd&&cmd!=="—"?'<code class="cmd">'+esc(cmd)+'</code>':"")+
-            (raw.lesson!=null
-              ?'<button type="button" class="tr-lesson" data-tr-lesson="'+raw.lesson+'">'+
-                L3("ver a lição deste bloco →","see this block’s lesson →","ver la lección de este bloque →")+'</button>'
-              :"")+
-            '</div>';
-        }).join("")+'</article>';
+          L3("copiar comandos","copy commands","copiar comandos")+'</button></div>';
     }).join("")+'</div>';
+    result=headRow+TR.selected.map(function(i){
+      var m=locMap(MAP[i]),raw=MAP[i];
+      var cells=TR_CLOUDS.map(function(cloud){
+        var name=trServiceName(cloud,raw);
+        var sub=cloud==="aws"?m.awsSub:cloud==="azure"?m.azureSub:m.gcpSub;
+        var cmd=TR_CMD[i]?TR_CMD[i][TR_CLOUDS.indexOf(cloud)]:"";
+        if(!name){
+          return '<div class="tr-cell '+cloud+'"><div class="tr-name">'+SVC_CLOUD_LABEL[cloud]+' —</div>'+
+            '<div class="tr-none">'+L3("Sem equivalente nativo nesta nuvem.",
+              "No native equivalent in this cloud.",
+              "Sin equivalente nativo en esta nube.")+'</div></div>';
+        }
+        return '<div class="tr-cell '+cloud+'"><div class="tr-name">'+svcLink(cloud,name)+'</div>'+
+          '<div class="tr-sub2">'+esc(sub)+'</div>'+
+          (cmd&&cmd!=="—"?'<code class="cmd">'+esc(cmd)+'</code>':"")+'</div>';
+      }).join("");
+      return '<div class="tr-row" data-tr-item="'+i+'">'+
+        '<div class="tr-row-top"><span class="tr-cat">'+esc(m.cat)+'</span>'+
+        (raw.lesson!=null
+          ?'<button type="button" class="tr-lesson" data-tr-lesson="'+raw.lesson+'">'+
+            L3("abrir a lição deste bloco →","open this block’s lesson →","abrir la lección de este bloque →")+'</button>'
+          :"")+'</div>'+
+        '<div class="tr-row-cells">'+cells+'</div>'+
+        '<p class="tr-what">'+esc(m.what)+'</p></div>';
+    }).join("");
   }
+  var feedbackHtml="";
+  if(TR.feedback){
+    var fb=TR.feedback;
+    feedbackHtml='<div class="tr-feedback" role="status"><b>'+L3(
+      "Traduzi "+fb.found.length+(fb.found.length===1?" serviço":" serviços")+":",
+      "Translated "+fb.found.length+(fb.found.length===1?" service":" services")+":",
+      "Traduje "+fb.found.length+(fb.found.length===1?" servicio":" servicios")+":")+'</b><ul>'+
+      fb.found.map(function(i){
+        return "<li>"+TR_CLOUDS.map(function(cloud){
+          return esc(trServiceName(cloud,MAP[i])||(SVC_CLOUD_LABEL[cloud]+" —"));
+        }).join(" → ")+"</li>";
+      }).join("")+"</ul>"+
+      fb.notes.map(function(n){
+        return "<div>"+L3(
+          "Você escreveu “"+esc(n.typed)+"”, mas esse serviço é da <b>"+SVC_CLOUD_LABEL[n.owner]+
+            "</b> ("+esc(n.correct)+") — traduzi mesmo assim.",
+          "You wrote “"+esc(n.typed)+"”, but that service belongs to <b>"+SVC_CLOUD_LABEL[n.owner]+
+            "</b> ("+esc(n.correct)+") — translated anyway.",
+          "Escribiste “"+esc(n.typed)+"”, pero ese servicio es de <b>"+SVC_CLOUD_LABEL[n.owner]+
+            "</b> ("+esc(n.correct)+"): lo traduje igual.")+"</div>";
+      }).join("")+"</div>";
+  }
+  var missHtml=TR.miss.length?'<div class="tr-miss" role="status">'+L3(
+    "Não reconheci: ","I did not recognize: ","No reconocí: ")+
+    "<b>"+TR.miss.map(esc).join(", ")+"</b>. "+L3(
+    "Confira o nome ou toque no serviço em Monte a arquitetura.",
+    "Check the name or tap the service in Build the architecture.",
+    "Revisa el nombre o toca el servicio en Arma la arquitectura.")+"</div>":"";
   app.innerHTML=
-    '<div class="tr-controls">'+
-      '<div class="tr-panel"><h3>'+L3("1 · De qual nuvem você vem?","1 · Which cloud do you come from?","1 · ¿De qué nube vienes?")+'</h3>'+
-      '<p class="tr-sub">'+L3("A arquitetura de origem; as outras duas colunas são a tradução.",
-        "Your source architecture; the other two columns are the translation.",
-        "Tu arquitectura de origen; las otras dos columnas son la traducción.")+'</p>'+
+    '<div class="tr-layout">'+
+      '<div class="tr-panel tr-origin"><h3>'+L3("1 · De qual nuvem você vem?","1 · Which cloud do you come from?","1 · ¿De qué nube vienes?")+'</h3>'+
+      '<p class="tr-sub">'+L3("A nuvem da sua arquitetura atual; as outras duas são a tradução.",
+        "Your current architecture’s cloud; the other two are the translation.",
+        "La nube de tu arquitectura actual; las otras dos son la traducción.")+'</p>'+
       '<div class="tr-clouds" role="group" aria-label="'+L3("Nuvem de origem","Source cloud","Nube de origen")+'">'+
       TR_CLOUDS.map(function(c){
         return '<button type="button" data-tr-cloud="'+c+'" aria-pressed="'+(TR.cloud===c)+'">'+
@@ -8347,7 +8464,7 @@ function renderTradutor(){
       '<div class="tr-presets">'+TR_PRESETS.map(function(p){
         return '<button type="button" data-tr-preset="'+p.id+'">'+esc(p.label[lang]||p.label.pt)+'</button>';
       }).join("")+'</div>'+
-      '<label for="tr-paste" style="font-weight:800;display:block;margin-bottom:8px">'+
+      '<label for="tr-paste" style="font-weight:800;font-size:13px;display:block;margin-bottom:6px">'+
         L3("…ou cole a sua lista","…or paste your list","…o pega tu lista")+'</label>'+
       '<textarea id="tr-paste" placeholder="'+L3(
         "AWS EKS, AWS S3, AWS SQS, AWS RDS\num por linha ou separados por vírgula",
@@ -8356,56 +8473,70 @@ function renderTradutor(){
       '<div class="tr-actions">'+
         '<button type="button" class="tr-btn" id="tr-translate">'+L3("Traduzir a lista →","Translate the list →","Traducir la lista →")+'</button>'+
         '<button type="button" class="tr-btn ghost" id="tr-clear">'+L3("Limpar","Clear","Limpiar")+'</button>'+
+      '</div></div>'+
+      '<div class="tr-result-wrap" id="tr-result">'+
+        '<div class="tr-summary"><h3>'+L3("3 · A tradução","3 · The translation","3 · La traducción")+'</h3>'+
+        '<span class="tr-count">'+TR.selected.length+" "+L3(
+          TR.selected.length===1?"bloco":"blocos",
+          TR.selected.length===1?"block":"blocks",
+          TR.selected.length===1?"bloque":"bloques")+" · "+SVC_CLOUD_LABEL[TR.cloud]+" → "+
+          TR_CLOUDS.filter(function(c){return c!==TR.cloud})
+            .map(function(c){return SVC_CLOUD_LABEL[c]}).join(" + ")+'</span>'+
+        '<span class="spacer">'+
+          '<button type="button" class="tr-btn ghost" id="tr-copy-md">'+L3("Copiar (Markdown)","Copy (Markdown)","Copiar (Markdown)")+'</button>'+
+          '<button type="button" class="tr-btn ghost" id="tr-copy-link">'+L3("Copiar link","Copy link","Copiar enlace")+'</button>'+
+        '</span></div>'+
+        feedbackHtml+missHtml+result+
       '</div>'+
-      (TR.miss.length?'<div class="tr-miss">'+L3(
-        "Não reconheci: ","I did not recognize: ","No reconocí: ")+
-        "<b>"+TR.miss.map(esc).join(", ")+"</b>. "+L3(
-        "Confira o nome ou toque no serviço na lista ao lado.",
-        "Check the name or tap the service in the list.",
-        "Revisa el nombre o toca el servicio en la lista.")+'</div>':"")+
-      '</div>'+
-      '<div class="tr-panel"><h3>'+L3("2 · Monte a arquitetura","2 · Build the architecture","2 · Arma la arquitectura")+'</h3>'+
-      '<p class="tr-sub">'+L3("Toque para adicionar ou tirar um bloco. A tradução abaixo muda na hora.",
-        "Tap to add or remove a block. The translation below updates instantly.",
-        "Toca para agregar o quitar un bloque. La traducción de abajo cambia al instante.")+'</p>'+
+      '<div class="tr-panel tr-picker-panel"><h3>'+L3("2 · Monte a arquitetura","2 · Build the architecture","2 · Arma la arquitectura")+'</h3>'+
+      '<p class="tr-sub">'+L3(
+        "É a lista de peças da sua arquitetura. <b>Toque num serviço pra adicionar</b> — a tradução aparece na hora no painel. Toque no serviço marcado com <b>✓</b> pra ver a tradução dele destacada; o <b>×</b> tira da lista.",
+        "This is your architecture’s parts list. <b>Tap a service to add it</b> — the translation appears instantly in the panel. Tap a service marked <b>✓</b> to highlight its translation; <b>×</b> removes it.",
+        "Es la lista de piezas de tu arquitectura. <b>Toca un servicio para agregarlo</b>: la traducción aparece al instante en el panel. Toca el servicio marcado con <b>✓</b> para destacar su traducción; la <b>×</b> lo quita.")+'</p>'+
       '<div class="tr-picker">'+picker+'</div></div>'+
-    '</div>'+
-    '<div class="tr-summary"><h3>'+L3("A mesma arquitetura, três nomes","The same architecture, three names","La misma arquitectura, tres nombres")+'</h3>'+
-    '<span class="tr-count">'+TR.selected.length+" "+L3(
-      TR.selected.length===1?"bloco":"blocos",
-      TR.selected.length===1?"block":"blocks",
-      TR.selected.length===1?"bloque":"bloques")+" · "+SVC_CLOUD_LABEL[TR.cloud]+" → "+
-      TR_CLOUDS.filter(function(c){return c!==TR.cloud})
-        .map(function(c){return SVC_CLOUD_LABEL[c]}).join(" + ")+'</span>'+
-    '<span class="spacer">'+
-      '<button type="button" class="tr-btn ghost" id="tr-copy-md">'+L3("Copiar tradução (Markdown)","Copy translation (Markdown)","Copiar traducción (Markdown)")+'</button>'+
-      '<button type="button" class="tr-btn ghost" id="tr-copy-link">'+L3("Copiar link desta tradução","Copy link to this translation","Copiar enlace de esta traducción")+'</button>'+
-    '</span></div>'+result;
+    '</div>';
   app.querySelectorAll("[data-tr-cloud]").forEach(function(b){
-    b.addEventListener("click",function(){TR.cloud=b.dataset.trCloud;renderTradutor();syncHash()});
+    b.addEventListener("click",function(){TR.cloud=b.dataset.trCloud;TR.feedback=null;renderTradutor();syncHash()});
   });
   app.querySelectorAll("[data-tr-preset]").forEach(function(b){
     b.addEventListener("click",function(){
       var p=TR_PRESETS.filter(function(x){return x.id===b.dataset.trPreset})[0];
-      TR.selected=p.rows.slice();TR.miss=[];renderTradutor();syncHash();
+      TR.selected=p.rows.slice();TR.miss=[];TR.feedback=null;renderTradutor();syncHash();
+      trRevealResult();
+      if(TR.selected.length)trHighlightItem(TR.selected[0]);
     });
   });
   app.querySelectorAll("[data-tr-pick]").forEach(function(b){
     b.addEventListener("click",function(){
-      var i=+b.dataset.trPick,pos=TR.selected.indexOf(i);
-      if(pos>=0)TR.selected.splice(pos,1);else TR.selected.push(i);
-      renderTradutor();syncHash();
+      var i=+b.dataset.trPick;
+      if(TR.selected.indexOf(i)>=0){trHighlightItem(i);return}
+      TR.selected.push(i);TR.feedback=null;
+      trRerenderKeepPicker();syncHash();trHighlightItem(i);
+    });
+  });
+  app.querySelectorAll("[data-tr-remove]").forEach(function(b){
+    b.addEventListener("click",function(){
+      var i=+b.dataset.trRemove,pos=TR.selected.indexOf(i);
+      if(pos>=0)TR.selected.splice(pos,1);
+      TR.feedback=null;trRerenderKeepPicker();syncHash();
     });
   });
   $("tr-translate").addEventListener("click",function(){
     TR.paste=$("tr-paste").value;
     var r=trParsePaste(TR.paste);
-    if(r.found.length)TR.selected=r.found;
+    if(r.found.length){
+      TR.selected=r.found;
+      TR.feedback={found:r.found.slice(),notes:r.notes};
+    }else TR.feedback=null;
     TR.miss=r.miss;
     renderTradutor();syncHash();
+    var wrap=document.querySelector(".tr-result-wrap");
+    if(wrap)wrap.scrollTop=0;
+    trRevealResult();
+    if(r.found.length)trHighlightItem(r.found[0],true);
   });
   $("tr-clear").addEventListener("click",function(){
-    TR.selected=[];TR.miss=[];TR.paste="";renderTradutor();syncHash();
+    TR.selected=[];TR.miss=[];TR.paste="";TR.feedback=null;renderTradutor();syncHash();
   });
   app.querySelectorAll("[data-tr-copy-col]").forEach(function(b){
     b.addEventListener("click",function(){

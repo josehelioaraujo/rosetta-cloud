@@ -6,7 +6,7 @@
     <meta name="color-scheme" content="dark" />
     <link rel="icon" href="data:," />
     <title>Rosetta Book — Clube do livro de todas as áreas do conhecimento</title>
-    <meta name="description" content="Rosetta Book, o clube do livro da família Rosetta: engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e inteligência artificial — com resenha, capítulos comentados e as Lições que ficam de cada obra." />
+    <meta name="description" content="Rosetta Book, o clube do livro da família Rosetta: engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e inteligência artificial — com resenha, capítulos comentados, as Lições que ficam e 39 Frases célebres com original, tradução e contexto." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -215,6 +215,93 @@
       .cover .c-author{position:relative;z-index:1;font-size:.82rem;font-weight:600;opacity:.92}
       .cover .c-year{position:absolute;right:16px;bottom:14px;z-index:1;font-family:"IBM Plex Mono",monospace;font-size:.72rem;opacity:.75}
 
+      /* ---------- Navegação rápida ---------- */
+      .jump-nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+      .jump-nav a{
+        display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;
+        border:1px solid var(--line);background:var(--panel);color:var(--text);
+        font-size:.92rem;font-weight:700;text-decoration:none;transition:border-color .15s,color .15s;
+      }
+      .jump-nav a:hover{border-color:var(--amber);color:var(--amber)}
+      .jump-nav .n{font-family:"IBM Plex Mono",monospace;font-size:.78rem;color:var(--faint)}
+      .jump-nav a:hover .n{color:var(--amber)}
+
+      /* ---------- Frases célebres ---------- */
+      .quotes{margin:6px 0 38px;scroll-margin-top:18px}
+      .quotes-head{max-width:72ch}
+      .quotes-head h2{margin:0;font-size:clamp(1.7rem,4vw,2.4rem);font-weight:900;letter-spacing:-.02em;line-height:1.1}
+      .quotes-head h2 .hl{color:var(--amber)}
+      .quotes-head p{margin:12px 0 0;color:var(--muted);line-height:1.6;font-size:1rem}
+      .quotes-count{font-family:"IBM Plex Mono",monospace;font-size:.84rem;color:var(--faint);margin-top:14px}
+      .quotes-count b{color:var(--text)}
+      .quotes-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px;margin-top:20px;align-items:start}
+      .quote-card{
+        background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);
+        overflow:hidden;scroll-margin-top:18px;transition:border-color .18s;
+      }
+      .quote-card:hover{border-color:#33406a}
+      .quote-card.open{border-color:rgba(233,180,76,.55)}
+      .quote-card.flash{animation:quoteFlash 1.6s ease}
+      @keyframes quoteFlash{0%,55%{box-shadow:0 0 0 3px rgba(233,180,76,.75)}100%{box-shadow:none}}
+      .quote-head{
+        width:100%;display:block;text-align:left;cursor:pointer;background:transparent;border:0;
+        color:var(--text);padding:20px 22px 16px;
+      }
+      .quote-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+      .quote-num{font-family:"IBM Plex Mono",monospace;font-size:.8rem;font-weight:600;color:var(--amber)}
+      .quote-cat{
+        display:inline-flex;align-items:center;gap:6px;font-size:.7rem;font-weight:700;
+        letter-spacing:.04em;text-transform:uppercase;color:var(--c,#cbd5e1);text-align:right;
+      }
+      .quote-cat::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c,#cbd5e1);flex:none}
+      .quote-original{
+        display:block;font-family:Georgia,"Times New Roman",serif;font-style:italic;
+        font-size:1.16rem;line-height:1.5;color:#f4f6fc;text-wrap:pretty;
+      }
+      .quote-translation{display:block;margin-top:12px;color:var(--muted);line-height:1.55;font-size:.98rem}
+      .quote-translation .lang,.quote-original .lang{
+        display:block;font-family:"IBM Plex Mono",monospace;font-style:normal;font-size:.68rem;font-weight:600;
+        letter-spacing:.1em;color:var(--amber);margin-bottom:5px;
+      }
+      .quote-translation .lang{color:var(--faint)}
+      .quote-source{display:block;margin-top:14px;font-size:.9rem;line-height:1.45;color:var(--muted)}
+      .quote-source b{color:var(--text);font-weight:700}
+      .quote-source i{color:var(--muted)}
+      .quote-toggle{
+        display:inline-flex;align-items:center;gap:7px;margin-top:14px;
+        color:var(--amber);font-weight:800;font-size:.9rem;
+      }
+      .quote-toggle .chev{width:17px;height:17px;color:var(--amber)}
+      .quote-card.open .quote-toggle .chev{rotate:180deg}
+      .quote-panel{display:none;padding:2px 22px 20px}
+      .quote-card.open .quote-panel{display:block}
+      .quote-context{
+        border-top:1px solid var(--line-soft);padding-top:16px;
+      }
+      .quote-context h3{
+        margin:0 0 8px;font-size:.76rem;font-weight:800;letter-spacing:.1em;
+        text-transform:uppercase;color:var(--amber);
+      }
+      .quote-context p{margin:0;color:#cfd7ea;line-height:1.65;font-size:.97rem}
+      .quote-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
+      .quote-book-btn{
+        display:inline-flex;align-items:center;gap:7px;cursor:pointer;border:0;
+        background:var(--amber);color:var(--amber-ink);border-radius:10px;
+        padding:9px 14px;font-size:.87rem;font-weight:800;min-height:40px;
+      }
+      .quote-book-btn:hover{filter:brightness(1.07)}
+      .modal-quote{
+        background:var(--panel);border:1px solid var(--line-soft);border-radius:14px;
+        padding:16px 18px;margin-top:12px;
+      }
+      .modal-quote .quote-original{font-size:1.08rem}
+      @media (max-width:640px){
+        .quotes-grid{grid-template-columns:1fr}
+        .quote-head{padding:17px 18px 14px}
+        .quote-panel{padding:2px 18px 18px}
+        .quote-original{font-size:1.08rem}
+      }
+
       /* ---------- Estado vazio ---------- */
       .empty{display:none;text-align:center;padding:64px 20px;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted)}
       .empty.show{display:block}
@@ -372,13 +459,18 @@
       <header class="hero">
         <div class="shelf-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
         <h1>Rosetta <span class="hl">Book</span></h1>
-        <p class="subtitle">O clube do livro da família Rosetta, agora de todas as áreas do conhecimento: engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e, agora, inteligência artificial — com resenha, comentários capítulo a capítulo e as lições que ficam de cada obra. A área nova estreia com <b>Nexus</b>, de Yuval Noah Harari: o livro para entender a era da IA, venha você de qualquer área.</p>
+        <p class="subtitle">O clube do livro da família Rosetta, agora de todas as áreas do conhecimento: engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e inteligência artificial — com resenha, comentários capítulo a capítulo, as lições que ficam e as <b>Frases célebres</b> de cada obra, no original, traduzidas e com o contexto em que foram ditas.</p>
         <div class="stats" aria-label="Resumo do Rosetta Book">
           <span><b>55</b> livros na estante</span>
           <span><b>15</b> temas</span>
           <span><b>4</b> livros completos · <b>51</b> em breve</span>
           <span><b>55</b> capítulos e livros comentados</span>
+          <span><b>39</b> frases célebres</span>
         </div>
+        <nav class="jump-nav" aria-label="Ir para uma seção">
+          <a href="#grid">Estante de livros <span class="n">55</span></a>
+          <a href="#frases-celebres">Frases célebres <span class="n">39</span></a>
+        </nav>
 
         <div class="toolbar">
           <div class="search" id="searchBox">
@@ -394,6 +486,17 @@
       <main>
         <section class="featured" id="featured" aria-label="Livros completos em destaque"></section>
         <section class="picks" id="clubPicks" aria-label="Pedidos do clube"></section>
+
+        <section class="quotes" id="frases-celebres" aria-labelledby="quotesTitle">
+          <p class="featured-label">Seção do clube · original, tradução e contexto</p>
+          <div class="quotes-head">
+            <h2 id="quotesTitle">Frases <span class="hl">célebres</span></h2>
+            <p>As frases que atravessaram os livros da estante e entraram para a cultura: cada uma no original, com a tradução para o português, o autor e a obra. Clique em <b>Ver o contexto</b> para saber onde a frase aparece, o que o autor queria dizer e como ela se aplica fora do livro. A busca e os filtros de tema acima também valem aqui.</p>
+            <p class="quotes-count" id="quotesCount" aria-live="polite"></p>
+          </div>
+          <div class="quotes-grid" id="quotesGrid"></div>
+        </section>
+
         <div class="grid" id="grid"></div>
         <div class="empty" id="empty">
           <h2>Nenhum livro encontrado</h2>
@@ -403,7 +506,7 @@
       </main>
 
       <footer>
-        <p>O Rosetta Book é o clube do livro da família Rosetta. A estante nasceu com 20 clássicos de engenharia de software e agora abre para todas as áreas do conhecimento: ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e inteligência artificial, com 5 livros em cada área nova. A área de IA estreia com Nexus, de Yuval Noah Harari, o livro recomendado para chamar a atenção de qualquer área nestes tempos de inteligência artificial. Já estão completos Designing Data-Intensive Applications, Meditações, Essencialismo e Nexus — resenha, capítulos comentados com ensinamento, aplicação prática em qualquer contexto e uma pergunta para refletir, além das Lições que ficam para copiar e guardar. Os demais chegam um a um, no mesmo formato, e o videocast comentando capítulo a capítulo vem aí.</p>
+        <p>O Rosetta Book é o clube do livro da família Rosetta. A estante nasceu com 20 clássicos de engenharia de software e agora abre para todas as áreas do conhecimento: ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e inteligência artificial, com 5 livros em cada área nova. A área de IA estreia com Nexus, de Yuval Noah Harari, o livro recomendado para chamar a atenção de qualquer área nestes tempos de inteligência artificial. Já estão completos Designing Data-Intensive Applications, Meditações, Essencialismo e Nexus — resenha, capítulos comentados com ensinamento, aplicação prática em qualquer contexto e uma pergunta para refletir, além das Lições que ficam para copiar e guardar. A seção Frases célebres reúne 39 frases dos autores da estante e de clássicos que conversam com ela, sempre com a frase original, a tradução e uma breve descrição do contexto em que foi dita — começando pelas janelas quebradas de The Pragmatic Programmer. Os demais livros chegam um a um, no mesmo formato, e o videocast comentando capítulo a capítulo vem aí.</p>
       </footer>
     </div>
 
@@ -1177,6 +1280,167 @@
 
       var FEATURED_ORDER = [12, 50, 45, 42]; /* Começamos por DDIA e Nexus (IA); Meditações e Essencialismo completos, nesta ordem */
       var CLUB_PICKS = [24, 40]; /* Antifrágil e Hábitos Atômicos: pedidos do clube, em breve */
+      /* Frases célebres: 39 frases dos autores da estante (e de clássicos que
+         conversam com ela), com original, tradução e o contexto em que foram
+         ditas. book = posição na estante; sem book, source/cat indicam a origem. */
+      var QUOTES = [
+        { book:2, author:"Andrew Hunt e David Thomas",
+          original:"Don't live with broken windows.",
+          translation:"Não conviva com janelas quebradas.",
+          context:"Hunt e Thomas trouxeram para o software a teoria das janelas quebradas, da criminologia de Wilson e Kelling (1982): um prédio com janelas quebradas sem conserto sinaliza abandono e convida a mais vandalismo. No código, um teste quebrado, um aviso ignorado ou uma gambiarra comentada fazem o mesmo: autorizam o próximo descuido. O conselho do livro é consertar a primeira janela assim que ela quebra — ou, no mínimo, tapá-la de forma visível — antes que a desordem vire o padrão da casa, da equipe ou da própria vida." },
+        { book:40, author:"James Clear",
+          original:"You do not rise to the level of your goals. You fall to the level of your systems.",
+          translation:"Você não sobe ao nível das suas metas. Você cai ao nível dos seus sistemas.",
+          context:"É a frase-síntese do primeiro capítulo de Hábitos Atômicos. Clear argumenta que vencedores e perdedores têm as mesmas metas — ganhar o campeonato, passar no concurso, emagrecer — e o que os separa é o sistema de pequenos hábitos repetidos todos os dias. Meta define a direção; sistema define o progresso. Em vez de mirar só no resultado, desenhe o processo que torna o resultado quase inevitável." },
+        { book:24, author:"Nassim Nicholas Taleb",
+          original:"Wind extinguishes a candle and energizes fire.",
+          translation:"O vento apaga a vela e alimenta o fogo.",
+          context:"Logo na abertura de Antifrágil, Taleb usa a imagem para definir o conceito do título: o frágil (a vela) quer tranquilidade e quebra com o choque; o robusto resiste; o antifrágil (o fogo) ganha com o vento, a desordem e o erro. A frase vira um teste prático para classificar qualquer coisa — uma carreira, um investimento, um corpo, uma empresa: diante do imprevisto, ela apaga, aguenta ou cresce?" },
+        { book:45, author:"Marco Aurélio",
+          original:"The impediment to action advances action. What stands in the way becomes the way.",
+          translation:"O impedimento à ação faz a ação avançar. O que está no caminho se torna o caminho.",
+          context:"Escrita no livro V das Meditações, o diário que o imperador romano Marco Aurélio mantinha para si mesmo em campanha militar. A ideia é que a mente pode transformar qualquer obstáculo em matéria-prima, como o fogo que consome tudo o que cai nele e cresce com isso. Não é otimismo: é instrução de uso. O problema que bloqueia o plano vira o próprio exercício — de paciência, de engenho, de coragem." },
+        { book:42, author:"Greg McKeown",
+          original:"Less but better.",
+          translation:"Menos, porém melhor.",
+          context:"O lema do Essencialismo, tomado do designer Dieter Rams. McKeown deixa claro que não é fazer menos por fazer menos, nem preguiça disfarçada: é investir o tempo e a energia nos poucos esforços vitais, em vez de espalhá-los pelos muitos triviais. A frase resume o livro inteiro — se não é um sim óbvio e entusiasmado, a resposta disciplinada é não." },
+        { book:12, author:"Martin Kleppmann",
+          original:"Data is at the center of many challenges in system design today.",
+          translation:"Dados estão no centro de muitos desafios de design de sistemas hoje.",
+          context:"Frase da introdução de Designing Data-Intensive Applications, onde Kleppmann distingue aplicações intensivas em computação das intensivas em dados. Na maioria dos sistemas atuais, o gargalo não é processar: é o volume de dados, a complexidade deles e a velocidade com que mudam. É por isso que o livro inteiro é sobre guardar, copiar, particionar e processar dados sem perder a correção pelo caminho." },
+        { book:50, author:"Yuval Noah Harari",
+          original:"Stories are the foundation of human cooperation.",
+          translation:"Histórias são a base da cooperação humana.",
+          context:"Síntese da tese que Harari desenvolve de Sapiens a Nexus: humanos cooperam em larga escala porque acreditam nas mesmas histórias — dinheiro, nações, empresas, leis, deuses. Em Nexus, ele dá o passo seguinte: a inteligência artificial é o primeiro membro não humano dessa rede de informação, capaz de criar histórias e influenciar as nossas. Quem controla a rede de histórias, controla a história." },
+        { book:0, author:"Michael Feathers, citado por Robert C. Martin",
+          original:"Clean code always looks like it was written by someone who cares.",
+          translation:"Código limpo sempre parece ter sido escrito por alguém que se importa.",
+          context:"A frase é de Michael Feathers e abre, citada por Uncle Bob, o primeiro capítulo de Clean Code. O contexto é uma definição prática de qualidade: código limpo não se reconhece por uma técnica específica, mas pela atenção visível aos detalhes — nomes claros, funções pequenas, nada sobrando. Quem lê percebe que houve cuidado; e cuidado, num sistema mantido por anos, é o que separa o código que acolhe do código que expulsa." },
+        { book:1, author:"Robert C. Martin",
+          original:"The only way to go fast, is to go well.",
+          translation:"O único jeito de ir rápido é ir bem.",
+          context:"Mantra de Uncle Bob, no espírito de Clean Architecture: a pressa que pula a qualidade não economiza tempo, só o empresta com juros. A bagunça acumulada torna cada mudança seguinte mais lenta, até o projeto travar. Ir bem — código limpo, arquitetura que adia decisões de detalhe — parece mais devagar na primeira semana e é o que permite continuar rápido no segundo ano." },
+        { book:3, author:"Martin Fowler",
+          original:"Any fool can write code that a computer can understand. Good programmers write code that humans can understand.",
+          translation:"Qualquer tolo escreve código que um computador entende. Bons programadores escrevem código que humanos entendem.",
+          context:"Fowler escreve isso em Refactoring para justificar a disciplina inteira do livro: o computador aceita qualquer código que funcione, mas quem paga o custo da confusão são as pessoas que vão ler, corrigir e evoluir aquele código depois. Refatorar é, no fundo, traduzir o código da língua da máquina para a língua de quem mantém o sistema." },
+        { book:4, author:"Erich Gamma, Richard Helm, Ralph Johnson e John Vlissides (Gang of Four)",
+          original:"Program to an interface, not an implementation.",
+          translation:"Programe para uma interface, não para uma implementação.",
+          context:"Um dos dois princípios fundadores de Design Patterns, o livro da Gang of Four. A ideia: o código deve depender de abstrações estáveis, não dos detalhes concretos que mudam. Quem programa para a interface pode trocar a implementação — outro banco, outro serviço, outro algoritmo — sem reescrever quem usa. Quase todos os 23 padrões do livro são maneiras de aplicar essa frase." },
+        { book:5, author:"Eric Evans",
+          original:"The heart of software is its ability to solve domain-related problems.",
+          translation:"O coração do software é a sua capacidade de resolver problemas do domínio.",
+          context:"Frase do prefácio de Domain-Driven Design. Evans argumenta que, por mais sofisticada que seja a tecnologia, o que decide o sucesso de um sistema é ele entender o negócio que representa: as regras, a linguagem e as exceções do domínio. Banco de dados, framework e nuvem são o corpo; o modelo do domínio é o coração. Quando ele falha, o resto não salva." },
+        { book:8, author:"Frederick P. Brooks Jr.",
+          original:"Adding manpower to a late software project makes it later.",
+          translation:"Adicionar pessoas a um projeto de software atrasado faz ele atrasar ainda mais.",
+          context:"A famosa Lei de Brooks, formulada em The Mythical Man-Month a partir da experiência de gerenciar o sistema OS/360 na IBM. Gente nova precisa ser treinada por quem já está no projeto e multiplica os canais de comunicação da equipe — o custo cresce mais rápido que a ajuda. Meio século depois, continua sendo a frase que todo gestor ouve quando propõe resolver um atraso contratando mais gente." }
+        ,{ book:10, author:"Mark Richards e Neal Ford",
+          original:"Everything in software architecture is a trade-off.",
+          translation:"Tudo em arquitetura de software é um trade-off.",
+          context:"A primeira lei da arquitetura, segundo Fundamentals of Software Architecture — completada pelos autores com um aviso: se você acha que encontrou algo que não é um trade-off, provavelmente ainda não identificou qual é. Desempenho contra custo, consistência contra disponibilidade, simplicidade contra flexibilidade: arquitetar não é achar a solução perfeita, é escolher conscientemente o que se ganha e o que se paga." },
+        { book:11, author:"Sam Newman",
+          original:"Microservices are small, autonomous services that work together.",
+          translation:"Microsserviços são serviços pequenos e autônomos que trabalham juntos.",
+          context:"A definição que abre Building Microservices, palavra por palavra escolhida: pequenos, para caberem na cabeça de uma equipe; autônomos, para serem implantados e alterados sem depender dos outros; e trabalhando juntos, porque nenhum deles resolve o problema sozinho. Newman passa o resto do livro mostrando o preço dessa autonomia — e perguntando, com honestidade, se ela vale a pena no seu caso." },
+        { book:18, author:"Equipe de SRE do Google",
+          original:"Hope is not a strategy.",
+          translation:"Esperança não é estratégia.",
+          context:"Frase que resume a disciplina de Site Reliability Engineering: confiar que o sistema não vai cair não é um plano. No lugar da esperança, o livro coloca objetivos de nível de serviço (SLOs), orçamento de erro, automação do trabalho repetitivo e post-mortems sem culpa. Confiabilidade deixa de ser torcida e vira número, orçamento e engenharia." },
+        { book:15, author:"Donald Knuth",
+          original:"Premature optimization is the root of all evil.",
+          translation:"A otimização prematura é a raiz de todo o mal.",
+          context:"Knuth escreveu a frase em 1974, no artigo Structured Programming with go to Statements, e ela virou o mantra mais citado da programação. O contexto importa: ele não é contra otimizar, é contra otimizar cedo demais, sacrificando clareza por ganhos imaginários em trechos que nem são o gargalo. Primeiro faça funcionar e ficar legível; meça; e só então otimize os poucos pontos que realmente pesam." },
+        { book:15, author:"Edsger W. Dijkstra",
+          original:"Simplicity is prerequisite for reliability.",
+          translation:"A simplicidade é pré-requisito para a confiabilidade.",
+          context:"Dijkstra, um dos fundadores da ciência da computação, defendia que sistemas complexos falham de jeitos que ninguém consegue prever — e que simplicidade não é estética, é condição para o sistema ser confiável e para humanos conseguirem raciocinar sobre ele. A frase conversa diretamente com The Art of Computer Programming e com todo o resto da estante: cada complexidade a mais precisa se justificar." },
+        { book:46, author:"Sêneca",
+          original:"We suffer more in imagination than in reality.",
+          translation:"Sofremos mais na imaginação do que na realidade.",
+          context:"Das Cartas a Lucílio, escritas por Sêneca já velho para o amigo Lucílio. O contexto é o medo antecipado: a mente ensaia desgraças que talvez nunca aconteçam e cobra o sofrimento à vista, enquanto o fato, quando vem, costuma ser menor que o ensaio. O remédio estoico é separar o que já aconteceu do que é só imaginação — e não pagar duas vezes pelo mesmo problema." },
+        { book:47, author:"Epicteto",
+          original:"It is not what happens to you, but how you react to it that matters.",
+          translation:"Não é o que acontece com você, mas como você reage a isso que importa.",
+          context:"Síntese consagrada do ensinamento central do Manual de Epicteto: não são os fatos que nos perturbam, mas os julgamentos que fazemos sobre eles. Epicteto, que nasceu escravo e virou mestre, ensinava a dicotomia do controle — algumas coisas dependem de nós (julgamentos, desejos, atitudes), outras não (o corpo, a fama, o que os outros fazem). A liberdade começa em cuidar só da primeira lista." },
+        { source:"The Obstacle Is the Way (2014)", cat:"Estoicismo", author:"Ryan Holiday",
+          original:"The obstacle is the way.",
+          translation:"O obstáculo é o caminho.",
+          context:"Título e tese do livro de Ryan Holiday, que popularizou o estoicismo para uma nova geração a partir da frase de Marco Aurélio que está nesta mesma seção. A ideia: o obstáculo não é um desvio do caminho, ele é o material do caminho — cada impedimento vira treino de uma virtude ou oportunidade de uma ação que não existiria sem ele. É a versão moderna, em quatro palavras, de dois mil anos de filosofia estoica." },
+        { book:45, author:"Marco Aurélio",
+          original:"If it is not right, do not do it; if it is not true, do not say it.",
+          translation:"Se não é certo, não faça; se não é verdade, não diga.",
+          context:"Do livro XII das Meditações, quase no fim do diário do imperador. É uma regra de conduta de duas linhas que dispensa qualquer manual de ética: antes de agir, pergunte se é certo; antes de falar, se é verdade. Marco Aurélio escrevia para si mesmo, sem intenção de publicar — o que torna a frase ainda mais direta: é um lembrete, não um discurso." },
+        { book:31, author:"Aristóteles (atribuição popular)",
+          original:"Knowing yourself is the beginning of all wisdom.",
+          translation:"Conhecer a si mesmo é o começo de toda sabedoria.",
+          context:"Frase popularmente atribuída a Aristóteles, em eco ao conhece-te a ti mesmo gravado no templo de Delfos e defendido por Sócrates. Na Ética a Nicômaco, a ideia aparece em forma de sistema: sem conhecer os próprios hábitos, desejos e limites, ninguém consegue praticar a virtude nem buscar a vida boa. Antes de consertar o mundo, o primeiro objeto de estudo é quem está olhando." },
+        { book:30, author:"Sócrates, na Apologia de Platão",
+          original:"The unexamined life is not worth living.",
+          translation:"A vida não examinada não vale a pena ser vivida.",
+          context:"Sócrates diz isso no julgamento que o condenou à morte em Atenas, registrado por Platão na Apologia — obra irmã de A República, que está na nossa estante. Diante da chance de calar e viver, ele prefere continuar examinando a si mesmo e aos outros. A frase virou a certidão de nascimento da filosofia: viver no piloto automático, sem perguntar por quê, é desperdiçar a única vida que se tem." },
+        { book:32, author:"Friedrich Nietzsche",
+          original:"He who has a why to live can bear almost any how.",
+          translation:"Quem tem um porquê para viver suporta quase qualquer como.",
+          context:"Nietzsche escreveu a frase em Crepúsculo dos Ídolos, obra da mesma fase de Assim Falou Zaratustra, que está na estante. Um século depois, Viktor Frankl a colocou no centro de Em Busca de Sentido, escrito após sobreviver aos campos de concentração: quem encontra um sentido aguenta condições que quebrariam qualquer um sem ele. É talvez a frase mais citada da filosofia moderna — e a mais testada." },
+        { book:49, author:"Sêneca",
+          original:"Time is the most valuable thing a man can spend.",
+          translation:"O tempo é a coisa mais valiosa que uma pessoa pode gastar.",
+          context:"Síntese da tese de Sobre a Brevidade da Vida, o ensaio mais famoso de Sêneca: não é que tenhamos pouco tempo, é que desperdiçamos muito. Dinheiro perdido se recupera; tempo, não — e mesmo assim o gastamos com os outros como se fosse infinito, guardando para nós só as sobras. A frase é um convite a tratar o tempo como o bem mais caro que se possui, porque é." }
+        ,{ book:26, author:"Morgan Housel",
+          original:"Doing well with money has surprisingly little to do with how smart you are.",
+          translation:"Lidar bem com dinheiro tem surpreendentemente pouco a ver com o quanto você é inteligente.",
+          context:"Frase da abertura de A Psicologia Financeira, completada por Housel logo em seguida: tem muito a ver com como você se comporta. O livro inteiro nasce dessa inversão — finanças são ensinadas como matemática, mas vividas como psicologia: paciência, margem para o erro e não se comparar com os outros valem mais que qualquer fórmula." },
+        { book:27, author:"Warren Buffett, resumindo Benjamin Graham",
+          original:"Price is what you pay. Value is what you get.",
+          translation:"Preço é o que você paga. Valor é o que você recebe.",
+          context:"A frase é de Warren Buffett, o aluno mais famoso de Benjamin Graham, e resume a tese de O Investidor Inteligente: o mercado oferece preços todos os dias, mas quem investe deve comprar valor — empresas sólidas por menos do que valem, com margem de segurança. Confundir preço com valor é o erro que Graham passou a vida ensinando a evitar." },
+        { book:25, author:"Robert T. Kiyosaki",
+          original:"The rich don't work for money.",
+          translation:"Os ricos não trabalham por dinheiro.",
+          context:"É a primeira lição do pai rico no livro de Kiyosaki. O contexto: quem trabalha só pelo salário fica preso na corrida dos ratos, trocando tempo por dinheiro para sempre; os ricos constroem ou compram ativos — coisas que colocam dinheiro no bolso — até o dinheiro trabalhar por eles. A frase é provocação, mas a distinção entre ativo e passivo que vem depois dela mudou a educação financeira de uma geração." },
+        { book:28, author:"Jim Collins",
+          original:"Good is the enemy of great.",
+          translation:"O bom é inimigo do ótimo.",
+          context:"Frase de abertura de Empresas Feitas para Vencer. Collins pesquisou empresas que saltaram de boas a excelentes e descobriu o obstáculo mais comum: a complacência de quem já está bem. É porque temos escolas boas, empresas boas e vidas boas que raramente temos as excelentes. O bom, confortável, dispensa o esforço que o ótimo exigiria." },
+        { book:29, author:"Eric Ries",
+          original:"The only way to win is to learn faster than anyone else.",
+          translation:"O único jeito de vencer é aprender mais rápido que todo mundo.",
+          context:"Síntese do método de A Startup Enxuta: numa startup, o recurso escasso não é dinheiro nem código, é aprendizado validado sobre o que o cliente realmente quer. Quem gira o ciclo construir, medir e aprender mais rápido descobre o caminho antes dos concorrentes — e gasta menos no caminho errado. Vale para qualquer projeto novo, dentro ou fora de uma startup." },
+        { book:20, author:"Yuval Noah Harari",
+          original:"History is not a single narrative, but thousands of alternative narratives.",
+          translation:"A história não é uma narrativa única, mas milhares de narrativas alternativas.",
+          context:"Advertência de Harari em Sapiens contra a história contada de um ponto de vista só: cada época, povo e vencedor narra o passado do seu jeito, e escolher uma narrativa é também uma decisão sobre o presente. A frase combina com a tese do livro — se cooperamos por histórias compartilhadas, importa muito saber quem está contando a história e o que ela deixa de fora." },
+        { book:35, author:"Jared Diamond",
+          original:"Guns, germs, and steel shaped the modern world.",
+          translation:"Armas, germes e aço moldaram o mundo moderno.",
+          context:"Síntese da tese de Armas, Germes e Aço, o título que virou frase. Diamond pergunta por que europeus conquistaram americanos e não o contrário, e responde sem apelar para superioridade de povos: geografia, plantas e animais domesticáveis, eixos continentais e doenças decidiram quem teria aço, cavalos e imunidade. O destino dos continentes foi escrito pela geografia muito antes de qualquer império." },
+        { source:"Lady Windermere's Fan (1892)", cat:"História", author:"Oscar Wilde",
+          original:"We are all in the gutter, but some of us are looking at the stars.",
+          translation:"Estamos todos na sarjeta, mas alguns de nós estão olhando para as estrelas.",
+          context:"Frase de Oscar Wilde na peça O Leque de Lady Windermere, dita por um personagem cínico que, mesmo assim, guarda um ideal. É o clássico que conversa com toda a prateleira de história da estante: em qualquer época, a condição humana é imperfeita para todos — o que muda é quem continua olhando para cima. Wilde não está na estante, mas a frase merecia entrar na seção." },
+        { source:"Atribuição popular a Mahatma Gandhi", cat:"Desenvolvimento Pessoal", author:"Mahatma Gandhi (atribuição popular)",
+          original:"The future depends on what you do today.",
+          translation:"O futuro depende do que você faz hoje.",
+          context:"Frase popularmente atribuída a Gandhi, sem registro confirmado nos escritos dele — mas fiel ao pensamento que ele pregou a vida inteira: o amanhã não é um lugar para onde se vai, é consequência do que se faz agora. Na seção, ela faz par com Hábitos Atômicos e Essencialismo: o futuro é construído em parcelas diárias, queiramos ou não." },
+        { book:21, author:"Stephen Hawking",
+          original:"Intelligence is the ability to adapt to change.",
+          translation:"Inteligência é a capacidade de se adaptar à mudança.",
+          context:"Frase atribuída a Stephen Hawking, o autor de Uma Breve História do Tempo. Vinda de quem explicou o universo em expansão para leigos, ela redefine inteligência: não é acumular respostas, é ajustar-se quando o mundo muda — o que, no universo de Hawking e na vida de todo mundo, acontece o tempo todo. Na era da IA, a frase ganhou uma segunda leitura." },
+        { source:"Cosmos (1980)", cat:"Ciência e Tecnologia", author:"Carl Sagan",
+          original:"We are made of star-stuff.",
+          translation:"Somos feitos de poeira de estrelas.",
+          context:"Carl Sagan diz isso em Cosmos, a série e o livro que ensinaram astronomia a uma geração: os átomos do nosso corpo — carbono, oxigênio, ferro — foram forjados no interior de estrelas que explodiram bilhões de anos atrás. Somos, nas palavras dele, uma forma de o universo conhecer a si mesmo. É a frase científica mais poética do século XX, e conversa com Hawking na nossa estante." },
+        { book:51, author:"Mustafa Suleyman",
+          original:"The coming wave cannot be contained.",
+          translation:"A onda que se aproxima não pode ser contida.",
+          context:"Síntese da tese de A Onda que se Aproxima: inteligência artificial e biotecnologia são tecnologias de uso geral, baratas e poderosas demais para serem contidas pelos métodos antigos — e os incentivos econômicos empurram todo mundo a adotá-las. Suleyman, cofundador da DeepMind, não escreve para assustar: escreve porque contenção difícil exige começar a pensar nela antes que a onda quebre." },
+        { source:"Escritos e palestras sobre inteligência artificial", cat:"Inteligência Artificial", author:"Marvin Minsky",
+          original:"The question is not whether intelligent machines can have emotions, but whether machines can be intelligent without emotions.",
+          translation:"A questão não é se máquinas inteligentes podem ter emoções, mas se máquinas podem ser inteligentes sem emoções.",
+          context:"Marvin Minsky, um dos fundadores da inteligência artificial, inverte a pergunta que todo mundo fazia. Para ele, emoção não é enfeite da inteligência humana: é parte do mecanismo que decide o que importa, o que evitar e onde prestar atenção. Se ele estiver certo, construir máquinas realmente inteligentes exige resolver justamente a parte que parecia mais humana — debate que Nexus e Vida 3.0, na nossa estante, continuam." }
+      ];
       var state = { query:"", cat:"Todos" };
       var grid = document.getElementById("grid");
       var empty = document.getElementById("empty");
@@ -1216,6 +1480,65 @@
         return d ? d.parts.reduce(function(sum, p){ return sum + p.chapters.length; }, 0) : 0;
       }
 
+      var openQuotes = { 0:true }; /* a primeira, das janelas quebradas, já vem aberta */
+      function quoteCat(q){ return q.book != null ? BOOKS[q.book].cat : q.cat; }
+      function quoteSource(q){ return q.book != null ? BOOKS[q.book].title : q.source; }
+      function renderQuotes(){
+        var section = document.getElementById("frases-celebres");
+        var q = norm(state.query.trim());
+        var list = QUOTES.map(function(quote, i){ return { quote:quote, i:i }; }).filter(function(item){
+          var quote = item.quote;
+          if (state.cat !== "Todos" && quoteCat(quote) !== state.cat) return false;
+          if (!q) return true;
+          return norm(quote.original).indexOf(q) !== -1 ||
+                 norm(quote.translation).indexOf(q) !== -1 ||
+                 norm(quote.author).indexOf(q) !== -1 ||
+                 norm(quoteSource(quote)).indexOf(q) !== -1 ||
+                 norm(quoteCat(quote)).indexOf(q) !== -1;
+        });
+        section.style.display = list.length ? "" : "none";
+        document.getElementById("quotesCount").innerHTML =
+          "Mostrando <b>" + list.length + "</b> de <b>" + QUOTES.length + "</b> frases célebres" +
+          (state.cat === "Todos" ? "" : " em <b>" + esc(state.cat) + "</b>") + ".";
+        document.getElementById("quotesGrid").innerHTML = list.map(function(item){
+          var quote = item.quote, i = item.i, open = !!openQuotes[i];
+          var complete = quote.book != null && !!BOOK_DETAILS[quote.book];
+          return '<article class="quote-card' + (open ? " open" : "") + '" id="frase-' + (i + 1) + '">' +
+            '<button type="button" class="quote-head" data-quote-toggle="' + i + '" aria-expanded="' + open + '" ' +
+              'aria-controls="frase-contexto-' + (i + 1) + '" aria-label="Frase célebre ' + (i + 1) + ', de ' + esc(quote.author) + '">' +
+              '<span class="quote-top"><span class="quote-num">Frase ' + String(i + 1).padStart(2, "0") + ' / ' + QUOTES.length + '</span>' +
+              '<span class="quote-cat" style="--c:' + CATEGORIES[quoteCat(quote)] + '">' + esc(quoteCat(quote)) + '</span></span>' +
+              '<span class="quote-original"><span class="lang">ORIGINAL</span>' + esc(quote.original) + '</span>' +
+              '<span class="quote-translation"><span class="lang">TRADUÇÃO</span>' + esc(quote.translation) + '</span>' +
+              '<span class="quote-source"><b>' + esc(quote.author) + '</b> · <i>' + esc(quoteSource(quote)) + '</i></span>' +
+              '<span class="quote-toggle">' + (open ? "Recolher o contexto" : "Ver o contexto") + CHEV_ICON + '</span>' +
+            '</button>' +
+            '<div class="quote-panel" id="frase-contexto-' + (i + 1) + '">' +
+              '<div class="quote-context"><h3>O contexto da frase</h3><p>' + esc(quote.context) + '</p></div>' +
+              '<div class="quote-actions">' +
+                '<button type="button" class="copy-btn" data-copy-quote="' + i + '" aria-label="Copiar a frase ' + (i + 1) + ' com tradução e autor">' + COPY_ICON + 'Copiar frase</button>' +
+                (complete ? '<button type="button" class="quote-book-btn" data-open-quote-book="' + quote.book + '">Abrir o livro na estante →</button>' : '') +
+              '</div>' +
+            '</div></article>';
+        }).join("");
+      }
+      function jumpToQuote(i){
+        state.cat = "Todos";
+        state.query = "";
+        searchInput.value = "";
+        searchBox.classList.remove("has-text");
+        openQuotes[i] = true;
+        renderFilters();
+        render();
+        var card = document.getElementById("frase-" + (i + 1));
+        if (card) {
+          card.scrollIntoView({ behavior:"smooth", block:"center" });
+          card.classList.remove("flash");
+          void card.offsetWidth;
+          card.classList.add("flash");
+        }
+      }
+
       function renderFeatured(){
         var el = document.getElementById("featured");
         var picksEl = document.getElementById("clubPicks");
@@ -1226,7 +1549,7 @@
         el.style.display = show && featured.length ? "" : "none";
         if (show && featured.length) {
           el.innerHTML =
-            '<p class="featured-label">Disponíveis agora · resenha, capítulos e Lições que ficam</p>' +
+            '<p class="featured-label">Disponíveis agora · resenha, capítulos, Lições que ficam e Frases célebres</p>' +
             '<div class="featured-grid">' + featured.map(function(idx){
               var b = BOOKS[idx];
               var d = BOOK_DETAILS[idx];
@@ -1280,6 +1603,7 @@
 
       function render(){
         renderFeatured();
+        renderQuotes();
         var list = filtered();
         grid.innerHTML = list.map(function(b){
           var idx = BOOKS.indexOf(b);
@@ -1421,6 +1745,23 @@
             '<span class="copy-status" id="copyStatus" aria-live="polite"></span>';
         }
 
+        var bookQuotes = QUOTES.map(function(quote, i){ return { quote:quote, i:i }; })
+          .filter(function(item){ return item.quote.book === idx; });
+        var quotesHTML = "";
+        if (bookQuotes.length) {
+          quotesHTML =
+            '<div class="section-head"><h3>Frases célebres deste livro</h3></div>' +
+            '<p>Na seção <b>Frases célebres</b> do Rosetta Book, com o contexto em que cada uma foi dita.</p>' +
+            bookQuotes.map(function(item){
+              var quote = item.quote;
+              return '<div class="modal-quote">' +
+                '<span class="quote-original"><span class="lang">ORIGINAL</span>' + esc(quote.original) + '</span>' +
+                '<span class="quote-translation"><span class="lang">TRADUÇÃO</span>' + esc(quote.translation) + '</span>' +
+                '<div class="quote-actions"><button type="button" class="quote-book-btn" data-goto-quote="' + item.i + '">' +
+                'Ver a frase ' + (item.i + 1) + ' e o contexto →</button></div></div>';
+            }).join("");
+        }
+
         modalContent.innerHTML =
           coverHTML(b) +
           '<div class="modal-body">' +
@@ -1434,12 +1775,15 @@
               '<span class="pill">Posição na estante: <b>#' + String(idx + 1).padStart(2,"0") + '</b></span>' +
               (d ? '<span class="pill"><b>' + totalChapters + '</b> ' + (d.unit || "capítulos") + ' comentados</span>' +
                    '<span class="pill"><b>' + d.lessons.length + '</b> lições que ficam</span>' : '') +
+              (bookQuotes.length ? '<span class="pill"><b>' + bookQuotes.length + '</b> ' +
+                (bookQuotes.length === 1 ? 'frase célebre' : 'frases célebres') + '</span>' : '') +
             '</div>' +
             reviewHTML +
             '<h3>Para quem é indicado</h3>' +
             '<div class="audience"><p>' + esc(b.audience) + '</p></div>' +
             chaptersHTML +
             lessonsHTML +
+            quotesHTML +
             '<h3>Videocast do clube</h3>' +
             '<div class="audience"><p>Em breve no Rosetta Book: Rose e Peter comentando os ensinamentos de cada capítulo deste livro em vídeo, um episódio por capítulo — direto ao ponto, sem repetir a história da Pedra de Roseta.</p></div>' +
           '</div>';
@@ -1448,6 +1792,12 @@
         modalContent.scrollTop = 0;
         document.getElementById("modalClose").addEventListener("click", function(){ dialog.close(); });
         document.getElementById("modalClose").focus();
+        modalContent.querySelectorAll("[data-goto-quote]").forEach(function(btn){
+          btn.addEventListener("click", function(){
+            dialog.close();
+            jumpToQuote(Number(btn.dataset.gotoQuote));
+          });
+        });
 
         modalContent.querySelectorAll(".chapter-head").forEach(function(head){
           head.addEventListener("click", function(){
@@ -1487,6 +1837,27 @@
           });
         }
       }
+
+      document.getElementById("quotesGrid").addEventListener("click", function(e){
+        var copyBtn = e.target.closest("[data-copy-quote]");
+        if (copyBtn) {
+          var quote = QUOTES[Number(copyBtn.dataset.copyQuote)];
+          copyText("“" + quote.original + "”\n" + quote.translation + "\n— " + quote.author +
+            ", " + quoteSource(quote) + "\n\nFrases célebres — Rosetta Book", copyBtn, null);
+          return;
+        }
+        var bookBtn = e.target.closest("[data-open-quote-book]");
+        if (bookBtn) { openBook(Number(bookBtn.dataset.openQuoteBook)); return; }
+        var head = e.target.closest("[data-quote-toggle]");
+        if (!head) return;
+        var i = Number(head.dataset.quoteToggle);
+        openQuotes[i] = !openQuotes[i];
+        var card = head.parentElement;
+        card.classList.toggle("open", openQuotes[i]);
+        head.setAttribute("aria-expanded", openQuotes[i]);
+        head.querySelector(".quote-toggle").firstChild.textContent =
+          openQuotes[i] ? "Recolher o contexto" : "Ver o contexto";
+      });
 
       grid.addEventListener("click", function(e){
         var card = e.target.closest(".card");

@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.74.1] — 2026-12-20
+
+### Fixed
+- Architecture translator (Resumos): clean layout with smaller fonts and the AWS/Azure/Google Cloud translation always visible — beside the picker on desktop, stuck to the top on mobile. Pasting or selecting a service translates it immediately into the other two clouds (for example, pasting "AWS EKS, AZURE RDS" shows Azure AKS / Google GKE and Azure SQL / Google Cloud SQL, with a note that RDS is an AWS service), and clicking a marked block highlights its translation. Counts unchanged at 57 equivalences, 201 lessons, and 61 episodes.
+
 ## [2.74] — 2026-12-19
 
 ### Added
