@@ -358,6 +358,352 @@
         .quote-original{font-size:1.08rem}
       }
 
+      /* ---------- Videocast (podcast em vídeo) ---------- */
+      .jump-nav .play-ico{width:13px;height:13px;color:var(--amber);flex:none}
+      .vc-play-badge{
+        position:absolute;right:12px;bottom:12px;z-index:2;width:34px;height:34px;border-radius:50%;
+        display:flex;align-items:center;justify-content:center;
+        background:rgba(10,13,22,.74);border:1px solid rgba(255,255,255,.4);color:#fff;
+        backdrop-filter:blur(3px);
+      }
+      .vc-play-badge svg{width:14px;height:14px;margin-left:2px}
+      .videocast{margin:6px 0 38px;scroll-margin-top:18px}
+      .vc-head{max-width:72ch}
+      .vc-head h2{margin:0;font-size:clamp(1.7rem,4vw,2.4rem);font-weight:900;letter-spacing:-.02em;line-height:1.1}
+      .vc-head h2 .hl{color:var(--amber)}
+      .vc-head p{margin:12px 0 0;color:var(--muted);line-height:1.6;font-size:1rem}
+      .vc-resume-note{display:flex;align-items:flex-start;gap:9px;margin-top:14px;color:var(--faint);font-size:.92rem}
+      .vc-resume-note svg{width:17px;height:17px;color:var(--amber);flex:none;margin-top:3px}
+      .vc-layout{display:grid;grid-template-columns:minmax(0,1fr) 402px;gap:20px;margin-top:22px;align-items:start}
+      @media (max-width:1080px){.vc-layout{grid-template-columns:1fr}}
+
+      /* Player minimalista, padrão da indústria (estilo YouTube):
+         barra fina de progresso, ícones brancos sem caixa, controles que somem. */
+      .vc-player{
+        position:relative;aspect-ratio:16/9;background:#000;border-radius:16px;overflow:hidden;
+        color:#fff;outline:none;box-shadow:var(--shadow);
+      }
+      .vc-player:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+      .vc-player:fullscreen{border-radius:0;aspect-ratio:auto;width:100%;height:100%}
+      .vc-player video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
+      .vc-stage{
+        position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+        gap:10px;text-align:center;padding:20px 24px 78px;
+        background:
+          radial-gradient(560px 300px at 82% -10%,rgba(233,180,76,.28),transparent 62%),
+          radial-gradient(520px 320px at 8% 110%,rgba(90,110,255,.30),transparent 60%),
+          linear-gradient(135deg,#171d30,#0b0e15 70%);
+      }
+      .vc-stage[hidden]{display:none}
+      .vc-stage-play{
+        flex:none;width:74px;height:74px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+        background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.38);color:#fff;margin-bottom:6px;
+      }
+      .vc-stage-play svg{width:28px;height:28px;margin-left:4px}
+      .vc-stage h3{margin:0;font-size:clamp(1.25rem,3vw,1.7rem);font-weight:900;letter-spacing:-.015em}
+      .vc-stage p{margin:0;color:rgba(255,255,255,.72);line-height:1.55;max-width:44ch;font-size:.98rem}
+      .vc-flash{
+        position:absolute;left:50%;top:50%;translate:-50% -50%;z-index:4;pointer-events:none;
+        width:72px;height:72px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+        background:rgba(0,0,0,.55);color:#fff;opacity:0;font-weight:800;font-size:1rem;
+      }
+      .vc-flash svg{width:30px;height:30px}
+      .vc-flash.show{animation:vcFlash .55s ease-out}
+      @keyframes vcFlash{0%{opacity:.95;scale:.82}100%{opacity:0;scale:1.18}}
+      .vc-resume-chip{
+        position:absolute;left:14px;bottom:78px;z-index:5;display:flex;align-items:center;gap:12px;
+        background:rgba(10,13,22,.88);border:1px solid rgba(255,255,255,.22);border-radius:999px;
+        padding:8px 8px 8px 16px;font-size:.88rem;font-weight:600;backdrop-filter:blur(4px);
+      }
+      .vc-resume-chip[hidden]{display:none}
+      .vc-resume-chip button{
+        border:0;border-radius:999px;background:var(--amber-fill);color:var(--amber-ink);
+        font-weight:800;font-size:.84rem;padding:7px 13px;cursor:pointer;min-height:34px;
+      }
+      .vc-controls{
+        position:absolute;left:0;right:0;bottom:0;z-index:5;padding:26px 14px 8px;
+        background:linear-gradient(180deg,transparent,rgba(0,0,0,.78));
+        opacity:1;transition:opacity .25s ease;
+      }
+      .vc-player.controls-hidden{cursor:none}
+      .vc-player.controls-hidden .vc-controls{opacity:0;pointer-events:none}
+      .vc-progress{position:relative;height:18px;display:flex;align-items:center;cursor:pointer}
+      .vc-progress-track{position:relative;width:100%;height:3px;border-radius:99px;background:rgba(255,255,255,.32);transition:height .15s}
+      .vc-progress:hover .vc-progress-track,.vc-progress:focus-within .vc-progress-track{height:5px}
+      .vc-buffered,.vc-played{position:absolute;left:0;top:0;bottom:0;border-radius:99px;width:0}
+      .vc-buffered{background:rgba(255,255,255,.45)}
+      .vc-played{background:var(--amber-fill)}
+      .vc-knob{
+        position:absolute;top:50%;left:0;width:12px;height:12px;border-radius:50%;
+        background:var(--amber-fill);translate:-50% -50%;scale:0;transition:scale .15s;
+      }
+      .vc-progress:hover .vc-knob,.vc-progress:focus-within .vc-knob,.vc-progress.scrubbing .vc-knob{scale:1}
+      .vc-progress input{
+        position:absolute;inset:0;width:100%;height:100%;margin:0;cursor:pointer;
+        -webkit-appearance:none;appearance:none;background:transparent;
+      }
+      .vc-progress input::-webkit-slider-runnable-track{background:transparent}
+      .vc-progress input::-webkit-slider-thumb{
+        -webkit-appearance:none;width:16px;height:16px;background:transparent;border:0;
+      }
+      .vc-progress input::-moz-range-track{background:transparent}
+      .vc-progress input::-moz-range-thumb{width:16px;height:16px;background:transparent;border:0}
+      .vc-progress input:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+      .vc-bar{display:flex;align-items:center;gap:2px}
+      .vc-btn{
+        flex:none;width:42px;height:42px;border:0;background:transparent;color:#fff;cursor:pointer;
+        display:flex;align-items:center;justify-content:center;border-radius:10px;opacity:.92;padding:0;
+      }
+      .vc-btn:hover{opacity:1;background:rgba(255,255,255,.10)}
+      .vc-btn:focus-visible{outline:2px solid var(--amber);outline-offset:-2px}
+      .vc-btn svg{width:24px;height:24px}
+      .vc-btn[disabled]{opacity:.38;cursor:default;background:transparent}
+      .vc-btn .ico-pause,.vc-btn .ico-vol-low,.vc-btn .ico-vol-mute,.vc-btn .ico-fs-exit{display:none}
+      .vc-player.playing .ico-play{display:none}
+      .vc-player.playing .ico-pause{display:block}
+      .vc-player.vol-low .ico-vol-high{display:none}
+      .vc-player.vol-low .ico-vol-low{display:block}
+      .vc-player.vol-mute .ico-vol-high,.vc-player.vol-mute .ico-vol-low{display:none}
+      .vc-player.vol-mute .ico-vol-mute{display:block}
+      .vc-player.is-fullscreen .ico-fs{display:none}
+      .vc-player.is-fullscreen .ico-fs-exit{display:block}
+      .vc-volume{display:flex;align-items:center}
+      .vc-volume input{
+        width:0;opacity:0;margin:0;cursor:pointer;accent-color:#fff;
+        transition:width .2s ease,opacity .2s ease,margin .2s ease;
+        -webkit-appearance:none;appearance:none;height:3px;border-radius:99px;background:rgba(255,255,255,.55);
+      }
+      .vc-volume:hover input,.vc-volume:focus-within input{width:64px;opacity:1;margin:0 8px 0 2px}
+      .vc-volume input::-webkit-slider-thumb{
+        -webkit-appearance:none;width:12px;height:12px;border-radius:50%;background:#fff;border:0;
+      }
+      .vc-volume input::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:#fff;border:0}
+      @media (hover:none){.vc-volume input{display:none}}
+      .vc-time{font-family:"IBM Plex Mono",monospace;font-size:.82rem;color:rgba(255,255,255,.92);margin-left:8px;white-space:nowrap}
+      .vc-time .sep{opacity:.55;margin:0 3px}
+      .vc-spacer{flex:1}
+      .vc-speed-wrap{position:relative}
+      .vc-speed-btn{width:auto;padding:0 10px;font-weight:800;font-size:.92rem;font-family:"IBM Plex Mono",monospace}
+      .vc-speed-menu{
+        position:absolute;right:0;bottom:52px;min-width:196px;padding:6px;z-index:6;
+        display:grid;grid-template-columns:1fr 1fr;gap:2px;
+        background:rgba(16,20,32,.96);border:1px solid rgba(255,255,255,.16);border-radius:12px;
+        box-shadow:0 16px 40px rgba(0,0,0,.5);
+      }
+      .vc-speed-menu[hidden]{display:none}
+      .vc-speed-menu button{
+        display:flex;align-items:center;gap:8px;width:100%;border:0;background:transparent;color:#fff;
+        padding:8px 10px;border-radius:8px;cursor:pointer;font-size:.92rem;text-align:left;min-height:38px;
+      }
+      .vc-speed-menu button:hover{background:rgba(255,255,255,.10)}
+      .vc-speed-menu button .check{width:16px;flex:none;color:var(--amber-fill);visibility:hidden}
+      .vc-speed-menu button[aria-checked="true"] .check{visibility:visible}
+
+      /* Palco do episódio: diagrama aderente à narração + legenda sincronizada,
+         no padrão do Rosetta Cloud. O áudio toca no elemento de vídeo; o palco
+         é quem mostra a cena, os apresentadores e a fala atual. */
+      .vc-diagram{
+        position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;
+        padding:clamp(12px,2.6vw,26px) clamp(14px,3.4vw,38px) 118px;
+        background:
+          radial-gradient(560px 300px at 82% -10%,rgba(233,180,76,.26),transparent 62%),
+          radial-gradient(520px 320px at 8% 110%,rgba(90,110,255,.28),transparent 60%),
+          linear-gradient(135deg,#171d30,#0b0e15 72%);
+      }
+      .vc-diagram[hidden]{display:none}
+      .vc-diagram-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+      .vc-hosts{display:flex;gap:8px}
+      .vc-host{
+        display:inline-flex;align-items:center;gap:7px;padding:4px 12px 4px 4px;border-radius:999px;
+        border:1px solid rgba(255,255,255,.20);color:rgba(255,255,255,.62);
+        font-size:.84rem;font-weight:800;transition:color .2s,border-color .2s,background .2s;
+      }
+      .vc-host i{
+        width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+        font-style:normal;font-size:.78rem;color:#fff;background:#5b6478;
+      }
+      .vc-host.rose i{background:#db2777}
+      .vc-host.peter i{background:#78716c}
+      .vc-host.active{color:#fff;border-color:rgba(255,255,255,.55);background:rgba(255,255,255,.10)}
+      .vc-scene-count{font-family:"IBM Plex Mono",monospace;font-size:.78rem;color:rgba(255,255,255,.62);white-space:nowrap}
+      .vc-diagram h3{
+        margin:auto 0 0;text-align:center;font-size:clamp(1.15rem,3.2vw,2rem);
+        font-weight:900;letter-spacing:-.015em;line-height:1.15;
+      }
+      .vc-boxes{
+        display:flex;align-items:stretch;justify-content:center;flex-wrap:wrap;
+        gap:8px;margin-top:clamp(12px,2.6vw,24px);
+      }
+      .vc-box{
+        flex:1 1 120px;max-width:230px;text-align:center;padding:12px 12px 11px;border-radius:14px;
+        background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.22);
+      }
+      .vc-box b{display:block;font-size:clamp(.92rem,2vw,1.12rem);line-height:1.25}
+      .vc-box span{display:block;margin-top:4px;font-size:.82rem;line-height:1.35;color:rgba(255,255,255,.68)}
+      .vc-arrow{align-self:center;color:var(--amber-fill);font-weight:900;font-size:1.05rem}
+      .vc-diagram-note{
+        margin:clamp(10px,2.2vw,18px) auto auto;text-align:center;max-width:62ch;
+        color:rgba(255,255,255,.72);font-size:clamp(.86rem,1.8vw,1rem);line-height:1.45;
+      }
+      .vc-caption{
+        position:absolute;left:50%;translate:-50% 0;bottom:74px;z-index:4;
+        width:max-content;max-width:min(92%,760px);text-align:center;
+        background:rgba(0,0,0,.78);border-radius:8px;padding:7px 14px;
+        font-size:clamp(.86rem,2vw,1.05rem);line-height:1.4;font-weight:600;pointer-events:none;
+      }
+      .vc-caption[hidden]{display:none}
+      .vc-cap-who{font-weight:900;margin-right:8px}
+      .vc-cap-who.rose{color:#f9a8d4}
+      .vc-cap-who.peter{color:#d6d3d1}
+      .vc-bigplay{
+        position:absolute;left:50%;top:46%;translate:-50% -50%;z-index:3;pointer-events:none;
+        width:58px;height:58px;border-radius:50%;display:none;align-items:center;justify-content:center;
+        background:rgba(0,0,0,.36);backdrop-filter:blur(2px);border:1px solid rgba(255,255,255,.4);color:#fff;
+      }
+      .vc-bigplay svg{width:24px;height:24px;margin-left:3px}
+      .vc-player.has-episode.paused .vc-bigplay{display:flex}
+      .vc-cc-btn{font-weight:900;font-size:.8rem;letter-spacing:.04em;position:relative}
+      .vc-cc-btn[aria-pressed="true"]{opacity:1}
+      .vc-cc-btn[aria-pressed="true"]::after{
+        content:"";position:absolute;left:10px;right:10px;bottom:7px;height:2.5px;
+        border-radius:99px;background:var(--amber-fill);
+      }
+      .vc-cc-btn[aria-pressed="false"]{opacity:.55}
+      @media (max-width:640px){
+        /* No celular o palco precisa de altura: diagrama + legenda legíveis,
+           sem um cobrir o outro (pedido do Helio no Rosetta Cloud). */
+        .vc-player{aspect-ratio:4/3}
+        .vc-diagram{padding:12px 12px 116px}
+        .vc-host{font-size:.76rem;padding-right:9px}
+        .vc-host i{width:20px;height:20px;font-size:.68rem}
+        .vc-scene-count{font-size:.68rem}
+        .vc-boxes{gap:6px;margin-top:10px}
+        .vc-box{flex-basis:100px;padding:8px 8px 7px;border-radius:11px}
+        .vc-box span{font-size:.72rem}
+        .vc-arrow{font-size:.85rem}
+        .vc-diagram-note{display:none}
+        .vc-caption{bottom:68px;font-size:.84rem;padding:6px 10px;
+          display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+        .vc-caption[hidden]{display:none}
+        .vc-bigplay{width:58px;height:58px;top:42%}
+        .vc-bigplay svg{width:24px;height:24px}
+      }
+      /* Botão ▶ Vídeo direto no card do livro completo */
+      .featured-card{position:relative}
+      .featured-open{
+        display:grid;grid-template-columns:1fr;width:100%;padding:0;border:0;background:transparent;
+        color:inherit;text-align:left;cursor:pointer;font:inherit;
+      }
+      .featured-open:focus-visible{outline:2px solid var(--amber);outline-offset:-2px}
+      .vc-card-btn{
+        position:absolute;right:14px;bottom:14px;z-index:3;
+        display:inline-flex;align-items:center;gap:7px;min-height:42px;
+        padding:9px 16px;border:0;border-radius:999px;cursor:pointer;
+        background:var(--amber-fill);color:var(--amber-ink);
+        font-weight:900;font-size:.94rem;box-shadow:0 8px 22px rgba(0,0,0,.38);
+      }
+      .vc-card-btn svg{width:14px;height:14px}
+      .vc-card-btn:hover{filter:brightness(1.06)}
+      .vc-card-btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+      .vc-card-btn .dur{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:.82rem;opacity:.75}
+      .vc-now{margin-top:14px;min-height:1.4em}
+      .vc-now b{font-size:1.05rem}
+      .vc-now span{display:block;color:var(--muted);font-size:.92rem;margin-top:2px}
+
+      /* Lista de episódios / livros do videocast */
+      .vc-playlist{display:grid;gap:10px;align-content:start;max-height:560px;overflow-y:auto;padding-right:2px}
+      @media (max-width:1080px){.vc-playlist{max-height:none;overflow:visible}}
+      .vc-row{
+        display:flex;gap:13px;align-items:center;width:100%;text-align:left;cursor:pointer;
+        background:var(--panel);border:1px solid var(--line-soft);border-radius:14px;
+        padding:10px 14px 10px 10px;color:var(--text);transition:border-color .15s;
+      }
+      .vc-row:hover{border-color:var(--hover-line)}
+      .vc-row:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+      .vc-row.active{border-color:rgba(233,180,76,.65)}
+      .vc-row.flash{animation:quoteFlash 1.6s ease}
+      .vc-thumb{
+        position:relative;flex:none;width:92px;aspect-ratio:16/9;border-radius:10px;overflow:hidden;
+        background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;
+        display:flex;align-items:center;justify-content:center;
+      }
+      .vc-thumb .vc-thumb-play{
+        width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+        background:rgba(10,13,22,.62);border:1px solid rgba(255,255,255,.45);
+      }
+      .vc-thumb .vc-thumb-play svg{width:13px;height:13px;margin-left:2px}
+      .vc-thumb-progress{position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(0,0,0,.45)}
+      .vc-thumb-progress i{display:block;height:100%;background:var(--amber-fill)}
+      .vc-row-meta{flex:1;min-width:0;display:grid;gap:3px}
+      .vc-row-meta b{font-size:.98rem;line-height:1.3}
+      .vc-row-meta span{color:var(--muted);font-size:.86rem;line-height:1.4}
+      .vc-row-meta .vc-row-sub{color:var(--faint);font-family:"IBM Plex Mono",monospace;font-size:.78rem}
+      .vc-pill{
+        flex:none;font-family:"IBM Plex Mono",monospace;font-size:.62rem;font-weight:600;
+        letter-spacing:.06em;text-transform:uppercase;color:var(--amber);white-space:nowrap;
+        border:1px solid rgba(233,180,76,.5);border-radius:999px;padding:4px 8px;
+      }
+      .vc-continue{margin-top:26px}
+      .vc-continue[hidden]{display:none}
+      .vc-continue h3{margin:0 0 14px;font-size:1.15rem;font-weight:900;letter-spacing:-.01em}
+      .vc-continue-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+      .vc-continue-card{
+        position:relative;text-align:left;cursor:pointer;padding:0;overflow:hidden;color:var(--text);
+        background:var(--panel);border:1px solid var(--line-soft);border-radius:14px;transition:border-color .15s;
+      }
+      .vc-continue-card:hover{border-color:var(--hover-line)}
+      .vc-continue-main{
+        display:block;width:100%;text-align:left;background:none;border:0;padding:0;
+        cursor:pointer;color:inherit;font:inherit;
+      }
+      .vc-continue-main:focus-visible{outline:2px solid var(--amber);outline-offset:-2px}
+      .vc-continue-card .vc-thumb{width:100%;border-radius:0}
+      .vc-continue-body{padding:12px 14px 14px;display:grid;gap:3px}
+      .vc-continue-body b{font-size:.96rem;line-height:1.3}
+      .vc-continue-body span{color:var(--muted);font-size:.85rem}
+      .vc-continue-remove{
+        position:absolute;top:8px;right:8px;z-index:2;width:34px;height:34px;border-radius:50%;
+        border:1px solid rgba(255,255,255,.4);background:rgba(10,13,22,.72);color:#fff;cursor:pointer;
+        display:flex;align-items:center;justify-content:center;font-size:.95rem;line-height:1;
+      }
+      @media (max-width:640px){
+        .vc-thumb{width:88px}
+        .vc-controls{padding:22px 8px 6px}
+        .vc-btn{width:40px;height:40px}
+        .vc-time{font-size:.76rem;margin-left:4px}
+        .vc-resume-chip{left:10px;bottom:74px;max-width:calc(100% - 20px)}
+        .vc-stage{padding:14px 18px 70px;gap:7px}
+        .vc-stage-play{width:52px;height:52px;margin-bottom:2px}
+        .vc-stage-play svg{width:21px;height:21px}
+        .vc-stage h3{font-size:1.12rem}
+        .vc-stage p{font-size:.87rem;line-height:1.45}
+      }
+
+      /* Botão do videocast dentro do livro */
+      .vc-book-cta{
+        display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;
+        margin-top:22px;background:var(--panel);border:1px solid var(--line-soft);
+        border-radius:14px;padding:16px 18px;
+      }
+      .vc-book-cta h3{margin:0}
+      .vc-book-cta p{margin:6px 0 0;font-size:.94rem;color:var(--muted);max-width:52ch}
+      .vc-watch-btn{
+        flex:none;display:inline-flex;align-items:center;gap:9px;cursor:pointer;border:0;
+        background:var(--amber-fill);color:var(--amber-ink);border-radius:999px;
+        padding:12px 20px;font-size:.95rem;font-weight:800;min-height:46px;
+      }
+      .vc-watch-btn svg{width:15px;height:15px}
+      .vc-watch-btn:hover{filter:brightness(1.07)}
+      .vc-watch-btn:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+      .vc-chapter-btn{
+        display:inline-flex;align-items:center;gap:8px;cursor:pointer;border:0;margin-top:14px;
+        background:var(--amber-fill);color:var(--amber-ink);border-radius:10px;
+        padding:9px 14px;font-size:.87rem;font-weight:800;min-height:40px;
+      }
+      .vc-chapter-btn svg{width:13px;height:13px}
+      .vc-chapter-btn:hover{filter:brightness(1.07)}
+      @media (max-width:640px){.vc-watch-btn{width:100%;justify-content:center}}
+
       /* ---------- Estado vazio ---------- */
       .empty{display:none;text-align:center;padding:64px 20px;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted)}
       .empty.show{display:block}
@@ -530,16 +876,18 @@
           </div>
         </div>
         <h1>Rosetta <span class="hl">Book</span></h1>
-        <p class="subtitle" id="subtitle">O clube do livro da família Rosetta, agora de todas as áreas do conhecimento: engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e inteligência artificial — com resenha, comentários capítulo a capítulo, as lições que ficam e as <b>Frases célebres</b> de cada obra, no original, traduzidas e com o contexto em que foram ditas.</p>
+        <p class="subtitle" id="subtitle">O clube do livro da família Rosetta, agora de todas as áreas do conhecimento: engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e inteligência artificial — com resenha, comentários capítulo a capítulo, as lições que ficam, as <b>Frases célebres</b> de cada obra e o <b>Videocast</b> com Rose e Peter, capítulo a capítulo.</p>
         <div class="stats" id="stats" aria-label="Resumo do Rosetta Book">
           <span><b>55</b> livros na estante</span>
           <span><b>15</b> temas</span>
           <span><b>4</b> livros completos · <b>51</b> em breve</span>
           <span><b>55</b> capítulos e livros comentados</span>
           <span><b>39</b> frases célebres</span>
+          <span><b>▶</b> videocast capítulo a capítulo</span>
         </div>
         <nav class="jump-nav" id="jumpNav" aria-label="Ir para uma seção">
           <a href="#grid"><span id="jumpShelf">Estante de livros</span> <span class="n">55</span></a>
+          <a href="#videocast" id="jumpVideocastLink"><svg class="play-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5Z"/></svg><span id="jumpVideocast">Videocast</span> <span class="n" id="jumpVideocastCount"></span></a>
           <a href="#frases-celebres"><span id="jumpQuotes">Frases célebres</span> <span class="n">39</span></a>
         </nav>
 
@@ -556,6 +904,94 @@
 
       <main>
         <section class="featured" id="featured" aria-label="Livros completos em destaque"></section>
+
+        <section class="videocast" id="videocast" aria-labelledby="vcTitle">
+          <p class="featured-label" id="vcKicker">Podcast em vídeo · Rose e Peter</p>
+          <div class="vc-head">
+            <h2 id="vcTitle">Videocast <span class="hl">do clube</span></h2>
+            <p id="vcIntro">Rose e Peter comentam os ensinamentos de cada capítulo em vídeo, um episódio por capítulo dos livros completos — direto ao capítulo, sem repetir a história da Pedra de Roseta. No ar: DDIA, capítulo 1, e Nexus, capítulo 1, com diagramas e legendas em PT-BR, EN e ES.</p>
+            <p class="vc-resume-note">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M12 7v5l3.5 2"/></svg>
+              <span id="vcResumeNote">Pausou e saiu? Ao voltar, o episódio continua do mesmo ponto neste aparelho, como no YouTube.</span>
+            </p>
+          </div>
+          <div class="vc-layout">
+            <div>
+              <div class="vc-player" id="vcPlayer" tabindex="0" role="region" aria-label="Player do videocast">
+                <video id="vcVideo" playsinline preload="metadata"></video>
+                <div class="vc-stage" id="vcStage">
+                  <span class="vc-stage-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5Z"/></svg></span>
+                  <h3 id="vcStageTitle">Rose e Peter, capítulo a capítulo</h3>
+                  <p id="vcStageText">Primeiros episódios em produção. Quando entrarem, é só apertar o play aqui.</p>
+                </div>
+                <div class="vc-diagram" id="vcDiagram" hidden></div>
+                <div class="vc-caption" id="vcCaption" hidden></div>
+                <div class="vc-bigplay" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5Z"/></svg></div>
+                <div class="vc-flash" id="vcFlash" aria-hidden="true"></div>
+                <div class="vc-resume-chip" id="vcResumeChip" hidden>
+                  <span id="vcResumeChipText"></span>
+                  <button type="button" id="vcRestartBtn">Recomeçar</button>
+                </div>
+                <div class="vc-controls" id="vcControls">
+                  <div class="vc-progress" id="vcProgress">
+                    <div class="vc-progress-track">
+                      <div class="vc-buffered" id="vcBuffered"></div>
+                      <div class="vc-played" id="vcPlayed"></div>
+                      <div class="vc-knob" id="vcKnob"></div>
+                    </div>
+                    <input type="range" id="vcSeek" min="0" max="1000" value="0" step="1" aria-label="Posição do episódio" disabled />
+                  </div>
+                  <div class="vc-bar">
+                    <button type="button" class="vc-btn" id="vcPlayBtn" aria-label="Reproduzir" disabled>
+                      <svg class="ico-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5Z"/></svg>
+                      <svg class="ico-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.5 4.5h4v15h-4zM13.5 4.5h4v15h-4z"/></svg>
+                    </button>
+                    <button type="button" class="vc-btn" id="vcNextBtn" aria-label="Próximo episódio" disabled>
+                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 5v14l9.5-7Z"/><path d="M16.5 5H19v14h-2.5z"/></svg>
+                    </button>
+                    <div class="vc-volume">
+                      <button type="button" class="vc-btn" id="vcMuteBtn" aria-label="Silenciar" disabled>
+                        <svg class="ico-vol-high" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6.5 9H3v6h3.5L11 19Z" fill="currentColor" stroke="none"/><path d="M14.5 9.5a4 4 0 0 1 0 5M17 7a7.5 7.5 0 0 1 0 10"/></svg>
+                        <svg class="ico-vol-low" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6.5 9H3v6h3.5L11 19Z" fill="currentColor" stroke="none"/><path d="M14.5 9.5a4 4 0 0 1 0 5"/></svg>
+                        <svg class="ico-vol-mute" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6.5 9H3v6h3.5L11 19Z" fill="currentColor" stroke="none"/><path d="m15 9.5 6 5M21 9.5l-6 5"/></svg>
+                      </button>
+                      <input type="range" id="vcVolume" min="0" max="100" value="100" step="1" aria-label="Volume" disabled />
+                    </div>
+                    <span class="vc-time"><span id="vcTimeCurrent">0:00</span><span class="sep">/</span><span id="vcTimeDuration">0:00</span></span>
+                    <span class="vc-spacer"></span>
+                    <button type="button" class="vc-btn vc-cc-btn" id="vcCcBtn" aria-label="Legendas" aria-pressed="true" disabled>CC</button>
+                    <div class="vc-speed-wrap">
+                      <button type="button" class="vc-btn vc-speed-btn" id="vcSpeedBtn" aria-label="Velocidade de reprodução" aria-haspopup="menu" aria-expanded="false" disabled>1×</button>
+                      <div class="vc-speed-menu" id="vcSpeedMenu" role="menu" hidden>
+                        <button type="button" role="menuitemradio" aria-checked="false" data-rate="0.5"><span class="check">✓</span>0,5×</button>
+                        <button type="button" role="menuitemradio" aria-checked="false" data-rate="0.75"><span class="check">✓</span>0,75×</button>
+                        <button type="button" role="menuitemradio" aria-checked="true" data-rate="1"><span class="check">✓</span>1×</button>
+                        <button type="button" role="menuitemradio" aria-checked="false" data-rate="1.25"><span class="check">✓</span>1,25×</button>
+                        <button type="button" role="menuitemradio" aria-checked="false" data-rate="1.5"><span class="check">✓</span>1,5×</button>
+                        <button type="button" role="menuitemradio" aria-checked="false" data-rate="1.75"><span class="check">✓</span>1,75×</button>
+                        <button type="button" role="menuitemradio" aria-checked="false" data-rate="2"><span class="check">✓</span>2×</button>
+                      </div>
+                    </div>
+                    <button type="button" class="vc-btn" id="vcPipBtn" aria-label="Miniplayer (picture-in-picture)" disabled>
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><rect x="12" y="12" width="7" height="5" rx="1" fill="currentColor" stroke="none"/></svg>
+                    </button>
+                    <button type="button" class="vc-btn" id="vcFullscreenBtn" aria-label="Tela cheia" disabled>
+                      <svg class="ico-fs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+                      <svg class="ico-fs-exit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="vc-now" id="vcNow" aria-live="polite"></div>
+              <div class="vc-continue" id="vcContinue" hidden>
+                <h3 id="vcContinueTitle">Continuar assistindo</h3>
+                <div class="vc-continue-grid" id="vcContinueGrid"></div>
+              </div>
+            </div>
+            <div class="vc-playlist" id="vcPlaylist"></div>
+          </div>
+        </section>
+
         <section class="picks" id="clubPicks" aria-label="Pedidos do clube"></section>
 
         <section class="quotes" id="frases-celebres" aria-labelledby="quotesTitle">
@@ -577,7 +1013,7 @@
       </main>
 
       <footer>
-        <p id="footerText">O Rosetta Book é o clube do livro da família Rosetta. A estante nasceu com 20 clássicos de engenharia de software e agora abre para todas as áreas do conhecimento: ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e inteligência artificial, com 5 livros em cada área nova. A área de IA estreia com Nexus, de Yuval Noah Harari, o livro recomendado para chamar a atenção de qualquer área nestes tempos de inteligência artificial. Já estão completos Designing Data-Intensive Applications, Meditações, Essencialismo e Nexus — resenha, capítulos comentados com ensinamento, aplicação prática em qualquer contexto e uma pergunta para refletir, além das Lições que ficam para copiar e guardar. A seção Frases célebres reúne 39 frases dos autores da estante e de clássicos que conversam com ela, sempre com a frase original, a tradução e uma breve descrição do contexto em que foi dita — começando pelas janelas quebradas de The Pragmatic Programmer. Os demais livros chegam um a um, no mesmo formato, e o videocast comentando capítulo a capítulo vem aí.</p>
+        <p id="footerText">O Rosetta Book é o clube do livro da família Rosetta. A estante nasceu com 20 clássicos de engenharia de software e agora abre para todas as áreas do conhecimento: ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e inteligência artificial, com 5 livros em cada área nova. A área de IA estreia com Nexus, de Yuval Noah Harari, o livro recomendado para chamar a atenção de qualquer área nestes tempos de inteligência artificial. Já estão completos Designing Data-Intensive Applications, Meditações, Essencialismo e Nexus — resenha, capítulos comentados com ensinamento, aplicação prática em qualquer contexto e uma pergunta para refletir, além das Lições que ficam para copiar e guardar. A seção Frases célebres reúne 39 frases dos autores da estante e de clássicos que conversam com ela, sempre com a frase original, a tradução e uma breve descrição do contexto em que foi dita — começando pelas janelas quebradas de The Pragmatic Programmer. Os demais livros chegam um a um, no mesmo formato. O videocast com Rose e Peter, comentando capítulo a capítulo, tem seção própria logo após os livros completos — e quem pausar um episódio e sair continua do mesmo ponto ao voltar, neste aparelho.</p>
       </footer>
     </div>
 
@@ -1520,11 +1956,11 @@
         pt: {
           htmlLang:"pt-BR",
           title:"Rosetta Book — Clube do livro de todas as áreas do conhecimento",
-          description:"Rosetta Book, o clube do livro da família Rosetta: engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e inteligência artificial — com resenha, capítulos comentados, as Lições que ficam e 39 Frases célebres com original, tradução e contexto.",
-          subtitle:"O clube do livro da família Rosetta, agora de todas as áreas do conhecimento: engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e inteligência artificial — com resenha, comentários capítulo a capítulo, as lições que ficam e as <b>Frases célebres</b> de cada obra, no original, traduzidas e com o contexto em que foram ditas.",
-          stats:"<span><b>55</b> livros na estante</span><span><b>15</b> temas</span><span><b>4</b> livros completos · <b>51</b> em breve</span><span><b>55</b> capítulos e livros comentados</span><span><b>39</b> frases célebres</span>",
+          description:"Rosetta Book, o clube do livro da família Rosetta: engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e inteligência artificial — com resenha, capítulos comentados, as Lições que ficam, 39 Frases célebres com original, tradução e contexto e o videocast capítulo a capítulo com Rose e Peter.",
+          subtitle:"O clube do livro da família Rosetta, agora de todas as áreas do conhecimento: engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e inteligência artificial — com resenha, comentários capítulo a capítulo, as lições que ficam, as <b>Frases célebres</b> de cada obra e o <b>Videocast</b> com Rose e Peter, capítulo a capítulo.",
+          stats:"<span><b>55</b> livros na estante</span><span><b>15</b> temas</span><span><b>4</b> livros completos · <b>51</b> em breve</span><span><b>55</b> capítulos e livros comentados</span><span><b>39</b> frases célebres</span><span><b>▶</b> videocast capítulo a capítulo</span>",
           statsLabel:"Resumo do Rosetta Book", jumpLabel:"Ir para uma seção",
-          jumpShelf:"Estante de livros", jumpQuotes:"Frases célebres",
+          jumpShelf:"Estante de livros", jumpQuotes:"Frases célebres", jumpVideocast:"Videocast",
           searchPlaceholder:"Buscar por título, autor ou área…", searchLabel:"Buscar por título, autor ou área",
           clearSearch:"Limpar busca", filtersLabel:"Filtrar por tema",
           featuredSection:"Livros completos em destaque", picksSection:"Pedidos do clube",
@@ -1534,7 +1970,7 @@
           emptyTitle:"Nenhum livro encontrado",
           emptyText:"Tente outro título ou autor, ou limpe os filtros para ver a estante inteira do clube.",
           resetAll:"Mostrar todos os livros",
-          footer:"O Rosetta Book é o clube do livro da família Rosetta. A estante nasceu com 20 clássicos de engenharia de software e agora abre para todas as áreas do conhecimento: ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e inteligência artificial, com 5 livros em cada área nova. A área de IA estreia com Nexus, de Yuval Noah Harari, o livro recomendado para chamar a atenção de qualquer área nestes tempos de inteligência artificial. Já estão completos Designing Data-Intensive Applications, Meditações, Essencialismo e Nexus — resenha, capítulos comentados com ensinamento, aplicação prática em qualquer contexto e uma pergunta para refletir, além das Lições que ficam para copiar e guardar. A seção Frases célebres reúne 39 frases dos autores da estante e de clássicos que conversam com ela, sempre com a frase original, a tradução e uma breve descrição do contexto em que foi dita — começando pelas janelas quebradas de The Pragmatic Programmer. Os demais livros chegam um a um, no mesmo formato, e o videocast comentando capítulo a capítulo vem aí.",
+          footer:"O Rosetta Book é o clube do livro da família Rosetta. A estante nasceu com 20 clássicos de engenharia de software e agora abre para todas as áreas do conhecimento: ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e inteligência artificial, com 5 livros em cada área nova. A área de IA estreia com Nexus, de Yuval Noah Harari, o livro recomendado para chamar a atenção de qualquer área nestes tempos de inteligência artificial. Já estão completos Designing Data-Intensive Applications, Meditações, Essencialismo e Nexus — resenha, capítulos comentados com ensinamento, aplicação prática em qualquer contexto e uma pergunta para refletir, além das Lições que ficam para copiar e guardar. A seção Frases célebres reúne 39 frases dos autores da estante e de clássicos que conversam com ela, sempre com a frase original, a tradução e uma breve descrição do contexto em que foi dita — começando pelas janelas quebradas de The Pragmatic Programmer. Os demais livros chegam um a um, no mesmo formato. O videocast com Rose e Peter, comentando capítulo a capítulo, tem seção própria logo após os livros completos — e quem pausar um episódio e sair continua do mesmo ponto ao voltar, neste aparelho.",
           langLabel:"Idioma", themeLabel:"Alternar entre tema claro e escuro",
           all:"Todos", available:"Disponível", comingSoon:"Em breve", by:"por",
           reviewChapters:"Resenha e capítulos",
@@ -1570,7 +2006,32 @@
           quotesOfBookIntro:"Na seção <b>Frases célebres</b> do Rosetta Book, com o contexto em que cada uma foi dita.",
           seeQuoteContext:"Ver a frase {n} e o contexto →",
           videocastTitle:"Videocast do clube",
-          videocastText:"Em breve no Rosetta Book: Rose e Peter comentando os ensinamentos de cada capítulo deste livro em vídeo, um episódio por capítulo — direto ao ponto, sem repetir a história da Pedra de Roseta.",
+          videocastText:"Rose e Peter comentam os ensinamentos de cada capítulo em vídeo, um episódio por capítulo — direto ao capítulo, sem a introdução sobre a história da Pedra de Roseta.",
+          vcKicker:"Podcast em vídeo · Rose e Peter",
+          vcTitle:"Videocast <span class=\"hl\">do clube</span>",
+          vcIntro:"Rose e Peter comentam os ensinamentos de cada capítulo em vídeo, um episódio por capítulo dos livros completos — direto ao capítulo, sem repetir a história da Pedra de Roseta. No ar: DDIA, capítulo 1, e Nexus, capítulo 1, com diagramas e legendas em PT-BR, EN e ES.",
+          vcResumeNote:"Pausou e saiu? Ao voltar, o episódio continua do mesmo ponto neste aparelho, como no YouTube.",
+          vcStageTitle:"Rose e Peter, capítulo a capítulo",
+          vcStageText:"Primeiros episódios em produção. Quando entrarem, é só apertar o play aqui.",
+          vcInProduction:"Em produção",
+          vcBookMeta:"{n} {unit}",
+          vcWatchBook:"Assistir ao videocast", vcCaptions:"Legendas", vcVideoBtn:"Vídeo",
+          vcWatchChapter:"Assistir a este capítulo",
+          vcContinueAt:"Continuar de {time}",
+          vcContinuingFrom:"Continuando de {time}",
+          vcRestart:"Recomeçar",
+          vcContinueWatching:"Continuar assistindo",
+          vcRemoveProgress:"Remover de continuar assistindo",
+          vcWatched:"Assistido",
+          vcRemaining:"Faltam {time}",
+          vcUnitChapter:"Capítulo", vcUnitBook:"Livro",
+          vcPlay:"Reproduzir", vcPause:"Pausar",
+          vcMute:"Silenciar", vcUnmute:"Ativar o som", vcVolume:"Volume",
+          vcSpeed:"Velocidade de reprodução",
+          vcFullscreen:"Tela cheia", vcExitFullscreen:"Sair da tela cheia",
+          vcPip:"Miniplayer (picture-in-picture)",
+          vcNext:"Próximo episódio", vcSeek:"Posição do episódio",
+          vcPlayerLabel:"Player do videocast",
           chapterComment:"Comentário do clube", chapterTeaching:"Ensinamento do capítulo",
           practiceTitle:"Na prática, em qualquer contexto", reflectionTitle:"Para refletir e aplicar",
           lessonsCopyHeader:"Lições que ficam — {title} ({author})",
@@ -1580,11 +2041,11 @@
         en: {
           htmlLang:"en",
           title:"Rosetta Book — The book club for every field of knowledge",
-          description:"Rosetta Book, the Rosetta family's book club: software engineering, science and technology, finance and business, philosophy, history, personal development, Stoicism and artificial intelligence — with reviews, chapter-by-chapter commentary, the Lessons that stay and 39 Famous quotes with the original, a translation and the context.",
-          subtitle:"The Rosetta family's book club, now covering every field of knowledge: software engineering, science and technology, finance and business, philosophy, history, personal development, Stoicism and artificial intelligence — with reviews, chapter-by-chapter commentary, the lessons that stay and each work's <b>Famous quotes</b>, in the original, translated and with the context in which they were said.",
-          stats:"<span><b>55</b> books on the shelf</span><span><b>15</b> themes</span><span><b>4</b> complete books · <b>51</b> coming soon</span><span><b>55</b> chapters and books with commentary</span><span><b>39</b> famous quotes</span>",
+          description:"Rosetta Book, the Rosetta family's book club: software engineering, science and technology, finance and business, philosophy, history, personal development, Stoicism and artificial intelligence — with reviews, chapter-by-chapter commentary, the Lessons that stay, 39 Famous quotes with the original, a translation and the context, and the chapter-by-chapter videocast with Rose and Peter.",
+          subtitle:"The Rosetta family's book club, now covering every field of knowledge: software engineering, science and technology, finance and business, philosophy, history, personal development, Stoicism and artificial intelligence — with reviews, chapter-by-chapter commentary, the lessons that stay, each work's <b>Famous quotes</b> and the <b>Videocast</b> with Rose and Peter, chapter by chapter.",
+          stats:"<span><b>55</b> books on the shelf</span><span><b>15</b> themes</span><span><b>4</b> complete books · <b>51</b> coming soon</span><span><b>55</b> chapters and books with commentary</span><span><b>39</b> famous quotes</span><span><b>▶</b> chapter-by-chapter videocast</span>",
           statsLabel:"Rosetta Book at a glance", jumpLabel:"Go to a section",
-          jumpShelf:"Book shelf", jumpQuotes:"Famous quotes",
+          jumpShelf:"Book shelf", jumpQuotes:"Famous quotes", jumpVideocast:"Videocast",
           searchPlaceholder:"Search by title, author or field…", searchLabel:"Search by title, author or field",
           clearSearch:"Clear search", filtersLabel:"Filter by theme",
           featuredSection:"Complete books in the spotlight", picksSection:"Club requests",
@@ -1594,7 +2055,7 @@
           emptyTitle:"No books found",
           emptyText:"Try another title or author, or clear the filters to see the club's whole shelf.",
           resetAll:"Show all books",
-          footer:"Rosetta Book is the Rosetta family's book club. The shelf began with 20 software engineering classics and now opens up to every field of knowledge: science and technology, finance and business, philosophy, history, personal development, Stoicism and artificial intelligence, with 5 books in each new field. The AI field debuts with Nexus, by Yuval Noah Harari, the book recommended to catch the attention of any field in these times of artificial intelligence. Designing Data-Intensive Applications, Meditations, Essentialism and Nexus are already complete — a review, chapters with commentary, a teaching, practical application in any context and a question to reflect on, plus the Lessons that stay, ready to copy and keep. The Famous quotes section gathers 39 quotes from the shelf's authors and from classics that converse with it, always with the original quote, its translation and a brief description of the context in which it was said — starting with the broken windows of The Pragmatic Programmer. The remaining books arrive one by one, in the same format, and the videocast commenting chapter by chapter is on its way.",
+          footer:"Rosetta Book is the Rosetta family's book club. The shelf began with 20 software engineering classics and now opens up to every field of knowledge: science and technology, finance and business, philosophy, history, personal development, Stoicism and artificial intelligence, with 5 books in each new field. The AI field debuts with Nexus, by Yuval Noah Harari, the book recommended to catch the attention of any field in these times of artificial intelligence. Designing Data-Intensive Applications, Meditations, Essentialism and Nexus are already complete — a review, chapters with commentary, a teaching, practical application in any context and a question to reflect on, plus the Lessons that stay, ready to copy and keep. The Famous quotes section gathers 39 quotes from the shelf's authors and from classics that converse with it, always with the original quote, its translation and a brief description of the context in which it was said — starting with the broken windows of The Pragmatic Programmer. The remaining books arrive one by one, in the same format. The videocast with Rose and Peter, commenting chapter by chapter, has its own section right after the complete books — and if you pause an episode and leave, it picks up from the same spot when you return, on this device.",
           langLabel:"Language", themeLabel:"Switch between light and dark theme",
           all:"All", available:"Available", comingSoon:"Coming soon", by:"by",
           reviewChapters:"Review and chapters",
@@ -1630,7 +2091,32 @@
           quotesOfBookIntro:"In Rosetta Book's <b>Famous quotes</b> section, with the context in which each one was said.",
           seeQuoteContext:"See quote {n} and its context →",
           videocastTitle:"Club videocast",
-          videocastText:"Coming soon to Rosetta Book: Rose and Peter commenting on the teachings of each chapter of this book on video, one episode per chapter — straight to the point, without repeating the story of the Rosetta Stone.",
+          videocastText:"Rose and Peter comment on the teachings of each chapter on video, one episode per chapter — straight to the chapter, without the introduction about the story of the Rosetta Stone.",
+          vcKicker:"Video podcast · Rose and Peter",
+          vcTitle:"Club <span class=\"hl\">videocast</span>",
+          vcIntro:"Rose and Peter comment on the teachings of each chapter on video, one episode per chapter of the complete books — straight to the chapter, without repeating the story of the Rosetta Stone. Now live: DDIA, chapter 1, and Nexus, chapter 1, with diagrams and captions in PT-BR, EN and ES.",
+          vcResumeNote:"Paused and left? When you come back, the episode picks up from the same spot on this device, just like YouTube.",
+          vcStageTitle:"Rose and Peter, chapter by chapter",
+          vcStageText:"First episodes in production. When they land, just press play here.",
+          vcInProduction:"In production",
+          vcBookMeta:"{n} {unit}",
+          vcWatchBook:"Watch the videocast", vcCaptions:"Captions", vcVideoBtn:"Video",
+          vcWatchChapter:"Watch this chapter",
+          vcContinueAt:"Continue from {time}",
+          vcContinuingFrom:"Continuing from {time}",
+          vcRestart:"Start over",
+          vcContinueWatching:"Continue watching",
+          vcRemoveProgress:"Remove from continue watching",
+          vcWatched:"Watched",
+          vcRemaining:"{time} left",
+          vcUnitChapter:"Chapter", vcUnitBook:"Book",
+          vcPlay:"Play", vcPause:"Pause",
+          vcMute:"Mute", vcUnmute:"Unmute", vcVolume:"Volume",
+          vcSpeed:"Playback speed",
+          vcFullscreen:"Full screen", vcExitFullscreen:"Exit full screen",
+          vcPip:"Miniplayer (picture-in-picture)",
+          vcNext:"Next episode", vcSeek:"Episode position",
+          vcPlayerLabel:"Videocast player",
           chapterComment:"Club commentary", chapterTeaching:"The chapter's teaching",
           practiceTitle:"In practice, in any context", reflectionTitle:"To reflect on and apply",
           lessonsCopyHeader:"Lessons that stay — {title} ({author})",
@@ -1640,11 +2126,11 @@
         es: {
           htmlLang:"es",
           title:"Rosetta Book — El club de lectura de todas las áreas del conocimiento",
-          description:"Rosetta Book, el club de lectura de la familia Rosetta: ingeniería de software, ciencia y tecnología, finanzas y negocios, filosofía, historia, desarrollo personal, estoicismo e inteligencia artificial — con reseña, capítulos comentados, las Lecciones que quedan y 39 Frases célebres con original, traducción y contexto.",
-          subtitle:"El club de lectura de la familia Rosetta, ahora de todas las áreas del conocimiento: ingeniería de software, ciencia y tecnología, finanzas y negocios, filosofía, historia, desarrollo personal, estoicismo e inteligencia artificial — con reseña, comentarios capítulo a capítulo, las lecciones que quedan y las <b>Frases célebres</b> de cada obra, en el original, traducidas y con el contexto en que fueron dichas.",
-          stats:"<span><b>55</b> libros en la estantería</span><span><b>15</b> temas</span><span><b>4</b> libros completos · <b>51</b> próximamente</span><span><b>55</b> capítulos y libros comentados</span><span><b>39</b> frases célebres</span>",
+          description:"Rosetta Book, el club de lectura de la familia Rosetta: ingeniería de software, ciencia y tecnología, finanzas y negocios, filosofía, historia, desarrollo personal, estoicismo e inteligencia artificial — con reseña, capítulos comentados, las Lecciones que quedan, 39 Frases célebres con original, traducción y contexto y el videocast capítulo a capítulo con Rose y Peter.",
+          subtitle:"El club de lectura de la familia Rosetta, ahora de todas las áreas del conocimiento: ingeniería de software, ciencia y tecnología, finanzas y negocios, filosofía, historia, desarrollo personal, estoicismo e inteligencia artificial — con reseña, comentarios capítulo a capítulo, las lecciones que quedan, las <b>Frases célebres</b> de cada obra y el <b>Videocast</b> con Rose y Peter, capítulo a capítulo.",
+          stats:"<span><b>55</b> libros en la estantería</span><span><b>15</b> temas</span><span><b>4</b> libros completos · <b>51</b> próximamente</span><span><b>55</b> capítulos y libros comentados</span><span><b>39</b> frases célebres</span><span><b>▶</b> videocast capítulo a capítulo</span>",
           statsLabel:"Resumen de Rosetta Book", jumpLabel:"Ir a una sección",
-          jumpShelf:"Estantería de libros", jumpQuotes:"Frases célebres",
+          jumpShelf:"Estantería de libros", jumpQuotes:"Frases célebres", jumpVideocast:"Videocast",
           searchPlaceholder:"Buscar por título, autor o área…", searchLabel:"Buscar por título, autor o área",
           clearSearch:"Limpiar la búsqueda", filtersLabel:"Filtrar por tema",
           featuredSection:"Libros completos destacados", picksSection:"Pedidos del club",
@@ -1654,7 +2140,7 @@
           emptyTitle:"Ningún libro encontrado",
           emptyText:"Prueba con otro título o autor, o limpia los filtros para ver toda la estantería del club.",
           resetAll:"Mostrar todos los libros",
-          footer:"Rosetta Book es el club de lectura de la familia Rosetta. La estantería nació con 20 clásicos de ingeniería de software y ahora se abre a todas las áreas del conocimiento: ciencia y tecnología, finanzas y negocios, filosofía, historia, desarrollo personal, estoicismo e inteligencia artificial, con 5 libros en cada área nueva. El área de IA debuta con Nexus, de Yuval Noah Harari, el libro recomendado para llamar la atención de cualquier área en estos tiempos de inteligencia artificial. Ya están completos Designing Data-Intensive Applications, Meditaciones, Esencialismo y Nexus — reseña, capítulos comentados con enseñanza, aplicación práctica en cualquier contexto y una pregunta para reflexionar, además de las Lecciones que quedan para copiar y guardar. La sección Frases célebres reúne 39 frases de los autores de la estantería y de clásicos que conversan con ella, siempre con la frase original, la traducción y una breve descripción del contexto en que fue dicha — empezando por las ventanas rotas de The Pragmatic Programmer. Los demás libros llegan uno a uno, en el mismo formato, y el videocast comentando capítulo a capítulo viene en camino.",
+          footer:"Rosetta Book es el club de lectura de la familia Rosetta. La estantería nació con 20 clásicos de ingeniería de software y ahora se abre a todas las áreas del conocimiento: ciencia y tecnología, finanzas y negocios, filosofía, historia, desarrollo personal, estoicismo e inteligencia artificial, con 5 libros en cada área nueva. El área de IA debuta con Nexus, de Yuval Noah Harari, el libro recomendado para llamar la atención de cualquier área en estos tiempos de inteligencia artificial. Ya están completos Designing Data-Intensive Applications, Meditaciones, Esencialismo y Nexus — reseña, capítulos comentados con enseñanza, aplicación práctica en cualquier contexto y una pregunta para reflexionar, además de las Lecciones que quedan para copiar y guardar. La sección Frases célebres reúne 39 frases de los autores de la estantería y de clásicos que conversan con ella, siempre con la frase original, la traducción y una breve descripción del contexto en que fue dicha — empezando por las ventanas rotas de The Pragmatic Programmer. Los demás libros llegan uno a uno, en el mismo formato. El videocast con Rose y Peter, comentando capítulo a capítulo, tiene su propia sección justo después de los libros completos, y si pausas un episodio y sales, continúa desde el mismo punto al volver, en este dispositivo.",
           langLabel:"Idioma", themeLabel:"Alternar entre tema claro y oscuro",
           all:"Todos", available:"Disponible", comingSoon:"Próximamente", by:"por",
           reviewChapters:"Reseña y capítulos",
@@ -1690,7 +2176,32 @@
           quotesOfBookIntro:"En la sección <b>Frases célebres</b> de Rosetta Book, con el contexto en que cada una fue dicha.",
           seeQuoteContext:"Ver la frase {n} y el contexto →",
           videocastTitle:"Videocast del club",
-          videocastText:"Próximamente en Rosetta Book: Rose y Peter comentando las enseñanzas de cada capítulo de este libro en video, un episodio por capítulo — directo al punto, sin repetir la historia de la Piedra de Rosetta.",
+          videocastText:"Rose y Peter comentan las enseñanzas de cada capítulo en video, un episodio por capítulo — directo al capítulo, sin la introducción sobre la historia de la Piedra de Rosetta.",
+          vcKicker:"Podcast en video · Rose y Peter",
+          vcTitle:"Videocast <span class=\"hl\">del club</span>",
+          vcIntro:"Rose y Peter comentan las enseñanzas de cada capítulo en video, un episodio por capítulo de los libros completos — directo al capítulo, sin repetir la historia de la Piedra de Rosetta. En el aire: DDIA, capítulo 1, y Nexus, capítulo 1, con diagramas y subtítulos en PT-BR, EN y ES.",
+          vcResumeNote:"¿Pausaste y saliste? Al volver, el episodio continúa desde el mismo punto en este dispositivo, como en YouTube.",
+          vcStageTitle:"Rose y Peter, capítulo a capítulo",
+          vcStageText:"Primeros episodios en producción. Cuando lleguen, solo hay que pulsar play aquí.",
+          vcInProduction:"En producción",
+          vcBookMeta:"{n} {unit}",
+          vcWatchBook:"Ver el videocast", vcCaptions:"Subtítulos", vcVideoBtn:"Video",
+          vcWatchChapter:"Ver este capítulo",
+          vcContinueAt:"Continuar desde {time}",
+          vcContinuingFrom:"Continuando desde {time}",
+          vcRestart:"Empezar de nuevo",
+          vcContinueWatching:"Seguir viendo",
+          vcRemoveProgress:"Quitar de seguir viendo",
+          vcWatched:"Visto",
+          vcRemaining:"Quedan {time}",
+          vcUnitChapter:"Capítulo", vcUnitBook:"Libro",
+          vcPlay:"Reproducir", vcPause:"Pausar",
+          vcMute:"Silenciar", vcUnmute:"Activar el sonido", vcVolume:"Volumen",
+          vcSpeed:"Velocidad de reproducción",
+          vcFullscreen:"Pantalla completa", vcExitFullscreen:"Salir de pantalla completa",
+          vcPip:"Minirreproductor (picture-in-picture)",
+          vcNext:"Episodio siguiente", vcSeek:"Posición del episodio",
+          vcPlayerLabel:"Reproductor del videocast",
           chapterComment:"Comentario del club", chapterTeaching:"Enseñanza del capítulo",
           practiceTitle:"En la práctica, en cualquier contexto", reflectionTitle:"Para reflexionar y aplicar",
           lessonsCopyHeader:"Lecciones que quedan — {title} ({author})",
@@ -2322,6 +2833,16 @@
         document.getElementById("jumpNav").setAttribute("aria-label", t("jumpLabel"));
         document.getElementById("jumpShelf").textContent = t("jumpShelf");
         document.getElementById("jumpQuotes").textContent = t("jumpQuotes");
+        document.getElementById("jumpVideocast").textContent = t("jumpVideocast");
+        document.getElementById("vcKicker").textContent = t("vcKicker");
+        document.getElementById("vcTitle").innerHTML = t("vcTitle");
+        document.getElementById("vcIntro").textContent = t("vcIntro");
+        document.getElementById("vcResumeNote").textContent = t("vcResumeNote");
+        document.getElementById("vcStageTitle").textContent = t("vcStageTitle");
+        document.getElementById("vcStageText").textContent = t("vcStageText");
+        document.getElementById("vcContinueTitle").textContent = t("vcContinueWatching");
+        document.getElementById("vcRestartBtn").textContent = t("vcRestart");
+        updateVcLabels();
         searchInput.placeholder = t("searchPlaceholder");
         searchInput.setAttribute("aria-label", t("searchLabel"));
         document.getElementById("clearSearch").setAttribute("aria-label", t("clearSearch"));
@@ -2347,6 +2868,7 @@
         applyStaticI18n();
         renderFilters();
         render();
+        vcOnLangChange();
         if (dialog.open && currentBook != null) openBook(currentBook);
       }
       function setTheme(theme){
@@ -2363,6 +2885,27 @@
       var searchBox = document.getElementById("searchBox");
       var dialog = document.getElementById("bookDialog");
       var modalContent = document.getElementById("modalContent");
+      var vcPlayer = document.getElementById("vcPlayer");
+      var vcVideo = document.getElementById("vcVideo");
+      var vcStage = document.getElementById("vcStage");
+      var vcFlash = document.getElementById("vcFlash");
+      var vcSeek = document.getElementById("vcSeek");
+      var vcProgress = document.getElementById("vcProgress");
+      var vcPlayed = document.getElementById("vcPlayed");
+      var vcBuffered = document.getElementById("vcBuffered");
+      var vcKnob = document.getElementById("vcKnob");
+      var vcPlayBtn = document.getElementById("vcPlayBtn");
+      var vcNextBtn = document.getElementById("vcNextBtn");
+      var vcMuteBtn = document.getElementById("vcMuteBtn");
+      var vcVolume = document.getElementById("vcVolume");
+      var vcSpeedBtn = document.getElementById("vcSpeedBtn");
+      var vcSpeedMenu = document.getElementById("vcSpeedMenu");
+      var vcPipBtn = document.getElementById("vcPipBtn");
+      var vcFullscreenBtn = document.getElementById("vcFullscreenBtn");
+      var vcResumeChip = document.getElementById("vcResumeChip");
+      var vcDiagram = document.getElementById("vcDiagram");
+      var vcCaption = document.getElementById("vcCaption");
+      var vcCcBtn = document.getElementById("vcCcBtn");
 
       function norm(s){
         return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
@@ -2370,13 +2913,16 @@
       function esc(s){
         return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
       }
-      function coverHTML(book, badge, idx){
+      var VC_PLAY_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5Z"/></svg>';
+      function coverHTML(book, badge, idx, playBadge){
         return '<div class="cover" data-motif="' + book.motif + '" style="--c1:' + book.c1 + ';--c2:' + book.c2 + '" aria-hidden="true">' +
           (badge || "") +
           '<div><div class="c-cat">' + esc(catLabel(book.cat)) + '</div>' +
           '<div class="c-title">' + esc(bookTitle(book, idx)) + '</div></div>' +
           '<div class="c-author">' + esc(bookAuthor(book, idx)) + '</div>' +
-          '<div class="c-year">' + esc(yearLabel(book)) + '</div>' +
+          (playBadge
+            ? '<span class="vc-play-badge">' + VC_PLAY_ICON + '</span>'
+            : '<div class="c-year">' + esc(yearLabel(book)) + '</div>') +
         '</div>';
       }
 
@@ -2396,6 +2942,2719 @@
       function chapterCount(idx){
         var d = BOOK_DETAILS[idx];
         return d ? d.parts.reduce(function(sum, p){ return sum + p.chapters.length; }, 0) : 0;
+      }
+
+      /* ---------- Videocast (podcast em vídeo) ----------
+         REGRA DE PRODUÇÃO: Rose e Peter NUNCA abrem um episódio com a frase de
+         introdução sobre a história da Pedra de Roseta (isso é do Rosetta Cloud).
+         Aqui eles vão direto ao capítulo do livro.
+         Para publicar um episódio, basta adicionar um item em VIDEOCAST_EPISODES:
+           { id:"ddia-cap-01",            // estável: é a chave do "continuar de onde parou"
+             book:12,                     // índice do livro na estante
+             chapter:1,                   // número do capítulo (ou do livro, nas Meditações)
+             title:{ pt:"...", en:"...", es:"..." },
+             duration:{ pt:"5:20", en:"5:11", es:"5:33" },
+             durationSecs:{ pt:320.12, en:311.36, es:332.72 },
+             src:{ pt:"assets/videocast/ep-pt.mp3", en:"...", es:"..." },
+             scenes:[{ title:{pt,en,es}, boxes:[{label:{pt,en,es},sub:{pt,en,es}}],
+                       note:{pt,en,es} }],   // diagrama de cada cena
+             cues:{ pt:[{t:0, scene:0, who:"Rose", text:"..."}], en:[...], es:[...] } }
+         O áudio é gravado cena a cena: o início de cada cena é exato e a
+         legenda de cada fala entra no seu tempo dentro da cena.
+         A seção, a lista, o botão dentro do livro e o botão no capítulo passam
+         a funcionar sozinhos. A posição de cada episódio, o volume e a velocidade
+         ficam guardados só neste aparelho (localStorage), sem conta: é o mesmo
+         comportamento do YouTube sem login. Limpar os dados do navegador apaga. */
+      var VIDEOCAST_EPISODES = [
+      {
+       "id": "ddia-cap-01",
+       "book": 12,
+       "chapter": 1,
+       "title": {
+        "pt": "Confiável, escalável e fácil de manter",
+        "en": "Reliable, scalable and maintainable",
+        "es": "Confiable, escalable y fácil de mantener"
+       },
+       "duration": {
+        "pt": "5:20",
+        "en": "5:11",
+        "es": "5:33"
+       },
+       "durationSecs": {
+        "pt": 320.12,
+        "en": 311.36,
+        "es": 332.72
+       },
+       "src": {
+        "pt": "assets/videocast/ddia-cap-01-pt.mp3",
+        "en": "assets/videocast/ddia-cap-01-en.mp3",
+        "es": "assets/videocast/ddia-cap-01-es.mp3"
+       },
+       "scenes": [
+        {
+         "title": {
+          "pt": "Três perguntas",
+          "en": "Three questions",
+          "es": "Tres preguntas"
+         },
+         "boxes": [
+          {
+           "label": {
+            "pt": "Confiável?",
+            "en": "Reliable?",
+            "es": "¿Confiable?"
+           },
+           "sub": {
+            "pt": "funciona quando algo falha",
+            "en": "works when something fails",
+            "es": "funciona cuando algo falla"
+           }
+          },
+          {
+           "label": {
+            "pt": "Escalável?",
+            "en": "Scalable?",
+            "es": "¿Escalable?"
+           },
+           "sub": {
+            "pt": "aguenta a carga crescer",
+            "en": "handles growing load",
+            "es": "aguanta que la carga crezca"
+           }
+          },
+          {
+           "label": {
+            "pt": "Fácil de manter?",
+            "en": "Maintainable?",
+            "es": "¿Fácil de mantener?"
+           },
+           "sub": {
+            "pt": "fácil de mudar depois",
+            "en": "easy to change later",
+            "es": "fácil de cambiar después"
+           }
+          }
+         ],
+         "note": {
+          "pt": "DDIA · Capítulo 1 · Martin Kleppmann",
+          "en": "DDIA · Chapter 1 · Martin Kleppmann",
+          "es": "DDIA · Capítulo 1 · Martin Kleppmann"
+         }
+        },
+        {
+         "title": {
+          "pt": "Intensivo em dados, não em computação",
+          "en": "Data-intensive, not compute-intensive",
+          "es": "Intensivo en datos, no en computación"
+         },
+         "boxes": [
+          {
+           "label": {
+            "pt": "Banco de dados",
+            "en": "Database",
+            "es": "Base de datos"
+           },
+           "sub": {
+            "pt": "guarda",
+            "en": "stores",
+            "es": "guarda"
+           }
+          },
+          {
+           "label": {
+            "pt": "Cache",
+            "en": "Cache",
+            "es": "Caché"
+           },
+           "sub": {
+            "pt": "lembra o que é quente",
+            "en": "remembers what's hot",
+            "es": "recuerda lo caliente"
+           }
+          },
+          {
+           "label": {
+            "pt": "Índice",
+            "en": "Index",
+            "es": "Índice"
+           },
+           "sub": {
+            "pt": "encontra rápido",
+            "en": "finds fast",
+            "es": "encuentra rápido"
+           }
+          },
+          {
+           "label": {
+            "pt": "Fila e stream",
+            "en": "Queue and stream",
+            "es": "Cola y stream"
+           },
+           "sub": {
+            "pt": "move o que aconteceu",
+            "en": "moves what happened",
+            "es": "mueve lo que pasó"
+           }
+          }
+         ],
+         "note": {
+          "pt": "O gargalo é guardar, copiar, buscar e mover informação",
+          "en": "The bottleneck is storing, copying, finding and moving information",
+          "es": "El cuello de botella es guardar, copiar, buscar y mover información"
+         }
+        },
+        {
+         "title": {
+          "pt": "Falha não é defeito",
+          "en": "A fault is not a failure",
+          "es": "Una falla no es un defecto"
+         },
+         "boxes": [
+          {
+           "label": {
+            "pt": "Hardware",
+            "en": "Hardware",
+            "es": "Hardware"
+           },
+           "sub": {
+            "pt": "disco, rede, energia",
+            "en": "disk, network, power",
+            "es": "disco, red, energía"
+           }
+          },
+          {
+           "label": {
+            "pt": "Software",
+            "en": "Software",
+            "es": "Software"
+           },
+           "sub": {
+            "pt": "bug e efeito cascata",
+            "en": "bugs and cascading effects",
+            "es": "bugs y efecto cascada"
+           }
+          },
+          {
+           "label": {
+            "pt": "Gente",
+            "en": "People",
+            "es": "Gente"
+           },
+           "sub": {
+            "pt": "configuração errada",
+            "en": "bad configuration",
+            "es": "configuración errada"
+           }
+          },
+          {
+           "label": {
+            "pt": "Tolerar e seguir",
+            "en": "Tolerate and carry on",
+            "es": "Tolerar y seguir"
+           },
+           "sub": {
+            "pt": "confiabilidade se projeta",
+            "en": "reliability is designed",
+            "es": "la confiabilidad se diseña"
+           }
+          }
+         ],
+         "note": {
+          "pt": "Falha: um componente para. Defeito: o sistema para de servir.",
+          "en": "Fault: one component stops. Failure: the system stops serving.",
+          "es": "Falla: un componente para. Defecto: el sistema deja de servir."
+         }
+        },
+        {
+         "title": {
+          "pt": "Escalável sob qual carga?",
+          "en": "Scalable under what load?",
+          "es": "¿Escalable bajo qué carga?"
+         },
+         "boxes": [
+          {
+           "label": {
+            "pt": "Publicar",
+            "en": "Posting",
+            "es": "Publicar"
+           },
+           "sub": {
+            "pt": "milhares por segundo",
+            "en": "thousands per second",
+            "es": "miles por segundo"
+           }
+          },
+          {
+           "label": {
+            "pt": "Ler a linha do tempo",
+            "en": "Reading the timeline",
+            "es": "Leer la línea de tiempo"
+           },
+           "sub": {
+            "pt": "centenas de milhares por segundo",
+            "en": "hundreds of thousands per second",
+            "es": "cientos de miles por segundo"
+           }
+          },
+          {
+           "label": {
+            "pt": "Parâmetro de carga",
+            "en": "Load parameter",
+            "es": "Parámetro de carga"
+           },
+           "sub": {
+            "pt": "nomeie antes de otimizar",
+            "en": "name it before optimizing",
+            "es": "nómbralo antes de optimizar"
+           }
+          }
+         ],
+         "note": {
+          "pt": "Escalabilidade não é um número: é a resposta ao crescimento da carga",
+          "en": "Scalability is not a number: it is the response to growing load",
+          "es": "La escalabilidad no es un número: es la respuesta al crecimiento de la carga"
+         }
+        },
+        {
+         "title": {
+          "pt": "Fan-out: pagar na leitura ou na escrita",
+          "en": "Fan-out: pay on read or on write",
+          "es": "Fan-out: pagar en la lectura o en la escritura"
+         },
+         "boxes": [
+          {
+           "label": {
+            "pt": "Montar na leitura",
+            "en": "Assemble on read",
+            "es": "Armar en la lectura"
+           },
+           "sub": {
+            "pt": "escrever barato, ler caro",
+            "en": "cheap writes, expensive reads",
+            "es": "escribir barato, leer caro"
+           }
+          },
+          {
+           "label": {
+            "pt": "Entregar na escrita",
+            "en": "Deliver on write",
+            "es": "Entregar en la escritura"
+           },
+           "sub": {
+            "pt": "ler é só abrir a caixa",
+            "en": "reading is just opening the box",
+            "es": "leer es solo abrir la caja"
+           }
+          },
+          {
+           "label": {
+            "pt": "Híbrido",
+            "en": "Hybrid",
+            "es": "Híbrido"
+           },
+           "sub": {
+            "pt": "conta gigante fica fora do fan-out",
+            "en": "giant accounts stay out of the fan-out",
+            "es": "la cuenta gigante queda fuera del fan-out"
+           }
+          }
+         ],
+         "note": {
+          "pt": "Uma publicação, milhões de seguidores: milhões de escritas",
+          "en": "One post, millions of followers: millions of writes",
+          "es": "Una publicación, millones de seguidores: millones de escrituras"
+         }
+        },
+        {
+         "title": {
+          "pt": "Percentis, não média",
+          "en": "Percentiles, not averages",
+          "es": "Percentiles, no promedio"
+         },
+         "boxes": [
+          {
+           "label": {
+            "pt": "p50",
+            "en": "p50",
+            "es": "p50"
+           },
+           "sub": {
+            "pt": "a experiência típica",
+            "en": "the typical experience",
+            "es": "la experiencia típica"
+           }
+          },
+          {
+           "label": {
+            "pt": "p95",
+            "en": "p95",
+            "es": "p95"
+           },
+           "sub": {
+            "pt": "um em cada vinte espera mais",
+            "en": "one in twenty waits longer",
+            "es": "uno de cada veinte espera más"
+           }
+          },
+          {
+           "label": {
+            "pt": "p99",
+            "en": "p99",
+            "es": "p99"
+           },
+           "sub": {
+            "pt": "a cauda lenta que o usuário sente",
+            "en": "the slow tail users feel",
+            "es": "la cola lenta que siente el usuario"
+           }
+          }
+         ],
+         "note": {
+          "pt": "Dez serviços em série: a tela espera o mais lento dos dez",
+          "en": "Ten services in series: the screen waits for the slowest of the ten",
+          "es": "Diez servicios en serie: la pantalla espera al más lento de los diez"
+         }
+        },
+        {
+         "title": {
+          "pt": "Manutenibilidade em três",
+          "en": "Maintainability in three",
+          "es": "Mantenibilidad en tres"
+         },
+         "boxes": [
+          {
+           "label": {
+            "pt": "Operabilidade",
+            "en": "Operability",
+            "es": "Operabilidad"
+           },
+           "sub": {
+            "pt": "fácil de operar e recuperar",
+            "en": "easy to operate and recover",
+            "es": "fácil de operar y recuperar"
+           }
+          },
+          {
+           "label": {
+            "pt": "Simplicidade",
+            "en": "Simplicity",
+            "es": "Simplicidad"
+           },
+           "sub": {
+            "pt": "sem complexidade acidental",
+            "en": "no accidental complexity",
+            "es": "sin complejidad accidental"
+           }
+          },
+          {
+           "label": {
+            "pt": "Evolutibilidade",
+            "en": "Evolvability",
+            "es": "Evolucionabilidad"
+           },
+           "sub": {
+            "pt": "fácil de mudar quando o requisito muda",
+            "en": "easy to change when requirements change",
+            "es": "fácil de cambiar cuando cambia el requisito"
+           }
+          }
+         ],
+         "note": {
+          "pt": "A maioria do custo é manter, por anos, com gente nova",
+          "en": "Most of the cost is maintaining, for years, with new people",
+          "es": "La mayoría del costo es mantener, por años, con gente nueva"
+         }
+        },
+        {
+         "title": {
+          "pt": "O mapa do capítulo",
+          "en": "The chapter map",
+          "es": "El mapa del capítulo"
+         },
+         "boxes": [
+          {
+           "label": {
+            "pt": "Confiável",
+            "en": "Reliable",
+            "es": "Confiable"
+           },
+           "sub": {
+            "pt": "quando algo falha",
+            "en": "when something fails",
+            "es": "cuando algo falla"
+           }
+          },
+          {
+           "label": {
+            "pt": "Escalável",
+            "en": "Scalable",
+            "es": "Escalable"
+           },
+           "sub": {
+            "pt": "sob carga nomeada",
+            "en": "under named load",
+            "es": "bajo carga nombrada"
+           }
+          },
+          {
+           "label": {
+            "pt": "Fácil de manter",
+            "en": "Maintainable",
+            "es": "Fácil de mantener"
+           },
+           "sub": {
+            "pt": "para quem vem depois",
+            "en": "for whoever comes next",
+            "es": "para quien viene después"
+           }
+          }
+         ],
+         "note": {
+          "pt": "Meça percentis, não médias",
+          "en": "Measure percentiles, not averages",
+          "es": "Mide percentiles, no promedios"
+         }
+        }
+       ],
+       "cues": {
+        "pt": [
+         {
+          "t": 0.0,
+          "scene": 0,
+          "who": "Rose",
+          "text": "Capítulo um de Designing Data-Intensive Applications, de Martin Kleppmann: aplicações confiáveis, escaláveis e fáceis de manter. Eu sou a Rose."
+         },
+         {
+          "t": 9.94,
+          "scene": 0,
+          "who": "Peter",
+          "text": "E eu sou o Peter. Sem rodeio: o capítulo inteiro cabe em três perguntas. O sistema continua funcionando quando algo falha? Aguenta crescer? E continua fácil de mudar daqui a um ano?"
+         },
+         {
+          "t": 22.53,
+          "scene": 0,
+          "who": "Rose",
+          "text": "Quem confunde essas três qualidades otimiza a coisa errada: compra máquina para um problema de operação, ou reescreve o que só precisava de um índice. Vamos uma por uma."
+         },
+         {
+          "t": 34.68,
+          "scene": 1,
+          "who": "Peter",
+          "text": "Primeiro, o cenário. Hoje a maioria das aplicações não é intensiva em computação, é intensiva em dados: o gargalo é guardar, copiar, buscar e mover informação."
+         },
+         {
+          "t": 45.82,
+          "scene": 1,
+          "who": "Rose",
+          "text": "E quase nenhum sistema usa uma ferramenta só. O banco de dados guarda, o cache lembra o que é quente, o índice encontra rápido, a fila e o stream movem o que aconteceu."
+         },
+         {
+          "t": 57.6,
+          "scene": 1,
+          "who": "Peter",
+          "text": "Pense numa loja: catálogo, pedidos, pagamentos, estoque, recomendação. Nenhuma peça sozinha é o sistema."
+         },
+         {
+          "t": 64.89,
+          "scene": 1,
+          "who": "Rose",
+          "text": "O trabalho do arquiteto é costurar essas peças e garantir que, juntas, elas se comportem como um sistema só, com as três qualidades do título do capítulo."
+         },
+         {
+          "t": 76.08,
+          "scene": 2,
+          "who": "Rose",
+          "text": "Confiabilidade é funcionar corretamente mesmo quando algo dá errado. Kleppmann separa falha de defeito: falha é um componente parar; defeito é o sistema inteiro parar de servir."
+         },
+         {
+          "t": 88.5,
+          "scene": 2,
+          "who": "Peter",
+          "text": "As falhas vêm de três lugares: hardware, que quebra; software, que tem bug e efeito cascata; e gente, que configura errado. Adivinha qual é a causa mais comum? Gente."
+         },
+         {
+          "t": 100.16,
+          "scene": 2,
+          "who": "Rose",
+          "text": "Por isso confiabilidade se projeta, não se torce: tolerar a falha de uma máquina sem cair, testar o caminho de erro, e deixar cada operação fácil de desfazer."
+         },
+         {
+          "t": 111.25,
+          "scene": 2,
+          "who": "Peter",
+          "text": "E um detalhe que muda tudo: sistema tolerante a falhas pode até provocar falhas de propósito, em teste, para provar que aguenta. Quem nunca testou a queda descobre no pior dia."
+         },
+         {
+          "t": 124.0,
+          "scene": 3,
+          "who": "Peter",
+          "text": "Segunda qualidade: escalabilidade. E aqui Kleppmann é cirúrgico: escalabilidade não é um número que o sistema tem. É como ele responde quando a carga cresce."
+         },
+         {
+          "t": 134.83,
+          "scene": 3,
+          "who": "Rose",
+          "text": "E carga precisa de parâmetro concreto: requisições por segundo, proporção de leitura e escrita, tamanho dos dados, quem são os usuários mais ativos."
+         },
+         {
+          "t": 145.03,
+          "scene": 3,
+          "who": "Peter",
+          "text": "O exemplo clássico do livro é a linha do tempo de uma rede social: publicar é raro, ler é o tempo todo. São milhares de publicações por segundo contra centenas de milhares de leituras."
+         },
+         {
+          "t": 157.72,
+          "scene": 3,
+          "who": "Rose",
+          "text": "Se você não nomeia o parâmetro, não sabe o que está escalando. Precisa escalar, sem número, é só ansiedade com nome bonito."
+         },
+         {
+          "t": 166.6,
+          "scene": 4,
+          "who": "Rose",
+          "text": "Com a carga nomeada, aparecem duas arquiteturas. Na primeira, ao abrir a linha do tempo, o sistema busca quem você segue e monta tudo na hora: escrever é barato, ler é caro."
+         },
+         {
+          "t": 178.65,
+          "scene": 4,
+          "who": "Peter",
+          "text": "Na segunda, ao publicar, o sistema já entrega a postagem na caixa de cada seguidor. Ler vira só abrir a caixa. Mas quem tem milhões de seguidores transforma uma publicação em milhões de escritas."
+         },
+         {
+          "t": 192.23,
+          "scene": 4,
+          "who": "Rose",
+          "text": "A saída real é híbrida: fan-out na escrita para quase todo mundo, e montagem na leitura só para as contas gigantes."
+         },
+         {
+          "t": 200.24,
+          "scene": 4,
+          "who": "Peter",
+          "text": "Repare no padrão do livro inteiro: não existe arquitetura certa, existe trade-off nomeado. Quem promete os dois lados de graça está escondendo a conta."
+         },
+         {
+          "t": 211.16,
+          "scene": 5,
+          "who": "Peter",
+          "text": "E desempenho, como se mede? Não pela média. A média esconde quem sofreu. Kleppmann manda olhar percentis: o p95, o p99."
+         },
+         {
+          "t": 220.7,
+          "scene": 5,
+          "who": "Rose",
+          "text": "Se o p99 é um segundo, um em cada cem pedidos espera um segundo ou mais. E quem mais faz pedidos é justamente o cliente mais valioso: a cauda lenta atinge quem você menos quer perder."
+         },
+         {
+          "t": 235.37,
+          "scene": 5,
+          "who": "Peter",
+          "text": "Pior: uma tela que chama dez serviços espera o mais lento dos dez. É a amplificação da cauda. Latência, no fundo, também é confiabilidade."
+         },
+         {
+          "t": 246.84,
+          "scene": 6,
+          "who": "Rose",
+          "text": "Terceira qualidade: manutenibilidade, que Kleppmann divide em três. Operabilidade: fácil de operar, monitorar e recuperar quando algo falha."
+         },
+         {
+          "t": 256.86,
+          "scene": 6,
+          "who": "Peter",
+          "text": "Simplicidade: fácil de entender, sem complexidade acidental, aquela que a gente mesmo inventou. E evolutibilidade: fácil de mudar quando o requisito muda, porque ele sempre muda."
+         },
+         {
+          "t": 269.6,
+          "scene": 6,
+          "who": "Rose",
+          "text": "A maioria do custo de um sistema não é construir. É manter, por anos, com gente nova entrando e o autor original já em outro projeto."
+         },
+         {
+          "t": 279.11,
+          "scene": 6,
+          "who": "Peter",
+          "text": "Sistema que só o autor entende já nasceu com prazo de validade. E prazo de validade, em software, sempre vence no pior momento."
+         },
+         {
+          "t": 288.6,
+          "scene": 7,
+          "who": "Peter",
+          "text": "Então fica o mapa do capítulo um: confiável quando algo falha, escalável sob uma carga que você nomeou, e fácil de manter por quem vem depois."
+         },
+         {
+          "t": 298.66,
+          "scene": 7,
+          "who": "Rose",
+          "text": "E o ensinamento que fica: escalabilidade não é um número, é a resposta do sistema a um parâmetro de carga que você precisa nomear antes de otimizar qualquer coisa."
+         },
+         {
+          "t": 310.2,
+          "scene": 7,
+          "who": "Peter",
+          "text": "No próximo capítulo, modelos de dados: relacional, documento ou grafo, e como a forma de acessar decide. Até lá, meça percentis, não médias."
+         }
+        ],
+        "en": [
+         {
+          "t": 0.0,
+          "scene": 0,
+          "who": "Rose",
+          "text": "Chapter one of Designing Data-Intensive Applications, by Martin Kleppmann: reliable, scalable, and maintainable applications. I'm Rose."
+         },
+         {
+          "t": 8.67,
+          "scene": 0,
+          "who": "Peter",
+          "text": "And I'm Peter. No detour: the whole chapter fits in three questions. Does the system keep working when something fails? Can it handle growth? And is it still easy to change a year from now?"
+         },
+         {
+          "t": 20.8,
+          "scene": 0,
+          "who": "Rose",
+          "text": "Mix up those three qualities and you optimize the wrong thing: you buy machines for an operations problem, or rewrite what only needed an index. Let's take them one by one."
+         },
+         {
+          "t": 32.24,
+          "scene": 1,
+          "who": "Peter",
+          "text": "First, the setting. Most applications today are not compute-intensive, they are data-intensive: the bottleneck is storing, copying, finding and moving information."
+         },
+         {
+          "t": 43.11,
+          "scene": 1,
+          "who": "Rose",
+          "text": "And almost no system uses a single tool. The database stores, the cache remembers what's hot, the index finds things fast, queues and streams move what happened."
+         },
+         {
+          "t": 53.86,
+          "scene": 1,
+          "who": "Peter",
+          "text": "Think of a shop: catalog, orders, payments, inventory, recommendations. No single piece is the system."
+         },
+         {
+          "t": 60.66,
+          "scene": 1,
+          "who": "Rose",
+          "text": "The architect's job is to stitch those pieces together so that, combined, they behave as one system, with the three qualities in the chapter's title."
+         },
+         {
+          "t": 71.0,
+          "scene": 2,
+          "who": "Rose",
+          "text": "Reliability means working correctly even when things go wrong. Kleppmann separates a fault from a failure: a fault is one component stopping; a failure is the whole system stopping serving users."
+         },
+         {
+          "t": 84.09,
+          "scene": 2,
+          "who": "Peter",
+          "text": "Faults come from three places: hardware, which breaks; software, which has bugs and cascading effects; and people, who misconfigure things. Guess which is the most common cause? People."
+         },
+         {
+          "t": 96.52,
+          "scene": 2,
+          "who": "Rose",
+          "text": "So reliability is designed, not hoped for: tolerate one machine failing without going down, test the error path, and make every operation easy to undo."
+         },
+         {
+          "t": 106.65,
+          "scene": 2,
+          "who": "Peter",
+          "text": "And one detail that changes everything: a fault-tolerant system can even trigger faults on purpose, in testing, to prove it holds. If you never tested the fall, you find out on the worst day."
+         },
+         {
+          "t": 119.88,
+          "scene": 3,
+          "who": "Peter",
+          "text": "Second quality: scalability. And here Kleppmann is surgical: scalability is not a number a system has. It is how the system responds when load grows."
+         },
+         {
+          "t": 129.91,
+          "scene": 3,
+          "who": "Rose",
+          "text": "And load needs a concrete parameter: requests per second, the read-to-write ratio, data size, who the most active users are."
+         },
+         {
+          "t": 138.26,
+          "scene": 3,
+          "who": "Peter",
+          "text": "The book's classic example is a social network timeline: posting is rare, reading is constant. Thousands of posts per second against hundreds of thousands of reads."
+         },
+         {
+          "t": 149.3,
+          "scene": 3,
+          "who": "Rose",
+          "text": "If you don't name the parameter, you don't know what you're scaling. It needs to scale, with no number attached, is just anxiety with a fancy name."
+         },
+         {
+          "t": 159.6,
+          "scene": 4,
+          "who": "Rose",
+          "text": "With the load named, two architectures appear. In the first, when you open your timeline, the system looks up who you follow and assembles everything on the spot: writing is cheap, reading is expensive."
+         },
+         {
+          "t": 172.81,
+          "scene": 4,
+          "who": "Peter",
+          "text": "In the second, when someone posts, the system delivers that post into every follower's inbox. Reading becomes just opening the box. But an account with millions of followers turns one post into millions of writes."
+         },
+         {
+          "t": 186.75,
+          "scene": 4,
+          "who": "Rose",
+          "text": "The real answer is hybrid: fan-out on write for almost everyone, and assemble on read only for the giant accounts."
+         },
+         {
+          "t": 194.21,
+          "scene": 4,
+          "who": "Peter",
+          "text": "Notice the pattern of the whole book: there is no right architecture, there is a named trade-off. Whoever promises both sides for free is hiding the bill."
+         },
+         {
+          "t": 204.68,
+          "scene": 5,
+          "who": "Peter",
+          "text": "And how do you measure performance? Not by the average. The average hides who suffered. Kleppmann tells you to look at percentiles: the p95, the p99."
+         },
+         {
+          "t": 215.24,
+          "scene": 5,
+          "who": "Rose",
+          "text": "If the p99 is one second, one in every hundred requests waits a second or more. And the users making the most requests are exactly your most valuable ones: the slow tail hits who you least want to lose."
+         },
+         {
+          "t": 229.56,
+          "scene": 5,
+          "who": "Peter",
+          "text": "Worse: a screen that calls ten services waits for the slowest of the ten. That is tail latency amplification. Deep down, latency is also reliability."
+         },
+         {
+          "t": 240.52,
+          "scene": 6,
+          "who": "Rose",
+          "text": "Third quality: maintainability, which Kleppmann splits into three. Operability: easy to operate, monitor and recover when something fails."
+         },
+         {
+          "t": 249.81,
+          "scene": 6,
+          "who": "Peter",
+          "text": "Simplicity: easy to understand, without accidental complexity, the kind we invent ourselves. And evolvability: easy to change when requirements change, because they always do."
+         },
+         {
+          "t": 261.59,
+          "scene": 6,
+          "who": "Rose",
+          "text": "Most of a system's cost is not building it. It is maintaining it, for years, with new people joining and the original author already on another project."
+         },
+         {
+          "t": 271.83,
+          "scene": 6,
+          "who": "Peter",
+          "text": "A system only its author understands is born with an expiration date. And expiration dates, in software, always come due at the worst moment."
+         },
+         {
+          "t": 281.72,
+          "scene": 7,
+          "who": "Peter",
+          "text": "So here is the map of chapter one: reliable when something fails, scalable under a load you have named, and maintainable by whoever comes next."
+         },
+         {
+          "t": 291.51,
+          "scene": 7,
+          "who": "Rose",
+          "text": "And the teaching that stays: scalability is not a number, it is the system's response to a load parameter you need to name before optimizing anything."
+         },
+         {
+          "t": 301.78,
+          "scene": 7,
+          "who": "Peter",
+          "text": "Next chapter, data models: relational, document or graph, and how the access pattern decides. Until then, measure percentiles, not averages."
+         }
+        ],
+        "es": [
+         {
+          "t": 0.0,
+          "scene": 0,
+          "who": "Rose",
+          "text": "Capítulo uno de Designing Data-Intensive Applications, de Martin Kleppmann: aplicaciones confiables, escalables y fáciles de mantener. Soy Rose."
+         },
+         {
+          "t": 9.59,
+          "scene": 0,
+          "who": "Peter",
+          "text": "Y yo soy Peter. Sin rodeos: el capítulo entero cabe en tres preguntas. ¿El sistema sigue funcionando cuando algo falla? ¿Aguanta crecer? ¿Y sigue siendo fácil de cambiar dentro de un año?"
+         },
+         {
+          "t": 22.05,
+          "scene": 0,
+          "who": "Rose",
+          "text": "Quien confunde esas tres cualidades optimiza lo equivocado: compra máquinas para un problema de operación, o reescribe lo que solo necesitaba un índice. Vamos una por una."
+         },
+         {
+          "t": 33.84,
+          "scene": 1,
+          "who": "Peter",
+          "text": "Primero, el escenario. Hoy la mayoría de las aplicaciones no es intensiva en computación, es intensiva en datos: el cuello de botella es guardar, copiar, buscar y mover información."
+         },
+         {
+          "t": 46.5,
+          "scene": 1,
+          "who": "Rose",
+          "text": "Y casi ningún sistema usa una sola herramienta. La base de datos guarda, la caché recuerda lo que está caliente, el índice encuentra rápido, la cola y el stream mueven lo que pasó."
+         },
+         {
+          "t": 59.08,
+          "scene": 1,
+          "who": "Peter",
+          "text": "Piensa en una tienda: catálogo, pedidos, pagos, inventario, recomendaciones. Ninguna pieza sola es el sistema."
+         },
+         {
+          "t": 66.77,
+          "scene": 1,
+          "who": "Rose",
+          "text": "El trabajo del arquitecto es coser esas piezas y garantizar que, juntas, se comporten como un solo sistema, con las tres cualidades del título del capítulo."
+         },
+         {
+          "t": 78.08,
+          "scene": 2,
+          "who": "Rose",
+          "text": "Confiabilidad es funcionar correctamente incluso cuando algo sale mal. Kleppmann separa falla de defecto: falla es que un componente pare; defecto es que el sistema entero deje de servir."
+         },
+         {
+          "t": 91.21,
+          "scene": 2,
+          "who": "Peter",
+          "text": "Las fallas vienen de tres lugares: hardware, que se rompe; software, que tiene bugs y efecto cascada; y gente, que configura mal. ¿Adivina cuál es la causa más común? La gente."
+         },
+         {
+          "t": 103.58,
+          "scene": 2,
+          "who": "Rose",
+          "text": "Por eso la confiabilidad se diseña, no se desea: tolerar la falla de una máquina sin caer, probar el camino de error, y dejar cada operación fácil de deshacer."
+         },
+         {
+          "t": 114.74,
+          "scene": 2,
+          "who": "Peter",
+          "text": "Y un detalle que lo cambia todo: un sistema tolerante a fallas puede hasta provocar fallas a propósito, en pruebas, para demostrar que aguanta. Quien nunca probó la caída lo descubre el peor día."
+         },
+         {
+          "t": 128.84,
+          "scene": 3,
+          "who": "Peter",
+          "text": "Segunda cualidad: escalabilidad. Y aquí Kleppmann es quirúrgico: la escalabilidad no es un número que el sistema tiene. Es cómo responde cuando la carga crece."
+         },
+         {
+          "t": 139.81,
+          "scene": 3,
+          "who": "Rose",
+          "text": "Y la carga necesita un parámetro concreto: solicitudes por segundo, proporción de lectura y escritura, tamaño de los datos, quiénes son los usuarios más activos."
+         },
+         {
+          "t": 150.93,
+          "scene": 3,
+          "who": "Peter",
+          "text": "El ejemplo clásico del libro es la línea de tiempo de una red social: publicar es raro, leer es todo el tiempo. Son miles de publicaciones por segundo contra cientos de miles de lecturas."
+         },
+         {
+          "t": 163.83,
+          "scene": 3,
+          "who": "Rose",
+          "text": "Si no nombras el parámetro, no sabes qué estás escalando. Necesita escalar, sin número, es solo ansiedad con nombre bonito."
+         },
+         {
+          "t": 172.72,
+          "scene": 4,
+          "who": "Rose",
+          "text": "Con la carga nombrada, aparecen dos arquitecturas. En la primera, al abrir la línea de tiempo, el sistema busca a quién sigues y arma todo en el momento: escribir es barato, leer es caro."
+         },
+         {
+          "t": 185.86,
+          "scene": 4,
+          "who": "Peter",
+          "text": "En la segunda, al publicar, el sistema ya entrega la publicación en la caja de cada seguidor. Leer se vuelve solo abrir la caja. Pero quien tiene millones de seguidores transforma una publicación en millones de escrituras."
+         },
+         {
+          "t": 201.47,
+          "scene": 4,
+          "who": "Rose",
+          "text": "La salida real es híbrida: fan-out en la escritura para casi todos, y armado en la lectura solo para las cuentas gigantes."
+         },
+         {
+          "t": 210.04,
+          "scene": 4,
+          "who": "Peter",
+          "text": "Observa el patrón del libro entero: no existe arquitectura correcta, existe un trade-off nombrado. Quien promete los dos lados gratis está escondiendo la cuenta."
+         },
+         {
+          "t": 221.76,
+          "scene": 5,
+          "who": "Peter",
+          "text": "¿Y el rendimiento, cómo se mide? No por el promedio. El promedio esconde a quien sufrió. Kleppmann manda mirar percentiles: el p95, el p99."
+         },
+         {
+          "t": 231.94,
+          "scene": 5,
+          "who": "Rose",
+          "text": "Si el p99 es un segundo, uno de cada cien pedidos espera un segundo o más. Y quien más pedidos hace es justamente el cliente más valioso: la cola lenta alcanza a quien menos quieres perder."
+         },
+         {
+          "t": 245.78,
+          "scene": 5,
+          "who": "Peter",
+          "text": "Peor: una pantalla que llama a diez servicios espera al más lento de los diez. Es la amplificación de la cola. La latencia, en el fondo, también es confiabilidad."
+         },
+         {
+          "t": 258.04,
+          "scene": 6,
+          "who": "Rose",
+          "text": "Tercera cualidad: mantenibilidad, que Kleppmann divide en tres. Operabilidad: fácil de operar, monitorear y recuperar cuando algo falla."
+         },
+         {
+          "t": 267.46,
+          "scene": 6,
+          "who": "Peter",
+          "text": "Simplicidad: fácil de entender, sin complejidad accidental, esa que inventamos nosotros mismos. Y evolucionabilidad: fácil de cambiar cuando el requisito cambia, porque siempre cambia."
+         },
+         {
+          "t": 280.2,
+          "scene": 6,
+          "who": "Rose",
+          "text": "La mayoría del costo de un sistema no es construirlo. Es mantenerlo, por años, con gente nueva entrando y el autor original ya en otro proyecto."
+         },
+         {
+          "t": 290.17,
+          "scene": 6,
+          "who": "Peter",
+          "text": "Un sistema que solo entiende su autor ya nació con fecha de vencimiento. Y la fecha de vencimiento, en software, siempre llega en el peor momento."
+         },
+         {
+          "t": 300.68,
+          "scene": 7,
+          "who": "Peter",
+          "text": "Entonces queda el mapa del capítulo uno: confiable cuando algo falla, escalable bajo una carga que nombraste, y fácil de mantener por quien viene después."
+         },
+         {
+          "t": 311.05,
+          "scene": 7,
+          "who": "Rose",
+          "text": "Y la enseñanza que queda: la escalabilidad no es un número, es la respuesta del sistema a un parámetro de carga que necesitas nombrar antes de optimizar cualquier cosa."
+         },
+         {
+          "t": 322.35,
+          "scene": 7,
+          "who": "Peter",
+          "text": "En el próximo capítulo, modelos de datos: relacional, documento o grafo, y cómo la forma de acceso decide. Hasta entonces, mide percentiles, no promedios."
+         }
+        ]
+       }
+      },
+      {
+       "id": "nexus-cap-01",
+       "book": 50,
+       "chapter": 1,
+       "title": {
+        "en": "What is information?",
+        "es": "¿Qué es la información?",
+        "pt": "O que é informação?"
+       },
+       "duration": {
+        "pt": "5:45",
+        "en": "5:33",
+        "es": "5:55"
+       },
+       "durationSecs": {
+        "pt": 344.74,
+        "en": 332.82,
+        "es": 355.42
+       },
+       "src": {
+        "pt": "assets/videocast/nexus-cap-01-pt.mp3",
+        "en": "assets/videocast/nexus-cap-01-en.mp3",
+        "es": "assets/videocast/nexus-cap-01-es.mp3"
+       },
+       "scenes": [
+        {
+         "boxes": [
+          {
+           "label": {
+            "en": "Information",
+            "es": "Información",
+            "pt": "Informação"
+           },
+           "sub": {
+            "en": "connects points",
+            "es": "conecta puntos",
+            "pt": "conecta pontos"
+           }
+          },
+          {
+           "label": {
+            "en": "Truth",
+            "es": "Verdad",
+            "pt": "Verdade"
+           },
+           "sub": {
+            "en": "describes facts",
+            "es": "describe hechos",
+            "pt": "descreve fatos"
+           }
+          },
+          {
+           "label": {
+            "en": "Order",
+            "es": "Orden",
+            "pt": "Ordem"
+           },
+           "sub": {
+            "en": "coordinates people",
+            "es": "coordina gente",
+            "pt": "coordena gente"
+           }
+          }
+         ],
+         "note": {
+          "en": "Nexus · Chapter 1 · Yuval Noah Harari",
+          "es": "Nexus · Capítulo 1 · Yuval Noah Harari",
+          "pt": "Nexus · Capítulo 1 · Yuval Noah Harari"
+         },
+         "title": {
+          "en": "Information is not truth",
+          "es": "La información no es la verdad",
+          "pt": "Informação não é verdade"
+         }
+        },
+        {
+         "boxes": [
+          {
+           "label": {
+            "en": "More information",
+            "es": "Más información",
+            "pt": "Mais informação"
+           },
+           "sub": {
+            "en": "flowing freely",
+            "es": "fluyendo libre",
+            "pt": "fluindo livre"
+           }
+          },
+          {
+           "label": {
+            "en": "More truth",
+            "es": "Más verdad",
+            "pt": "Mais verdade"
+           },
+           "sub": {
+            "en": "errors self-correct?",
+            "es": "¿los errores se corrigen? ",
+            "pt": "erros se corrigem?"
+           }
+          },
+          {
+           "label": {
+            "en": "More wisdom",
+            "es": "Más sabiduría",
+            "pt": "Mais sabedoria"
+           },
+           "sub": {
+            "en": "not always",
+            "es": "no siempre",
+            "pt": "nem sempre"
+           }
+          }
+         ],
+         "note": {
+          "en": "A bigger network also spreads illusion at scale",
+          "es": "Una red mayor también difunde ilusión a escala",
+          "pt": "Rede maior também espalha ilusão em escala"
+         },
+         "title": {
+          "en": "The naive view",
+          "es": "La visión ingenua",
+          "pt": "A visão ingênua"
+         }
+        },
+        {
+         "boxes": [
+          {
+           "label": {
+            "en": "Information",
+            "es": "Información",
+            "pt": "Informação"
+           },
+           "sub": {
+            "en": "just a weapon?",
+            "es": "¿solo un arma?",
+            "pt": "só uma arma?"
+           }
+          },
+          {
+           "label": {
+            "en": "Power",
+            "es": "Poder",
+            "pt": "Poder"
+           },
+           "sub": {
+            "en": "the only fact?",
+            "es": "¿el único hecho?",
+            "pt": "o único fato?"
+           }
+          },
+          {
+           "label": {
+            "en": "Cynicism",
+            "es": "Cinismo",
+            "pt": "Cinismo"
+           },
+           "sub": {
+            "en": "nobody believes anything",
+            "es": "nadie cree en nada",
+            "pt": "ninguém acredita em nada"
+           }
+          }
+         ],
+         "note": {
+          "en": "Neither an innocent mirror nor just a weapon",
+          "es": "Ni espejo inocente ni arma y nada más",
+          "pt": "Nem espelho inocente, nem arma e nada mais"
+         },
+         "title": {
+          "en": "The populist view",
+          "es": "La visión populista",
+          "pt": "A visão populista"
+         }
+        },
+        {
+         "boxes": [
+          {
+           "label": {
+            "en": "Points",
+            "es": "Puntos",
+            "pt": "Pontos"
+           },
+           "sub": {
+            "en": "cells, people, machines",
+            "es": "células, personas, máquinas",
+            "pt": "células, pessoas, máquinas"
+           }
+          },
+          {
+           "label": {
+            "en": "Connection",
+            "es": "Conexión",
+            "pt": "Conexão"
+           },
+           "sub": {
+            "en": "genes, music, stories",
+            "es": "genes, música, historias",
+            "pt": "genes, música, histórias"
+           }
+          },
+          {
+           "label": {
+            "en": "Network",
+            "es": "Red",
+            "pt": "Rede"
+           },
+           "sub": {
+            "en": "coordination at scale",
+            "es": "coordinación a escala",
+            "pt": "coordenação em escala"
+           }
+          },
+          {
+           "label": {
+            "en": "New reality",
+            "es": "Realidad nueva",
+            "pt": "Realidade nova"
+           },
+           "sub": {
+            "en": "organism, group, nation",
+            "es": "organismo, grupo, nación",
+            "pt": "organismo, grupo, nação"
+           }
+          }
+         ],
+         "note": {
+          "en": "Social glue, not a photograph of the world",
+          "es": "Pegamento social, no fotografía del mundo",
+          "pt": "Cola social, não fotografia do mundo"
+         },
+         "title": {
+          "en": "Information connects",
+          "es": "La información conecta",
+          "pt": "Informação conecta"
+         }
+        },
+        {
+         "boxes": [
+          {
+           "label": {
+            "en": "Money",
+            "es": "Dinero",
+            "pt": "Dinheiro"
+           },
+           "sub": {
+            "en": "paper that holds value",
+            "es": "papel que vale",
+            "pt": "papel que vale"
+           }
+          },
+          {
+           "label": {
+            "en": "Nation",
+            "es": "Nación",
+            "pt": "Nação"
+           },
+           "sub": {
+            "en": "strangers who recognize each other",
+            "es": "extraños que se reconocen",
+            "pt": "estranhos que se reconhecem"
+           }
+          },
+          {
+           "label": {
+            "en": "Law",
+            "es": "Ley",
+            "pt": "Lei"
+           },
+           "sub": {
+            "en": "a rule everyone believes in",
+            "es": "regla creída por todos",
+            "pt": "regra acreditada por todos"
+           }
+          },
+          {
+           "label": {
+            "en": "Company",
+            "es": "Empresa",
+            "pt": "Empresa"
+           },
+           "sub": {
+            "en": "exists in the agreement",
+            "es": "existe en el acuerdo",
+            "pt": "existe no acordo"
+           }
+          }
+         ],
+         "note": {
+          "en": "They exist only because many people believe at the same time",
+          "es": "Solo existen porque mucha gente cree al mismo tiempo",
+          "pt": "Só existem porque muita gente acredita ao mesmo tempo"
+         },
+         "title": {
+          "en": "Intersubjective realities",
+          "es": "Realidades intersubjetivas",
+          "pt": "Realidades intersubjetivas"
+         }
+        },
+        {
+         "boxes": [
+          {
+           "label": {
+            "en": "Moon landing",
+            "es": "Alunizaje",
+            "pt": "Pouso na Lua"
+           },
+           "sub": {
+            "en": "a fact that connected the planet",
+            "es": "hecho que conectó el planeta",
+            "pt": "fato que conectou o planeta"
+           }
+          },
+          {
+           "label": {
+            "en": "Conspiracy",
+            "es": "Conspiración",
+            "pt": "Conspiração"
+           },
+           "sub": {
+            "en": "fiction that also connects",
+            "es": "ficción que también conecta",
+            "pt": "ficção que também conecta"
+           }
+          },
+          {
+           "label": {
+            "en": "Simplification",
+            "es": "Simplificación",
+            "pt": "Simplificação"
+           },
+           "sub": {
+            "en": "every picture leaves almost everything out",
+            "es": "todo retrato deja casi todo fuera",
+            "pt": "todo retrato deixa quase tudo fora"
+           }
+          }
+         ],
+         "note": {
+          "en": "The network alone does not tell fact from useful fiction",
+          "es": "La red sola no distingue hecho de ficción útil",
+          "pt": "A rede não distingue sozinha fato de ficção útil"
+         },
+         "title": {
+          "en": "Representing is one way to connect",
+          "es": "Representar es una forma de conectar",
+          "pt": "Representar é um jeito de conectar"
+         }
+        },
+        {
+         "boxes": [
+          {
+           "label": {
+            "en": "Truth",
+            "es": "Verdad",
+            "pt": "Verdade"
+           },
+           "sub": {
+            "en": "rare, slow and costly",
+            "es": "rara, lenta y cara",
+            "pt": "rara, lenta e cara"
+           }
+          },
+          {
+           "label": {
+            "en": "Order",
+            "es": "Orden",
+            "pt": "Ordem"
+           },
+           "sub": {
+            "en": "fast and mass-produced",
+            "es": "rápido y en masa",
+            "pt": "rápida e em massa"
+           }
+          },
+          {
+           "label": {
+            "en": "Correction",
+            "es": "Corrección",
+            "pt": "Correção"
+           },
+           "sub": {
+            "en": "must be built",
+            "es": "hay que construirla",
+            "pt": "precisa ser construída"
+           }
+          }
+         ],
+         "note": {
+          "en": "Networks trade truth for order",
+          "es": "Las redes cambian verdad por orden",
+          "pt": "Redes trocam verdade por ordem"
+         },
+         "title": {
+          "en": "Truth or order?",
+          "es": "¿Verdad u orden?",
+          "pt": "Verdade ou ordem?"
+         }
+        },
+        {
+         "boxes": [
+          {
+           "label": {
+            "en": "Connects",
+            "es": "Conecta",
+            "pt": "Conecta"
+           },
+           "sub": {
+            "en": "points in a network",
+            "es": "puntos de una red",
+            "pt": "pontos de uma rede"
+           }
+          },
+          {
+           "label": {
+            "en": "Creates reality",
+            "es": "Crea realidad",
+            "pt": "Cria realidade"
+           },
+           "sub": {
+            "en": "stories, money, laws",
+            "es": "historias, monedas, leyes",
+            "pt": "histórias, moedas, leis"
+           }
+          },
+          {
+           "label": {
+            "en": "Sometimes, truth",
+            "es": "A veces, verdad",
+            "pt": "Às vezes, verdade"
+           },
+           "sub": {
+            "en": "only with effort and correction",
+            "es": "solo con esfuerzo y corrección",
+            "pt": "só com esforço e correção"
+           }
+          }
+         ],
+         "note": {
+          "en": "Information is not truth: it is connection",
+          "es": "La información no es la verdad: es conexión",
+          "pt": "Informação não é verdade: é conexão"
+         },
+         "title": {
+          "en": "The chapter map",
+          "es": "El mapa del capítulo",
+          "pt": "O mapa do capítulo"
+         }
+        }
+       ],
+       "cues": {
+        "pt": [
+         {
+          "t": 0.0,
+          "scene": 0,
+          "who": "Rose",
+          "text": "Capítulo um de Nexus, de Yuval Noah Harari: o que é informação? Eu sou a Rose."
+         },
+         {
+          "t": 6.22,
+          "scene": 0,
+          "who": "Peter",
+          "text": "E eu sou o Peter. Direto ao ponto: a resposta do capítulo desmonta uma ideia que quase todo mundo carrega, a de que informação é sinônimo de verdade."
+         },
+         {
+          "t": 17.08,
+          "scene": 0,
+          "who": "Rose",
+          "text": "Não é. Informação é aquilo que conecta os pontos de uma rede e, ao conectar, cria realidades novas: uma história, uma moeda, uma lei, uma nação."
+         },
+         {
+          "t": 28.74,
+          "scene": 1,
+          "who": "Peter",
+          "text": "Harari começa pela visão ingênua da informação: mais informação leva a mais verdade, mais verdade leva a sabedoria, e sabedoria leva a poder bem usado."
+         },
+         {
+          "t": 39.92,
+          "scene": 1,
+          "who": "Rose",
+          "text": "É a fé de que basta deixar a informação fluir livremente que os erros se corrigem sozinhos e a humanidade fica mais sábia. Soa bonito. A história discorda."
+         },
+         {
+          "t": 51.46,
+          "scene": 1,
+          "who": "Peter",
+          "text": "Caças às bruxas, propagandas de guerra e teorias da conspiração também são redes de informação funcionando a todo vapor, conectando milhões de pessoas em torno de algo falso."
+         },
+         {
+          "t": 62.92,
+          "scene": 1,
+          "who": "Rose",
+          "text": "Se informação fosse verdade por natureza, uma rede maior seria sempre uma rede mais sábia. Não é o que acontece: rede grande também espalha ilusão em escala."
+         },
+         {
+          "t": 74.42,
+          "scene": 2,
+          "who": "Rose",
+          "text": "A segunda visão é a populista: se a informação não é verdade, então ela é só uma arma. Não existe fato, só existe poder, e quem fala em verdade está defendendo o próprio grupo."
+         },
+         {
+          "t": 87.52,
+          "scene": 2,
+          "who": "Peter",
+          "text": "Harari também rejeita essa saída. Dizer que tudo é poder parece esperto, mas destrói a confiança em qualquer instituição que tente corrigir erros, da ciência à imprensa."
+         },
+         {
+          "t": 99.06,
+          "scene": 2,
+          "who": "Rose",
+          "text": "E quando ninguém acredita em nada, quem ganha não é o povo: é o líder carismático ou o algoritmo que promete enxergar por você. Cinismo também é uma forma de obediência."
+         },
+         {
+          "t": 111.4,
+          "scene": 2,
+          "who": "Peter",
+          "text": "Então nem espelho inocente da realidade, nem arma e nada mais. A pergunta certa muda: se informação não é isso, o que ela faz de verdade?"
+         },
+         {
+          "t": 121.82,
+          "scene": 3,
+          "who": "Peter",
+          "text": "A resposta de Harari: informação conecta pontos diferentes numa rede e cria realidades novas. Conectar é a função principal; representar fatos é só um dos jeitos de conectar."
+         },
+         {
+          "t": 135.08,
+          "scene": 3,
+          "who": "Rose",
+          "text": "O exemplo dele vem da biologia: genes são informação porque conectam células e criam um organismo. Ninguém pergunta se os genes da zebra representam a realidade melhor que os do leão."
+         },
+         {
+          "t": 148.06,
+          "scene": 3,
+          "who": "Peter",
+          "text": "Com humanos é igual. Uma sinfonia não descreve fato nenhum, mas sincroniza as emoções de milhares de pessoas ao mesmo tempo. Um hino conecta uma multidão inteira."
+         },
+         {
+          "t": 159.56,
+          "scene": 3,
+          "who": "Rose",
+          "text": "Repare: nos três casos, a informação funciona quando produz ligação e coordenação, não quando acerta um retrato do mundo. É cola social, não fotografia."
+         },
+         {
+          "t": 170.86,
+          "scene": 4,
+          "who": "Rose",
+          "text": "E dessa cola nascem as realidades intersubjetivas: coisas que só existem porque muita gente acredita nelas ao mesmo tempo. Dinheiro é o exemplo perfeito."
+         },
+         {
+          "t": 181.72,
+          "scene": 4,
+          "who": "Peter",
+          "text": "Uma nota de cem reais é papel pintado. Ela vale porque milhões de estranhos confiam que ela vale, e essa confiança compartilhada move a economia inteira."
+         },
+         {
+          "t": 192.66,
+          "scene": 4,
+          "who": "Rose",
+          "text": "Nação, empresa, lei, fronteira, direitos: nada disso se toca com a mão, mas tudo isso decide onde você mora, o que você pode fazer e até se você vive ou morre."
+         },
+         {
+          "t": 204.76,
+          "scene": 4,
+          "who": "Peter",
+          "text": "Por isso Harari diz que humanos dominaram o planeta: não por força nem por inteligência individual, mas porque nossas redes de informação conectam estranhos em escala gigante."
+         },
+         {
+          "t": 216.94,
+          "scene": 5,
+          "who": "Peter",
+          "text": "Representar a realidade continua importando, mas é só um caminho entre outros. Quando seiscentas milhões de pessoas assistiram juntas ao pouso na Lua, o fato conectou o planeta."
+         },
+         {
+          "t": 229.76,
+          "scene": 5,
+          "who": "Rose",
+          "text": "Só que a teoria de que o pouso foi encenado também conecta: cria grupo, identidade e inimigo comum. A rede não distingue sozinha o que é fato do que é ficção útil."
+         },
+         {
+          "t": 241.26,
+          "scene": 5,
+          "who": "Peter",
+          "text": "E mesmo a representação honesta simplifica: dizer dez mil soldados apaga quantos estão doentes, cansados ou com medo. Todo retrato da realidade deixa quase tudo de fora."
+         },
+         {
+          "t": 253.72,
+          "scene": 5,
+          "who": "Rose",
+          "text": "Ou seja, verdade é um tipo especial e caro de informação. A maior parte do que circula numa rede nunca teve a função de ser verdade: teve a função de ligar gente."
+         },
+         {
+          "t": 265.26,
+          "scene": 6,
+          "who": "Rose",
+          "text": "Aqui está a troca central do capítulo: redes humanas trocam verdade por ordem. Verdade é rara, lenta e cara de produzir. Ordem é o que permite cooperar amanhã de manhã."
+         },
+         {
+          "t": 277.64,
+          "scene": 6,
+          "who": "Peter",
+          "text": "Uma história simples, mesmo imprecisa, coordena milhões de pessoas hoje. Uma verdade complexa, cheia de ressalvas, pode não coordenar ninguém. A rede escolhe o que conecta."
+         },
+         {
+          "t": 290.06,
+          "scene": 6,
+          "who": "Rose",
+          "text": "Isso não é defeito de um grupo ou de uma época: é a física das redes. Quem quer verdade dentro de uma rede precisa construir mecanismos de correção, porque ela não vem de graça."
+         },
+         {
+          "t": 301.56,
+          "scene": 6,
+          "who": "Peter",
+          "text": "Guarde essa frase para o resto do livro: o problema não é a rede errar. É a rede não ter como perceber e corrigir o próprio erro."
+         },
+         {
+          "t": 311.26,
+          "scene": 7,
+          "who": "Peter",
+          "text": "Então fica o mapa do capítulo um: informação conecta pontos, cria realidades compartilhadas e só às vezes, com esforço, produz verdade."
+         },
+         {
+          "t": 321.4,
+          "scene": 7,
+          "who": "Rose",
+          "text": "E o ensinamento que fica: informação não é verdade, é conexão. Redes vencem quando conectam muita gente, não quando acertam os fatos."
+         },
+         {
+          "t": 330.82,
+          "scene": 7,
+          "who": "Peter",
+          "text": "No próximo capítulo, histórias: como narrativas deram aos humanos conexões ilimitadas. Até lá, diante de qualquer notícia, pergunte: isto é verdade, e o que isto está tentando conectar?"
+         }
+        ],
+        "en": [
+         {
+          "t": 0.0,
+          "scene": 0,
+          "who": "Rose",
+          "text": "Chapter one of Nexus, by Yuval Noah Harari: what is information? I'm Rose."
+         },
+         {
+          "t": 6.18,
+          "scene": 0,
+          "who": "Peter",
+          "text": "And I'm Peter. Straight to the point: the chapter's answer dismantles an idea almost everyone carries, that information is a synonym for truth."
+         },
+         {
+          "t": 15.64,
+          "scene": 0,
+          "who": "Rose",
+          "text": "It isn't. Information is what connects the points in a network and, by connecting them, creates new realities: a story, a currency, a law, a nation."
+         },
+         {
+          "t": 26.58,
+          "scene": 1,
+          "who": "Peter",
+          "text": "Harari starts with the naive view of information: more information leads to more truth, more truth leads to wisdom, and wisdom leads to power well used."
+         },
+         {
+          "t": 37.84,
+          "scene": 1,
+          "who": "Rose",
+          "text": "It is the faith that if we just let information flow freely, errors will correct themselves and humanity will grow wiser. It sounds beautiful. History disagrees."
+         },
+         {
+          "t": 49.26,
+          "scene": 1,
+          "who": "Peter",
+          "text": "Witch hunts, war propaganda and conspiracy theories are also information networks running at full steam, connecting millions of people around something false."
+         },
+         {
+          "t": 59.6,
+          "scene": 1,
+          "who": "Rose",
+          "text": "If information were truth by nature, a bigger network would always be a wiser network. That is not what happens: a big network also spreads illusion at scale."
+         },
+         {
+          "t": 70.46,
+          "scene": 2,
+          "who": "Rose",
+          "text": "The second view is the populist one: if information is not truth, then it is just a weapon. There is no fact, only power, and whoever speaks of truth is defending their own group."
+         },
+         {
+          "t": 83.28,
+          "scene": 2,
+          "who": "Peter",
+          "text": "Harari rejects that way out too. Saying everything is power sounds clever, but it destroys trust in any institution that tries to correct errors, from science to the press."
+         },
+         {
+          "t": 94.66,
+          "scene": 2,
+          "who": "Rose",
+          "text": "And when nobody believes anything, the winner is not the people: it is the charismatic leader or the algorithm that promises to see for you. Cynicism is also a form of obedience."
+         },
+         {
+          "t": 106.0,
+          "scene": 2,
+          "who": "Peter",
+          "text": "So, neither an innocent mirror of reality nor a weapon and nothing more. The right question changes: if information is not that, what does it actually do?"
+         },
+         {
+          "t": 117.98,
+          "scene": 3,
+          "who": "Peter",
+          "text": "Harari's answer: information connects different points into a network and creates new realities. Connecting is the main function; representing facts is just one way of connecting."
+         },
+         {
+          "t": 130.28,
+          "scene": 3,
+          "who": "Rose",
+          "text": "His example comes from biology: genes are information because they connect cells and create an organism. Nobody asks whether a zebra's genes represent reality better than a lion's."
+         },
+         {
+          "t": 141.82,
+          "scene": 3,
+          "who": "Peter",
+          "text": "With humans it is the same. A symphony describes no fact at all, but it synchronizes the emotions of thousands of people at once. An anthem connects an entire crowd."
+         },
+         {
+          "t": 153.48,
+          "scene": 3,
+          "who": "Rose",
+          "text": "Notice: in all three cases, information works when it produces bonding and coordination, not when it gets a picture of the world right. It is social glue, not a photograph."
+         },
+         {
+          "t": 165.18,
+          "scene": 4,
+          "who": "Rose",
+          "text": "And from that glue, intersubjective realities are born: things that exist only because many people believe in them at the same time. Money is the perfect example."
+         },
+         {
+          "t": 175.52,
+          "scene": 4,
+          "who": "Peter",
+          "text": "A hundred-dollar bill is painted paper. It holds value because millions of strangers trust that it holds value, and that shared trust moves the entire economy."
+         },
+         {
+          "t": 185.86,
+          "scene": 4,
+          "who": "Rose",
+          "text": "Nation, company, law, border, rights: none of it can be touched, but all of it decides where you live, what you may do, and even whether you live or die."
+         },
+         {
+          "t": 196.6,
+          "scene": 4,
+          "who": "Peter",
+          "text": "That is why Harari says humans came to dominate the planet: not through strength or individual intelligence, but because our information networks connect strangers at a giant scale."
+         },
+         {
+          "t": 207.94,
+          "scene": 5,
+          "who": "Peter",
+          "text": "Representing reality still matters, but it is only one path among others. When six hundred million people watched the Moon landing together, the fact connected the planet."
+         },
+         {
+          "t": 219.08,
+          "scene": 5,
+          "who": "Rose",
+          "text": "Yet the theory that the landing was staged also connects: it creates a group, an identity and a common enemy. The network alone does not distinguish fact from useful fiction."
+         },
+         {
+          "t": 230.46,
+          "scene": 5,
+          "who": "Peter",
+          "text": "And even honest representation simplifies: saying ten thousand soldiers erases how many are sick, tired or afraid. Every picture of reality leaves almost everything out."
+         },
+         {
+          "t": 242.72,
+          "scene": 5,
+          "who": "Rose",
+          "text": "In other words, truth is a special and costly kind of information. Most of what circulates in a network was never meant to be truth: it was meant to bind people."
+         },
+         {
+          "t": 253.3,
+          "scene": 6,
+          "who": "Rose",
+          "text": "Here is the chapter's central trade: human networks trade truth for order. Truth is rare, slow and costly to produce. Order is what lets us cooperate tomorrow morning."
+         },
+         {
+          "t": 265.68,
+          "scene": 6,
+          "who": "Peter",
+          "text": "A simple story, even an imprecise one, coordinates millions of people today. A complex truth, full of caveats, may coordinate nobody. The network chooses what connects."
+         },
+         {
+          "t": 278.06,
+          "scene": 6,
+          "who": "Rose",
+          "text": "This is not a flaw of one group or one era: it is the physics of networks. Whoever wants truth inside a network must build correction mechanisms, because it does not come for free."
+         },
+         {
+          "t": 290.16,
+          "scene": 6,
+          "who": "Peter",
+          "text": "Keep this sentence for the rest of the book: the problem is not that the network errs. It is the network having no way to notice and correct its own error."
+         },
+         {
+          "t": 300.3,
+          "scene": 7,
+          "who": "Peter",
+          "text": "So here is the map of chapter one: information connects points, creates shared realities and only sometimes, with effort, produces truth."
+         },
+         {
+          "t": 310.32,
+          "scene": 7,
+          "who": "Rose",
+          "text": "And the teaching that stays: information is not truth, it is connection. Networks win when they connect many people, not when they get the facts right."
+         },
+         {
+          "t": 319.74,
+          "scene": 7,
+          "who": "Peter",
+          "text": "Next chapter, stories: how narratives gave humans unlimited connections. Until then, facing any piece of news, ask: is this true, and what is it trying to connect?"
+         }
+        ],
+        "es": [
+         {
+          "t": 0.0,
+          "scene": 0,
+          "who": "Rose",
+          "text": "Capítulo uno de Nexus, de Yuval Noah Harari: ¿qué es la información? Soy Rose."
+         },
+         {
+          "t": 6.18,
+          "scene": 0,
+          "who": "Peter",
+          "text": "Y yo soy Peter. Directo al punto: la respuesta del capítulo desmonta una idea que casi todos cargamos, que información es sinónimo de verdad."
+         },
+         {
+          "t": 16.6,
+          "scene": 0,
+          "who": "Rose",
+          "text": "No lo es. La información es lo que conecta los puntos de una red y, al conectarlos, crea realidades nuevas: una historia, una moneda, una ley, una nación."
+         },
+         {
+          "t": 28.98,
+          "scene": 1,
+          "who": "Peter",
+          "text": "Harari empieza por la visión ingenua de la información: más información lleva a más verdad, más verdad lleva a sabiduría, y la sabiduría lleva a un poder bien usado."
+         },
+         {
+          "t": 40.56,
+          "scene": 1,
+          "who": "Rose",
+          "text": "Es la fe de que basta dejar que la información fluya libremente para que los errores se corrijan solos y la humanidad se vuelva más sabia. Suena bonito. La historia no está de acuerdo."
+         },
+         {
+          "t": 52.66,
+          "scene": 1,
+          "who": "Peter",
+          "text": "Las cacerías de brujas, las propagandas de guerra y las teorías de la conspiración también son redes de información funcionando a todo vapor, conectando a millones de personas en torno a algo falso."
+         },
+         {
+          "t": 66.0,
+          "scene": 1,
+          "who": "Rose",
+          "text": "Si la información fuera verdad por naturaleza, una red mayor sería siempre una red más sabia. No es lo que pasa: una red grande también difunde ilusión a escala."
+         },
+         {
+          "t": 77.38,
+          "scene": 2,
+          "who": "Rose",
+          "text": "La segunda visión es la populista: si la información no es verdad, entonces es solo un arma. No existe el hecho, solo existe el poder, y quien habla de verdad está defendiendo a su propio grupo."
+         },
+         {
+          "t": 91.32,
+          "scene": 2,
+          "who": "Peter",
+          "text": "Harari también rechaza esa salida. Decir que todo es poder suena astuto, pero destruye la confianza en cualquier institución que intente corregir errores, de la ciencia a la prensa."
+         },
+         {
+          "t": 104.18,
+          "scene": 2,
+          "who": "Rose",
+          "text": "Y cuando nadie cree en nada, quien gana no es el pueblo: es el líder carismático o el algoritmo que promete ver por ti. El cinismo también es una forma de obediencia."
+         },
+         {
+          "t": 115.24,
+          "scene": 2,
+          "who": "Peter",
+          "text": "Entonces, ni espejo inocente de la realidad ni arma y nada más. La pregunta correcta cambia: si la información no es eso, ¿qué hace en realidad?"
+         },
+         {
+          "t": 126.3,
+          "scene": 3,
+          "who": "Peter",
+          "text": "La respuesta de Harari: la información conecta puntos diferentes en una red y crea realidades nuevas. Conectar es la función principal; representar hechos es solo una forma de conectar."
+         },
+         {
+          "t": 138.8,
+          "scene": 3,
+          "who": "Rose",
+          "text": "Su ejemplo viene de la biología: los genes son información porque conectan células y crean un organismo. Nadie pregunta si los genes de la cebra representan la realidad mejor que los del león."
+         },
+         {
+          "t": 152.06,
+          "scene": 3,
+          "who": "Peter",
+          "text": "Con los humanos es igual. Una sinfonía no describe ningún hecho, pero sincroniza las emociones de miles de personas al mismo tiempo. Un himno conecta a una multitud entera."
+         },
+         {
+          "t": 163.68,
+          "scene": 3,
+          "who": "Rose",
+          "text": "Observa: en los tres casos, la información funciona cuando produce vínculo y coordinación, no cuando acierta un retrato del mundo. Es pegamento social, no fotografía."
+         },
+         {
+          "t": 176.38,
+          "scene": 4,
+          "who": "Rose",
+          "text": "Y de ese pegamento nacen las realidades intersubjetivas: cosas que solo existen porque mucha gente cree en ellas al mismo tiempo. El dinero es el ejemplo perfecto."
+         },
+         {
+          "t": 187.84,
+          "scene": 4,
+          "who": "Peter",
+          "text": "Un billete de cien es papel pintado. Vale porque millones de extraños confían en que vale, y esa confianza compartida mueve la economía entera."
+         },
+         {
+          "t": 198.18,
+          "scene": 4,
+          "who": "Rose",
+          "text": "Nación, empresa, ley, frontera, derechos: nada de eso se toca con la mano, pero todo eso decide dónde vives, qué puedes hacer e incluso si vives o mueres."
+         },
+         {
+          "t": 209.56,
+          "scene": 4,
+          "who": "Peter",
+          "text": "Por eso Harari dice que los humanos dominaron el planeta: no por fuerza ni por inteligencia individual, sino porque nuestras redes de información conectan extraños a escala gigante."
+         },
+         {
+          "t": 221.3,
+          "scene": 5,
+          "who": "Peter",
+          "text": "Representar la realidad sigue importando, pero es solo un camino entre otros. Cuando seiscientos millones de personas vieron juntas el alunizaje, el hecho conectó el planeta."
+         },
+         {
+          "t": 234.12,
+          "scene": 5,
+          "who": "Rose",
+          "text": "Solo que la teoría de que el alunizaje fue montado también conecta: crea grupo, identidad y enemigo común. La red sola no distingue el hecho de la ficción útil."
+         },
+         {
+          "t": 246.06,
+          "scene": 5,
+          "who": "Peter",
+          "text": "E incluso la representación honesta simplifica: decir diez mil soldados borra cuántos están enfermos, cansados o con miedo. Todo retrato de la realidad deja casi todo fuera."
+         },
+         {
+          "t": 259.28,
+          "scene": 5,
+          "who": "Rose",
+          "text": "Es decir, la verdad es un tipo especial y caro de información. La mayor parte de lo que circula en una red nunca tuvo la función de ser verdad: tuvo la función de unir gente."
+         },
+         {
+          "t": 271.18,
+          "scene": 6,
+          "who": "Rose",
+          "text": "Aquí está el intercambio central del capítulo: las redes humanas cambian verdad por orden. La verdad es rara, lenta y cara de producir. El orden es lo que permite cooperar mañana por la mañana."
+         },
+         {
+          "t": 285.24,
+          "scene": 6,
+          "who": "Peter",
+          "text": "Una historia simple, aunque imprecisa, coordina hoy a millones de personas. Una verdad compleja, llena de salvedades, puede no coordinar a nadie. La red elige lo que conecta."
+         },
+         {
+          "t": 297.74,
+          "scene": 6,
+          "who": "Rose",
+          "text": "Esto no es un defecto de un grupo o de una época: es la física de las redes. Quien quiere verdad dentro de una red necesita construir mecanismos de corrección, porque no viene gratis."
+         },
+         {
+          "t": 311.16,
+          "scene": 6,
+          "who": "Peter",
+          "text": "Guarda esta frase para el resto del libro: el problema no es que la red se equivoque. Es que la red no tenga cómo percibir y corregir su propio error."
+         },
+         {
+          "t": 322.02,
+          "scene": 7,
+          "who": "Peter",
+          "text": "Entonces queda el mapa del capítulo uno: la información conecta puntos, crea realidades compartidas y solo a veces, con esfuerzo, produce verdad."
+         },
+         {
+          "t": 332.04,
+          "scene": 7,
+          "who": "Rose",
+          "text": "Y la enseñanza que queda: la información no es la verdad, es conexión. Las redes ganan cuando conectan a mucha gente, no cuando aciertan los hechos."
+         },
+         {
+          "t": 342.7,
+          "scene": 7,
+          "who": "Peter",
+          "text": "En el próximo capítulo, historias: cómo las narrativas dieron a los humanos conexiones ilimitadas. Hasta entonces, ante cualquier noticia, pregunta: ¿esto es verdad, y qué está tratando de conectar?"
+         }
+        ]
+       }
+      }
+      ];
+      var VC_STORE_KEY = "rosetta-book-videocast-v1";
+      var vcStore = { episodes:{}, volume:1, muted:false, rate:1, cc:true };
+      try {
+        var vcSaved = JSON.parse(localStorage.getItem(VC_STORE_KEY) || "null");
+        if (vcSaved && typeof vcSaved === "object") {
+          if (vcSaved.episodes) vcStore.episodes = vcSaved.episodes;
+          if (typeof vcSaved.volume === "number") vcStore.volume = vcSaved.volume;
+          vcStore.muted = !!vcSaved.muted;
+          if (typeof vcSaved.rate === "number") vcStore.rate = vcSaved.rate;
+          if (typeof vcSaved.cc === "boolean") vcStore.cc = vcSaved.cc;
+        }
+      } catch (e) { /* sem armazenamento: o player funciona, só não retoma */ }
+      function vcSaveStore(){
+        try { localStorage.setItem(VC_STORE_KEY, JSON.stringify(vcStore)); } catch (e) {}
+      }
+      var vcState = { id:null, scrubbing:false, hideTimer:null, lastSave:0,
+                      pendingSeek:null, suppressChip:false, chipTimer:null, tapTimer:null, lastTap:0,
+                      sceneIdx:-1, cueIdx:-1, diagramLang:null };
+
+      function vcEpisodeById(id){
+        for (var i = 0; i < VIDEOCAST_EPISODES.length; i++) {
+          if (VIDEOCAST_EPISODES[i].id === id) return VIDEOCAST_EPISODES[i];
+        }
+        return null;
+      }
+      function vcEpisodesForBook(idx){
+        return VIDEOCAST_EPISODES.filter(function(ep){ return ep.book === idx; })
+          .sort(function(a, b){ return a.chapter - b.chapter; });
+      }
+      function vcEpisodeForChapter(idx, chapter){
+        var list = vcEpisodesForBook(idx);
+        for (var i = 0; i < list.length; i++) if (list[i].chapter === chapter) return list[i];
+        return null;
+      }
+      function vcSrc(ep){ return (ep.src && (ep.src[state.lang] || ep.src.pt)) || ""; }
+      /* Fallback base64: se o MP3 físico ainda não estiver publicado, monta o áudio das partes .b64.00-.03 */
+      var vcFallbackFor = "";
+      vcVideo.addEventListener("error", function(){
+        var src = vcVideo.currentSrc || vcVideo.src || "";
+        if (!/\.mp3($|\?)/.test(src) || vcFallbackFor === src) return;
+        vcFallbackFor = src;
+        var base = src.split("?")[0], at = vcVideo.currentTime || 0, wasPlaying = !vcVideo.paused;
+        Promise.all([0,1,2,3].map(function(i){
+          return fetch(base + ".b64.0" + i).then(function(r){ if(!r.ok) throw new Error(r.status); return r.text(); });
+        })).then(function(parts){
+          var bin = atob(parts.join("").replace(/\s/g,"")), bytes = new Uint8Array(bin.length);
+          for (var i=0;i<bin.length;i++) bytes[i] = bin.charCodeAt(i);
+          vcVideo.src = URL.createObjectURL(new Blob([bytes], {type:"audio/mpeg"}));
+          vcVideo.addEventListener("loadedmetadata", function once(){
+            vcVideo.removeEventListener("loadedmetadata", once);
+            if (at > 0) { try { vcVideo.currentTime = at; } catch(e){} }
+            if (wasPlaying) { var p = vcVideo.play(); if (p && p.catch) p.catch(function(){}); }
+          });
+        }).catch(function(){});
+      }, true);
+      function vcEpisodeTitle(ep){
+        return (ep.title && (ep.title[state.lang] || ep.title.pt)) ||
+          bookTitle(BOOKS[ep.book], ep.book);
+      }
+      function vcUnitSingular(idx){
+        var d = BOOK_DETAILS[idx];
+        return d && d.unit === "livros" ? t("vcUnitBook") : t("vcUnitChapter");
+      }
+      function vcEpisodeMeta(ep){
+        return bookTitle(BOOKS[ep.book], ep.book) + " · " +
+          vcUnitSingular(ep.book) + " " + ep.chapter;
+      }
+      function vcFormatTime(sec){
+        if (!isFinite(sec) || sec < 0) sec = 0;
+        sec = Math.floor(sec);
+        var h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
+        var mm = h ? String(m).padStart(2, "0") : String(m);
+        return (h ? h + ":" : "") + mm + ":" + String(s).padStart(2, "0");
+      }
+      function vcProgressOf(id){ return vcStore.episodes[id] || null; }
+      function vcResumePoint(id){
+        var p = vcProgressOf(id);
+        if (!p || p.watched || !(p.t > 5)) return 0;
+        if (p.d && p.d - p.t < 10) return 0;
+        return p.t;
+      }
+      function vcSaveProgress(){
+        if (!vcState.id) return;
+        var d = vcVideo.duration, now = vcVideo.currentTime;
+        if (!isFinite(d) || d <= 0) return;
+        if (vcVideo.ended || now / d >= 0.95) {
+          vcStore.episodes[vcState.id] = { t:d, d:d, watched:true, at:Date.now() };
+        } else if (now > 5) {
+          vcStore.episodes[vcState.id] = { t:now, d:d, at:Date.now() };
+        } else {
+          delete vcStore.episodes[vcState.id];
+        }
+        vcSaveStore();
+      }
+      function vcNextEpisode(ep){
+        var list = vcEpisodesForBook(ep.book);
+        for (var i = 0; i < list.length; i++) {
+          if (list[i].chapter > ep.chapter) return list[i];
+        }
+        return null;
+      }
+
+
+      function vcDurationLabel(ep){
+        if (!ep.duration) return "";
+        return typeof ep.duration === "string" ? ep.duration
+          : (ep.duration[state.lang] || ep.duration.pt || "");
+      }
+      function vcCues(ep){ return (ep.cues && (ep.cues[state.lang] || ep.cues.pt)) || []; }
+      function vcCueAt(ep, at){
+        var cues = vcCues(ep), idx = -1;
+        for (var i = 0; i < cues.length; i++) {
+          if (cues[i].t <= at + 0.05) idx = i; else break;
+        }
+        return idx;
+      }
+      function vcLoc(obj){ return obj ? (obj[state.lang] || obj.pt || "") : ""; }
+      /* Diagrama + legenda acompanham a narração: a cena muda no tempo
+         gravado da cena e a legenda troca a cada fala de Rose/Peter. */
+      function vcRenderDiagram(force){
+        var ep = vcState.id ? vcEpisodeById(vcState.id) : null;
+        if (!ep || !ep.scenes || !ep.scenes.length) {
+          vcDiagram.hidden = true;
+          vcCaption.hidden = true;
+          vcState.sceneIdx = -1; vcState.cueIdx = -1;
+          return;
+        }
+        var at = vcVideo.currentTime || 0;
+        var cueIdx = vcCueAt(ep, at);
+        var cue = cueIdx >= 0 ? vcCues(ep)[cueIdx] : vcCues(ep)[0];
+        var sceneIdx = cue ? cue.scene : 0;
+        if (force || sceneIdx !== vcState.sceneIdx || vcState.diagramLang !== state.lang ||
+            (cue && cue.who !== vcState.cueWho)) {
+          var sc = ep.scenes[sceneIdx] || ep.scenes[0];
+          var who = cue ? cue.who : "Rose";
+          vcDiagram.innerHTML =
+            '<div class="vc-diagram-top"><div class="vc-hosts">' +
+              '<span class="vc-host rose' + (who === "Rose" ? " active" : "") + '"><i>R</i>Rose</span>' +
+              '<span class="vc-host peter' + (who === "Peter" ? " active" : "") + '"><i>P</i>Peter</span>' +
+            '</div><span class="vc-scene-count">' +
+              esc(bookTitle(BOOKS[ep.book], ep.book).split(" ")[0] === "Designing" ? "DDIA" : bookTitle(BOOKS[ep.book], ep.book)) +
+              " · " + esc(vcUnitSingular(ep.book)) + " " + ep.chapter +
+              " · " + (sceneIdx + 1) + "/" + ep.scenes.length + "</span></div>" +
+            "<h3>" + esc(vcLoc(sc.title)) + "</h3>" +
+            '<div class="vc-boxes">' + sc.boxes.map(function(box, bi){
+              return (bi ? '<span class="vc-arrow" aria-hidden="true">→</span>' : "") +
+                '<div class="vc-box"><b>' + esc(vcLoc(box.label)) + "</b>" +
+                (box.sub ? "<span>" + esc(vcLoc(box.sub)) + "</span>" : "") + "</div>";
+            }).join("") + "</div>" +
+            (sc.note ? '<p class="vc-diagram-note">' + esc(vcLoc(sc.note)) + "</p>" : "");
+          vcDiagram.hidden = false;
+          vcState.sceneIdx = sceneIdx;
+          vcState.diagramLang = state.lang;
+          vcState.cueWho = who;
+        }
+        if (force || cueIdx !== vcState.cueIdx || vcState.captionLang !== state.lang) {
+          if (cue && vcStore.cc) {
+            vcCaption.innerHTML = '<span class="vc-cap-who ' +
+              (cue.who === "Rose" ? "rose" : "peter") + '">' + esc(cue.who) + "</span>" +
+              esc(cue.text);
+            vcCaption.hidden = false;
+          } else {
+            vcCaption.hidden = true;
+          }
+          vcState.cueIdx = cueIdx;
+          vcState.captionLang = state.lang;
+        }
+        if (!vcStore.cc) vcCaption.hidden = true;
+      }
+
+      function updateVcLabels(){
+        var playing = !vcVideo.paused && !vcVideo.ended;
+        vcPlayBtn.setAttribute("aria-label", playing ? t("vcPause") : t("vcPlay"));
+        vcNextBtn.setAttribute("aria-label", t("vcNext"));
+        vcMuteBtn.setAttribute("aria-label",
+          (vcVideo.muted || vcVideo.volume === 0) ? t("vcUnmute") : t("vcMute"));
+        vcVolume.setAttribute("aria-label", t("vcVolume"));
+        vcSpeedBtn.setAttribute("aria-label", t("vcSpeed"));
+        vcPipBtn.setAttribute("aria-label", t("vcPip"));
+        vcFullscreenBtn.setAttribute("aria-label",
+          document.fullscreenElement ? t("vcExitFullscreen") : t("vcFullscreen"));
+        vcSeek.setAttribute("aria-label", t("vcSeek"));
+        vcCcBtn.setAttribute("aria-label", t("vcCaptions"));
+        vcCcBtn.setAttribute("aria-pressed", vcStore.cc ? "true" : "false");
+        vcPlayer.setAttribute("aria-label", t("vcPlayerLabel"));
+      }
+      function vcRateLabel(rate){
+        var txt = String(rate).replace(".", state.lang === "en" ? "." : ",");
+        return txt + "×";
+      }
+      function vcSyncControls(){
+        var has = !!vcState.id;
+        var playing = has && !vcVideo.paused && !vcVideo.ended;
+        vcPlayer.classList.toggle("playing", playing);
+        vcPlayer.classList.toggle("has-episode", has);
+        vcPlayer.classList.toggle("paused", has && !playing);
+        vcPlayer.classList.toggle("vol-mute", vcVideo.muted || vcVideo.volume === 0);
+        vcPlayer.classList.toggle("vol-low",
+          !vcVideo.muted && vcVideo.volume > 0 && vcVideo.volume < 0.5);
+        vcPlayer.classList.toggle("is-fullscreen", !!document.fullscreenElement);
+        vcStage.hidden = has;
+        [vcPlayBtn, vcMuteBtn, vcVolume, vcSpeedBtn, vcFullscreenBtn, vcSeek, vcCcBtn]
+          .forEach(function(el){ el.disabled = !has; });
+        var ep = has ? vcEpisodeById(vcState.id) : null;
+        vcNextBtn.disabled = !(ep && vcNextEpisode(ep));
+        /* Episódio de diagrama+áudio não tem faixa de vídeo: sem miniplayer. */
+        var isDiagramEp = !!(ep && ep.scenes && ep.scenes.length);
+        vcPipBtn.style.display = isDiagramEp ? "none" : "";
+        vcPipBtn.disabled = !has || isDiagramEp || !document.pictureInPictureEnabled;
+        vcVolume.value = Math.round((vcVideo.muted ? 0 : vcVideo.volume) * 100);
+        vcSpeedBtn.textContent = vcRateLabel(vcVideo.playbackRate || 1);
+        vcSpeedMenu.querySelectorAll("[data-rate]").forEach(function(btn){
+          btn.setAttribute("aria-checked",
+            Number(btn.dataset.rate) === vcVideo.playbackRate ? "true" : "false");
+        });
+        if (!vcState.scrubbing) vcUpdateProgressUI();
+        updateVcLabels();
+        if (!playing) vcShowControls(true);
+      }
+      function vcUpdateProgressUI(){
+        var d = vcVideo.duration, now = vcVideo.currentTime;
+        var pct = (isFinite(d) && d > 0) ? (now / d) * 100 : 0;
+        vcPlayed.style.width = pct + "%";
+        vcKnob.style.left = pct + "%";
+        if (!vcState.scrubbing) vcSeek.value = Math.round(pct * 10);
+        document.getElementById("vcTimeCurrent").textContent = vcFormatTime(now);
+        document.getElementById("vcTimeDuration").textContent = vcFormatTime(d);
+        var buffered = 0;
+        try {
+          if (vcVideo.buffered.length) buffered = vcVideo.buffered.end(vcVideo.buffered.length - 1);
+        } catch (e) {}
+        vcBuffered.style.width = (isFinite(d) && d > 0) ? (buffered / d) * 100 + "%" : "0";
+      }
+      function vcFlashIcon(html){
+        vcFlash.innerHTML = html;
+        vcFlash.classList.remove("show");
+        void vcFlash.offsetWidth;
+        vcFlash.classList.add("show");
+      }
+      function vcShowControls(keep){
+        vcPlayer.classList.remove("controls-hidden");
+        clearTimeout(vcState.hideTimer);
+        if (!keep && !vcVideo.paused && !vcVideo.ended && vcSpeedMenu.hidden) {
+          vcState.hideTimer = setTimeout(function(){
+            if (!vcVideo.paused && vcSpeedMenu.hidden &&
+                !vcPlayer.contains(document.activeElement)) {
+              vcPlayer.classList.add("controls-hidden");
+            }
+          }, 2500);
+        }
+      }
+      function vcHideResumeChip(){
+        vcResumeChip.hidden = true;
+        clearTimeout(vcState.chipTimer);
+      }
+      function vcShowResumeChip(from){
+        document.getElementById("vcResumeChipText").textContent =
+          t("vcContinuingFrom", { time:vcFormatTime(from) });
+        vcResumeChip.hidden = false;
+        clearTimeout(vcState.chipTimer);
+        vcState.chipTimer = setTimeout(vcHideResumeChip, 7000);
+      }
+      function vcUpdateNow(){
+        var el = document.getElementById("vcNow");
+        var ep = vcState.id ? vcEpisodeById(vcState.id) : null;
+        el.innerHTML = ep
+          ? "<b>" + esc(vcEpisodeTitle(ep)) + "</b><span>" + esc(vcEpisodeMeta(ep)) + "</span>"
+          : "";
+      }
+      function vcSelectEpisode(id, autoplay){
+        var ep = vcEpisodeById(id);
+        if (!ep) return;
+        if (vcState.id && vcState.id !== id) vcSaveProgress();
+        var same = vcState.id === id && vcVideo.getAttribute("src");
+        vcState.id = id;
+        vcHideResumeChip();
+        if (!same) {
+          vcState.pendingSeek = vcResumePoint(id);
+          vcVideo.poster = ep.poster || "";
+          vcVideo.src = vcSrc(ep);
+          vcVideo.playbackRate = vcStore.rate || 1;
+        }
+        vcState.sceneIdx = -1; vcState.cueIdx = -1;
+        vcUpdateNow();
+        vcRenderDiagram(true);
+        vcSyncControls();
+        renderVideocastList();
+        if (autoplay) {
+          var p = vcVideo.play();
+          if (p && p.catch) p.catch(function(){ vcSyncControls(); });
+        }
+      }
+      function vcTogglePlay(){
+        if (!vcState.id) return;
+        if (vcVideo.ended) vcVideo.currentTime = 0;
+        if (vcVideo.paused) {
+          var p = vcVideo.play();
+          if (p && p.catch) p.catch(function(){});
+          vcFlashIcon(VC_PLAY_ICON);
+        } else {
+          vcVideo.pause();
+          vcFlashIcon('<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.5 4.5h4v15h-4zM13.5 4.5h4v15h-4z"/></svg>');
+        }
+        vcShowControls(false);
+      }
+      function vcSeekBy(delta){
+        if (!vcState.id || !isFinite(vcVideo.duration)) return;
+        vcVideo.currentTime = Math.min(Math.max(0, vcVideo.currentTime + delta),
+                                       vcVideo.duration);
+        vcFlashIcon((delta > 0 ? "+" : "−") + Math.abs(delta) + "s");
+        vcHideResumeChip();
+        vcUpdateProgressUI();
+        vcShowControls(false);
+      }
+      function vcOnLangChange(){
+        /* Trocar o idioma troca a faixa do episódio sem perder o ponto. */
+        var ep = vcState.id ? vcEpisodeById(vcState.id) : null;
+        if (ep && vcVideo.getAttribute("src") !== vcSrc(ep)) {
+          var at = vcVideo.currentTime, wasPlaying = !vcVideo.paused;
+          /* Cada idioma tem sua duração: mantém a mesma cena/fala. */
+          if (ep.durationSecs) {
+            var cueIdx = vcCueAt(ep, at);
+            var newCues = (ep.cues && (ep.cues[state.lang] || ep.cues.pt)) || [];
+            if (cueIdx >= 0 && newCues[cueIdx]) at = newCues[cueIdx].t + 0.05;
+          }
+          vcState.pendingSeek = at;
+          vcState.suppressChip = true;
+          vcVideo.src = vcSrc(ep);
+          vcVideo.playbackRate = vcStore.rate || 1;
+          if (wasPlaying) {
+            var p = vcVideo.play();
+            if (p && p.catch) p.catch(function(){});
+          }
+        }
+        vcUpdateNow();
+        vcRenderDiagram(true);
+        vcSyncControls();
+      }
+      function vcThumbHTML(bookIdx, ep){
+        var b = BOOKS[bookIdx];
+        var p = ep ? vcProgressOf(ep.id) : null;
+        var pct = p && p.d ? Math.min(100, (p.t / p.d) * 100) : 0;
+        return '<span class="vc-thumb" style="--c1:' + b.c1 + ';--c2:' + b.c2 + '" aria-hidden="true">' +
+          '<span class="vc-thumb-play">' + VC_PLAY_ICON + '</span>' +
+          (pct ? '<span class="vc-thumb-progress"><i style="width:' + pct + '%"></i></span>' : '') +
+        '</span>';
+      }
+      function renderVideocastList(){
+        var section = document.getElementById("videocast");
+        var q = norm(state.query.trim());
+        function bookMatches(idx){
+          var b = BOOKS[idx];
+          if (state.cat !== "Todos" && b.cat !== state.cat) return false;
+          if (!q) return true;
+          var row = BOOK_I18N[idx] || [];
+          var hay = [b.title, b.author, row[0], row[1]].filter(Boolean).map(norm).join(" | ");
+          return hay.indexOf(q) !== -1;
+        }
+        document.getElementById("jumpVideocastCount").textContent =
+          VIDEOCAST_EPISODES.length ? String(VIDEOCAST_EPISODES.length) : "";
+        var playlist = document.getElementById("vcPlaylist");
+        if (VIDEOCAST_EPISODES.length) {
+          var eps = VIDEOCAST_EPISODES.filter(function(ep){
+            if (state.cat !== "Todos" && BOOKS[ep.book].cat !== state.cat) return false;
+            if (!q) return true;
+            return bookMatches(ep.book) || norm(vcEpisodeTitle(ep)).indexOf(q) !== -1;
+          }).slice().sort(function(a, b){
+            return FEATURED_ORDER.indexOf(a.book) - FEATURED_ORDER.indexOf(b.book) ||
+                   a.chapter - b.chapter;
+          });
+          var otherBooks = FEATURED_ORDER.filter(function(idx){
+            return bookMatches(idx) && !vcEpisodesForBook(idx).length;
+          });
+          section.style.display = (eps.length || otherBooks.length) ? "" : "none";
+          playlist.innerHTML = eps.map(function(ep){
+            var p = vcProgressOf(ep.id);
+            var resume = vcResumePoint(ep.id);
+            var sub = p && p.watched ? t("vcWatched")
+              : resume ? t("vcContinueAt", { time:vcFormatTime(resume) })
+              : vcDurationLabel(ep);
+            return '<button type="button" class="vc-row' +
+              (vcState.id === ep.id ? " active" : "") + '" data-vc-episode="' + esc(ep.id) + '">' +
+              vcThumbHTML(ep.book, ep) +
+              '<span class="vc-row-meta"><b>' + esc(vcEpisodeTitle(ep)) + '</b>' +
+              '<span>' + esc(vcEpisodeMeta(ep)) + '</span>' +
+              (sub ? '<span class="vc-row-sub">' + esc(sub) + '</span>' : '') +
+              '</span></button>';
+          }).join("") + otherBooks.map(function(idx){
+            var b = BOOKS[idx], d = BOOK_DETAILS[idx];
+            return '<button type="button" class="vc-row" data-vc-book-row="' + idx + '" ' +
+              'aria-label="' + esc(t("detailsAria", { title:bookTitle(b, idx), author:bookAuthor(b, idx) })) + '">' +
+              vcThumbHTML(idx, null) +
+              '<span class="vc-row-meta"><b>' + esc(bookTitle(b, idx)) + '</b>' +
+              '<span>' + esc(bookAuthor(b, idx)) + '</span>' +
+              '<span class="vc-row-sub">' +
+                esc(t("vcBookMeta", { n:chapterCount(idx), unit:unitLabel(d) })) + '</span>' +
+              '</span><span class="vc-pill">' + t("vcInProduction") + '</span></button>';
+          }).join("");
+        } else {
+          var books = FEATURED_ORDER.filter(bookMatches);
+          section.style.display = books.length ? "" : "none";
+          playlist.innerHTML = books.map(function(idx){
+            var b = BOOKS[idx], d = BOOK_DETAILS[idx];
+            return '<button type="button" class="vc-row" data-vc-book-row="' + idx + '" ' +
+              'aria-label="' + esc(t("detailsAria", { title:bookTitle(b, idx), author:bookAuthor(b, idx) })) + '">' +
+              vcThumbHTML(idx, null) +
+              '<span class="vc-row-meta"><b>' + esc(bookTitle(b, idx)) + '</b>' +
+              '<span>' + esc(bookAuthor(b, idx)) + '</span>' +
+              '<span class="vc-row-sub">' +
+                esc(t("vcBookMeta", { n:chapterCount(idx), unit:unitLabel(d) })) + '</span>' +
+              '</span><span class="vc-pill">' + t("vcInProduction") + '</span></button>';
+          }).join("");
+        }
+        /* Continuar assistindo, como no YouTube: só o que ficou pela metade. */
+        var cont = VIDEOCAST_EPISODES.filter(function(ep){
+          return vcResumePoint(ep.id) > 0 && ep.id !== vcState.id;
+        }).sort(function(a, b){
+          return (vcProgressOf(b.id).at || 0) - (vcProgressOf(a.id).at || 0);
+        });
+        var contEl = document.getElementById("vcContinue");
+        contEl.hidden = !cont.length;
+        document.getElementById("vcContinueGrid").innerHTML = cont.map(function(ep){
+          var p = vcProgressOf(ep.id);
+          var left = p && p.d ? p.d - p.t : 0;
+          return '<div class="vc-continue-card">' +
+            '<button type="button" class="vc-continue-remove" data-vc-remove="' + esc(ep.id) +
+            '" aria-label="' + esc(t("vcRemoveProgress")) + '">✕</button>' +
+            '<button type="button" class="vc-continue-main" data-vc-episode="' + esc(ep.id) +
+            '" aria-label="' +
+            esc(t("vcContinueAt", { time:vcFormatTime(p.t) }) + " · " + vcEpisodeTitle(ep)) + '">' +
+            vcThumbHTML(ep.book, ep) +
+            '<span class="vc-continue-body"><b>' + esc(vcEpisodeTitle(ep)) + '</b>' +
+            '<span>' + esc(vcEpisodeMeta(ep)) + '</span>' +
+            '<span>' + esc(t("vcContinueAt", { time:vcFormatTime(p.t) })) +
+            (left ? " · " + esc(t("vcRemaining", { time:vcFormatTime(left) })) : "") +
+            '</span></span></button></div>';
+        }).join("");
+      }
+      function goToVideocast(bookIdx){
+        /* O botão sempre leva ao player: limpa busca/filtro que escondam a seção. */
+        if (state.query || state.cat !== "Todos") {
+          state.query = "";
+          state.cat = "Todos";
+          searchInput.value = "";
+          searchBox.classList.remove("has-text");
+          renderFilters();
+          render();
+        }
+        vcPlayer.scrollIntoView({ behavior:"smooth", block:"center" });
+        if (bookIdx == null) return;
+        var eps = vcEpisodesForBook(bookIdx);
+        if (eps.length) {
+          var target = null;
+          for (var i = 0; i < eps.length; i++) {
+            if (vcResumePoint(eps[i].id)) { target = eps[i]; break; }
+          }
+          if (!target) {
+            for (var j = 0; j < eps.length; j++) {
+              var p = vcProgressOf(eps[j].id);
+              if (!p || !p.watched) { target = eps[j]; break; }
+            }
+          }
+          vcSelectEpisode((target || eps[0]).id, true);
+        } else {
+          var row = document.querySelector('[data-vc-book-row="' + bookIdx + '"]');
+          if (row) {
+            row.classList.remove("flash");
+            void row.offsetWidth;
+            row.classList.add("flash");
+          }
+        }
+      }
+      function bindVcPlayer(){
+        vcVideo.volume = vcStore.volume;
+        vcVideo.muted = vcStore.muted;
+        vcVideo.playbackRate = vcStore.rate || 1;
+        if (!document.pictureInPictureEnabled) vcPipBtn.style.display = "none";
+
+        vcPlayBtn.addEventListener("click", vcTogglePlay);
+        vcCcBtn.addEventListener("click", function(){
+          vcStore.cc = !vcStore.cc;
+          vcSaveStore();
+          vcState.cueIdx = -1;
+          vcRenderDiagram(true);
+          vcSyncControls();
+        });
+        vcNextBtn.addEventListener("click", function(){
+          var ep = vcState.id ? vcEpisodeById(vcState.id) : null;
+          var next = ep && vcNextEpisode(ep);
+          if (next) vcSelectEpisode(next.id, true);
+        });
+        vcMuteBtn.addEventListener("click", function(){
+          vcVideo.muted = !vcVideo.muted;
+          if (!vcVideo.muted && vcVideo.volume === 0) vcVideo.volume = 0.5;
+          vcStore.muted = vcVideo.muted;
+          vcStore.volume = vcVideo.volume;
+          vcSaveStore();
+          vcSyncControls();
+        });
+        vcVolume.addEventListener("input", function(){
+          vcVideo.volume = Number(vcVolume.value) / 100;
+          vcVideo.muted = vcVideo.volume === 0;
+          vcStore.volume = vcVideo.volume;
+          vcStore.muted = vcVideo.muted;
+          vcSaveStore();
+          vcSyncControls();
+        });
+        vcSeek.addEventListener("input", function(){
+          vcState.scrubbing = true;
+          vcProgress.classList.add("scrubbing");
+          var d = vcVideo.duration;
+          if (isFinite(d) && d > 0) {
+            var at = (Number(vcSeek.value) / 1000) * d;
+            vcPlayed.style.width = (at / d) * 100 + "%";
+            vcKnob.style.left = (at / d) * 100 + "%";
+            document.getElementById("vcTimeCurrent").textContent = vcFormatTime(at);
+          }
+        });
+        vcSeek.addEventListener("change", function(){
+          var d = vcVideo.duration;
+          if (isFinite(d) && d > 0) vcVideo.currentTime = (Number(vcSeek.value) / 1000) * d;
+          vcState.scrubbing = false;
+          vcProgress.classList.remove("scrubbing");
+          vcHideResumeChip();
+          vcSaveProgress();
+          vcUpdateProgressUI();
+          vcRenderDiagram(true);
+          renderVideocastList();
+        });
+        vcSpeedBtn.addEventListener("click", function(e){
+          e.stopPropagation();
+          var open = vcSpeedMenu.hidden;
+          vcSpeedMenu.hidden = !open;
+          vcSpeedBtn.setAttribute("aria-expanded", open ? "true" : "false");
+          vcShowControls(true);
+        });
+        vcSpeedMenu.addEventListener("click", function(e){
+          var btn = e.target.closest("[data-rate]");
+          if (!btn) return;
+          vcVideo.playbackRate = Number(btn.dataset.rate);
+          vcStore.rate = vcVideo.playbackRate;
+          vcSaveStore();
+          vcSpeedMenu.hidden = true;
+          vcSpeedBtn.setAttribute("aria-expanded", "false");
+          vcSyncControls();
+          vcShowControls(false);
+        });
+        document.addEventListener("click", function(e){
+          if (!vcSpeedMenu.hidden && !e.target.closest(".vc-speed-wrap")) {
+            vcSpeedMenu.hidden = true;
+            vcSpeedBtn.setAttribute("aria-expanded", "false");
+          }
+        });
+        vcPipBtn.addEventListener("click", function(){
+          try {
+            if (document.pictureInPictureElement) document.exitPictureInPicture();
+            else if (vcVideo.requestPictureInPicture) vcVideo.requestPictureInPicture();
+          } catch (e) {}
+        });
+        vcFullscreenBtn.addEventListener("click", function(){
+          if (document.fullscreenElement) { document.exitFullscreen(); return; }
+          if (vcPlayer.requestFullscreen) {
+            var p = vcPlayer.requestFullscreen();
+            if (p && p.catch) p.catch(function(){
+              if (vcVideo.webkitEnterFullscreen) vcVideo.webkitEnterFullscreen();
+            });
+          } else if (vcVideo.webkitEnterFullscreen) {
+            vcVideo.webkitEnterFullscreen();
+          }
+        });
+        document.addEventListener("fullscreenchange", vcSyncControls);
+        document.getElementById("vcRestartBtn").addEventListener("click", function(){
+          vcVideo.currentTime = 0;
+          if (vcState.id) { delete vcStore.episodes[vcState.id]; vcSaveStore(); }
+          vcHideResumeChip();
+          vcUpdateProgressUI();
+          vcRenderDiagram(true);
+          renderVideocastList();
+        });
+
+        vcVideo.addEventListener("loadedmetadata", function(){
+          if (vcState.pendingSeek != null && vcState.pendingSeek > 0 &&
+              vcState.pendingSeek < vcVideo.duration - 2) {
+            vcVideo.currentTime = vcState.pendingSeek;
+            if (!vcState.suppressChip && vcResumePoint(vcState.id)) {
+              vcShowResumeChip(vcState.pendingSeek);
+            }
+          }
+          vcState.pendingSeek = null;
+          vcState.suppressChip = false;
+          vcRenderDiagram(true);
+          vcSyncControls();
+        });
+        vcVideo.addEventListener("play", function(){ vcSyncControls(); vcShowControls(false); });
+        vcVideo.addEventListener("pause", function(){
+          vcSaveProgress();
+          vcSyncControls();
+          renderVideocastList();
+        });
+        vcVideo.addEventListener("ended", function(){
+          vcSaveProgress();
+          var ep = vcState.id ? vcEpisodeById(vcState.id) : null;
+          var next = ep && vcNextEpisode(ep);
+          if (next) { vcSelectEpisode(next.id, true); return; }
+          vcSyncControls();
+          renderVideocastList();
+        });
+        vcVideo.addEventListener("timeupdate", function(){
+          if (!vcState.scrubbing) vcUpdateProgressUI();
+          vcRenderDiagram(false);
+          var now = Date.now();
+          if (now - vcState.lastSave > 5000) {
+            vcState.lastSave = now;
+            vcSaveProgress();
+          }
+        });
+        vcVideo.addEventListener("progress", vcUpdateProgressUI);
+        vcVideo.addEventListener("seeked", function(){ vcRenderDiagram(true); });
+        vcVideo.addEventListener("volumechange", vcSyncControls);
+        vcVideo.addEventListener("ratechange", vcSyncControls);
+        document.addEventListener("visibilitychange", function(){
+          if (document.hidden) vcSaveProgress();
+        });
+        window.addEventListener("pagehide", vcSaveProgress);
+
+        /* Toque/clique na tela, padrão da indústria:
+           desktop: clique pausa/retoma, clique duplo tela cheia;
+           celular: toque mostra/esconde os controles, toque duplo nas
+           laterais volta/avança 10s. */
+        vcPlayer.addEventListener("click", function(e){
+          if (e.target.closest(".vc-controls, .vc-resume-chip")) return;
+          if (!vcState.id) return;
+          if (window.matchMedia("(hover: none)").matches) {
+            var now = Date.now();
+            var rect = vcPlayer.getBoundingClientRect();
+            var x = (e.clientX - rect.left) / rect.width;
+            if (now - vcState.lastTap < 320) {
+              clearTimeout(vcState.tapTimer);
+              vcState.lastTap = 0;
+              if (x < 0.4) vcSeekBy(-10);
+              else if (x > 0.6) vcSeekBy(10);
+              else vcTogglePlay();
+            } else {
+              vcState.lastTap = now;
+              vcState.tapTimer = setTimeout(function(){
+                if (vcPlayer.classList.contains("controls-hidden")) vcShowControls(false);
+                else if (!vcVideo.paused) vcPlayer.classList.add("controls-hidden");
+              }, 320);
+            }
+          } else {
+            vcTogglePlay();
+          }
+        });
+        vcPlayer.addEventListener("dblclick", function(e){
+          if (e.target.closest(".vc-controls, .vc-resume-chip")) return;
+          if (!vcState.id) return;
+          if (!window.matchMedia("(hover: none)").matches) vcFullscreenBtn.click();
+        });
+        vcPlayer.addEventListener("mousemove", function(){ vcShowControls(false); });
+        vcPlayer.addEventListener("mouseleave", function(){ vcShowControls(false); });
+        vcPlayer.addEventListener("touchstart", function(){ vcShowControls(false); },
+          { passive:true });
+        vcPlayer.addEventListener("focusin", function(){ vcShowControls(true); });
+        vcPlayer.addEventListener("focusout", function(){ vcShowControls(false); });
+        vcPlayer.addEventListener("keydown", function(e){
+          if (!vcState.id) return;
+          if (e.target.closest("input, button")) return;
+          var key = e.key.toLowerCase();
+          if (key === " " || key === "k") { e.preventDefault(); vcTogglePlay(); }
+          else if (key === "arrowright") { e.preventDefault(); vcSeekBy(5); }
+          else if (key === "arrowleft") { e.preventDefault(); vcSeekBy(-5); }
+          else if (key === "l") vcSeekBy(10);
+          else if (key === "j") vcSeekBy(-10);
+          else if (key === "m") vcMuteBtn.click();
+          else if (key === "f") vcFullscreenBtn.click();
+          else if (/^[0-9]$/.test(key) && isFinite(vcVideo.duration)) {
+            vcVideo.currentTime = (Number(key) / 10) * vcVideo.duration;
+            vcHideResumeChip();
+            vcUpdateProgressUI();
+          }
+        });
+
+        document.getElementById("vcPlaylist").addEventListener("click", function(e){
+          var epBtn = e.target.closest("[data-vc-episode]");
+          if (epBtn) { vcSelectEpisode(epBtn.dataset.vcEpisode, true); return; }
+          var bookBtn = e.target.closest("[data-vc-book-row]");
+          if (bookBtn) openBook(Number(bookBtn.dataset.vcBookRow));
+        });
+        var continueGrid = document.getElementById("vcContinueGrid");
+        continueGrid.addEventListener("click", function(e){
+          var remove = e.target.closest("[data-vc-remove]");
+          if (remove) {
+            delete vcStore.episodes[remove.dataset.vcRemove];
+            vcSaveStore();
+            renderVideocastList();
+            return;
+          }
+          var card = e.target.closest("[data-vc-episode]");
+          if (card) {
+            vcSelectEpisode(card.dataset.vcEpisode, true);
+            vcPlayer.scrollIntoView({ behavior:"smooth", block:"center" });
+          }
+        });
+        document.getElementById("jumpVideocastLink").addEventListener("click", function(e){
+          e.preventDefault();
+          goToVideocast(null);
+        });
+        vcSyncControls();
       }
 
       var openQuotes = { 0:true }; /* a primeira, das janelas quebradas, já vem aberta */
@@ -2473,9 +5732,17 @@
             '<div class="featured-grid">' + featured.map(function(idx){
               var b = BOOKS[idx];
               var d = BOOK_DETAILS[idx];
-              return '<button type="button" class="featured-card" data-featured="' + idx + '" ' +
+              var vcEps = vcEpisodesForBook(idx);
+              var vcBtn = vcEps.length
+                ? '<button type="button" class="vc-card-btn" data-vc-card="' + idx + '" ' +
+                  'aria-label="' + esc(t("vcWatchBook") + " · " + bookTitle(b, idx)) + '">' +
+                  VC_PLAY_ICON + t("vcVideoBtn") +
+                  '<span class="dur">' + esc(vcDurationLabel(vcEps[0])) + '</span></button>'
+                : "";
+              return '<article class="featured-card">' +
+                '<button type="button" class="featured-open" data-featured="' + idx + '" ' +
                 'aria-label="' + esc(t("detailsAria", { title:bookTitle(b, idx), author:bookAuthor(b, idx) })) + '">' +
-                coverHTML(b, '<span class="avail-badge">' + t("available") + '</span>', idx) +
+                coverHTML(b, '<span class="avail-badge">' + t("available") + '</span>', idx, false) +
                 '<span class="featured-body">' +
                   '<span class="tag" style="--c:' + CATEGORIES[b.cat] + '">' + esc(catLabel(b.cat)) + ' · ' + esc(yearLabel(b)) + '</span>' +
                   '<h2>' + esc(bookTitle(b, idx)) + '</h2>' +
@@ -2483,10 +5750,13 @@
                   '<span class="desc">' + esc(bookShort(b, idx)) + ' ' +
                     t("featuredSuffix", { n:chapterCount(idx), unit:unitLabel(d) }) + '</span>' +
                   '<span class="featured-cta">' + t("openReview") + ' <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>' +
-                '</span></button>';
+                '</span></button>' + vcBtn + '</article>';
             }).join("") + '</div>';
           el.querySelectorAll("[data-featured]").forEach(function(card){
             card.addEventListener("click", function(){ openBook(Number(card.dataset.featured)); });
+          });
+          el.querySelectorAll("[data-vc-card]").forEach(function(btn){
+            btn.addEventListener("click", function(){ goToVideocast(Number(btn.dataset.vcCard)); });
           });
         } else { el.innerHTML = ""; }
 
@@ -2523,6 +5793,7 @@
 
       function render(){
         renderFeatured();
+        renderVideocastList();
         renderQuotes();
         var list = filtered();
         grid.innerHTML = list.map(function(b){
@@ -2540,7 +5811,7 @@
             ? '<span class="more">' + t("reviewChapters") + ' <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>'
             : '<span class="more soon-text">' + t("comingSoon") + '</span>';
           return head +
-            coverHTML(b, badge, idx) +
+            coverHTML(b, badge, idx, active) +
             '<div class="card-body">' +
               '<div class="card-meta"><span class="tag" style="--c:' + CATEGORIES[b.cat] + '">' + esc(catLabel(b.cat)) + '</span>' +
               '<span class="rank">#' + String(idx + 1).padStart(2,"0") + '</span></div>' +
@@ -2572,7 +5843,7 @@
       var COPY_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
       var CHECK_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
       var CHEV_ICON = '<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
-      function chapterHTML(ch, open, entry){
+      function chapterHTML(ch, open, entry, bookIdx){
         var mainTitle, subTitle, comment, teaching, practice, reflection;
         if (entry) {
           mainTitle = entry[0] || (state.lang === "en" ? ch.t : ch.pt);
@@ -2582,6 +5853,11 @@
           mainTitle = ch.pt; subTitle = ch.t;
           comment = ch.comment; teaching = ch.teaching; practice = ch.practice; reflection = ch.reflection;
         }
+        var ep = bookIdx != null ? vcEpisodeForChapter(bookIdx, ch.n) : null;
+        var watchBtn = ep
+          ? '<button type="button" class="vc-chapter-btn" data-vc-episode="' + esc(ep.id) + '">' +
+            VC_PLAY_ICON + t("vcWatchChapter") + '</button>'
+          : "";
         var middle = '<h4>' + t("practiceTitle") + '</h4><p>' + esc(practice) + '</p>' +
           '<h4>' + t("reflectionTitle") + '</h4><p class="reflection-q">' + esc(reflection) + '</p>';
         return '<div class="chapter' + (open ? " open" : "") + '">' +
@@ -2592,7 +5868,7 @@
             (subTitle && subTitle !== mainTitle ? '<span>' + esc(subTitle) + '</span>' : '') + '</span>' +
             CHEV_ICON +
           '</button>' +
-          '<div class="chapter-panel">' +
+          '<div class="chapter-panel">' + watchBtn +
             '<h4>' + t("chapterComment") + '</h4><p>' + esc(comment) + '</p>' +
             '<h4>' + t("chapterTeaching") + '</h4><div class="teaching"><p>' + esc(teaching) + '</p></div>' +
             middle +
@@ -2656,7 +5932,7 @@
                 part.chapters.map(function(ch){
                   var entry = di ? di.chapters[flat] : null;
                   flat++;
-                  var html = chapterHTML(ch, first, entry);
+                  var html = chapterHTML(ch, first, entry, idx);
                   first = false;
                   return html;
                 }).join("");
@@ -2699,6 +5975,21 @@
             }).join("");
         }
 
+        var vcEps = vcEpisodesForBook(idx);
+        var vcResumeEp = null;
+        for (var vi = 0; vi < vcEps.length; vi++) {
+          if (vcResumePoint(vcEps[vi].id)) { vcResumeEp = vcEps[vi]; break; }
+        }
+        var videocastHTML =
+          '<div class="vc-book-cta"><div>' +
+            '<h3>' + t("videocastTitle") + '</h3>' +
+            '<p>' + esc(t("videocastText")) + '</p></div>' +
+            '<button type="button" class="vc-watch-btn" id="vcWatchBookBtn">' + VC_PLAY_ICON +
+              (vcResumeEp
+                ? esc(t("vcContinueAt", { time:vcFormatTime(vcResumePoint(vcResumeEp.id)) }))
+                : t("vcWatchBook")) +
+            '</button></div>';
+
         modalContent.innerHTML =
           coverHTML(b, "", idx) +
           '<div class="modal-body">' +
@@ -2715,19 +6006,29 @@
               (bookQuotes.length ? '<span class="pill"><b>' + bookQuotes.length + '</b> ' +
                 (bookQuotes.length === 1 ? t("quoteOne") : t("quoteMany")) + '</span>' : '') +
             '</div>' +
+            videocastHTML +
             reviewHTML +
             '<h3>' + t("audienceTitle") + '</h3>' +
             '<div class="audience"><p>' + esc(bookAudience(b, idx)) + '</p></div>' +
             chaptersHTML +
             lessonsHTML +
             quotesHTML +
-            '<h3>' + t("videocastTitle") + '</h3>' +
-            '<div class="audience"><p>' + esc(t("videocastText")) + '</p></div>' +
           '</div>';
 
         if (!dialog.open) dialog.showModal();
         modalContent.scrollTop = 0;
         document.getElementById("modalClose").addEventListener("click", function(){ dialog.close(); });
+        document.getElementById("vcWatchBookBtn").addEventListener("click", function(){
+          dialog.close();
+          goToVideocast(idx);
+        });
+        modalContent.querySelectorAll("[data-vc-episode]").forEach(function(btn){
+          btn.addEventListener("click", function(){
+            dialog.close();
+            goToVideocast(null);
+            vcSelectEpisode(btn.dataset.vcEpisode, true);
+          });
+        });
         document.getElementById("modalClose").focus();
         modalContent.querySelectorAll("[data-goto-quote]").forEach(function(btn){
           btn.addEventListener("click", function(){
@@ -2854,9 +6155,16 @@
         setTheme(state.theme === "dark" ? "light" : "dark");
       });
 
+      bindVcPlayer();
       applyStaticI18n();
       renderFilters();
       render();
+      /* Primeiro episódio já no player: é só apertar o play — e, se a pessoa
+         parou no meio, ele já abre no mesmo ponto, como no YouTube. */
+      if (VIDEOCAST_EPISODES.length) vcSelectEpisode(VIDEOCAST_EPISODES[0].id, false);
+      if (window.location.hash === "#videocast") {
+        document.getElementById("videocast").scrollIntoView({ block:"start" });
+      }
     </script>
   </body>
 </html>

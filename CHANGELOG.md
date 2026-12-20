@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.76] — 2026-12-20
+
+### Added
+- Rosetta Cast episode **T1·E63 — Sistema de recomendação: o próximo clique, sem cair na bolha**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, interleaved in the interview-classics folder: candidate generation, ranking, cold start, feedback loops and exploration against the filter bubble — with the piece for each role on AWS, Azure, and Google Cloud, and honesty that no cloud sells your recommendation ready-made. Banner, search, folder map and word cloud updated. Season 1 now has 63 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.75] — 2026-12-20
 
 ### Added
