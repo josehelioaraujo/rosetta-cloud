@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.75] — 2026-12-20
+
+### Added
+- Rosetta Cast episode **T1·E62 — Chat em grupo: uma mensagem, mil telas, nenhuma perdida**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, interleaved in the interview-classics folder: the family group, the work group and the hundred-thousand channel, so Rose and Peter design group chat end to end — message as a stored, per-conversation numbered fact before delivery, WebSocket push with ephemeral presence, client id against duplicates, fan-out on write for small groups and pulled delta for giant ones, unread cursor, offline sync by sequence with push as a doorbell, economical receipts, media straight to storage and the end-to-end encryption decision — with the piece for each role on AWS, Azure, and Google Cloud, and honesty that no cloud sells group chat ready-made. Banner, search, folder map and word cloud updated. Season 1 now has 62 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.74.1] — 2026-12-20
 
 ### Fixed
