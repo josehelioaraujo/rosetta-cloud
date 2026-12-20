@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.77] — 2026-12-20
+
+### Added
+- Rosetta Cast episode **T1·E64 — Assistente IA com RAG: responder com a sua empresa, citando a fonte**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, in the real-systems folder: ingestion, chunking, embeddings, vector search, reranking, grounded answers with citations, guardrails against hallucination, evaluation, cost and privacy — with the piece for each role on AWS, Azure, and Google Cloud, and honesty that no cloud sells your assistant ready-made. Banner, search, folder map and word cloud updated. Season 1 now has 64 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.76] — 2026-12-20
 
 ### Added
