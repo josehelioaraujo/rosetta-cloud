@@ -1,10 +1,10 @@
 # Rosetta Book
 
-**Versão 1.46 · dezembro de 2026**
+**Versão 1.47 · dezembro de 2026**
 
 O clube do livro da família Rosetta: 67 livros em várias áreas do conhecimento — engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e inteligência artificial — com busca por título ou autor, filtros por área e tema e resenhas originais.
 
-Vinte e oito livros estão completos no formato do clube — resenha, capítulos comentados e as **Lições que ficam**, os ensinamentos para copiar e guardar:
+Vinte e nove livros estão completos no formato do clube — resenha, capítulos comentados e as **Lições que ficam**, os ensinamentos para copiar e guardar:
 
 - *Designing Data-Intensive Applications* (Martin Kleppmann);
 - *Nexus* (Yuval Noah Harari), abrindo a área de inteligência artificial;
@@ -18,9 +18,10 @@ Vinte e oito livros estão completos no formato do clube — resenha, capítulos
 - *Superinteligência* (Nick Bostrom);
 - *Atlas da IA* (Kate Crawford);
 - *A Onda que se Aproxima* (Mustafa Suleyman);
-- *Kubernetes: Up and Running* (Brendan Burns, Joe Beda e Kelsey Hightower).
+- *Kubernetes: Up and Running* (Brendan Burns, Joe Beda e Kelsey Hightower);
+- *Kubernetes Patterns* (Bilgin Ibryam e Roland Huß), fechando a trilogia Kubernetes.
 
-Site trilíngue (PT-BR/EN/ES), como o Rosetta Cloud, com botão dark/light de ícone sol/lua, sem label. A seção separada **Frases célebres** reúne 86 frases com o original, a tradução e o contexto de cada uma — clique numa frase para ver de onde ela vem.
+Site trilíngue (PT-BR/EN/ES), como o Rosetta Cloud, com botão dark/light de ícone sol/lua, sem label. A seção separada **Frases célebres** reúne 88 frases com o original, a tradução e o contexto de cada uma — clique numa frase para ver de onde ela vem.
 
 *Antifrágil* (Nassim Taleb) e *Hábitos Atômicos* (James Clear) já estão visíveis na estante. Os demais títulos entram um a um, no mesmo formato, e o videocast comentando capítulo a capítulo já começou: DDIA capítulos 1–3, Nexus capítulo 1 e Essencialismo capítulo 1, com Rose e Peter direto ao capítulo, em PT-BR/EN/ES, com diagramas, legendas e retomada do mesmo ponto ao voltar.
 

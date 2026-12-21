@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.78] — 2026-12-21
+
+### Added
+- Rosetta Cast episode **T1·E65 — Timeline tipo Twitter/X**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, in the interview-classics folder: hybrid fan-out, timeline cache of IDs, Following vs For You, search, trends and deletion — with the piece for each role on AWS, Azure, and Google Cloud, and the new **Trade-offs** section (what you gain vs what you pay) in the lesson and video. Banner, search, folder map and word cloud updated; the Twitter/X coming-soon card leaves the queue. Season 1 now has 65 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.77.1] — 2026-12-21
 
 ### Added
