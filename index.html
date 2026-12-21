@@ -2887,6 +2887,10 @@ body[data-area="criador"] .top-share{display:none!important}
   color:var(--ink);border-radius:999px;padding:8px 13px;font-weight:700;
   font-size:13.5px;min-height:42px;cursor:pointer}
 .hm-eda-links button:hover{border-color:var(--ink)}
+.hm-queue-list{display:flex;flex-wrap:wrap;gap:7px;list-style:none;margin:0;padding:0}
+.hm-queue-list li{border:1.5px dashed var(--line);background:var(--paper2);
+  color:var(--ink);border-radius:999px;padding:8px 13px;font-weight:700;
+  font-size:13.5px;line-height:1.35}
 @media (max-width:640px){.hm-eda{padding:18px}}
 @media print{.hm-search,.hm-eda,.rel-box,.pc-scenarios{display:none!important}}
 
@@ -3501,7 +3505,7 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.77 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.77.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
 </aside>
 <div id="side-overlay" hidden></div>
 
@@ -3557,7 +3561,7 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
       <div>
         <div class="hm-kicker-row">
           <span class="pill green" id="hm-kicker">Um tradutor entre nuvens</span>
-          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.77 · em evolução contínua <span aria-hidden="true">›</span></button>
+          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.77.1 · em evolução contínua <span aria-hidden="true">›</span></button>
         </div>
         <h1 id="hm-title">Você não precisa reaprender a nuvem.<br>Só <span class="a">traduzir</span> <span class="z">os nomes</span>.</h1>
         <p class="hm-lead" id="hm-lead">O <b>Rosetta Cloud</b> é um projeto de estudos que coloca os serviços da <b>AWS</b>, da <b>Azure</b> e do <b>Google Cloud</b> lado a lado: o mesmo bloco de construção, com o nome que ele tem em cada nuvem. O propósito é simples — quem já conhece uma nuvem não deveria começar do zero na outra, e quem está começando deveria aprender o <b>conceito uma vez</b> e ganhar os outros nomes de quebra.</p>
@@ -4407,7 +4411,7 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, três nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button> · <a href="https://mapa-equivalencias-tres-nuvens.vercel.app" target="_blank" rel="noopener">Mapa das Equivalências — Três Nuvens ↗</a> (PDFs para baixar)</span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.77 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.77.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a><br><a href="https://www.linkedin.com/in/helio-andrade-b8b5517/" target="_blank" rel="noopener">LinkedIn · linkedin.com/in/helio-andrade-b8b5517</a></span>
   </footer>
 </main>
@@ -4440,16 +4444,16 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
   </div>
 </dialog>
 
-<script src="assets/data/equivalencias.js?v=2.77"></script>
-<script src="assets/data/estrutura.js?v=2.77"></script>
-<script src="assets/data/system-design.js?v=2.77"></script>
-<script src="assets/data/episodios.js?v=2.77"></script>
-<script src="assets/data/videocast.js?v=2.77"></script>
-<script src="assets/data/changelog.js?v=2.77"></script>
-<script src="assets/data/i18n.js?v=2.77"></script>
+<script src="assets/data/equivalencias.js?v=2.77.1"></script>
+<script src="assets/data/estrutura.js?v=2.77.1"></script>
+<script src="assets/data/system-design.js?v=2.77.1"></script>
+<script src="assets/data/episodios.js?v=2.77.1"></script>
+<script src="assets/data/videocast.js?v=2.77.1"></script>
+<script src="assets/data/changelog.js?v=2.77.1"></script>
+<script src="assets/data/i18n.js?v=2.77.1"></script>
 <script>
 "use strict";
-/* Dados separados em assets/data/*.js (v2.77): scripts clássicos carregados antes deste, definindo os mesmos globais (LESSONS, SD, PODCAST_EPISODES, CHANGELOG, traduções...). Sem módulos, sem framework, sem backend. */
+/* Dados separados em assets/data/*.js (v2.77.1): scripts clássicos carregados antes deste, definindo os mesmos globais (LESSONS, SD, PODCAST_EPISODES, CHANGELOG, traduções...). Sem módulos, sem framework, sem backend. */
 
 
 
@@ -6581,7 +6585,7 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.77 · Changelog","version 2.77 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.77.1 · Changelog","version 2.77.1 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   var langSel=$("lang-select");if(langSel)langSel.value=lang;
@@ -10042,7 +10046,19 @@ function renderHomeClassicos(){
       L3("Lição: CDN perto do usuário →","Lesson: CDN near the user →","Lección: CDN cerca del usuario →")+'</button>'+
     '<button type="button" data-rel="sd:9">'+
       L3("Lição: rate limiting, proteger a porta →","Lesson: rate limiting, guard the door →","Lección: rate limiting, proteger la puerta →")+'</button>'+
-    '</div>';
+    '</div>'+
+    '<div class="hm-eda-sub">'+
+      L3("Na fila · em breve — ainda sem episódio","In the queue · coming soon — no episode yet","En la fila · próximamente — todavía sin episodio")+'</div>'+
+    '<ul class="hm-queue-list" aria-label="'+
+      esc(L3("Clássicos futuros em breve","Future classics coming soon","Clásicos futuros próximamente"))+'">'+
+    [L3("Twitter/X · timeline","Twitter/X · timeline","Twitter/X · timeline"),
+     "Instagram","YouTube",
+     L3("Google Docs · colaboração","Google Docs · collaboration","Google Docs · colaboración"),
+     L3("Dropbox · sincronização","Dropbox · sync","Dropbox · sincronización"),
+     "Slack"].map(function(name){
+       return '<li>'+esc(name)+' · <b>'+
+         L3("em breve","coming soon","próximamente")+'</b></li>';
+     }).join("")+'</ul>';
 }
 function renderHomeCast(){
   var banner=$("hm-watch-new");
@@ -10121,7 +10137,7 @@ function pcCompareHTML(ep){
    nascer resumida. O estado sobrevive a trocar de episódio, de
    idioma e de áudio/vídeo (renderPodcast reconstrói a página). */
 var PC_SEASONS_OPEN={s1:true,s1next:false,s2:false,s3:false};
-function pcSeasonToggleHTML(key,title,count,bodyId){
+function pcSeasonToggleHTML(key,title,count,bodyId,countLabel){
   var open=!!PC_SEASONS_OPEN[key];
   var label=(open?L3("Recolher","Collapse","Contraer")
                  :L3("Expandir","Expand","Expandir"))+": "+title;
@@ -10132,7 +10148,7 @@ function pcSeasonToggleHTML(key,title,count,bodyId){
     '<svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>'+
     '<span class="pc-season-title">'+title+'</span>'+
     (count?'<span class="pc-season-count">'+count+" "+
-      L3("episódios","episodes","episodios")+'</span>':"")+
+      (countLabel||L3("episódios","episodes","episodios"))+'</span>':"")+
     '</button>';
 }
 function pcSetSeason(key,open){
@@ -10214,7 +10230,7 @@ function renderPodcast(){
         '</button></article>';
     }).join("");
     return '<div class="pc-season-head"><h2>'+
-      pcSeasonToggleHTML(key,title,items.length,bodyId)+'</h2></div>'+
+      pcSeasonToggleHTML(key,title,items.length,bodyId,L3("temas","topics","temas"))+'</h2></div>'+
       '<div class="pc-season-body" id="'+bodyId+'"'+
       (PC_SEASONS_OPEN[key]?"":" hidden")+'>'+
       '<p class="pc-season-sub">'+sub+'</p>'+
@@ -10321,11 +10337,11 @@ function renderPodcast(){
     '</div>'+
     '<section id="pc-season-1-future">'+
       futureSeason(1,"s1next","pc-season-1-future-body",
-        L3("Temporada 1 · próximos das pastas","Season 1 · next from the folders","Temporada 1 · próximos de las carpetas"),
-        L3("O streaming de vídeo já está no ar em Sistemas reais, em áudio e vídeo nos três idiomas. A fila continua nas duas pastas — outros sistemas reais e os outros clássicos esperam a vez, sem ordem prometida.",
-           "Video streaming is already out in Real systems, in audio and video in all three languages. The queue continues in both folders — other real systems and the other classics await their turn, with no promised order.",
-           "El streaming de video ya está al aire en Sistemas reales, en audio y video en los tres idiomas. La fila sigue en las dos carpetas: otros sistemas reales y los otros clásicos esperan su turno, sin orden prometido."),
-        L3("Planejado","Planned","Planeado"))+
+        L3("Temporada 1 · próximos clássicos","Season 1 · upcoming classics","Temporada 1 · próximos clásicos"),
+        L3("Seis clássicos novos entraram na fila, <b>ainda sem episódio</b>: timeline tipo Twitter/X, Instagram, YouTube, colaboração tipo Google Docs, sincronização tipo Dropbox e Slack. Quando saírem, entram em <b>áudio e vídeo nos três idiomas</b>.",
+           "Six new classics joined the queue, <b>with no episode yet</b>: a Twitter/X-style timeline, Instagram, YouTube, Google Docs-style collaboration, Dropbox-style sync and Slack. When they air, they arrive in <b>audio and video in all three languages</b>.",
+           "Seis clásicos nuevos entraron en la fila, <b>todavía sin episodio</b>: timeline tipo Twitter/X, Instagram, YouTube, colaboración tipo Google Docs, sincronización tipo Dropbox y Slack. Cuando salgan, llegan en <b>audio y video en los tres idiomas</b>."),
+        L3("Em breve","Coming soon","Próximamente"))+
     '</section>'+
     '<section id="pc-season-2">'+
       futureSeason(2,"s2","pc-season-2-body",

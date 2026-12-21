@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.77.1] — 2026-12-21
+
+### Added
+- Six upcoming interview classics added to the queue as coming soon, in PT-BR, EN, and ES: timeline tipo Twitter/X, Instagram, YouTube, colaboração tipo Google Docs, sincronização tipo Dropbox, and Slack. Counts unchanged at 57 equivalences, 201 lessons, and 64 episodes.
+
 ## [2.77] — 2026-12-20
 
 ### Added

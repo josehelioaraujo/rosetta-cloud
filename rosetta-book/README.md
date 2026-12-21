@@ -1,17 +1,17 @@
 # Rosetta Book
 
-**Versão 1.34 · dezembro de 2026**
+**Versão 1.36 · dezembro de 2026**
 
 O clube do livro da família Rosetta: 67 livros em várias áreas do conhecimento — engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e inteligência artificial — com busca por título ou autor, filtros por área e tema e resenhas originais.
 
-Dezessete livros estão completos no formato do clube — resenha, capítulos comentados e as **Lições que ficam**, os ensinamentos para copiar e guardar:
+Dezenove livros estão completos no formato do clube — resenha, capítulos comentados e as **Lições que ficam**, os ensinamentos para copiar e guardar:
 
 - *Designing Data-Intensive Applications* (Martin Kleppmann);
 - *Nexus* (Yuval Noah Harari), abrindo a área de inteligência artificial;
 - *Meditações* (Marco Aurélio), abrindo a área de estoicismo;
 - *Essencialismo* (Greg McKeown).
 
-Site trilíngue (PT-BR/EN/ES), como o Rosetta Cloud, com botão dark/light de ícone sol/lua, sem label. A seção separada **Frases célebres** reúne 65 frases com o original, a tradução e o contexto de cada uma — clique numa frase para ver de onde ela vem.
+Site trilíngue (PT-BR/EN/ES), como o Rosetta Cloud, com botão dark/light de ícone sol/lua, sem label. A seção separada **Frases célebres** reúne 69 frases com o original, a tradução e o contexto de cada uma — clique numa frase para ver de onde ela vem.
 
 *Antifrágil* (Nassim Taleb) e *Hábitos Atômicos* (James Clear) já estão visíveis na estante. Os demais títulos entram um a um, no mesmo formato, e o videocast comentando capítulo a capítulo já começou: DDIA capítulos 1–3, Nexus capítulo 1 e Essencialismo capítulo 1, com Rose e Peter direto ao capítulo, em PT-BR/EN/ES, com diagramas, legendas e retomada do mesmo ponto ao voltar.
 
