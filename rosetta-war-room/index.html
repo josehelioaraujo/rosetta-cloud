@@ -1,0 +1,1227 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light" data-contrast="normal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Rosetta War Room — simulações de crise em Payments</title>
+<meta name="author" content="Hélio Andrade">
+<meta name="description" content="Rosetta War Room: simulações educacionais de war room por indústria, começando por Payments. Alerta, investigação, hipóteses, evidências, causa raiz, mitigação, postmortem, score e trade-offs — com Dev, SRE, Plataforma, Negócios, Suporte, Segurança, Comunicação e o cliente na sala.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f3f0e6; --paper2:#ebe7d8; --card:#fffdf6; --ink:#1c2420; --muted:#4c5a52;
+  --line:#cfc8ae; --teal:#0b6e5d; --teal-dark:#084f43; --teal-bg:#dcefe7;
+  --red:#b3261e; --red-bg:#fbe9e7; --amber:#9a5b00; --amber-bg:#fdf0d8;
+  --aws:#e86a17; --azure:#0f6cbd; --gcp:#137333; --dark:#20261f; --radius:16px;
+  --shadow:4px 4px 0 var(--ink);
+}
+[data-theme="dark"]{
+  --paper:#151913; --paper2:#1e241b; --card:#20261d; --ink:#eef0e2; --muted:#c2c9b2;
+  --line:#3d4634; --teal:#3ec9a7; --teal-dark:#7fe0c6; --teal-bg:#17352c;
+  --red:#ff8a80; --red-bg:#3d2320; --amber:#f5b96a; --amber-bg:#3a2c12;
+  --dark:#0e120c; --shadow:4px 4px 0 rgba(0,0,0,.55);
+}
+[data-contrast="strong"]{--muted:#33413a;--line:#a89f7d}
+[data-theme="dark"][data-contrast="strong"]{--muted:#dde3cc;--line:#5a6650}
+[data-contrast="max"]{--muted:#1c2420;--line:#6f6749}
+[data-theme="dark"][data-contrast="max"]{--muted:#ffffff;--line:#8a9678}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Archivo,system-ui,sans-serif;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button{font:inherit;min-height:40px;cursor:pointer;color:inherit}
+a{color:var(--teal-dark)}
+.layout{max-width:1460px;margin:0 auto;display:grid;grid-template-columns:268px minmax(0,1fr);gap:8px;align-items:start}
+.wrap{min-width:0;padding:0 20px 72px}
+.sidebar{position:sticky;top:64px;padding:22px 0 22px 20px;max-height:calc(100vh - 64px);overflow:auto}
+.side-box{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:12px}
+.side-title{font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);padding:4px 8px 10px}
+.folder-head,.cat-head{width:100%;display:flex;align-items:center;gap:8px;background:none;border:0;border-radius:10px;padding:9px 8px;text-align:left;font-weight:900}
+.folder-head{font-size:16px}
+.folder-head:hover,.cat-head:hover{background:var(--paper2)}
+.cat-head{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;min-height:38px}
+.chev{display:inline-block;transition:transform .25s ease;font-size:13px;color:var(--teal-dark);flex:none}
+[aria-expanded="false"]>.chev{transform:rotate(-90deg)}
+.folder-body{margin-left:10px;padding-left:10px;border-left:1.5px dashed var(--line)}
+.cat-body{display:grid;gap:2px;margin:2px 0 8px}
+.side-item{display:flex;align-items:center;gap:8px;padding:9px 10px;border-radius:10px;text-decoration:none;color:var(--ink);font-size:14px;font-weight:650;line-height:1.35;min-height:42px}
+a.side-item:hover{background:var(--paper2)}
+.side-item.active{background:var(--teal-bg);color:var(--teal-dark);font-weight:850}
+.side-item.soon{color:var(--muted);font-weight:550}
+.side-item .mini{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);flex:none}
+.side-item .ic{flex:none;width:22px;height:22px;border-radius:7px;display:grid;place-items:center;background:var(--paper2);font-size:11px}
+.side-item.active .ic{background:var(--teal);color:#fff}
+.side-links{display:grid;gap:2px;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+.author{margin-top:12px;padding:12px 8px 4px;border-top:1px solid var(--line);font-size:13.5px;line-height:1.5}
+.author b{display:block;font-size:15px}
+.author .who{color:var(--muted);font-size:12.5px}
+.author .alinks{display:flex;gap:14px;margin-top:6px;flex-wrap:wrap}
+.author .alinks a{font-weight:800;text-decoration:none;padding:6px 0}
+.author .ver{margin-top:8px;font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--muted)}
+.changelog{margin-top:18px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:16px 18px}
+.changelog h3{margin:0 0 8px;font-size:16px;color:var(--ink)}
+.changelog ul{margin:0;padding-left:18px;line-height:1.65}
+.changelog .mono{color:var(--teal-dark);font-weight:600}
+.mono{font-family:"IBM Plex Mono",monospace}
+h2{font-size:clamp(24px,3.4vw,36px);letter-spacing:-.025em;margin:0 0 8px;font-weight:900}
+.lead{color:var(--muted);font-size:16.5px;line-height:1.55;margin:0 0 22px;max-width:72ch}
+section{padding:44px 0 4px;scroll-margin-top:76px}
+.tag{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:600;
+  letter-spacing:.12em;padding:3px 8px;border-radius:6px;text-transform:uppercase}
+.tag.red{background:var(--red-bg);color:var(--red)}
+.tag.teal{background:var(--teal-bg);color:var(--teal-dark)}
+.tag.amber{background:var(--amber-bg);color:var(--amber)}
+.tag.grey{background:var(--paper2);color:var(--muted)}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--paper) 94%,transparent);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topbar-in{max-width:1460px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font-weight:900;font-size:19px;letter-spacing:-.02em;display:flex;align-items:center;gap:9px}
+.brand .mark{width:30px;height:30px;border-radius:8px;background:var(--dark);color:#fff;display:grid;place-items:center;
+  font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;flex:none}
+[data-theme="dark"] .brand .mark{background:var(--teal-bg);color:var(--teal-dark)}
+.brand .hl{background:#bfe3d8;border-radius:5px;padding:0 5px;color:#1c2420}
+.nav{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap}
+.nav a{padding:10px 12px;border-radius:10px;font-weight:700;color:var(--muted);text-decoration:none;font-size:14.5px}
+.nav a:hover{background:var(--paper2);color:var(--ink)}
+.tools{display:flex;gap:6px;flex-wrap:wrap}
+.tools button{border:1.5px solid var(--line);background:var(--card);border-radius:10px;padding:6px 11px;
+  font-weight:700;font-size:13px;min-height:38px}
+.tools button[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+[data-theme="dark"] .tools button[aria-pressed="true"]{color:#0e1a15}
+
+/* hero */
+.hero{padding:36px 0 6px;display:grid;grid-template-columns:1.45fr 1fr;gap:28px;align-items:start}
+.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.02;letter-spacing:-.03em;margin:10px 0 14px;font-weight:900}
+.hero h1 .r{color:var(--red)} .hero h1 .t{color:var(--teal)}
+.hero p{font-size:17px;line-height:1.55;color:var(--muted);margin:0 0 18px;max-width:60ch}
+.hero p b{color:var(--ink)}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.btn{border:2px solid var(--ink);background:var(--teal);color:#fff;border-radius:12px;padding:11px 20px;
+  font-weight:800;font-size:15.5px;box-shadow:var(--shadow);text-decoration:none;display:inline-flex;align-items:center;min-height:46px}
+[data-theme="dark"] .btn{color:#0e1a15}
+.btn.ghost{background:var(--card);color:var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.disclaimer{margin-top:20px;background:var(--amber-bg);border:1.5px solid var(--amber);border-radius:14px;
+  padding:14px 16px;font-size:14.5px;line-height:1.55;color:var(--ink)}
+.disclaimer b{color:var(--amber)}
+.board{background:var(--card);border:1.5px solid var(--ink);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.board h3{margin:0 0 12px;font-size:15px;letter-spacing:.02em;display:flex;align-items:center;gap:8px}
+.pulse{width:10px;height:10px;border-radius:50%;background:var(--red);flex:none;animation:pl 1.4s infinite}
+@keyframes pl{0%,100%{opacity:1}50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.pulse{animation:none}html{scroll-behavior:auto}}
+.board .row{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-top:1px dashed var(--line);
+  font-size:14px}
+.board .row span:first-child{color:var(--muted);font-weight:600}
+.board .row b{text-align:right}
+.board .clock{font-family:"IBM Plex Mono",monospace;font-size:26px;font-weight:600;color:var(--red)}
+
+/* actors */
+.actors{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.actor{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:15px}
+.actor:hover{border-color:var(--ink)}
+.actor .head{display:flex;align-items:center;gap:10px;margin-bottom:9px}
+.avatar{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:13px;
+  color:#fff;flex:none;border:2px solid var(--ink)}
+.actor h3{margin:0;font-size:16px;letter-spacing:-.01em}
+.actor .role{font-size:12.5px;color:var(--muted);font-weight:600}
+.actor p{margin:0 0 8px;font-size:13.5px;line-height:1.5;color:var(--muted)}
+.actor .asks{font-size:13.5px;line-height:1.45;background:var(--paper2);border-radius:9px;padding:8px 10px}
+.actor .asks b{display:block;font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+
+/* simulation */
+.sim-grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:16px;align-items:start}
+.stage{border:1.5px solid var(--line);border-radius:20px;overflow:hidden;
+  background:linear-gradient(var(--paper2) 1px,transparent 1px),linear-gradient(90deg,var(--paper2) 1px,transparent 1px),var(--card);
+  background-size:26px 26px}
+.stage-head{display:flex;align-items:center;gap:10px;padding:14px 18px;flex-wrap:wrap}
+.crumb{background:var(--card);border:1.5px solid var(--line);border-radius:11px;padding:7px 12px;font-size:13.5px;
+  display:flex;gap:8px;align-items:center;font-weight:700}
+.crumb .n{background:var(--dark);color:#fff;border-radius:6px;padding:1px 7px;font-family:"IBM Plex Mono",monospace;font-size:11.5px}
+[data-theme="dark"] .crumb .n{background:var(--teal-bg);color:var(--teal-dark)}
+.progress{height:8px;background:var(--paper2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.progress i{display:block;height:100%;background:var(--teal);transition:width .45s ease;width:0}
+.flow{display:flex;align-items:stretch;gap:0;padding:20px 18px 6px;flex-wrap:wrap;justify-content:center}
+.node{background:var(--card);border:2px solid var(--line);border-radius:13px;padding:10px 12px;text-align:center;
+  min-width:92px;flex:1 1 92px;max-width:150px;opacity:.55;transition:all .4s ease}
+.node b{display:block;font-size:14px;letter-spacing:-.01em}
+.node small{color:var(--muted);font-size:11px;font-family:"IBM Plex Mono",monospace}
+.node.hot{opacity:1;border-color:var(--red);box-shadow:4px 4px 0 var(--red);transform:translateY(-3px)}
+.node.done{opacity:1;border-color:var(--teal)}
+.arrow{align-self:center;padding:0 4px;color:var(--muted);font-weight:900}
+.step-body{padding:14px 22px 22px}
+.step-body h3{font-size:clamp(21px,2.6vw,28px);margin:4px 0 10px;letter-spacing:-.02em}
+.speech{display:flex;gap:12px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.speech p{margin:2px 0 0;line-height:1.55;font-size:15.5px}
+.speech .who{font-weight:900;font-size:14px}
+.speech .who small{color:var(--muted);font-weight:600}
+.evidence{background:var(--dark);color:#d8e6c8;border-radius:13px;padding:14px 16px;font-family:"IBM Plex Mono",monospace;
+  font-size:13px;line-height:1.75;overflow-wrap:anywhere;margin-bottom:16px}
+.evidence .lbl{color:#8fa382;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:4px}
+.evidence .bad{color:#ff9d94}.evidence .ok{color:#7fe0c6}
+.decide{font-weight:900;font-size:16px;margin:0 0 10px}
+.opts{display:grid;gap:9px}
+.opts button{text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:13px;
+  padding:13px 15px;font-size:15px;line-height:1.45;font-weight:600;display:flex;gap:11px;align-items:flex-start}
+.opts button:hover:not(:disabled){border-color:var(--ink)}
+.opts button .k{font-family:"IBM Plex Mono",monospace;background:var(--paper2);border-radius:7px;
+  padding:1px 8px;font-size:12.5px;flex:none;margin-top:1px}
+.opts button.right{border-color:var(--teal);background:var(--teal-bg)}
+.opts button.mid{border-color:var(--amber);background:var(--amber-bg)}
+.opts button.wrong{border-color:var(--red);background:var(--red-bg)}
+.opts button:disabled{cursor:default;opacity:.92}
+.feedback{margin-top:14px;border:1.5px solid var(--ink);border-radius:14px;background:var(--card);
+  padding:15px 17px;box-shadow:var(--shadow)}
+.feedback p{margin:0 0 10px;line-height:1.55;font-size:15px}
+.feedback .trade{background:var(--paper2);border-radius:10px;padding:11px 13px;font-size:14px;line-height:1.55}
+.feedback .trade b{display:block;font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+.step-nav{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.step-nav .btn{padding:10px 18px;font-size:15px}
+.step-nav .btn[disabled]{opacity:.45;pointer-events:none}
+
+/* score panel */
+.score{background:var(--card);border:1.5px solid var(--ink);border-radius:var(--radius);padding:18px;
+  box-shadow:var(--shadow);position:sticky;top:76px}
+.score h3{margin:0 0 4px;font-size:17px}
+.score .sub{color:var(--muted);font-size:13px;line-height:1.5;margin:0 0 14px}
+.score .total{font-family:"IBM Plex Mono",monospace;font-size:34px;font-weight:600;line-height:1}
+.score .total small{font-size:15px;color:var(--muted)}
+.dim{margin-top:13px}
+.dim .lab{display:flex;justify-content:space-between;font-size:13px;font-weight:700;margin-bottom:5px}
+.dim .lab span:last-child{font-family:"IBM Plex Mono",monospace;color:var(--muted)}
+.bar{height:9px;background:var(--paper2);border-radius:99px;overflow:hidden;border:1px solid var(--line)}
+.bar i{display:block;height:100%;background:var(--teal);border-radius:99px;transition:width .5s ease;width:0}
+.verdict{margin-top:16px;background:var(--teal-bg);border-radius:12px;padding:13px 15px;font-size:14.5px;line-height:1.55;display:none}
+.verdict.show{display:block}
+.verdict b{display:block;font-size:16px;margin-bottom:3px}
+
+/* video */
+.player{border:2px solid var(--ink);border-radius:20px;overflow:hidden;background:var(--dark);box-shadow:var(--shadow)}
+.screen{padding:30px 24px 22px;color:#eef0e2;min-height:300px;display:flex;flex-direction:column}
+.screen .scene-tag{align-self:flex-start}
+.hosts{display:flex;gap:26px;justify-content:center;margin:18px 0 8px;flex-wrap:wrap}
+.host{text-align:center;opacity:.45;transition:all .4s ease}
+.host.on{opacity:1;transform:translateY(-4px)}
+.bot{width:92px;height:92px;border-radius:24px;margin:0 auto 8px;display:grid;place-items:center;position:relative;
+  border:2.5px solid #eef0e2;font-family:"IBM Plex Mono",monospace;font-size:26px;font-weight:600}
+.bot.rose{background:#3a1d2c;color:#ffb7d5}
+.bot.peter{background:#26303a;color:#bcd7f5}
+.bot::before{content:"";position:absolute;top:-16px;left:50%;width:3px;height:14px;background:#eef0e2;transform:translateX(-50%)}
+.bot::after{content:"";position:absolute;top:-22px;left:50%;width:9px;height:9px;border-radius:50%;
+  background:var(--aws);transform:translateX(-50%)}
+.host b{display:block;font-size:16px}
+.host small{color:#aab39c;font-size:12.5px}
+.caption{max-width:760px;margin:10px auto 0;text-align:center;font-size:clamp(17px,2.4vw,22px);
+  line-height:1.5;font-weight:600;min-height:66px}
+.caption .who{color:#7fe0c6}
+.vdiagram{display:flex;align-items:stretch;justify-content:center;gap:0;flex-wrap:wrap;margin:16px auto 2px;max-width:860px;width:100%}
+.vnode{background:#232a1e;border:2px solid #3d4634;border-radius:12px;padding:8px 6px;text-align:center;flex:1 1 76px;max-width:118px;opacity:.55;transition:all .4s ease}
+.vnode b{display:block;font-size:13px;color:#eef0e2}
+.vnode small{color:#aab39c;font-size:10.5px;font-family:"IBM Plex Mono",monospace}
+.vnode.hot{opacity:1;border-color:#ff8a80;box-shadow:4px 4px 0 #b3261e;transform:translateY(-3px)}
+.vnode.done{opacity:1;border-color:#3ec9a7}
+.varrow{align-self:center;padding:0 3px;color:#aab39c;font-weight:900}
+.vmeta{align-self:center;margin:12px auto 0;background:#fdf0d8;color:#5c3a00;border-radius:99px;padding:6px 14px;font-family:"IBM Plex Mono",monospace;font-size:12.5px;font-weight:600;text-align:center}
+.screen{cursor:pointer}
+.bigplay{align-self:center;margin-top:14px;background:var(--teal);color:#fff;border:2px solid #eef0e2;border-radius:99px;padding:12px 26px;font-weight:900;font-size:16px;box-shadow:4px 4px 0 rgba(0,0,0,.5)}
+.bigplay[hidden]{display:none}
+.controls button[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+.vstatus{padding:0 16px 12px;background:#12160f;color:#f5b96a;font-size:13.5px;font-weight:650}
+.vstatus:empty{display:none}
+.controls{display:flex;align-items:center;gap:8px;padding:12px 16px;background:#12160f;flex-wrap:wrap}
+.controls button{background:#232a1e;color:#eef0e2;border:1.5px solid #3d4634;border-radius:11px;
+  padding:8px 15px;font-weight:800;min-height:42px}
+.controls button:hover{border-color:#7fe0c6}
+.controls .play{background:var(--teal);border-color:var(--teal);color:#fff;min-width:118px}
+.controls .time{margin-left:auto;font-family:"IBM Plex Mono",monospace;color:#aab39c;font-size:13px}
+.vprogress{height:7px;background:#232a1e}
+.vprogress i{display:block;height:100%;background:var(--aws);width:0;transition:width .4s linear}
+
+/* scenarios */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:15px;padding:17px;display:flex;flex-direction:column;gap:8px}
+.card:hover{border-color:var(--ink)}
+.card.live{border:2px solid var(--ink);box-shadow:var(--shadow)}
+.card h3{margin:0;font-size:18px;letter-spacing:-.015em}
+.card p{margin:0;color:var(--muted);font-size:14px;line-height:1.55;flex:1}
+.card .meta{display:flex;gap:6px;flex-wrap:wrap}
+.card a{font-weight:800;text-decoration:none;padding:8px 0}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{border:1.5px dashed var(--line);border-radius:99px;padding:8px 14px;font-weight:700;font-size:14px;color:var(--muted);background:var(--card)}
+
+/* method */
+.method{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.mstep{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:16px}
+.mstep .num{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--teal-dark);font-weight:600}
+.mstep h3{margin:5px 0 6px;font-size:16.5px}
+.mstep p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.55}
+
+footer{margin-top:56px;border-top:1px solid var(--line);padding:26px 0 8px;color:var(--muted);font-size:14px;line-height:1.65}
+footer .links{display:flex;gap:18px;flex-wrap:wrap;margin:8px 0}
+footer a{font-weight:700;padding:6px 0}
+
+@media (max-width:1020px){
+  .layout{grid-template-columns:1fr}
+  .sidebar{position:static;padding:16px 20px 0;max-height:none;overflow:visible}
+  .actors{grid-template-columns:repeat(2,1fr)}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .method{grid-template-columns:repeat(2,1fr)}
+  .sim-grid{grid-template-columns:1fr}
+  .score{position:static}
+}
+@media (max-width:720px){
+  .hero{grid-template-columns:1fr}
+  .nav{order:3;margin-left:0}
+  .actors,.cards{grid-template-columns:1fr}
+  .method{grid-template-columns:1fr}
+  .node{min-width:76px;flex-basis:76px;padding:8px 6px}
+  .node b{font-size:12.5px}
+  .arrow{padding:0 1px}
+  .step-body{padding:12px 15px 18px}
+  .wrap{padding:0 14px 64px}
+  .sidebar{padding:14px 14px 0}
+  section{scroll-margin-top:150px}
+  .vnode{flex-basis:62px;padding:7px 3px}.vnode b{font-size:11.5px}.varrow{padding:0 1px}
+  .topbar-in{padding:10px 14px}
+}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="topbar-in">
+  <div class="brand"><span class="mark">R</span>Rosetta <span class="hl">War Room</span></div>
+  <nav class="nav">
+    <a href="#sala" data-i18n="navRoom">A sala</a>
+    <a href="#simulacao" data-i18n="navSim">Simulação</a>
+    <a href="#video" data-i18n="navVideo">Vídeo</a>
+    <a href="#cenarios" data-i18n="navScen">Cenários</a>
+  </nav>
+  <div class="tools" role="group" aria-label="Idioma / Language / Idioma">
+    <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    <button type="button" data-lang="es" aria-pressed="false">ES</button>
+    <button type="button" id="contrastBtn" data-i18n="contrast">Contraste</button>
+    <button type="button" id="themeBtn" data-i18n="theme">Tema</button>
+  </div>
+</div></header>
+
+<div class="layout">
+<aside class="sidebar" aria-label="Payments">
+  <div class="side-box">
+    <div class="side-title">Rosetta War Room</div>
+    <div id="sideNav"></div>
+    <div class="author">
+      <b>Hélio Andrade</b>
+      <span class="who" data-i18n="authorWho">Autor da família Rosetta</span>
+      <div class="alinks">
+        <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/helio-andrade-b8b5517" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <div class="ver">Rosetta War Room · v1.1</div>
+    </div>
+  </div>
+</aside>
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <span class="tag red" data-i18n="heroTag">Piloto · Payments · SEV-1 simulado</span>
+      <h1 data-i18n-html="heroTitle">Quando o Pix cobra <span class="r">duas vezes</span>, quem resolve — e <span class="t">em quanto tempo</span>?</h1>
+      <p data-i18n-html="heroText">A <b>Rosetta War Room</b> simula salas de crise por indústria: alerta, investigação, hipóteses, evidências, causa raiz, mitigação e postmortem. Você decide sob pressão, com <b>Dev, SRE, Plataforma, Negócios, Suporte, Segurança, Comunicação e o cliente</b> na sala — e cada decisão tem score e trade-offs.</p>
+      <div class="cta">
+        <a class="btn" href="#simulacao" data-i18n="heroCta1">Entrar na war room</a>
+        <a class="btn ghost" href="#video" data-i18n="heroCta2">Assistir ao vídeo simulado</a>
+      </div>
+      <div class="disclaimer" role="note"><b data-i18n="discTitle">Conteúdo educacional.</b> <span data-i18n="discText">Todos os cenários, empresas, pessoas, valores e registros desta página são fictícios e criados para estudo. Nada aqui é orientação operacional, financeira ou de segurança para um incidente real — em uma crise de verdade, siga os processos e canais oficiais da sua organização.</span></div>
+    </div>
+    <aside class="board" aria-label="Status do incidente simulado">
+      <h3><span class="pulse"></span><span data-i18n="boardTitle">Incidente simulado em andamento</span></h3>
+      <div class="row"><span data-i18n="boardClock">Relógio do incidente</span><b class="clock" id="clock">T+00:00</b></div>
+      <div class="row"><span data-i18n="boardSev">Severidade</span><b>SEV-1</b></div>
+      <div class="row"><span data-i18n="boardImpact">Impacto</span><b data-i18n="boardImpactV">Pix de saída duplicado</b></div>
+      <div class="row"><span data-i18n="boardDup">Taxa de duplicidade</span><b class="mono" id="dupRate">6,2%</b></div>
+      <div class="row"><span data-i18n="boardRoom">Na sala</span><b data-i18n="boardRoomV">7 áreas + cliente</b></div>
+      <div class="row"><span data-i18n="boardQ">A pergunta de todos</span><b data-i18n="boardQV">“Quando vai resolver?”</b></div>
+    </aside>
+  </div>
+
+  <section id="sala">
+    <span class="tag teal" data-i18n="roomTag">Quem está na sala</span>
+    <h2 data-i18n="roomTitle">Ninguém resolve sozinho</h2>
+    <p class="lead" data-i18n="roomLead">Cada área entra com uma informação, uma pressão e uma pergunta. O cliente também está na sala — é ele quem sente o problema e quem precisa saber quando vai ser resolvido.</p>
+    <div class="actors" id="actors"></div>
+  </section>
+
+  <section id="simulacao">
+    <span class="tag red" data-i18n="simTag">Piloto jogável · Payments</span>
+    <h2 data-i18n="simTitle">Cenário 01 — Pix duplicado às 19h42</h2>
+    <p class="lead" data-i18n="simLead">Sete decisões, do alerta ao postmortem. Leia a evidência, ouça quem está na sala e escolha. O score mede tempo, evidência, impacto e controle de risco — e toda escolha mostra o trade-off que você aceitou.</p>
+    <div class="sim-grid">
+      <div class="stage">
+        <div class="stage-head">
+          <span class="crumb"><span class="n" id="crumbN">1/7</span><span id="crumbPhase"></span></span>
+          <span class="tag red" id="crumbClock">T+00:00</span>
+        </div>
+        <div class="progress"><i id="simProgress"></i></div>
+        <div class="flow" id="flow" aria-hidden="true"></div>
+        <div class="step-body" id="stepBody"></div>
+      </div>
+      <aside class="score" aria-label="Score">
+        <h3 data-i18n="scoreTitle">Score da sala</h3>
+        <p class="sub" data-i18n="scoreSub">Pontuação das suas decisões: responder rápido sem chutar, reduzir impacto e não criar um segundo incidente.</p>
+        <div class="total"><span id="scoreTotal">0</span><small> / <span id="scoreMax">84</span></small></div>
+        <div id="dims"></div>
+        <div class="verdict" id="verdict"></div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="video">
+    <span class="tag teal" data-i18n="videoTag">Rosetta Cast · episódio simulado</span>
+    <h2 data-i18n="videoTitle">Rose &amp; Peter narram a crise</h2>
+    <p class="lead" data-i18n="videoLead">Prévia do formato em vídeo e live: os apresentadores conduzem o cenário cena a cena, com o diagrama acompanhando a narração. Aperte o play.</p>
+    <div class="player">
+      <div class="screen">
+        <span class="tag amber scene-tag" id="sceneTag"></span>
+        <div class="hosts">
+          <div class="host" id="hostRose"><div class="bot rose">◕‿◕</div><b>Rose</b><small data-i18n="roseRole">investigação</small></div>
+          <div class="host" id="hostPeter"><div class="bot peter">◕_◕</div><b>Peter</b><small data-i18n="peterRole">decisão &amp; trade-offs</small></div>
+        </div>
+        <div class="vdiagram" id="vDiagram" aria-hidden="true"></div>
+        <div class="vmeta" id="vMeta"></div>
+        <p class="caption" id="caption" aria-live="polite"></p>
+        <button type="button" class="bigplay" id="vBigPlay">▶ <span data-i18n="playSound">Assistir com som</span></button>
+      </div>
+      <div class="vprogress"><i id="vProgress"></i></div>
+      <div class="controls">
+        <button type="button" id="vPrev" aria-label="Cena anterior">‹</button>
+        <button type="button" class="play" id="vPlay">▶ <span data-i18n="play">Assistir</span></button>
+        <button type="button" id="vNext" aria-label="Próxima cena">›</button>
+        <button type="button" id="vCC" aria-pressed="true">CC</button>
+        <span class="time" id="vTime"></span>
+      </div>
+      <div class="vstatus" id="vStatus" role="status"></div>
+      <audio id="vAudio" src="assets/audio/pt-cena-1.mp3" preload="auto" playsinline></audio>
+    </div>
+  </section>
+
+  <section id="cenarios">
+    <span class="tag grey" data-i18n="scenTag">Temporada Payments</span>
+    <h2 data-i18n="scenTitle">Próximos cenários</h2>
+    <p class="lead" data-i18n="scenLead">O piloto é o Pix duplicado. A temporada segue pelos clássicos de uma operação de pagamentos — e depois muda de indústria.</p>
+    <div class="cards" id="scenCards"></div>
+    <div class="chips" id="industries"></div>
+  </section>
+
+  <section id="metodo">
+    <span class="tag teal" data-i18n="methodTag">O método da sala</span>
+    <h2 data-i18n="methodTitle">Como uma war room decide</h2>
+    <p class="lead" data-i18n="methodLead">O mesmo roteiro em todo cenário, para o reflexo virar hábito antes da crise real.</p>
+    <div class="method" id="methodSteps"></div>
+  </section>
+
+  <footer>
+    <b style="color:var(--ink)">Rosetta War Room</b> · <span data-i18n="footBy">por Hélio Andrade — parte da família Rosetta (Cloud, Book, Cast).</span>
+    <div class="links">
+      <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/helio-andrade-b8b5517" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://rosetta-cloud.vercel.app/" target="_blank" rel="noopener">Rosetta Cloud</a>
+      <a href="https://rosetta-book.vercel.app/" target="_blank" rel="noopener">Rosetta Book</a>
+    </div>
+    <div class="changelog">
+      <h3><span data-i18n="changelogTitle">Changelog</span> · v1.1</h3>
+      <ul data-i18n-html="changelogList"></ul>
+    </div>
+    <p><span data-i18n="discText2">Conteúdo educacional: cenários, empresas, pessoas e registros fictícios, criados para estudo de investigação e decisão sob pressão.</span></p>
+  </footer>
+</main>
+</div>
+<script>
+"use strict";
+var FLOW=[["Cliente","app"],["App","mobile"],["API Pix","REST"],["Fila","queue"],["Worker","retry"],["Ledger","saldo"],["SPI","simulado"]];
+var ACTOR_COLORS=["#0f6cbd","#b3261e","#0b6e5d","#9a5b00","#6d4fc2","#37474f","#c2185b","#e86a17"];
+
+var I18N={
+pt:{
+ui:{navRoom:"A sala",navSim:"Simulação",navVideo:"Vídeo",navScen:"Cenários",contrast:"Contraste",theme:"Tema",
+heroTag:"Piloto · Payments · SEV-1 simulado",
+heroTitle:'Quando o Pix cobra <span class="r">duas vezes</span>, quem resolve — e <span class="t">em quanto tempo</span>?',
+heroText:"A <b>Rosetta War Room</b> simula salas de crise por indústria: alerta, investigação, hipóteses, evidências, causa raiz, mitigação e postmortem. Você decide sob pressão, com <b>Dev, SRE, Plataforma, Negócios, Suporte, Segurança, Comunicação e o cliente</b> na sala — e cada decisão tem score e trade-offs.",
+heroCta1:"Entrar na war room",heroCta2:"Assistir ao vídeo simulado",discTitle:"Conteúdo educacional.",
+discText:"Todos os cenários, empresas, pessoas, valores e registros desta página são fictícios e criados para estudo. Nada aqui é orientação operacional, financeira ou de segurança para um incidente real — em uma crise de verdade, siga os processos e canais oficiais da sua organização.",
+boardTitle:"Incidente simulado em andamento",boardClock:"Relógio do incidente",boardSev:"Severidade",
+boardImpact:"Impacto",boardImpactV:"Pix de saída duplicado",boardDup:"Taxa de duplicidade",
+boardRoom:"Na sala",boardRoomV:"7 áreas + cliente",boardQ:"A pergunta de todos",boardQV:"“Quando vai resolver?”",
+roomTag:"Quem está na sala",roomTitle:"Ninguém resolve sozinho",
+roomLead:"Cada área entra com uma informação, uma pressão e uma pergunta. O cliente também está na sala — é ele quem sente o problema e quem precisa saber quando vai ser resolvido.",
+asksLabel:"Precisa saber",simTag:"Piloto jogável · Payments",simTitle:"Cenário 01 — Pix duplicado às 19h42",
+simLead:"Sete decisões, do alerta ao postmortem. Leia a evidência, ouça quem está na sala e escolha. O score mede tempo, evidência, impacto e controle de risco — e toda escolha mostra o trade-off que você aceitou.",
+scoreTitle:"Score da sala",scoreSub:"Pontuação das suas decisões: responder rápido sem chutar, reduzir impacto e não criar um segundo incidente.",
+videoTag:"Rosetta Cast · episódio simulado",videoTitle:"Rose & Peter narram a crise",
+videoLead:"Vídeo narrado de verdade: Rose e Peter falam em português, inglês ou espanhol conforme o idioma escolhido, com legendas e o diagrama acompanhando cada cena. Aperte o play — com som.",
+roseRole:"investigação",peterRole:"decisão & trade-offs",play:"Assistir",pause:"Pausar",scene:"Cena",prevScene:"Cena anterior",nextScene:"Próxima cena",playSound:"Assistir com som",replay:"Assistir de novo",lessons:"Lições",videos:"Vídeos",sideRoom:"A sala",sideMethod:"O método",authorWho:"Autor da família Rosetta",changelogTitle:"Changelog",changelogList:"<li><span class=\"mono\">v1.1</span> — Vídeo com áudio real de Rose e Peter em PT/EN/ES, legendas (CC), diagrama sincronizado por cena e play pensado para o iPhone; sidebar esquerda com a pasta Payments reunindo Lições e Vídeos com chevrons; autor, versão e changelog visíveis; tema dark/light.</li><li><span class=\"mono\">v1.0</span> — Piloto Payments: cenário jogável Pix duplicado com 7 decisões, score, trade-offs, atores da sala e disclaimer educacional, em PT/EN/ES.</li>",audioError:"O som não começou. Toque em Assistir de novo — e confira se o iPhone não está no silencioso.",
+scenTag:"Temporada Payments",scenTitle:"Próximos cenários",
+scenLead:"O piloto é o Pix duplicado. A temporada segue pelos clássicos de uma operação de pagamentos — e depois muda de indústria.",
+methodTag:"O método da sala",methodTitle:"Como uma war room decide",
+methodLead:"O mesmo roteiro em todo cenário, para o reflexo virar hábito antes da crise real.",
+footBy:"por Hélio Andrade — parte da família Rosetta (Cloud, Book, Cast).",
+discText2:"Conteúdo educacional: cenários, empresas, pessoas e registros fictícios, criados para estudo de investigação e decisão sob pressão.",
+evidence:"Evidência",tradeoff:"Trade-off aceito",next:"Próxima decisão →",finish:"Ver resultado →",
+restart:"Jogar de novo",live:"Piloto no ar",soon:"Em breve",playNow:"Jogar o piloto ↑",
+dims:["Tempo","Evidência","Impacto","Controle de risco"],
+verdicts:[
+[70,"Comandante de incidente","Você mobilizou rápido, decidiu com evidência, mitigou sem desligar o Pix e comunicou sem prometer o que não sabia. É assim que uma war room ganha confiança."],
+[48,"Sala sob controle","A crise foi contida, mas alguma decisão custou tempo, impacto ou risco. Rejogue e tente trocar o chute por evidência mais cedo."],
+[0,"A sala aprendeu do jeito difícil","O incidente mandou na sala, não o contrário. Rejogue prestando atenção na evidência de cada fase — ela sempre aponta a próxima decisão."]]},
+actors:[
+["Dev","quem construiu o serviço","Conhece o código e o deploy das 19h37. Pressão: todo mundo olha para ele quando falam “regressão”.","O que mudou no último deploy — e dá para reverter com segurança?"],
+["SRE","confiabilidade e alertas","Vê os gráficos antes de todo mundo. Pressão: declarar severidade sem exagerar nem minimizar.","Qual é o escopo real: quem está afetado, desde quando, quanto?"],
+["Plataforma","fila, workers e infra","Cuida da fila e dos retries. Pressão: mitigar sem derrubar o que ainda funciona.","Posso pausar o retry sem travar os pagamentos bons?"],
+["Negócios","produto e receita","Representa o impacto no cliente e no caixa. Pressão: cada minuto de Pix fora vira churn e manchete.","Desligar o Pix protege ou machuca mais? Qual o custo de cada opção?"],
+["Suporte","a voz de quem ligou","Recebeu 340% mais tickets em 10 minutos. Pressão: responder sem roteiro pronto.","O que eu digo agora para quem foi debitado duas vezes?"],
+["Segurança","fraude e risco","Precisa descartar ataque antes de qualquer conclusão. Pressão: duplicidade também é sintoma de fraude.","É bug, é fraude ou é o parceiro? Como provamos?"],
+["Comunicação","status page e imprensa","Traduz a sala para o mundo. Pressão: silêncio vira boato; promessa errada vira crise dupla.","O que já sabemos, o que não sabemos e quando atualizamos?"],
+["Cliente","quem pagou duas vezes","Não quer saber de fila nem de retry. Quer o dinheiro de volta e uma previsão honesta.","Quando meu dinheiro volta — e posso confiar de novo?"]],
+steps:[
+{phase:"Alerta",clock:"T+00:00",node:1,title:"19h42 — o suporte acende o alerta",
+who:"Suporte",role:"a voz de quem ligou",ai:4,
+speech:"“Em dez minutos os tickets mais que quadruplicaram. Todo mundo dizendo a mesma coisa: fiz um Pix, debitou duas vezes. O monitor de duplicidade saiu de 0,8% para 6,2%.”",
+ev:[["19:42:07  alerta  duplicidade_pix = 6.2%  (limiar 1.5%)","bad"],["19:42:31  tickets_suporte  +340% em 10 min","bad"],["19:42:40  pix_saida  sucesso = 99.1%  latencia_p95 = 1.8s","ok"]],
+decide:"Você comanda a sala. Primeira decisão:",
+opts:[
+{t:"Declarar SEV-1, abrir a war room e chamar as 7 áreas e o cliente agora.",pts:[3,2,3,3],
+fb:"Certo. Duplicidade de débito é impacto financeiro direto: mobilizar cedo custa pouco perto de investigar tarde. A sala abre com papéis claros e um relógio único.",
+trade:"Você mobiliza muita gente por um problema ainda não confirmado. Se for alarme falso, gastou a noite de 7 áreas — aceitável quando há dinheiro do cliente em jogo."},
+{t:"Esperar 15 minutos para ver se o gráfico normaliza sozinho.",pts:[0,1,0,0],
+fb:"Enquanto você espera, a duplicidade continua debitando clientes. Em pagamentos, esperar também é uma decisão — e a mais cara quando há débito indevido.",
+trade:"Você economiza mobilização, mas paga com mais clientes afetados, mais estornos e uma sala que começa atrasada e sob desconfiança."},
+{t:"Chamar só o Dev de plantão e resolver em silêncio.",pts:[2,1,1,1],
+fb:"Rápido, mas a sala fica cega: sem Suporte não há escopo, sem Comunicação o cliente fica no escuro, sem Segurança ninguém descarta fraude.",
+trade:"Menos ruído e decisão ágil, em troca de pontos cegos justamente nas áreas que sentem o impacto primeiro."}]},
+{phase:"Triagem",clock:"T+00:06",node:2,title:"Qual é o tamanho do estrago?",
+who:"SRE",role:"confiabilidade e alertas",ai:1,
+speech:"“Escopo: só Pix de saída, app Android e iOS, começou às 19h37 — cinco minutos depois do deploy do serviço de pagamentos. Pix de entrada e cartão estão normais.”",
+ev:[["escopo     pix_saida apenas · android + ios",""],["inicio     19:37  (deploy pagamentos v482 às 19:32)","bad"],["afetados   ~4.100 clientes · ticket medio R$ 180",""],["cartao     normal · pix_entrada normal","ok"]],
+decide:"Com o escopo na mesa, você:",
+opts:[
+{t:"Congelar deploys e investigar a relação com o deploy das 19h32.",pts:[3,3,2,3],
+fb:"Triagem clássica: correlação com mudança recente é a primeira hipótese a testar, e congelar deploys impede uma segunda variável no meio da crise.",
+trade:"Outras entregas param por algumas horas. É o preço de investigar com o sistema parado — barato perto de depurar um alvo móvel."},
+{t:"Fazer rollback imediato do deploy, sem olhar o que mudou.",pts:[2,0,2,1],
+fb:"Pode até parar a duplicidade, mas você destrói a evidência e pode reintroduzir o bug que o deploy corrigia. Rollback é ferramenta, não reflexo.",
+trade:"Velocidade máxima em troca de cegueira: se o rollback não resolver, ninguém sabe o que foi desfeito nem por quê."},
+{t:"Desligar o Pix inteiro até entender o problema.",pts:[1,1,0,2],
+fb:"Para a duplicidade — e para todos os pagamentos bons junto. Negócios lembra: Pix fora do ar no horário de pico é um segundo incidente, maior que o primeiro.",
+trade:"Risco de duplicidade zero, em troca de impacto total: 100% dos clientes sem Pix para proteger os 6% afetados."}]},
+{phase:"Investigação",clock:"T+00:14",node:4,title:"Seguindo um pagamento duplicado",
+who:"Dev",role:"quem construiu o serviço",ai:0,
+speech:"“Peguei um caso concreto. O worker chamou o SPI, deu timeout, e o retry reenviou o pagamento. Olha o log: a segunda tentativa foi sem a chave de idempotência.”",
+ev:[["19:38:02  worker-7  POST /pix  endToEndId=E88123  timeout 3s",""],["19:38:05  worker-7  retry 1/3  idempotency-key: (ausente)","bad"],["19:38:06  ledger    debito R$ 180  E88123  (2a vez)","bad"],["19:38:06  spi       liquidacao confirmada x2","bad"]],
+decide:"A evidência aponta para o retry. Para confirmar, você:",
+opts:[
+{t:"Consultar o ledger: quantos endToEndId têm débito duplicado e desde quando?",pts:[2,3,3,3],
+fb:"Isso transforma um caso em medida: escopo financeiro exato, lista para estorno e prova de quando começou. Evidência antes de conclusão.",
+trade:"A consulta leva alguns minutos e consome o banco em horário de pico — em troca, a sala para de discutir opiniões e passa a discutir números."},
+{t:"Concluir que o problema é do SPI/banco central e abrir chamado externo.",pts:[0,0,0,0],
+fb:"O log mostra a segunda liquidação nascendo do seu retry, sem chave de idempotência. Culpar o parceiro sem evidência queima o relógio e a credibilidade da sala.",
+trade:"Você ganha um culpado rápido e perde o tempo de mitigação — o problema continua debitando enquanto o chamado espera resposta."},
+{t:"Reiniciar todos os workers para “limpar a fila”.",pts:[1,0,1,0],
+fb:"Reiniciar sem entender pode reentregar mensagens e duplicar ainda mais pagamentos. Em crise, ação irreversível sem hipótese é aposta, não mitigação.",
+trade:"Sensação de ação imediata, em troca de risco real de ampliar a duplicidade e perder os logs em memória."}]},
+{phase:"Hipóteses",clock:"T+00:22",node:3,title:"Três hipóteses na parede",
+who:"Segurança",role:"fraude e risco",ai:5,
+speech:"“Antes de fechar diagnóstico: duplicidade também é sintoma de fraude. Quero descartar ataque com evidência, não com achismo. Quais hipóteses testamos, e em que ordem?”",
+ev:[["H1  retry sem idempotencia apos timeout do worker",""],["H2  duplicidade na liquidacao do parceiro (SPI)",""],["H3  app enviando 2x (double-tap / bug mobile)",""],["H4  fraude / abuso de API","bad"]],
+decide:"Você ordena os testes assim:",
+opts:[
+{t:"Testar H1 numa amostra do ledger e, em paralelo, Segurança valida H4 nos logs de acesso.",pts:[3,3,3,3],
+fb:"Hipótese mais provável primeiro, hipótese mais perigosa em paralelo. Em minutos a sala sabe a causa e descarta fraude com prova.",
+trade:"Duas frentes dividem a atenção da sala. É o custo de não deixar a hipótese perigosa para o fim."},
+{t:"Testar uma hipótese por vez, começando pelo app (H3).",pts:[1,2,1,2],
+fb:"Método correto, ordem errada: o log já mostrou o retry sem chave, e Android + iOS ao mesmo tempo enfraquece a hipótese do app. A sala perde o relógio.",
+trade:"Investigação arrumada e lenta. Em SEV-1, a ordem dos testes é uma decisão de impacto, não de estética."},
+{t:"Pular os testes: a causa “óbvia” é o retry, direto para a correção.",pts:[2,0,2,1],
+fb:"A causa pode até ser essa — mas sem descartar fraude, a correção pode mascarar um ataque em andamento. Óbvio não é evidência.",
+trade:"Você ganha minutos e arrisca o pior cenário: declarar vitória enquanto um segundo problema continua aberto."}]},
+{phase:"Mitigação",clock:"T+00:31",node:4,title:"Parar o sangramento sem desligar o Pix",
+who:"Plataforma",role:"fila, workers e infra",ai:2,
+speech:"“Consigo pausar os retries automáticos e ligar a deduplicação por endToEndId no ledger em 5 minutos. O Pix continua no ar, um pouco mais lento. Ou desligamos tudo. Vocês decidem.”",
+ev:[["opcao A  pausar retry + dedupe no ledger   ~5 min","ok"],["opcao B  desligar pix_saida                ~1 min",""],["opcao C  nao mexer ate a correcao final    ~2 h","bad"],["efeito A latencia_p95 1.8s -> 2.6s (degradado)",""]],
+decide:"Mitigação é reduzir impacto, não resolver a causa. Você escolhe:",
+opts:[
+{t:"Opção A: pausar retries, deduplicar no ledger e manter o Pix degradado.",pts:[3,2,3,3],
+fb:"Mitigação de manual: corta a duplicidade na origem, mantém o serviço de pé e é reversível. Degradado e correto vence rápido e duplicado.",
+trade:"Latência sobe e alguns pagamentos legítimos vão precisar de nova tentativa manual. Você troca velocidade por correção — a troca certa quando há dinheiro duplicado."},
+{t:"Opção B: desligar o Pix de saída até a correção final.",pts:[2,1,0,3],
+fb:"Seguro, porém desproporcional: a mitigação A já corta a duplicidade sem punir os 94% de pagamentos bons. Negócios e Suporte vão sentir o segundo incidente.",
+trade:"Risco zero de nova duplicidade, em troca de impacto máximo e uma fila de clientes sem conseguir pagar no pico."},
+{t:"Opção C: não mexer em produção até a correção definitiva ficar pronta.",pts:[0,1,0,0],
+fb:"Duas horas de duplicidade contínua para evitar uma mitigação reversível de 5 minutos. Perfeccionismo em crise é impacto prolongado.",
+trade:"Você evita qualquer risco da mitigação — e aceita, em troca, milhares de novos débitos duplicados."}]},
+{phase:"Comunicação",clock:"T+00:40",node:0,title:"O cliente pergunta: quando resolve?",
+who:"Comunicação",role:"status page e imprensa",ai:6,
+speech:"“A duplicidade parou às 19h47. Temos ~4.100 clientes para estornar. A imprensa já perguntou. O que publicamos — e o que prometemos?”",
+ev:[["19:47  duplicidade = 0.0% apos mitigacao","ok"],["estornos  4.100 clientes · fila de devolucao aberta",""],["status    pagina ainda sem aviso publico","bad"],["suporte   macro de resposta aguardando aprovacao",""]],
+decide:"Comunicação também é mitigação. Você aprova:",
+opts:[
+{t:"Publicar agora: o que aconteceu, quem foi afetado, estorno automático e próxima atualização em 30 min.",pts:[3,3,3,3],
+fb:"Transparência com compromisso de atualização, sem prometer horário que a sala ainda não controla. Suporte ganha roteiro, cliente ganha previsão, boato perde espaço.",
+trade:"Você expõe o erro publicamente antes de ter todas as respostas. Em troca, controla a narrativa com fatos — silêncio nunca fez isso."},
+{t:"Prometer: “tudo resolvido e estornado até às 21h”.",pts:[1,0,2,0],
+fb:"Se a fila de estornos atrasar 20 minutos, você cria uma segunda crise — a da promessa quebrada. Previsão honesta vale mais que horário bonito.",
+trade:"Alívio imediato na sala e no cliente, pago com credibilidade se o prazo escorregar."},
+{t:"Esperar a causa raiz fechar para comunicar uma vez só, completo.",pts:[0,1,0,1],
+fb:"Enquanto a sala espera o texto perfeito, o cliente descobre pelo extrato e a imprensa pela rede social. Comunicação atrasada vira o próprio incidente.",
+trade:"Mensagem completa e tardia: você troca o controle da história pela ilusão de precisão."}]},
+{phase:"Causa raiz & postmortem",clock:"T+01:35",node:5,title:"Por que aconteceu — e como não repete",
+who:"SRE",role:"confiabilidade e alertas",ai:1,
+speech:"“Causa raiz fechada: o deploy das 19h32 reduziu o timeout do worker de 10s para 3s. Com mais timeouts, o retry reenviou pagamentos sem chave de idempotência — e o ledger aceitou o segundo débito. Estornos concluídos às 21h12.”",
+ev:[["causa     timeout 10s->3s + retry sem idempotency-key","bad"],["falha 2   ledger aceitou debito duplicado (sem dedupe)","bad"],["falha 3   alerta so disparou a 6.2% (limiar alto)",""],["impacto   4.100 clientes · estorno total 21:12","ok"]],
+decide:"Para encerrar a war room, você decide:",
+opts:[
+{t:"Postmortem sem culpa, com ações, donos e prazos: idempotência obrigatória, dedupe no ledger, alerta em 1,5% e game day trimestral.",pts:[3,3,3,3],
+fb:"É assim que um incidente vira imunidade: cada falha da cadeia ganha uma ação com dono e data. A sala encerra com o sistema mais forte do que entrou.",
+trade:"Postmortem bom custa horas de engenharia e expõe decisões ruins em público interno. É o investimento que impede o próximo SEV-1 igual."},
+{t:"Registrar a causa como “erro do Dev que fez o deploy” e encerrar.",pts:[1,0,1,0],
+fb:"Culpa individual esconde as três falhas de sistema — timeout, idempotência e alerta — e garante repetição com outra pessoa no plantão.",
+trade:"Encerramento rápido e sensação de justiça, em troca de zero aprendizado e uma equipe que passa a esconder problemas."},
+{t:"Encerrar sem postmortem: o problema já foi resolvido e estornado.",pts:[1,1,1,0],
+fb:"Resolver o sintoma sem registrar a causa é agendar o mesmo incidente para o próximo pico. Memória de sala não é processo.",
+trade:"Você economiza uma reunião hoje e paga com a mesma crise amanhã — sem nem o roteiro do que funcionou."}]}],
+scen:[
+["01 · Pix duplicado","Retry sem idempotência debita o cliente duas vezes no horário de pico. Investigação, mitigação e estorno sob pressão.","live","7 decisões"],
+["02 · Pix fora do ar","A fila trava, o p95 explode e ninguém sabe se é o parceiro, a rede ou o deploy. Quem decide desligar o quê?","soon","Payments"],
+["03 · Fila travada","Mensagens envenenadas bloqueiam os workers e os pagamentos bons param atrás dos ruins.","soon","Payments"],
+["04 · Fraude em massa","Um pico de transações parece sucesso de vendas — até Segurança olhar o padrão.","soon","Payments"],
+["05 · Conciliação divergente","O ledger e o extrato do parceiro não batem por R$ 2,3 milhões. Erro nosso, deles ou dos dois?","soon","Payments"],
+["06 · Adquirente lento","O parceiro de cartão degrada aos poucos e arrasta o checkout inteiro. Degradar, desviar ou esperar?","soon","Payments"]],
+industries:["Depois de Payments:","Saúde","Varejo & e-commerce","Logística","Streaming","Banco digital","Energia","Governo digital"],
+method:[
+["Alerta & triagem","Declarar severidade, abrir a sala, medir escopo: quem, desde quando, quanto. Sem escopo, toda decisão é chute."],
+["Hipóteses & evidências","Listar causas possíveis na parede e testar a mais provável primeiro — a mais perigosa, em paralelo."],
+["Mitigação antes da causa","Parar o sangramento com a menor ação reversível. Corrigir a raiz vem depois de proteger o cliente."],
+["Comunicação & postmortem","Dizer o que sabe, o que não sabe e quando atualiza. Depois, transformar o incidente em ações com donos e prazos."]],
+scenes:[
+["rose","São 19h42 de uma sexta-feira. O suporte percebe: clientes relatando Pix debitado duas vezes. A war room abre."],
+["peter","Primeira lição: duplicidade de débito é SEV-1. Mobilizar cedo custa pouco; investigar tarde custa clientes."],
+["rose","A investigação segue um pagamento concreto: timeout no worker, retry sem chave de idempotência, segundo débito no ledger."],
+["peter","Mitigar não é corrigir: pausamos os retries, deduplicamos no ledger e mantemos o Pix no ar, degradado e correto."],
+["rose","Comunicação também é mitigação: o que aconteceu, quem foi afetado, estorno automático e próxima atualização em 30 minutos."],
+["peter","E o postmortem sem culpa transforma a crise em imunidade: idempotência obrigatória, alerta mais cedo e game day. Até o próximo cenário."]]
+},
+en:{
+ui:{navRoom:"The room",navSim:"Simulation",navVideo:"Video",navScen:"Scenarios",contrast:"Contrast",theme:"Theme",
+heroTag:"Pilot · Payments · Simulated SEV-1",
+heroTitle:'When Pix charges <span class="r">twice</span>, who fixes it — and <span class="t">how fast</span>?',
+heroText:"<b>Rosetta War Room</b> simulates crisis rooms by industry: alert, investigation, hypotheses, evidence, root cause, mitigation and postmortem. You decide under pressure, with <b>Dev, SRE, Platform, Business, Support, Security, Communications and the customer</b> in the room — and every decision carries a score and trade-offs.",
+heroCta1:"Enter the war room",heroCta2:"Watch the simulated video",discTitle:"Educational content.",
+discText:"Every scenario, company, person, amount and record on this page is fictional and created for study. Nothing here is operational, financial or security guidance for a real incident — in a real crisis, follow your organization's official processes and channels.",
+boardTitle:"Simulated incident in progress",boardClock:"Incident clock",boardSev:"Severity",
+boardImpact:"Impact",boardImpactV:"Duplicate outgoing Pix",boardDup:"Duplication rate",
+boardRoom:"In the room",boardRoomV:"7 teams + customer",boardQ:"Everyone's question",boardQV:"“When will it be fixed?”",
+roomTag:"Who is in the room",roomTitle:"Nobody fixes it alone",
+roomLead:"Each team brings one piece of information, one pressure and one question. The customer is in the room too — they feel the problem and need to know when it will be fixed.",
+asksLabel:"Needs to know",simTag:"Playable pilot · Payments",simTitle:"Scenario 01 — Duplicate Pix at 7:42 PM",
+simLead:"Seven decisions, from alert to postmortem. Read the evidence, hear the room and choose. The score measures time, evidence, impact and risk control — and every choice shows the trade-off you accepted.",
+scoreTitle:"Room score",scoreSub:"Points for your decisions: respond fast without guessing, reduce impact and don't create a second incident.",
+videoTag:"Rosetta Cast · simulated episode",videoTitle:"Rose & Peter narrate the crisis",
+videoLead:"A truly narrated video: Rose and Peter speak in Portuguese, English or Spanish following the chosen language, with captions and the diagram following each scene. Press play — with sound.",
+roseRole:"investigation",peterRole:"decisions & trade-offs",play:"Watch",pause:"Pause",scene:"Scene",prevScene:"Previous scene",nextScene:"Next scene",playSound:"Watch with sound",replay:"Watch again",lessons:"Lessons",videos:"Videos",sideRoom:"The room",sideMethod:"The method",authorWho:"Author of the Rosetta family",changelogTitle:"Changelog",changelogList:"<li><span class=\"mono\">v1.1</span> — Video with real Rose and Peter audio in PT/EN/ES, captions (CC), scene-synced diagram and iPhone-friendly play; left sidebar with the Payments folder grouping Lessons and Videos with chevrons; author, version and changelog visible; dark/light theme.</li><li><span class=\"mono\">v1.0</span> — Payments pilot: playable duplicate-Pix scenario with 7 decisions, score, trade-offs, room actors and educational disclaimer, in PT/EN/ES.</li>",audioError:"Sound did not start. Tap Watch again — and check your iPhone is not on silent.",
+scenTag:"Payments season",scenTitle:"Next scenarios",
+scenLead:"The pilot is the duplicate Pix. The season continues through the classics of a payments operation — then changes industry.",
+methodTag:"The room's method",methodTitle:"How a war room decides",
+methodLead:"The same script in every scenario, so the reflex becomes habit before a real crisis.",
+footBy:"by Hélio Andrade — part of the Rosetta family (Cloud, Book, Cast).",
+discText2:"Educational content: fictional scenarios, companies, people and records, created to study investigation and decision-making under pressure.",
+evidence:"Evidence",tradeoff:"Trade-off accepted",next:"Next decision →",finish:"See result →",
+restart:"Play again",live:"Pilot live",soon:"Coming soon",playNow:"Play the pilot ↑",
+dims:["Time","Evidence","Impact","Risk control"],
+verdicts:[
+[70,"Incident commander","You mobilized fast, decided on evidence, mitigated without switching Pix off and communicated without promising what you didn't know. That's how a war room earns trust."],
+[48,"Room under control","The crisis was contained, but some decision cost time, impact or risk. Replay and try swapping the guess for evidence earlier."],
+[0,"The room learned the hard way","The incident ran the room, not the other way around. Replay watching each phase's evidence — it always points to the next decision."]]},
+actors:[
+["Dev","who built the service","Knows the code and the 7:37 PM deploy. Pressure: everyone looks at them when someone says “regression”.","What changed in the last deploy — and can we revert it safely?"],
+["SRE","reliability and alerts","Sees the graphs before anyone else. Pressure: declare severity without exaggerating or minimizing.","What is the real scope: who is affected, since when, how much?"],
+["Platform","queue, workers and infra","Owns the queue and the retries. Pressure: mitigate without taking down what still works.","Can I pause retries without stalling the good payments?"],
+["Business","product and revenue","Represents customer and cash impact. Pressure: every minute of Pix down becomes churn and headlines.","Does switching Pix off protect us or hurt more? What does each option cost?"],
+["Support","the voice of who called","Got 340% more tickets in 10 minutes. Pressure: answer without a ready script.","What do I tell someone who was debited twice, right now?"],
+["Security","fraud and risk","Must rule out an attack before any conclusion. Pressure: duplication is also a fraud symptom.","Is it a bug, fraud or the partner? How do we prove it?"],
+["Communications","status page and press","Translates the room to the world. Pressure: silence becomes rumor; a wrong promise becomes a double crisis.","What do we know, what don't we know, and when do we update?"],
+["Customer","who paid twice","Doesn't care about queues or retries. Wants the money back and an honest forecast.","When does my money come back — and can I trust this again?"]],
+steps:[
+{phase:"Alert",clock:"T+00:00",node:1,title:"7:42 PM — Support raises the alert",
+who:"Support",role:"the voice of who called",ai:4,
+speech:"“Tickets more than quadrupled in ten minutes. Everyone saying the same thing: I sent one Pix, got debited twice. The duplication monitor jumped from 0.8% to 6.2%.”",
+ev:[["19:42:07  alert  pix_duplication = 6.2%  (threshold 1.5%)","bad"],["19:42:31  support_tickets  +340% in 10 min","bad"],["19:42:40  pix_out  success = 99.1%  p95 = 1.8s","ok"]],
+decide:"You command the room. First decision:",
+opts:[
+{t:"Declare SEV-1, open the war room and call all 7 teams and the customer now.",pts:[3,2,3,3],
+fb:"Right. Duplicate debits are direct financial impact: mobilizing early is cheap compared to investigating late. The room opens with clear roles and one shared clock.",
+trade:"You mobilize a lot of people for an unconfirmed problem. If it's a false alarm, you spent 7 teams' evening — acceptable when customer money is at stake."},
+{t:"Wait 15 minutes to see if the graph normalizes on its own.",pts:[0,1,0,0],
+fb:"While you wait, duplication keeps debiting customers. In payments, waiting is also a decision — and the most expensive one when debits are wrong.",
+trade:"You save mobilization but pay with more affected customers, more refunds and a room that starts late and distrusted."},
+{t:"Call only the on-call Dev and fix it quietly.",pts:[2,1,1,1],
+fb:"Fast, but the room is blind: no Support means no scope, no Communications leaves the customer in the dark, no Security rules out fraud.",
+trade:"Less noise and quick decisions, in exchange for blind spots exactly where impact is felt first."}]},
+{phase:"Triage",clock:"T+00:06",node:2,title:"How big is the damage?",
+who:"SRE",role:"reliability and alerts",ai:1,
+speech:"“Scope: outgoing Pix only, Android and iOS, started at 7:37 PM — five minutes after the payments deploy. Incoming Pix and cards are normal.”",
+ev:[["scope     pix_out only · android + ios",""],["started   19:37  (payments deploy v482 at 19:32)","bad"],["affected  ~4,100 customers · avg ticket R$ 180",""],["cards     normal · pix_in normal","ok"]],
+decide:"With the scope on the table, you:",
+opts:[
+{t:"Freeze deploys and investigate the link to the 7:32 PM deploy.",pts:[3,3,2,3],
+fb:"Classic triage: correlation with a recent change is the first hypothesis to test, and freezing deploys keeps a second variable out of the crisis.",
+trade:"Other deliveries pause for a few hours. That's the price of investigating a stationary system — cheap next to debugging a moving target."},
+{t:"Roll back the deploy immediately, without looking at what changed.",pts:[2,0,2,1],
+fb:"It might stop the duplication, but you destroy evidence and may reintroduce the bug the deploy fixed. Rollback is a tool, not a reflex.",
+trade:"Maximum speed in exchange for blindness: if the rollback doesn't fix it, nobody knows what was undone or why."},
+{t:"Switch Pix off entirely until the problem is understood.",pts:[1,1,0,2],
+fb:"Stops duplication — and every good payment with it. Business reminds you: Pix down at peak time is a second incident, bigger than the first.",
+trade:"Zero duplication risk, in exchange for total impact: 100% of customers without Pix to protect the 6% affected."}]},
+{phase:"Investigation",clock:"T+00:14",node:4,title:"Following one duplicated payment",
+who:"Dev",role:"who built the service",ai:0,
+speech:"“I picked one concrete case. The worker called the SPI, timed out, and the retry resent the payment. Look at the log: the second attempt went out without the idempotency key.”",
+ev:[["19:38:02  worker-7  POST /pix  endToEndId=E88123  timeout 3s",""],["19:38:05  worker-7  retry 1/3  idempotency-key: (missing)","bad"],["19:38:06  ledger    debit R$ 180  E88123  (2nd time)","bad"],["19:38:06  spi       settlement confirmed x2","bad"]],
+decide:"Evidence points to the retry. To confirm, you:",
+opts:[
+{t:"Query the ledger: how many endToEndIds have duplicate debits, and since when?",pts:[2,3,3,3],
+fb:"That turns one case into a measurement: exact financial scope, the refund list and proof of when it started. Evidence before conclusions.",
+trade:"The query takes minutes and loads the database at peak — in exchange, the room stops debating opinions and starts debating numbers."},
+{t:"Conclude it's the SPI/central bank's fault and open an external ticket.",pts:[0,0,0,0],
+fb:"The log shows the second settlement born from your own retry, without an idempotency key. Blaming the partner without evidence burns the clock and the room's credibility.",
+trade:"You get a fast culprit and lose mitigation time — the problem keeps debiting while the ticket waits."},
+{t:"Restart all workers to “clear the queue”.",pts:[1,0,1,0],
+fb:"Restarting without understanding can redeliver messages and duplicate even more payments. In a crisis, an irreversible action without a hypothesis is a bet, not mitigation.",
+trade:"A feeling of immediate action, in exchange for real risk of widening duplication and losing in-memory logs."}]},
+{phase:"Hypotheses",clock:"T+00:22",node:3,title:"Four hypotheses on the wall",
+who:"Security",role:"fraud and risk",ai:5,
+speech:"“Before we close the diagnosis: duplication is also a fraud symptom. I want an attack ruled out with evidence, not gut feeling. Which hypotheses do we test, and in what order?”",
+ev:[["H1  retry without idempotency after worker timeout",""],["H2  duplication in partner settlement (SPI)",""],["H3  app sending twice (double-tap / mobile bug)",""],["H4  fraud / API abuse","bad"]],
+decide:"You order the tests like this:",
+opts:[
+{t:"Test H1 on a ledger sample and, in parallel, Security validates H4 in access logs.",pts:[3,3,3,3],
+fb:"Most likely hypothesis first, most dangerous in parallel. Within minutes the room knows the cause and rules out fraud with proof.",
+trade:"Two fronts split the room's attention. That's the cost of not leaving the dangerous hypothesis for last."},
+{t:"Test one hypothesis at a time, starting with the app (H3).",pts:[1,2,1,2],
+fb:"Right method, wrong order: the log already showed the keyless retry, and Android + iOS at once weakens the app hypothesis. The room loses the clock.",
+trade:"A tidy, slow investigation. In a SEV-1, test order is an impact decision, not an aesthetic one."},
+{t:"Skip the tests: the “obvious” cause is the retry, straight to the fix.",pts:[2,0,2,1],
+fb:"The cause may well be that — but without ruling out fraud, the fix can mask an ongoing attack. Obvious is not evidence.",
+trade:"You gain minutes and risk the worst case: declaring victory while a second problem stays open."}]},
+{phase:"Mitigation",clock:"T+00:31",node:4,title:"Stop the bleeding without switching Pix off",
+who:"Platform",role:"queue, workers and infra",ai:2,
+speech:"“I can pause automatic retries and enable endToEndId deduplication in the ledger in 5 minutes. Pix stays up, a bit slower. Or we switch everything off. Your call.”",
+ev:[["option A  pause retry + ledger dedupe   ~5 min","ok"],["option B  switch pix_out off            ~1 min",""],["option C  don't touch prod until fix    ~2 h","bad"],["effect A  p95 1.8s -> 2.6s (degraded)",""]],
+decide:"Mitigation reduces impact; it doesn't fix the cause. You choose:",
+opts:[
+{t:"Option A: pause retries, dedupe in the ledger, keep Pix degraded.",pts:[3,2,3,3],
+fb:"Textbook mitigation: cuts duplication at the source, keeps the service up and is reversible. Degraded and correct beats fast and duplicated.",
+trade:"Latency rises and some legitimate payments will need a manual retry. You trade speed for correctness — the right trade when money is duplicated."},
+{t:"Option B: switch outgoing Pix off until the final fix.",pts:[2,1,0,3],
+fb:"Safe but disproportionate: mitigation A already cuts duplication without punishing the 94% of good payments. Business and Support will feel the second incident.",
+trade:"Zero risk of new duplication, in exchange for maximum impact and a queue of customers unable to pay at peak."},
+{t:"Option C: don't touch production until the definitive fix is ready.",pts:[0,1,0,0],
+fb:"Two hours of continuous duplication to avoid a reversible 5-minute mitigation. Perfectionism in a crisis is prolonged impact.",
+trade:"You avoid every mitigation risk — and accept, in exchange, thousands of new duplicate debits."}]},
+{phase:"Communication",clock:"T+00:40",node:0,title:"The customer asks: when is it fixed?",
+who:"Communications",role:"status page and press",ai:6,
+speech:"“Duplication stopped at 7:47 PM. We have ~4,100 customers to refund. The press already asked. What do we publish — and what do we promise?”",
+ev:[["19:47  duplication = 0.0% after mitigation","ok"],["refunds  4,100 customers · refund queue open",""],["status   page still has no public notice","bad"],["support  reply macro awaiting approval",""]],
+decide:"Communication is mitigation too. You approve:",
+opts:[
+{t:"Publish now: what happened, who was affected, automatic refunds and next update in 30 min.",pts:[3,3,3,3],
+fb:"Transparency with an update commitment, without promising a time the room doesn't control yet. Support gets a script, customers get a forecast, rumors lose room.",
+trade:"You expose the error publicly before having every answer. In exchange, you control the narrative with facts — silence never did that."},
+{t:"Promise: “everything fixed and refunded by 9 PM”.",pts:[1,0,2,0],
+fb:"If the refund queue slips 20 minutes, you create a second crisis — the broken promise. An honest forecast beats a pretty deadline.",
+trade:"Immediate relief for the room and the customer, paid for with credibility if the deadline slips."},
+{t:"Wait for root cause to close, then communicate once, completely.",pts:[0,1,0,1],
+fb:"While the room waits for the perfect text, customers find out from their statement and the press from social media. Late communication becomes the incident itself.",
+trade:"A complete, late message: you trade control of the story for the illusion of precision."}]},
+{phase:"Root cause & postmortem",clock:"T+01:35",node:5,title:"Why it happened — and how it won't repeat",
+who:"SRE",role:"reliability and alerts",ai:1,
+speech:"“Root cause closed: the 7:32 PM deploy cut the worker timeout from 10s to 3s. With more timeouts, retries resent payments without an idempotency key — and the ledger accepted the second debit. Refunds finished at 9:12 PM.”",
+ev:[["cause     timeout 10s->3s + retry without idempotency-key","bad"],["failure 2 ledger accepted duplicate debit (no dedupe)","bad"],["failure 3 alert only fired at 6.2% (threshold too high)",""],["impact    4,100 customers · fully refunded 21:12","ok"]],
+decide:"To close the war room, you decide:",
+opts:[
+{t:"Blameless postmortem with actions, owners and deadlines: mandatory idempotency, ledger dedupe, alert at 1.5% and quarterly game days.",pts:[3,3,3,3],
+fb:"That's how an incident becomes immunity: every failure in the chain gets an action with an owner and a date. The room closes with the system stronger than it entered.",
+trade:"A good postmortem costs engineering hours and exposes bad decisions internally. It's the investment that prevents the next identical SEV-1."},
+{t:"Record the cause as “the Dev who deployed made an error” and close it.",pts:[1,0,1,0],
+fb:"Individual blame hides the three system failures — timeout, idempotency and alerting — and guarantees a repeat with someone else on call.",
+trade:"A fast close and a sense of justice, in exchange for zero learning and a team that starts hiding problems."},
+{t:"Close without a postmortem: it's already fixed and refunded.",pts:[1,1,1,0],
+fb:"Fixing the symptom without recording the cause schedules the same incident for the next peak. Room memory is not a process.",
+trade:"You save one meeting today and pay with the same crisis tomorrow — without even the script of what worked."}]}],
+scen:[
+["01 · Duplicate Pix","A retry without idempotency debits the customer twice at peak time. Investigation, mitigation and refunds under pressure.","live","7 decisions"],
+["02 · Pix down","The queue stalls, p95 explodes and nobody knows if it's the partner, the network or the deploy. Who decides what to switch off?","soon","Payments"],
+["03 · Stuck queue","Poison messages block the workers and good payments stop behind the bad ones.","soon","Payments"],
+["04 · Mass fraud","A transaction spike looks like a sales success — until Security looks at the pattern.","soon","Payments"],
+["05 · Reconciliation gap","The ledger and the partner statement disagree by R$ 2.3 million. Our error, theirs, or both?","soon","Payments"],
+["06 · Slow acquirer","The card partner degrades slowly and drags the whole checkout with it. Degrade, reroute or wait?","soon","Payments"]],
+industries:["After Payments:","Healthcare","Retail & e-commerce","Logistics","Streaming","Digital banking","Energy","Digital government"],
+method:[
+["Alert & triage","Declare severity, open the room, measure scope: who, since when, how much. Without scope, every decision is a guess."],
+["Hypotheses & evidence","List possible causes on the wall and test the most likely first — the most dangerous, in parallel."],
+["Mitigation before cause","Stop the bleeding with the smallest reversible action. Fixing the root comes after protecting the customer."],
+["Communication & postmortem","Say what you know, what you don't and when you'll update. Then turn the incident into actions with owners and deadlines."]],
+scenes:[
+["rose","It's 7:42 PM on a Friday. Support notices: customers reporting Pix debited twice. The war room opens."],
+["peter","First lesson: duplicate debits are a SEV-1. Mobilizing early is cheap; investigating late costs customers."],
+["rose","The investigation follows one concrete payment: worker timeout, retry without an idempotency key, second debit in the ledger."],
+["peter","Mitigating isn't fixing: we pause retries, dedupe in the ledger and keep Pix up — degraded and correct."],
+["rose","Communication is mitigation too: what happened, who was affected, automatic refunds and the next update in 30 minutes."],
+["peter","And the blameless postmortem turns crisis into immunity: mandatory idempotency, earlier alerts and game days. See you in the next scenario."]]
+},
+es:{
+ui:{navRoom:"La sala",navSim:"Simulación",navVideo:"Video",navScen:"Escenarios",contrast:"Contraste",theme:"Tema",
+heroTag:"Piloto · Payments · SEV-1 simulado",
+heroTitle:'Cuando Pix cobra <span class="r">dos veces</span>, ¿quién lo resuelve — y <span class="t">en cuánto tiempo</span>?',
+heroText:"<b>Rosetta War Room</b> simula salas de crisis por industria: alerta, investigación, hipótesis, evidencias, causa raíz, mitigación y postmortem. Decides bajo presión, con <b>Dev, SRE, Plataforma, Negocios, Soporte, Seguridad, Comunicación y el cliente</b> en la sala — y cada decisión tiene score y trade-offs.",
+heroCta1:"Entrar a la war room",heroCta2:"Ver el video simulado",discTitle:"Contenido educativo.",
+discText:"Todos los escenarios, empresas, personas, valores y registros de esta página son ficticios y creados para estudiar. Nada aquí es orientación operativa, financiera o de seguridad para un incidente real — en una crisis de verdad, sigue los procesos y canales oficiales de tu organización.",
+boardTitle:"Incidente simulado en curso",boardClock:"Reloj del incidente",boardSev:"Severidad",
+boardImpact:"Impacto",boardImpactV:"Pix de salida duplicado",boardDup:"Tasa de duplicación",
+boardRoom:"En la sala",boardRoomV:"7 áreas + cliente",boardQ:"La pregunta de todos",boardQV:"“¿Cuándo se resuelve?”",
+roomTag:"Quién está en la sala",roomTitle:"Nadie lo resuelve solo",
+roomLead:"Cada área entra con una información, una presión y una pregunta. El cliente también está en la sala: es quien siente el problema y quien necesita saber cuándo se resolverá.",
+asksLabel:"Necesita saber",simTag:"Piloto jugable · Payments",simTitle:"Escenario 01 — Pix duplicado a las 19:42",
+simLead:"Siete decisiones, de la alerta al postmortem. Lee la evidencia, escucha a la sala y elige. El score mide tiempo, evidencia, impacto y control de riesgo — y cada elección muestra el trade-off que aceptaste.",
+scoreTitle:"Score de la sala",scoreSub:"Puntos por tus decisiones: responder rápido sin adivinar, reducir el impacto y no crear un segundo incidente.",
+videoTag:"Rosetta Cast · episodio simulado",videoTitle:"Rose & Peter narran la crisis",
+videoLead:"Video narrado de verdad: Rose y Peter hablan en portugués, inglés o español según el idioma elegido, con subtítulos y el diagrama acompañando cada escena. Pulsa play — con sonido.",
+roseRole:"investigación",peterRole:"decisión & trade-offs",play:"Ver",pause:"Pausar",scene:"Escena",prevScene:"Escena anterior",nextScene:"Escena siguiente",playSound:"Ver con sonido",replay:"Ver de nuevo",lessons:"Lecciones",videos:"Videos",sideRoom:"La sala",sideMethod:"El método",authorWho:"Autor de la familia Rosetta",changelogTitle:"Changelog",changelogList:"<li><span class=\"mono\">v1.1</span> — Video con audio real de Rose y Peter en PT/EN/ES, subtítulos (CC), diagrama sincronizado por escena y play pensado para iPhone; sidebar izquierda con la carpeta Payments reuniendo Lecciones y Videos con chevrons; autor, versión y changelog visibles; tema dark/light.</li><li><span class=\"mono\">v1.0</span> — Piloto Payments: escenario jugable Pix duplicado con 7 decisiones, score, trade-offs, actores de la sala y disclaimer educacional, en PT/EN/ES.</li>",audioError:"El sonido no empezó. Toca Ver de nuevo — y revisa que el iPhone no esté en silencio.",
+scenTag:"Temporada Payments",scenTitle:"Próximos escenarios",
+scenLead:"El piloto es el Pix duplicado. La temporada sigue por los clásicos de una operación de pagos — y después cambia de industria.",
+methodTag:"El método de la sala",methodTitle:"Cómo decide una war room",
+methodLead:"El mismo guion en cada escenario, para que el reflejo se vuelva hábito antes de la crisis real.",
+footBy:"por Hélio Andrade — parte de la familia Rosetta (Cloud, Book, Cast).",
+discText2:"Contenido educativo: escenarios, empresas, personas y registros ficticios, creados para estudiar investigación y decisión bajo presión.",
+evidence:"Evidencia",tradeoff:"Trade-off aceptado",next:"Siguiente decisión →",finish:"Ver resultado →",
+restart:"Jugar de nuevo",live:"Piloto en vivo",soon:"Muy pronto",playNow:"Jugar el piloto ↑",
+dims:["Tiempo","Evidencia","Impacto","Control de riesgo"],
+verdicts:[
+[70,"Comandante de incidente","Movilizaste rápido, decidiste con evidencia, mitigaste sin apagar Pix y comunicaste sin prometer lo que no sabías. Así una war room gana confianza."],
+[48,"Sala bajo control","La crisis fue contenida, pero alguna decisión costó tiempo, impacto o riesgo. Vuelve a jugar e intenta cambiar la adivinanza por evidencia antes."],
+[0,"La sala aprendió por las malas","El incidente mandó en la sala, no al revés. Vuelve a jugar mirando la evidencia de cada fase: siempre señala la siguiente decisión."]]},
+actors:[
+["Dev","quien construyó el servicio","Conoce el código y el deploy de las 19:37. Presión: todos lo miran cuando dicen “regresión”.","¿Qué cambió en el último deploy — y se puede revertir con seguridad?"],
+["SRE","confiabilidad y alertas","Ve los gráficos antes que nadie. Presión: declarar severidad sin exagerar ni minimizar.","¿Cuál es el alcance real: quién está afectado, desde cuándo, cuánto?"],
+["Plataforma","cola, workers e infra","Cuida la cola y los reintentos. Presión: mitigar sin tumbar lo que aún funciona.","¿Puedo pausar los reintentos sin trabar los pagos buenos?"],
+["Negocios","producto e ingresos","Representa el impacto en el cliente y en la caja. Presión: cada minuto sin Pix se vuelve churn y titulares.","¿Apagar Pix protege o duele más? ¿Cuánto cuesta cada opción?"],
+["Soporte","la voz de quien llamó","Recibió 340% más tickets en 10 minutos. Presión: responder sin guion listo.","¿Qué le digo ahora a quien fue debitado dos veces?"],
+["Seguridad","fraude y riesgo","Debe descartar un ataque antes de cualquier conclusión. Presión: la duplicación también es síntoma de fraude.","¿Es bug, fraude o el socio? ¿Cómo lo probamos?"],
+["Comunicación","status page y prensa","Traduce la sala al mundo. Presión: el silencio se vuelve rumor; la promesa errada, doble crisis.","¿Qué sabemos, qué no sabemos y cuándo actualizamos?"],
+["Cliente","quien pagó dos veces","No le importan colas ni reintentos. Quiere su dinero de vuelta y una previsión honesta.","¿Cuándo vuelve mi dinero — y puedo confiar de nuevo?"]],
+steps:[
+{phase:"Alerta",clock:"T+00:00",node:1,title:"19:42 — Soporte enciende la alerta",
+who:"Soporte",role:"la voz de quien llamó",ai:4,
+speech:"“En diez minutos los tickets se cuadruplicaron. Todos dicen lo mismo: hice un Pix, me debitaron dos veces. El monitor de duplicación saltó de 0,8% a 6,2%.”",
+ev:[["19:42:07  alerta  duplicacion_pix = 6.2%  (umbral 1.5%)","bad"],["19:42:31  tickets_soporte  +340% en 10 min","bad"],["19:42:40  pix_salida  exito = 99.1%  p95 = 1.8s","ok"]],
+decide:"Comandas la sala. Primera decisión:",
+opts:[
+{t:"Declarar SEV-1, abrir la war room y llamar a las 7 áreas y al cliente ahora.",pts:[3,2,3,3],
+fb:"Correcto. La duplicación de débitos es impacto financiero directo: movilizar temprano cuesta poco frente a investigar tarde. La sala abre con roles claros y un reloj único.",
+trade:"Movilizas a mucha gente por un problema aún no confirmado. Si es falsa alarma, gastaste la noche de 7 áreas — aceptable cuando hay dinero del cliente en juego."},
+{t:"Esperar 15 minutos a ver si el gráfico se normaliza solo.",pts:[0,1,0,0],
+fb:"Mientras esperas, la duplicación sigue debitando clientes. En pagos, esperar también es una decisión — y la más cara cuando hay débito indebido.",
+trade:"Ahorras movilización, pero pagas con más clientes afectados, más reembolsos y una sala que empieza tarde y bajo desconfianza."},
+{t:"Llamar solo al Dev de guardia y resolver en silencio.",pts:[2,1,1,1],
+fb:"Rápido, pero la sala queda ciega: sin Soporte no hay alcance, sin Comunicación el cliente queda a oscuras, sin Seguridad nadie descarta fraude.",
+trade:"Menos ruido y decisión ágil, a cambio de puntos ciegos justo en las áreas que sienten el impacto primero."}]},
+{phase:"Triaje",clock:"T+00:06",node:2,title:"¿Cuál es el tamaño del daño?",
+who:"SRE",role:"confiabilidad y alertas",ai:1,
+speech:"“Alcance: solo Pix de salida, app Android e iOS, empezó a las 19:37 — cinco minutos después del deploy de pagos. Pix de entrada y tarjeta están normales.”",
+ev:[["alcance   pix_salida apenas · android + ios",""],["inicio    19:37  (deploy pagos v482 a las 19:32)","bad"],["afectados ~4.100 clientes · ticket medio R$ 180",""],["tarjeta   normal · pix_entrada normal","ok"]],
+decide:"Con el alcance sobre la mesa, tú:",
+opts:[
+{t:"Congelar deploys e investigar la relación con el deploy de las 19:32.",pts:[3,3,2,3],
+fb:"Triaje clásico: la correlación con un cambio reciente es la primera hipótesis a probar, y congelar deploys evita una segunda variable en medio de la crisis.",
+trade:"Otras entregas paran por algunas horas. Es el precio de investigar con el sistema quieto — barato frente a depurar un blanco móvil."},
+{t:"Hacer rollback inmediato del deploy, sin mirar qué cambió.",pts:[2,0,2,1],
+fb:"Puede parar la duplicación, pero destruyes la evidencia y puedes reintroducir el bug que el deploy corregía. El rollback es herramienta, no reflejo.",
+trade:"Velocidad máxima a cambio de ceguera: si el rollback no lo resuelve, nadie sabe qué se deshizo ni por qué."},
+{t:"Apagar Pix por completo hasta entender el problema.",pts:[1,1,0,2],
+fb:"Para la duplicación — y todos los pagos buenos con ella. Negocios recuerda: Pix caído en hora pico es un segundo incidente, mayor que el primero.",
+trade:"Riesgo de duplicación cero, a cambio de impacto total: 100% de los clientes sin Pix para proteger al 6% afectado."}]},
+{phase:"Investigación",clock:"T+00:14",node:4,title:"Siguiendo un pago duplicado",
+who:"Dev",role:"quien construyó el servicio",ai:0,
+speech:"“Tomé un caso concreto. El worker llamó al SPI, dio timeout, y el reintento reenvió el pago. Mira el log: el segundo intento salió sin la clave de idempotencia.”",
+ev:[["19:38:02  worker-7  POST /pix  endToEndId=E88123  timeout 3s",""],["19:38:05  worker-7  retry 1/3  idempotency-key: (ausente)","bad"],["19:38:06  ledger    debito R$ 180  E88123  (2a vez)","bad"],["19:38:06  spi       liquidacion confirmada x2","bad"]],
+decide:"La evidencia apunta al reintento. Para confirmar, tú:",
+opts:[
+{t:"Consultar el ledger: ¿cuántos endToEndId tienen débito duplicado y desde cuándo?",pts:[2,3,3,3],
+fb:"Eso convierte un caso en medida: alcance financiero exacto, lista para reembolso y prueba de cuándo empezó. Evidencia antes que conclusión.",
+trade:"La consulta lleva minutos y carga la base en hora pico — a cambio, la sala deja de discutir opiniones y pasa a discutir números."},
+{t:"Concluir que el problema es del SPI/banco central y abrir ticket externo.",pts:[0,0,0,0],
+fb:"El log muestra la segunda liquidación naciendo de tu propio reintento, sin clave de idempotencia. Culpar al socio sin evidencia quema el reloj y la credibilidad de la sala.",
+trade:"Ganas un culpable rápido y pierdes el tiempo de mitigación: el problema sigue debitando mientras el ticket espera respuesta."},
+{t:"Reiniciar todos los workers para “limpiar la cola”.",pts:[1,0,1,0],
+fb:"Reiniciar sin entender puede reentregar mensajes y duplicar aún más pagos. En crisis, una acción irreversible sin hipótesis es apuesta, no mitigación.",
+trade:"Sensación de acción inmediata, a cambio de riesgo real de ampliar la duplicación y perder los logs en memoria."}]},
+{phase:"Hipótesis",clock:"T+00:22",node:3,title:"Cuatro hipótesis en la pared",
+who:"Seguridad",role:"fraude y riesgo",ai:5,
+speech:"“Antes de cerrar el diagnóstico: la duplicación también es síntoma de fraude. Quiero descartar un ataque con evidencia, no con corazonadas. ¿Qué hipótesis probamos, y en qué orden?”",
+ev:[["H1  reintento sin idempotencia tras timeout del worker",""],["H2  duplicacion en la liquidacion del socio (SPI)",""],["H3  app enviando 2x (double-tap / bug mobile)",""],["H4  fraude / abuso de API","bad"]],
+decide:"Ordenas las pruebas así:",
+opts:[
+{t:"Probar H1 en una muestra del ledger y, en paralelo, Seguridad valida H4 en logs de acceso.",pts:[3,3,3,3],
+fb:"La hipótesis más probable primero, la más peligrosa en paralelo. En minutos la sala sabe la causa y descarta fraude con prueba.",
+trade:"Dos frentes dividen la atención de la sala. Es el costo de no dejar la hipótesis peligrosa para el final."},
+{t:"Probar una hipótesis por vez, empezando por la app (H3).",pts:[1,2,1,2],
+fb:"Método correcto, orden equivocado: el log ya mostró el reintento sin clave, y Android + iOS a la vez debilita la hipótesis de la app. La sala pierde el reloj.",
+trade:"Investigación ordenada y lenta. En un SEV-1, el orden de las pruebas es una decisión de impacto, no de estética."},
+{t:"Saltar las pruebas: la causa “obvia” es el reintento, directo a la corrección.",pts:[2,0,2,1],
+fb:"La causa puede ser esa — pero sin descartar fraude, la corrección puede enmascarar un ataque en curso. Obvio no es evidencia.",
+trade:"Ganas minutos y arriesgas el peor escenario: declarar victoria mientras un segundo problema sigue abierto."}]},
+{phase:"Mitigación",clock:"T+00:31",node:4,title:"Parar el sangrado sin apagar Pix",
+who:"Plataforma",role:"cola, workers e infra",ai:2,
+speech:"“Puedo pausar los reintentos automáticos y activar la deduplicación por endToEndId en el ledger en 5 minutos. Pix sigue en pie, un poco más lento. O apagamos todo. Ustedes deciden.”",
+ev:[["opcion A  pausar retry + dedupe en ledger   ~5 min","ok"],["opcion B  apagar pix_salida                 ~1 min",""],["opcion C  no tocar produccion hasta el fix  ~2 h","bad"],["efecto A  p95 1.8s -> 2.6s (degradado)",""]],
+decide:"Mitigar es reducir impacto, no resolver la causa. Eliges:",
+opts:[
+{t:"Opción A: pausar reintentos, deduplicar en el ledger y mantener Pix degradado.",pts:[3,2,3,3],
+fb:"Mitigación de manual: corta la duplicación en el origen, mantiene el servicio en pie y es reversible. Degradado y correcto le gana a rápido y duplicado.",
+trade:"La latencia sube y algunos pagos legítimos necesitarán un nuevo intento manual. Cambias velocidad por corrección — el cambio correcto cuando hay dinero duplicado."},
+{t:"Opción B: apagar el Pix de salida hasta la corrección final.",pts:[2,1,0,3],
+fb:"Seguro, pero desproporcionado: la mitigación A ya corta la duplicación sin castigar al 94% de pagos buenos. Negocios y Soporte sentirán el segundo incidente.",
+trade:"Riesgo cero de nueva duplicación, a cambio de impacto máximo y una fila de clientes sin poder pagar en hora pico."},
+{t:"Opción C: no tocar producción hasta que la corrección definitiva esté lista.",pts:[0,1,0,0],
+fb:"Dos horas de duplicación continua para evitar una mitigación reversible de 5 minutos. El perfeccionismo en crisis es impacto prolongado.",
+trade:"Evitas todo riesgo de la mitigación — y aceptas, a cambio, miles de nuevos débitos duplicados."}]},
+{phase:"Comunicación",clock:"T+00:40",node:0,title:"El cliente pregunta: ¿cuándo se resuelve?",
+who:"Comunicación",role:"status page y prensa",ai:6,
+speech:"“La duplicación paró a las 19:47. Tenemos ~4.100 clientes para reembolsar. La prensa ya preguntó. ¿Qué publicamos — y qué prometemos?”",
+ev:[["19:47  duplicacion = 0.0% tras mitigacion","ok"],["reembolsos  4.100 clientes · cola de devolucion abierta",""],["status  pagina aun sin aviso publico","bad"],["soporte  macro de respuesta esperando aprobacion",""]],
+decide:"Comunicar también es mitigar. Apruebas:",
+opts:[
+{t:"Publicar ahora: qué pasó, quién fue afectado, reembolso automático y próxima actualización en 30 min.",pts:[3,3,3,3],
+fb:"Transparencia con compromiso de actualización, sin prometer un horario que la sala aún no controla. Soporte gana guion, el cliente gana previsión, el rumor pierde espacio.",
+trade:"Expones el error públicamente antes de tener todas las respuestas. A cambio, controlas la narrativa con hechos: el silencio nunca hizo eso."},
+{t:"Prometer: “todo resuelto y reembolsado a las 21:00”.",pts:[1,0,2,0],
+fb:"Si la cola de reembolsos se atrasa 20 minutos, creas una segunda crisis: la promesa rota. Una previsión honesta vale más que un horario bonito.",
+trade:"Alivio inmediato en la sala y en el cliente, pagado con credibilidad si el plazo se corre."},
+{t:"Esperar a que cierre la causa raíz para comunicar una sola vez, completo.",pts:[0,1,0,1],
+fb:"Mientras la sala espera el texto perfecto, el cliente se entera por el extracto y la prensa por las redes. La comunicación tardía se vuelve el propio incidente.",
+trade:"Mensaje completo y tardío: cambias el control de la historia por la ilusión de precisión."}]},
+{phase:"Causa raíz & postmortem",clock:"T+01:35",node:5,title:"Por qué pasó — y cómo no se repite",
+who:"SRE",role:"confiabilidad y alertas",ai:1,
+speech:"“Causa raíz cerrada: el deploy de las 19:32 redujo el timeout del worker de 10s a 3s. Con más timeouts, el reintento reenvió pagos sin clave de idempotencia — y el ledger aceptó el segundo débito. Reembolsos concluidos a las 21:12.”",
+ev:[["causa     timeout 10s->3s + retry sin idempotency-key","bad"],["falla 2   ledger acepto debito duplicado (sin dedupe)","bad"],["falla 3   alerta solo disparo a 6.2% (umbral alto)",""],["impacto   4.100 clientes · reembolso total 21:12","ok"]],
+decide:"Para cerrar la war room, decides:",
+opts:[
+{t:"Postmortem sin culpa, con acciones, dueños y plazos: idempotencia obligatoria, dedupe en el ledger, alerta en 1,5% y game day trimestral.",pts:[3,3,3,3],
+fb:"Así un incidente se vuelve inmunidad: cada falla de la cadena gana una acción con dueño y fecha. La sala cierra con el sistema más fuerte de lo que entró.",
+trade:"Un buen postmortem cuesta horas de ingeniería y expone malas decisiones en público interno. Es la inversión que impide el próximo SEV-1 igual."},
+{t:"Registrar la causa como “error del Dev que hizo el deploy” y cerrar.",pts:[1,0,1,0],
+fb:"La culpa individual esconde las tres fallas de sistema — timeout, idempotencia y alerta — y garantiza repetición con otra persona de guardia.",
+trade:"Cierre rápido y sensación de justicia, a cambio de cero aprendizaje y un equipo que empieza a esconder problemas."},
+{t:"Cerrar sin postmortem: ya está resuelto y reembolsado.",pts:[1,1,1,0],
+fb:"Resolver el síntoma sin registrar la causa agenda el mismo incidente para el próximo pico. La memoria de la sala no es un proceso.",
+trade:"Ahorras una reunión hoy y pagas con la misma crisis mañana — sin siquiera el guion de lo que funcionó."}]}],
+scen:[
+["01 · Pix duplicado","Un reintento sin idempotencia debita al cliente dos veces en hora pico. Investigación, mitigación y reembolso bajo presión.","live","7 decisiones"],
+["02 · Pix caído","La cola se traba, el p95 explota y nadie sabe si es el socio, la red o el deploy. ¿Quién decide qué apagar?","soon","Payments"],
+["03 · Cola trabada","Mensajes envenenados bloquean los workers y los pagos buenos paran detrás de los malos.","soon","Payments"],
+["04 · Fraude masiva","Un pico de transacciones parece éxito de ventas — hasta que Seguridad mira el patrón.","soon","Payments"],
+["05 · Conciliación divergente","El ledger y el extracto del socio no cuadran por R$ 2,3 millones. ¿Error nuestro, de ellos o de ambos?","soon","Payments"],
+["06 · Adquirente lento","El socio de tarjeta se degrada de a poco y arrastra todo el checkout. ¿Degradar, desviar o esperar?","soon","Payments"]],
+industries:["Después de Payments:","Salud","Retail & e-commerce","Logística","Streaming","Banco digital","Energía","Gobierno digital"],
+method:[
+["Alerta & triaje","Declarar severidad, abrir la sala, medir alcance: quién, desde cuándo, cuánto. Sin alcance, toda decisión es adivinanza."],
+["Hipótesis & evidencias","Listar causas posibles en la pared y probar la más probable primero — la más peligrosa, en paralelo."],
+["Mitigación antes que causa","Parar el sangrado con la acción reversible más pequeña. Corregir la raíz viene después de proteger al cliente."],
+["Comunicación & postmortem","Decir lo que sabes, lo que no sabes y cuándo actualizas. Después, convertir el incidente en acciones con dueños y plazos."]],
+scenes:[
+["rose","Son las 19:42 de un viernes. Soporte lo nota: clientes reportando Pix debitado dos veces. La war room abre."],
+["peter","Primera lección: la duplicación de débitos es SEV-1. Movilizar temprano cuesta poco; investigar tarde cuesta clientes."],
+["rose","La investigación sigue un pago concreto: timeout en el worker, reintento sin clave de idempotencia, segundo débito en el ledger."],
+["peter","Mitigar no es corregir: pausamos los reintentos, deduplicamos en el ledger y mantenemos Pix en pie, degradado y correcto."],
+["rose","Comunicar también es mitigar: qué pasó, quién fue afectado, reembolso automático y próxima actualización en 30 minutos."],
+["peter","Y el postmortem sin culpa convierte la crisis en inmunidad: idempotencia obligatoria, alerta más temprano y game day. Hasta el próximo escenario."]]
+}
+};
+
+var lang="pt", step=0, chosen={}, scores=[0,0,0,0], finished=false;
+var scene=0, playing=false, ended=false, ccOn=true, audioKey="pt-0";
+var sideOpen=(window.innerWidth>1020), lessonsOpen=true, videosOpen=true;
+var SCENE_NODE=[0,2,4,5,0,5];
+var FLOW_I18N={
+pt:[["Cliente","app"],["App","mobile"],["API Pix","REST"],["Fila","queue"],["Worker","retry"],["Ledger","saldo"],["SPI","simulado"]],
+en:[["Customer","app"],["App","mobile"],["Pix API","REST"],["Queue","queue"],["Worker","retry"],["Ledger","balance"],["SPI","simulated"]],
+es:[["Cliente","app"],["App","móvil"],["API Pix","REST"],["Cola","queue"],["Worker","reintento"],["Ledger","saldo"],["SPI","simulado"]]};
+var SCENE_META={
+pt:["duplicidade 6,2% · tickets +340%","SEV-1 declarado · sala aberta","retry sem idempotency-key · 2º débito","retries pausados · dedupe no ledger · Pix no ar","estorno automático · atualização em 30 min","postmortem sem culpa · ações com donos e prazos"],
+en:["duplication 6.2% · tickets +340%","SEV-1 declared · room open","retry without idempotency key · 2nd debit","retries paused · ledger dedupe · Pix stays up","automatic refunds · update in 30 min","blameless postmortem · actions with owners and deadlines"],
+es:["duplicación 6,2% · tickets +340%","SEV-1 declarado · sala abierta","reintento sin clave de idempotencia · 2º débito","reintentos pausados · dedupe en el ledger · Pix en pie","reembolso automático · actualización en 30 min","postmortem sin culpa · acciones con dueños y plazos"]};
+function $(id){return document.getElementById(id)}
+function L(){return I18N[lang]}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function initials(name){return name.split(" ").map(function(w){return w[0]}).join("").slice(0,2).toUpperCase()}
+
+function renderStatic(){
+  document.documentElement.lang = lang==="pt"?"pt-BR":lang;
+  var ui=L().ui;
+  document.querySelectorAll("[data-i18n]").forEach(function(el){
+    var k=el.getAttribute("data-i18n"); if(ui[k]!=null) el.textContent=ui[k];
+  });
+  document.querySelectorAll("[data-i18n-html]").forEach(function(el){
+    var k=el.getAttribute("data-i18n-html"); if(ui[k]!=null) el.innerHTML=ui[k];
+  });
+  document.querySelectorAll("[data-lang]").forEach(function(b){
+    b.setAttribute("aria-pressed", b.getAttribute("data-lang")===lang?"true":"false");
+  });
+  /* actors */
+  $("actors").innerHTML=L().actors.map(function(a,i){
+    return '<article class="actor"><div class="head"><span class="avatar" style="background:'+ACTOR_COLORS[i]+'">'+initials(a[0])+'</span>'+
+      '<div><h3>'+esc(a[0])+'</h3><div class="role">'+esc(a[1])+'</div></div></div>'+
+      '<p>'+esc(a[2])+'</p><div class="asks"><b>'+esc(ui.asksLabel)+'</b>'+esc(a[3])+'</div></article>';
+  }).join("");
+  /* scenarios */
+  $("scenCards").innerHTML=L().scen.map(function(s){
+    var live=s[2]==="live";
+    return '<article class="card'+(live?" live":"")+'"><div class="meta"><span class="tag '+(live?"red":"grey")+'">'+
+      esc(live?ui.live:ui.soon)+'</span><span class="tag teal">'+esc(s[3])+'</span></div><h3>'+esc(s[0])+'</h3><p>'+esc(s[1])+'</p>'+
+      (live?'<a href="#simulacao">'+esc(ui.playNow)+'</a>':"")+'</article>';
+  }).join("");
+  $("industries").innerHTML=L().industries.map(function(x,i){
+    return '<span class="chip"'+(i===0?' style="border-style:solid;color:var(--ink)"':"")+'>'+esc(x)+'</span>';
+  }).join("");
+  $("methodSteps").innerHTML=L().method.map(function(m,i){
+    return '<article class="mstep"><span class="num">0'+(i+1)+'</span><h3>'+esc(m[0])+'</h3><p>'+esc(m[1])+'</p></article>';
+  }).join("");
+  $("vPrev").setAttribute("aria-label",ui.prevScene); $("vNext").setAttribute("aria-label",ui.nextScene);
+  renderSidebar(); renderDims(); renderStep(); renderScene();
+}
+
+function renderSidebar(){
+  var ui=L().ui;
+  function items(kind){
+    return L().scen.map(function(sc,i){
+      var live=sc[2]==="live", title=sc[0].replace(/^\d+ · /,"");
+      var ic=kind==="video"?"▶":"▤";
+      if(live){
+        var href=kind==="video"?"#video":"#simulacao";
+        return '<a class="side-item active" href="'+href+'" data-side="'+kind+'"><span class="ic">'+ic+'</span><span>'+esc(title)+'</span><span class="mini">'+esc(ui.live)+'</span></a>';
+      }
+      return '<span class="side-item soon"><span class="ic">'+ic+'</span><span>'+esc(title)+'</span><span class="mini">'+esc(ui.soon)+'</span></span>';
+    }).join("");
+  }
+  $("sideNav").innerHTML=
+    '<button type="button" class="folder-head" id="folderHead" aria-expanded="'+sideOpen+'"><span class="chev">▾</span><span>Payments</span><span class="tag red" style="margin-left:auto">SEV-1</span></button>'+
+    (sideOpen?
+    '<div class="folder-body">'+
+      '<button type="button" class="cat-head" id="lessonsHead" aria-expanded="'+lessonsOpen+'"><span class="chev">▾</span>'+esc(ui.lessons)+'</button>'+
+      (lessonsOpen?'<div class="cat-body">'+items("lesson")+'</div>':"")+
+      '<button type="button" class="cat-head" id="videosHead" aria-expanded="'+videosOpen+'"><span class="chev">▾</span>'+esc(ui.videos)+'</button>'+
+      (videosOpen?'<div class="cat-body">'+items("video")+'</div>':"")+
+    '</div>':"")+
+    '<div class="side-links">'+
+      '<a class="side-item" href="#sala"><span class="ic">◎</span><span>'+esc(ui.sideRoom)+'</span></a>'+
+      '<a class="side-item" href="#cenarios"><span class="ic">▦</span><span>'+esc(ui.navScen)+'</span></a>'+
+      '<a class="side-item" href="#metodo"><span class="ic">✓</span><span>'+esc(ui.sideMethod)+'</span></a>'+
+    '</div>';
+  $("folderHead").addEventListener("click",function(){ sideOpen=!sideOpen; renderSidebar(); });
+  var lh=$("lessonsHead"); if(lh) lh.addEventListener("click",function(){ lessonsOpen=!lessonsOpen; renderSidebar(); });
+  var vh=$("videosHead"); if(vh) vh.addEventListener("click",function(){ videosOpen=!videosOpen; renderSidebar(); });
+  $("sideNav").querySelectorAll('[data-side="video"]').forEach(function(a){
+    a.addEventListener("click",function(){ startVideoFromStart(); });
+  });
+}
+function renderDims(){
+  var ui=L().ui, max=L().steps.length*3;
+  $("scoreMax").textContent=L().steps.length*12;
+  $("scoreTotal").textContent=scores.reduce(function(a,b){return a+b},0);
+  $("dims").innerHTML=ui.dims.map(function(d,i){
+    var pct=Math.round(scores[i]/max*100);
+    return '<div class="dim"><div class="lab"><span>'+esc(d)+'</span><span>'+scores[i]+"/"+max+'</span></div>'+
+      '<div class="bar"><i style="width:'+pct+'%"></i></div></div>';
+  }).join("");
+  if(finished){
+    var total=scores.reduce(function(a,b){return a+b},0), v=ui.verdicts[2];
+    ui.verdicts.forEach(function(x){ if(total>=x[0] && x[0]>=v[0]) v=x; });
+    var el=$("verdict"); el.className="verdict show";
+    el.innerHTML="<b>"+esc(v[1])+" · "+total+"/"+(L().steps.length*12)+"</b>"+esc(v[2]);
+  } else { $("verdict").className="verdict"; $("verdict").innerHTML=""; }
+}
+
+function renderFlow(hot){
+  $("flow").innerHTML=FLOW.map(function(n,i){
+    var cls=i===hot?"node hot":(i<hot?"node done":"node");
+    return (i?'<span class="arrow">→</span>':"")+'<div class="'+cls+'"><b>'+esc(n[0])+'</b><small>'+esc(n[1])+'</small></div>';
+  }).join("");
+}
+
+function renderStep(){
+  var ui=L().ui, st=L().steps[step], total=L().steps.length;
+  $("crumbN").textContent=(step+1)+"/"+total;
+  $("crumbPhase").textContent=st.phase;
+  $("crumbClock").textContent=st.clock;
+  $("clock").textContent=st.clock;
+  $("dupRate").textContent = step<5 ? "6,2%" : "0,0%";
+  $("simProgress").style.width=((step+(chosen[step]!=null?1:0))/total*100)+"%";
+  renderFlow(st.node);
+  var pick=chosen[step];
+  var ev=st.ev.map(function(e){
+    return '<div'+(e[1]?' class="'+e[1]+'"':"")+'>'+esc(e[0])+'</div>';
+  }).join("");
+  var opts=st.opts.map(function(o,i){
+    var cls="", dis="";
+    if(pick!=null){
+      dis=" disabled";
+      if(i===pick){
+        var sum=o.pts.reduce(function(a,b){return a+b},0);
+        cls=sum>=10?" right":(sum>=5?" mid":" wrong");
+      }
+    }
+    return '<button type="button" class="'+cls.trim()+'" data-opt="'+i+'"'+dis+'><span class="k">'+
+      "ABC"[i]+'</span><span>'+esc(o.t)+'</span></button>';
+  }).join("");
+  var fb="";
+  if(pick!=null){
+    var o=st.opts[pick];
+    fb='<div class="feedback"><p>'+esc(o.fb)+'</p><div class="trade"><b>'+esc(ui.tradeoff)+'</b>'+esc(o.trade)+'</div></div>';
+    var last=step===total-1;
+    fb+='<div class="step-nav">'+(last
+      ? '<button type="button" class="btn" id="restartBtn">'+esc(ui.restart)+'</button>'
+      : '<button type="button" class="btn" id="nextBtn">'+esc(ui.next)+'</button>')+'</div>';
+  }
+  $("stepBody").innerHTML=
+    '<span class="tag red">'+esc(st.phase)+' · '+esc(st.clock)+'</span>'+
+    '<h3>'+esc(st.title)+'</h3>'+
+    '<div class="speech"><span class="avatar" style="background:'+ACTOR_COLORS[st.ai]+'">'+initials(st.who)+'</span>'+
+    '<div><div class="who">'+esc(st.who)+' <small>· '+esc(st.role)+'</small></div><p>'+esc(st.speech)+'</p></div></div>'+
+    '<div class="evidence"><span class="lbl">'+esc(ui.evidence)+'</span>'+ev+'</div>'+
+    '<p class="decide">'+esc(st.decide)+'</p><div class="opts">'+opts+'</div>'+fb;
+  $("stepBody").querySelectorAll("[data-opt]").forEach(function(b){
+    b.addEventListener("click",function(){ choose(parseInt(b.getAttribute("data-opt"),10)); });
+  });
+  var nb=$("nextBtn"); if(nb) nb.addEventListener("click",function(){ step++; renderStep(); });
+  var rb=$("restartBtn"); if(rb) rb.addEventListener("click",restart);
+}
+
+function choose(i){
+  if(chosen[step]!=null) return;
+  chosen[step]=i;
+  var pts=L().steps[step].opts[i].pts;
+  for(var d=0;d<4;d++) scores[d]+=pts[d];
+  if(step===L().steps.length-1) finished=true;
+  renderDims(); renderStep();
+}
+function restart(){
+  step=0; chosen={}; scores=[0,0,0,0]; finished=false;
+  renderDims(); renderStep();
+  document.getElementById("simulacao").scrollIntoView({behavior:"smooth"});
+}
+
+/* narrated video: real Rose & Peter audio per scene and language */
+function audioEl(){ return $("vAudio"); }
+function fmtTime(t){ if(!isFinite(t)||t<0) t=0; var m=Math.floor(t/60), sec=Math.floor(t%60); return m+":"+(sec<10?"0":"")+sec; }
+var audioScripts={};
+function loadAudioLang(l,cb){
+  if(window.__WAR_AUDIO&&window.__WAR_AUDIO[l]) return cb();
+  if(audioScripts[l]){ audioScripts[l].push(cb); return; }
+  audioScripts[l]=[cb];
+  var s=document.createElement("script"); s.src="assets/audio-"+l+".js";
+  s.onload=s.onerror=function(){ var q=audioScripts[l]||[]; delete audioScripts[l]; q.forEach(function(f){f();}); };
+  document.head.appendChild(s);
+}
+function syncAudioSrc(){
+  var key=lang+"-"+scene, a=audioEl();
+  if(key!==audioKey){ audioKey=key;
+    var b64=window.__WAR_AUDIO&&window.__WAR_AUDIO[lang]&&window.__WAR_AUDIO[lang][scene];
+    a.src=b64?("data:audio/mpeg;base64,"+b64):("assets/audio/"+lang+"-cena-"+(scene+1)+".mp3");
+    a.load(); }
+}
+function renderScene(){
+  var ui=L().ui, sc=L().scenes[scene], total=L().scenes.length, a=audioEl();
+  syncAudioSrc();
+  $("sceneTag").textContent=ui.scene+" "+(scene+1)+"/"+total+" · Payments 01";
+  $("hostRose").className="host"+(sc[0]==="rose"?" on":"");
+  $("hostPeter").className="host"+(sc[0]==="peter"?" on":"");
+  $("caption").style.display=ccOn?"":"none";
+  $("caption").innerHTML='<span class="who">'+(sc[0]==="rose"?"Rose":"Peter")+':</span> '+esc(sc[1]);
+  var hot=SCENE_NODE[scene];
+  $("vDiagram").innerHTML=FLOW_I18N[lang].map(function(n,i){
+    var cls=i===hot?"vnode hot":(i<hot?"vnode done":"vnode");
+    return (i?'<span class="varrow">→</span>':"")+'<div class="'+cls+'"><b>'+esc(n[0])+'</b><small>'+esc(n[1])+'</small></div>';
+  }).join("");
+  $("vMeta").textContent=SCENE_META[lang][scene];
+  var frac=(a.duration&&isFinite(a.duration))?Math.min(1,a.currentTime/a.duration):0;
+  $("vProgress").style.width=(((scene+frac)/total)*100)+"%";
+  $("vTime").textContent=ui.scene+" "+(scene+1)+"/"+total+" · "+fmtTime(a.currentTime)+" / "+fmtTime(a.duration);
+  var label=playing?ui.pause:(ended?ui.replay:ui.play);
+  $("vPlay").innerHTML=(playing?"❚❚ ":"▶ ")+"<span>"+esc(label)+"</span>";
+  $("vBigPlay").hidden=playing;
+  $("vBigPlay").innerHTML="▶ "+esc(ended?ui.replay:ui.playSound);
+  $("vCC").setAttribute("aria-pressed",ccOn?"true":"false");
+}
+function playCurrent(){
+  var a=audioEl(); ended=false;
+  loadAudioLang(lang,function(){ audioKey=""; syncAudioSrc(); startPlay(); });
+}
+function startPlay(){
+  var a=audioEl();
+  $("vStatus").textContent="";
+  var p=a.play();
+  if(p&&p.catch){ p.catch(function(){ playing=false; $("vStatus").textContent=L().ui.audioError; renderScene(); }); }
+  playing=true; renderScene();
+}
+function pauseCurrent(){ audioEl().pause(); playing=false; renderScene(); }
+function goScene(n,autoplay){
+  scene=Math.max(0,Math.min(L().scenes.length-1,n)); ended=false;
+  syncAudioSrc(); audioEl().currentTime=0;
+  if(autoplay){ playCurrent(); } else { playing=false; renderScene(); }
+}
+function startVideoFromStart(){ scene=0; ended=false; syncAudioSrc(); audioEl().currentTime=0; playCurrent(); }
+function togglePlay(){
+  if(playing){ pauseCurrent(); return; }
+  if(ended){ startVideoFromStart(); return; }
+  playCurrent();
+}
+$("vPlay").addEventListener("click",togglePlay);
+$("vBigPlay").addEventListener("click",function(e){ e.stopPropagation(); togglePlay(); });
+document.querySelector(".screen").addEventListener("click",togglePlay);
+$("vPrev").addEventListener("click",function(){ goScene(scene-1,playing); });
+$("vNext").addEventListener("click",function(){ goScene(scene+1,playing); });
+$("vCC").addEventListener("click",function(){ ccOn=!ccOn; renderScene(); });
+(function(){
+  var a=audioEl();
+  a.addEventListener("play",function(){ playing=true; ended=false; renderScene(); });
+  a.addEventListener("pause",function(){ if(!a.ended){ playing=false; renderScene(); } });
+  a.addEventListener("timeupdate",renderScene);
+  a.addEventListener("loadedmetadata",renderScene);
+  a.addEventListener("ended",function(){
+    if(scene<L().scenes.length-1){ scene++; syncAudioSrc(); playCurrent(); }
+    else { playing=false; ended=true; renderScene(); }
+  });
+  a.addEventListener("error",function(){ playing=false; $("vStatus").textContent=L().ui.audioError; renderScene(); });
+})();
+
+/* language, theme, contrast */
+document.querySelectorAll("[data-lang]").forEach(function(b){
+  b.addEventListener("click",function(){ audioEl().pause(); playing=false; ended=false; lang=b.getAttribute("data-lang"); renderStatic(); });
+});
+$("themeBtn").addEventListener("click",function(){
+  var h=document.documentElement;
+  h.dataset.theme = h.dataset.theme==="dark" ? "light" : "dark";
+});
+$("contrastBtn").addEventListener("click",function(){
+  var h=document.documentElement, order=["normal","strong","max"];
+  h.dataset.contrast = order[(order.indexOf(h.dataset.contrast)+1)%3];
+});
+if(window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches){
+  document.documentElement.dataset.theme="dark";
+}
+renderStatic();
+</script>
+</body>
+</html>
