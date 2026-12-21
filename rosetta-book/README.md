@@ -1,10 +1,10 @@
 # Rosetta Book
 
-**Versão 1.40 · dezembro de 2026**
+**Versão 1.44 · dezembro de 2026**
 
 O clube do livro da família Rosetta: 67 livros em várias áreas do conhecimento — engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e inteligência artificial — com busca por título ou autor, filtros por área e tema e resenhas originais.
 
-Vinte e dois livros estão completos no formato do clube — resenha, capítulos comentados e as **Lições que ficam**, os ensinamentos para copiar e guardar:
+Vinte e seis livros estão completos no formato do clube — resenha, capítulos comentados e as **Lições que ficam**, os ensinamentos para copiar e guardar:
 
 - *Designing Data-Intensive Applications* (Martin Kleppmann);
 - *Nexus* (Yuval Noah Harari), abrindo a área de inteligência artificial;
@@ -12,9 +12,13 @@ Vinte e dois livros estão completos no formato do clube — resenha, capítulos
 - *Essencialismo* (Greg McKeown);
 - *Kubernetes in Action* (Marko Lukša);
 - *Hands-On Large Language Models* (Jay Alammar e Maarten Grootendorst);
-- *Designing Machine Learning Systems* (Chip Huyen).
+- *Designing Machine Learning Systems* (Chip Huyen);
+- *LLM Engineer's Handbook* (Paul Iusztin e Maxime Labonne);
+- *Vida 3.0* (Max Tegmark);
+- *Superinteligência* (Nick Bostrom);
+- *Atlas da IA* (Kate Crawford).
 
-Site trilíngue (PT-BR/EN/ES), como o Rosetta Cloud, com botão dark/light de ícone sol/lua, sem label. A seção separada **Frases célebres** reúne 75 frases com o original, a tradução e o contexto de cada uma — clique numa frase para ver de onde ela vem.
+Site trilíngue (PT-BR/EN/ES), como o Rosetta Cloud, com botão dark/light de ícone sol/lua, sem label. A seção separada **Frases célebres** reúne 83 frases com o original, a tradução e o contexto de cada uma — clique numa frase para ver de onde ela vem.
 
 *Antifrágil* (Nassim Taleb) e *Hábitos Atômicos* (James Clear) já estão visíveis na estante. Os demais títulos entram um a um, no mesmo formato, e o videocast comentando capítulo a capítulo já começou: DDIA capítulos 1–3, Nexus capítulo 1 e Essencialismo capítulo 1, com Rose e Peter direto ao capítulo, em PT-BR/EN/ES, com diagramas, legendas e retomada do mesmo ponto ao voltar.
 
