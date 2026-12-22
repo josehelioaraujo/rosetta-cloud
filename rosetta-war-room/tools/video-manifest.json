@@ -1,0 +1,242 @@
+{
+ "en-banco-full.mp4": {
+  "sha256": "40ba8786bdc24b57e792bf8f822cc84399801ca39ac13dc4ae6a6f3a80214b06",
+  "size": 381046
+ },
+ "en-cache-full.mp4": {
+  "sha256": "0441078dbb5dd02505ed54f80cf1071a29576dfb6afefe09c9f3c073155aece5",
+  "size": 388194
+ },
+ "en-cartao-full.mp4": {
+  "sha256": "59a43e84c58daa65d928592ff3ba97c1fde1166776f9b8afc0caf49915f36faa",
+  "size": 392824
+ },
+ "en-cena-full.mp4": {
+  "sha256": "77642d891d69489fd7c8a749800184d378beb3de419565602b1d48ec8daefa83",
+  "size": 561689
+ },
+ "en-certificado-full.mp4": {
+  "sha256": "fedf78146c95dc051b4c4cb5b3856eb7d64fd4e0acb4b18f626971c72c02dc5a",
+  "size": 401663
+ },
+ "en-chamadas-full.mp4": {
+  "sha256": "cec508e8f1dfcf62395f1b434abfe40552509ef691bf37605cb98c27d3cadeff",
+  "size": 408536
+ },
+ "en-chargeback-full.mp4": {
+  "sha256": "dbd423ef422a7d45b87484772a485cdba72c87636975716633b2599556751315",
+  "size": 397208
+ },
+ "en-conciliacao-full.mp4": {
+  "sha256": "29c5b9b608ce8fc812bcde078e7e67dbf62ce9d7e5c0f7521888d9e2a19e0ddb",
+  "size": 430652
+ },
+ "en-deploy-full.mp4": {
+  "sha256": "69d76d473e6a44d4c1ec2cee2a27753665c81619d48194ed072750b9b709b8b1",
+  "size": 399270
+ },
+ "en-dos-full.mp4": {
+  "sha256": "08df1d62bbf98c4542ded993cd02e3039d76a24c8b33cd9e44fa85163fbbda08",
+  "size": 438647
+ },
+ "en-erro403-full.mp4": {
+  "sha256": "a31acd7b98de1f987bce610d93b3cc269b4998810c208de52ec07b0c4d1ac341",
+  "size": 394610
+ },
+ "en-fila-full.mp4": {
+  "sha256": "c45f7bf25c9a6b7434c7738915cd1ac434f453f51147d7831330441652939920",
+  "size": 441334
+ },
+ "en-fraude-full.mp4": {
+  "sha256": "8c3c2368e7f8189db31743dbfc258378e6360b5c9ef2049889ed7194c1f354ec",
+  "size": 408575
+ },
+ "en-lentidao-full.mp4": {
+  "sha256": "2c8e1d17d53d3df8c9c407d2e4731009e78376a23aeb55da6000d77e5a25766c",
+  "size": 405055
+ },
+ "en-limite-full.mp4": {
+  "sha256": "2bf2f24e5281c86334237b966332b66d2d328b98bc348f2a8dd95993a9da6cd4",
+  "size": 385933
+ },
+ "en-parceiro-full.mp4": {
+  "sha256": "9cc2a5f5d21c32aea04d8e50f33cb2f779241407515e6520f5024b50fb70f0f5",
+  "size": 380137
+ },
+ "en-queda-full.mp4": {
+  "sha256": "6948ca4ecacf045288eceab9042da399c24d2fe4664b555daa2f1ba0edd295b3",
+  "size": 397030
+ },
+ "en-saldo-full.mp4": {
+  "sha256": "48b0552073c2c98b381abec55aa7378bd92e7a248a060ad01b07224f73d8d94d",
+  "size": 366214
+ },
+ "en-seguranca-full.mp4": {
+  "sha256": "9996b8890c28486aa0046977e03725eacabce2f6062830be6326299a24847b66",
+  "size": 409230
+ },
+ "en-webhook-full.mp4": {
+  "sha256": "53043bafc7704763072247da8a2fa70c1ed3516ba5673bbf32c49cb0b4a80f76",
+  "size": 394237
+ },
+ "es-banco-full.mp4": {
+  "sha256": "cf78adbab42c40d3e0e71c9133d446f541457d0647d6b185722cd22c2b44eb66",
+  "size": 420036
+ },
+ "es-cache-full.mp4": {
+  "sha256": "adb0bc017035f68b1dfc469e3ede9533c83297eefd9f48e75cddd133c72903cf",
+  "size": 426025
+ },
+ "es-cartao-full.mp4": {
+  "sha256": "179e6a83a473f340171544bb4a805e482d1367d08ceb3d687b47967ab0e7fcec",
+  "size": 412556
+ },
+ "es-cena-full.mp4": {
+  "sha256": "97f3c26b547548b8e641b68aa27909892b8e44a481f49fc71f64cdd056226aca",
+  "size": 566566
+ },
+ "es-certificado-full.mp4": {
+  "sha256": "bbad81636527b8db91e10487e215689e97130e87eb227114e3c36d7f22ffdaf7",
+  "size": 413590
+ },
+ "es-chamadas-full.mp4": {
+  "sha256": "534bd032c8bebd23579bf1891c23eb5b1a5be2a9b5189368737ea3e4cdacd6a7",
+  "size": 432432
+ },
+ "es-chargeback-full.mp4": {
+  "sha256": "d318749aee7e22d7e084d3909e983cd333ea76e28a31dce679efa57253465ad3",
+  "size": 423718
+ },
+ "es-conciliacao-full.mp4": {
+  "sha256": "81da83b700262ebc6dbc6ed6e419c490d1984315c60e7b247faf1d08995699df",
+  "size": 493093
+ },
+ "es-deploy-full.mp4": {
+  "sha256": "d3cbc45488254ccdde93b8fc3d692c8f37378a20e5fd90bc491f4781082a8006",
+  "size": 420170
+ },
+ "es-dos-full.mp4": {
+  "sha256": "075a870b53028117d78eff94115605b50944cf46a299c99c6ec8c3b0fadc21d4",
+  "size": 482789
+ },
+ "es-erro403-full.mp4": {
+  "sha256": "272198f6b8e808eec7e44c2c58604e0e166992ef8f0c91ff2eefe062a74507c5",
+  "size": 487713
+ },
+ "es-fila-full.mp4": {
+  "sha256": "77c002788b48dfa74d80b81905547fc3dfb45b08f3a0c76fd3d6b1da20b7a5bc",
+  "size": 438995
+ },
+ "es-fraude-full.mp4": {
+  "sha256": "9f3e48067bebf29e96361d090710b63362a92d6f714bc9e153d29697c414102a",
+  "size": 437064
+ },
+ "es-lentidao-full.mp4": {
+  "sha256": "c85dc1f05cd869b66bb7229517e81b494c8c0931713adcc8f650ce38323d49e9",
+  "size": 450785
+ },
+ "es-limite-full.mp4": {
+  "sha256": "845893ccd511665730c8d3d1c9851c5533f3499765635da6bd562e0648711810",
+  "size": 420964
+ },
+ "es-parceiro-full.mp4": {
+  "sha256": "330e35198f4d01d8ad2b4cca445a8d5f53a9658415765baca606de81e71fc6d8",
+  "size": 403796
+ },
+ "es-queda-full.mp4": {
+  "sha256": "ce7d912858b7bf9c1f9e2f3dfc89b4463e70a6dffcde3a79375e2966007d8723",
+  "size": 455733
+ },
+ "es-saldo-full.mp4": {
+  "sha256": "4b1120b6a69ed091629f1e711b56bef5fcfcd1a1d770b344bf9d7cd03c51251a",
+  "size": 426429
+ },
+ "es-seguranca-full.mp4": {
+  "sha256": "9cf1e42e5ec5f3a7adffec4419cfdd476cf0863b057131b40cffdb6008ff8547",
+  "size": 431023
+ },
+ "es-webhook-full.mp4": {
+  "sha256": "ed3fa1eb9107a83b92b4996b4173905f5a500e9a20999b0188842ded35fddee2",
+  "size": 386415
+ },
+ "pt-banco-full.mp4": {
+  "sha256": "b4d6d6a36bb30782a6c4fdd85d61686fc097c4d7a6700b2983936f73fb783e4d",
+  "size": 397762
+ },
+ "pt-cache-full.mp4": {
+  "sha256": "f080273dabb7e84fa137e94ffbb4d9a6d0246d9f32af654d6e4a133168790741",
+  "size": 404721
+ },
+ "pt-cartao-full.mp4": {
+  "sha256": "89158e44a0d89e130aee87d243113ac420910b82a89278b5ba5737bed7cbfb11",
+  "size": 419840
+ },
+ "pt-cena-full.mp4": {
+  "sha256": "805842dd87ff3f1d5e48abe4bbb71e3a6518dedd7605f0bb3371c2f2ebbf93f8",
+  "size": 613858
+ },
+ "pt-certificado-full.mp4": {
+  "sha256": "38574e9581fc13b7865db1f0ab0cc6e560e29c4210344e6de425d7fbad9f6044",
+  "size": 413794
+ },
+ "pt-chamadas-full.mp4": {
+  "sha256": "e232982300e8c279b91310bd31f1b41fde65f8004a6c14413218a50548f83526",
+  "size": 444012
+ },
+ "pt-chargeback-full.mp4": {
+  "sha256": "4a913e82a43e528e8a2e6a46ba3ed1667da5b8d4988a1aedfd0906172c338754",
+  "size": 429325
+ },
+ "pt-conciliacao-full.mp4": {
+  "sha256": "c08156fcf5e0783600acfe3c2d7e2f45dbdb976e9b99e182d03180aba3b5caad",
+  "size": 450066
+ },
+ "pt-deploy-full.mp4": {
+  "sha256": "6f7f1c6bf1c007246bc7f86028de4b99bbbb51a03d9356ec8ccfb63797b01ffe",
+  "size": 410393
+ },
+ "pt-dos-full.mp4": {
+  "sha256": "9541a22764328bae0e85a71b72a8e04999064d22ee6e4384399c41b03a27007c",
+  "size": 466634
+ },
+ "pt-erro403-full.mp4": {
+  "sha256": "b763070e8ba5903145e46a691ef4cbde93b34928d72b57e87330fb59341501c5",
+  "size": 450399
+ },
+ "pt-fila-full.mp4": {
+  "sha256": "7e7e13e9d2ffc9b1c94c04cbae2bb27561dbecf8979410cdad1165ef22631ae2",
+  "size": 431648
+ },
+ "pt-fraude-full.mp4": {
+  "sha256": "303d31445fda9bf144ebd2b7ec61c792c45f5c40f264d738d2fb71aa7fd9f386",
+  "size": 426988
+ },
+ "pt-lentidao-full.mp4": {
+  "sha256": "7d94ab820b2a0098a012172ebba916a49ed9d8a29daf3134d093fe76e27a72e6",
+  "size": 435170
+ },
+ "pt-limite-full.mp4": {
+  "sha256": "696d3e42ff1ab777123d2a8fd2f69605e37a9d5d59005e434223168361f38a81",
+  "size": 405882
+ },
+ "pt-parceiro-full.mp4": {
+  "sha256": "29379d31733939e05b18580a1823e4016024ee869d0478ac2769cdd707ac4843",
+  "size": 404027
+ },
+ "pt-queda-full.mp4": {
+  "sha256": "53ef65bc1e9947e01ec318acc5b1deb8a2cbef46b5d1c6090e882454c66468d1",
+  "size": 445873
+ },
+ "pt-saldo-full.mp4": {
+  "sha256": "8a78290367265d482bd2a2068f69d425d234cd3b2687a40370c9e4f1bc34af4d",
+  "size": 420685
+ },
+ "pt-seguranca-full.mp4": {
+  "sha256": "a950d9b63f530e829cc15f04c095fef886f15a0a732d61c55d4d22976c6fd543",
+  "size": 433540
+ },
+ "pt-webhook-full.mp4": {
+  "sha256": "a978a48f97315f70fa5ea1b8b73ad0f76da9b256a08e347ef6282d3208e6a902",
+  "size": 414512
+ }
+}
