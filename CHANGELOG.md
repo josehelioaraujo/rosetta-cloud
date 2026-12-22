@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.79] — 2026-12-21
+
+### Added
+- Rosetta Cast episode **T1·E66 — Instagram: foto, feed e stories sem travar no upload**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, in the interview-classics folder: direct upload with signed URL and quarantine, async variants/transcoding and moderation, ranked feed of IDs with hybrid fan-out, stories expiring in metadata, privacy and deletion beating the cache — with the piece for each role on AWS, Azure, and Google Cloud, the honesty that Azure has no direct managed transcoder equivalent, and the **Trade-offs** section. Banner, search, folder map and word cloud updated; the Instagram coming-soon card leaves the queue. Season 1 now has 66 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.78] — 2026-12-21
 
 ### Added
