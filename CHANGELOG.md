@@ -3,6 +3,16 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.82] — 2026-12-22
+
+### Added
+- Rosetta Cast episode **T1·E69 — Dropbox: sincronização sem reenviar o arquivo inteiro**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, in the interview-classics folder: folder watcher, hashed blocks with a manifest, delta sync of only what changed, metadata kept apart from immutable blocks, notification as a hint with a cursor, and conflicts preserved as copies instead of overwriting — with the piece for each role on AWS, Azure, and Google Cloud, honesty that no cloud sells Dropbox ready-made, and the **Trade-offs** section. Banner, search, folder map and word cloud updated; the Dropbox coming-soon card leaves the queue (Slack remains). Season 1 now has 69 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
+## [2.81] — 2026-12-22
+
+### Added
+- Rosetta Cast episode **T1·E68 — Google Docs: colaboração em tempo real**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, in the interview-classics folder: small operations, OT or CRDT, the document room with ephemeral presence, a numbered log with snapshots, offline with a local queue, and permission checked on every operation — with the piece for each role on AWS, Azure, and Google Cloud, the honesty that Google has no direct managed WebSocket equivalent, and the **Trade-offs** section. Banner, search, folder map and word cloud updated; the Google Docs coming-soon card leaves the queue. Season 1 now has 68 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.80] — 2026-12-22
 
 ### Added
