@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.83] — 2026-12-22
+
+### Added
+- Rosetta Cast episode **T1·E70 — Slack: canais, presença e busca em tempo real**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, closing the interview-classics folder: a channel as a numbered log with permission, a thread as a child conversation, WebSocket only for people in the channel, ephemeral presence, unread counts by cursor, search that never leaks a private channel, and scoped integrations — with the piece for each role on AWS, Azure, and Google Cloud, honesty that no cloud sells Slack ready-made, and the **Trade-offs** section. Banner, search, folder map and word cloud updated; the Slack coming-soon card leaves the queue and the classics queue is complete. Season 1 now has 70 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.82] — 2026-12-22
 
 ### Added
