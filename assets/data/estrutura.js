@@ -1,4 +1,4 @@
-/* Rosetta Cloud — dados (v2.83). Script clássico carregado antes do script principal do index.html; define os mesmos globais de antes, sem módulos/framework/backend. */
+/* Rosetta Cloud — dados (v2.84). Script clássico carregado antes do script principal do index.html; define os mesmos globais de antes, sem módulos/framework/backend. */
 var AREAS={
   inicio:{label:"Início",items:[
     {view:"inicio",label:"O projeto"}]},
@@ -94,7 +94,8 @@ var AREAS={
           {view:"podcast",label:"T1·E67 Clássicos de entrevista · YouTube",episode:66,mode:"video"},
            {view:"podcast",label:"T1·E68 Clássicos de entrevista · Google Docs",episode:67,mode:"video"},
            {view:"podcast",label:"T1·E69 Clássicos de entrevista · Dropbox",episode:68,mode:"video"},
-           {view:"podcast",label:"T1·E70 Clássicos de entrevista · Slack",episode:69,mode:"video"}]},
+           {view:"podcast",label:"T1·E70 Clássicos de entrevista · Slack",episode:69,mode:"video"},
+           {view:"podcast",label:"T1·E71 Sistemas reais · Agente de suporte IA",episode:70,mode:"video"}]},
   audio:{label:"Podcast · áudio",items:[
     {view:"podcast",label:"T1·E1 Mensageria com Kafka",episode:0,mode:"audio"},
     {view:"podcast",label:"T1·E2 Blueprint de delivery",episode:1,mode:"audio"},
@@ -164,7 +165,8 @@ var AREAS={
           {view:"podcast",label:"T1·E67 Clássicos de entrevista · YouTube",episode:66,mode:"audio"},
            {view:"podcast",label:"T1·E68 Clássicos de entrevista · Google Docs",episode:67,mode:"audio"},
            {view:"podcast",label:"T1·E69 Clássicos de entrevista · Dropbox",episode:68,mode:"audio"},
-           {view:"podcast",label:"T1·E70 Clássicos de entrevista · Slack",episode:69,mode:"audio"}]},
+           {view:"podcast",label:"T1·E70 Clássicos de entrevista · Slack",episode:69,mode:"audio"},
+           {view:"podcast",label:"T1·E71 Sistemas reais · Agente de suporte IA",episode:70,mode:"audio"}]},
   resumos:{label:"Resumos",items:[
     {view:"mapa",label:"Mapa das 3 nuvens"},
     {view:"grafo",label:"Mapa mental"},{view:"pastas-mapa",label:"Mapa mental das pastas"},{view:"gof-mapa",label:"Mapa mental GoF"},{view:"nuvem-palavras",label:"Nuvem de palavras"},
@@ -202,7 +204,7 @@ var CAST_GROUPS=[
  {label:["Princípios de engenharia de software","Software engineering principles","Principios de ingeniería de software"],eps:[24,25,26,27]},
  {label:["Leis da engenharia de software","Software engineering laws","Leyes de la ingeniería de software"],eps:[28,29,30,31]},
  {label:["Observabilidade e auditoria","Observability and auditing","Observabilidad y auditoría"],eps:[32,33,34]},
- {label:["Sistemas reais","Real systems","Sistemas reales"],eps:[1,35,36,37,49,50,51,53,54,55,56,63]},
+ {label:["Sistemas reais","Real systems","Sistemas reales"],eps:[1,35,36,37,49,50,51,53,54,55,56,63,70]},
  {label:["Clássicos de entrevista","Interview classics","Clásicos de entrevista"],eps:[38,39,40,41,42,43,44,45,46,47,48,52,57,58,59,60,61,62,64,65,66,67,68,69]},
  {label:["SRE · ferramentas, deploy e confiabilidade","SRE · tools, deploy and reliability","SRE · herramientas, despliegue y confiabilidad"],eps:[23]}
 ];
