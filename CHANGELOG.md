@@ -3,6 +3,16 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.86] — 2026-12-23
+
+### Added
+- Rosetta Cast episode **T1·E73 — Identidade de agentes IA**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES: equivalence 58, AWS Bedrock AgentCore Identity, Azure Microsoft Entra Agent ID, and Google Cloud Agent Identity, with honest differences (blueprint/sponsor on Azure, token vault on AWS, SPIFFE certificate on Google) and the **Trade-offs** section. Season 1 now has 73 episodes; 58 equivalences and 201 lessons.
+
+## [2.85] — 2026-12-23
+
+### Added
+- Rosetta Cast episode **T1·E72 — Documentos inteligentes IA**, in audio and video with Rose and Peter and narration-synced diagrams, in PT-BR, EN, and ES, in the real-systems folder: quarantine and hash, classification and schema, OCR/layout with evidence, per-field confidence and rules, and human review only for exceptions — with the piece for each role on AWS, Azure, and Google Cloud, honesty that no cloud sells the whole process ready-made, and the **Trade-offs** section. Season 1 now has 72 episodes; counts otherwise unchanged at 57 equivalences and 201 lessons.
+
 ## [2.84] — 2026-12-22
 
 ### Added
