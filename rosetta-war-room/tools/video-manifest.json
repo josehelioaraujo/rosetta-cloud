@@ -271,9 +271,89 @@
   "sha256": "35b9181ad1f4fa9e78d433429b2a35ba3dd5f6cc55361619ec6870f291df81be",
   "size": 375232
  },
+ "en-imaluguel-full.mp4": {
+  "sha256": "a6a1492bd7bf76ede1abd89686e8a8cfe8a749a41a79ebcef70e06ac76a07361",
+  "size": 359611
+ },
+ "en-imavaliacao-full.mp4": {
+  "sha256": "c5a1182c697c3d304befcd372b833cdcc9caadbbb64bfdaf000bfa1fe6007b01",
+  "size": 397346
+ },
+ "en-imbusca-full.mp4": {
+  "sha256": "d20c1a69ce4ac2356b1a1db8a5ff38884fe4dc2411cb82b10531a864f53f263d",
+  "size": 334801
+ },
+ "en-imchave-full.mp4": {
+  "sha256": "2464f41932028c14a930d25a384173bb44adfe52e860c7d46d91b8e7fba84a88",
+  "size": 364978
+ },
+ "en-imcomissao-full.mp4": {
+  "sha256": "1f0933fb5b9f095a58d93bec9253dc54a96bc944488903cabbf7e427467fa0a2",
+  "size": 350096
+ },
+ "en-imcondominio-full.mp4": {
+  "sha256": "79eefd8239b0085d43cbc010267f66200244c42def43e5f0ff928119f951814f",
+  "size": 387444
+ },
+ "en-imcontrato-full.mp4": {
+  "sha256": "66e662e296481fa5a6196ad6c66f10c8eaa7563a5a5de9150dc40ae790ea6034",
+  "size": 403089
+ },
+ "en-imdocumento-full.mp4": {
+  "sha256": "fc2d697c69c6cf62795b978b5ab913fa2df0944e46bdd83114c22b91d80fc939",
+  "size": 353026
+ },
+ "en-imentrega-full.mp4": {
+  "sha256": "454c9047ace220db3bf001107505b9c58c8da20f81d025df74cc46f210a448d5",
+  "size": 337658
+ },
+ "en-imfinancia-full.mp4": {
+  "sha256": "10de57a5138c5483b29cfaa5c7ae6d5907bf417fe5d5cb26c03591c8cd8d11c0",
+  "size": 397132
+ },
+ "en-imfoto-full.mp4": {
+  "sha256": "991cd2b76a4dc7673e96ad5ac685b12232980d3824ea1c9701916e904acf142f",
+  "size": 348116
+ },
+ "en-imfraude-full.mp4": {
+  "sha256": "8dc91ea765ad0652020aaf8cdbd060586c36a86761910e0b8d95412080e1e301",
+  "size": 408073
+ },
+ "en-imgarantia-full.mp4": {
+  "sha256": "b5da01a7c898e6d5d6c65b781b3972b8c2d2f052740a4317a5c8ade1f7d5ae4f",
+  "size": 383821
+ },
+ "en-immanutencao-full.mp4": {
+  "sha256": "a50c176643d7633778a8b7bea7559a472a669477c22e4d1dcab68c4d6dbecf2d",
+  "size": 329762
+ },
  "en-imposto-full.mp4": {
   "sha256": "0cb0c541c8fccdb4a6ef8aca78af0ccf9eacb4537a0ce240b6ec7210c522033c",
   "size": 420487
+ },
+ "en-impreco-full.mp4": {
+  "sha256": "f7877ba29d53a9e78604854f1aa6298f50c78115dfdc07012eb3131625a17fdd",
+  "size": 368632
+ },
+ "en-imreajuste-full.mp4": {
+  "sha256": "c520de6a82f9c6a76ef33aa0895cade53f626f7d826defd4746832b809df2122",
+  "size": 354967
+ },
+ "en-imreserva-full.mp4": {
+  "sha256": "4ef65c1cef40e8b66687bc377c1d56df995e0b0aba8779fdfa06cb2fd1ce5eea",
+  "size": 335708
+ },
+ "en-imvendido-full.mp4": {
+  "sha256": "357033e3783cfb7eeb51fe8157f066f42e28642dd0923867e24022d714a41d13",
+  "size": 401275
+ },
+ "en-imvisita-full.mp4": {
+  "sha256": "46f987da49d23d5113402093f9fdc8cbf60e7a841b335aaa75f742d7930f48d3",
+  "size": 375904
+ },
+ "en-imvistoria-full.mp4": {
+  "sha256": "6a3cd07da6d298220fea40e4cdb45f97b2a9010d671973a3ec23e5931f2a1329",
+  "size": 409313
  },
  "en-integracao-full.mp4": {
   "sha256": "32665523880c17e74a221cfcc71112b25f1c608b6da6f698ec32019bfccfd47f",
@@ -751,9 +831,89 @@
   "sha256": "deff647f2e445067a09d48f35f7c7fd7123057efe486a40252514595a0bd6e46",
   "size": 389806
  },
+ "es-imaluguel-full.mp4": {
+  "sha256": "eeb03a550317baf6eee350fc5fd2b67b6e7e1477f041d559814d7d00d3525c8a",
+  "size": 406966
+ },
+ "es-imavaliacao-full.mp4": {
+  "sha256": "52c776bcf999731ea84ce2bd082387d61a73a7d904b9630f5a6c98c660cb3d50",
+  "size": 444272
+ },
+ "es-imbusca-full.mp4": {
+  "sha256": "3410c06430507ca0d1096163ab53c387189f99ec669803f9823f1d3bb8b02362",
+  "size": 364734
+ },
+ "es-imchave-full.mp4": {
+  "sha256": "8305eed1daf45d0f0b23827d54bfd32d8f162fe22795e634568533cdb77dbf78",
+  "size": 418793
+ },
+ "es-imcomissao-full.mp4": {
+  "sha256": "97375d8ab71c4124f0e10855bb7457931a11c98bb03aaf6b1347a46a165d7058",
+  "size": 364999
+ },
+ "es-imcondominio-full.mp4": {
+  "sha256": "62e5e8db73679118dd1719081c40129be40c6f09465de5da197de7cabf6793ad",
+  "size": 382433
+ },
+ "es-imcontrato-full.mp4": {
+  "sha256": "a8eabf192851cdea3e407992523029ed09fa35ea87a806181b7f9d7a761a80d2",
+  "size": 429542
+ },
+ "es-imdocumento-full.mp4": {
+  "sha256": "9214e299ade61fbbd12a49a9e1cc62edcda9a80e4655157fc5646d3db909610a",
+  "size": 402094
+ },
+ "es-imentrega-full.mp4": {
+  "sha256": "e18b9abacfd96c5d571ce891387cd9b83dfb4a44c254e763db897d1400d0d893",
+  "size": 395946
+ },
+ "es-imfinancia-full.mp4": {
+  "sha256": "8412d371625910b4524cc482764e52277b3206fdb77ea6465cf7964e28a807c5",
+  "size": 381785
+ },
+ "es-imfoto-full.mp4": {
+  "sha256": "db74b267425b6ec47f772d8cb13257c5f11586ff03c3be67e2644bb3f25aad8a",
+  "size": 361293
+ },
+ "es-imfraude-full.mp4": {
+  "sha256": "1e3a77ad4361c0af606a9b5a6b2a83467efa01f742b3f6fdd6863c7c85333635",
+  "size": 422211
+ },
+ "es-imgarantia-full.mp4": {
+  "sha256": "883d655d34b03b1d724a29ef96ae6b313e8a0b5886c0ac19e73db13049884cd3",
+  "size": 384951
+ },
+ "es-immanutencao-full.mp4": {
+  "sha256": "2cf1c1f9206def921286b81648a13d96cb23112d65a7c5c43b83044b18637c8b",
+  "size": 363676
+ },
  "es-imposto-full.mp4": {
   "sha256": "60bd955e9a517ce43470c5c6916b36b689f7dea21206388de2b47b6f536d0a32",
   "size": 474604
+ },
+ "es-impreco-full.mp4": {
+  "sha256": "48fb2192c0a81094c54f74e219735ab7341d6c4ce4afb01bf38df359275cdc09",
+  "size": 437316
+ },
+ "es-imreajuste-full.mp4": {
+  "sha256": "d6173f1150a35b77b39119d259938d0077cd292e81a6b35202a4e356fe10dcb3",
+  "size": 388151
+ },
+ "es-imreserva-full.mp4": {
+  "sha256": "5525c1e3e50b18681ceb146f009df211305c8b77a0ed511b7add43958a5907c1",
+  "size": 363132
+ },
+ "es-imvendido-full.mp4": {
+  "sha256": "0750d33828b16dad48bca9cd4ee4b3bce6412868775bc62776e82123486c8ee1",
+  "size": 478716
+ },
+ "es-imvisita-full.mp4": {
+  "sha256": "af99b610331ac2c5010aec9b1452fe0bcb1bd4a7126bc438424d75d127e6ef64",
+  "size": 403573
+ },
+ "es-imvistoria-full.mp4": {
+  "sha256": "d00e7895b23fabc4045e70fcec1cff4315156b2bcc8c6a1d65d44ddc9afac610",
+  "size": 432969
  },
  "es-integracao-full.mp4": {
   "sha256": "74d5d5e063618211595cb685977dd4900eb5a23d685d17a63d0de8ffee2d2bef",
@@ -1231,9 +1391,89 @@
   "sha256": "71cbc5021e8abb5931cb1c46e6c8b1c8e662ef021a9f765ff33d65468ed14960",
   "size": 440506
  },
+ "pt-imaluguel-full.mp4": {
+  "sha256": "ab62475438f5f0200fb0fe9b49e60f67d705fe70f3840cfb5bf74c0e90691ca2",
+  "size": 384180
+ },
+ "pt-imavaliacao-full.mp4": {
+  "sha256": "8dddf004f5bf7ac1d784dfbde68380d89471424f39d5331171c2a6fd0f9ead8e",
+  "size": 426972
+ },
+ "pt-imbusca-full.mp4": {
+  "sha256": "941aa4ec4423bb40284bd11f2c91c105dbd9c3841314ba7ddb8bb52f23efccd8",
+  "size": 333855
+ },
+ "pt-imchave-full.mp4": {
+  "sha256": "b22cd2861e2114145cacb1175f162ff7bd0b4f3c79fb24f4c455393417aa7ecb",
+  "size": 386535
+ },
+ "pt-imcomissao-full.mp4": {
+  "sha256": "c6154fba68fa7988af5682ca70123535ba141a848ecfc91a237c53436300a928",
+  "size": 355070
+ },
+ "pt-imcondominio-full.mp4": {
+  "sha256": "a1769f81e0ba63e6a7a9e6349afb80c256404b573c2ae06b02a664acde02ab53",
+  "size": 366970
+ },
+ "pt-imcontrato-full.mp4": {
+  "sha256": "25474db257842a66b67a25fe33c0cfee1e252f02d7fedd58bbc2917ca3892a8a",
+  "size": 391975
+ },
+ "pt-imdocumento-full.mp4": {
+  "sha256": "5a6b758dc1be0f62b2fdf825147c7b37654239ae25f189a1aa98d4f8093db530",
+  "size": 357647
+ },
+ "pt-imentrega-full.mp4": {
+  "sha256": "101ac4fcd4c47a1992c729aac8bfa24cda8d111a812be550c54c533d8498c9b4",
+  "size": 354838
+ },
+ "pt-imfinancia-full.mp4": {
+  "sha256": "da013e118cd90722c1fdd903b8f169f153710260e6e096c689a5c80c48d056a9",
+  "size": 375395
+ },
+ "pt-imfoto-full.mp4": {
+  "sha256": "cca02f6af67cb9bf09023d22fe66e767b21fc8767a0ba86a4208e32c8fcdbda6",
+  "size": 350395
+ },
+ "pt-imfraude-full.mp4": {
+  "sha256": "fa59c01b81eeee4095b913df4a10da84c94b60340ea21acf835b35de9b3d7c87",
+  "size": 379940
+ },
+ "pt-imgarantia-full.mp4": {
+  "sha256": "08df72cd554124cb5a686ab0d18229211cbf6cbf64e9127c8d7410cd94a59b29",
+  "size": 390083
+ },
+ "pt-immanutencao-full.mp4": {
+  "sha256": "e9079a15828fee5c0dc270fdb4695bb31bee08c630aeecd9b6a07dabdcd7292e",
+  "size": 353485
+ },
  "pt-imposto-full.mp4": {
   "sha256": "43b621495bdfce265845d0d7292f3e9c13c9cf9821946efb458d8d98f9fe1608",
   "size": 456983
+ },
+ "pt-impreco-full.mp4": {
+  "sha256": "cf0fb63e502101fd4a6c3ab3fe3305dfb2a9512dbbeec6fa13fe479cf6cd3475",
+  "size": 415774
+ },
+ "pt-imreajuste-full.mp4": {
+  "sha256": "6ce49df770243a50909895a4738cfd0e5fb3ec3e9aa721f63eed4a8e8b18c96d",
+  "size": 375761
+ },
+ "pt-imreserva-full.mp4": {
+  "sha256": "05e9e4eb4fb1bea92e076adb4df37cb6929570486ef404fb9dd7c1727c054ef6",
+  "size": 347199
+ },
+ "pt-imvendido-full.mp4": {
+  "sha256": "66df2a785ac7d489ef215b4916ea7aab677a141002289cb0e0a34c18aa00c9f3",
+  "size": 425923
+ },
+ "pt-imvisita-full.mp4": {
+  "sha256": "7866cbaa91e2189f2f8981869b59c11ad67e41a26f3e29f4244a82bec9fe0755",
+  "size": 387209
+ },
+ "pt-imvistoria-full.mp4": {
+  "sha256": "969e0cf384ee5fafd8de19ee22addfee612b1f7f388d19e7e2e8b6f4cd64faae",
+  "size": 401495
  },
  "pt-integracao-full.mp4": {
   "sha256": "de4a2553be9fee630910489c85485356a2f0572698e7d471d59572cfc6f35204",
