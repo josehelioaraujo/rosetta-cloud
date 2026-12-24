@@ -1,8 +1,8 @@
 # Rosetta Book
 
-**Versão 1.47 · dezembro de 2026**
+**Versão 1.48 · dezembro de 2026**
 
-O clube do livro da família Rosetta: 67 livros em várias áreas do conhecimento — engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo e inteligência artificial — com busca por título ou autor, filtros por área e tema e resenhas originais.
+O clube do livro da família Rosetta: 68 livros em várias áreas do conhecimento — engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo, inteligência artificial e o radar de temas em alta — com busca por título ou autor, filtros por área e tema e resenhas originais.
 
 Vinte e nove livros estão completos no formato do clube — resenha, capítulos comentados e as **Lições que ficam**, os ensinamentos para copiar e guardar:
 
