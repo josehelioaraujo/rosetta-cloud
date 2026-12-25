@@ -1,13 +1,13 @@
 # Rosetta War Room
 
 Simulações educacionais de war room por indústria. Por Hélio Andrade.
-Live: https://rosetta-war-room.vercel.app · versão v2.3
+Live: https://rosetta-war-room.vercel.app · versão v3.2
 
-- 140 cenários jogáveis em 7 indústrias, 20 cada: Payments, Varejo, Saúde, Logística, Banco, Seguros e Imóveis
+- 320 cenários jogáveis em 16 indústrias, 20 cada: Payments, Varejo, Saúde, Logística, Banco, Seguros, Imóveis, Investimentos, Delivery, Locadora de carros, Mensageria, Locadora de motos, Plano de saúde, Academia, Contabilidade online e Hospedagem
 - Atores: Dev, SRE, Plataforma, Negócios, Suporte, Segurança, Comunicação e cliente
 - Score (tempo, evidência, impacto, risco), trade-offs, causa raiz, mitigação e postmortem
 - Seção "Padrão da casa": tipos de cenário, padrão de decisão do gestor da sala, decision log e organização/papéis
-- Vídeo de verdade (MP4 H.264+AAC, 1280×720) narrado por Rose e Peter em PT-BR / EN / ES — 140 cenários × 3 idiomas, um arquivo contínuo por episódio, player no padrão Rosetta Book, tema claro/escuro e contraste. Como o episódio é um `<video>` com URL real, o AirPlay manda imagem e som para a TV
+- Vídeo de verdade (MP4 H.264+AAC, 1280×720) narrado por Rose e Peter em PT-BR / EN / ES — 320 cenários × 3 idiomas, um arquivo contínuo por episódio, player no padrão Rosetta Book, tema claro/escuro e contraste. Como o episódio é um `<video>` com URL real, o AirPlay manda imagem e som para a TV
 - Sidebar esquerda com uma pasta por indústria reunindo Lições e Vídeos categorizados, chevrons verticais/horizontais, busca, contraste e tema claro/escuro só com ícone sol/lua — mesmo estilo do Rosetta Cloud
 - Autor Hélio Andrade, LinkedIn/GitHub, versão e changelog visíveis
 
