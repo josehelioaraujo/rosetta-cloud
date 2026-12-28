@@ -1,10 +1,10 @@
 # Rosetta Book
 
-**Versão 1.57 · dezembro de 2026**
+**Versão 1.66 · dezembro de 2026**
 
 O clube do livro da família Rosetta: 74 livros em 18 temas em várias áreas do conhecimento — engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo, inteligência artificial e o radar de temas em alta — com busca por título ou autor, filtros por área e tema e resenhas originais.
 
-Quarenta e seis livros estão completos no formato do clube — resenha, capítulos comentados e as **Lições que ficam**, os ensinamentos para copiar e guardar:
+Todos os 74 livros estão completos no formato do clube — resenha, capítulos comentados e as **Lições que ficam**, os ensinamentos para copiar e guardar:
 
 - *Designing Data-Intensive Applications* (Martin Kleppmann);
 - *Nexus* (Yuval Noah Harari), abrindo a área de inteligência artificial;

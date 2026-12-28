@@ -7,6 +7,7 @@ const root=path.join(__dirname,"..");
 const manifest=JSON.parse(fs.readFileSync(path.join(__dirname,"audio-manifest.json"),"utf8"));
 fs.mkdirSync(path.join(root,"dist","assets","videocast"),{recursive:true});
 fs.copyFileSync(path.join(root,"index.html"),path.join(root,"dist","index.html"));
+for(const f of ["app-parte1.js","app-parte2.js"]) fs.copyFileSync(path.join(root,"assets",f),path.join(root,"dist","assets",f));
 let ok=0;
 for(const f of fs.readdirSync(path.join(root,"assets","videocast"))){
  if(f.endsWith(".mp3")){fs.copyFileSync(path.join(root,"assets","videocast",f),path.join(root,"dist","assets","videocast",f));ok++;}

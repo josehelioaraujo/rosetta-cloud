@@ -11,6 +11,42 @@
   "sha256": "fb39fa43f06309800a7e778c218f6e02636aa578f8f47432ec2fe7d22b58f6c1",
   "size": 1259343
  },
+ "accelerate-cap-01-en.mp3": {
+  "sha256": "6162ff3e4067fe831bbf38ed3ff836f2392ad5bb49e82eb96bb3ffd816bfe5b2",
+  "size": 1089183
+ },
+ "accelerate-cap-01-es.mp3": {
+  "sha256": "522dad90ff9e2a3a0df7fbc7b42b061314a3bb1ebf16c1424291c2cdbe54d8ee",
+  "size": 1156431
+ },
+ "accelerate-cap-01-pt.mp3": {
+  "sha256": "0fc05c2df69f3f26c75dbae8bb625c00ea89dd74f80ebf5b7be7f4d3ad2a0a57",
+  "size": 1152975
+ },
+ "antifragil-cap-01-en.mp3": {
+  "sha256": "b81f15241e0677ec9e5dd268f72b178d6f3834ae3fdc884685bf197c53e752ea",
+  "size": 950511
+ },
+ "antifragil-cap-01-es.mp3": {
+  "sha256": "41ea296871add8c135c8b77bd591e3e9fd0f391f5b4bc06221ba05f8af369a3c",
+  "size": 1026975
+ },
+ "antifragil-cap-01-pt.mp3": {
+  "sha256": "c9e1dd5b4297fe1ba9ecc38cadaf0346527c7f40f8c5a541c0d4563fb7ad0c27",
+  "size": 1015743
+ },
+ "aprenda-ddd-cap-01-en.mp3": {
+  "sha256": "daa091be1a52a3972eab633098776e61b8c2292bdefddedf8385a58a45f116f3",
+  "size": 914511
+ },
+ "aprenda-ddd-cap-01-es.mp3": {
+  "sha256": "3a8af8a2da0fa9d333af4fea6671c76088e5b6e8336e1591aa427c29df379906",
+  "size": 1024095
+ },
+ "aprenda-ddd-cap-01-pt.mp3": {
+  "sha256": "bfe4e19fae0ebf3a9b3cfaacd3b1ca021c473b01bfe4d0fb777dd8452b3ce2ba",
+  "size": 990111
+ },
  "armas-germes-aco-cap-01-en.mp3": {
   "sha256": "d6721163aa7641a0fa5e86217c56b476d90bf98bdf13026e8ae45736b9ba7d2b",
   "size": 1134183
@@ -23,6 +59,198 @@
   "sha256": "a6992a3f9e3311531729cdd70dd647c1800f6f6a7b734c312e86039e5368b7be",
   "size": 1295343
  },
+ "atlas-da-ia-cap-01-en.mp3": {
+  "sha256": "560ce3e5a15561222380f43b37f26ec22a897206a85fbb03f25a4dd2e2b46c3d",
+  "size": 986223
+ },
+ "atlas-da-ia-cap-01-es.mp3": {
+  "sha256": "09c21d0b6d6bfa2a13718212a177fd741e7c382a05e138573843d454f0d064d9",
+  "size": 1078095
+ },
+ "atlas-da-ia-cap-01-pt.mp3": {
+  "sha256": "c2e74bdf1038cd376b01f1b1c920a9520cbab9ce8ddfc22b177536a0d9b0e518",
+  "size": 1059951
+ },
+ "breve-historia-tempo-cap-01-en.mp3": {
+  "sha256": "6c3c61d010eae844269ef363a3728248875b2bac67024b5125d72348488836d9",
+  "size": 873597
+ },
+ "breve-historia-tempo-cap-01-es.mp3": {
+  "sha256": "ab23e6f3eda160f81679fba2d17915291b1e51ee647a18624f3b7d62736b1e23",
+  "size": 872877
+ },
+ "breve-historia-tempo-cap-01-pt.mp3": {
+  "sha256": "2f3ff92a2c6fe645c31abf404359bd9673cf4911bad7ca3f311fca4c3e12ecd8",
+  "size": 991965
+ },
+ "brevidade-da-vida-cap-01-en.mp3": {
+  "sha256": "fac54a017f7b1c547e1f79e5f74ad78c6b52b3b999de4e19a4846a485bdb5d0c",
+  "size": 1284429
+ },
+ "brevidade-da-vida-cap-01-es.mp3": {
+  "sha256": "a8126d641e439f4b0f32f99ad9f212512339c59636201559d6f4a1555d3ff76a",
+  "size": 1258077
+ },
+ "brevidade-da-vida-cap-01-pt.mp3": {
+  "sha256": "a50e09cbcbc8f5809f5b09b93513a7f026519752514c10a56115a62d1e3cd1a9",
+  "size": 1326333
+ },
+ "building-microservices-cap-01-en.mp3": {
+  "sha256": "72d6790884facb69cbe1fe0d87bd58c1531c0513cbea4795fec9635c32a5e20e",
+  "size": 970671
+ },
+ "building-microservices-cap-01-es.mp3": {
+  "sha256": "938f0dcb78b0667eb6a57e2741df761ca92bb8396a913c219f94aa6e8c8d9937",
+  "size": 1051311
+ },
+ "building-microservices-cap-01-pt.mp3": {
+  "sha256": "c43cf12d5cabcc3272245998319c66437bc8785b7788861821091e0a5f5cf869",
+  "size": 1053615
+ },
+ "capitalismo-de-vigilancia-cap-01-en.mp3": {
+  "sha256": "efe78144251382ba699b22ed811d0413783bfe8f16c02638c31fcd4a69415727",
+  "size": 934095
+ },
+ "capitalismo-de-vigilancia-cap-01-es.mp3": {
+  "sha256": "11cb13f8a6e5125ecd7eaabf3ff2ebb11abd9d143f586f130a040dd60164089b",
+  "size": 1035471
+ },
+ "capitalismo-de-vigilancia-cap-01-pt.mp3": {
+  "sha256": "f5092d4ebd978dc1a7104442fddd2dc485b35dba91e9bf86b2948ff409fd92df",
+  "size": 1005231
+ },
+ "cartas-a-lucilio-cap-01-en.mp3": {
+  "sha256": "106393a4e378c89d6dc232697d855f5e9cae7d9e5c3b136992260d503086f8a9",
+  "size": 919245
+ },
+ "cartas-a-lucilio-cap-01-es.mp3": {
+  "sha256": "2725d4d6c8bc9f426c45646237dca23bc5c0b45abeb02374d86f70d580dd4cc7",
+  "size": 983469
+ },
+ "cartas-a-lucilio-cap-01-pt.mp3": {
+  "sha256": "33b1b994c37aae4291fc2ffd35cd99a0201d2afbf4f23a51922523e4757dd33d",
+  "size": 983757
+ },
+ "clean-architecture-cap-01-en.mp3": {
+  "sha256": "1d28f3736bc5d731db754ec81e02f3c74180a305e4f877ae893c644a12e7e537",
+  "size": 925023
+ },
+ "clean-architecture-cap-01-es.mp3": {
+  "sha256": "70b88617c3d1ba68b83e75b92fe7f19d8e7f5f526273b97bbca069b6ea195c2a",
+  "size": 1011711
+ },
+ "clean-architecture-cap-01-pt.mp3": {
+  "sha256": "526952a2eea14c59d22d1ed89404e632b46747c262d7c79f7b520bdbe48be007",
+  "size": 981471
+ },
+ "clean-code-cap-01-en.mp3": {
+  "sha256": "a3a8906218882fb40647b25614f9c7475460de8b3a07c0c8abc202d532c0e669",
+  "size": 1075071
+ },
+ "clean-code-cap-01-es.mp3": {
+  "sha256": "bb148cb5acb1b7b87d8f517abbd7e5da456c6185363d9cb199b8ef3b3df999ba",
+  "size": 1082991
+ },
+ "clean-code-cap-01-pt.mp3": {
+  "sha256": "033ae22e785879b4429faa28f9ba581ca0addf9e16ecbf184792b71c637cd80d",
+  "size": 1198191
+ },
+ "clrs-cap-01-en.mp3": {
+  "sha256": "bf36effeb57e97258cc953e3160ce980eeccddd0c349187e1d3c7c0c83dd7c2f",
+  "size": 916509
+ },
+ "clrs-cap-01-es.mp3": {
+  "sha256": "62271c26e130fed0e630f70f432ff3991db597bb08fc8ab8a0411e7d557892ca",
+  "size": 937245
+ },
+ "clrs-cap-01-pt.mp3": {
+  "sha256": "6daee01dbbee2d04790f4cb471e4f4fb1cce2faeea592a98b16c7758316e1d8f",
+  "size": 1037469
+ },
+ "code-complete-cap-01-en.mp3": {
+  "sha256": "24151b82c8eedfcfbfd2da8a91703f16d10c06f6e36ea7fcae64f55ea1928739",
+  "size": 1003359
+ },
+ "code-complete-cap-01-es.mp3": {
+  "sha256": "0a952474c2d16cf3f52bd44347fe162952aedba229ee5ea8226cc33473f0218c",
+  "size": 1046847
+ },
+ "code-complete-cap-01-pt.mp3": {
+  "sha256": "0fbce58420102a51c4134fdada7f2563c3bc548216843dc61a41d47cb1d0d1d1",
+  "size": 1172271
+ },
+ "como-fazer-amigos-cap-01-en.mp3": {
+  "sha256": "3a32179c0898838267087cb9254a563026c063baed56d8641c640b26c6bbc1bd",
+  "size": 965325
+ },
+ "como-fazer-amigos-cap-01-es.mp3": {
+  "sha256": "d4436e40d459fa1cac919e87604fb6e43041e0b57af8820639321017936677e1",
+  "size": 1069149
+ },
+ "como-fazer-amigos-cap-01-pt.mp3": {
+  "sha256": "ac8cc06a73ac446f6228546255db7a6df256d20ab54f0b08f7987940bff989db",
+  "size": 1055757
+ },
+ "design-patterns-cap-01-en.mp3": {
+  "sha256": "2e72fdf24c2dbd479e2b69323ee9554876d5a18ff71af637c76acef5c15c0d32",
+  "size": 1000911
+ },
+ "design-patterns-cap-01-es.mp3": {
+  "sha256": "308187278038bf6336dc0be44ff0c44af014f5336a15a88bea9e6a8454d76830",
+  "size": 995439
+ },
+ "design-patterns-cap-01-pt.mp3": {
+  "sha256": "7f289c5ffb21b5f66b0a5c33a527249ef34eecf4a5bbe6a594ed94e8fa466c0c",
+  "size": 1122879
+ },
+ "designing-ml-systems-cap-01-en.mp3": {
+  "sha256": "ea562bed9d821dfc629eda3deeda29ecf8e34e2a4bc4b2a26d7f488e2410e7c7",
+  "size": 985071
+ },
+ "designing-ml-systems-cap-01-es.mp3": {
+  "sha256": "99ad7a8368a5d71a9ba8f73e97d0eefba8f91e46ce96a1adba83020d5f33a9f2",
+  "size": 1097823
+ },
+ "designing-ml-systems-cap-01-pt.mp3": {
+  "sha256": "be4e91932f04807ee33d68741226ced622a7a9cfd4b3750d8ecf20f6503a850a",
+  "size": 1057071
+ },
+ "dez-argumentos-cap-01-en.mp3": {
+  "sha256": "006b370b6c9c1bcbb8c36164dbad9405c00b782b9d6aec17343604fcbb32f1ec",
+  "size": 893055
+ },
+ "dez-argumentos-cap-01-es.mp3": {
+  "sha256": "9a897bc4f50c59c3a4ad77159d008954929257f596eec953a771bc73789ffe23",
+  "size": 1009263
+ },
+ "dez-argumentos-cap-01-pt.mp3": {
+  "sha256": "5e64bb949ce6b2e69af222d0c6798ef78cd4d19a8e7faae56e4584a497bb8743",
+  "size": 993855
+ },
+ "discursos-cap-01-en.mp3": {
+  "sha256": "066ae3148d87c3e46a757b6d35ec3a097e9d65ea8a22c34827fa7f0bebd8d201",
+  "size": 1378317
+ },
+ "discursos-cap-01-es.mp3": {
+  "sha256": "5b0f5d7f0bfae3b93a1c375cfbc625263e707c7d1a46e4f66f29055e507205af",
+  "size": 1331805
+ },
+ "discursos-cap-01-pt.mp3": {
+  "sha256": "5277b93cf9db275f9fec6a7448cb5158aab26e4d7c17d28641989180cc17824a",
+  "size": 1455357
+ },
+ "domain-driven-design-cap-01-en.mp3": {
+  "sha256": "4ef452e2dc19fe221610a50f7bb58de097cc3f459bffc12c0e580ab8c10255ca",
+  "size": 928623
+ },
+ "domain-driven-design-cap-01-es.mp3": {
+  "sha256": "525ac466e18acb81f59c813dc60f853448d004fe672be9d241090baccbb52ebf",
+  "size": 1065711
+ },
+ "domain-driven-design-cap-01-pt.mp3": {
+  "sha256": "f24ca21e20408dff6acdf872e8e1e2fa25e19e04e16ce483264cb3d4f5b48a1e",
+  "size": 1004223
+ },
  "empresas-feitas-cap-01-en.mp3": {
   "sha256": "ec4fd28f4670f25ebc68a125952e1d6152b6bb5efeddcb34850a2c06974c15f6",
   "size": 1195917
@@ -34,6 +262,42 @@
  "empresas-feitas-cap-01-pt.mp3": {
   "sha256": "4fe2601593fc744a99e5e02c9e8c500424e3e9fcef738e74b86a7ebb2453f96f",
   "size": 1318917
+ },
+ "engenharia-ia-cap-01-en.mp3": {
+  "sha256": "63a21419ea290d9e6e5162cd75f2ea3ea768a665c27f91d86b4b16a1ed03cca3",
+  "size": 972543
+ },
+ "engenharia-ia-cap-01-es.mp3": {
+  "sha256": "9f9f2e95c1b06f385828f0a1fb8868e86839484e3805b2a5fe323f1b5f1dc803",
+  "size": 1065711
+ },
+ "engenharia-ia-cap-01-pt.mp3": {
+  "sha256": "3f7b7c35f6b36ff732f177301c84b8c8c6ce55c81e4a5ac06d604d7b28b7e84e",
+  "size": 1072335
+ },
+ "engenheiro-produto-cap-01-en.mp3": {
+  "sha256": "e24d6a02ac8082968e40bbcaca09b92e0dd5ba5409ccd07016f38dd664074798",
+  "size": 1068735
+ },
+ "engenheiro-produto-cap-01-es.mp3": {
+  "sha256": "bad37afcea6de9e1a9fbcb3e068fed5763c5ba522efdf58a09c1f911f9807331",
+  "size": 1166655
+ },
+ "engenheiro-produto-cap-01-pt.mp3": {
+  "sha256": "20f1d155fe674da2a982497baf0a2063c30c58951fc03dd8dfae8988280d2834",
+  "size": 1147791
+ },
+ "engenheiros-do-caos-cap-01-en.mp3": {
+  "sha256": "02db0a803b89f9dbc31b7190b10fd65cb306178594900c67d9010ce9d540cf7f",
+  "size": 934671
+ },
+ "engenheiros-do-caos-cap-01-es.mp3": {
+  "sha256": "1939fa22defc0a874b5da7b85bdb7c1847517e84657708665514c2dc82887a53",
+  "size": 1053615
+ },
+ "engenheiros-do-caos-cap-01-pt.mp3": {
+  "sha256": "f0867ee4715339790bea5941912a3382e7a59435905378ca3bc0b8fa97121732",
+  "size": 1024671
  },
  "era-dos-extremos-cap-01-en.mp3": {
   "sha256": "92595b24d9554ea4174792654aa2773ca7c630804d3e7c952b9f8fcc852fc1b6",
@@ -59,6 +323,78 @@
   "sha256": "91e36e69095eaa0393e528e055a72ba2e5a30fdb197c08b6963c3a027c4bcabe",
   "size": 1231743
  },
+ "etica-a-nicomaco-cap-01-en.mp3": {
+  "sha256": "5030f090d81619438a7e800fcd6ee1cbdca02c9a313cdf6665ec47635736fc86",
+  "size": 842637
+ },
+ "etica-a-nicomaco-cap-01-es.mp3": {
+  "sha256": "a6df9b778d2d2f378beebc5d4ea9381e9d50875221e9d4601f18e92fa0531a7a",
+  "size": 835005
+ },
+ "etica-a-nicomaco-cap-01-pt.mp3": {
+  "sha256": "a188078ebe81042a3fe5481884d3a99d4f3dc5316561c720dbb01bd085044504",
+  "size": 937965
+ },
+ "forward-deployed-engineering-cap-01-en.mp3": {
+  "sha256": "d4ecd3dccbd0bab747979c6af896497eae32661dfce4d9474aa0b6b66ff4c5a3",
+  "size": 957423
+ },
+ "forward-deployed-engineering-cap-01-es.mp3": {
+  "sha256": "c763ba22d6f18798f3d2ac500ff7d3aaf8f2b1619ef0c756f48b98ae4ac1a41f",
+  "size": 1068591
+ },
+ "forward-deployed-engineering-cap-01-pt.mp3": {
+  "sha256": "f56cd0f2da3a7a60790dbd7e59f81b9e624d695b584127be2a94da1ea0aa7771",
+  "size": 1010703
+ },
+ "fundamentals-architecture-cap-01-en.mp3": {
+  "sha256": "4ca4f635e4765eb38058dbd6698cd4c853cfd8e1b6926df27d3f72fad52496cb",
+  "size": 939423
+ },
+ "fundamentals-architecture-cap-01-es.mp3": {
+  "sha256": "8e1f46fc1d0d581929e4b61bc13cc258229210f4d4baf0ce87a26a237295f208",
+  "size": 1002495
+ },
+ "fundamentals-architecture-cap-01-pt.mp3": {
+  "sha256": "26ce9c25933755a2f71c58676cbd39d17a13fd7a409b853b657b773b296f1005",
+  "size": 983631
+ },
+ "gene-egoista-cap-01-en.mp3": {
+  "sha256": "c84d8297a9b2b21b4795829c4b53065e06cd7bb176b62e7e36399d81dec8569d",
+  "size": 922269
+ },
+ "gene-egoista-cap-01-es.mp3": {
+  "sha256": "3f837fb4b21cb9f76923181e9286386caf91c880d11ce36d5c8ce77f8805d5bf",
+  "size": 894909
+ },
+ "gene-egoista-cap-01-pt.mp3": {
+  "sha256": "45c4ff9b5956f2c7429b17788a11e2584b1508087ae8ba13d4f438377e522484",
+  "size": 987789
+ },
+ "habitos-atomicos-cap-01-en.mp3": {
+  "sha256": "74485c6841ec399d6933a775e330000dd4fb9cbcd51603d9beb8fe251cb7cd1e",
+  "size": 1005645
+ },
+ "habitos-atomicos-cap-01-es.mp3": {
+  "sha256": "f89f42cf4bfb79ce68358d40e25e0e4d17dfa23bd5bf2a46f01d3ee02823ea75",
+  "size": 1128045
+ },
+ "habitos-atomicos-cap-01-pt.mp3": {
+  "sha256": "de86933fda19ec7710714ee1470cf3f3bd3f2b4643be6e3f95e1e3d0ddc58eef",
+  "size": 1110477
+ },
+ "hands-on-llms-cap-01-en.mp3": {
+  "sha256": "0779aeac361cb68f864172c3dc6e3721319e7913dbc647196cd1de1de66b9fbc",
+  "size": 1005231
+ },
+ "hands-on-llms-cap-01-es.mp3": {
+  "sha256": "1f5d52ca78be992ecaa63c4bcb6d4341b8da790f19fb7d6041c9e355b487fc76",
+  "size": 1087743
+ },
+ "hands-on-llms-cap-01-pt.mp3": {
+  "sha256": "addb7faf4dd10c7b7c882b4bc0307abdf10dfb49741f430b5ffe41227196b811",
+  "size": 1080975
+ },
  "homo-deus-cap-01-en.mp3": {
   "sha256": "b122b14dfd4b89af67ceafaea85a58c63e2ecd8f10560c20e5a498d72d862466",
   "size": 1087503
@@ -71,6 +407,18 @@
   "sha256": "0a09b09695d89d40a1470d441f648088ff222c85362bd951b9f95cbdd7857bb4",
   "size": 1235703
  },
+ "implementing-ddd-cap-01-en.mp3": {
+  "sha256": "43fcbfce609cc9c3fbd3361ae58cf4a07184b66c5b480ca6e3e975e39d0000e8",
+  "size": 978447
+ },
+ "implementing-ddd-cap-01-es.mp3": {
+  "sha256": "76007a8750ebfad4f8385ffa3f10a2de98089b25a573d74957e6a0d840878ca4",
+  "size": 1024239
+ },
+ "implementing-ddd-cap-01-pt.mp3": {
+  "sha256": "7dd52cb0ebacf52fbffa2aee1e2d28e80cd30fbef18329358150b91b04ce4201",
+  "size": 1141167
+ },
  "investidor-inteligente-cap-01-en.mp3": {
   "sha256": "3e0d9932acca567cc60a8c4b647e69b04d29fb4fac5114486532742dba1f157b",
   "size": 1180077
@@ -82,6 +430,126 @@
  "investidor-inteligente-cap-01-pt.mp3": {
   "sha256": "b138621047b853c2bca78f07867e0922f5848a18242d2124c6418096ed155904",
   "size": 1303197
+ },
+ "knuth-cap-01-en.mp3": {
+  "sha256": "bc1293f9369db61e12c1708a6aa3787ad927e562b93de69c4343a50854d74512",
+  "size": 934239
+ },
+ "knuth-cap-01-es.mp3": {
+  "sha256": "62aed2e9e707bfc9ee0c0d299ea625bab1cc5077e6c50d785ea5839d3d68832b",
+  "size": 1011567
+ },
+ "knuth-cap-01-pt.mp3": {
+  "sha256": "0d5292b78fa2873ba82e7b2eaa1dd5597e9b77ee1d42165ee99a5ed5fc7c30a6",
+  "size": 1008687
+ },
+ "kubernetes-in-action-cap-01-en.mp3": {
+  "sha256": "4403a99630bae22f8eb0ce962776de38d924ccecfb049995f8117f7175a02a85",
+  "size": 934383
+ },
+ "kubernetes-in-action-cap-01-es.mp3": {
+  "sha256": "b54f8aea745591e03e5a09d58942b50654eb8508bb19848e02cc7c0e33eabb05",
+  "size": 1017903
+ },
+ "kubernetes-in-action-cap-01-pt.mp3": {
+  "sha256": "4a64a3929226a0b72bd79f888362b3b24136f4f541ff48c159b0dd69e523606e",
+  "size": 1001775
+ },
+ "kubernetes-patterns-cap-01-en.mp3": {
+  "sha256": "f869173a39bf80c62ec01daf36641ced4b5438ee59527d8c35e9033d46c88a74",
+  "size": 938271
+ },
+ "kubernetes-patterns-cap-01-es.mp3": {
+  "sha256": "6083414ea304d3653559e061e488c82ceacf3a83f031511f9b369b57d81b8c85",
+  "size": 1046703
+ },
+ "kubernetes-patterns-cap-01-pt.mp3": {
+  "sha256": "6a23ba2e934558194aaae7cac3ad4c74e796245c6e9f3ee90e995a3b81083ef3",
+  "size": 1009695
+ },
+ "kubernetes-up-and-running-cap-01-en.mp3": {
+  "sha256": "1f9e5bc61b5cb7f5737ab42d862d51864968b5ce81660d70381611c294a80b74",
+  "size": 964623
+ },
+ "kubernetes-up-and-running-cap-01-es.mp3": {
+  "sha256": "ecc920c7ec7bdba13e6d099e1392593ab63a47e79426db553f0f35e43eb6b4bd",
+  "size": 1038063
+ },
+ "kubernetes-up-and-running-cap-01-pt.mp3": {
+  "sha256": "de2931ca4facebc63f66bdcead7601e1e73cd799f6d041367ef90840649eac06",
+  "size": 1033743
+ },
+ "legacy-code-cap-01-en.mp3": {
+  "sha256": "0076c33075399d4e3a50dc4ce2ee49271c843ce6d4a3ce1ad78db616006abebd",
+  "size": 850431
+ },
+ "legacy-code-cap-01-es.mp3": {
+  "sha256": "84d8434e44f221162ac4e0024137afb30219149bf95662e3b86c1f93f6e4c2cc",
+  "size": 919119
+ },
+ "legacy-code-cap-01-pt.mp3": {
+  "sha256": "9125afcefec98e82083e0da33807cdbd531d579cc9232f35b3a480235d634cca",
+  "size": 906447
+ },
+ "llm-engineers-handbook-cap-01-en.mp3": {
+  "sha256": "31fd495f4251572383b1a22f7eaccd153e9c69edd614e8a895e29e6682ec7a85",
+  "size": 994863
+ },
+ "llm-engineers-handbook-cap-01-es.mp3": {
+  "sha256": "80f7e642a64ccf0c5019e17d95a820f03adf43e7cce9894fd671e482a4f66b42",
+  "size": 1114815
+ },
+ "llm-engineers-handbook-cap-01-pt.mp3": {
+  "sha256": "65de5591e4fe2fd6f9538562e7ce3dd558534d52b127d5b54c527116b8061d7d",
+  "size": 1080975
+ },
+ "manual-de-epicteto-cap-01-en.mp3": {
+  "sha256": "679185aacd3b6d6eb4e8f84a736b706a0c94bee50c579167ec15a834fb0527d5",
+  "size": 1394733
+ },
+ "manual-de-epicteto-cap-01-es.mp3": {
+  "sha256": "170a341530d3fc5474abe85f5cadcf04ddc64210798760f97c212bf5b79ee53e",
+  "size": 1395741
+ },
+ "manual-de-epicteto-cap-01-pt.mp3": {
+  "sha256": "d4f4b9a57554392173b7aa532c80e076039fb8f73a030d53745abd38c2c9a7d9",
+  "size": 1531389
+ },
+ "mundo-de-sofia-cap-01-en.mp3": {
+  "sha256": "fea41f771212f604dbd77fa801ece4c4c70d6a4a5c75a680034ae303bcd9bc22",
+  "size": 786045
+ },
+ "mundo-de-sofia-cap-01-es.mp3": {
+  "sha256": "d97a5ce9f9c1ed04950ce2fcdeaf2269511d1a7181e33938552a16148a70c32e",
+  "size": 751485
+ },
+ "mundo-de-sofia-cap-01-pt.mp3": {
+  "sha256": "1c1337050eef756f908be9071065f53d41ff47475db42c2d171c6ceb4eb3d586",
+  "size": 851709
+ },
+ "mythical-man-month-cap-01-en.mp3": {
+  "sha256": "6d307e9eb6bee14a40b7626df908a37b9b3202d3d5312796c69f3549a5a15f73",
+  "size": 881679
+ },
+ "mythical-man-month-cap-01-es.mp3": {
+  "sha256": "a88d2b3615fff1ea4b8560f79e68d63712b9ecb85c49a462ff7b03a2d9e6445a",
+  "size": 961167
+ },
+ "mythical-man-month-cap-01-pt.mp3": {
+  "sha256": "3b902acb694be7b8ca417e41ac8d2b545210335d6a4e5497e6c635bacc1293b9",
+  "size": 937551
+ },
+ "onda-que-se-aproxima-cap-01-en.mp3": {
+  "sha256": "a8aebd0e10bef3d589d05f2ff34b854a9d4777e4dd435bc53a4de86f44ee30b3",
+  "size": 1008255
+ },
+ "onda-que-se-aproxima-cap-01-es.mp3": {
+  "sha256": "26969d15bbc3149f9115763f328949db8549ab8112baa7bde64064c5c186dfe3",
+  "size": 1070895
+ },
+ "onda-que-se-aproxima-cap-01-pt.mp3": {
+  "sha256": "6f0a2e5187ca31908f04e2e3e7325a2c7898fb696e804a8c7e5470ab581ff82d",
+  "size": 1045263
  },
  "pai-rico-cap-01-en.mp3": {
   "sha256": "e20a4bcf36ecbb82335b80e29a18843c08edeaf4c738bcefd4a3d497621b7ed9",
@@ -107,6 +575,126 @@
   "sha256": "445ebf4240752b4d94a64a80a0798a393d1b780007a5fe97a99b27b88e78cdd3",
   "size": 1594480
  },
+ "poder-do-habito-cap-01-en.mp3": {
+  "sha256": "7b4e93dd72666eabf4cec924ae2a97533d6218445304fe918a63ca8d9444ad60",
+  "size": 954957
+ },
+ "poder-do-habito-cap-01-es.mp3": {
+  "sha256": "ca1963ed97fae519c750a08a2d6e76b29948723041fd822ddbfad49e8f527de5",
+  "size": 1064685
+ },
+ "poder-do-habito-cap-01-pt.mp3": {
+  "sha256": "3280857c5fac7f5583bdcafe7796993909d9370e51ed8d363724f776b725b145",
+  "size": 1059645
+ },
+ "poeaa-cap-01-en.mp3": {
+  "sha256": "5f9459590e6663545e386504f61498ec568cd66d5cdf5529751def7450fafb80",
+  "size": 928767
+ },
+ "poeaa-cap-01-es.mp3": {
+  "sha256": "0598969c188d9ae52c60996daa729df621445af0d4208b04a3d3abca79f08ef1",
+  "size": 1026831
+ },
+ "poeaa-cap-01-pt.mp3": {
+  "sha256": "bc424810b27d5e62673a70d6a68dbe11337c6e38561ecb8f7a06c30c7fa374d9",
+  "size": 1013151
+ },
+ "pragmatic-programmer-cap-01-en.mp3": {
+  "sha256": "0b1e84ab8728ee536e34d0ec0ec0b29991d097dd9f686fc290b0905d379e2626",
+  "size": 1029279
+ },
+ "pragmatic-programmer-cap-01-es.mp3": {
+  "sha256": "c9764a71c62572a8a47b7ddd7ee85c99fe5934e4e22382fd387895f7cc2c5b52",
+  "size": 1050879
+ },
+ "pragmatic-programmer-cap-01-pt.mp3": {
+  "sha256": "ff9f35a420e39aed4d01cd81dbd1b33c6e053b531f1afc0820a3d76bca0b3d34",
+  "size": 1175007
+ },
+ "projeto-fenix-cap-01-en.mp3": {
+  "sha256": "d9fb2ec1e945869bc394d7260e00152e1821979e755d1d0c07bb10059d11bad3",
+  "size": 928911
+ },
+ "projeto-fenix-cap-01-es.mp3": {
+  "sha256": "fa99aeda69f7ef03484346f5efa78d0a935315a54b50ddf6d7ef26101f209dc0",
+  "size": 1018191
+ },
+ "projeto-fenix-cap-01-pt.mp3": {
+  "sha256": "8a087a8db11dca244e7bef5cff60778e7a35eef92bdab92e8134a1f991ff4d71",
+  "size": 1000623
+ },
+ "psicologia-financeira-cap-01-en.mp3": {
+  "sha256": "de92bcc06cef3508bb694bec3d8c724caf776f6702037a8d462d691a3bf7c1d8",
+  "size": 952095
+ },
+ "psicologia-financeira-cap-01-es.mp3": {
+  "sha256": "1a7711562302b448dbba1100fe32090ffe9f45569d487ea6e0d4a8c41cf78ecd",
+  "size": 1017615
+ },
+ "psicologia-financeira-cap-01-pt.mp3": {
+  "sha256": "95706011101ac374213996d683acaff5fe600869a2129832a5c9aa2f47ca6cc9",
+  "size": 995871
+ },
+ "rapido-e-devagar-cap-01-en.mp3": {
+  "sha256": "8c8695d4c743db1273c8f2e02c0c889f49693e799dff06d31c4f3c87a778000e",
+  "size": 857469
+ },
+ "rapido-e-devagar-cap-01-es.mp3": {
+  "sha256": "4766c2ab9ef407ec300248c40d171037ae10371aad9ab3918156c36de6cd8e44",
+  "size": 894477
+ },
+ "rapido-e-devagar-cap-01-pt.mp3": {
+  "sha256": "c65f61a89bf2dcf4475537f74314a3bc18576787f07e9278971825958f30e187",
+  "size": 976557
+ },
+ "refactoring-cap-01-en.mp3": {
+  "sha256": "f498e2fc7873eb6c54c087f78841f117d3f48e65216c32afb9299de000f99a79",
+  "size": 908751
+ },
+ "refactoring-cap-01-es.mp3": {
+  "sha256": "d3001064e9374734f6da2aec229fd0277a1cb599a112416642863b99419651f7",
+  "size": 1033023
+ },
+ "refactoring-cap-01-pt.mp3": {
+  "sha256": "295627835531a4ee0c60aca3a1d3359758133d4546fb4bc0e04b5aaf1a8890ce",
+  "size": 1003215
+ },
+ "release-it-cap-01-en.mp3": {
+  "sha256": "269005698ce968dd492365a42fc39f8042ee65445b289da29937296cce53cf31",
+  "size": 941871
+ },
+ "release-it-cap-01-es.mp3": {
+  "sha256": "d55e7947be8fd690e8701fabd948cff35373c92d3bc525d5433821f037262fe1",
+  "size": 1063263
+ },
+ "release-it-cap-01-pt.mp3": {
+  "sha256": "44a0c623bdeaa5c31754bead1f2669c638e1c640e4f5a1e107cdd95f4c3f0cd4",
+  "size": 1012863
+ },
+ "republica-cap-01-en.mp3": {
+  "sha256": "c97b65f94a66bb2266ffdb25f4c9b09758a82d436296f378d1822dc2cd091073",
+  "size": 851277
+ },
+ "republica-cap-01-es.mp3": {
+  "sha256": "11ff8547e661fcf54ea3854dfb378e68e7c55a0f5d55beffca5a6599010e277f",
+  "size": 867117
+ },
+ "republica-cap-01-pt.mp3": {
+  "sha256": "de57375d9f36a8a1501c60475c8ed66e75112ad8fb0cbd1b40c84f8c6996fa17",
+  "size": 955245
+ },
+ "sapiens-cap-01-en.mp3": {
+  "sha256": "4a888273ccb3696c3a3b5057aca449c255328fe595eee8f2485a007310f2910e",
+  "size": 910029
+ },
+ "sapiens-cap-01-es.mp3": {
+  "sha256": "1242b33bcacbc58ad4fe3138c05713626818720c4d469b7c15879bffae745830",
+  "size": 906285
+ },
+ "sapiens-cap-01-pt.mp3": {
+  "sha256": "de08eb1af0004fd826b4160c346dc205d5ad22ff69cf7fa7beca9f37e879d179",
+  "size": 1032285
+ },
  "sistemas-distribuidos-cap-01-en.mp3": {
   "sha256": "178a05e8d362f8b044979f7a7a4f02975b0c4fb5cde5e1d162c62e1d5711daef",
   "size": 1441794
@@ -118,5 +706,137 @@
  "sistemas-distribuidos-cap-01-pt.mp3": {
   "sha256": "6160f97fd6719585b324a1191e404c636f5844681128a890869b463f2f6d74c4",
   "size": 1540015
+ },
+ "sobre-a-liberdade-cap-01-en.mp3": {
+  "sha256": "d8fa56fc4870de220bf5e004399287a50d7222ff23d55caffc774a9496f0a9f0",
+  "size": 776109
+ },
+ "sobre-a-liberdade-cap-01-es.mp3": {
+  "sha256": "06933bf951386efb8cab2714c1a0343b692ac18b7a583ee05b60c6193e317def",
+  "size": 768909
+ },
+ "sobre-a-liberdade-cap-01-pt.mp3": {
+  "sha256": "7b60f00fd22e2e0051a12582df9ca45f5b25e1cb9a8130b4a41875229f8c4f26",
+  "size": 872445
+ },
+ "software-architecture-in-practice-cap-01-en.mp3": {
+  "sha256": "6be52584516a683069a0433551a4f7f3ff92de4f5efd45ad903f9de23942a584",
+  "size": 954399
+ },
+ "software-architecture-in-practice-cap-01-es.mp3": {
+  "sha256": "e02d0b64c4ef85f39e8be4078a0772a1d8630d00710bfa516308c38094c82243",
+  "size": 1052751
+ },
+ "software-architecture-in-practice-cap-01-pt.mp3": {
+  "sha256": "4b91a1fbe2361d2cd7389b738d0d8c26d3ebc3879ea5a72ddc2e1f191a5481cd",
+  "size": 1004367
+ },
+ "sre-cap-01-en.mp3": {
+  "sha256": "9addb35f48bdd7e3aa021b3d0bb2de40af75197a2b402038ebac38be3498fcaf",
+  "size": 1016751
+ },
+ "sre-cap-01-es.mp3": {
+  "sha256": "ffe422a7e1a76dce5f8b3eaf9c12a25388c732e4eb922f56aa348b7fc15c1fb7",
+  "size": 1123311
+ },
+ "sre-cap-01-pt.mp3": {
+  "sha256": "9e864807432f8336c8ffc808e643d691d62b2f2b591722bcd44b38316f2983a5",
+  "size": 1096671
+ },
+ "staff-engineer-cap-01-en.mp3": {
+  "sha256": "89a123bdc512b9edc6e0b236cb9352046a6e37817607f2c6925e6315c22b719f",
+  "size": 928911
+ },
+ "staff-engineer-cap-01-es.mp3": {
+  "sha256": "fcdb057c71f34c621c4aa15b6a3d84e2842b88d536b2e02d5d55064f45e6c8e2",
+  "size": 1055055
+ },
+ "staff-engineer-cap-01-pt.mp3": {
+  "sha256": "85e82d29fec56cdd109a323efcaa22e937ee9e9182d8403734ba629254fd2238",
+  "size": 1032735
+ },
+ "startup-enxuta-cap-01-en.mp3": {
+  "sha256": "8e84911d0655a43ddbc39205ec01bf6accf74761757ba760899dac5ba729f891",
+  "size": 941295
+ },
+ "startup-enxuta-cap-01-es.mp3": {
+  "sha256": "d9e81d92d91ab277a724c45d01af72373dd7eaab5aebe90e49b8e3106f2d6619",
+  "size": 1044255
+ },
+ "startup-enxuta-cap-01-pt.mp3": {
+  "sha256": "321eb0005fe31e5dd4e2558324c6c8b1c8408c037b7ea5c56de2d5df41892730",
+  "size": 1013151
+ },
+ "superinteligencia-cap-01-en.mp3": {
+  "sha256": "b19b3da71ce1d20982e0e3adc866014380bb6281dc9b7cdaaf56d2c05d644a1d",
+  "size": 959583
+ },
+ "superinteligencia-cap-01-es.mp3": {
+  "sha256": "f304619be57537d198f756648b0bf75a27bd1624371b340afeafbab6a39d8d83",
+  "size": 1056063
+ },
+ "superinteligencia-cap-01-pt.mp3": {
+  "sha256": "a61adbc0b066641f262a6cf020d0d12df207c290e7ab2972cbacd919544fc0ed",
+  "size": 1035471
+ },
+ "sutil-arte-cap-01-en.mp3": {
+  "sha256": "f354fdf21c067bf02eeb73b132ff653695a623724246b87720e0e587967fb936",
+  "size": 893325
+ },
+ "sutil-arte-cap-01-es.mp3": {
+  "sha256": "ac0445a84897db5842947821e80b1832ecc777bbc86d11a26c4fac70905ccb06",
+  "size": 1012989
+ },
+ "sutil-arte-cap-01-pt.mp3": {
+  "sha256": "5b91fabd50d668a01a13c2204b18169a411907e3c9335723bd40d086cfb9b9b1",
+  "size": 999165
+ },
+ "team-topologies-cap-01-en.mp3": {
+  "sha256": "313a27251be7c25dd343b274b2358e9fd593ffdfa5cae8da3ed098fd6ffee161",
+  "size": 997743
+ },
+ "team-topologies-cap-01-es.mp3": {
+  "sha256": "5951621158ac007923ab6a96cec510ac427774430adcc3b4723d9dbbbd1be8ed",
+  "size": 1158015
+ },
+ "team-topologies-cap-01-pt.mp3": {
+  "sha256": "b07692dbf696dcfd61f08b30c303c2bfab021c13f8bd08d4cbee2138e2762fdb",
+  "size": 1119711
+ },
+ "tecnofeudalismo-cap-01-en.mp3": {
+  "sha256": "02f459e5fe32d3b2341dc1898fbfb969ef290593032c37ca21a4f7d95c6f6870",
+  "size": 888303
+ },
+ "tecnofeudalismo-cap-01-es.mp3": {
+  "sha256": "bd9c0a695b934d04b0e9141f11c5bcffdea12bc94d26016aa1201d85ef2604f3",
+  "size": 978735
+ },
+ "tecnofeudalismo-cap-01-pt.mp3": {
+  "sha256": "68df520125a6605ba4f99f7491443a7fcf33eba0fd61ac75f1785a3cacaa22d6",
+  "size": 981903
+ },
+ "vida-3-0-cap-01-en.mp3": {
+  "sha256": "e7d09060f24c74b73f3c6252e2681aba297446221e0e9590db1d854e0f00e617",
+  "size": 1007391
+ },
+ "vida-3-0-cap-01-es.mp3": {
+  "sha256": "c26ba1c3a7dfa1e3dc3eeef587264b7d81d5acfddf59279fd4caa43ce993695c",
+  "size": 1089471
+ },
+ "vida-3-0-cap-01-pt.mp3": {
+  "sha256": "b4adc0b33a5a1d1dfe745db1bcd9b28a311dad85eac07d51cd945469732404df",
+  "size": 1043103
+ },
+ "zaratustra-cap-01-en.mp3": {
+  "sha256": "0cc136a817e3547d13faa71bcd25eedd347f61a5f5b8ee90f1cb076b28675638",
+  "size": 820605
+ },
+ "zaratustra-cap-01-es.mp3": {
+  "sha256": "984372f422c4d2e60f1e8f1fd20c742c3c4eb1f493c83d94f47fe35cdd6e9739",
+  "size": 776829
+ },
+ "zaratustra-cap-01-pt.mp3": {
+  "sha256": "53b3e03145f96216a74db40796c40be35095bd97b31689bb98a1ab62f6816cce",
+  "size": 899949
  }
 }
