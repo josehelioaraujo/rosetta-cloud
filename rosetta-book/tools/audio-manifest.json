@@ -1,0 +1,122 @@
+{
+ "1499-cap-01-en.mp3": {
+  "sha256": "24744e8aed47aa648bbde540889ce7244354d862a2d458f4c4b8c9f309bf6e64",
+  "size": 1108503
+ },
+ "1499-cap-01-es.mp3": {
+  "sha256": "ce5cf3304c4cfbae592b36959403efba59598165037d23f46a8a6e36a17d0319",
+  "size": 1224783
+ },
+ "1499-cap-01-pt.mp3": {
+  "sha256": "fb39fa43f06309800a7e778c218f6e02636aa578f8f47432ec2fe7d22b58f6c1",
+  "size": 1259343
+ },
+ "armas-germes-aco-cap-01-en.mp3": {
+  "sha256": "d6721163aa7641a0fa5e86217c56b476d90bf98bdf13026e8ae45736b9ba7d2b",
+  "size": 1134183
+ },
+ "armas-germes-aco-cap-01-es.mp3": {
+  "sha256": "9fb62611741dfa2eecc02f5553a296df4cb9430f2765b645544e645504f06bd7",
+  "size": 1243383
+ },
+ "armas-germes-aco-cap-01-pt.mp3": {
+  "sha256": "a6992a3f9e3311531729cdd70dd647c1800f6f6a7b734c312e86039e5368b7be",
+  "size": 1295343
+ },
+ "empresas-feitas-cap-01-en.mp3": {
+  "sha256": "ec4fd28f4670f25ebc68a125952e1d6152b6bb5efeddcb34850a2c06974c15f6",
+  "size": 1195917
+ },
+ "empresas-feitas-cap-01-es.mp3": {
+  "sha256": "e1a1ba813c761c5f59702f53898eaee7a450aa346850a355f8a04944e1437eb1",
+  "size": 1359717
+ },
+ "empresas-feitas-cap-01-pt.mp3": {
+  "sha256": "4fe2601593fc744a99e5e02c9e8c500424e3e9fcef738e74b86a7ebb2453f96f",
+  "size": 1318917
+ },
+ "era-dos-extremos-cap-01-en.mp3": {
+  "sha256": "92595b24d9554ea4174792654aa2773ca7c630804d3e7c952b9f8fcc852fc1b6",
+  "size": 1111143
+ },
+ "era-dos-extremos-cap-01-es.mp3": {
+  "sha256": "575c290ade17fad68317e601d64e01972e0a22f627bcebaf9ec3ca2606ac2e2e",
+  "size": 1191543
+ },
+ "era-dos-extremos-cap-01-pt.mp3": {
+  "sha256": "2831f3c9e7e8054775c5d5637f973419646f8058f7bfdc46bb8f5bd1a42e3773",
+  "size": 1235583
+ },
+ "escravidao-cap-01-en.mp3": {
+  "sha256": "634e832caed1f7b2f82159f7503558e90b8536da474cabfb3a1b6f7a2000877e",
+  "size": 1086783
+ },
+ "escravidao-cap-01-es.mp3": {
+  "sha256": "cd5cf621f303e6f853bd60619137093d12ef7edb17dff86b06f90ef4a05b74cd",
+  "size": 1195503
+ },
+ "escravidao-cap-01-pt.mp3": {
+  "sha256": "91e36e69095eaa0393e528e055a72ba2e5a30fdb197c08b6963c3a027c4bcabe",
+  "size": 1231743
+ },
+ "homo-deus-cap-01-en.mp3": {
+  "sha256": "b122b14dfd4b89af67ceafaea85a58c63e2ecd8f10560c20e5a498d72d862466",
+  "size": 1087503
+ },
+ "homo-deus-cap-01-es.mp3": {
+  "sha256": "28916fd579ac2742c9b6c5b1d9072a989f9470bf8d767b46b03f9996d21b6787",
+  "size": 1202943
+ },
+ "homo-deus-cap-01-pt.mp3": {
+  "sha256": "0a09b09695d89d40a1470d441f648088ff222c85362bd951b9f95cbdd7857bb4",
+  "size": 1235703
+ },
+ "investidor-inteligente-cap-01-en.mp3": {
+  "sha256": "3e0d9932acca567cc60a8c4b647e69b04d29fb4fac5114486532742dba1f157b",
+  "size": 1180077
+ },
+ "investidor-inteligente-cap-01-es.mp3": {
+  "sha256": "294bcf886bd25a07ad49f5c65da8fbb3f54e3eede7f4bca32d9d428de8790d77",
+  "size": 1299477
+ },
+ "investidor-inteligente-cap-01-pt.mp3": {
+  "sha256": "b138621047b853c2bca78f07867e0922f5848a18242d2124c6418096ed155904",
+  "size": 1303197
+ },
+ "pai-rico-cap-01-en.mp3": {
+  "sha256": "e20a4bcf36ecbb82335b80e29a18843c08edeaf4c738bcefd4a3d497621b7ed9",
+  "size": 1227837
+ },
+ "pai-rico-cap-01-es.mp3": {
+  "sha256": "cd389425ed2c1f5f3c37b877862b2213ce8e165cd1a17ef45f796392603f9c7c",
+  "size": 1392717
+ },
+ "pai-rico-cap-01-pt.mp3": {
+  "sha256": "0d06b161d997709418d6860c578b263e110e458ca41e22a0c72186787854bb15",
+  "size": 1341237
+ },
+ "partes-dificeis-cap-01-en.mp3": {
+  "sha256": "44702b5b60e5cec3d486c334fa3cf665094f60752935050c82a2f0af9275102d",
+  "size": 1510627
+ },
+ "partes-dificeis-cap-01-es.mp3": {
+  "sha256": "8a673201033832624e2fdcbe65631503a81b33c9df6fda8b92b089657d9fad4a",
+  "size": 1670366
+ },
+ "partes-dificeis-cap-01-pt.mp3": {
+  "sha256": "445ebf4240752b4d94a64a80a0798a393d1b780007a5fe97a99b27b88e78cdd3",
+  "size": 1594480
+ },
+ "sistemas-distribuidos-cap-01-en.mp3": {
+  "sha256": "178a05e8d362f8b044979f7a7a4f02975b0c4fb5cde5e1d162c62e1d5711daef",
+  "size": 1441794
+ },
+ "sistemas-distribuidos-cap-01-es.mp3": {
+  "sha256": "fcb8d4ee4abbd069aa6d4a34ff28e229cf5afe02c0eacd0ea6cfc6acb5c7834a",
+  "size": 1601664
+ },
+ "sistemas-distribuidos-cap-01-pt.mp3": {
+  "sha256": "6160f97fd6719585b324a1191e404c636f5844681128a890869b463f2f6d74c4",
+  "size": 1540015
+ }
+}
