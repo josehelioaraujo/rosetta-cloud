@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.87] — 2026-12-27
+
+### Added
+- **Fundamentos de Escala**: single folder with the 3-day study route — 1 Escalabilidade, 2 Bancos de dados, 3 Cache, 4 Filas, 5 Exercícios com solução (day 1 scalability and databases, day 2 cache and queues, day 3 exercises), reuniting existing lessons and episodes with the three-cloud block and declared trade-offs per step. Counts unchanged: 58 equivalences, 201 lessons, 73 episodes.
+
 ## [2.86] — 2026-12-23
 
 ### Added

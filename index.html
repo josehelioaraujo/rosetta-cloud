@@ -3467,6 +3467,79 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
   .pc-cols{grid-template-columns:1fr}
   .pc-chapters{grid-template-columns:repeat(auto-fill,minmax(min(380px,100%),1fr))}
 }
+
+/* ================= roteiro em 3 dias: escala, banco, cache e filas ================= */
+.rt-hero{padding:34px 0 6px;max-width:920px}
+.rt-hero h1{font-size:clamp(32px,4.6vw,54px);line-height:1.03;letter-spacing:-.03em;margin:14px 0 14px;font-weight:900}
+.rt-hero h1 .a{color:var(--aws)} .rt-hero h1 .z{color:var(--azure)} .rt-hero h1 .g{color:#137333}
+html[data-theme="dark"] .rt-hero h1 .g{color:#5fce8f}
+.rt-hero p{font-family:"IBM Plex Mono",monospace;font-size:14.5px;line-height:1.78;color:var(--muted);margin:0;max-width:74ch}
+.rt-hero p b{color:var(--ink)}
+.rt-days{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0 8px}
+.rt-day{text-align:left;border:1.5px solid var(--ink);border-radius:16px;padding:17px 18px;
+  box-shadow:3px 3px 0 var(--ink);color:var(--ink);display:flex;flex-direction:column;gap:5px;min-height:132px}
+.rt-day.d1{background:var(--green)} .rt-day.d2{background:var(--amber)} .rt-day.d3{background:var(--lav)}
+.rt-day:hover{box-shadow:4px 4px 0 var(--ink)}
+.rt-day small{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.13em;font-weight:700;text-transform:uppercase}
+.rt-day b{font-size:19px;letter-spacing:-.015em;line-height:1.3}
+.rt-day span{font-family:"IBM Plex Mono",monospace;font-size:12.6px;line-height:1.65;opacity:.85}
+.rt-day .go{margin-top:auto;padding-top:8px;font-weight:800;font-size:14px;font-family:Archivo,system-ui,sans-serif;opacity:1}
+.rt-stage{background:var(--card);border:1.5px solid var(--ink);border-radius:20px;
+  box-shadow:4px 4px 0 var(--ink);padding:24px;margin-top:18px;scroll-margin-top:150px}
+.rt-stage-head{display:flex;gap:15px;align-items:flex-start}
+.rt-num{flex:none;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--ink);
+  display:grid;place-items:center;font-weight:900;font-size:20px;box-shadow:2.5px 2.5px 0 var(--ink)}
+.rt-stage.s1 .rt-num{background:var(--green)} .rt-stage.s2 .rt-num{background:var(--lav)}
+.rt-stage.s3 .rt-num{background:var(--amber)} .rt-stage.s4 .rt-num{background:var(--pink)}
+.rt-stage.s5 .rt-num{background:var(--green)}
+.rt-stage-head h2{font-size:clamp(24px,3vw,34px);letter-spacing:-.025em;line-height:1.1;margin:2px 0 6px;font-weight:900}
+.rt-stage-head p{margin:0;font-family:"IBM Plex Mono",monospace;font-size:13.8px;line-height:1.75;color:var(--muted);max-width:76ch}
+.rt-stage-head p b{color:var(--ink)}
+.rt-cols{display:grid;grid-template-columns:1.15fr 1fr;gap:20px;margin-top:18px;align-items:start}
+.rt-sub{font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:700;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--muted);margin:0 0 9px}
+.rt-know{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.rt-know li{display:flex;gap:10px;font-size:15px;line-height:1.55}
+.rt-know li::before{content:"";flex:none;width:9px;height:9px;border-radius:3px;border:1.5px solid var(--ink);
+  background:var(--green);margin-top:7px}
+.rt-know b{letter-spacing:-.01em}
+.rt-links{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px}
+.rt-links button{border:1.5px solid var(--line);background:var(--paper);color:var(--ink);
+  border-radius:999px;padding:8px 13px;font-weight:700;font-size:13.5px;min-height:42px;text-align:left}
+.rt-links button:hover{border-color:var(--ink)}
+.rt-trio{border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--paper)}
+.rt-trio-row{display:flex;flex-wrap:wrap;gap:5px 8px;align-items:baseline;font-family:"IBM Plex Mono",monospace;
+  font-size:12.8px;line-height:1.6;padding:5px 0}
+.rt-trio-row+.rt-trio-row{border-top:1px solid var(--line)}
+.rt-trio-row .a{color:#a44a08;font-weight:700}.rt-trio-row .z{color:#0a4d87;font-weight:700}
+.rt-trio-row .g{color:#137333;font-weight:700}
+html[data-theme="dark"] .rt-trio-row .a{color:#f5a35c}
+html[data-theme="dark"] .rt-trio-row .z{color:#7db9ec}
+html[data-theme="dark"] .rt-trio-row .g{color:#5fce8f}
+.rt-trade{margin-top:16px;border-radius:13px;padding:12px 15px;background:var(--amber);
+  border:1.5px solid var(--ink);font-family:"IBM Plex Mono",monospace;font-size:13px;line-height:1.72}
+.rt-trade b{text-transform:uppercase;letter-spacing:.08em;font-size:11px}
+.rt-ex{border:1.5px solid var(--line);border-radius:14px;background:var(--paper);margin-top:10px;overflow:hidden}
+.rt-ex summary{cursor:pointer;padding:15px 17px;font-weight:800;font-size:16px;line-height:1.45;list-style:none;
+  display:flex;gap:10px;align-items:flex-start;min-height:48px}
+.rt-ex summary::-webkit-details-marker{display:none}
+.rt-ex summary .chev{flex:none;margin-left:auto;font-weight:900;transition:transform .2s ease}
+.rt-ex[open ] summary .chev{transform:rotate(90deg)}
+.rt-ex .sol{padding:0 17px 16px;font-size:15px;line-height:1.65;color:var(--ink)}
+.rt-ex .sol p{margin:0 0 9px}
+.rt-ex .sol p:last-child{margin-bottom:0}
+.rt-practice{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+.rt-practice button{border:1.5px solid var(--ink);background:var(--green);color:var(--ink);border-radius:11px;
+  padding:12px 17px;font-weight:800;box-shadow:3px 3px 0 var(--ink);min-height:48px}
+.rt-practice button:hover{box-shadow:4px 4px 0 var(--ink)}
+@media (max-width:860px){.rt-cols{grid-template-columns:1fr}}
+@media (max-width:680px){
+  .rt-days{grid-template-columns:1fr}
+  .rt-day{min-height:0}
+  .rt-stage{padding:18px}
+  .rt-num{width:40px;height:40px;font-size:17px}
+}
+@media (prefers-reduced-motion:reduce){.rt-ex summary .chev{transition:none}}
 </style>
 </head>
 <body>
@@ -3507,7 +3580,7 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.86 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.87 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
 </aside>
 <div id="side-overlay" hidden></div>
 
@@ -3563,7 +3636,7 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
       <div>
         <div class="hm-kicker-row">
           <span class="pill green" id="hm-kicker">Um tradutor entre nuvens</span>
-          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.86 · em evolução contínua <span aria-hidden="true">›</span></button>
+          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.87 · em evolução contínua <span aria-hidden="true">›</span></button>
         </div>
         <h1 id="hm-title">Você não precisa reaprender a nuvem.<br>Só <span class="a">traduzir</span> <span class="z">os nomes</span>.</h1>
         <p class="hm-lead" id="hm-lead">O <b>Rosetta Cloud</b> é um projeto de estudos que coloca os serviços da <b>AWS</b>, da <b>Azure</b> e do <b>Google Cloud</b> lado a lado: o mesmo bloco de construção, com o nome que ele tem em cada nuvem. O propósito é simples — quem já conhece uma nuvem não deveria começar do zero na outra, e quem está começando deveria aprender o <b>conceito uma vez</b> e ganhar os outros nomes de quebra.</p>
@@ -3664,6 +3737,7 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
       </button>
     </div>
 
+    <div class="hm-eda" id="hm-roteiro"></div>
     <div class="hm-eda" id="hm-eda"></div>
     <div class="hm-eda hm-dist" id="hm-dist"></div>
     <div class="hm-eda hm-ms" id="hm-ms"></div>
@@ -3870,6 +3944,9 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
       </button>
     </div>
   </section>
+
+  <!-- ============ APRENDER · ROTEIRO EM 3 DIAS ============ -->
+  <section class="view" id="view-roteiro"><div id="roteiro-root"></div></section>
 
   <!-- ============ APRENDER · SERVIÇOS EQUIVALENTES ============ -->
   <section class="view" id="view-aprender">
@@ -4413,7 +4490,7 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, três nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button> · <a href="https://mapa-equivalencias-tres-nuvens.vercel.app" target="_blank" rel="noopener">Mapa das Equivalências — Três Nuvens ↗</a> (PDFs para baixar)</span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.86 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.87 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a><br><a href="https://www.linkedin.com/in/helio-andrade-b8b5517/" target="_blank" rel="noopener">LinkedIn · linkedin.com/in/helio-andrade-b8b5517</a></span>
   </footer>
 </main>
@@ -4446,16 +4523,16 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
   </div>
 </dialog>
 
-<script src="assets/data/equivalencias.js?v=2.86"></script>
-<script src="assets/data/estrutura.js?v=2.86"></script>
-<script src="assets/data/system-design.js?v=2.86"></script>
-<script src="assets/data/episodios.js?v=2.86"></script>
-<script src="assets/data/videocast.js?v=2.86"></script>
-<script src="assets/data/changelog.js?v=2.86"></script>
-<script src="assets/data/i18n.js?v=2.86"></script>
+<script src="assets/data/equivalencias.js?v=2.87"></script>
+<script src="assets/data/estrutura.js?v=2.87"></script>
+<script src="assets/data/system-design.js?v=2.87"></script>
+<script src="assets/data/episodios.js?v=2.87"></script>
+<script src="assets/data/videocast.js?v=2.87"></script>
+<script src="assets/data/changelog.js?v=2.87"></script>
+<script src="assets/data/i18n.js?v=2.87"></script>
 <script>
 "use strict";
-/* Dados separados em assets/data/*.js (v2.86): scripts clássicos carregados antes deste, definindo os mesmos globais (LESSONS, SD, PODCAST_EPISODES, CHANGELOG, traduções...). Sem módulos, sem framework, sem backend. */
+/* Dados separados em assets/data/*.js (v2.87): scripts clássicos carregados antes deste, definindo os mesmos globais (LESSONS, SD, PODCAST_EPISODES, CHANGELOG, traduções...). Sem módulos, sem framework, sem backend. */
 
 
 
@@ -4590,8 +4667,9 @@ function activateItem(areaKey,item){
   });
   if(item.view==="animacao"){enterAnim()}else{pauseAnim()}
   if(item.view==="systemdesign"){enterSd()}else{pauseSd()}
-  if(areaKey==="inicio"&&typeof renderHomeCast==="function"){renderHomeCast();if(typeof renderHomeEda==="function")renderHomeEda();if(typeof renderHomeDist==="function")renderHomeDist();if(typeof renderHomeMs==="function")renderHomeMs();if(typeof renderHomeAuth==="function")renderHomeAuth();if(typeof renderHomeArq==="function")renderHomeArq();if(typeof renderHomeDdd==="function")renderHomeDdd();if(typeof renderHomeGof==="function")renderHomeGof();if(typeof renderHomePrinc==="function")renderHomePrinc();if(typeof renderHomeLeis==="function")renderHomeLeis();if(typeof renderHomeObs==="function")renderHomeObs();if(typeof renderHomeSistemas==="function")renderHomeSistemas();if(typeof renderHomeClassicos==="function")renderHomeClassicos();if(typeof renderHomeSre==="function")renderHomeSre();if(typeof renderHomeCloud==="function")renderHomeCloud()}
+  if(areaKey==="inicio"&&typeof renderHomeCast==="function"){renderHomeCast();if(typeof renderHomeEda==="function")renderHomeEda();if(typeof renderHomeDist==="function")renderHomeDist();if(typeof renderHomeMs==="function")renderHomeMs();if(typeof renderHomeAuth==="function")renderHomeAuth();if(typeof renderHomeArq==="function")renderHomeArq();if(typeof renderHomeDdd==="function")renderHomeDdd();if(typeof renderHomeGof==="function")renderHomeGof();if(typeof renderHomePrinc==="function")renderHomePrinc();if(typeof renderHomeLeis==="function")renderHomeLeis();if(typeof renderHomeObs==="function")renderHomeObs();if(typeof renderHomeSistemas==="function")renderHomeSistemas();if(typeof renderHomeClassicos==="function")renderHomeClassicos();if(typeof renderHomeSre==="function")renderHomeSre();if(typeof renderHomeCloud==="function")renderHomeCloud();if(typeof renderHomeRoteiro==="function")renderHomeRoteiro()}
   if(item.view==="curso")renderCourse();
+  if(item.view==="roteiro"&&typeof renderRoteiro==="function")renderRoteiro();
   if(item.view==="referencias")renderRefs();
   if(item.view==="grafo"){enterGrafo()}else{pauseGrafo()}
   if(item.view==="gof-mapa"){if(typeof enterGofMapa==="function")enterGofMapa()}else if(typeof pauseGofMapa==="function"){pauseGofMapa()}
@@ -4661,6 +4739,7 @@ $("brand-home").addEventListener("click",function(){goView("inicio")});
 /* ================= curso: módulos e progresso ================= */
 
 function courseItemDone(it){
+  if(it.type==="roteiro")return false;
   if(it.type==="sd")return !!sd.done[it.i];
   if(it.type==="lesson")return !!serviceDone[it.i];
   return animDoneFlag;
@@ -4681,7 +4760,9 @@ function scrollToSubject(el){
    system design começa pelas pastas e a de equivalências pelo hero,
    então a rolagem vai até o título/palco da lição escolhida. */
 function openCourseItem(it){
-  if(it.type==="sd"){goView("systemdesign");openSdLesson(it.i,true);
+  if(it.type==="roteiro"){goView("roteiro");
+    scrollToSubject(document.getElementById("rt-stage-"+it.i))}
+  else if(it.type==="sd"){goView("systemdesign");openSdLesson(it.i,true);
     scrollToSdLesson()}
   else if(it.type==="lesson"){cur.lesson=it.i;cur.step=0;renderLesson();
     goView("aprender");
@@ -6587,7 +6668,7 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.86 · Changelog","version 2.86 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.87 · Changelog","version 2.87 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   var langSel=$("lang-select");if(langSel)langSel.value=lang;
@@ -6986,6 +7067,8 @@ function applyLang(next){
   renderChromeLang();
   if(typeof renderFeaturesLang==="function")rcSafe(renderFeaturesLang);
   if(typeof renderHomeSearch==="function")renderHomeSearch();
+  if(typeof renderHomeRoteiro==="function")renderHomeRoteiro();
+  if(typeof renderRoteiro==="function")renderRoteiro();
   if(typeof renderHomeEda==="function")renderHomeEda();
   if(typeof renderHomeDist==="function")renderHomeDist();
   if(typeof renderHomeMs==="function")renderHomeMs();
@@ -8114,7 +8197,7 @@ function applyRoute(){
       goArea(castArea);return;
     }
     var alias={"inicio":"inicio","home":"inicio","curso":"curso","course":"curso",
-      "aprender":"aprender","learn":"aprender","animacao":"animacao","animation":"animacao",
+      "aprender":"aprender","learn":"aprender","roteiro":"roteiro","roteiro-3-dias":"roteiro","study-plan":"roteiro","plan-de-estudio":"roteiro","animacao":"animacao","animation":"animacao",
       "grafo":"grafo","mapa-mental":"grafo","mind-map":"grafo","pastas-mapa":"pastas-mapa","mapa-pastas":"pastas-mapa","pastas":"pastas-mapa","folder-map":"pastas-mapa","mapa-carpetas":"pastas-mapa","gof-mapa":"gof-mapa","mapa-gof":"gof-mapa","design-patterns":"gof-mapa","gof":"gof-mapa","tabela":"tabela",
       "table":"tabela","quiz":"quiz","desafios":"desafios","challenges":"desafios",
       "entrevista":"entrevista","interview":"entrevista","cheat":"cheat",
@@ -10120,7 +10203,7 @@ function renderHomeCast(){
     }
   }
   var grid=$("hm-cast-grid");if(!grid)return;
-  grid.innerHTML=CAST_GROUPS.map(function(g){
+  grid.innerHTML=CAST_GROUPS.filter(function(g){return !g.fundamentos}).map(function(g){
     return '<div class="hm-cast-group">'+esc(castGroupLabel(g))+'</div>'+
       g.eps.map(function(i){
         var e=PODCAST_EPISODES[i],l=pcLoc(e);
@@ -11421,7 +11504,7 @@ function initFeatures(){
      player não derruba a busca global nem as outras caixas */
   rcSafe(initPalette);
   rcSafe(initPodcast);
-  [renderHomeSearch,renderHomeEda,renderHomeDist,renderHomeMs,
+  [renderHomeSearch,renderHomeRoteiro,renderHomeEda,renderHomeDist,renderHomeMs,
    renderHomeAuth,renderHomeArq,renderHomeDdd,renderHomeGof,
    renderHomePrinc,renderHomeLeis,renderHomeObs,renderHomeSistemas,renderHomeClassicos,
    renderHomeSre,initGofMapa,initPastasMapa,renderWordCloud
@@ -11731,6 +11814,252 @@ function pcScenariosHTML(ep){
     }).join("")+'</div></section>';
 }
 /* pasta EDA na home */
+
+/* ================= roteiro em 3 dias =================
+   Escalabilidade -> bancos de dados -> cache -> filas -> exercícios.
+   A ordem é o conteúdo: sem escalabilidade, cache e fila viram peças
+   encaixadas sem saber por quê. Cada etapa abre as lições que já moram
+   no site (system design, equivalências e episódio) e fecha com o
+   trade-off declarado: motivo e custo. */
+function rtSdBtn(i){return '<button type="button" data-rel="sd:'+i+'">'+esc(locSd(i).title)+' →</button>'}
+function rtLessonBtn(i){
+  var l=LESSONS[i];
+  return '<button type="button" data-rel="lesson:'+i+'">'+
+    esc("AWS "+l.aws.name+" ⇄ Azure "+l.azure.name+" — "+locLesson(i).title)+' →</button>';
+}
+function rtEpBtns(i){
+  var t=pcLoc(PODCAST_EPISODES[i]).title;
+  return '<button type="button" data-rel="video:'+i+'">▶ '+esc(t)+' →</button>'+
+         '<button type="button" data-rel="audio:'+i+'">🎧 '+esc(t)+' →</button>';
+}
+function rtTrio(rows){
+  return '<div class="rt-trio">'+rows.map(function(r){
+    return '<div class="rt-trio-row"><span class="a">'+r[0]+'</span><span aria-hidden="true">⇄</span>'+
+      '<span class="z">'+r[1]+'</span><span aria-hidden="true">⇄</span><span class="g">'+r[2]+'</span></div>';
+  }).join("")+'</div>';
+}
+function renderRoteiro(){
+  var root=$("roteiro-root");if(!root)return;
+  var know=L3("Ao fim desta etapa, você sabe dizer","By the end of this stage, you can say","Al final de esta etapa, sabes decir");
+  var open=L3("Abrir no Rosetta Cloud","Open in Rosetta Cloud","Abrir en Rosetta Cloud");
+  var trio=L3("O mesmo bloco, nas três nuvens","The same block, in the three clouds","El mismo bloque, en las tres nubes");
+  var stages=[
+  {cls:"s1",n:"1",
+   title:L3("Escalabilidade","Scalability","Escalabilidad"),
+   why:L3("Por que um sistema começa a <b>falhar quando o número de usuários cresce</b>. Sem isso, cache e fila viram peças que você encaixa sem saber por quê.",
+          "Why a system starts to <b>fail as the number of users grows</b>. Without this, cache and queues become pieces you slot in without knowing why.",
+          "Por qué un sistema empieza a <b>fallar cuando crece el número de usuarios</b>. Sin esto, la caché y la cola se vuelven piezas que encajas sin saber por qué."),
+   items:[
+    L3("<b>Vertical × horizontal:</b> máquina maior tem teto e é ponto único de falha; mais máquinas pedem aplicação <b>stateless</b> — estado fora do servidor.",
+       "<b>Vertical × horizontal:</b> a bigger machine has a ceiling and is a single point of failure; more machines demand a <b>stateless</b> app — state outside the server.",
+       "<b>Vertical × horizontal:</b> una máquina mayor tiene techo y es un punto único de falla; más máquinas exigen una aplicación <b>stateless</b>: el estado fuera del servidor."),
+    L3("<b>Gargalo se mede antes de escalar:</b> CPU, memória, conexões e I/O dizem onde aperta — escalar a aplicação sem olhar o banco só muda o gargalo de lugar.",
+       "<b>Measure the bottleneck before scaling:</b> CPU, memory, connections and I/O say where it hurts — scaling the app without looking at the database only moves the bottleneck.",
+       "<b>El cuello de botella se mide antes de escalar:</b> CPU, memoria, conexiones e I/O dicen dónde aprieta; escalar la aplicación sin mirar la base solo mueve el cuello de botella."),
+    L3("<b>Balanceador distribui, autoscaling repõe:</b> um espalha o tráfego entre réplicas saudáveis; o outro sobe e desce réplicas conforme a demanda.",
+       "<b>The load balancer spreads, autoscaling replaces:</b> one distributes traffic across healthy replicas; the other adds and removes replicas with demand.",
+       "<b>El balanceador reparte, el autoscaling repone:</b> uno distribuye el tráfico entre réplicas sanas; el otro sube y baja réplicas según la demanda."),
+    L3("<b>Conta de envelope:</b> usuários, requisições por segundo e tamanho do dado decidem o desenho — antes de qualquer serviço entrar na conversa.",
+       "<b>Envelope math:</b> users, requests per second and data size decide the design — before any service enters the conversation.",
+       "<b>Cuenta de envelope:</b> usuarios, peticiones por segundo y tamaño del dato deciden el diseño, antes de que cualquier servicio entre en la conversación.")],
+   links:rtEpBtns(29)+rtSdBtn(32)+rtSdBtn(0)+rtSdBtn(1)+rtSdBtn(29),
+   trioRows:[["AWS ALB + Auto Scaling","Azure Load Balancer + VM Scale Sets","Google Cloud Load Balancing + Managed Instance Groups"],
+             ["AWS EKS","Azure AKS","Google GKE"]],
+   trade:L3("<b>Trade-off ·</b> escalar na horizontal cobra o preço: estado fora do servidor, mais peças para operar e custo que cresce com o tráfego. Escala é resposta a um gargalo medido, não enfeite.",
+            "<b>Trade-off ·</b> scaling horizontally charges its price: state outside the server, more pieces to operate and cost that grows with traffic. Scale answers a measured bottleneck, not decoration.",
+            "<b>Trade-off ·</b> escalar en horizontal cobra su precio: estado fuera del servidor, más piezas para operar y costo que crece con el tráfico. Escalar responde a un cuello de botella medido, no es adorno.")},
+  {cls:"s2",n:"2",
+   title:L3("Bancos de dados","Databases","Bases de datos"),
+   why:L3("Onde os dados ficam, e o que você <b>ganha e perde em leitura, escrita e consistência</b>.",
+          "Where the data lives, and what you <b>gain and lose in reads, writes and consistency</b>.",
+          "Dónde viven los datos, y qué <b>ganas y pierdes en lectura, escritura y consistencia</b>."),
+   items:[
+    L3("<b>Relacional</b> quando há transação e JOIN: pedido, pagamento e estoque precisam concordar — é a fonte da verdade do negócio.",
+       "<b>Relational</b> when there are transactions and JOINs: order, payment and stock must agree — it is the business source of truth.",
+       "<b>Relacional</b> cuando hay transacción y JOIN: pedido, pago y stock tienen que coincidir; es la fuente de verdad del negocio."),
+    L3("<b>NoSQL</b> quando a leitura é por chave e em massa: feed, histórico e sessão, com esquema que muda — modelando pelo acesso, não pela tabela.",
+       "<b>NoSQL</b> when reads are by key and massive: feed, history and session, with a changing schema — modeling by access, not by table.",
+       "<b>NoSQL</b> cuando la lectura es por clave y en masa: feed, historial y sesión, con esquema que cambia, modelando por el acceso y no por la tabla."),
+    L3("<b>Réplica de leitura</b> alivia leitura repetida; <b>sharding</b> parte a escrita entre máquinas. Cada um resolve um lado — e cobra no outro.",
+       "<b>Read replicas</b> relieve repeated reads; <b>sharding</b> splits writes across machines. Each solves one side — and charges on the other.",
+       "<b>La réplica de lectura</b> alivia la lectura repetida; el <b>sharding</b> parte la escritura entre máquinas. Cada uno resuelve un lado y cobra en el otro."),
+    L3("<b>Consistência por dado:</b> saldo pede promessa forte; curtida aceita eventual. Quem escolhe é o dado, não o banco da moda.",
+       "<b>Consistency per data item:</b> a balance demands a strong promise; a like accepts eventual. The data chooses, not the fashionable database.",
+       "<b>Consistencia por dato:</b> el saldo pide promesa fuerte; el me gusta acepta eventual. Quien elige es el dato, no la base de moda.")],
+   links:rtEpBtns(17)+rtLessonBtn(4)+rtLessonBtn(11)+rtLessonBtn(19)+rtSdBtn(3)+rtSdBtn(6)+rtSdBtn(34),
+   trioRows:[["AWS RDS","Azure SQL Database","Google Cloud SQL"],
+             ["AWS DynamoDB","Azure Cosmos DB","Google Firestore"]],
+   trade:L3("<b>Trade-off ·</b> réplica lê dado atrasado por segundos; sharding dificulta JOIN, transação e rebalanceamento. Banco escala trocando conveniência por capacidade — declare a troca.",
+            "<b>Trade-off ·</b> a replica reads data seconds behind; sharding makes JOINs, transactions and rebalancing harder. A database scales by trading convenience for capacity — declare the trade.",
+            "<b>Trade-off ·</b> la réplica lee datos con segundos de atraso; el sharding dificulta JOIN, transacción y rebalanceo. Una base escala cambiando comodidad por capacidad: declara el cambio.")},
+  {cls:"s3",n:"3",
+   title:L3("Cache","Cache","Caché"),
+   why:L3("Como <b>tirar carga do banco</b>, e o problema que vem junto: saber <b>quando o dado guardado ficou desatualizado</b>.",
+          "How to <b>take load off the database</b>, and the problem that comes with it: knowing <b>when the stored data went stale</b>.",
+          "Cómo <b>quitar carga de la base</b>, y el problema que viene junto: saber <b>cuándo el dato guardado quedó desactualizado</b>."),
+   items:[
+    L3("<b>Cache-aside:</b> a aplicação procura no cache, erra, lê do banco e guarda a resposta pronta para a próxima visita igual.",
+       "<b>Cache-aside:</b> the app looks in the cache, misses, reads from the database and stores the ready answer for the next identical visit.",
+       "<b>Cache-aside:</b> la aplicación busca en la caché, falla, lee de la base y guarda la respuesta lista para la próxima visita igual."),
+    L3("<b>TTL é o relógio da verdade:</b> preço e estoque pedem segundos; página pública aceita minutos. Sem TTL, o erro mora para sempre.",
+       "<b>TTL is the truth clock:</b> price and stock demand seconds; a public page accepts minutes. Without TTL, the mistake lives forever.",
+       "<b>El TTL es el reloj de la verdad:</b> precio y stock piden segundos; una página pública acepta minutos. Sin TTL, el error vive para siempre."),
+    L3("<b>Invalidar ao escrever</b> (apagar ou atualizar a chave) é o que separa cache de dado velho com nome bonito.",
+       "<b>Invalidating on write</b> (deleting or updating the key) is what separates a cache from stale data with a pretty name.",
+       "<b>Invalidar al escribir</b> (borrar o actualizar la clave) es lo que separa una caché de un dato viejo con nombre bonito."),
+    L3("<b>Cache não é fonte da verdade</b> e pode cair: o sistema precisa sobreviver ao cache vazio sem derrubar o banco junto (o stampede).",
+       "<b>A cache is not the source of truth</b> and it can fall: the system must survive an empty cache without taking the database down with it (the stampede).",
+       "<b>La caché no es la fuente de verdad</b> y puede caer: el sistema tiene que sobrevivir a la caché vacía sin tumbar la base con ella (el stampede)."),
+    L3("<b>CDN é cache na borda:</b> a mesma ideia, perto do usuário — foto e arquivo estático nem chegam à origem.",
+       "<b>A CDN is cache at the edge:</b> the same idea, near the user — photos and static files never reach the origin.",
+       "<b>La CDN es caché en el borde:</b> la misma idea, cerca del usuario: la foto y el archivo estático ni llegan al origen.")],
+   links:rtEpBtns(2)+rtEpBtns(43)+rtSdBtn(2)+rtLessonBtn(13)+rtSdBtn(5),
+   trioRows:[["AWS ElastiCache","Azure Cache for Redis","Google Memorystore"],
+             ["AWS CloudFront","Azure Front Door","Google Cloud CDN"]],
+   trade:L3("<b>Trade-off ·</b> cache troca frescor por velocidade: toda resposta guardada é uma promessa com prazo. Se o dado não pode atrasar, ele não entra no cache — ou entra com TTL curto e invalidação ao escrever.",
+            "<b>Trade-off ·</b> cache trades freshness for speed: every stored answer is a promise with an expiry. If data cannot lag, it does not enter the cache — or it enters with a short TTL and invalidation on write.",
+            "<b>Trade-off ·</b> la caché cambia frescura por velocidad: cada respuesta guardada es una promesa con plazo. Si el dato no puede atrasarse, no entra en la caché, o entra con TTL corto e invalidación al escribir.")},
+  {cls:"s4",n:"4",
+   title:L3("Filas","Queues","Colas"),
+   why:L3("Como <b>tirar tarefas demoradas do caminho da requisição</b>, e o que acontece <b>quando uma delas falha</b>.",
+          "How to <b>take slow tasks off the request path</b>, and what happens <b>when one of them fails</b>.",
+          "Cómo <b>sacar las tareas demoradas del camino de la petición</b>, y qué pasa <b>cuando una de ellas falla</b>."),
+   items:[
+    L3("<b>Desacoplar quem pede de quem faz:</b> o checkout registra o pedido e responde na hora; o worker processa depois, no ritmo dele.",
+       "<b>Decouple who asks from who does:</b> checkout records the order and answers at once; the worker processes it later, at its own pace.",
+       "<b>Desacoplar quien pide de quien hace:</b> el checkout registra el pedido y responde al instante; el worker lo procesa después, a su ritmo."),
+    L3("<b>Falha tem endereço:</b> retry com backoff tenta de novo sem martelar; depois do limite, a mensagem vai para a <b>DLQ</b> para ser olhada, não perdida.",
+       "<b>Failure has an address:</b> retry with backoff tries again without hammering; past the limit, the message goes to the <b>DLQ</b> to be inspected, not lost.",
+       "<b>La falla tiene dirección:</b> el retry con backoff lo intenta de nuevo sin martillar; pasado el límite, el mensaje va a la <b>DLQ</b> para ser mirado, no perdido."),
+    L3("<b>Entrega pelo menos uma vez</b> é o normal: o worker precisa ser <b>idempotente</b> — processar duas vezes não pode cobrar duas vezes.",
+       "<b>At-least-once delivery</b> is the norm: the worker must be <b>idempotent</b> — processing twice must not charge twice.",
+       "<b>La entrega al menos una vez</b> es lo normal: el worker tiene que ser <b>idempotente</b>; procesar dos veces no puede cobrar dos veces."),
+    L3("<b>Fila × pub/sub × Kafka:</b> tarefa para um worker, fato para muitos ouvintes, ou registro que se relê — três problemas, três blocos.",
+       "<b>Queue × pub/sub × Kafka:</b> a task for one worker, a fact for many listeners, or a log you replay — three problems, three blocks.",
+       "<b>Cola × pub/sub × Kafka:</b> tarea para un worker, hecho para muchos oyentes o registro que se relee: tres problemas, tres bloques.")],
+   links:rtEpBtns(58)+rtSdBtn(4)+rtSdBtn(7)+rtSdBtn(18)+rtSdBtn(17),
+   trioRows:[["AWS SQS","Azure Service Bus","Google Cloud Tasks"],
+             ["AWS EventBridge / SNS","Azure Event Grid","Google Pub/Sub"]],
+   trade:L3("<b>Trade-off ·</b> fila troca resposta imediata por resiliência: o usuário vê “processando”, e o sistema ganha consistência eventual, ordem nem sempre garantida e uma DLQ para cuidar. Quem promete na hora, não enfileira.",
+            "<b>Trade-off ·</b> a queue trades an immediate answer for resilience: the user sees “processing”, and the system gains eventual consistency, order not always guaranteed and a DLQ to tend. Whoever promises instantly does not enqueue.",
+            "<b>Trade-off ·</b> la cola cambia respuesta inmediata por resiliencia: el usuario ve “procesando”, y el sistema gana consistencia eventual, orden no siempre garantizado y una DLQ para cuidar. Quien promete al instante no encola.")}];
+  var exercises=[
+   {q:L3("1 · A página do produto em promoção recebe 100 leituras para cada escrita, e o banco chegou ao limite. O que entra primeiro — e o que não pode ser cacheado?",
+         "1 · The sale product page gets 100 reads for every write, and the database hit its limit. What goes in first — and what must not be cached?",
+         "1 · La página del producto en promoción recibe 100 lecturas por cada escritura, y la base llegó al límite. ¿Qué entra primero, y qué no puede cachearse?"),
+    sol:L3("<p><b>Motivo:</b> leitura repetida da mesma resposta é o caso clássico de <b>cache</b> (e CDN para as fotos): a primeira visita consulta o banco, as seguintes respondem da memória.</p><p><b>Custo:</b> preço e descrição podem atrasar segundos com TTL curto e invalidação ao escrever; a <b>decisão de estoque</b> não se cacheia — quem confirma a venda lê a fonte da verdade, senão vende o que não tem.</p>",
+           "<p><b>Reason:</b> repeated reads of the same answer are the classic <b>cache</b> case (plus CDN for photos): the first visit queries the database, the rest answer from memory.</p><p><b>Cost:</b> price and description may lag seconds with a short TTL and invalidation on write; the <b>stock decision</b> is never cached — whoever confirms the sale reads the source of truth, or sells what it does not have.</p>",
+           "<p><b>Motivo:</b> la lectura repetida de la misma respuesta es el caso clásico de <b>caché</b> (y CDN para las fotos): la primera visita consulta la base, las siguientes responden de memoria.</p><p><b>Costo:</b> precio y descripción pueden atrasar segundos con TTL corto e invalidación al escribir; la <b>decisión de stock</b> no se cachea: quien confirma la venta lee la fuente de verdad, o vende lo que no tiene.</p>")},
+   {q:L3("2 · Confirmar o pagamento demora segundos e o cliente pode fechar a aba no meio. Como o pedido não se perde — nem cobra duas vezes?",
+         "2 · Confirming payment takes seconds and the customer may close the tab midway. How is the order not lost — and not charged twice?",
+         "2 · Confirmar el pago demora segundos y el cliente puede cerrar la pestaña en el medio. ¿Cómo no se pierde el pedido, ni se cobra dos veces?"),
+    sol:L3("<p><b>Motivo:</b> o checkout grava o pedido, publica na <b>fila</b> e responde “processando”; um worker confirma o pagamento no ritmo dele, com retry e DLQ se o provedor cair.</p><p><b>Custo:</b> consistência eventual — o status demora a virar “pago” — e o worker precisa ser <b>idempotente</b>, com chave do pedido, porque a fila entrega pelo menos uma vez.</p>",
+           "<p><b>Reason:</b> checkout saves the order, publishes to the <b>queue</b> and answers “processing”; a worker confirms payment at its own pace, with retry and DLQ if the provider falls.</p><p><b>Cost:</b> eventual consistency — the status takes a while to become “paid” — and the worker must be <b>idempotent</b>, keyed by the order, because the queue delivers at least once.</p>",
+           "<p><b>Motivo:</b> el checkout guarda el pedido, publica en la <b>cola</b> y responde “procesando”; un worker confirma el pago a su ritmo, con retry y DLQ si el proveedor cae.</p><p><b>Costo:</b> consistencia eventual — el estado demora en volverse “pagado” — y el worker tiene que ser <b>idempotente</b>, con clave del pedido, porque la cola entrega al menos una vez.</p>")},
+   {q:L3("3 · O feed tem milhões de leituras por segundo, sempre pela chave do usuário, campos que mudam toda semana e quase nenhum JOIN. Qual banco — e o que você perde?",
+         "3 · The feed has millions of reads per second, always by user key, fields that change weekly and almost no JOINs. Which database — and what do you lose?",
+         "3 · El feed tiene millones de lecturas por segundo, siempre por la clave del usuario, campos que cambian cada semana y casi ningún JOIN. ¿Qué base, y qué pierdes?"),
+    sol:L3("<p><b>Motivo:</b> leitura massiva por chave e esquema flexível é o caso do <b>NoSQL</b> — AWS DynamoDB ⇄ Azure Cosmos DB ⇄ Google Firestore — que parte os dados por chave e escala na horizontal.</p><p><b>Custo:</b> consulta ad hoc e JOIN ficam caros ou impossíveis: o modelo nasce das perguntas que o sistema faz, e pergunta nova pode pedir tabela nova.</p>",
+           "<p><b>Reason:</b> massive reads by key with a flexible schema are the <b>NoSQL</b> case — AWS DynamoDB ⇄ Azure Cosmos DB ⇄ Google Firestore — which partitions data by key and scales horizontally.</p><p><b>Cost:</b> ad-hoc queries and JOINs become expensive or impossible: the model is born from the questions the system asks, and a new question may demand a new table.</p>",
+           "<p><b>Motivo:</b> la lectura masiva por clave y el esquema flexible son el caso del <b>NoSQL</b> — AWS DynamoDB ⇄ Azure Cosmos DB ⇄ Google Firestore — que parte los datos por clave y escala en horizontal.</p><p><b>Costo:</b> la consulta ad hoc y el JOIN se vuelven caros o imposibles: el modelo nace de las preguntas que hace el sistema, y una pregunta nueva puede pedir una tabla nueva.</p>")},
+   {q:L3("4 · Você dobrou as instâncias da aplicação e ficou mais lento: o banco estourou o limite de conexões. Qual era o gargalo — e a ordem certa de atacar?",
+         "4 · You doubled the app instances and it got slower: the database blew its connection limit. What was the bottleneck — and the right order of attack?",
+         "4 · Duplicaste las instancias de la aplicación y quedó más lento: la base explotó el límite de conexiones. ¿Cuál era el cuello de botella, y el orden correcto de ataque?"),
+    sol:L3("<p><b>Motivo:</b> o gargalo era o <b>banco</b>, não a aplicação: mais instâncias só abriram mais conexões contra o mesmo limite. Primeiro pool de conexões e cache da leitura repetida, depois réplica de leitura; sharding só quando a escrita apertar.</p><p><b>Custo:</b> réplica lê com atraso de segundos e cache pode servir dado velho — por isso cada dado declara o atraso que aceita, em vez de escalar no escuro.</p>",
+           "<p><b>Reason:</b> the bottleneck was the <b>database</b>, not the app: more instances only opened more connections against the same limit. First a connection pool and caching repeated reads, then a read replica; sharding only when writes squeeze.</p><p><b>Cost:</b> a replica reads seconds behind and a cache may serve stale data — so each data item declares the lag it accepts, instead of scaling in the dark.</p>",
+           "<p><b>Motivo:</b> el cuello de botella era la <b>base</b>, no la aplicación: más instancias solo abrieron más conexiones contra el mismo límite. Primero pool de conexiones y caché de la lectura repetida, después réplica de lectura; sharding solo cuando la escritura apriete.</p><p><b>Costo:</b> la réplica lee con segundos de atraso y la caché puede servir dato viejo: por eso cada dato declara el atraso que acepta, en vez de escalar a ciegas.</p>")},
+   {q:L3("5 · Milhões de e-mails de confirmação, e o provedor de e-mail ficou fora do ar por uma hora. O pedido pode esperar o e-mail?",
+         "5 · Millions of confirmation e-mails, and the e-mail provider was down for an hour. May the order wait for the e-mail?",
+         "5 · Millones de correos de confirmación, y el proveedor de correo estuvo caído una hora. ¿Puede el pedido esperar al correo?"),
+    sol:L3("<p><b>Motivo:</b> não pode: o pedido termina, o e-mail entra na <b>fila</b> e um worker envia com retry e backoff até o provedor voltar — a confirmação atrasa, a venda não.</p><p><b>Custo:</b> retry pode duplicar o envio, então cada e-mail carrega a chave do pedido para o worker reconhecer o repetido; o que falhar além do limite vai para a DLQ, visível, em vez de sumir.</p>",
+           "<p><b>Reason:</b> it may not: the order completes, the e-mail enters the <b>queue</b> and a worker sends with retry and backoff until the provider returns — confirmation lags, the sale does not.</p><p><b>Cost:</b> retry may duplicate the send, so each e-mail carries the order key for the worker to recognize repeats; whatever fails past the limit goes to the DLQ, visible, instead of vanishing.</p>",
+           "<p><b>Motivo:</b> no puede: el pedido termina, el correo entra en la <b>cola</b> y un worker envía con retry y backoff hasta que el proveedor vuelva: la confirmación atrasa, la venta no.</p><p><b>Costo:</b> el retry puede duplicar el envío, así que cada correo lleva la clave del pedido para que el worker reconozca el repetido; lo que falle más allá del límite va a la DLQ, visible, en vez de desaparecer.</p>")}];
+  var days=[
+   {cls:"d1",go:"rt-stage-1",
+    small:L3("Dia 1","Day 1","Día 1"),
+    title:L3("Escalabilidade e bancos de dados","Scalability and databases","Escalabilidad y bases de datos"),
+    desc:L3("Por que o sistema falha quando cresce, e onde o dado mora: leitura, escrita e consistência.",
+            "Why the system fails as it grows, and where data lives: reads, writes and consistency.",
+            "Por qué el sistema falla cuando crece, y dónde vive el dato: lectura, escritura y consistencia.")},
+   {cls:"d2",go:"rt-stage-3",
+    small:L3("Dia 2","Day 2","Día 2"),
+    title:L3("Cache e filas","Cache and queues","Caché y colas"),
+    desc:L3("Tirar carga do banco sem servir dado velho, e tirar a tarefa demorada do caminho da requisição.",
+            "Take load off the database without serving stale data, and take slow tasks off the request path.",
+            "Quitar carga de la base sin servir dato viejo, y sacar la tarea demorada del camino de la petición.")},
+   {cls:"d3",go:"rt-stage-5",
+    small:L3("Dia 3","Day 3","Día 3"),
+    title:L3("Exercícios com solução","Exercises with solutions","Ejercicios con solución"),
+    desc:L3("Só agora. Em cada decisão, você já sabe dizer o motivo e o custo.",
+            "Only now. In every decision, you can already state the reason and the cost.",
+            "Solo ahora. En cada decisión, ya sabes decir el motivo y el costo.")}];
+  root.innerHTML=
+   '<div class="rt-hero"><span class="pill green">'+
+   L3("Pasta · Fundamentos de Escala · roteiro em 3 dias","Folder · Scale Foundations · 3-day study plan","Carpeta · Fundamentos de Escala · plan en 3 días")+'</span>'+
+   '<h1>'+L3('Escalabilidade, <span class="a">banco</span>, <span class="z">cache</span> e <span class="g">filas</span> — nesta ordem.',
+             'Scalability, <span class="a">database</span>, <span class="z">cache</span> and <span class="g">queues</span> — in this order.',
+             'Escalabilidad, <span class="a">base</span>, <span class="z">caché</span> y <span class="g">colas</span>, en este orden.')+'</h1>'+
+   '<p>'+L3("System design não se estuda pela peça mais famosa, e sim pela <b>ordem em que o problema aparece</b>: primeiro o sistema falha ao crescer, depois o dado precisa morar em algum lugar, e só então cache e fila entram — cada um com o problema que traz junto. Cada etapa abre as lições que já moram no Rosetta Cloud, com o bloco nas <b>três nuvens</b> e o <b>trade-off declarado</b>.",
+            "System design is not studied by its most famous piece, but by the <b>order in which the problem appears</b>: first the system fails as it grows, then data must live somewhere, and only then do cache and queues enter — each with the problem it brings along. Every stage opens the lessons that already live in Rosetta Cloud, with the block in the <b>three clouds</b> and the <b>trade-off declared</b>.",
+            "System design no se estudia por la pieza más famosa, sino por el <b>orden en que aparece el problema</b>: primero el sistema falla al crecer, después el dato tiene que vivir en algún lugar, y solo entonces entran la caché y la cola, cada una con el problema que trae junto. Cada etapa abre las lecciones que ya viven en Rosetta Cloud, con el bloque en las <b>tres nubes</b> y el <b>trade-off declarado</b>.")+'</p></div>'+
+   '<div class="rt-days">'+days.map(function(d){
+     return '<button type="button" class="rt-day '+d.cls+'" data-rt-go="'+d.go+'"><small>'+d.small+'</small><b>'+d.title+'</b><span>'+d.desc+'</span><span class="go">'+
+       L3("Começar →","Start →","Empezar →")+'</span></button>';
+   }).join("")+'</div>'+
+   stages.map(function(s){
+     return '<article class="rt-stage '+s.cls+'" id="rt-stage-'+s.n+'">'+
+      '<div class="rt-stage-head"><span class="rt-num" aria-hidden="true">'+s.n+'</span><div><h2>'+s.title+'</h2><p>'+s.why+'</p></div></div>'+
+      '<div class="rt-cols"><div><p class="rt-sub">'+know+'</p><ul class="rt-know">'+
+      s.items.map(function(it){return '<li><span>'+it+'</span></li>'}).join("")+
+      '</ul></div><div><p class="rt-sub">'+open+'</p><div class="rt-links">'+s.links+'</div>'+
+      '<p class="rt-sub">'+trio+'</p>'+rtTrio(s.trioRows)+'</div></div>'+
+      '<div class="rt-trade">'+s.trade+'</div></article>';
+   }).join("")+
+   '<article class="rt-stage s5" id="rt-stage-5">'+
+   '<div class="rt-stage-head"><span class="rt-num" aria-hidden="true">5</span><div><h2>'+
+   L3("Exercícios com solução","Exercises with solutions","Ejercicios con solución")+'</h2><p>'+
+   L3("Só agora — e de propósito. Em cada decisão do exercício, você já sabe dizer <b>o motivo e o custo</b>: responda em voz alta antes de abrir a solução.",
+      "Only now — and on purpose. In every exercise decision, you can already state <b>the reason and the cost</b>: answer out loud before opening the solution.",
+      "Solo ahora, y a propósito. En cada decisión del ejercicio, ya sabes decir <b>el motivo y el costo</b>: responde en voz alta antes de abrir la solución.")+
+   '</p></div></div>'+
+   exercises.map(function(e){
+     return '<details class="rt-ex"><summary><span>'+e.q+'</span><span class="chev" aria-hidden="true">›</span></summary><div class="sol">'+e.sol+'</div></details>';
+   }).join("")+
+   '<p class="rt-sub" style="margin-top:18px">'+L3("Vídeo e áudio do exercício clássico","Video and audio of the classic exercise","Video y audio del ejercicio clásico")+'</p><div class="rt-links">'+rtEpBtns(38)+'</div>'+
+   '<div class="rt-practice">'+
+   '<button type="button" data-rel="view:desafios">'+L3("Desafios de arquitetura →","Architecture challenges →","Desafíos de arquitectura →")+'</button>'+
+   '<button type="button" data-rel="view:quiz">'+L3("Quiz de equivalências →","Equivalence quiz →","Quiz de equivalencias →")+'</button>'+
+   '<button type="button" data-rel="view:entrevista">'+L3("Modo entrevista →","Interview mode →","Modo entrevista →")+'</button>'+
+   '</div>'+
+   '<div class="rt-trade">'+L3("<b>Como saber que terminou ·</b> diante de um sistema novo, você pergunta nesta ordem: onde ele falha ao crescer, onde o dado mora, o que pode ser cacheado e o que pode esperar na fila — e declara o custo de cada resposta.",
+      "<b>How to know you are done ·</b> facing a new system, you ask in this order: where does it fail as it grows, where does data live, what may be cached and what may wait in a queue — and you declare the cost of each answer.",
+      "<b>Cómo saber que terminaste ·</b> ante un sistema nuevo, preguntas en este orden: dónde falla al crecer, dónde vive el dato, qué puede cachearse y qué puede esperar en la cola, y declaras el costo de cada respuesta.")+'</div></article>';
+  root.querySelectorAll("[data-rt-go]").forEach(function(b){
+    b.addEventListener("click",function(){
+      scrollToSubject(document.getElementById(b.dataset.rtGo));
+    });
+  });
+}
+function renderHomeRoteiro(){
+  var box=$("hm-roteiro");if(!box)return;
+  var names=[L3("1 · Escalabilidade","1 · Scalability","1 · Escalabilidad"),
+             L3("2 · Bancos de dados","2 · Databases","2 · Bases de datos"),
+             L3("3 · Cache","3 · Cache","3 · Caché"),
+             L3("4 · Filas","4 · Queues","4 · Colas"),
+             L3("5 · Exercícios com solução","5 · Exercises with solutions","5 · Ejercicios con solución")];
+  box.innerHTML='<span class="pill green">'+
+    L3("Pasta · Fundamentos de Escala","Folder · Scale Foundations","Carpeta · Fundamentos de Escala")+'</span><h2>'+
+    L3("Escalabilidade, banco, cache e filas — nesta ordem",
+       "Scalability, database, cache and queues — in this order",
+       "Escalabilidad, base, caché y colas, en este orden")+'</h2><p>'+
+    L3("Com 3 dias de folga: <b>escalabilidade e bancos</b> no primeiro, <b>cache e filas</b> no segundo, <b>exercícios</b> no terceiro. Sem escalabilidade, cache e fila viram peças que você encaixa sem saber por quê — por isso a ordem é o conteúdo, e cada etapa abre as lições do Rosetta Cloud com o bloco nas três nuvens e o trade-off declarado.",
+       "With 3 days off: <b>scalability and databases</b> on the first, <b>cache and queues</b> on the second, <b>exercises</b> on the third. Without scalability, cache and queues become pieces you slot in without knowing why — so the order is the content, and every stage opens Rosetta Cloud lessons with the block in the three clouds and the trade-off declared.",
+       "Con 3 días libres: <b>escalabilidad y bases</b> el primero, <b>caché y colas</b> el segundo, <b>ejercicios</b> el tercero. Sin escalabilidad, la caché y la cola se vuelven piezas que encajas sin saber por qué: por eso el orden es el contenido, y cada etapa abre las lecciones de Rosetta Cloud con el bloque en las tres nubes y el trade-off declarado.")+
+    '</p><div class="hm-eda-links">'+names.map(function(n){
+      return '<button type="button" data-rel="view:roteiro">'+esc(n)+' →</button>';
+    }).join("")+'</div>';
+}
+
 function renderHomeEda(){
   var box=$("hm-eda");if(!box)return;
   var subs=[0,1,2,3,4].map(function(si){
