@@ -1,9 +1,10 @@
-/* Rosetta Cloud — dados (v2.86). Script clássico carregado antes do script principal do index.html; define os mesmos globais de antes, sem módulos/framework/backend. */
+/* Rosetta Cloud — dados (v2.87). Script clássico carregado antes do script principal do index.html; define os mesmos globais de antes, sem módulos/framework/backend. */
 var AREAS={
   inicio:{label:"Início",items:[
     {view:"inicio",label:"O projeto"}]},
   aprender:{label:"Aprender",items:[
     {view:"curso",label:"Curso"},
+    {view:"roteiro",label:"Fundamentos de Escala"},
     {view:"aprender",label:"Serviços equivalentes"},
     {view:"animacao",label:"Animação AWS EKS ⇄ Azure AKS"},
     {view:"systemdesign",label:"Bônus: System Design"}]},
@@ -186,6 +187,7 @@ var CAST_GROUPS=[
  {label:["System design e sistemas distribuídos",
          "System design and distributed systems",
          "System design y sistemas distribuidos"],eps:[2,7]},
+ {label:["Fundamentos de Escala","Scale Foundations","Fundamentos de Escala"],eps:[29,17,2,58,38],fundamentos:true},
  {label:["Padrões de microsserviços · Entrada e fronteira",
           "Microservices patterns · Entry and boundary",
           "Patrones de microservicios · Entrada y frontera"],eps:[16]},
@@ -227,6 +229,12 @@ var MODULES=[
    {type:"lesson",i:5,title:"AWS VPC ⇄ Azure VNet — rede privada virtual",meta:"Serviço ⇄ · 5 passos"}]},
  {name:"Bônus · Fundamentos",color:"#d9b380",bonus:true,desc:"system design aplicado: como uma requisição viaja, antes de qualquer otimização",items:[
    {type:"sd",i:0,title:"Como uma requisição viaja",meta:"Bônus · 8 min"}]},
+ {name:"Fundamentos de Escala",color:"#7fb069",bonus:true,fundamentos:true,desc:"a pasta única do roteiro em 3 dias: escalabilidade, bancos de dados, cache e filas — nesta ordem — e os exercícios com solução, cada assunto com vídeo e áudio",items:[
+   {type:"roteiro",i:1,ref:true,title:"1 · Escalabilidade",meta:"Fundamentos de Escala · dia 1"},
+   {type:"roteiro",i:2,ref:true,title:"2 · Bancos de dados",meta:"Fundamentos de Escala · dia 1"},
+   {type:"roteiro",i:3,ref:true,title:"3 · Cache",meta:"Fundamentos de Escala · dia 2"},
+   {type:"roteiro",i:4,ref:true,title:"4 · Filas",meta:"Fundamentos de Escala · dia 2"},
+   {type:"roteiro",i:5,ref:true,title:"5 · Exercícios com solução",meta:"Fundamentos de Escala · dia 3"}]},
  {name:"Bônus · Escala e balanceamento",color:"#7fb069",bonus:true,desc:"balanceamento de carga, cache e CDN: atender mais gente sem um servidor maior",items:[
    {type:"sd",i:1,title:"Balanceamento de carga",meta:"Bônus · 7 min"},
    {type:"sd",i:2,title:"Cache: não pergunte duas vezes",meta:"Bônus · 8 min"},
