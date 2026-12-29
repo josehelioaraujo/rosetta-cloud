@@ -25,7 +25,7 @@ const manifest = JSON.parse(
 fs.mkdirSync(outDir, { recursive: true });
 fs.copyFileSync(path.join(root, "index.html"), path.join(root, "dist", "index.html"));
 fs.mkdirSync(path.join(root, "dist", "assets"), { recursive: true });
-for (const f of ["app-parte1.js", "app-parte2.js"]) {
+for (const f of ["app-parte1.js", "app-parte2.js", "app-parte3.js"]) {
   fs.copyFileSync(path.join(root, "assets", f), path.join(root, "dist", "assets", f));
 }
 

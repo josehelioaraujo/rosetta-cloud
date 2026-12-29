@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
-<title>Rosetta War Room — simulações de crise em Payments, Varejo, Saúde, Logística, Banco, Seguros, Imóveis, Investimentos, Delivery, Locadora de carros, Mensageria, Locadora de motos, Plano de saúde, Academia, Contabilidade online, Hospedagem, Educação, Corridas, Energia solar, Monitoramento de segurança , Laboratórios, Administração hospitalar e Telecom</title>
+<title>Rosetta War Room — simulações de crise em Payments, Varejo, Saúde, Logística, Banco, Seguros, Imóveis, Investimentos, Delivery, Locadora de carros, Mensageria, Locadora de motos, Plano de saúde, Academia, Contabilidade online, Hospedagem, Educação, Corridas, Energia solar, Monitoramento de segurança , Laboratórios, Administração hospitalar, Telecom, Venda de ingressos, Streaming, Farmácia, Aviação e Energia elétrica</title>
 <meta name="author" content="Hélio Andrade">
-<meta name="description" content="Rosetta War Room: simulações educacionais de war room por indústria — Payments, Varejo, Saúde, Logística, Banco, Seguros, Imóveis, Investimentos, Delivery, Locadora de carros, Mensageria, Locadora de motos, Plano de saúde, Academia, Contabilidade online, Hospedagem, Educação, Corridas, Energia solar, Monitoramento de segurança , Laboratórios, Administração hospitalar e Telecom: 460 cenários jogáveis com vídeo em PT/EN/ES. Alerta, investigação, hipóteses, evidências, causa raiz, mitigação, postmortem, score e trade-offs — com Dev, SRE, Plataforma, Negócios, Suporte, Segurança, Comunicação e o cliente na sala.">
+<meta name="description" content="Rosetta War Room: simulações educacionais de war room por indústria — Payments, Varejo, Saúde, Logística, Banco, Seguros, Imóveis, Investimentos, Delivery, Locadora de carros, Mensageria, Locadora de motos, Plano de saúde, Academia, Contabilidade online, Hospedagem, Educação, Corridas, Energia solar, Monitoramento de segurança , Laboratórios, Administração hospitalar, Telecom, Venda de ingressos, Streaming, Farmácia, Aviação e Energia elétrica: 560 cenários jogáveis com vídeo em PT/EN/ES. Alerta, investigação, hipóteses, evidências, causa raiz, mitigação, postmortem, score e trade-offs — com Dev, SRE, Plataforma, Negócios, Suporte, Segurança, Comunicação e o cliente na sala.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -556,6 +556,36 @@ body.vc-expanded-open{overflow:hidden}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
 .chip{border:1.5px dashed var(--line);border-radius:99px;padding:8px 14px;font-weight:700;font-size:14px;color:var(--muted);background:var(--card)}
 
+/* tela resumida: só nomes; clicar exibe a descrição */
+.ind-names{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 6px}
+.ind-name{border:1.5px solid var(--line);background:var(--card);border-radius:99px;
+  padding:8px 15px;font-weight:800;font-size:14.5px;min-height:40px;color:var(--ink)}
+.ind-name:hover{border-color:var(--ink)}
+.ind-name[aria-expanded="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+[data-theme="dark"] .ind-name[aria-expanded="true"]{color:#0e1a15}
+.ind-panel{margin-top:10px;background:var(--card);border:1.5px solid var(--ink);
+  border-radius:15px;padding:16px;box-shadow:var(--shadow)}
+.ind-panel h3{margin:0 0 10px;font-size:18px;letter-spacing:-.015em}
+.ind-scen-names{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px}
+.ind-scen-name{display:flex;align-items:center;gap:9px;width:100%;text-align:left;background:none;
+  border:0;border-radius:9px;padding:9px 10px;font-size:14.5px;font-weight:700;line-height:1.35;min-height:42px;color:var(--ink)}
+.ind-scen-name:hover{background:var(--paper2)}
+.ind-scen-name[aria-expanded="true"]{background:var(--teal-bg);color:var(--teal-dark)}
+.ind-scen-name .mini{font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:var(--muted);flex:none}
+.ind-desc{margin-top:12px;background:var(--paper2);border-radius:12px;padding:14px 16px}
+.ind-desc b{display:block;font-size:16px;margin-bottom:5px}
+.ind-desc p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.55}
+.ind-desc .actions{display:flex;gap:16px;flex-wrap:wrap;margin-top:8px}
+.ind-desc .actions a{font-weight:800;text-decoration:none;padding:8px 0}
+.card-head{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:none;
+  border:0;padding:2px 0;font:inherit;color:var(--ink);min-height:44px}
+.card-head .card-num{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--muted);flex:none}
+.card-head .card-name{font-weight:850;font-size:16.5px;line-height:1.3;letter-spacing:-.01em;flex:1;min-width:0}
+.card-head .chev{margin-left:auto}
+.card-body{display:flex;flex-direction:column;gap:8px}
+.card-body p{margin:0;color:var(--muted);font-size:14px;line-height:1.55}
+@media (max-width:720px){.ind-scen-names{grid-template-columns:1fr}}
+
 /* pattern: scenario types, decision pattern, room organization */
 .pattern-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
 .pattern-block{background:var(--card);border:1.5px solid var(--line);border-radius:15px;padding:18px}
@@ -671,16 +701,17 @@ footer a{font-weight:700;padding:6px 0}
         <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">GitHub</a>
         <a href="https://www.linkedin.com/in/helio-andrade-b8b5517" target="_blank" rel="noopener">LinkedIn</a>
       </div>
-      <div class="ver">Rosetta War Room · v3.9</div>
+      <div class="ver">Rosetta War Room · v4.4</div>
     </div>
   </div>
 </aside>
 <main class="wrap">
   <div class="hero">
     <div>
-      <span class="tag red" data-i18n="heroTag">Payments + Varejo + Saúde + Logística + Banco + Seguros + Imóveis + Investimentos + Delivery + Locadora de carros + Mensageria + Locadora de motos + Plano de saúde + Academia + Contabilidade online + Hospedagem + Educação + Corridas + Energia solar + Monitoramento de segurança + Laboratórios + Administração hospitalar + Telecom · 460 cenários jogáveis · SEV-1 simulado</span>
+      <span class="tag red" data-i18n="heroTag">28 indústrias · 560 cenários jogáveis · SEV-1 simulado</span>
       <h1 data-i18n-html="heroTitle">Quando o sistema <span class="r">cai</span>, quem resolve — e <span class="t">em quanto tempo</span>?</h1>
-      <p data-i18n-html="heroText">A <b>Rosetta War Room</b> simula salas de crise por indústria: alerta, investigação, hipóteses, evidências, causa raiz, mitigação e postmortem. Você decide sob pressão, com <b>Dev, SRE, Plataforma, Negócios, Suporte, Segurança, Comunicação e o cliente</b> na sala — e cada decisão tem score e trade-offs.</p>
+      <p data-i18n-html="heroText">A <b>Rosetta War Room</b> simula salas de crise por indústria: alerta, investigação, hipóteses, evidências, causa raiz, mitigação e postmortem. São <b>560 cenários em vinte e oito indústrias</b>, cada um com <b>lição jogável e vídeo</b> de Rose e Peter, e a sala completa: <b>Dev, SRE, Plataforma, Negócios, Suporte, Segurança, Comunicação e o cliente</b>. Cada decisão tem score e trade-offs. Toque numa indústria para ver os cenários; toque num cenário para ver a descrição.</p>
+      <div id="heroIndustries"></div>
       <div class="cta">
         <a class="btn" href="#simulacao" data-i18n="heroCta1">Entrar na war room</a>
         <a class="btn ghost" href="#video" data-i18n="heroCta2">Assistir ao vídeo simulado</a>
@@ -801,9 +832,9 @@ footer a{font-weight:700;padding:6px 0}
   </section>
 
   <section id="cenarios">
-    <span class="tag grey" data-i18n="scenTag">Payments 20 + Varejo 20 + Saúde 20 + Logística 20 + Banco 20 + Seguros 20 + Imóveis 20 + Investimentos 20 + Delivery 20 + Locadora de carros 20 + Mensageria 20 + Locadora de motos 20 + Plano de saúde 20 + Academia 20 + Contabilidade online 20 + Hospedagem 20 + Educação 20 + Corridas 20 + Energia solar 20 + Monitoramento de segurança 20 + Laboratórios 20 + Administração hospitalar 20 + Telecom 20 · 460 cenários</span>
+    <span class="tag grey" data-i18n="scenTag">28 indústrias × 20 cenários · 560 no total</span>
     <h2 data-i18n="scenTitle">Cenários jogáveis</h2>
-    <p class="lead" data-i18n="scenLead">O piloto é o Pix duplicado. A temporada segue pelos clássicos de uma operação de pagamentos — e depois muda de indústria.</p>
+    <p class="lead" data-i18n="scenLead">Vinte e oito temporadas no ar, cada cenário com lição jogável e vídeo narrado por Rose e Peter. Toque num nome para ver a descrição.</p>
     <div class="cards" id="scenCards"></div>
     <div class="chips" id="industries"></div>
   </section>
@@ -824,7 +855,7 @@ footer a{font-weight:700;padding:6px 0}
       <a href="https://rosetta-book.vercel.app/" target="_blank" rel="noopener">Rosetta Book</a>
     </div>
     <div class="changelog">
-      <h3><span data-i18n="changelogTitle">Changelog</span> · v3.9</h3>
+      <h3><span data-i18n="changelogTitle">Changelog</span> · v4.4</h3>
       <ul data-i18n-html="changelogList"></ul>
     </div>
     <p><span data-i18n="discText2">Conteúdo educacional: cenários, empresas, pessoas e registros fictícios, criados para estudo de investigação e decisão sob pressão.</span></p>
@@ -833,5 +864,6 @@ footer a{font-weight:700;padding:6px 0}
 </div>
 <script src="assets/app-parte1.js"></script>
 <script src="assets/app-parte2.js"></script>
+<script src="assets/app-parte3.js"></script>
 </body>
 </html>
