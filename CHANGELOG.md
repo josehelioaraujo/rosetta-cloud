@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.93] — 2026-12-30
+
+### Added
+- Rosetta Cast episodes **T1·E74 DR e backup**, **T1·E75 FinOps**, **T1·E76 Segurança nas três nuvens**, **T1·E77 Dados**, **T1·E78 API** and **T1·E79 Performance**, in audio and video with Rose and Peter in PT-BR, EN, and ES, each with the piece for every role on AWS, Azure, and Google Cloud, honest no-native-equivalent notes, interview cheat sheet and **Trade-offs** section. Equivalences 59–64 added (backup/DR, FinOps, network firewall, data pipelines, managed GraphQL, cost/performance recommender). Links to the separate Tabela Periódica Cloud and Mapa das Equivalências sites in Resumos. Season 1 now has 79 episodes; 64 equivalences and 201 lessons.
+
 ## [2.87] — 2026-12-27
 
 ### Added

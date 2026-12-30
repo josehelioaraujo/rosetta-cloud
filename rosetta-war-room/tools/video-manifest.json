@@ -79,9 +79,89 @@
   "sha256": "9d4211c378bfe6fdf6bd73302d0f84c59c2248091497763cbffcc6276e56bac4",
   "size": 316708
  },
+ "en-agbomba-full.mp4": {
+  "sha256": "200a850b90fd8852a8cd70ff9925e6b848f3eec0b39ab5534ddef847f4b8dffa",
+  "size": 325213
+ },
+ "en-agcaixa-full.mp4": {
+  "sha256": "4cc9d1855498fae861ef9f0b0c59206aa9d52378177fa2d73dd8d3f83cceb3f2",
+  "size": 356926
+ },
+ "en-agcloro-full.mp4": {
+  "sha256": "6a9f7c3c3575c3adc81f39a215dce6ee2d1f7f376895b3f87dd10458700df220",
+  "size": 338522
+ },
+ "en-agconta-full.mp4": {
+  "sha256": "61c13d577ede4ab300e3fb98a7b38d6e7bac9d2cac6de6543ffb0c40a3edcf78",
+  "size": 389427
+ },
+ "en-agcontaminacao-full.mp4": {
+  "sha256": "f441af7a5396c27fefb4213a1690f89c94501524afcef64639f1a49d9d833d71",
+  "size": 384119
+ },
+ "en-agcorte-full.mp4": {
+  "sha256": "44848722d46df582a09ed234184f58429bc5f99db961fbcf0489c55e688b75cc",
+  "size": 345522
+ },
+ "en-agenchente-full.mp4": {
+  "sha256": "92d1d696a896b9138e872794cc9cd8d59c99f3ef6a7d16c4d011d04ecc88120c",
+  "size": 344503
+ },
  "en-agendamento-full.mp4": {
   "sha256": "63c8b3d03b090e76279cad9ac109fefe5d14fbfe7835f59c281ebd41aa1792c2",
   "size": 364216
+ },
+ "en-agesgoto-full.mp4": {
+  "sha256": "bef30e5bea2a45265162389f4ce66cf025bdd8cc710773461bff23f91f326e6c",
+  "size": 360111
+ },
+ "en-agfatura-full.mp4": {
+  "sha256": "83aed1731f9db09c6b9ace6e7b86d3233bb41ccb1a976feef7efe799eaf49835",
+  "size": 326388
+ },
+ "en-aghidrometro-full.mp4": {
+  "sha256": "5dde21fa2ef2b6182479921df279c358e8c96b38888cfbfb6321ec17924a0c5a",
+  "size": 360347
+ },
+ "en-agligacao-full.mp4": {
+  "sha256": "e34f6af9e921c6e29878ba882ed2085a5b73e0b9a42e22018f4c83c62c129579",
+  "size": 351093
+ },
+ "en-agmapa-full.mp4": {
+  "sha256": "995bd0cd502cd6ec9b90a1d60d399d5b69c2557fbaf1040a69cc983ace2cfa0d",
+  "size": 361821
+ },
+ "en-agobra-full.mp4": {
+  "sha256": "874a2878d288f34757fa5fc73c2232297c56386cf1e946b74576705688532529",
+  "size": 351026
+ },
+ "en-agpipa-full.mp4": {
+  "sha256": "9ebd32fa9579953ca1ba1bf4d438bded53a7b81d756eceaebbcaec87ef5d964c",
+  "size": 362279
+ },
+ "en-agpressao-full.mp4": {
+  "sha256": "db196183c3c024bf7d6cf030c130544155513469f8cb93805ecc257e36dd2971",
+  "size": 369812
+ },
+ "en-agrio-full.mp4": {
+  "sha256": "c327ff043a9132e20a6df0caa8b27e5fb35d6ae225a2b629c82f5bf1cd736c80",
+  "size": 358870
+ },
+ "en-agrodizio-full.mp4": {
+  "sha256": "fa5eeb6417a0d7a951b6b3d68d301089ff78c3dc7f634e074c28a18edb5f2336",
+  "size": 347752
+ },
+ "en-agsensor-full.mp4": {
+  "sha256": "2b06cd77ccb43d7c5bea5971a71f5281ee67126f067c495ce1f15d5e4f58f35c",
+  "size": 328761
+ },
+ "en-agtarifa-full.mp4": {
+  "sha256": "8f0f36ae7b106101a378aa4c36881dd0f4b12e1c897e1e79032ea1a89c6a8af4",
+  "size": 346828
+ },
+ "en-agvazamento-full.mp4": {
+  "sha256": "928eabbd82bc41bfee7163bbd223715dc79b5a310935c478c79ca76734d679c8",
+  "size": 390185
  },
  "en-ahacreditacao-full.mp4": {
   "sha256": "fb1841b9be6946dd631e92cbb70768d211af9ad64cb54a43b9021e3cca60435a",
@@ -410,6 +490,86 @@
  "en-cirurgia-full.mp4": {
   "sha256": "f975f8fe55ba496b7b8694a4fc0743856f1b393805be51b5a70c366f97d47c20",
   "size": 338873
+ },
+ "en-cobandaime-full.mp4": {
+  "sha256": "6f2ece8ce7fc333cab8d8ff277ec29a2367ac0f4aac1abc051edcc4f84c5fb8b",
+  "size": 381790
+ },
+ "en-cobatraso-full.mp4": {
+  "sha256": "c5d95337d4443ebefbd92193568d7038480ead6bcc43b435debe479e8da23fbf",
+  "size": 376039
+ },
+ "en-cobchuva-full.mp4": {
+  "sha256": "718914b4d20b22b85c268de15d5b9ba2c7f743b0c9acc2f48cc7cbf39364cab3",
+  "size": 331680
+ },
+ "en-cobconcreto-full.mp4": {
+  "sha256": "db177403c2a744c73f716fc4e678e2e775ad52f0221eda9ee4a89776f1aa2f61",
+  "size": 348628
+ },
+ "en-cobcusto-full.mp4": {
+  "sha256": "fd7ece76bed571b2940224bc4040fdf2d6413d79c95b5978a1f1ab3aa0f9d5f1",
+  "size": 348723
+ },
+ "en-cobdiario-full.mp4": {
+  "sha256": "9beaf69864bb053e548276af92c7c7e1c200f9f0fc1cc2ccdc5c26a6a803b9eb",
+  "size": 344638
+ },
+ "en-cobdistrato-full.mp4": {
+  "sha256": "aa18df6e9b52c818d6678f0cc61c9bc8093264e539efa63bbcd9b6366ce240bb",
+  "size": 355851
+ },
+ "en-cobelevador-full.mp4": {
+  "sha256": "273902684ed4f56f3fe98f517a482ea901b8361c4e2f5909e7e9b03ca049645b",
+  "size": 327977
+ },
+ "en-cobembargo-full.mp4": {
+  "sha256": "ba1b47e0fb98ac59844f056070d58a489a7bf501b332b8cfd92d377407afcc1f",
+  "size": 336082
+ },
+ "en-cobenergia-full.mp4": {
+  "sha256": "55ce3455030113ed154b325e58d96ada4de4203dd5a0e9537ff6c208a8f96668",
+  "size": 339515
+ },
+ "en-cobfissura-full.mp4": {
+  "sha256": "c007f1cb3553c779637c35c1de1bf3e813a866189ba809b64dbf91922caf2a6c",
+  "size": 392785
+ },
+ "en-cobfurto-full.mp4": {
+  "sha256": "63e9a4df1e41266f12533b1c24da5ec5aca5e2dd937edb9aa85618ad99220ef4",
+  "size": 328421
+ },
+ "en-cobgreve-full.mp4": {
+  "sha256": "2dcfab76753f5eec6e089d3b5e10f9c7bfb665d09a2ebb3223b695e08b09c0b5",
+  "size": 339771
+ },
+ "en-cobgrua-full.mp4": {
+  "sha256": "7e95283ac4b266b3081457bc472029fdce46456d2e2ddb40f7439fbccb4ee660",
+  "size": 354622
+ },
+ "en-cobincendio-full.mp4": {
+  "sha256": "02bdfe45c6a8b10e1654fe00a980ea25fc956e50790c185c1b374f08132639b5",
+  "size": 355575
+ },
+ "en-cobmaterial-full.mp4": {
+  "sha256": "aa0a2a88566aa4fabef20322f6b3cccaaea17b73a93a5f01815be19de9b6c122",
+  "size": 338866
+ },
+ "en-cobprojeto-full.mp4": {
+  "sha256": "9b73a7b1e38058dd8243e55589dede79e0b5f8160633ab60eac5549cdfaf75a8",
+  "size": 327652
+ },
+ "en-cobvazamento-full.mp4": {
+  "sha256": "0713e0c615be1f8c00f6929d7fb89bf33cae73e9cd7574cd085b395c99880e37",
+  "size": 345329
+ },
+ "en-cobvistoria-full.mp4": {
+  "sha256": "be85aa1fbfd0e6dc05f382fcc75edd8a2c9ee8859db4206a79249ca1b97b58f7",
+  "size": 342927
+ },
+ "en-cobvizinho-full.mp4": {
+  "sha256": "b9aa9db950b182508eb58581475daa944462b714c78cd21621c515d4afe0aca1",
+  "size": 362441
  },
  "en-coleta-full.mp4": {
   "sha256": "7a03e770f1a1a2c04c19ce3e750a37da86286f15a8ed5ad4ffe7e1393cf57b8a",
@@ -979,6 +1139,166 @@
   "sha256": "31c99c211efea62d5e7cedf02808f0500c0b60db4ad7f82e644c683c655a55f9",
   "size": 325395
  },
+ "en-gmban-full.mp4": {
+  "sha256": "780c80495d9b632a05147658240829075f633def16aa770c05bb72005b678b84",
+  "size": 315600
+ },
+ "en-gmbot-full.mp4": {
+  "sha256": "3be6ef0cfa7a1875efd3a5e4f311a013e662de3029be51331bf8edf762fef9d4",
+  "size": 281955
+ },
+ "en-gmcheat-full.mp4": {
+  "sha256": "5e52647a7c7ed4d88c4f6ac00a89e303224d1b0324174a0075a8c7bd07ac7eb6",
+  "size": 307708
+ },
+ "en-gmconta-full.mp4": {
+  "sha256": "47d55bceacd36f6a4a4a3ce1813fb508323cef9d6176d4d932efe36b75241e13",
+  "size": 290069
+ },
+ "en-gmdados-full.mp4": {
+  "sha256": "770b99c0e7566a738598609ede33b0a97fcab7a5bd8361bdb73815cc0938f562",
+  "size": 281845
+ },
+ "en-gmevento-full.mp4": {
+  "sha256": "ea1ad381a18b536ab4e3adf92125b44d626192f50b24f471a4984f86519a66ae",
+  "size": 260464
+ },
+ "en-gmfila-full.mp4": {
+  "sha256": "2ff1fad7e4e531087394243d14f23143aaedc65b11c57fb1954c044c52186d74",
+  "size": 265820
+ },
+ "en-gmfinal-full.mp4": {
+  "sha256": "ea4dfe65c488f6d63ae166a4c2852398e3422727313629a45c9d263a10c7e891",
+  "size": 255782
+ },
+ "en-gmitem-full.mp4": {
+  "sha256": "f9cbbb8fa738306e62dbac60b47124f60acc28667c05397132f30209827dd807",
+  "size": 303551
+ },
+ "en-gmlag-full.mp4": {
+  "sha256": "90ac9366705375a04368ba6ae43c9475e5a1ac843b6a79f5aee46e5421387a6d",
+  "size": 292406
+ },
+ "en-gmloja-full.mp4": {
+  "sha256": "27c2f495156d29ce54eae0dd518211ed6c7a0f0b8e5354ebd974638b7f917bd7",
+  "size": 293229
+ },
+ "en-gmmanutencao-full.mp4": {
+  "sha256": "b73afa530bd419cbbae8741a8d86515a420dce855a2c5eccc33c70a517aab2d1",
+  "size": 260648
+ },
+ "en-gmmatch-full.mp4": {
+  "sha256": "56b2fa616b0d83759c47584a0157f01b289585a72d79b5f726ca87e26b4a0597",
+  "size": 257498
+ },
+ "en-gmmenor-full.mp4": {
+  "sha256": "24a5cd1b11b372e689eb256ca8a2fa942809d73498225952d3a7542c2dad5974",
+  "size": 293405
+ },
+ "en-gmpatch-full.mp4": {
+  "sha256": "7f56d3568f3a9471f252eb2fe61a9dfafb05a9e0abfc13326f3d079305de9b0a",
+  "size": 286224
+ },
+ "en-gmpreco-full.mp4": {
+  "sha256": "f152b74849adc105118cb59f8a687a1951f374706aedc8310278b526c626e37d",
+  "size": 273559
+ },
+ "en-gmsave-full.mp4": {
+  "sha256": "345f5b3227d31951474bb0955a7b723a5bf535426cea285e191b2f2d512a238c",
+  "size": 279471
+ },
+ "en-gmservidor-full.mp4": {
+  "sha256": "5e40c7e1ea752269a744e66037ea28213e2a78b18145d83a60837b18c22c0f48",
+  "size": 359286
+ },
+ "en-gmstreamer-full.mp4": {
+  "sha256": "ebe476dd646c6d5bb4b5ac39be031fb7460337df459bfc9e51a341f19cc22551",
+  "size": 256841
+ },
+ "en-gmvoz-full.mp4": {
+  "sha256": "ee06afbe094e0d2032fccc37c54eb8573ff90439ea3ada7529515f1842e26956",
+  "size": 282857
+ },
+ "en-govacessivel-full.mp4": {
+  "sha256": "d2871a8c6f8984d8124098c63b6c901c8c82dce04afb393a0d3f44e86f9b2900",
+  "size": 432055
+ },
+ "en-govalerta-full.mp4": {
+  "sha256": "8f6d627c84423fa285a9a80cdc15b50884c356763fafa048d7a160c22c42f16e",
+  "size": 383551
+ },
+ "en-govalvara-full.mp4": {
+  "sha256": "54cbd3416afe02c50870bcb4c9686e5627456549b742aa6594fbac962bd12b7e",
+  "size": 369888
+ },
+ "en-govassinatura-full.mp4": {
+  "sha256": "d7661640c4ab44f9f44f42664cc6d48c83e4eb5affffbc3812a06da7c1df17e0",
+  "size": 368188
+ },
+ "en-govbiometria-full.mp4": {
+  "sha256": "f19a69d065e1909fdc43aabfb5ad8c681c5b751b9f3d3072aac636a32c335bb2",
+  "size": 398563
+ },
+ "en-govcertidao-full.mp4": {
+  "sha256": "89508a03bc9f67db37d7a422a63377723c26e7f3627a6ccd5bbca9da3f65420b",
+  "size": 429923
+ },
+ "en-govcontaerrada-full.mp4": {
+  "sha256": "cc40efbd3aa39c264c9eec4923145097a3b2098409d637bf50ce8b7ef6f1d506",
+  "size": 364620
+ },
+ "en-govcorte-full.mp4": {
+  "sha256": "b0f8335efbbddecfdaf53d152a31cd4c02ded8c1ac650984dd785a5462d8345d",
+  "size": 424972
+ },
+ "en-govduplicado-full.mp4": {
+  "sha256": "12d02a0012d93a096c487c9651ba448aee1d891e2823b4253288ca32165d6f74",
+  "size": 379517
+ },
+ "en-govfila-full.mp4": {
+  "sha256": "567aea12a2030f1f070f7224ba62cb012a1c7b1eed707859ff11802819ed32f9",
+  "size": 343189
+ },
+ "en-govfornecedor-full.mp4": {
+  "sha256": "c43370837a24f16d5e385672e814ba1c972757d29fe2d23e633c94f440a9514a",
+  "size": 350799
+ },
+ "en-govmatricula-full.mp4": {
+  "sha256": "800e747d11cfcead10fe96ea0e5f72a33629aad9babaebcfb70a3c16910e4fc7",
+  "size": 388701
+ },
+ "en-govmulta-full.mp4": {
+  "sha256": "1703350e327f16d6a10d924f5410ed7a25e9ccd270075852fdfeec8dbf874c7d",
+  "size": 370377
+ },
+ "en-govoffline-full.mp4": {
+  "sha256": "a6a49f3811be436069be89bc19906145f200d61baac8b0d1dcae0e6df16baf9b",
+  "size": 399164
+ },
+ "en-govouvidoria-full.mp4": {
+  "sha256": "bb6601e4a75581a023f7a5c71a748f6991c654f215492f6d6cfd8a6e13239fe3",
+  "size": 388649
+ },
+ "en-govportal-full.mp4": {
+  "sha256": "d4337f88c24b7515f19ac8542542ed695d546ce42e7e8d1a3982ff048f314dec",
+  "size": 441624
+ },
+ "en-govprocesso-full.mp4": {
+  "sha256": "416bd52d899f1a680f97f67e6bec77411efff70b66988377cf79ff66b8b61ded",
+  "size": 378185
+ },
+ "en-govtransparencia-full.mp4": {
+  "sha256": "547778eeb00b41c7dc9e0424184d79ec75dd98b3fec6d0de468ba0d24bf1021d",
+  "size": 353675
+ },
+ "en-govtributo-full.mp4": {
+  "sha256": "a5069a1cb7ba846766b52ea3181b1658a5aaae41cae1f8b2ffbda77dc5b7ba21",
+  "size": 341843
+ },
+ "en-govvazamento-full.mp4": {
+  "sha256": "fd1ddb9a8fab73336018e49808cc59501d387cd52a8a7fdb5c8546e26051a1f5",
+  "size": 351021
+ },
  "en-gps-full.mp4": {
   "sha256": "740ded1a9508814167c85c741025f8d387e2633f078356c4921278aff92cf12b",
   "size": 360995
@@ -1507,21 +1827,45 @@
   "sha256": "78c0823ff25b1ff81e57c0d67992b22ee35186dd54dffe22660c245ccdf1de9b",
   "size": 371608
  },
+ "en-msalbum-full.mp4": {
+  "sha256": "dbc5d262cf5c2df20324f1b4c993850135305df88b512e9d9accb89ef84b09e1",
+  "size": 298266
+ },
+ "en-msanuncio-full.mp4": {
+  "sha256": "7fc8837888cedc28b26f3978b3f8d7a052cafc712e892740453c201e2e59a4ca",
+  "size": 253671
+ },
  "en-msapp-full.mp4": {
   "sha256": "a3935b1d5af25b2eebd70cb0a34e1301f7bffa1aff39986e4853d2526f7314b6",
   "size": 337878
+ },
+ "en-msartista-full.mp4": {
+  "sha256": "8b3e81c7563afe99163988d94a704b87b390ecff0b86295054db6434702f04b7",
+  "size": 261880
  },
  "en-msbateria-full.mp4": {
   "sha256": "5b85cfd99f6399f87016991dfbe06b16dab2553e5df914b5e15d7b9bd0e3310e",
   "size": 314630
  },
+ "en-msbot-full.mp4": {
+  "sha256": "f00e955d28c97d3f78883fc7330c4a13a2e5cf7256775ecfa7c6be86d874d99d",
+  "size": 291298
+ },
  "en-mscameras-full.mp4": {
   "sha256": "5374a4dab7dc836132153630fb66db613cb39b5693ecc16c18e1119c23fdfeac",
   "size": 336558
  },
+ "en-mscancel-full.mp4": {
+  "sha256": "588ac7c2c7993aef49ccdf1f58726a4b1dba8ec1aeda29f30f04d76cd2cfca74",
+  "size": 270912
+ },
  "en-mscancelamento-full.mp4": {
   "sha256": "c73b9cfbdcec17a778b7ffa79440cc5493352eaddc7b37aa9ab7870a8758ac18",
   "size": 328954
+ },
+ "en-mscatalogo-full.mp4": {
+  "sha256": "80025dddcbe09f604826fa6defe1b9fed0e38cfb02c77470ce928c65c8e0b375",
+  "size": 236539
  },
  "en-mscentral-full.mp4": {
   "sha256": "629a057eb6ac138caf1e2fa83aaec87a5e2de7f63c59011e3509edd0aa9113f5",
@@ -1531,9 +1875,25 @@
   "sha256": "fe6bed4685d0262dc64c4576ea7261c069a7767948dca00e3a1bcf19c5990a15",
   "size": 296834
  },
+ "en-mschart-full.mp4": {
+  "sha256": "bd4463163f903e15d838854816b72093f2641194169b3834fe8d5f30fba1818a",
+  "size": 267834
+ },
  "en-mschip-full.mp4": {
   "sha256": "253d43daa14d79eec05e56ed070d661b04e519f39bcd2c1a497a5e068e990323",
   "size": 312611
+ },
+ "en-mscobranca-full.mp4": {
+  "sha256": "080bdc1ca07906838160785547b5dcc33fed6355c4481b52276e69302bdb77d0",
+  "size": 281978
+ },
+ "en-msconnect-full.mp4": {
+  "sha256": "7f37526a3d1c2ff042dd8cd76b375dd6e51853468defb61807b856730c9e87ac",
+  "size": 264485
+ },
+ "en-msconta-full.mp4": {
+  "sha256": "2afa35596f584e788e3ffd20a30b50ce3125aa68f29195dc2e3421b658756d52",
+  "size": 283022
  },
  "en-msendereco-full.mp4": {
   "sha256": "3215f4c80b435b1ac6be47448063b21d1543823f633cc1d4b9d3c17dc628f0fe",
@@ -1546,6 +1906,10 @@
  "en-msfalso-full.mp4": {
   "sha256": "7db2d5706a158177fc29eb0d66e4561141ed23c3e2fe6682af4a53bbf659d3f2",
   "size": 322883
+ },
+ "en-msfamilia-full.mp4": {
+  "sha256": "bbd974e71578c22c4c53b68ecf0355ddb5fd7b7e07767345ca11db4b11a6461a",
+  "size": 280845
  },
  "en-msfumaca-full.mp4": {
   "sha256": "0c44e3c4a2f049b5185eca8c31601c8cf21cbdcb843b616bee0ed6be2ea6bac2",
@@ -1563,6 +1927,18 @@
   "sha256": "363d31a1d437c304decc27b06f0f5274e639ef55d651e2ddc4b3242af92568c6",
   "size": 344755
  },
+ "en-msletra-full.mp4": {
+  "sha256": "83df392e9de63356e6bf773659141ae0ac395200a58299876e2de9e55e855c10",
+  "size": 270755
+ },
+ "en-mslive-full.mp4": {
+  "sha256": "ec9718c7444b27c8f45fb3904e6df4997df0e3fd1d6fb1b4a1e5801880f68e28",
+  "size": 279596
+ },
+ "en-msoffline-full.mp4": {
+  "sha256": "b347418901c39f27b1dadc815a202ba9f5d173d782b58a787b4d91887ecd0491",
+  "size": 289730
+ },
  "en-mspanico-full.mp4": {
   "sha256": "372d498173a300b10a9ee4d1d76c5b05241263871b00d2a676b6b8fd1f00de57",
   "size": 308486
@@ -1571,13 +1947,37 @@
   "sha256": "ecf18ddf04b4b52b5508d19d75cffbdcb7872a35d3aea2fc0fc541e931826752",
   "size": 318372
  },
+ "en-msplaylist-full.mp4": {
+  "sha256": "32eacceeb9f2998ac128fb9f7e8a732f20fb4191fc1d1a2422885df2b5829723",
+  "size": 302358
+ },
+ "en-mspodcast-full.mp4": {
+  "sha256": "c5c55f145d397023faeaeb46b6f6391699b4474afd045fa578881c456b00f95c",
+  "size": 274087
+ },
  "en-msportaria-full.mp4": {
   "sha256": "133f389a490ef2110df2b8447234ab426aba7e8fe0f7a01fde644ea93651a13d",
   "size": 343470
  },
+ "en-msqualidade-full.mp4": {
+  "sha256": "adc07bb78a542e094b47c3f3df5c2b0b07cdb21bdd42c00ba02f8e910abee8a6",
+  "size": 275616
+ },
+ "en-msrecomendacao-full.mp4": {
+  "sha256": "79ac3e2a5d203e895f2767ff2b0398d1295b38d45d08baa51769985290373897",
+  "size": 278421
+ },
+ "en-msretrospectiva-full.mp4": {
+  "sha256": "4d341ad2387d255f78e826a5704f86d9766a1c9ca822853ebeca49fa207d3dc4",
+  "size": 246223
+ },
  "en-msronda-full.mp4": {
   "sha256": "fe0c02a9adc2c2475f7a6e2ead7f82e3629b033a31dfc483cca78e954faf3ff9",
   "size": 333219
+ },
+ "en-msroyalty-full.mp4": {
+  "sha256": "d9c60531d899a68c09028683a0e01bb659301bf8058f20e7b87b9d8efdae5ccf",
+  "size": 288100
  },
  "en-mssenha-full.mp4": {
   "sha256": "370117f4140fd36dd11fc6da6389bde4d5afc9d924b4aa076c203d67c68c2ea3",
@@ -1983,6 +2383,86 @@
   "sha256": "d7b978e2c99b0b1e3c51baea97f1dcc05adcc1577808c2b71bf1ac8d0365f979",
   "size": 311076
  },
+ "en-smalagamento-full.mp4": {
+  "sha256": "a562e8ae5a1c68b62dda8edad173941a7429340e060a4feee868495f6c1af7d1",
+  "size": 314058
+ },
+ "en-smbalanca-full.mp4": {
+  "sha256": "4a97d54211fb78d41e9cd9a409d33dbd82912465720bd4e16dcf95905e111ce9",
+  "size": 288092
+ },
+ "en-smcaixa-full.mp4": {
+  "sha256": "befd29ff6b59bfbc45e5c870da2eb31f16154af4c3938cb862945a20df09ec47",
+  "size": 289001
+ },
+ "en-smcd-full.mp4": {
+  "sha256": "d1458a7529640024850a7ac2a03f5bf9f0711147256a55413572729145acbd24",
+  "size": 319420
+ },
+ "en-smcesta-full.mp4": {
+  "sha256": "31b8dd1b2d48e19e3b1962267f592df8e7e26c420b89c6fcc2aa4c38a6b2b224",
+  "size": 305444
+ },
+ "en-smencarte-full.mp4": {
+  "sha256": "8c67122ed8149a6368909f588cb4995f381d52e738a0ecab6c738b6073e2af2a",
+  "size": 287489
+ },
+ "en-smenergia-full.mp4": {
+  "sha256": "1a1740e6c2d434fdf79215ab64f8dce2bbbef8f3d55ea2db23d34ce28b11b883",
+  "size": 305023
+ },
+ "en-smentrega-full.mp4": {
+  "sha256": "13318e9380639ff5ad227df4815bc65a6c72cec8798eb88495f5b7251d2d1a62",
+  "size": 301179
+ },
+ "en-smescala-full.mp4": {
+  "sha256": "e25757c84371ccb3318f7fcf0895e9ac0456c2ae69fe8d001392e9bb91003da4",
+  "size": 292763
+ },
+ "en-smestoque-full.mp4": {
+  "sha256": "82365e377f2a27890c6dd02434dde81eaf2cc3103a9326a0dbda02e5152fa301",
+  "size": 302976
+ },
+ "en-smetiqueta-full.mp4": {
+  "sha256": "48a098ec2baa51523680ced3308d74e2a77e72e06213793538ec49efde11849c",
+  "size": 298070
+ },
+ "en-smfrio-full.mp4": {
+  "sha256": "a1a0cd659593aa6118064f5c0b2005e48e78d9aeaa5aed364057c61257510243",
+  "size": 296561
+ },
+ "en-sminventario-full.mp4": {
+  "sha256": "36626e43c7bd39b8d412d4f55bbb5e8abcc38dbbe711a98da6175c2758c19048",
+  "size": 296645
+ },
+ "en-smleite-full.mp4": {
+  "sha256": "e96aa8d85dc15f3843a73ae31df8bf2b06edfd59b437b179d4239b998f25aebc",
+  "size": 295078
+ },
+ "en-smpagamento-full.mp4": {
+  "sha256": "0dda662efbaab002fd1ca652ad29730bf94bd1586ac411bdb3b5f9245092297f",
+  "size": 291386
+ },
+ "en-smpontos-full.mp4": {
+  "sha256": "daca7e21887f29b6c380335aa719f884769afec3db4c1704e7a54ff17e27ff44",
+  "size": 290946
+ },
+ "en-smpreco-full.mp4": {
+  "sha256": "6c79ee32a96d781a7c6b385d02d28bd0772195c08c67a51c36920ebde0d49b4b",
+  "size": 310042
+ },
+ "en-smrecall-full.mp4": {
+  "sha256": "2d39fc453d0071aac9b8878b7de9c1a9bd7e5529d354a8f97a5de780ad9b13cf",
+  "size": 296910
+ },
+ "en-smvalidade-full.mp4": {
+  "sha256": "ca56dbc29abf72dadea0b1d9f877c4a313d4ff9638f8ae611d2491145b039e79",
+  "size": 298110
+ },
+ "en-smviral-full.mp4": {
+  "sha256": "e93bd29a4d8c6897899e5f42620cf8e90b67269a68486156f0b4382ea1cf2aeb",
+  "size": 296315
+ },
  "en-stanuncio-full.mp4": {
   "sha256": "175139f1aeafc7b616835a3840c75b7a7e5648a68c39f827dd660ddd7676adf1",
   "size": 250729
@@ -2319,9 +2799,89 @@
   "sha256": "9f8a79920a08de8fe82b81021d6c34d9ac4bcd70b118452414fd7f2e67ff533c",
   "size": 348047
  },
+ "es-agbomba-full.mp4": {
+  "sha256": "9fc96771fcb181e42cb46ffce197d75db891f716b65d5b48bfc4fa2f49ca2a7f",
+  "size": 359399
+ },
+ "es-agcaixa-full.mp4": {
+  "sha256": "fed634fe7baab7fb6658b8e48228358ea8f7826437f21574f86d2d8edc9dcb6f",
+  "size": 396370
+ },
+ "es-agcloro-full.mp4": {
+  "sha256": "81593f57ce1eea6ff16681150ff60e58ab17a36f6cae85b7aad365810970157a",
+  "size": 342793
+ },
+ "es-agconta-full.mp4": {
+  "sha256": "0398440d0408d5c589c7906f7d02a1dde978efa96977bdb5936ed5fc35746caf",
+  "size": 407297
+ },
+ "es-agcontaminacao-full.mp4": {
+  "sha256": "55fbd6561a1ef20c25db42a98e5d67cb3b10ce6faaa0504b1e12ac9fc6a37c26",
+  "size": 428132
+ },
+ "es-agcorte-full.mp4": {
+  "sha256": "f4c915b339a530c9ad3c1163f7e4b70eb117038f4005463473e633aae1ef8cf7",
+  "size": 349731
+ },
+ "es-agenchente-full.mp4": {
+  "sha256": "03ef8bd9d1322b242b157f57b1e0a6d83ef14afa773f94d414ba5b9826108402",
+  "size": 386406
+ },
  "es-agendamento-full.mp4": {
   "sha256": "bd1a099434cfe2e49a0ac29e5999e38a3208c52afeb895ecc992c2f354b80968",
   "size": 348653
+ },
+ "es-agesgoto-full.mp4": {
+  "sha256": "d30a21f85e96bda87bfb390e66b1b6c192b9945a227da274507ef583cafd61ff",
+  "size": 404042
+ },
+ "es-agfatura-full.mp4": {
+  "sha256": "6f5837baf4cd423c3b00826e555608fc4e4695f5a031bba3614e32d16f75c674",
+  "size": 335879
+ },
+ "es-aghidrometro-full.mp4": {
+  "sha256": "0dff033aac2f4975b8dec0fdce72ec237962bf8acce4366737ec18c282ce46a1",
+  "size": 385760
+ },
+ "es-agligacao-full.mp4": {
+  "sha256": "171ae50fa6f58566da3087cde46c44db113c7fbf360a136553e484334107cf18",
+  "size": 354746
+ },
+ "es-agmapa-full.mp4": {
+  "sha256": "290c483b2a4d7451c53ea292dddfa426a6c4b270a0628b66e32541c0ad2111c3",
+  "size": 401543
+ },
+ "es-agobra-full.mp4": {
+  "sha256": "352a794e6a1c6b2dc889e399a9081dfd2735174cc6ceb89f8f72197500d91498",
+  "size": 369698
+ },
+ "es-agpipa-full.mp4": {
+  "sha256": "5c4caab1aa9ef79ed745c57616ea303727e8cef95082a3a293002714729d43b4",
+  "size": 375112
+ },
+ "es-agpressao-full.mp4": {
+  "sha256": "84e54a3641c192e7f3d8eb3b38756dac5a7b997ffc9d919689d086921a3a6d68",
+  "size": 370619
+ },
+ "es-agrio-full.mp4": {
+  "sha256": "0979ac4b06694826e74b23ad742b80e375bdd09cb8c4debb007f6336168298b0",
+  "size": 389992
+ },
+ "es-agrodizio-full.mp4": {
+  "sha256": "eb17bbfe2ab7935d72c4703ca7645ad327a57ac7fa1c65cff4d080f915172be4",
+  "size": 383296
+ },
+ "es-agsensor-full.mp4": {
+  "sha256": "07b73f413f64c2548a827aad7d9242a5aaad4f4d73a6dd6187e87953c94e0341",
+  "size": 356738
+ },
+ "es-agtarifa-full.mp4": {
+  "sha256": "aa582cadcb0a5d34ae775fa0f9522e92350b69dae6325283315c98a6fbe39b95",
+  "size": 392907
+ },
+ "es-agvazamento-full.mp4": {
+  "sha256": "ea91c8cce07cb79231fdd86ababe8b03e48de68da844332571d2e18c94a80d62",
+  "size": 423453
  },
  "es-ahacreditacao-full.mp4": {
   "sha256": "b538b3e95ddaefc7a5c28d866973e53d239401b62aa76b6a4adcb105c4cb8f2a",
@@ -2650,6 +3210,86 @@
  "es-cirurgia-full.mp4": {
   "sha256": "352ef05dc84e1677afa58ebe773260254a97fa2d111833feca6c4f15ec37be50",
   "size": 359956
+ },
+ "es-cobandaime-full.mp4": {
+  "sha256": "256bfe105bc5f74706e2080ec72df95c00e28788264f9ab25d06ce6a8c7258f9",
+  "size": 423052
+ },
+ "es-cobatraso-full.mp4": {
+  "sha256": "5a937878c828c0725fe71012c6d5d26e771db5db9f566b3fc6f28d82df7300df",
+  "size": 395961
+ },
+ "es-cobchuva-full.mp4": {
+  "sha256": "80fc71099b43e7f1f124ae5ac2cc98faf45b3a439908b56541ae1403ab4a2a66",
+  "size": 357070
+ },
+ "es-cobconcreto-full.mp4": {
+  "sha256": "1c0625a250908b8bf3df80e5626491087e327b933e5c20e3864125312345a7f4",
+  "size": 394408
+ },
+ "es-cobcusto-full.mp4": {
+  "sha256": "2d2d7276933833786acb06017b15027965386851e74838bef2b407ee483c2621",
+  "size": 393504
+ },
+ "es-cobdiario-full.mp4": {
+  "sha256": "72c68b460beef78808cd9bfd3b80cb4120d0e1f109945f249c6610c6d22cec36",
+  "size": 365727
+ },
+ "es-cobdistrato-full.mp4": {
+  "sha256": "3e357190fec0885e1e506c9a268adef4706c949e624fee5d4280a0beac8f1098",
+  "size": 370704
+ },
+ "es-cobelevador-full.mp4": {
+  "sha256": "a9cdb679b67ad771542c6346a6d8b765cb799399b4cadc996e48a7be5b80008a",
+  "size": 349418
+ },
+ "es-cobembargo-full.mp4": {
+  "sha256": "296eb5fc5974c083e63c6719641c57193f1cabe4205f01108fa1dd001e3ca0c2",
+  "size": 380521
+ },
+ "es-cobenergia-full.mp4": {
+  "sha256": "dd5363e6959117846e9c922e9108865ab14cc7131d429ab3f337fbbfe5466e73",
+  "size": 407317
+ },
+ "es-cobfissura-full.mp4": {
+  "sha256": "0ca5858eb724cced7031d991c7d4d7b366b0590cf15581f3b95dd8420622f5ed",
+  "size": 408980
+ },
+ "es-cobfurto-full.mp4": {
+  "sha256": "a8f50d5c3b0cf9d707677bbfdbb20b059c24caf8000d49373c49250de575bc64",
+  "size": 389211
+ },
+ "es-cobgreve-full.mp4": {
+  "sha256": "7a41772920b8ecc21b1163cc9bc9611012a7c5a848c8c911b61d3e5a9f9d0752",
+  "size": 379084
+ },
+ "es-cobgrua-full.mp4": {
+  "sha256": "c6ab9456bdc824da2d21db459ef8f1df7065ea634ab7a22910704c46c56f0d07",
+  "size": 373410
+ },
+ "es-cobincendio-full.mp4": {
+  "sha256": "503569636af663a7d251cb145bdc5eb4600612a1806ea0503b55c412bb285fde",
+  "size": 405298
+ },
+ "es-cobmaterial-full.mp4": {
+  "sha256": "ae852cba428cebb0cd5a4392a9610496c4e12d0e10eaefd9c49af8c470bf3a38",
+  "size": 379622
+ },
+ "es-cobprojeto-full.mp4": {
+  "sha256": "8b812f6243d5ba99879de976a2d0f92faebaedecabe5f13ae57e0537149fb759",
+  "size": 366605
+ },
+ "es-cobvazamento-full.mp4": {
+  "sha256": "cb8d40ed5af6e692749a4527b558f4c36852221a6d9325e6ffe688e0f1d843f6",
+  "size": 392986
+ },
+ "es-cobvistoria-full.mp4": {
+  "sha256": "fadf9c82b0f0253b36d67e9f1d9fbc81ef26482fb910f22410a20181510daaaf",
+  "size": 380032
+ },
+ "es-cobvizinho-full.mp4": {
+  "sha256": "d629683922b73320ebaa2a8df78de7605c6a0655ed2fea6adbf8a1a188bd88fd",
+  "size": 402460
  },
  "es-coleta-full.mp4": {
   "sha256": "5c60d478f47974eb0c0d750da4941bb5f567d12223ea7b646fa3e659ec599003",
@@ -3219,6 +3859,166 @@
   "sha256": "531e76e45d4890c458b5c4ff55ead3e28be6eb5327842a59661ca0dd2eb7e1d3",
   "size": 359313
  },
+ "es-gmban-full.mp4": {
+  "sha256": "50b144e9628463dfb7d8ade6330fe72d3f6b22a256ed46e36638bcd58f0bdce7",
+  "size": 352260
+ },
+ "es-gmbot-full.mp4": {
+  "sha256": "89dd417cdad4e880f32bd0d14f823a0016c9aab3f64a0fbcc354a952e0e47b65",
+  "size": 327154
+ },
+ "es-gmcheat-full.mp4": {
+  "sha256": "a5c56056185f9c3beedabf7670bbd72a3af176560392fa1a94ebaad69c02b7b4",
+  "size": 347036
+ },
+ "es-gmconta-full.mp4": {
+  "sha256": "09582dd8fc620ced7dbf9d38ca03ce1856e514fa203e252cbe55b138388ea50b",
+  "size": 340632
+ },
+ "es-gmdados-full.mp4": {
+  "sha256": "db485b6bce528b694a5cddddb3cde5a152c1ce4d1ceb9e2d3662c91462afaea8",
+  "size": 297351
+ },
+ "es-gmevento-full.mp4": {
+  "sha256": "bb89882270dcb8510d8e31322024d9043efaffb2a849047617ef7a8088b9043a",
+  "size": 277412
+ },
+ "es-gmfila-full.mp4": {
+  "sha256": "b22bea2e62cdc271a0e5fbe171e342841f2640c896025451166e01b36dbd5795",
+  "size": 300971
+ },
+ "es-gmfinal-full.mp4": {
+  "sha256": "becf95f6bbab3ac6c26d9ad5cfcc790696dd2b1377a4fcc288517257d80da331",
+  "size": 290615
+ },
+ "es-gmitem-full.mp4": {
+  "sha256": "1f950748823df0177cb225e77aaaddb112f674a154f134599eab0273632e0a36",
+  "size": 341571
+ },
+ "es-gmlag-full.mp4": {
+  "sha256": "b8cf4da2968e875b07d360d6fcf9ad73d8233abb3a42e831b6f7e7daeff2392d",
+  "size": 311261
+ },
+ "es-gmloja-full.mp4": {
+  "sha256": "92d45a4fb8604fd1ac68b3b863c6ad94606a42f563c7324a5436b69013c33496",
+  "size": 317139
+ },
+ "es-gmmanutencao-full.mp4": {
+  "sha256": "664b73424233e39f949628aa3867b976adac35599a5cc4335b10f7a9a8961efb",
+  "size": 291859
+ },
+ "es-gmmatch-full.mp4": {
+  "sha256": "50e176dc6342654d59b391e6524a04d3625a1fee72310ed4ade8e0b2760d45cb",
+  "size": 283508
+ },
+ "es-gmmenor-full.mp4": {
+  "sha256": "252c2e980f949d3d0a726acf68160993380ef69c9bb532accf64bcbf17aeb0f6",
+  "size": 300944
+ },
+ "es-gmpatch-full.mp4": {
+  "sha256": "2339a947505a5d9dd73d379bcfba5361033c1a558b51bffc056156dde02d0352",
+  "size": 307803
+ },
+ "es-gmpreco-full.mp4": {
+  "sha256": "df117765d6cb91c036895310f4cd38e064a4ad59bf5bd0b35e7a8111672237c5",
+  "size": 296506
+ },
+ "es-gmsave-full.mp4": {
+  "sha256": "eea2ac900c82c736e055659e1b1811f3f05b0228a0122bc1573ec84ead5e85f8",
+  "size": 303497
+ },
+ "es-gmservidor-full.mp4": {
+  "sha256": "03b1c449f1e2184a56cca8d07963b849a3230141df1c7fe081c00063add0e538",
+  "size": 382186
+ },
+ "es-gmstreamer-full.mp4": {
+  "sha256": "c3e10b80086ba323e305bcf0c5fdd3815e34c4b16f640af6de0eff0bf2199051",
+  "size": 301693
+ },
+ "es-gmvoz-full.mp4": {
+  "sha256": "b400a4aa05995e8d19bd353437a3f8663e5a9b7c5b5822623bc70576e851f4a0",
+  "size": 312716
+ },
+ "es-govacessivel-full.mp4": {
+  "sha256": "904d3ec2b1cfab84c09f3e0d9a0d31020cc0ccb638b9e0380bee766504119384",
+  "size": 484910
+ },
+ "es-govalerta-full.mp4": {
+  "sha256": "8a7ad1dd94a910d1bed33e90dd149d9f439bed81d64d74c913ffd03dee989d50",
+  "size": 443609
+ },
+ "es-govalvara-full.mp4": {
+  "sha256": "eb7e49f59eab257b77d8dbc853f24475c0e67a7f912add2692421d02ce8852f9",
+  "size": 422245
+ },
+ "es-govassinatura-full.mp4": {
+  "sha256": "a3499b662d9d06e95e924b8d71743bdfb830a4388eeb6da7d5e50afaf934acca",
+  "size": 359006
+ },
+ "es-govbiometria-full.mp4": {
+  "sha256": "15e26d9b23d40eddafd6b669d46bc4358eba84f48c79eda8e365058bde3197f2",
+  "size": 483510
+ },
+ "es-govcertidao-full.mp4": {
+  "sha256": "23f26886adf0b6c613844e93d19f2938a651f5daf4c6cd952c9226cbd9ac99c9",
+  "size": 484677
+ },
+ "es-govcontaerrada-full.mp4": {
+  "sha256": "4c0141c059f41d55054356ac6d7590048961c2197cef8a9a9412f10df3bfb204",
+  "size": 443749
+ },
+ "es-govcorte-full.mp4": {
+  "sha256": "7fff8e7fad3f1a614d223ef2bbaa046a8594382d25ac42affec41e6aefcfe3d5",
+  "size": 481607
+ },
+ "es-govduplicado-full.mp4": {
+  "sha256": "98c6eb87e1539d0271b82f204c5f138966d6cdd0d61f35f6a0f0d91517148042",
+  "size": 436686
+ },
+ "es-govfila-full.mp4": {
+  "sha256": "5b8e574338ffb3ff77e9ee1a8e6584f47d02b9ea93b590f1f7dcc6acc9ed74ae",
+  "size": 366223
+ },
+ "es-govfornecedor-full.mp4": {
+  "sha256": "d28084f7f5959fa88e0ce9106f44b5f33a936e739822dce10dbe607cd31a7e5e",
+  "size": 478902
+ },
+ "es-govmatricula-full.mp4": {
+  "sha256": "d2629ecdfd4b841e08fe2256fef16f6088f212e411d12efb36802b498b24371b",
+  "size": 419558
+ },
+ "es-govmulta-full.mp4": {
+  "sha256": "72da2d55e056c7c28a26150b8d662664d5e694d7a57867db3de64cc105fac288",
+  "size": 424389
+ },
+ "es-govoffline-full.mp4": {
+  "sha256": "877793940a36ee62812dee166ae9b35118ff2ff6ef7d59fe631afa664de4b4f8",
+  "size": 475311
+ },
+ "es-govouvidoria-full.mp4": {
+  "sha256": "e34b9b2649f07ac94db251b7340943d59f2b08d48e554fe1aa1ef6409680764f",
+  "size": 485349
+ },
+ "es-govportal-full.mp4": {
+  "sha256": "03f1b9f438395e027f47af9691341413800ccb0069fd77031bec7e41a743e548",
+  "size": 511647
+ },
+ "es-govprocesso-full.mp4": {
+  "sha256": "6bb33e6dd9989b46251f4a0655d5b9a2c399b76225f57642afd3a78477e08222",
+  "size": 473948
+ },
+ "es-govtransparencia-full.mp4": {
+  "sha256": "86b33ab7e8b5f17b56962e94c25af9a316884c6c60d94eeb4d6d88beaf9be7b9",
+  "size": 437024
+ },
+ "es-govtributo-full.mp4": {
+  "sha256": "939ca3aca50396adfaf8150d9e4da58793f99ba7261baad4e5ae8ad32c364468",
+  "size": 382056
+ },
+ "es-govvazamento-full.mp4": {
+  "sha256": "2210050c18cddb78b4e382467cfd9482bc28085bfe90f72887e4950780b12caa",
+  "size": 397637
+ },
  "es-gps-full.mp4": {
   "sha256": "973ee307aaf252efafabcb142be134100c3ac8873b709074c29ed5fd290a8fce",
   "size": 409925
@@ -3747,21 +4547,45 @@
   "sha256": "a0067a4bd4703d0b461edec03d9e6b32e7ece780930d13a8fa2069d142c66cc2",
   "size": 353676
  },
+ "es-msalbum-full.mp4": {
+  "sha256": "05b253c7fc81e0af21295843ecfe7d42bb71847591c82f93d932231bcdc39d6e",
+  "size": 321430
+ },
+ "es-msanuncio-full.mp4": {
+  "sha256": "d13b05aab1dc747b8b877a91b23ce98539b5024535254628da1594697ebebad7",
+  "size": 281507
+ },
  "es-msapp-full.mp4": {
   "sha256": "0a9df7d92edc96e193fe385c3dc77652d94844007bf998a8799a5f2a1bc10a83",
   "size": 373673
+ },
+ "es-msartista-full.mp4": {
+  "sha256": "19f47d9eee8b573a26de1f210161e5d1396c2e6894af727e28fc9584b0f4cfdb",
+  "size": 285113
  },
  "es-msbateria-full.mp4": {
   "sha256": "ca7f5a8242b51a95040badc1afed1f9d51d0195d17bfeca761cb528c7b093c3a",
   "size": 377186
  },
+ "es-msbot-full.mp4": {
+  "sha256": "4d695166248f0a5dd651044670e84362695d4f916008fa89d9734a3395b3de32",
+  "size": 316591
+ },
  "es-mscameras-full.mp4": {
   "sha256": "b04716bf954ec9139f24b13ebc46bcc0a9c90b5437473e1167da6a9398bf6207",
   "size": 364098
  },
+ "es-mscancel-full.mp4": {
+  "sha256": "3420b1dd8af04abbab76733f8d4762ff9d12ae0e4f0d79702dcae8627dc9b44b",
+  "size": 299112
+ },
  "es-mscancelamento-full.mp4": {
   "sha256": "21f0e162adc32d323ef80b4a02728d407343c77b05131599dc0fabf3eb2ae4f9",
   "size": 348030
+ },
+ "es-mscatalogo-full.mp4": {
+  "sha256": "fa694e7b84f41cc1bc4b70d08cbf734836455786a0277a079998b962206c2fc9",
+  "size": 276045
  },
  "es-mscentral-full.mp4": {
   "sha256": "2fac4711d6c43cab44f680c72d59b0c09ae0e893e7ff9712cd413fdfd671f0cd",
@@ -3771,9 +4595,25 @@
   "sha256": "b4e89e52116bd3bbda4040b0d8ddb9dc9ba0e8c868c59d96b9bd8b1b28ca6851",
   "size": 329078
  },
+ "es-mschart-full.mp4": {
+  "sha256": "0b6c98c06dc92d230703271cdf85109bbe235646fdba65d358d0787b73d40515",
+  "size": 297726
+ },
  "es-mschip-full.mp4": {
   "sha256": "69c999dbe8bceaae70ee061f72b98356a7d50db69a32b05b5981730c90409ba4",
   "size": 380165
+ },
+ "es-mscobranca-full.mp4": {
+  "sha256": "b54323e670a1b7219a6c3d424464415b7d22dc9948243f3bfc9abb492c48e07b",
+  "size": 308463
+ },
+ "es-msconnect-full.mp4": {
+  "sha256": "c3f0aa53b8a2c691177a3ff17bdc7171e805ddf90c5978051ea9584b67083051",
+  "size": 314335
+ },
+ "es-msconta-full.mp4": {
+  "sha256": "1557fe0b347eea27fef395df3e7d017b438de35700eb229da9c359d73c0c390f",
+  "size": 326165
  },
  "es-msendereco-full.mp4": {
   "sha256": "78aaa7c8d910d6ae7e83aadfe4d367615adaf0e71ff4ce83c23b09bb096661c5",
@@ -3786,6 +4626,10 @@
  "es-msfalso-full.mp4": {
   "sha256": "9a0e3962e5272f3c2b2f1785e51387b5c6753ad2a260d5670bcb4ea9b47b704c",
   "size": 348021
+ },
+ "es-msfamilia-full.mp4": {
+  "sha256": "fc2ec0e523087a034c79c9c9a9efe3238aa750fb42d9e8eb9f2c29f2e9a9bd25",
+  "size": 307284
  },
  "es-msfumaca-full.mp4": {
   "sha256": "d07a5fcdafa03d4d4319fdeb5ee3e1d42abcae02068e816a231eda2569d9ffe4",
@@ -3803,6 +4647,18 @@
   "sha256": "7988f31995709fa7ca5a6529d0191ec544eb0de6ccc453df19539f7369bc847d",
   "size": 352786
  },
+ "es-msletra-full.mp4": {
+  "sha256": "4504d8eb12db80d2357bae21cc858b9bd38101190460e8b84ae1b9ef503ae30f",
+  "size": 305956
+ },
+ "es-mslive-full.mp4": {
+  "sha256": "e3becbbedd89f7da8140a8bbce061d5d54d49eb9266677bdd763f6fd0ace1d7e",
+  "size": 309433
+ },
+ "es-msoffline-full.mp4": {
+  "sha256": "3c6a9718822b843e68ac26396c78cc0d9519064df0b00a2aaca68cc9a531c44a",
+  "size": 310668
+ },
  "es-mspanico-full.mp4": {
   "sha256": "887de0fe11632caaf5f3abe9725bd56f4699aa72350b7b21353eeac1164e39f8",
   "size": 347468
@@ -3811,13 +4667,37 @@
   "sha256": "4da8e96afb25f4bb5589726c00809ad856eda873df522d2e12627f866ac8674d",
   "size": 359426
  },
+ "es-msplaylist-full.mp4": {
+  "sha256": "770bfd336aa9d5b3b10c7e62f87730ae7bf1b0d360135c36b91c372c4258b5f9",
+  "size": 325091
+ },
+ "es-mspodcast-full.mp4": {
+  "sha256": "4196034da38d1030015ee386ad8580f24c98a8d148cef357671369508772c624",
+  "size": 297914
+ },
  "es-msportaria-full.mp4": {
   "sha256": "8ccbcf5580514a0107103031999d7ea789ba2ea86f3763b43aae161504ce1aa9",
   "size": 352052
  },
+ "es-msqualidade-full.mp4": {
+  "sha256": "2511e333e4c8b90d18829bd8ea8b31046f6e1264a24aedbb3df46c0046f8e1ef",
+  "size": 302632
+ },
+ "es-msrecomendacao-full.mp4": {
+  "sha256": "47dd3d8983b6dbd374c3655c3ba9faf83f4d95e5ae579bda70f658a0a6cfb3f8",
+  "size": 304689
+ },
+ "es-msretrospectiva-full.mp4": {
+  "sha256": "0e214fb05b8d4f6f7926388365af68a7b17d7f6d14ae22b77ae54cb444e33813",
+  "size": 298592
+ },
  "es-msronda-full.mp4": {
   "sha256": "ae294f01cb14884e981e313b45ce1527f9662c3e5f66c25e1cefa02d930de229",
   "size": 343153
+ },
+ "es-msroyalty-full.mp4": {
+  "sha256": "6fbe69596f3419c7c7e272ee86001b95a62e031669b5c6fbd617e0b6fe3a87bf",
+  "size": 317804
  },
  "es-mssenha-full.mp4": {
   "sha256": "6a3ea3226b3216947bad9dc7ebb87f230b6b85392705218061940a9e279e8a9e",
@@ -4223,6 +5103,86 @@
   "sha256": "93e38e4cd1f1024cae3c0a3d2d55889592ac3b01c52a9687074a02ed9e384be8",
   "size": 355091
  },
+ "es-smalagamento-full.mp4": {
+  "sha256": "f527707415d301957e9e75cf326e3869a513a85f5ce6d0f424fd87ae9e1bb22b",
+  "size": 334150
+ },
+ "es-smbalanca-full.mp4": {
+  "sha256": "62e45580a7faa3539ff4f176820c7ec7dad93c7be51a0a799b1c9b18582d2102",
+  "size": 310536
+ },
+ "es-smcaixa-full.mp4": {
+  "sha256": "ffd55ef1e7c2f169048ca3a2f81a0fa3e7abeb27af9512488e644bc5f0948a74",
+  "size": 315039
+ },
+ "es-smcd-full.mp4": {
+  "sha256": "c2bd947c6a45ee1ae0e5987c1b9a86a6939f162f4720062516bd9fc5ad0a59ae",
+  "size": 342787
+ },
+ "es-smcesta-full.mp4": {
+  "sha256": "fbb513f382aa86dca8eff128e3363102a192ff798108b9dbf99e061ddfd8c0ba",
+  "size": 341576
+ },
+ "es-smencarte-full.mp4": {
+  "sha256": "82e7eaa05540b2ddcaf293a3c9a4fd1a857e6b56ce9a73a859795ffa99d1a210",
+  "size": 298311
+ },
+ "es-smenergia-full.mp4": {
+  "sha256": "277532b1c3b861d5b0f6de80cca92e4beaf0ad500c3d9ddc793803d5f3bdeb39",
+  "size": 344011
+ },
+ "es-smentrega-full.mp4": {
+  "sha256": "238720930891f47f67bfc328da3d400b854cd374abf8c15aa61e410bc340276b",
+  "size": 308490
+ },
+ "es-smescala-full.mp4": {
+  "sha256": "5f144b05c63d226219544eca4bc2d00e3f7d564b297f3b961731447d3daaf6e2",
+  "size": 312231
+ },
+ "es-smestoque-full.mp4": {
+  "sha256": "2f899eb075be735e4d9f52132d12519e2ad0c9c910445b22306b713e44a90528",
+  "size": 309743
+ },
+ "es-smetiqueta-full.mp4": {
+  "sha256": "560b4cef6e2b2db001f42553bc6615d4083c6d18e26c3767b4c2b262f41b3534",
+  "size": 316781
+ },
+ "es-smfrio-full.mp4": {
+  "sha256": "f9936399ccb8c6d53aa485253aa6c675875fb9adf6c320288cde2f5964d26e74",
+  "size": 331687
+ },
+ "es-sminventario-full.mp4": {
+  "sha256": "433acd8caedb09879fe9cb8b087b4416a19e911bd218ec02108977cc551c1d69",
+  "size": 330760
+ },
+ "es-smleite-full.mp4": {
+  "sha256": "285c04e2c3e02ad842e70b3d54a5b0e43f3f8a95f9b10e79f5ae3ce43a763e96",
+  "size": 311714
+ },
+ "es-smpagamento-full.mp4": {
+  "sha256": "ed06cd059713991a3b7ede415aafd5a1b913ed01fa3488b050918684e83e8c11",
+  "size": 328844
+ },
+ "es-smpontos-full.mp4": {
+  "sha256": "4e1c9487aff9ee9531f07a96bc8b5db0650f48e686e021ec2d1a9259ee2bd545",
+  "size": 323161
+ },
+ "es-smpreco-full.mp4": {
+  "sha256": "f6e9de274a62d0052b6ee721596ea96ce372f7f4c825e0dcbf6c39862c6df028",
+  "size": 336331
+ },
+ "es-smrecall-full.mp4": {
+  "sha256": "89f5122cdc3d657d83c34da9cde06b83450d3c8ca9c0d2f59e48e3b523899fb7",
+  "size": 316518
+ },
+ "es-smvalidade-full.mp4": {
+  "sha256": "ff9ee7b870624f4f6eafa5dd458f3e4b0cc12b64eadb509276e36c34e22393b0",
+  "size": 343284
+ },
+ "es-smviral-full.mp4": {
+  "sha256": "c3844ab99f44def81962cdf1c55c5890050493cd698204d536eba584f50dd445",
+  "size": 330281
+ },
  "es-stanuncio-full.mp4": {
   "sha256": "f5da0c1ab1e773eac164dd5b7f79c2d1171e07f226cdd35a0ca73c45953a2131",
   "size": 283304
@@ -4559,9 +5519,89 @@
   "sha256": "45203a7c2697d2526f7c0a385e942184b863a17221583f2094ce334315e91f85",
   "size": 317969
  },
+ "pt-agbomba-full.mp4": {
+  "sha256": "1fc0854205ac06a2d929db52a07a5742563d70fd7f6b646413ed3f5220515814",
+  "size": 387642
+ },
+ "pt-agcaixa-full.mp4": {
+  "sha256": "0193c76588531876407e4d2fe6f7435c8dd34955574f34b260f64d1d3f4ffa89",
+  "size": 410863
+ },
+ "pt-agcloro-full.mp4": {
+  "sha256": "5418466977e63c1181cf4369af4ea724677b037618c76f93a4a92a32dc039f8c",
+  "size": 354396
+ },
+ "pt-agconta-full.mp4": {
+  "sha256": "ae0fd3903e9e22d418c570826e1464351ae3846bd6ae2f4f1698ad9a1b3faaeb",
+  "size": 439368
+ },
+ "pt-agcontaminacao-full.mp4": {
+  "sha256": "0edb8154f442b48cfcfa19f34c77d5800b309f64eba6edd9366780a387aadc47",
+  "size": 446749
+ },
+ "pt-agcorte-full.mp4": {
+  "sha256": "b92665769d8506071cc97bac43663ff95fc693af6255b7899209e9c000b14ed5",
+  "size": 385223
+ },
+ "pt-agenchente-full.mp4": {
+  "sha256": "b0940baa3853b1f0819d19dd13ddbfb04a39691bb9e1ef8e84676dc131d7ec4d",
+  "size": 420068
+ },
  "pt-agendamento-full.mp4": {
   "sha256": "26c69d8c533cd6ecc9bac9ac4692fd6ee71ac79c53985660574188c47fdc1b7c",
   "size": 411288
+ },
+ "pt-agesgoto-full.mp4": {
+  "sha256": "64251d1caf56f2ed94944f3f81855727d2461da8586b62a3cf0a22b9970818ff",
+  "size": 431060
+ },
+ "pt-agfatura-full.mp4": {
+  "sha256": "242917bec34d4df7d25e00e3763b6c4fa7731be341d1078ed14f3dd312a81646",
+  "size": 365730
+ },
+ "pt-aghidrometro-full.mp4": {
+  "sha256": "b50a138c7102416aea3a8150d10c8b6fd98bf24407e9e0a411eb2e59f47b03ac",
+  "size": 437887
+ },
+ "pt-agligacao-full.mp4": {
+  "sha256": "a17f1f89c64b573ec46fd36cad386d948a29ac592edfb618a50e1a6fe7cd95c5",
+  "size": 389793
+ },
+ "pt-agmapa-full.mp4": {
+  "sha256": "f6c9083ac36890593ad5c0320c982e840af2e552e11ab1ae50b54f8327dcaeba",
+  "size": 415200
+ },
+ "pt-agobra-full.mp4": {
+  "sha256": "c7382f8175d5ad5c19bb756cc0d1ffa99caab6f158772aa1b4d584389555053a",
+  "size": 409790
+ },
+ "pt-agpipa-full.mp4": {
+  "sha256": "2016b4dbfb6d10f9b58f78b5b0f9f86de2cd2bb6244b7d1a31253a3120db2589",
+  "size": 412305
+ },
+ "pt-agpressao-full.mp4": {
+  "sha256": "634ba6983b5e638252bfb7c387a4d7e1deb080485e73d97df4b66fe08a8f7271",
+  "size": 403185
+ },
+ "pt-agrio-full.mp4": {
+  "sha256": "60183fcec691d0ffef80bdf99665cc1fe8ffcb132645871ca5abbcb82eef8401",
+  "size": 432548
+ },
+ "pt-agrodizio-full.mp4": {
+  "sha256": "55ffd57ab54a49ab2fc8fa9aaede4bbd89aebbc9a751bfa11938c8f125e99733",
+  "size": 392177
+ },
+ "pt-agsensor-full.mp4": {
+  "sha256": "d1c37addfa6bc145343648359ea9ba1a057baf49c99dcbd72e5eefa8a907a063",
+  "size": 370760
+ },
+ "pt-agtarifa-full.mp4": {
+  "sha256": "4c58256784bd72e1a341a8da5d3b5a89cda6a2262e3929802aafe5f3e7b033af",
+  "size": 416037
+ },
+ "pt-agvazamento-full.mp4": {
+  "sha256": "1a35d52fbc9a8141938d79f3d3634f7c7291f764ce315e05f9977346c516e6d8",
+  "size": 448510
  },
  "pt-ahacreditacao-full.mp4": {
   "sha256": "1b5b3103a449e4c2d2f9db1c43fe341dc9d84e2f34269f63b9fc1131d650d78f",
@@ -4890,6 +5930,86 @@
  "pt-cirurgia-full.mp4": {
   "sha256": "1276e336954f88c716637266cbb350539b3103c262bfd1c9a7bb261c29344dd2",
   "size": 385351
+ },
+ "pt-cobandaime-full.mp4": {
+  "sha256": "f812b92e0e76c9214a3b39ade904ecac3b3c533bdfe6a3d946d8df3ed30d2342",
+  "size": 448681
+ },
+ "pt-cobatraso-full.mp4": {
+  "sha256": "9341f15d7826980d030fa99b26deb19bce9cde71e9c1e11947639c94f5e5b337",
+  "size": 400300
+ },
+ "pt-cobchuva-full.mp4": {
+  "sha256": "b2d3a8387e8d375c569f198f7a4a7cf237f8c5e292dbf530ff1a94ffb2871be0",
+  "size": 368016
+ },
+ "pt-cobconcreto-full.mp4": {
+  "sha256": "cc8cb62959bab7572395de365669341c66a78d3e9626d9706329f6daab0cd11e",
+  "size": 398233
+ },
+ "pt-cobcusto-full.mp4": {
+  "sha256": "a86e282ec84f2b2537556434096b9074291753d255b954406b8efb8d2cc556d0",
+  "size": 372992
+ },
+ "pt-cobdiario-full.mp4": {
+  "sha256": "b2328353967e0f9022b906438a5f1bca53bad2e662fd1a04f7646b9d14fec5a9",
+  "size": 376043
+ },
+ "pt-cobdistrato-full.mp4": {
+  "sha256": "67bf4e4ff101f10937423c851639be7d4c66ff34f7a611f267fb79c02d5be658",
+  "size": 368152
+ },
+ "pt-cobelevador-full.mp4": {
+  "sha256": "8bc324714717533f341853eba31d71cdd24a7d6967e760cb31da3e8c71dc687b",
+  "size": 352744
+ },
+ "pt-cobembargo-full.mp4": {
+  "sha256": "e2368fed481a0b8e360a2b3d7e4272f118278102e8058d824609a82b054d3708",
+  "size": 374520
+ },
+ "pt-cobenergia-full.mp4": {
+  "sha256": "9727614208af8e76a361e4a26d61946a5b583794d75a6cc5c6e867ff1b01019c",
+  "size": 375031
+ },
+ "pt-cobfissura-full.mp4": {
+  "sha256": "3582d4d94798a03568ffdc0eb8e7f1eeb487e40d085acfd0d90a459a27167917",
+  "size": 400906
+ },
+ "pt-cobfurto-full.mp4": {
+  "sha256": "213ce1babf22c1d722c92f54ef2e9c5919d6c271e620209e5a9d8a84fd2a07d3",
+  "size": 379610
+ },
+ "pt-cobgreve-full.mp4": {
+  "sha256": "d69ae0f3b659f2ba0f8e6ad3ec353788d282927facad046917264278fe60af09",
+  "size": 361361
+ },
+ "pt-cobgrua-full.mp4": {
+  "sha256": "6f1d3426906a7e92fddd13105656ab4b85f4008257ecd9940f5cbf66ddbfb5df",
+  "size": 384302
+ },
+ "pt-cobincendio-full.mp4": {
+  "sha256": "0ee2271c0f7fb67f206249587d86e8ac4f695038cb505eeb6a4e78787aaebc7b",
+  "size": 395278
+ },
+ "pt-cobmaterial-full.mp4": {
+  "sha256": "deca4550776203836390d5dba550d9e1432dfcc71d89c31ab8791057974b023c",
+  "size": 390613
+ },
+ "pt-cobprojeto-full.mp4": {
+  "sha256": "ade3c036112a2f01ea8f9d5064ac621d7fe9552f24546297810f4d1f975b9d21",
+  "size": 363224
+ },
+ "pt-cobvazamento-full.mp4": {
+  "sha256": "c0610240b5cf9d3997562ad9b40b5f7b7d44547190251568032294009b04e43e",
+  "size": 375507
+ },
+ "pt-cobvistoria-full.mp4": {
+  "sha256": "860ae307d5fb04dafe0cded74223361d1b946556ebcf14f68bf5fcd77760dcb3",
+  "size": 396191
+ },
+ "pt-cobvizinho-full.mp4": {
+  "sha256": "9e8af51822ee15143b36d857f33b8ab52273cbc97430a52ee1b5bff1cbf7db9e",
+  "size": 422312
  },
  "pt-coleta-full.mp4": {
   "sha256": "88f2c1c9591496360bb208d60b41061bbf85284dd4b70fde8e8b55f6694de793",
@@ -5459,6 +6579,166 @@
   "sha256": "a60fc194b1a2a12efdc32afd1b3f13a0fc70fb7288de582bceb6f11bca250827",
   "size": 386371
  },
+ "pt-gmban-full.mp4": {
+  "sha256": "6ee1c41b27b3436b52de0d7e00a82008674fcd758abe925c4fd5aaa9191f62f0",
+  "size": 334852
+ },
+ "pt-gmbot-full.mp4": {
+  "sha256": "6d9abaa21fd33bc9e81fd9588b608501250fd3f633d45d1ef2535ff25578ddd1",
+  "size": 287755
+ },
+ "pt-gmcheat-full.mp4": {
+  "sha256": "bd288474d1887f708233d6a22991f80bbcf0f8750632480125b676dd56c1aac6",
+  "size": 332944
+ },
+ "pt-gmconta-full.mp4": {
+  "sha256": "28948b63b4ff7bff517e49420339b7f8e40534a0053c27aabdc034c20db20259",
+  "size": 304718
+ },
+ "pt-gmdados-full.mp4": {
+  "sha256": "afd42d965b90a3e65b753de576e90c8afdb17c3e66eec8ac4ed3457490fb9fa9",
+  "size": 283384
+ },
+ "pt-gmevento-full.mp4": {
+  "sha256": "6c858ba5ed7a7de98ee3cca88e6f58471fd4b5d92ab95094be756fa2d3b5d41c",
+  "size": 278220
+ },
+ "pt-gmfila-full.mp4": {
+  "sha256": "e531253ac27365f72b4b61df44baf0a965b5db7d70a36ae030338bcf0e0cfd68",
+  "size": 282046
+ },
+ "pt-gmfinal-full.mp4": {
+  "sha256": "2297ee7c54d704f00fc09e03d879b8e7dc87a3e417624defccafbda6a5f1307e",
+  "size": 275836
+ },
+ "pt-gmitem-full.mp4": {
+  "sha256": "6331af08cc8825be8c6a43f5a51b87a03e7d32a76e1034db078deb6d1d885047",
+  "size": 313272
+ },
+ "pt-gmlag-full.mp4": {
+  "sha256": "4295a65d7e2e2bf1f055a7ec62f747ac2406c636f462eed81963829c59abaf14",
+  "size": 306335
+ },
+ "pt-gmloja-full.mp4": {
+  "sha256": "491d795284169b04d182a7d79c3895f6cd1a6240e7839c2baff2954f069d5a4b",
+  "size": 309562
+ },
+ "pt-gmmanutencao-full.mp4": {
+  "sha256": "53c13ee67ccaf53738ede108c92bd54327d3b5c61a24461f1424be549961b37c",
+  "size": 286199
+ },
+ "pt-gmmatch-full.mp4": {
+  "sha256": "fd82a6556636ed487603e3729610cd2015153e60fe880076d78c2b28bce24314",
+  "size": 278602
+ },
+ "pt-gmmenor-full.mp4": {
+  "sha256": "cc73cecdac28e5021cd0878cb533e3be8a51e8db8d8a1b2e8b0259032a03535b",
+  "size": 293581
+ },
+ "pt-gmpatch-full.mp4": {
+  "sha256": "dd66b27a5b94fa9d2ca31fc9069ccef8afe4371bb8c3745582bde3fe858ed953",
+  "size": 297459
+ },
+ "pt-gmpreco-full.mp4": {
+  "sha256": "a9fc88bf84875361f84453af2eac4d2af677ca361d2bb0d657e90e302f38f9d9",
+  "size": 286712
+ },
+ "pt-gmsave-full.mp4": {
+  "sha256": "0782be33d31d894f58a07adec2d4333f6e3568fd6729bb1cc7818a4d451dc4a9",
+  "size": 296618
+ },
+ "pt-gmservidor-full.mp4": {
+  "sha256": "d58acca2c3986da0d4444b363c11ec04722aa24f139611660383827b3b62b3b5",
+  "size": 370772
+ },
+ "pt-gmstreamer-full.mp4": {
+  "sha256": "70b94d31fbb645815ce601bc91f44055c2427d9b103658fbfa79782dd1a34ea7",
+  "size": 278953
+ },
+ "pt-gmvoz-full.mp4": {
+  "sha256": "9cd8246511a6c4ba679ba781164be3f6b170e5396d45672fccb0815d8525812a",
+  "size": 292106
+ },
+ "pt-govacessivel-full.mp4": {
+  "sha256": "274232e9301b0ac4c1de4f739c69b4ba43b1dc166180bb5aa0d6e82f9bc7986d",
+  "size": 447961
+ },
+ "pt-govalerta-full.mp4": {
+  "sha256": "a4ee12ef49f7616e526a4694f69ca4fe3b16add5911ce606bcbefdb015064ee5",
+  "size": 413704
+ },
+ "pt-govalvara-full.mp4": {
+  "sha256": "099759b1758f67dea2744c3a5c6348462772b4d50a9e1a69794b91d035799fd0",
+  "size": 397696
+ },
+ "pt-govassinatura-full.mp4": {
+  "sha256": "b77a28ac5245a0630f20b591e192404293aeb3dda12a99222e29c4a46f1695a5",
+  "size": 363570
+ },
+ "pt-govbiometria-full.mp4": {
+  "sha256": "3b3228216f95cbfe3ea40e694729c8c8c330a6da6815270ff019ed2b56d9d3f2",
+  "size": 485407
+ },
+ "pt-govcertidao-full.mp4": {
+  "sha256": "701d5a46b87d704cae14ebfe1589baeb74870e42bf380097e881b64448ade928",
+  "size": 441879
+ },
+ "pt-govcontaerrada-full.mp4": {
+  "sha256": "47f1749575d08585271c5b037f15bf7459346bf8a6062ea63b2ce250cf26d596",
+  "size": 389522
+ },
+ "pt-govcorte-full.mp4": {
+  "sha256": "c5d5efbc860e8e08724f3a266e972b4df026af5d10baede239e21162332004e2",
+  "size": 472818
+ },
+ "pt-govduplicado-full.mp4": {
+  "sha256": "d3518de36ea790b992e700931d21f3e4cae004d4514dc4b3fbd2bc651ec900c9",
+  "size": 409106
+ },
+ "pt-govfila-full.mp4": {
+  "sha256": "4920232fec3c005d0c0585565e03014c72acc11341507f376e04aebef24ab712",
+  "size": 357916
+ },
+ "pt-govfornecedor-full.mp4": {
+  "sha256": "d09e47bec16870623bcfe99e4477caa0ad6310e3853a2b89bf9940c56bf9bdce",
+  "size": 393856
+ },
+ "pt-govmatricula-full.mp4": {
+  "sha256": "efec7a48a8d73fd7afed450258b6e7bd986048a7a67df802302c0c2c58aa24ff",
+  "size": 389782
+ },
+ "pt-govmulta-full.mp4": {
+  "sha256": "ed672b48d0f28e76d11ea9b185b0dc84ec14758f50339d4cfedcb9274873b706",
+  "size": 421800
+ },
+ "pt-govoffline-full.mp4": {
+  "sha256": "3be7df2a4f4ed8dad5048c86dbfe626fe9d772c48553b26c7d4dcbcd0122f844",
+  "size": 411146
+ },
+ "pt-govouvidoria-full.mp4": {
+  "sha256": "d3c9d3bfeac78b9fe07105576eae61eea76839e6c37af205b7c0c20ef4246e9b",
+  "size": 415783
+ },
+ "pt-govportal-full.mp4": {
+  "sha256": "511f6cfebe5776bea492cc2d83c38620d9d87235f11ae4a2a1bbe0d774236512",
+  "size": 501350
+ },
+ "pt-govprocesso-full.mp4": {
+  "sha256": "90ab18e80bf149334b7f237a30bbc0f706d6bd803ba8fb265138f7bd7482caf0",
+  "size": 456735
+ },
+ "pt-govtransparencia-full.mp4": {
+  "sha256": "8904d8d7219c9f11a21818809dd1fb0f748956d979a42e859c15477c3f02ebcc",
+  "size": 417387
+ },
+ "pt-govtributo-full.mp4": {
+  "sha256": "25b745dd12897c223e2d82b91e211e0ba26ac6b280b8f0b9b6108be84140f62f",
+  "size": 374468
+ },
+ "pt-govvazamento-full.mp4": {
+  "sha256": "fee639f4db5bb45100a733ae92752468e725de9e16323b18b28b0cffdfb73e59",
+  "size": 385233
+ },
  "pt-gps-full.mp4": {
   "sha256": "7d4fc6de182aba1723dc81b9ebf69de8bb389165aab8d4a3914e7d7c2a6a1ba6",
   "size": 375561
@@ -5987,21 +7267,45 @@
   "sha256": "1e8829be001f655c2b1dd8bc888c7a1f3d47bee715ef65085f752067fa73ee0a",
   "size": 409138
  },
+ "pt-msalbum-full.mp4": {
+  "sha256": "ad5ec84c64fc53f9a02a6298e0fdfd2de672207e071cebbed91a7dffe9334aaa",
+  "size": 332379
+ },
+ "pt-msanuncio-full.mp4": {
+  "sha256": "9b5f07d410b660368a0833a0dbc7469531e896ffa6e924df017e21a242e8578f",
+  "size": 293135
+ },
  "pt-msapp-full.mp4": {
   "sha256": "dbcd5fa8174bba98eac9643c600dd267881401867657748262cd294933cde4d2",
   "size": 352355
+ },
+ "pt-msartista-full.mp4": {
+  "sha256": "c5e744d73b051e8c5745625ae0159f93ead3c3064e6401ca03fe20ae598c76ca",
+  "size": 287284
  },
  "pt-msbateria-full.mp4": {
   "sha256": "cd7a8fdc1d92744d78b1267376b58ae4e9e633aab39c6c1323744b3c5fbb5375",
   "size": 366533
  },
+ "pt-msbot-full.mp4": {
+  "sha256": "556ff46b3b5774e47500accb652b9ab65b69724f7902b67a03aafc9bd76de02c",
+  "size": 323719
+ },
  "pt-mscameras-full.mp4": {
   "sha256": "4ed3a8ce5f5a117f410ce775ed2dfbbaa7870e5b5b5155eed9c5cc0ae553b386",
   "size": 354008
  },
+ "pt-mscancel-full.mp4": {
+  "sha256": "ba6f989614d067ee98634a84bdfae407db1bad4e6361534fb0e138f073ca2591",
+  "size": 298601
+ },
  "pt-mscancelamento-full.mp4": {
   "sha256": "7bc1827e7f3afebee8e3d17e1bd80114fc33626faa3fdca3eeb708904b5e4e6f",
   "size": 350240
+ },
+ "pt-mscatalogo-full.mp4": {
+  "sha256": "0fb36716a953a3923c777714f6e1849f08c6723f2f8d6aecf64680d3f0c0102f",
+  "size": 264152
  },
  "pt-mscentral-full.mp4": {
   "sha256": "a58286183096c8ff67848a94abe62d95554c7769862d5e6c8e87e8ba454952c3",
@@ -6011,9 +7315,25 @@
   "sha256": "cfd28492427be5d032a5cab74eb920b77f39454eb1b03f7d67fdd806a1cad71c",
   "size": 332993
  },
+ "pt-mschart-full.mp4": {
+  "sha256": "4b3799d1c04f03909359aff4260b2d3398a1e2436cf1ed0914838e6452038fa4",
+  "size": 294902
+ },
  "pt-mschip-full.mp4": {
   "sha256": "e4b7e957b40369ee2ff3c4a02b0e57339765ba8fb80911ad14692b3be52c58ef",
   "size": 366056
+ },
+ "pt-mscobranca-full.mp4": {
+  "sha256": "c6711a5f69b9ecd3581906470d05ca7aac2d7ba14c1f77ef0b18e0168933eb37",
+  "size": 309323
+ },
+ "pt-msconnect-full.mp4": {
+  "sha256": "c9bd95804a01e41c6bf90fb1e93729ca772ed0a3b42f6c7c41e40f3894d2c32f",
+  "size": 305473
+ },
+ "pt-msconta-full.mp4": {
+  "sha256": "9d1e1e85acb79f99d531e3bcb4fb31e371fd3823907764871bab6f727d253c35",
+  "size": 318092
  },
  "pt-msendereco-full.mp4": {
   "sha256": "898b78b2db54ed5a0952189ff7b8a6344fbad66860714a89944c87af0541b0ac",
@@ -6026,6 +7346,10 @@
  "pt-msfalso-full.mp4": {
   "sha256": "1e71af608ac9ebc6714025241fa9e943eca5ab87e5f5dbf38afeb271a203651e",
   "size": 365396
+ },
+ "pt-msfamilia-full.mp4": {
+  "sha256": "0202350a9371141d2fa8300373f52774d68581e5cd56703af86f80b2620c02a9",
+  "size": 309458
  },
  "pt-msfumaca-full.mp4": {
   "sha256": "8ac4fdd7797ed94efca4d96f21d7e8da63794983c42180bbede3f0d4268d7a8d",
@@ -6043,6 +7367,18 @@
   "sha256": "bf3ec4ef65743f11f6a00af2ab7f4b17b78ae45b4dfc150b643ab55db1a0371e",
   "size": 358617
  },
+ "pt-msletra-full.mp4": {
+  "sha256": "58fa899403dd288098df74fd5576001f947e786c55d40115ec4a9994db3ead94",
+  "size": 286892
+ },
+ "pt-mslive-full.mp4": {
+  "sha256": "4714fccd15789aa2451377a70ca8c01a6d73c6f920b13dab343ab7aecd88e353",
+  "size": 297868
+ },
+ "pt-msoffline-full.mp4": {
+  "sha256": "70b9381c004eb0e3bea31aa91aec66abe5a32c4dd0632012a98275325ef9ec9a",
+  "size": 315807
+ },
  "pt-mspanico-full.mp4": {
   "sha256": "e3cde121d58958b9d675ac4acb697e66b858fe5ffc16b8a3a696e2aca320410a",
   "size": 311841
@@ -6051,13 +7387,37 @@
   "sha256": "0a1f9595aaef96e9b6f0bcb38b74be4cb68d197a6175afe329ad087770d0a0cc",
   "size": 335565
  },
+ "pt-msplaylist-full.mp4": {
+  "sha256": "327a0429a7dc765c23e049bedd43cfae852298bb1f8e0125c337082e0a1c1b4c",
+  "size": 338720
+ },
+ "pt-mspodcast-full.mp4": {
+  "sha256": "87f773193fa2fe844a7106d4d6285c3ca67da4633fbef361a079defbe3bbf97a",
+  "size": 301152
+ },
  "pt-msportaria-full.mp4": {
   "sha256": "886e643d8a28c982ea6091e707487369c31198a66a5ba0fcc7fb1aca6f8fc385",
   "size": 337643
  },
+ "pt-msqualidade-full.mp4": {
+  "sha256": "5b779e994060d950d8238b87773882df8efc7d0c7f4360db3cce2822d23e00d2",
+  "size": 310916
+ },
+ "pt-msrecomendacao-full.mp4": {
+  "sha256": "03eb8d2aaf60cb5914e871114e6e264450920a41664027a549743760102d3e1a",
+  "size": 312213
+ },
+ "pt-msretrospectiva-full.mp4": {
+  "sha256": "05a06cde57c823f5dd8f8f2787e9e1bfa567213d001706b5754ef0a52e98dfe2",
+  "size": 296309
+ },
  "pt-msronda-full.mp4": {
   "sha256": "ecfda558f626d0c4e801930f79e78990921dbfd7f0b71db9d9487cb203e79391",
   "size": 334409
+ },
+ "pt-msroyalty-full.mp4": {
+  "sha256": "9cba6f1df53286ea120d1e0b1139a1c3f5397d684467ba71fce2483b6e928835",
+  "size": 314409
  },
  "pt-mssenha-full.mp4": {
   "sha256": "4d68ad117c1de3d29ec512e09ca8621e5d85be711f8422e4434581fbcd3c763f",
@@ -6462,6 +7822,86 @@
  "pt-sltitularidade-full.mp4": {
   "sha256": "b575919ab51fa3eb9de78051b11e7c038280d09d3105191ee0f051480846b3db",
   "size": 372729
+ },
+ "pt-smalagamento-full.mp4": {
+  "sha256": "336e5142e5a013fad85104481782b507ec537c1b3afe220c051bf43f32e2b1d5",
+  "size": 313020
+ },
+ "pt-smbalanca-full.mp4": {
+  "sha256": "7b179b3f0ccbef8b147fd4fceb545a27a6be98937b3d510e348dca70064fe25d",
+  "size": 294608
+ },
+ "pt-smcaixa-full.mp4": {
+  "sha256": "66fc2cea0a021cd70e91ce22338ea62970048b4acd67f67130897e60301609d0",
+  "size": 307258
+ },
+ "pt-smcd-full.mp4": {
+  "sha256": "d1e2e9411dc083f07ee234d8bc8537d84a8c6f633043b0fcd8ac2a1004e061f8",
+  "size": 334358
+ },
+ "pt-smcesta-full.mp4": {
+  "sha256": "e406fd6ab40e6e8ee6f5ed30102da8123e37f0ee63036fa70b0e79c50e99149b",
+  "size": 318689
+ },
+ "pt-smencarte-full.mp4": {
+  "sha256": "ed8217503ec774cfa6c7fcc7f5f09d8041ce35509a30a0b9c331fa3b7156face",
+  "size": 299234
+ },
+ "pt-smenergia-full.mp4": {
+  "sha256": "2898928f8774ddb09ed7f6f8f20312044c1d5558e17a6d430c66d5ff799b2fa2",
+  "size": 307319
+ },
+ "pt-smentrega-full.mp4": {
+  "sha256": "3d1f87847b99f566a56576e0e68015d46976f594c8cb3713783598af58990459",
+  "size": 317416
+ },
+ "pt-smescala-full.mp4": {
+  "sha256": "6bddf4c9a539fb83fa046f8b5db514470b98ac635e683eb0c07bd0dcefdc380e",
+  "size": 292573
+ },
+ "pt-smestoque-full.mp4": {
+  "sha256": "ec6727c485335b01df1641c2566179a965ba31417961c487ac74b4eb78ec1a18",
+  "size": 312766
+ },
+ "pt-smetiqueta-full.mp4": {
+  "sha256": "b4456feaf99982b082741319a15cea37df28401f43be3bc115b7b6555c05f2da",
+  "size": 308700
+ },
+ "pt-smfrio-full.mp4": {
+  "sha256": "327a54c280096a36e5c5bc0c8a6cc15514280d07b8791f001177c205a8f1ad1d",
+  "size": 318450
+ },
+ "pt-sminventario-full.mp4": {
+  "sha256": "4cf3e8a00c7516e2c914adc3db9d4c101e7bdfbf7b83ea272e3cad758068fb1b",
+  "size": 329195
+ },
+ "pt-smleite-full.mp4": {
+  "sha256": "6cbb33fe8aef99b49564b7e030a20dfabfd768c8e57ee20a67f9da9f765c6d8b",
+  "size": 303990
+ },
+ "pt-smpagamento-full.mp4": {
+  "sha256": "b20d0ecdcb0e875b9da6008dfbf4c174475919f847f31bd7209fde8f12ce7740",
+  "size": 310264
+ },
+ "pt-smpontos-full.mp4": {
+  "sha256": "5d9c91513ae5be161e8abf51fe125609ca4ce604082176063591ee816e9c9106",
+  "size": 310397
+ },
+ "pt-smpreco-full.mp4": {
+  "sha256": "fa34f4640082acc607bc35d868e659d4547435639d0f762ee33abd8d3fbaed20",
+  "size": 317649
+ },
+ "pt-smrecall-full.mp4": {
+  "sha256": "3e7f841e8325f9355a8f75d59427d5ef6324fac3648ca6d636304e6d8057c9c1",
+  "size": 311058
+ },
+ "pt-smvalidade-full.mp4": {
+  "sha256": "30d4d4af63a9038dccc3c60a7c0cda5709b195e4007a026e5a9d507d1662101d",
+  "size": 324242
+ },
+ "pt-smviral-full.mp4": {
+  "sha256": "6e2cbe8bd4d47c4546ceb9ac1607be73f1e5fef8c1d7670e89cd5765fdec6146",
+  "size": 318580
  },
  "pt-stanuncio-full.mp4": {
   "sha256": "54add269e55b0149d91f42322eecd96511bc482371979c56f3f1027a90fb8eb6",
