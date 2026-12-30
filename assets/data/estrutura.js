@@ -1,4 +1,4 @@
-/* Rosetta Cloud — dados (v2.87). Script clássico carregado antes do script principal do index.html; define os mesmos globais de antes, sem módulos/framework/backend. */
+/* Rosetta Cloud — dados (v2.93). Script clássico carregado antes do script principal do index.html; define os mesmos globais de antes, sem módulos/framework/backend. */
 var AREAS={
   inicio:{label:"Início",items:[
     {view:"inicio",label:"O projeto"}]},
@@ -98,7 +98,10 @@ var AREAS={
            {view:"podcast",label:"T1·E70 Clássicos de entrevista · Slack",episode:69,mode:"video"},
            {view:"podcast",label:"T1·E71 Sistemas reais · Agente de suporte IA",episode:70,mode:"video"},
            {view:"podcast",label:"T1·E72 Sistemas reais · Documentos inteligentes IA",episode:71,mode:"video"},
- {view:"podcast",label:"T1·E73 Sistemas reais · Identidade de agentes IA",episode:72,mode:"video"}]},
+ {view:"podcast",label:"T1·E73 Sistemas reais · Identidade de agentes IA",episode:72,mode:"video"},
+{view:"podcast",label:"T1·E74 Sistemas reais · DR e backup",episode:73,mode:"video"},
+     {view:"podcast",label:"T1·E75 Sistemas reais · FinOps",episode:74,mode:"video"},
+     {view:"podcast",label:"T1·E76 Sistemas reais · Segurança",episode:75,mode:"video"},{view:"podcast",label:"T1·E77 Sistemas reais · Dados",episode:76,mode:"video"},{view:"podcast",label:"T1·E78 Sistemas reais · API",episode:77,mode:"video"},{view:"podcast",label:"T1·E79 Sistemas reais · Performance",episode:78,mode:"video"}]},
   audio:{label:"Podcast · áudio",items:[
     {view:"podcast",label:"T1·E1 Mensageria com Kafka",episode:0,mode:"audio"},
     {view:"podcast",label:"T1·E2 Blueprint de delivery",episode:1,mode:"audio"},
@@ -171,14 +174,17 @@ var AREAS={
            {view:"podcast",label:"T1·E70 Clássicos de entrevista · Slack",episode:69,mode:"audio"},
            {view:"podcast",label:"T1·E71 Sistemas reais · Agente de suporte IA",episode:70,mode:"audio"},
            {view:"podcast",label:"T1·E72 Sistemas reais · Documentos inteligentes IA",episode:71,mode:"audio"},
- {view:"podcast",label:"T1·E73 Sistemas reais · Identidade de agentes IA",episode:72,mode:"audio"}]},
+ {view:"podcast",label:"T1·E73 Sistemas reais · Identidade de agentes IA",episode:72,mode:"audio"},
+{view:"podcast",label:"T1·E74 Sistemas reais · DR e backup",episode:73,mode:"audio"},
+     {view:"podcast",label:"T1·E75 Sistemas reais · FinOps",episode:74,mode:"audio"},
+     {view:"podcast",label:"T1·E76 Sistemas reais · Segurança",episode:75,mode:"audio"},{view:"podcast",label:"T1·E77 Sistemas reais · Dados",episode:76,mode:"audio"},{view:"podcast",label:"T1·E78 Sistemas reais · API",episode:77,mode:"audio"},{view:"podcast",label:"T1·E79 Sistemas reais · Performance",episode:78,mode:"audio"}]},
   resumos:{label:"Resumos",items:[
     {view:"mapa",label:"Mapa das 3 nuvens"},
     {view:"grafo",label:"Mapa mental"},{view:"pastas-mapa",label:"Mapa mental das pastas"},{view:"gof-mapa",label:"Mapa mental GoF"},{view:"nuvem-palavras",label:"Nuvem de palavras"},
     {view:"tradutor",label:"Tradutor de arquitetura"},
     {view:"tabela",label:"Tabela completa"},
     {view:"cheat",label:"Cheat sheet CLI"},
-    {view:"referencias",label:"Referências"}]}
+    {view:"referencias",label:"Referências"},{href:"https://tabela-periodica-cloud.vercel.app",label:"Tabela Periódica Cloud"},{href:"https://mapa-equivalencias-tres-nuvens.vercel.app",label:"Mapa das Equivalências"}]}
 };
 var CAST_GROUPS=[
  {label:["Equivalências e mensageria nas três nuvens",
@@ -210,7 +216,7 @@ var CAST_GROUPS=[
  {label:["Princípios de engenharia de software","Software engineering principles","Principios de ingeniería de software"],eps:[24,25,26,27]},
  {label:["Leis da engenharia de software","Software engineering laws","Leyes de la ingeniería de software"],eps:[28,29,30,31]},
  {label:["Observabilidade e auditoria","Observability and auditing","Observabilidad y auditoría"],eps:[32,33,34]},
- {label:["Sistemas reais","Real systems","Sistemas reales"],eps:[1,35,36,37,49,50,51,53,54,55,56,63,70,71,72]},
+ {label:["Sistemas reais","Real systems","Sistemas reales"],eps:[1,35,36,37,49,50,51,53,54,55,56,63,70,71,72,73,74,75,76,77,78]},
  {label:["Clássicos de entrevista","Interview classics","Clásicos de entrevista"],eps:[38,39,40,41,42,43,44,45,46,47,48,52,57,58,59,60,61,62,64,65,66,67,68,69]},
  {label:["SRE · ferramentas, deploy e confiabilidade","SRE · tools, deploy and reliability","SRE · herramientas, despliegue y confiabilidad"],eps:[23]}
 ];
