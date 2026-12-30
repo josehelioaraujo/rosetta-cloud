@@ -1,7 +1,7 @@
 import {mkdirSync,copyFileSync,readFileSync,writeFileSync,readdirSync} from 'node:fs';
 mkdirSync('dist/assets',{recursive:true});
 copyFileSync('index.html','dist/index.html');
-const names=['06-tabela-periodica-cloud-poster.pdf'];
+const names=['07-tabela-periodica-cloud-poster-64-posicoes.pdf'];
 for (const name of names) {
   const parts=readdirSync('assets-src').filter(f=>f===name+'.b64'||f.startsWith(name+'.b64.')).sort();
   if (!parts.length) throw new Error('Missing assets-src for '+name);
