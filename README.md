@@ -1,6 +1,6 @@
 # Rosetta Cloud
 
-**Version 2.87** · **Versão 2.87** · [Changelog](CHANGELOG.md)
+**Version 2.93** · **Versão 2.93** · [Changelog](CHANGELOG.md)
 
 > Same cloud, another name — learn the equivalent services on AWS, Azure, and Google Cloud.
 >
@@ -8,7 +8,7 @@
 >
 > **Equivalence map with downloadable PDFs: [mapa-equivalencias-tres-nuvens.vercel.app](https://mapa-equivalencias-tres-nuvens.vercel.app)**
 
-**Rosetta Cloud** is an interactive, trilingual (English / Português / Español) course about **equivalent cloud services** on **AWS**, **Microsoft Azure**, and **Google Cloud** — 58 equivalences, 201 lessons, and 13 blueprints — side by side, step by step, with animated diagrams. System design is the bonus track: how those services come together to build a real system in each cloud.
+**Rosetta Cloud** is an interactive, trilingual (English / Português / Español) course about **equivalent cloud services** on **AWS**, **Microsoft Azure**, and **Google Cloud** — 64 equivalences, 201 lessons, and 13 blueprints — side by side, step by step, with animated diagrams. System design is the bonus track: how those services come together to build a real system in each cloud.
 
 The same idea has a different name in every cloud. A Kubernetes cluster is **AWS EKS**, **Azure AKS**, or **Google GKE**. Object storage is **AWS S3**, **Azure Blob Storage**, or **Google Cloud Storage**. Rosetta Cloud shows the concept once, animates how it behaves, and maps it to the service you would actually use in each cloud.
 
@@ -85,8 +85,8 @@ Ready-made architectures, block by block, in the three clouds:
 
 ### Reference
 
-- A searchable map of the main services across the three clouds: AWS ⇄ Azure ⇄ Google Cloud (58 equivalences).
-- A complete equivalence table (58 equivalences) that can be filtered, copied as Markdown, and printed.
+- A searchable map of the main services across the three clouds: AWS ⇄ Azure ⇄ Google Cloud (64 equivalences).
+- A complete equivalence table (64 equivalences) that can be filtered, copied as Markdown, and printed.
 - An `aws` ⇄ `az` ⇄ `gcloud` CLI cheat sheet with copy buttons.
 
 ## Service equivalents at a glance
@@ -178,7 +178,7 @@ Every service name marked with ↗ opens the official service page on its own cl
 
 ## Mind map
 
-An Obsidian-style interactive graph shows all 58 equivalences at once, with services as nodes colored by cloud (AWS orange, Azure blue, Google Cloud green) around category hubs. Drag nodes, zoom, search a service, filter by cloud or category, and click a node to focus its neighborhood and open its equivalents, official page, and lesson. A **folder mind map** shows the whole site structure as a graph in the same sequence as the folders — equivalences first, then the bonus track (system design, EDA, distributed systems, microservices patterns, authentication, software architecture, DDD, GoF, software engineering principles, software engineering laws, observability and auditing, SRE, AI/open source/observability) and audio/video at the end — and the equivalence and GoF maps link to it. Clicking a folder lists its contexts, lessons, and episodes in video and audio, including the principles, laws, and observability episodes. Searching the equivalence map for **worm**, **kms**, **audit**, or **non-repudiation** lights up **AWS CloudTrail ⇄ Azure Activity Log ⇄ Google Cloud Audit Logs**, **AWS KMS ⇄ Azure Key Vault ⇄ Google Cloud KMS**, and immutable storage in **AWS S3 ⇄ Azure Blob Storage ⇄ Google Cloud Storage**, with links to the non-repudiation lesson, the observability guide, and episodes T1·E33–E35. In the GoF map, clicking a pattern opens its animated lesson and family episode right at the top of the panel.
+An Obsidian-style interactive graph shows all 64 equivalences at once, with services as nodes colored by cloud (AWS orange, Azure blue, Google Cloud green) around category hubs. Drag nodes, zoom, search a service, filter by cloud or category, and click a node to focus its neighborhood and open its equivalents, official page, and lesson. A **folder mind map** shows the whole site structure as a graph in the same sequence as the folders — equivalences first, then the bonus track (system design, EDA, distributed systems, microservices patterns, authentication, software architecture, DDD, GoF, software engineering principles, software engineering laws, observability and auditing, SRE, AI/open source/observability) and audio/video at the end — and the equivalence and GoF maps link to it. Clicking a folder lists its contexts, lessons, and episodes in video and audio, including the principles, laws, and observability episodes. Searching the equivalence map for **worm**, **kms**, **audit**, or **non-repudiation** lights up **AWS CloudTrail ⇄ Azure Activity Log ⇄ Google Cloud Audit Logs**, **AWS KMS ⇄ Azure Key Vault ⇄ Google Cloud KMS**, and immutable storage in **AWS S3 ⇄ Azure Blob Storage ⇄ Google Cloud Storage**, with links to the non-repudiation lesson, the observability guide, and episodes T1·E33–E35. In the GoF map, clicking a pattern opens its animated lesson and family episode right at the top of the panel.
 
 ## Word cloud
 
