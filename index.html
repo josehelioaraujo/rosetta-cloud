@@ -3362,6 +3362,44 @@ html[data-contrast="max"] .side-track-label{color:var(--ink);
 @media print{#side-open,.contrast-toggle,.top-search,.lang-select-wrap,
   .theme-toggle{display:none!important}}
 
+/* ================= v2.93.1: topo responsivo no celular =================
+   O menu de itens da área morava dentro do cabeçalho fixo: no celular,
+   controles em 3 linhas + 11 itens de Resumos em 6 linhas grudavam na
+   tela e escondiam o conteúdo (e os links da Tabela/Mapa, no fim da
+   lista). Agora o menu é irmão do cabeçalho: no desktop continua fixo
+   logo abaixo do topo (top medido em --topbar-h); no celular ele rola
+   junto com a página em grade de 2 colunas, os controles cabem em
+   2 linhas compactas e só eles ficam fixos. */
+.subnav{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+@media (min-width:681px){
+  .subnav{position:sticky;top:var(--topbar-h,60px);z-index:29}
+}
+@media (min-width:1024px){
+  body:not(.sidebar-hidden) .subnav{margin-left:308px}
+  body.sidebar-rail:not(.sidebar-hidden) .subnav{margin-left:80px}
+}
+@media (max-width:680px){
+  /* rótulos com ícone/nível ao lado saem; o nome fica no aria-label */
+  body[data-area] .topbar #top-search-label{display:none}
+  .top-search{width:44px;padding:8px;justify-content:center}
+  .contrast-toggle .ct-label{display:none}
+  .theme-toggle .th-name{display:none}
+  /* itens da área: grade de 2 colunas, todos visíveis de uma vez */
+  .subnav-in{display:grid;grid-template-columns:1fr 1fr;gap:6px;
+    padding:8px 10px 10px;align-items:stretch}
+  .subnav-in .subnav-group{grid-column:1/-1;margin:6px 2px 0}
+  .subnav-in .subnav-group:first-of-type{margin-top:0}
+  .subnav button,.subnav a.subnav-ext{display:flex;align-items:center;
+    width:100%;min-height:40px;padding:8px 11px;font-size:12.3px;
+    line-height:1.3;text-align:left;border-radius:12px}
+  /* links para os sites separados ganham destaque de botão */
+  .subnav a.subnav-ext{border-color:var(--ink);background:var(--card);
+    color:var(--ink);box-shadow:2px 2px 0 var(--ink);font-weight:700}
+  .subnav-in>*:last-child:nth-child(even){grid-column:1/-1}
+  /* só a barra de controles fica fixa: margem de rolagem menor */
+  .wc-panel,.hm-search-results{scroll-margin-top:122px}
+}
+
 /* ================= v2.62.1.1: nuvem leva até as ocorrências =================
    Toque numa palavra (home ou Resumos) e a tela rola sempre até o painel
    de ocorrências, que acende por um instante com a instrução do próximo
@@ -3582,7 +3620,7 @@ html[data-theme="dark"] .rt-trio-row .g{color:#5fce8f}
       <span class="arrow" aria-hidden="true">↗</span>
     </a>
   </div>
-  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.93 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+  <button id="side-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.93.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
 </aside>
 <div id="side-overlay" hidden></div>
 
@@ -3625,8 +3663,8 @@ html[data-theme="dark"] .rt-trio-row .g{color:#5fce8f}
     </button>
     <button class="top-share" id="top-share" type="button" aria-label="Copiar link desta página" title="Copiar link desta página"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7.1 0l2.4-2.4a5 5 0 1 0-7.1-7.1L11 5.9"/><path d="M14 10a5 5 0 0 0-7.1 0L4.5 12.4a5 5 0 1 0 7.1 7.1L13 18.1"/></svg></button>
   </div>
-  <div class="subnav"><div class="subnav-in" id="subnav" aria-label="Dentro desta área"></div></div>
 </header>
+<div class="subnav"><div class="subnav-in" id="subnav" aria-label="Dentro desta área"></div></div>
 
 <main class="wrap">
 
@@ -3638,7 +3676,7 @@ html[data-theme="dark"] .rt-trio-row .g{color:#5fce8f}
       <div>
         <div class="hm-kicker-row">
           <span class="pill green" id="hm-kicker">Um tradutor entre nuvens</span>
-          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.93 · em evolução contínua <span aria-hidden="true">›</span></button>
+          <button class="hm-version-badge" id="hm-version-badge" type="button" aria-haspopup="dialog" title="Changelog">v2.93.1 · em evolução contínua <span aria-hidden="true">›</span></button>
         </div>
         <h1 id="hm-title">Você não precisa reaprender a nuvem.<br>Só <span class="a">traduzir</span> <span class="z">os nomes</span>.</h1>
         <p class="hm-lead" id="hm-lead">O <b>Rosetta Cloud</b> é um projeto de estudos que coloca os serviços da <b>AWS</b>, da <b>Azure</b> e do <b>Google Cloud</b> lado a lado: o mesmo bloco de construção, com o nome que ele tem em cada nuvem. O propósito é simples — quem já conhece uma nuvem não deveria começar do zero na outra, e quem está começando deveria aprender o <b>conceito uma vez</b> e ganhar os outros nomes de quebra.</p>
@@ -4492,7 +4530,7 @@ html[data-theme="dark"] .rt-trio-row .g{color:#5fce8f}
   <footer>
     <span>Feito para estudar comparando: mesmo conceito, três nomes.</span>
     <span>Inspirado por <a href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a> · <button type="button" class="hint-link" data-go-ref="referencias">Referências, blogs e fontes oficiais →</button> · <a href="https://mapa-equivalencias-tres-nuvens.vercel.app" target="_blank" rel="noopener">Mapa das Equivalências — Três Nuvens ↗</a> (PDFs para baixar)</span>
-    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.93 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
+    <button id="app-version" class="version-btn" type="button" aria-haspopup="dialog" title="Changelog">Rosetta Cloud · versão 2.93.1 · Changelog <span class="cl-arrow" aria-hidden="true">›</span></button>
     <span class="author">© 2026 <b>Hélio Andrade</b> · <a href="https://github.com/josehelioaraujo" target="_blank" rel="noopener">github.com/josehelioaraujo</a><br><a href="https://www.linkedin.com/in/helio-andrade-b8b5517/" target="_blank" rel="noopener">LinkedIn · linkedin.com/in/helio-andrade-b8b5517</a></span>
   </footer>
 </main>
@@ -4525,16 +4563,16 @@ html[data-theme="dark"] .rt-trio-row .g{color:#5fce8f}
   </div>
 </dialog>
 
-<script src="assets/data/equivalencias.js?v=2.93"></script>
-<script src="assets/data/estrutura.js?v=2.93"></script>
-<script src="assets/data/system-design.js?v=2.93"></script>
-<script src="assets/data/episodios.js?v=2.93"></script>
-<script src="assets/data/videocast.js?v=2.93"></script>
-<script src="assets/data/changelog.js?v=2.93"></script>
-<script src="assets/data/i18n.js?v=2.93"></script>
+<script src="assets/data/equivalencias.js?v=2.93.1"></script>
+<script src="assets/data/estrutura.js?v=2.93.1"></script>
+<script src="assets/data/system-design.js?v=2.93.1"></script>
+<script src="assets/data/episodios.js?v=2.93.1"></script>
+<script src="assets/data/videocast.js?v=2.93.1"></script>
+<script src="assets/data/changelog.js?v=2.93.1"></script>
+<script src="assets/data/i18n.js?v=2.93.1"></script>
 <script>
 "use strict";
-/* Dados separados em assets/data/*.js (v2.93): scripts clássicos carregados antes deste, definindo os mesmos globais (LESSONS, SD, PODCAST_EPISODES, CHANGELOG, traduções...). Sem módulos, sem framework, sem backend. */
+/* Dados separados em assets/data/*.js (v2.93.1): scripts clássicos carregados antes deste, definindo os mesmos globais (LESSONS, SD, PODCAST_EPISODES, CHANGELOG, traduções...). Sem módulos, sem framework, sem backend. */
 
 
 
@@ -4645,6 +4683,15 @@ function renderSubnav(){
     b.addEventListener("click",function(){activateItem(currentArea,area.items[+b.dataset.sub])});
   });
 }
+/* altura real do topo em --topbar-h: o menu de itens fixo do desktop
+   encosta logo abaixo dele, mesmo quando o topo quebra em 2 linhas */
+(function(){
+  var h=document.querySelector(".topbar");if(!h)return;
+  function setH(){document.documentElement.style.setProperty("--topbar-h",h.offsetHeight+"px")}
+  setH();
+  if(window.ResizeObserver)new ResizeObserver(setH).observe(h);
+  window.addEventListener("resize",setH);
+})();
 function activateItem(areaKey,item){
   if(typeof creatorMode!=="undefined"&&creatorMode){
     creatorMode=false;creatorSetNoindex(false);
@@ -6672,7 +6719,7 @@ function renderSidebar(){
   $("side-course-count").textContent=total+t(" lições"," lessons");
   $("side-progress-label").textContent=t("PROGRESSO","PROGRESS");
   $("side-author-label").textContent=t("Feito por","Made by");
-  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.93 · Changelog","version 2.93 · Changelog")+
+  $("side-version").innerHTML="Rosetta Cloud · "+t("versão 2.93.1 · Changelog","version 2.93.1 · Changelog")+
     ' <span class="cl-arrow" aria-hidden="true">›</span>';
   $("side-progress-count").textContent=done+" / "+total;
   var langSel=$("lang-select");if(langSel)langSel.value=lang;

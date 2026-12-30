@@ -3,6 +3,11 @@
 All notable changes to Rosetta Cloud are documented here.
 Live site: [rosetta-cloud.vercel.app](https://rosetta-cloud.vercel.app)
 
+## [2.93.1] — 2026-12-30
+
+### Fixed
+- Responsive top bar on phones: controls fit in two compact rows and area items become a two-column grid that scrolls with the page, so in Resumos all 11 items are visible at once, including the Tabela Periódica Cloud and Mapa das Equivalências links. Desktop unchanged.
+
 ## [2.93] — 2026-12-30
 
 ### Added
