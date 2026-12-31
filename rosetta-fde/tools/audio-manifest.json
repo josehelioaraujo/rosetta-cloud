@@ -702,5 +702,37 @@
  "ep12-cena8-peter.mp3": {
   "sha256": "c1f2cf0bbf84b358ea1f234b408c674f2bd61c605152b84a2c715dc792ce2c72",
   "size": 66351
+ },
+ "mapa-cena1-rose.mp3": {
+  "sha256": "e2220f70ef7e204fd2404ea6384032b960e2f10865846f444b46b827607de787",
+  "size": 160959
+ },
+ "mapa-cena2-peter.mp3": {
+  "sha256": "8cd3b10198114a65a4062290be9d778c3dcc2dbc3c68f5c6f75a8260f17063c4",
+  "size": 155487
+ },
+ "mapa-cena3-rose.mp3": {
+  "sha256": "b19b439bdae76cf76eedb46ce60cd94d2c4b6164d9f923e81cf8f88ddd072c74",
+  "size": 159087
+ },
+ "mapa-cena4-peter.mp3": {
+  "sha256": "e3ed29e177a160fa4d03f28594e7bfd8100dde727244d4fd47a35f760d8be85d",
+  "size": 160527
+ },
+ "mapa-cena5-rose.mp3": {
+  "sha256": "f803dc5cf1e0e276af8eeb65623a4c31a0985b71a30ed3ed4ea5be46a838afec",
+  "size": 149871
+ },
+ "mapa-cena6-peter.mp3": {
+  "sha256": "4384a5027822cfd8f17e8774c3dba615643ff4417b0d8373e514ba9d42483d73",
+  "size": 153039
+ },
+ "mapa-cena7-rose.mp3": {
+  "sha256": "5b8dded4b3e50462c83dc633b888b11833138da89b6e6e74cc77aeae55fc05fb",
+  "size": 146127
+ },
+ "mapa-cena8-peter.mp3": {
+  "sha256": "7204f029db29a90c752d57424bf4bbe5a487e1e1374b7a6dca9b52915b32d755",
+  "size": 141951
  }
 }

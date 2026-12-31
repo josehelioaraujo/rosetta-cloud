@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
 <title>Rosetta FDE — Forward Deployed Engineering</title>
-<meta name="description" content="Site de estudo sobre Forward Deployed Engineering (FDE): 12 lições, 12 episódios animados com Rose e Peter, 10 cenários por indústria com texto e vídeo resolvidos passo a passo e a parte de hard e soft skills da profissão, com autoavaliação — do zero ao deploy e ao pós-deploy.">
+<meta name="description" content="Site de estudo sobre Forward Deployed Engineering (FDE): 12 lições, 12 episódios animados com Rose e Peter, 10 cenários por indústria com texto e vídeo resolvidos passo a passo, o mapa interativo de competências em 6 áreas com texto e vídeo e a parte de hard e soft skills da profissão, com autoavaliação — do zero ao deploy e ao pós-deploy.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,500;1,6..72,600&display=swap" rel="stylesheet">
@@ -276,6 +276,67 @@ td .dot2{color:var(--teal2);font-weight:800}
 .note{font-size:13.5px;color:var(--faint);margin-top:10px}
 .book-url{font-size:12.5px;color:var(--faint);word-break:break-all;-webkit-user-select:all;user-select:all}
 .card .row .btn{min-height:44px}
+/* ---------- Mapa de competências (interativo) ---------- */
+.comp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 6px}
+.comp-node{text-align:left;background:var(--panel);border:1.5px solid var(--line);border-radius:var(--radius);padding:16px;color:var(--text);display:flex;flex-direction:column;gap:7px;min-height:150px}
+.comp-node:hover{border-color:var(--gold)}
+.comp-node.on{border-color:var(--gold);background:var(--panel2);box-shadow:0 0 0 1.5px var(--gold) inset}
+.comp-node .cn-top{display:flex;align-items:center;gap:10px}
+.comp-node .cn-num{flex:0 0 auto;width:38px;height:38px;border-radius:50%;border:2px solid var(--gold);color:var(--gold2);font-family:var(--serif);font-weight:700;font-size:18px;display:grid;place-items:center}
+.comp-node.on .cn-num{background:var(--gold);color:#14100a}
+html[data-theme="light"] .comp-node.on .cn-num{color:#fff}
+.comp-node .cn-name{font-family:var(--serif);font-size:19.5px;font-weight:700;line-height:1.15}
+.comp-node .cn-seen{margin-left:auto;color:var(--teal2);font-weight:800;font-size:13px;white-space:nowrap}
+.comp-node .cn-tag{color:var(--muted);font-size:13.5px;line-height:1.45}
+.comp-node .cn-chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:auto}
+.comp-node .cn-chips span{border:1px solid var(--line);background:var(--panel2);border-radius:999px;padding:2px 9px;font-size:11.5px;font-weight:700;color:var(--muted)}
+.comp-node.on .cn-chips span{color:var(--gold2);border-color:var(--gold)}
+.comp-node .cn-open{color:var(--gold2);font-weight:800;font-size:13px}
+.map-progress{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 4px}
+.map-progress .bar{flex:1 1 180px;height:12px;border-radius:99px;background:var(--panel2);border:1px solid var(--line);overflow:hidden}
+.map-progress .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--teal));transition:width .4s}
+.map-progress b{color:var(--gold2)}
+.depth-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0 4px}
+.depth-row .rate-lbl{width:auto;margin-right:2px}
+.depth-row button{border:1.5px solid var(--line);background:var(--panel);color:var(--muted);border-radius:999px;padding:8px 15px;min-height:42px;font-weight:700;font-size:13.5px}
+.depth-row button[aria-pressed="true"]{border-color:var(--teal);color:var(--teal2);box-shadow:0 0 0 1.5px var(--teal) inset}
+.comp-detail{scroll-margin-top:84px;margin-top:16px}
+.comp-detail .cd-head{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.comp-detail .cd-num{flex:0 0 auto;width:52px;height:52px;border-radius:50%;background:var(--gold);color:#14100a;font-family:var(--serif);font-weight:700;font-size:25px;display:grid;place-items:center}
+html[data-theme="light"] .comp-detail .cd-num{color:#fff}
+.comp-detail h2{font-size:clamp(24px,4vw,32px)}
+.comp-detail .cd-cycle{color:var(--teal2);font-weight:800;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase}
+.comp-detail .cd-what{color:var(--muted);max-width:68ch;margin-top:12px;font-size:16px}
+.subrows{display:grid;gap:10px;margin:14px 0}
+.subrow{background:var(--panel2);border:1px solid var(--line);border-radius:13px;padding:13px 15px}
+.subrow .sr-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.subrow b{font-family:var(--serif);font-size:17.5px}
+.subrow .meter{display:flex;gap:4px;align-items:center;margin-left:auto}
+.subrow .meter i{height:8px;width:26px;border-radius:99px;background:var(--panel);border:1px solid var(--line)}
+.subrow .meter i.on{background:var(--gold);border-color:var(--gold)}
+.subrow .meter span{color:var(--muted);font-size:12px;font-weight:700;margin-left:4px}
+.subrow p{color:var(--muted);font-size:14.5px;margin-top:5px}
+.cd-cols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.cd-cols .panel{padding:16px}
+.cd-cols h3{font-size:19px;margin-bottom:6px}
+.cd-cols p{font-size:14.5px}
+.cd-cols p b{color:var(--text)}
+.cd-depth{border-color:var(--teal)}
+.cd-depth .who{color:var(--teal2)}
+.comp-detail .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.map-video{scroll-margin-top:84px}
+.mini-map{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.mini-map a{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--text);background:var(--panel2);border:1.5px solid var(--line);border-radius:13px;padding:13px 14px;min-height:58px;font-weight:700;font-size:14.5px}
+.mini-map a:hover{border-color:var(--gold)}
+.mini-map .cn-num{flex:0 0 auto;width:32px;height:32px;border-radius:50%;border:2px solid var(--gold);color:var(--gold2);font-family:var(--serif);font-weight:700;display:grid;place-items:center}
+.mini-map .chev{margin-left:auto;color:var(--gold2);font-size:22px;font-weight:800}
+@media (max-width:900px){
+  .comp-grid{grid-template-columns:1fr 1fr}
+  .mini-map{grid-template-columns:1fr}
+  .cd-cols{grid-template-columns:1fr}
+  .subrow .meter{margin-left:0}
+}
+@media (max-width:560px){.comp-grid{grid-template-columns:1fr}.comp-node{min-height:0}}
 /* ---------- Cenários por indústria ---------- */
 .lens{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:14px 0}
 .lens .panel{padding:18px}
@@ -413,6 +474,7 @@ html[data-theme="light"] .demand.mid{color:var(--gold2)}
     <div class="topbar">
       <button class="pill drawer-only" id="drawerBtn" type="button" aria-expanded="false">☰ Lições</button>
       <a class="pill" href="#/" id="homeBtn">Início</a>
+      <a class="pill" href="#/mapa" id="mapBtn">Mapa</a>
       <a class="pill" href="#/resumos" id="sumBtn">Resumos</a>
       <a class="pill" href="#/referencias" id="refsBtn">Referências</a>
       <span class="sp"></span>
@@ -426,7 +488,7 @@ html[data-theme="light"] .demand.mid{color:var(--gold2)}
     </div>
     <div class="wrap" id="view"></div>
     <footer class="site">
-      <p><b>Rosetta FDE</b> · v1.4.6 — site de estudo de Hélio Andrade, no padrão da família Rosetta: lições, videocast com Rose e Peter, 10 cenários por indústria com texto e vídeo (★ nas que mais usam FDEs), hard e soft skills com autoavaliação, trade-offs e prática.</p>
+      <p><b>Rosetta FDE</b> · v1.5.0 — site de estudo de Hélio Andrade, no padrão da família Rosetta: lições, videocast com Rose e Peter, 10 cenários por indústria com texto e vídeo (★ nas que mais usam FDEs), mapa interativo de competências em 6 áreas com texto e vídeo, hard e soft skills com autoavaliação, trade-offs e prática.</p>
       <div class="disclaimer" id="footerDisclaimer" role="note" aria-label="Disclaimer">
         <p class="kicker">Disclaimer</p>
         <h3>Conteúdo estritamente educacional, sem vínculo com nenhuma empresa</h3>
@@ -459,8 +521,8 @@ var UI={
   scenNote:"Cenário ilustrativo de estudo, sem empresa real: prazos e números são exemplos para você enxergar a ordem de grandeza e a sequência das decisões, não promessa de resultado.",
   prevScen:"← Cenário anterior",nextScen:"Próximo cenário →",allScen:"Todos os cenários",lessonsBtn:"☰ Lições",darkMode:"☾ Modo escuro",lightMode:"☀ Modo claro",collapseSb:"Recolher barra lateral",expandSb:"Expandir barra lateral",closeSb:"Fechar barra lateral",
   heroK:"A nova profissão da era da IA",heroT:"O engenheiro que <em>entra no cliente</em> e só sai com o sistema rodando",
-  heroL:"Forward Deployed Engineering é o trabalho de sentar dentro da empresa do cliente, entender o problema real, escrever o código, integrar nos sistemas que já existem e ficar até a solução virar rotina em produção. Aqui você estuda a profissão em 12 lições, 12 episódios com Rose e Peter e 10 cenários por indústria resolvidos passo a passo, do zero ao pós-deploy.",
-  stats:[["12","lições completas"],["12","episódios animados"],["10","cenários por indústria"],["4","trilhas de estudo"]],
+  heroL:"Forward Deployed Engineering é o trabalho de sentar dentro da empresa do cliente, entender o problema real, escrever o código, integrar nos sistemas que já existem e ficar até a solução virar rotina em produção. Aqui você estuda a profissão em 12 lições, 12 episódios com Rose e Peter, 10 cenários por indústria resolvidos passo a passo e o mapa interativo de competências em 6 áreas, do zero ao pós-deploy.",
+  stats:[["12","lições completas"],["12","episódios animados"],["10","cenários por indústria"],["6","áreas no mapa de competências"]],
   tracks:"As quatro trilhas",tracksSub:"Da definição da profissão até a carreira: cada trilha tem três lições, e cada lição tem um episódio correspondente no videocast.",
   cloud:"Nuvem de palavras",cloudSub:"Toque num termo para ir direto à lição principal dele.",
   lesson:"Lição",video:"▶ Vídeo",goal:"Objetivo da lição",example:"Exemplo de campo",trade:"Trade-offs",mistakes:"Erros comuns",check:"Checklist do FDE",quiz:"Quiz rápido",
@@ -487,8 +549,8 @@ var UI={
   scenNote:"Illustrative study scenario, no real company: timelines and numbers are examples showing orders of magnitude and decision order, not a promise of results.",
   prevScen:"← Previous scenario",nextScen:"Next scenario →",allScen:"All scenarios",lessonsBtn:"☰ Lessons",darkMode:"☾ Dark mode",lightMode:"☀ Light mode",collapseSb:"Collapse sidebar",expandSb:"Expand sidebar",closeSb:"Close sidebar",
   heroK:"The new profession of the AI era",heroT:"The engineer who <em>goes inside the customer</em> and leaves only when it runs",
-  heroL:"Forward Deployed Engineering means sitting inside the customer's company, understanding the real problem, writing the code, integrating with existing systems, and staying until the solution is routine in production. Study the profession in 12 lessons, 12 episodes with Rose and Peter and 10 industry scenarios solved step by step, from zero to post-deploy.",
-  stats:[["12","full lessons"],["12","animated episodes"],["10","industry scenarios"],["4","study tracks"]],
+  heroL:"Forward Deployed Engineering means sitting inside the customer's company, understanding the real problem, writing the code, integrating with existing systems, and staying until the solution is routine in production. Study the profession in 12 lessons, 12 episodes with Rose and Peter, 10 industry scenarios solved step by step and the interactive 6-area competency map, from zero to post-deploy.",
+  stats:[["12","full lessons"],["12","animated episodes"],["10","industry scenarios"],["6","areas in the competency map"]],
   tracks:"The four tracks",tracksSub:"From the definition of the role to the career: three lessons per track, each with a matching videocast episode.",
   cloud:"Word cloud",cloudSub:"Tap a term to go straight to its main lesson.",
   lesson:"Lesson",video:"▶ Video",goal:"Lesson goal",example:"Field example",trade:"Trade-offs",mistakes:"Common mistakes",check:"FDE checklist",quiz:"Quick quiz",
@@ -515,8 +577,8 @@ var UI={
   scenNote:"Escenario ilustrativo de estudio, sin empresa real: plazos y números son ejemplos para ver el orden de magnitud y la secuencia de decisiones, no una promesa de resultado.",
   prevScen:"← Escenario anterior",nextScen:"Siguiente escenario →",allScen:"Todos los escenarios",lessonsBtn:"☰ Lecciones",darkMode:"☾ Modo oscuro",lightMode:"☀ Modo claro",collapseSb:"Contraer barra lateral",expandSb:"Expandir barra lateral",closeSb:"Cerrar barra lateral",
   heroK:"La nueva profesión de la era de la IA",heroT:"El ingeniero que <em>entra en el cliente</em> y solo sale con el sistema funcionando",
-  heroL:"Forward Deployed Engineering es sentarse dentro de la empresa del cliente, entender el problema real, escribir el código, integrar con los sistemas existentes y quedarse hasta que la solución sea rutina en producción. Estudia la profesión en 12 lecciones, 12 episodios con Rose y Peter y 10 escenarios por industria resueltos paso a paso, de cero al post-deploy.",
-  stats:[["12","lecciones completas"],["12","episodios animados"],["10","escenarios por industria"],["4","rutas de estudio"]],
+  heroL:"Forward Deployed Engineering es sentarse dentro de la empresa del cliente, entender el problema real, escribir el código, integrar con los sistemas existentes y quedarse hasta que la solución sea rutina en producción. Estudia la profesión en 12 lecciones, 12 episodios con Rose y Peter, 10 escenarios por industria resueltos paso a paso y el mapa interactivo de competencias en 6 áreas, de cero al post-deploy.",
+  stats:[["12","lecciones completas"],["12","episodios animados"],["10","escenarios por industria"],["6","áreas en el mapa de competencias"]],
   tracks:"Las cuatro rutas",tracksSub:"De la definición de la profesión a la carrera: tres lecciones por ruta, cada una con su episodio.",
   cloud:"Nube de palabras",cloudSub:"Toca un término para ir directo a su lección principal.",
   lesson:"Lección",video:"▶ Video",goal:"Objetivo de la lección",example:"Ejemplo de campo",trade:"Trade-offs",mistakes:"Errores comunes",check:"Checklist del FDE",quiz:"Quiz rápido",
@@ -1087,7 +1149,7 @@ var REFS=[
  ["Avra — FDEs e a IA corporativa no Brasil (blog)","Por que a IA enterprise no Brasil pede engenheiro embutido no cliente: dados, regulação e a última milha da implantação.","https://avra.ai/blog/forward-deployed-engineers-enterprise-ai-brazil"],
  ["FDE Times — Palantir Delta vs Echo (guia)","Delta (o FDE, constrói) × Echo (deployment strategist, acha o problema certo): a divisão original da Palantir.","https://fdetimes.net/en/guides/palantir-delta-echo-deployment-roles/"]
 ];
-var CLOUD=[["hard skills","/skills/hard","big"],["soft skills","/skills/soft","big"],["FDE","o-que-e-fde","big"],["evals","ia-aplicada-evals","big"],["discovery","discovery","big"],["Palantir","origem-palantir","mid"],["Delta e Echo","origem-palantir","mid"],["adoção","adocao-handoff","big"],["RAG","ia-aplicada-evals","mid"],["agentes","ia-aplicada-evals","mid"],["trade-offs","escopo-sucesso","mid"],["handoff","adocao-handoff","mid"],["playbook","campo-ao-produto","small"],["stakeholders","stakeholders","small"],["integração","prototipo-producao","mid"],["auditoria","seguranca-governanca","small"],["LGPD","seguranca-governanca","small"],["carreira","carreira-fde","big"],["portfólio","carreira-fde","small"],["solutions engineer","fde-vs-outros-cargos","small"],["baseline","discovery","small"],["confiança","stakeholders","small"]];
+var CLOUD=[["mapa de competências","/mapa","big"],["hard skills","/skills/hard","big"],["soft skills","/skills/soft","big"],["FDE","o-que-e-fde","big"],["evals","ia-aplicada-evals","big"],["discovery","discovery","big"],["Palantir","origem-palantir","mid"],["Delta e Echo","origem-palantir","mid"],["adoção","adocao-handoff","big"],["RAG","ia-aplicada-evals","mid"],["agentes","ia-aplicada-evals","mid"],["trade-offs","escopo-sucesso","mid"],["handoff","adocao-handoff","mid"],["playbook","campo-ao-produto","small"],["stakeholders","stakeholders","small"],["integração","prototipo-producao","mid"],["auditoria","seguranca-governanca","small"],["LGPD","seguranca-governanca","small"],["carreira","carreira-fde","big"],["portfólio","carreira-fde","small"],["solutions engineer","fde-vs-outros-cargos","small"],["baseline","discovery","small"],["confiança","stakeholders","small"]];
 var AMAZON_ASSOCIATE_TAG=""; /* preencher com a tag de Associados para os botões gerarem comissão */
 var COURSES=[
  ["Claude Academy — cursos gratuitos da Anthropic","Catálogo público e gratuito: AI Capabilities and Limitations, Claude Platform 101, Claude Code 101, MCP, agent skills e evals. É a parte aberta da trilha oficial de FDE.","https://academy.claude.com/courses","Gratuito · Anthropic"],
@@ -1184,9 +1246,9 @@ function disclaimerHTML(){var t=T();return '<div class="disclaimer" role="note" 
 var openFolders={t1:true};
 function renderChrome(route){
   var t=T();
-  var areas=[["#/aprender",t.areas[0]],["#/videocast",t.areas[1]],["#/pratica",t.areas[2]],["#/cenarios",t.areas[3]],["#/skills",t.areas[4]],["#/resumos",t.areas[5]],["#/referencias",t.refs]];
+  var areas=[["#/aprender",t.areas[0]],["#/videocast",t.areas[1]],["#/pratica",t.areas[2]],["#/cenarios",t.areas[3]],["#/skills",t.areas[4]],["#/mapa",MAP_UI[LANG].lbl],["#/resumos",t.areas[5]],["#/referencias",t.refs]];
   document.getElementById('areas').innerHTML=areas.map(function(a){
-    var on=(route===a[0].slice(2))||(a[0]==='#/aprender'&&(route===''||route.indexOf('licao/')===0))||(a[0]==='#/videocast'&&route.indexOf('video/')===0)||(a[0]==='#/cenarios'&&route.indexOf('cenario/')===0)||(a[0]==='#/skills'&&route.indexOf('skills/')===0);
+    var on=(route===a[0].slice(2))||(a[0]==='#/aprender'&&(route===''||route.indexOf('licao/')===0))||(a[0]==='#/videocast'&&route.indexOf('video/')===0)||(a[0]==='#/cenarios'&&route.indexOf('cenario/')===0)||(a[0]==='#/skills'&&route.indexOf('skills/')===0)||(a[0]==='#/mapa'&&route.indexOf('mapa/')===0);
     return '<a href="'+a[0]+'"'+(on?' class="on"':'')+'>'+a[1]+'</a>';}).join('');
   document.getElementById('folders').innerHTML=TRACKS.map(function(tr){
     var open=openFolders[tr.id]?' open':'';
@@ -1204,10 +1266,15 @@ function renderChrome(route){
   }).join('')+
   '<div class="folder'+(openFolders.skills?' open':'')+'"><button type="button" data-folder="skills" aria-expanded="'+(!!openFolders.skills)+'"><span class="tnum">20</span>'+esc(t.areas[4])+'<span class="chev">›</span></button><ul>'+
   [['skills/hard',t.hardSkills],['skills/soft',t.softSkills],['skills/matriz','Matriz por fase e senioridade'],['skills/autoavaliacao','Autoavaliação']].map(function(x){return '<li><a href="#/'+x[0]+'"'+(route===x[0]?' class="on"':'')+'><span class="n">›</span>'+esc(x[1])+'</a></li>';}).join('')+'</ul></div>';
+  if(route.indexOf('mapa')===0)openFolders.mapa=true;
+  document.getElementById('folders').innerHTML+='<div class="folder'+(openFolders.mapa?' open':'')+'"><button type="button" data-folder="mapa" aria-expanded="'+(!!openFolders.mapa)+'"><span class="tnum">6</span>'+esc(MAP_UI[LANG].title)+'<span class="chev">›</span></button><ul>'+
+  COMP.map(function(c){return '<li><a href="#/mapa/'+c.id+'"'+(route==='mapa/'+c.id?' class="on"':'')+'><span class="n">'+c.num+'</span>'+esc(c.name[LANG])+'</a></li>';}).join('')+
+  '<li><a href="#/mapa"'+(route==='mapa'?' class="on"':'')+'><span class="n">▶</span>'+esc(MAP_UI[LANG].videoT)+'</a></li></ul></div>';
   document.querySelectorAll('[data-folder]').forEach(function(b){b.addEventListener('click',function(){
     var id=b.getAttribute('data-folder');openFolders[id]=!openFolders[id];renderChrome(currentRoute());});});
   document.getElementById('footerDisclaimer').innerHTML='<p class="kicker">'+t.disclaimerK+'</p><h3>'+t.disclaimerT+'</h3><p>'+t.disclaimerB+'</p>';
   document.getElementById('homeBtn').textContent=t.home;
+  document.getElementById('mapBtn').textContent=MAP_UI[LANG].lbl;
   document.getElementById('sumBtn').textContent=t.sum;
   document.getElementById('refsBtn').textContent=t.refs;
   document.getElementById('searchInput').placeholder=t.searchPh;
@@ -1242,6 +1309,7 @@ function viewHome(){
      '<div class="panel"><span class="who">Soft · 10</span><h3>'+t.softSkills+'</h3><p>Discovery, tradução entre negócio e técnica, stakeholders, negociação de escopo, confiança em campo, métricas, autonomia e handoff.</p><p style="margin-top:12px"><a class="btn teal" href="#/skills/soft">'+t.softSkills+' →</a></p></div>'+
      '<div class="panel"><span class="who">Você</span><h3>Autoavaliação</h3><p>Marque seu nível em cada uma das 20 skills e veja onde estão suas prioridades de estudo — sem cadastro, direto na página.</p><p style="margin-top:12px"><a class="btn" href="#/skills/autoavaliacao">'+t.skillsBtn+'</a></p></div>'+
      '</div></section>';
+  h+='<section class="sec"><h2>'+MAP_UI[LANG].homeT+'</h2><p class="sub">'+MAP_UI[LANG].homeSub+'</p><div class="panel"><div class="mini-map">'+COMP.map(function(c){return '<a href="#/mapa/'+c.id+'"><span class="cn-num">'+c.num+'</span><span>'+esc(c.name[LANG])+'</span><span class="chev">›</span></a>';}).join('')+'</div><p style="margin-top:14px"><a class="btn primary" href="#/mapa">'+MAP_UI[LANG].homeBtn+'</a> <a class="btn teal" href="#/mapa">'+t.video+'</a></p></div></section>';
   h+='<section class="sec"><div class="panel"><p class="kicker">'+t.refs+'</p><h3 style="margin-top:6px">Livros, cursos e blogs para continuar</h3><p>'+BOOKS.length+' livros com link da Amazon, '+COURSES.length+' cursos gratuitos e open source e '+REFS.length+' blogs, vagas e artigos — a bibliografia completa da profissão numa página só.</p><p style="margin-top:12px"><a class="btn primary" href="#/referencias">'+t.refs+' →</a></p></div></section>';
   h+='<section class="sec"><div class="panel"><p class="kicker">'+t.house+'</p><h3 style="margin-top:6px">'+t.houseT+'</h3><p>'+t.houseB+'</p></div></section>';
   h+='<section class="sec">'+disclaimerHTML()+'</section>';
@@ -1739,6 +1807,227 @@ function viewScenario(s){
      (next?'<a class="btn primary" href="#/cenario/'+next.id+'">'+t.nextScen+': '+esc(next.ind[LANG])+'</a>':'<a class="btn primary" href="#/cenarios">'+t.allScen+' →</a>')+'</div></article>';
   return h;
 }
+/* ---------- Mapa de competências do FDE (interativo: texto + vídeo) ----------
+   Seis áreas que se encadeiam no ciclo do engajamento. Toque numa área para
+   abrir o texto completo dela; cada área tem a sua cena no vídeo Rose/Peter. */
+var MAP_UI={
+ pt:{lbl:"Mapa",title:"Mapa de competências do FDE",sub:"Seis áreas, um ciclo só: da descoberta do problema ao impacto medido em produção. Toque numa área para abrir o texto completo dela — o que é, onde ela entra no ciclo, as sub-competências com o nível esperado, a armadilha clássica e como praticar e provar. Cada área também tem a sua cena no vídeo com Rose e Peter, logo abaixo.",
+  choose:"Toque numa área para abrir o texto e o vídeo dela.",explored:"áreas exploradas",depthLbl:"Profundidade esperada para",depths:["Em transição","Pleno","Sênior / referência"],
+  what:"O que é esta área",subs:"Sub-competências e nível esperado",field:"Exemplo de campo",trap:"Armadilha clássica",practice:"Como praticar",proof:"Como provar no portfólio",
+  videoArea:"▶ Vídeo desta área",videoT:"Vídeo do mapa — Rose e Peter, uma cena por área",textT:"Texto completo da área",cycle:"Onde entra no ciclo",
+  prevArea:"← Área anterior",nextArea:"Próxima área →",open:"Abrir texto + vídeo ›",seen:"✓ explorada",lesson:"Lição ligada",skills:"Skills ligadas",
+  cycleT:"Como as seis áreas se encadeiam no ciclo",cycleSub:"Nenhuma área trabalha sozinha: o discovery alimenta os dados, os dados alimentam a IA, a IA vira software, o software entra em produção na cloud, e o impacto medido volta como feedback para o produto — e para o próximo discovery.",
+  homeT:"Mapa interativo de competências",homeSub:"As seis áreas do trabalho de FDE num mapa só, para tocar e explorar: engenharia de software, dados e integração, IA e agentes, cloud e produção, discovery e entrega, negócio e impacto — cada uma com texto completo e cena no vídeo com Rose e Peter.",homeBtn:"Explorar o mapa →"},
+ en:{lbl:"Map",title:"The FDE competency map",sub:"Six areas, one cycle: from discovering the problem to measured impact in production. Tap an area to open its full text — what it is, where it enters the cycle, sub-skills with expected level, the classic trap, and how to practice and prove it. Each area also has its scene in the Rose and Peter video below.",
+  choose:"Tap an area to open its text and video.",explored:"areas explored",depthLbl:"Expected depth for",depths:["In transition","Mid-level","Senior / reference"],
+  what:"What this area is",subs:"Sub-skills and expected level",field:"Field example",trap:"Classic trap",practice:"How to practice",proof:"How to prove it in a portfolio",
+  videoArea:"▶ Video of this area",videoT:"Map video — Rose and Peter, one scene per area",textT:"Full area text",cycle:"Where it enters the cycle",
+  prevArea:"← Previous area",nextArea:"Next area →",open:"Open text + video ›",seen:"✓ explored",lesson:"Linked lesson",skills:"Linked skills",
+  cycleT:"How the six areas chain into the cycle",cycleSub:"No area works alone: discovery feeds data, data feeds AI, AI becomes software, software goes to production in the cloud, and measured impact returns as product feedback — and into the next discovery.",
+  homeT:"Interactive competency map",homeSub:"The six areas of FDE work in one tappable map: software engineering, data and integration, AI and agents, cloud and production, discovery and delivery, business and impact — each with full text and a scene in the Rose and Peter video.",homeBtn:"Explore the map →"},
+ es:{lbl:"Mapa",title:"Mapa de competencias del FDE",sub:"Seis áreas, un solo ciclo: del descubrimiento del problema al impacto medido en producción. Toca un área para abrir su texto completo: qué es, dónde entra en el ciclo, sub-competencias con nivel esperado, la trampa clásica y cómo practicar y probarla. Cada área también tiene su escena en el video con Rose y Peter, justo abajo.",
+  choose:"Toca un área para abrir su texto y su video.",explored:"áreas exploradas",depthLbl:"Profundidad esperada para",depths:["En transición","Pleno","Senior / referencia"],
+  what:"Qué es esta área",subs:"Sub-competencias y nivel esperado",field:"Ejemplo de campo",trap:"Trampa clásica",practice:"Cómo practicar",proof:"Cómo probarla en el portafolio",
+  videoArea:"▶ Video de esta área",videoT:"Video del mapa — Rose y Peter, una escena por área",textT:"Texto completo del área",cycle:"Dónde entra en el ciclo",
+  prevArea:"← Área anterior",nextArea:"Siguiente área →",open:"Abrir texto + video ›",seen:"✓ explorada",lesson:"Lección ligada",skills:"Skills ligadas",
+  cycleT:"Cómo las seis áreas se encadenan en el ciclo",cycleSub:"Ninguna área trabaja sola: el discovery alimenta los datos, los datos alimentan la IA, la IA se vuelve software, el software entra en producción en la cloud, y el impacto medido vuelve como feedback para el producto y para el próximo discovery.",
+  homeT:"Mapa interactivo de competencias",homeSub:"Las seis áreas del trabajo de FDE en un solo mapa para tocar y explorar: ingeniería de software, datos e integración, IA y agentes, cloud y producción, discovery y entrega, negocio e impacto — cada una con texto completo y escena en el video con Rose y Peter.",homeBtn:"Explorar el mapa →"}
+};
+var COMP=[
+{id:"software",num:1,short:"Software",
+ name:{pt:"Engenharia de software de produção",en:"Core software engineering",es:"Ingeniería de software de producción"},
+ tag:{pt:"A base: código do qual a operação passa a depender.",en:"The foundation: code operations come to depend on.",es:"La base: código del que la operación pasa a depender."},
+ cycle:"Construção · protótipo → produção",
+ what:"É a área que separa o FDE de quem só recomenda: escrever, testar e manter software de verdade dentro do ambiente do cliente, sem um time de plataforma atrás para salvar. Python e TypeScript são as línguas mais pedidas nas vagas, mas a competência é maior que a linguagem: desenhar APIs que outros sistemas consomem, tratar erro e concorrência, revisar código e entregar em fatias pequenas com integração contínua.",
+ subs:[["Python e TypeScript",5,"As duas línguas do campo: Python para dados e IA, TypeScript para produto e interface. Fluência nas duas vale mais que especialização numa só."],
+       ["APIs e desenho de sistemas",5,"Contratos claros entre sistemas, idempotência, filas e limites de taxa — o desenho que aguenta o cliente real, não só a demo."],
+       ["Testes e qualidade",4,"Teste automatizado onde o erro custa caro e revisão de código como hábito, para mudar sem medo em produção."],
+       ["Git, revisão e CI/CD",4,"Versionamento limpo e pipeline que entrega sozinho: é o que permite corrigir rápido na frente do cliente."]],
+ field:"Numa seguradora, o FDE constrói o serviço que lê o PDF do sinistro e devolve a análise para o sistema de 2009 do cliente. Não é um notebook bonito: é uma API com teste, log e dono — quando ela cai às 3h da manhã, é o telefone dele que toca primeiro.",
+ trap:"Entregar protótipo com cara de produto: funciona na reunião, quebra na segunda semana e queima a confiança que o discovery construiu.",
+ practice:"Construa um sistema pequeno de ponta a ponta — API, banco, testes e deploy — e mantenha ele no ar por semanas, corrigindo o que quebrar.",
+ proof:"Repositório público com testes, README de decisões e histórico de correções, não só o commit inicial.",
+ depth:["Código sólido numa stack, com testes e revisão de alguém mais experiente.","Dono de um serviço em produção: API, testes, pipeline e correção sem supervisão diária.","Define o padrão de engenharia que outros FDEs reutilizam nos próximos clientes."],
+ lesson:"prototipo-producao",skills:"hard"},
+{id:"dados",num:2,short:"Dados",
+ name:{pt:"Dados e integração",en:"Data & integration",es:"Datos e integración"},
+ tag:{pt:"Onde o projeto vive ou morre: o dado real do cliente.",en:"Where the project lives or dies: the customer's real data.",es:"Donde el proyecto vive o muere: el dato real del cliente."},
+ cycle:"Discovery técnico · integração",
+ what:"Onde o projeto vive ou morre. O dado real do cliente vem torto, duplicado, atrasado e espalhado em sistemas que ninguém quer tocar: ERP antigo, planilha sagrada, arquivo que chega por e-mail. O FDE inventaria as fontes, modela o que importa, constrói os conectores e vigia a qualidade do dado em produção — porque modelo nenhum salva uma integração mal feita.",
+ subs:[["SQL e modelagem de dados",5,"Consultar, juntar e modelar sem criar uma segunda bagunça: é a ferramenta diária de quem vive dentro do dado do cliente."],
+       ["Pipelines e qualidade de dados",5,"Ingestão com validação, quarentena do dado ruim e alerta quando a fonte muda — qualidade medida, não presumida."],
+       ["Mapeamento de esquemas e conectores",4,"Traduzir o campo do sistema antigo para o conceito do negócio, registrando cada decisão para o próximo não adivinhar."],
+       ["Legado, arquivos e eventos",4,"API antiga, fila, arquivo e evento: integrar no sistema que existe, não no que o slide imaginou."]],
+ field:"Num banco, o dado de fraude vive em três sistemas com três definições de “cliente”. Antes de qualquer modelo, o FDE passa duas semanas reconciliando as definições com quem opera — e descobre que metade do problema era cadastro duplicado, não falta de IA.",
+ trap:"Começar pelo modelo e descobrir no piloto que o dado não chega, chega tarde ou chega errado. Cronograma de FDE se perde em dado, não em algoritmo.",
+ practice:"Integre duas fontes públicas incompatíveis — formatos, chaves e fusos diferentes — e documente cada sujeira encontrada e como tratou.",
+ proof:"Estudo de caso de integração: mapa dos sistemas, sujeiras do dado e decisões de reconciliação escritas.",
+ depth:["SQL confiante e leitura de esquema alheio sem medo, com supervisão no desenho.","Dono do pipeline: ingestão, qualidade, conectores e alerta quando a fonte quebra.","Desenha a estratégia de dados que destrava vários projetos e clientes ao mesmo tempo."],
+ lesson:"prototipo-producao",skills:"hard"},
+{id:"ia",num:3,short:"IA e agentes",
+ name:{pt:"IA e agentes",en:"AI & agent engineering",es:"IA y agentes"},
+ tag:{pt:"O coração técnico atual: contexto, agentes e evals.",en:"Today's technical core: context, agents and evals.",es:"El corazón técnico actual: contexto, agentes y evals."},
+ cycle:"Protótipo · evals · piloto",
+ what:"O coração técnico atual do cargo. Não é “chamar a API do modelo”: é montar o contexto certo para ele responder bem, buscar nos documentos do cliente com citação, dar ferramentas ao agente com limites e aprovação humana onde o erro custa caro — e provar, com evals, que ele acerta o suficiente para ir a produção. Escolher o modelo é uma decisão de custo, latência e qualidade, não de torcida.",
+ subs:[["Context engineering e RAG",5,"O que entra na janela do modelo decide a resposta: busca nos documentos do cliente, citação da fonte e corte do ruído."],
+       ["Agentes, ferramentas e MCP",5,"Agente que executa tarefa com ferramenta, pede aprovação antes de agir e registra cada passo para auditoria."],
+       ["Escolha de modelo e custo",4,"Modelo maior nem sempre é melhor: medir qualidade, latência e custo por tarefa antes de decidir."],
+       ["Evals e avaliação contínua",5,"Conjunto de casos reais com resposta esperada, julgamento de quem opera e regressão a cada mudança de prompt ou modelo."]],
+ field:"Num hospital, o agente resume o prontuário para o médico revisar. O FDE monta a busca com citação de cada trecho, bloqueia qualquer afirmação sem fonte e mede o acerto com os próprios médicos julgando os casos — lançamento decidido por número, não por entusiasmo.",
+ trap:"Demo que impressiona e produção que decepciona: sem evals, ninguém sabe se o agente acerta 95% ou 60% — até o cliente descobrir sozinho.",
+ practice:"Monte um RAG sobre documentos reais e bagunçados, depois um agente que executa uma tarefa com ferramenta e pede aprovação humana antes de agir. Meça os dois com casos reais.",
+ proof:"Demo funcionando com os casos em que ela erra documentados e a tabela de evals com a evolução do acerto.",
+ depth:["Primeiro RAG com citação e um conjunto inicial de evals, revisado por alguém sênior.","Agente em produção com ferramentas, limites, evals e regressão a cada mudança.","Define a estratégia de IA e de avaliação que a empresa repete em vários clientes."],
+ lesson:"ia-aplicada-evals",skills:"hard"},
+{id:"cloud",num:4,short:"Cloud",
+ name:{pt:"Cloud e produção",en:"Cloud & production",es:"Cloud y producción"},
+ tag:{pt:"No ar no ambiente do cliente, com olhos em tudo.",en:"Live in the customer's environment, eyes on everything.",es:"En producción en el ambiente del cliente, con ojos en todo."},
+ cycle:"Deploy · pós-deploy",
+ what:"Colocar no ar no ambiente do cliente — que quase nunca é o ambiente dos sonhos — e enxergar o que acontece depois. Contêineres, infraestrutura como código, identidade e rede com permissão mínima, logs, métricas e alertas que acordam a pessoa certa. E quando quebra, porque um dia quebra: responder ao incidente com calma, rollback ensaiado e comunicação honesta com o cliente.",
+ subs:[["Contêineres e Kubernetes",4,"Empacotar e rodar o sistema de forma repetível, no ambiente que o cliente tem — não no que você gostaria que ele tivesse."],
+       ["Infraestrutura como código",4,"Ambiente descrito em código e revisado como código: é o que torna o próximo deploy igual ao anterior."],
+       ["Identidade, rede e segurança",5,"Acesso mínimo, trilha de auditoria e dado pessoal protegido: é o que destrava jurídico e segurança, ou trava o projeto inteiro."],
+       ["Observabilidade e incidentes",5,"Logs, métricas, alertas e plantão: saber que quebrou antes do cliente ligar, e corrigir com rollback ensaiado."]],
+ field:"Numa distribuidora de energia, o sistema entra em produção em etapas, região por região, com modo sombra comparando a decisão nova com a antiga. Na primeira madrugada de tempestade, o alerta dispara, o rollback entra em minutos e o cliente nem percebe — esse é o trabalho.",
+ trap:"Tratar deploy como linha de chegada: sem observabilidade e rollback, o primeiro incidente vira crise de confiança, não só problema técnico.",
+ practice:"Suba sua aplicação com pipeline automático, painel de logs e um rollback testado de verdade, não só descrito.",
+ proof:"Link do sistema no ar, painel de observabilidade e roteiro de rollback executado, com o relato do que aprendeu.",
+ depth:["Deploy guiado com pipeline pronto e leitura básica de logs e métricas.","Dono da produção: IaC, identidade, alertas, plantão inicial e rollback sem supervisão.","Desenha a plataforma e os padrões de confiabilidade que vários projetos herdam."],
+ lesson:"seguranca-governanca",skills:"hard"},
+{id:"discovery",num:5,short:"Discovery",
+ name:{pt:"Discovery e entrega no cliente",en:"Customer discovery & delivery",es:"Discovery y entrega en el cliente"},
+ tag:{pt:"Abre o projeto e fecha: problema real e adoção.",en:"Opens the project and closes it: real problem and adoption.",es:"Abre el proyecto y lo cierra: problema real y adopción."},
+ cycle:"Discovery · escopo · piloto · rollout",
+ what:"A área que abre o projeto e também a que fecha. Sentar onde o trabalho acontece, descobrir o problema real por trás do pedido oficial, mapear quem decide, quem usa e quem pode vetar, recortar a fatia mínima que prova valor e conduzir piloto e rollout sem atropelar quem opera. Sem discovery, constrói-se a coisa errada com capricho; sem entrega bem conduzida, a coisa certa morre sem adoção.",
+ subs:[["Discovery e requisitos reais",5,"Escutar e perguntar no local do trabalho, medir a linha de base e validar o mapa do processo com quem opera."],
+       ["Desenho da solução e escopo",5,"Recortar a fatia mínima valiosa e defender o corte com número: dizer não ao pedido sem dizer não à pessoa."],
+       ["Stakeholders e alinhamento",4,"Transformar bloqueador em coautor antes que ele vire veto no fim do projeto."],
+       ["Piloto, rollout e gestão de mudança",5,"Um time, uma região, uma unidade usando de verdade — depois expandir em etapas, treinando quem usa."]],
+ field:"Num varejo, o pedido oficial era “um chatbot”. Sentando com o atendimento, o FDE descobre que 70% dos contatos eram “cadê meu pedido” por falta de rastreio claro. A fatia mínima vira uma página de rastreio integrada — e o chatbot espera a segunda fase, com o problema certo na mão.",
+ trap:"Aceitar o pedido oficial como problema: construir exatamente o que foi pedido e descobrir, no piloto, que ninguém precisava daquilo.",
+ practice:"Acompanhe alguém trabalhando por uma hora só perguntando e anotando; depois resuma o processo e confirme com a pessoa.",
+ proof:"Mapa de processo validado por quem opera, com a linha de base medida e o escopo recortado por escrito.",
+ depth:["Boa escuta e perguntas preparadas, com um sênior conduzindo as reuniões difíceis.","Conduz discovery, escopo e piloto sozinho, negociando corte com o cliente.","Destrava contas travadas: stakeholders difíceis e mudança de processo em escala."],
+ lesson:"discovery",skills:"soft"},
+{id:"impacto",num:6,short:"Impacto",
+ name:{pt:"Negócio e impacto de produto",en:"Business & product impact",es:"Negocio e impacto de producto"},
+ tag:{pt:"Transforma entrega em resultado medido.",en:"Turns delivery into measured results.",es:"Convierte la entrega en resultado medido."},
+ cycle:"Escopo · piloto · pós-deploy · feedback",
+ what:"A área que transforma entrega em resultado. Fazer a conta do cliente antes de construir — onde dói em dinheiro, tempo ou risco —, medir a linha de base, provar o retorno depois do deploy e comunicar isso para quem decide renovar e expandir. E o ciclo se fecha aqui: o que o FDE aprende em campo volta como feedback estruturado para o produto, para o próximo cliente começar mais adiante.",
+ subs:[["Métricas de sucesso e linha de base",5,"Número combinado antes, medido depois, sem se enganar: adoção e impacto no workflow, não só deploy."],
+       ["ROI e conta do negócio",4,"Custo atual, ganho esperado e custo de não fazer nada — a conta que sustenta o escopo e o preço."],
+       ["Pensamento de produto e roadmap",4,"Enxergar o que deste cliente vira padrão para os próximos, e o que é customização que vira beco sem saída."],
+       ["Comunicação executiva e feedback",4,"Status que a diretoria lê em dois minutos e feedback de campo que o time de produto consegue usar."]],
+ field:"Numa indústria, o piloto de manutenção preditiva mede a linha de base antes: paradas não planejadas por mês. Três meses depois do deploy, o número caiu e a conta fecha na frente da diretoria — é esse gráfico, não a arquitetura, que aprova a expansão para as outras plantas.",
+ trap:"Medir sucesso por entrega de software: sistema no ar, ninguém usando, impacto zero — e a renovação morre em silêncio.",
+ practice:"Pegue um processo conhecido e monte a conta: custo atual, ganho esperado e como medir sem se enganar.",
+ proof:"Estudo de caso com linha de base, resultado medido e premissas explícitas, que um executivo entende e um engenheiro respeita.",
+ depth:["Entende a métrica do projeto e reporta com honestidade, sem inflar número.","Faz a conta do cliente, negocia escopo com ROI e prova impacto no piloto.","Influencia roadmap e estratégia com evidência de campo de vários clientes."],
+ lesson:"escopo-sucesso",skills:"soft"}
+];
+var MAPA_FLOW=["1 · Software","2 · Dados","3 · IA e agentes","4 · Cloud","5 · Discovery","6 · Impacto"];
+var MAPA_SCENES=[{"hot": -1, "text": "Oi, eu sou a Rose. Neste episódio, o mapa de competências do FDE: seis áreas que, juntas, levam um sistema de inteligência artificial do problema do cliente até o impacto medido em produção. Não é uma lista para decorar. É um ciclo: cada área entra numa fase do trabalho, e a fraqueza em qualquer uma delas aparece no cliente, mais cedo ou mais tarde.", "title": "Abertura · seis áreas, um ciclo", "who": "rose"}, {"hot": 0, "text": "Eu sou o Peter. Área um: engenharia de software de produção. O FDE escreve código do qual a operação passa a depender, geralmente em Python ou TypeScript, com testes, revisão e entrega contínua. Sem essa base, tudo o resto vira apresentação bonita. Com ela, o cliente ganha um sistema que aguenta o dia a dia, e não só o dia da demonstração.", "title": "Área 1 · Engenharia de software", "who": "peter"}, {"hot": 1, "text": "Área dois: dados e integração. É onde o projeto vive ou morre. O dado real do cliente vem torto, duplicado e atrasado, espalhado em sistemas antigos que ninguém quer tocar. O FDE modela, limpa, conecta e vigia a qualidade desse dado, porque modelo nenhum salva uma integração mal feita. Quem domina os dados, domina o cronograma.", "title": "Área 2 · Dados e integração", "who": "rose"}, {"hot": 2, "text": "Área três: inteligência artificial e agentes. Aqui mora o coração técnico do cargo hoje: montar o contexto certo para o modelo, buscar nos documentos do cliente com citação, dar ferramentas ao agente com limites claros e medir tudo com avaliações, os evals. Escolher o modelo é só uma parte. Provar que ele acerta, com número, é o trabalho.", "title": "Área 3 · IA e agentes", "who": "peter"}, {"hot": 3, "text": "Área quatro: cloud e produção. Colocar no ar no ambiente do cliente, com identidade, rede e permissão mínima, infraestrutura como código e olhos em tudo: logs, métricas e alertas. E quando quebra, porque um dia quebra, responder ao incidente com calma e rollback ensaiado. Produção não é o fim do projeto. É onde ele começa a valer.", "title": "Área 4 · Cloud e produção", "who": "rose"}, {"hot": 4, "text": "Área cinco: discovery e entrega no cliente. Sentar onde o trabalho acontece, descobrir o problema real por trás do pedido oficial, recortar a fatia mínima que prova valor e conduzir piloto e rollout sem atropelar quem opera. É a área que abre o projeto e também a que fecha, porque adoção não acontece por decreto: acontece por confiança.", "title": "Área 5 · Discovery e entrega", "who": "peter"}, {"hot": 5, "text": "Área seis: negócio e impacto. Fazer a conta do cliente antes de construir, medir a linha de base, provar o retorno depois do deploy e transformar o que aprendeu em campo em melhoria de produto. Sem essa área, o FDE entrega software. Com ela, entrega resultado, e é por resultado que a empresa renova e expande o contrato.", "title": "Área 6 · Negócio e impacto", "who": "rose"}, {"hot": -1, "text": "Para fechar: ninguém domina as seis áreas no mesmo nível, e nem precisa. A profundidade esperada muda com a senioridade e com o cliente. Use o mapa interativo logo acima do vídeo: toque em cada área, leia o texto completo, veja como praticar e como provar, e monte sua ordem de estudo. Até o próximo episódio!", "title": "Fechamento · profundidade por senioridade", "who": "peter"}];
+function compById(id){for(var i=0;i<COMP.length;i++)if(COMP[i].id===id)return COMP[i];return null;}
+function scenesOfMapa(){
+  var raw=MAPA_SCENES.map(function(s){return {who:s.who,hot:s.hot,title:s.title,text:s.text};});
+  raw.forEach(function(s){s.chunks=chunkText(s.text);});
+  return raw;
+}
+function mapaAudioSrc(si,who){return 'assets/audio/mapa-cena'+(si+1)+'-'+who+'.mp3';}
+var mapState={sel:"software",depth:1,seen:{}};
+function compNodeHTML(c){
+  var m=MAP_UI[LANG],on=mapState.sel===c.id,seen=!!mapState.seen[c.id];
+  return '<button type="button" class="comp-node'+(on?' on':'')+'" data-comp="'+c.id+'" aria-pressed="'+on+'">'+
+   '<span class="cn-top"><span class="cn-num">'+c.num+'</span><span class="cn-name">'+esc(c.name[LANG])+'</span>'+(seen?'<span class="cn-seen">'+m.seen+'</span>':'')+'</span>'+
+   '<span class="cn-tag">'+esc(c.tag[LANG])+'</span>'+
+   '<span class="cn-chips">'+c.subs.map(function(s){return '<span>'+esc(s[0])+'</span>';}).join('')+'</span>'+
+   '<span class="cn-open">'+m.open+'</span></button>';
+}
+function compDetailHTML(c){
+  var t=T(),m=MAP_UI[LANG],idx=COMP.indexOf(c),prev=COMP[idx-1],next=COMP[idx+1],lesson=lessonById(c.lesson);
+  var h='<div class="panel comp-detail" id="compDetail"><div class="cd-head"><span class="cd-num">'+c.num+'</span><div>'+
+   '<p class="cd-cycle">'+m.cycle+': '+esc(c.cycle)+'</p><h2>'+esc(c.name[LANG])+'</h2><p style="color:var(--muted)">'+esc(c.tag[LANG])+'</p></div></div>';
+  h+='<p class="cd-what"><b style="color:var(--gold2)">'+m.what+'.</b> '+esc(c.what)+'</p>';
+  h+='<h3 style="font-size:21px;margin-top:20px">'+m.subs+'</h3><div class="subrows">'+c.subs.map(function(s){
+    var meter='';for(var i=1;i<=5;i++)meter+='<i class="'+(i<=s[1]?'on':'')+'"></i>';
+    return '<div class="subrow"><div class="sr-top"><b>'+esc(s[0])+'</b><span class="meter" role="img" aria-label="Nível esperado '+s[1]+' de 5">'+meter+'<span>'+s[1]+'/5</span></span></div><p>'+esc(s[2])+'</p></div>';
+  }).join('')+'</div>';
+  h+='<div class="cd-cols">'+
+   '<div class="panel"><span class="who" style="color:var(--gold2);font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase">'+m.field+'</span><p style="margin-top:6px">'+esc(c.field)+'</p></div>'+
+   '<div class="panel"><span class="who" style="color:var(--danger);font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase">'+m.trap+'</span><p style="margin-top:6px">'+esc(c.trap)+'</p></div>'+
+   '<div class="panel cd-depth"><span class="who" style="font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase">'+m.depthLbl+' '+esc(m.depths[mapState.depth])+'</span><p style="margin-top:6px">'+esc(c.depth[mapState.depth])+'</p></div>'+
+   '<div class="panel"><span class="who" style="color:var(--gold2);font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase">'+m.practice+'</span><p style="margin-top:6px">'+esc(c.practice)+'</p><p style="margin-top:10px"><b>'+m.proof+':</b> '+esc(c.proof)+'</p></div>'+
+   '</div>';
+  h+='<div class="row"><button type="button" class="btn teal" data-map-video="'+(idx+1)+'">'+m.videoArea+' · '+t.scene+' '+(idx+2)+'</button>'+
+   (lesson?'<a class="btn primary" href="#/licao/'+lesson.id+'">'+m.lesson+' '+lesson.num+' · '+esc(lesson.title[LANG])+' →</a>':'')+
+   '<a class="btn" href="#/skills/'+c.skills+'">'+m.skills+' →</a></div>';
+  h+='<div class="row">'+(prev?'<button type="button" class="btn" data-comp-go="'+prev.id+'">'+m.prevArea+': '+esc(prev.short)+'</button>':'')+
+   (next?'<button type="button" class="btn primary" data-comp-go="'+next.id+'">'+m.nextArea+': '+esc(next.short)+'</button>':'<a class="btn primary" href="#/skills/autoavaliacao">'+t.skillsBtn+'</a>')+'</div>';
+  return h+'</div>';
+}
+function viewMapa(selId){
+  var t=T(),m=MAP_UI[LANG];
+  if(selId&&compById(selId))mapState.sel=selId;
+  mapState.seen[mapState.sel]=true;
+  var seenCount=COMP.filter(function(c){return mapState.seen[c.id];}).length;
+  var h='<p class="crumb">'+m.lbl+' · 6 áreas · texto + vídeo</p><h1 style="font-size:clamp(30px,5vw,44px);margin:8px 0 6px">'+m.title+'</h1><p class="lede" style="font-size:16.5px">'+m.sub+'</p>';
+  if(LANG!=='pt')h+='<p class="note" style="margin-top:8px">'+t.ptOnly+'</p>';
+  h+='<div class="map-progress" id="mapProgress"><b>'+seenCount+' '+t.of+' 6</b><span style="color:var(--muted)">'+m.explored+'</span><span class="bar"><i style="width:'+Math.round(seenCount/6*100)+'%"></i></span></div>';
+  h+='<section class="sec" style="margin-top:18px"><h2>'+m.choose+'</h2><div class="comp-grid" id="compGrid">'+COMP.map(compNodeHTML).join('')+'</div>';
+  h+='<div class="depth-row" id="depthRow"><span class="rate-lbl">'+m.depthLbl+':</span>'+m.depths.map(function(d,i){
+    return '<button type="button" data-depth="'+i+'" aria-pressed="'+(mapState.depth===i)+'">'+esc(d)+'</button>';}).join('')+'</div>';
+  h+='<h2 style="font-size:24px;margin-top:22px">'+m.textT+'</h2><div id="compDetailWrap">'+compDetailHTML(compById(mapState.sel))+'</div></section>';
+  h+='<section class="sec map-video" id="mapa-video"><h2>'+m.videoT+'</h2><p class="sub">'+m.choose+'</p>';
+  h+=playerHTML('Rosetta FDE · '+m.title+' · Rose e Peter',m.title);
+  h+='</section>';
+  h+='<section class="sec"><h2>'+m.cycleT+'</h2><p class="sub">'+m.cycleSub+'</p>';
+  h+=flowHTML({flow:["5 · Discovery","2 · Dados","3 · IA + evals","1 · Software","4 · Cloud/produção","6 · Impacto medido"]},5);
+  h+='<table><thead><tr><th>Fase do ciclo</th><th>Área que lidera</th><th>O que ela entrega para a próxima</th></tr></thead><tbody>'+
+   [['Discovery e escopo','5 · Discovery + 6 · Impacto','Problema real, linha de base e fatia mínima combinada'],
+    ['Dados e protótipo','2 · Dados + 3 · IA e agentes','Dado conectado e protótipo avaliado com casos reais'],
+    ['Construção integrada','1 · Software + 3 · IA e agentes','Sistema de produção ligado nos sistemas do cliente'],
+    ['Piloto e deploy','4 · Cloud + 5 · Discovery','Produção em etapas, com adoção acompanhada de perto'],
+    ['Pós-deploy e impacto','6 · Impacto + 4 · Cloud','Impacto medido, cliente operando sozinho e feedback para o produto']]
+   .map(function(r){return '<tr><td data-l="Fase">'+esc(r[0])+'</td><td data-l="Área">'+esc(r[1])+'</td><td data-l="Entrega">'+esc(r[2])+'</td></tr>';}).join('')+'</tbody></table></section>';
+  h+='<div class="prevnext"><a class="btn" href="#/skills">← '+t.areas[4]+'</a><a class="btn primary" href="#/cenarios">'+t.areas[3]+' →</a></div>';
+  return h;
+}
+function bindMapa(root){
+  bindPlayer(scenesOfMapa(),MAPA_FLOW,function(si,who){return mapaAudioSrc(si,who);});
+  function refresh(scrollDetail){
+    var m=MAP_UI[LANG],t=T();
+    root.querySelector('#compGrid').innerHTML=COMP.map(compNodeHTML).join('');
+    root.querySelector('#compDetailWrap').innerHTML=compDetailHTML(compById(mapState.sel));
+    var seenCount=COMP.filter(function(c){return mapState.seen[c.id];}).length;
+    root.querySelector('#mapProgress').innerHTML='<b>'+seenCount+' '+t.of+' 6</b><span style="color:var(--muted)">'+m.explored+'</span><span class="bar"><i style="width:'+Math.round(seenCount/6*100)+'%"></i></span>';
+    root.querySelectorAll('[data-depth]').forEach(function(b){b.setAttribute('aria-pressed',String(+b.getAttribute('data-depth')===mapState.depth));});
+    bindCompButtons();
+    if(scrollDetail){var d=document.getElementById('compDetail');if(d)d.scrollIntoView({behavior:'smooth'});}
+  }
+  function select(id,scrollDetail){
+    if(!compById(id))return;
+    mapState.sel=id;mapState.seen[id]=true;
+    try{if(location.hash!=='#/mapa/'+id)history.replaceState(null,'','#/mapa/'+id);}catch(e){}
+    refresh(scrollDetail);
+  }
+  function bindCompButtons(){
+    root.querySelectorAll('[data-comp]').forEach(function(b){
+      b.addEventListener('click',function(){select(b.getAttribute('data-comp'),true);});});
+    root.querySelectorAll('[data-comp-go]').forEach(function(b){
+      b.addEventListener('click',function(){select(b.getAttribute('data-comp-go'),true);});});
+    root.querySelectorAll('[data-map-video]').forEach(function(b){
+      b.addEventListener('click',function(){
+        var sceneBtn=root.querySelector('[data-scene="'+b.getAttribute('data-map-video')+'"]');
+        if(sceneBtn)sceneBtn.click();
+        var pv=document.getElementById('mapa-video');if(pv)pv.scrollIntoView({behavior:'smooth'});
+        var playBtn=document.getElementById('playBtn');
+        if(playBtn&&playBtn.textContent.indexOf('▶')>-1)setTimeout(function(){playBtn.click();},350);
+      });});
+  }
+  root.querySelectorAll('[data-depth]').forEach(function(b){
+    b.addEventListener('click',function(){mapState.depth=+b.getAttribute('data-depth');refresh(false);});});
+  bindCompButtons();
+}
 /* ---------- Skills ---------- */
 var skillRatings={};
 function skillCardHTML(s,i,kind){
@@ -1989,11 +2278,16 @@ function viewSearch(q){
   var skillHits=[];
   HARD_SKILLS.forEach(function(s,i){if(('hard skills '+s[0]+' '+s[3]).toLowerCase().indexOf(needle)>-1)skillHits.push(['Hard',s,'hard']);});
   SOFT_SKILLS.forEach(function(s,i){if(('soft skills '+s[0]+' '+s[3]).toLowerCase().indexOf(needle)>-1)skillHits.push(['Soft',s,'soft']);});
-  if(skillHits.length)h+='<h2 style="font-size:24px;margin:6px 0 14px">'+t.skills+'</h2><div class="cards">'+skillHits.map(function(x){
+  var mapHits=COMP.filter(function(c){
+    var hay=(MAP_UI.pt.title+' mapa competências '+c.name.pt+' '+c.name.en+' '+c.name.es+' '+c.tag.pt+' '+c.what+' '+c.subs.map(function(x){return x[0];}).join(' ')).toLowerCase();
+    return hay.indexOf(needle)>-1;});
+  if(mapHits.length)h+='<h2 style="font-size:24px;margin:6px 0 14px">'+MAP_UI[LANG].title+'</h2><div class="cards">'+mapHits.map(function(c){
+    return '<article class="card"><span class="tag">'+MAP_UI[LANG].lbl+' · '+c.num+' '+t.of+' 6</span><h3>'+esc(c.name[LANG])+'</h3><p>'+esc(c.tag[LANG])+'</p><div class="row"><a class="btn primary" href="#/mapa/'+c.id+'">'+MAP_UI[LANG].open+'</a></div></article>';}).join('')+'</div>';
+  if(skillHits.length)h+='<h2 style="font-size:24px;margin:26px 0 14px">'+t.skills+'</h2><div class="cards">'+skillHits.map(function(x){
     return '<article class="card"><span class="tag">'+x[0]+' skill · '+esc(x[1][2])+'</span><h3>'+esc(x[1][0])+'</h3><p>'+esc(x[1][3])+'</p><div class="row"><a class="btn primary" href="#/skills/'+x[2]+'">'+t.skillsBtn+'</a></div></article>';}).join('')+'</div>';
   if(scenHits.length)h+='<h2 style="font-size:24px;margin:26px 0 14px">'+t.scen+'</h2><div class="cards">'+scenHits.map(scenCardHTML).join('')+'</div>';
   if(hits.length)h+='<h2 style="font-size:24px;margin:26px 0 14px">'+t.areas[0]+'</h2><div class="cards">'+hits.map(cardHTML).join('')+'</div>';
-  if(!hits.length&&!scenHits.length&&!skillHits.length)h+='<p class="empty">'+t.noRes+'</p>';
+  if(!hits.length&&!scenHits.length&&!skillHits.length&&!mapHits.length)h+='<p class="empty">'+t.noRes+'</p>';
   return h;
 }
 /* ---------- Router ---------- */
@@ -2007,6 +2301,7 @@ function render(){
   else if(route==='pratica'){view.innerHTML=viewPractice();bindPractice();}
   else if(route==='cenarios'){view.innerHTML=viewScenarios();}
   else if(route==='skills'||route.indexOf('skills/')===0){view.innerHTML=viewSkills();bindSkills(view);}
+  else if(route==='mapa'||route.indexOf('mapa/')===0){view.innerHTML=viewMapa(route.slice(5).replace(/\/video$/,''));bindMapa(view);}
   else if(route.indexOf('cenario/')===0&&(l=scenarioById(route.slice(8).replace(/\/video$/,'')))){view.innerHTML=viewScenario(l);bindScenarioVideo(l);}
   else if(route==='resumos'){view.innerHTML=viewSummaries();}
   else if(route==='referencias'){view.innerHTML=viewReferences();}
@@ -2022,7 +2317,10 @@ function render(){
   closeDrawer();
   var anchor={'skills/hard':'skills-hard','skills/soft':'skills-soft','skills/matriz':'skills-matriz','skills/autoavaliacao':'skills-autoavaliacao'}[route];
   var target=anchor?document.getElementById(anchor):null;
-  if(/\/video$/.test(route)&&route.indexOf('cenario/')===0){
+  if(/\/video$/.test(route)&&route.indexOf('mapa/')===0){
+    var mv=document.getElementById('mapa-video');if(mv)mv.scrollIntoView();
+  }
+  else if(/\/video$/.test(route)&&route.indexOf('cenario/')===0){
     var pv=document.getElementById('cenario-video');if(pv)pv.scrollIntoView();
   }
   else if(target){target.scrollIntoView();}
