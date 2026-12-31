@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "node tools/decode-audio.js",
+  "framework": null,
+  "outputDirectory": "dist",
+  "git": { "deploymentEnabled": { "internal-*": false } }
+}
