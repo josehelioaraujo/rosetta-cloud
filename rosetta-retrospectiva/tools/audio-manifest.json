@@ -1,0 +1,14 @@
+{
+ "retrospectiva-continua-en.mp3": {
+  "sha256": "dd89c5c349869f592cec1285fd90aae330c291b9acd86815768e30615a086bbb",
+  "size": 2232957
+ },
+ "retrospectiva-continua-es.mp3": {
+  "sha256": "27674e165b1a7e2ec866b3a13d7709dbdd0d69db7859ffbf316e9a36e64029eb",
+  "size": 2475165
+ },
+ "retrospectiva-continua.mp3": {
+  "sha256": "4571f27aeedfd85ce9a8b41eddc6b61be7f5f008b80b4c6f25dd35b2f0c6f734",
+  "size": 2606002
+ }
+}
