@@ -1,0 +1,2826 @@
+{
+ "abertos-fala01-rose.mp3": {
+  "sha256": "73f222f987e58d5d6ba13b35be88f3150c3e1792af75b323b9163001cf114b1d",
+  "size": 246351
+ },
+ "abertos-fala02-peter.mp3": {
+  "sha256": "8eef082e820085aa72d23b06dbffb5150f18647c560aec1e095a826980bb5807",
+  "size": 384735
+ },
+ "abertos-fala03-rose.mp3": {
+  "sha256": "ac283f6538a84b487c8e1f94e0b0c9c20abeb9ef3b9b0d90d4b82e24fbb68e53",
+  "size": 397263
+ },
+ "abertos-fala04-peter.mp3": {
+  "sha256": "3d33df4c7186c9db92e2943553e2e03f2216b9c165ccbb46ee61e5ff722e5183",
+  "size": 319503
+ },
+ "abertos-fala05-rose.mp3": {
+  "sha256": "310d59922b10ad7d85ede10c3d6b727731f922ace7e5530d98aff740e11b1c67",
+  "size": 358383
+ },
+ "abertos-fala06-rose.mp3": {
+  "sha256": "613ea9a91040636656288316b14fdcd3a919c109cad54c8f0cb505e31a2c61c9",
+  "size": 272271
+ },
+ "abertos-fala07-peter.mp3": {
+  "sha256": "15c3f35bbd5d0929ae8058773214facbf95b9b3bd11b01a473c716f80e9fa0b5",
+  "size": 389775
+ },
+ "abertos-fala08-peter.mp3": {
+  "sha256": "9399ee5eb557aee57c6cbc888431dc471f0cab6575fb858ae098c9f9218c0f98",
+  "size": 312015
+ },
+ "abertos-fala09-rose.mp3": {
+  "sha256": "8f8aacb5231634a82b325fb2215c7ab1f41074c97c11db8ae8e1f8406d529c89",
+  "size": 300783
+ },
+ "abertos-fala10-peter.mp3": {
+  "sha256": "5f0b0ac3556629c1656231786d14530c622892476aa0b536389be937db5669e4",
+  "size": 142815
+ },
+ "abertos-fala11-rose.mp3": {
+  "sha256": "0ac1d1dbbbb079694435c2bc2e62a10791c98ac7d3a9d5cb57e365c870cb46cf",
+  "size": 145551
+ },
+ "abertos-fala12-peter.mp3": {
+  "sha256": "8552b53911ac67e3cb20a24850b6c388acb0c2f572f6a389963c28de9df05305",
+  "size": 276015
+ },
+ "aposta-fala01-rose.mp3": {
+  "sha256": "18c1745caa883561b808347369eb2b295e49d60ab51a175588c410262c4e0360",
+  "size": 234831
+ },
+ "aposta-fala02-peter.mp3": {
+  "sha256": "059a1a7072124f1a0ad596811a80378689e90a3c8d550dfcfad5c97662dc7cdc",
+  "size": 366735
+ },
+ "aposta-fala03-rose.mp3": {
+  "sha256": "a2a62377374f14d57db467ac7a63d09441c8f410d8fa6edf9b57615e649e6336",
+  "size": 354063
+ },
+ "aposta-fala04-peter.mp3": {
+  "sha256": "308b2c5ec12e070df616190332490e0474a1417b5dc4ed6eb72c37f82ca00162",
+  "size": 313743
+ },
+ "aposta-fala05-rose.mp3": {
+  "sha256": "1474a7e5317031ac129d83eb53f07de3a49c3c68ac8fdb9179634fbfb3525c89",
+  "size": 325983
+ },
+ "aposta-fala06-rose.mp3": {
+  "sha256": "b3928e202d291f5bdd2dcbf71d8d8584568612b014672ac77f432f3f59e7b6d7",
+  "size": 324543
+ },
+ "aposta-fala07-peter.mp3": {
+  "sha256": "d5c16558fefd7392f4eab16a3c6ef529d53af5f9e09085ef74885fa876cd5da4",
+  "size": 291135
+ },
+ "aposta-fala08-peter.mp3": {
+  "sha256": "be5e90bff1204d3039d9d17a21b2918d604f1df64cabc71a07be1554a75284d4",
+  "size": 249231
+ },
+ "aposta-fala09-rose.mp3": {
+  "sha256": "d1c07f7144109ee60f17f3123849aa7e9c56b0dce924b1a234c0376d91af0b35",
+  "size": 184431
+ },
+ "aposta-fala10-peter.mp3": {
+  "sha256": "5e78119669903a24c001493f0f28a00d065b6591f1986b5ca6a18de82420d9cc",
+  "size": 173343
+ },
+ "aposta-fala11-rose.mp3": {
+  "sha256": "293fdcc3f3f56ca43498b556818e92f2da8c9065102ecd11e28c87e7f0559410",
+  "size": 167871
+ },
+ "aposta-fala12-peter.mp3": {
+  "sha256": "90513fbea58bf93883eaf993f2f0a7f162f6d97c461b3db23b87dadca7b1cfe6",
+  "size": 230943
+ },
+ "arquitetura-fala01-rose.mp3": {
+  "sha256": "c5aeb9ee56bdbc5fece7e1b1f30de1bf54b2a507c4bc7ed46792c84d9e4aaaa7",
+  "size": 174783
+ },
+ "arquitetura-fala02-peter.mp3": {
+  "sha256": "fdccaba697c6543755eae1d32168d9e2bd9349c1845265fe97d1299a0f22c496",
+  "size": 192063
+ },
+ "arquitetura-fala03-rose.mp3": {
+  "sha256": "bc7d921c1c925095c050da26785098586cad8549addc108ef2e3103c7a198740",
+  "size": 164271
+ },
+ "arquitetura-fala04-peter.mp3": {
+  "sha256": "06f59775be1cab6b1d7671a18402ce3f12ed130bd81fcd6f58b473724ac08e7a",
+  "size": 152175
+ },
+ "arquitetura-fala05-rose.mp3": {
+  "sha256": "72f820b379aee057210938a6ba3b909c2ffd4b3434709849426c2723a45b81ff",
+  "size": 161535
+ },
+ "arquitetura-fala06-peter.mp3": {
+  "sha256": "fb64e9a1415d8be59ba4c43395d180b3980752a67f26441a8f8998a47fade70a",
+  "size": 159951
+ },
+ "arquitetura-fala07-peter.mp3": {
+  "sha256": "6849f07689cdab8a3a4e2012de0662977004c8a761c4c599fc46415f057dafc3",
+  "size": 167295
+ },
+ "arquitetura-fala08-rose.mp3": {
+  "sha256": "f0af4143bc189a97bae6afc05f98d29b50316fa56aea30a2f852080a2526b022",
+  "size": 173631
+ },
+ "arquitetura-fala09-peter.mp3": {
+  "sha256": "ddb62450c139d212770c988c6cbe97cf5e2a9f18a49bf6df4d313fc4e266951c",
+  "size": 151311
+ },
+ "arquitetura-fala10-peter.mp3": {
+  "sha256": "f0dd1da50cbc376ac2e382f830777d9846ec3e420fc0bf6e8e462fdb77ac1c0c",
+  "size": 118911
+ },
+ "arquitetura-fala11-rose.mp3": {
+  "sha256": "e6a0b174c7007ab98c6314c4ebdc5baa49c14cc36022cc985b3e6150144bf1db",
+  "size": 126975
+ },
+ "arquitetura-fala12-peter.mp3": {
+  "sha256": "21b9f76ae43c1ed0498bf9554f25ebd8a79249a2903174a663ab445d49c529e8",
+  "size": 174063
+ },
+ "arte-verdade-fala01-rose.mp3": {
+  "sha256": "28bbc20e17af8cad84dec35a3df6eb0bfa045203213df3600c30642fdca96906",
+  "size": 234255
+ },
+ "arte-verdade-fala02-peter.mp3": {
+  "sha256": "ddb330ecf2ef17c0e546608318433370241397a745879d87fb0196e79a60068f",
+  "size": 306975
+ },
+ "arte-verdade-fala03-rose.mp3": {
+  "sha256": "f28e08dfee8300af62437f8a278f4f300a3135c1ebd0ed6d39962e19a36a1d50",
+  "size": 341391
+ },
+ "arte-verdade-fala04-peter.mp3": {
+  "sha256": "9fd3cb54f6cc22cefdde92ef378e3c8416fa7ddc28e0337c43a2cc99adede5ca",
+  "size": 285663
+ },
+ "arte-verdade-fala05-rose.mp3": {
+  "sha256": "5bd1f09d8227304fc95c5aab614a4ed9419e2e253f7d20e50abec0bd032f8e6e",
+  "size": 320511
+ },
+ "arte-verdade-fala06-rose.mp3": {
+  "sha256": "3845491978b54c4a08ab409c462e5853a5c3b7e631850064c7b635d07846e3ec",
+  "size": 273135
+ },
+ "arte-verdade-fala07-peter.mp3": {
+  "sha256": "6008d897f40271813926eae2b8a1db6e7ace526603b0bd4081f9e62d11ac4202",
+  "size": 327135
+ },
+ "arte-verdade-fala08-peter.mp3": {
+  "sha256": "dfa32da4caf3b5ef759f13d210f10f2d540b567b08d5be3bc7d892356939d860",
+  "size": 265215
+ },
+ "arte-verdade-fala09-rose.mp3": {
+  "sha256": "df64f518d4bb43dab9eb8aed436b774bbfbbe21519f1b676d38992a9f10cfaa0",
+  "size": 187455
+ },
+ "arte-verdade-fala10-peter.mp3": {
+  "sha256": "8eb7f992629f30bf53d64ebb928567498200a61edf85b88efd2dd85a3653ebf4",
+  "size": 137775
+ },
+ "arte-verdade-fala11-rose.mp3": {
+  "sha256": "aab782dbee622d00435f821447cc9fc2ec6021b294e8afafa0c1a1634b04d53b",
+  "size": 144831
+ },
+ "arte-verdade-fala12-peter.mp3": {
+  "sha256": "e208f6abe79c033aa48d24c19104578cf592492f2289c71070a07bccbef18c4b",
+  "size": 244623
+ },
+ "balaprata-fala01-rose.mp3": {
+  "sha256": "f205907056956e1d84448599f0c6acc2e0b2d5c6ed053474ea38782a5e792ccd",
+  "size": 169455
+ },
+ "balaprata-fala02-peter.mp3": {
+  "sha256": "e69120da527b747e9896fca14c98d60b31276e79026653b29f26e79068be8dc6",
+  "size": 290415
+ },
+ "balaprata-fala03-rose.mp3": {
+  "sha256": "68374dc309498eb5d06f8e7a156cbd267074182329db98ad0006ad4e14959b8a",
+  "size": 300351
+ },
+ "balaprata-fala04-peter.mp3": {
+  "sha256": "7d32a7fe713fc622cb188e5e74b07fcee0bb88d97828800b0aea87a940aab968",
+  "size": 234975
+ },
+ "balaprata-fala05-rose.mp3": {
+  "sha256": "9b6d6f06052eae680a437842be3dd51149c53ad610700d463f6b44c78f29b991",
+  "size": 248223
+ },
+ "balaprata-fala06-rose.mp3": {
+  "sha256": "a6894d6665ea363cacb636b2ced13496f03d091b48f16c2c98e4020fcd4b97cc",
+  "size": 129423
+ },
+ "balaprata-fala07-peter.mp3": {
+  "sha256": "f0d4d34dfd57a74fd9e99588081ffe6fb6a254def4cbdd51ec951f2df06f6bc8",
+  "size": 253263
+ },
+ "balaprata-fala08-peter.mp3": {
+  "sha256": "f8e028c2f80a1cd4633941c902a05fda056b98b38b4b973de10bca30abcc444b",
+  "size": 188031
+ },
+ "balaprata-fala09-rose.mp3": {
+  "sha256": "60b81160bd5fad6e6779f47bb9f455d4d57d652034c03d4802c8ee794ab26832",
+  "size": 176943
+ },
+ "balaprata-fala10-peter.mp3": {
+  "sha256": "9267c3f6e4ae8b2a2ac7b1c4aac31eedf1296e94f1f3c6b8c5576f3290614cdf",
+  "size": 113871
+ },
+ "balaprata-fala11-rose.mp3": {
+  "sha256": "9438ae0d5ecd14e9605c2963ca613c2ca2594af307a342ffe46aa3ec9ce8f6fd",
+  "size": 107535
+ },
+ "balaprata-fala12-peter.mp3": {
+  "sha256": "2efd96b4edce4ae91050e737da969dddfa8c0bcd754f7ca664a6f5e94b379d14",
+  "size": 177231
+ },
+ "boa-vida-fala01-rose.mp3": {
+  "sha256": "7324ea382663beb4a4b688bc6975d4af72544dcb0a12e5986894678dd8dca97f",
+  "size": 218271
+ },
+ "boa-vida-fala02-peter.mp3": {
+  "sha256": "ef528868a9ee7085d2bf0ffc5c7a19531684786fee88ec3212fc529a82c3a3e0",
+  "size": 337071
+ },
+ "boa-vida-fala03-rose.mp3": {
+  "sha256": "304ef8753b8d8ea5f0986a3a2d55cff35925b680aa9e58d1c1e6b3bac2c9dc33",
+  "size": 319071
+ },
+ "boa-vida-fala04-peter.mp3": {
+  "sha256": "a8739c3d71b5096419bc17988a4d2e5b553530c98cdf7b24990ff20ec4354230",
+  "size": 339951
+ },
+ "boa-vida-fala05-rose.mp3": {
+  "sha256": "06aafdc760aad7f60eaf680a8257ebf1803cf13d114c89b5f444a9a55dc2dc3d",
+  "size": 328431
+ },
+ "boa-vida-fala06-rose.mp3": {
+  "sha256": "45d5abbdbcb75ff1e0708fde1962c5a517f3d2bb0d9fc66e99d2606941856000",
+  "size": 302655
+ },
+ "boa-vida-fala07-peter.mp3": {
+  "sha256": "ac7638d2ff051c865876d86c63ad911e4cee7865648fa81d5d9b2c35f1e2a312",
+  "size": 288831
+ },
+ "boa-vida-fala08-peter.mp3": {
+  "sha256": "38894ddab7989160abedbdc452def35203ee85b3e72675294b3409682664fed8",
+  "size": 319935
+ },
+ "boa-vida-fala09-rose.mp3": {
+  "sha256": "551ff4fe06064966166936ce073478e724afbdb7bbd45d6d994ebfce635fb4eb",
+  "size": 225471
+ },
+ "boa-vida-fala10-peter.mp3": {
+  "sha256": "66ecc5e0b4b5678ef09d876c4e8e4955806436e247d23823c2fd1f7ff1a151b6",
+  "size": 130863
+ },
+ "boa-vida-fala11-rose.mp3": {
+  "sha256": "e6a5d5a5165f43da5dbbc2e65c17dfd868a7bc80a503b3b82e27b42abcd41826",
+  "size": 154191
+ },
+ "boa-vida-fala12-peter.mp3": {
+  "sha256": "080389cb77ab38e07c2ee9d74e59288e6e227a11997a3b64a5d34c34e9ab42d6",
+  "size": 230655
+ },
+ "capitalismo-morto-fala01-rose.mp3": {
+  "sha256": "38cc0709f15f701942fdc24675720ba61c77aa2db0742a1cf343b98f06ecad6d",
+  "size": 172911
+ },
+ "capitalismo-morto-fala02-peter.mp3": {
+  "sha256": "8f5beff3080c1a42995b168f4787dd9f99e530aa99ff81fc47bb5ecb52d9981a",
+  "size": 239871
+ },
+ "capitalismo-morto-fala03-rose.mp3": {
+  "sha256": "e57cf7e08797656749ff0d207316a90ea88d6c4aa034229a555ca3fe557373bb",
+  "size": 250671
+ },
+ "capitalismo-morto-fala04-peter.mp3": {
+  "sha256": "ba8dc4e8f9188a0348a0b17b111edbb9fbbce5a28d4aa507bbf878b88b163394",
+  "size": 252543
+ },
+ "capitalismo-morto-fala05-rose.mp3": {
+  "sha256": "9c2ca606f2c9e2460ed5c7dda89055822e4398a10463b578eb97cfaaeee21e4f",
+  "size": 239583
+ },
+ "capitalismo-morto-fala06-rose.mp3": {
+  "sha256": "fa2947a127786912296f85032de6be32b8c600f58dba5bcfb910fc96fb8ff8f8",
+  "size": 220575
+ },
+ "capitalismo-morto-fala07-peter.mp3": {
+  "sha256": "24630978d7f253ea41ddb4e01f793795187b726bac239f9e33c1975bd7a90c84",
+  "size": 251103
+ },
+ "capitalismo-morto-fala08-peter.mp3": {
+  "sha256": "db355ba8d5a29597c4a028901aab1d882aa87e6198ccadf9201cdc713c894fb1",
+  "size": 215391
+ },
+ "capitalismo-morto-fala09-rose.mp3": {
+  "sha256": "74a16f07c380948594e16dde5dac215c51bd42aae2f7776cc76612a163ac81b8",
+  "size": 243615
+ },
+ "capitalismo-morto-fala10-peter.mp3": {
+  "sha256": "3da0226328edf07bfbde22b6e765efec2343dd65b2d50076e4ce35898761aec9",
+  "size": 141375
+ },
+ "capitalismo-morto-fala11-rose.mp3": {
+  "sha256": "0c43d322198e26eef825d07990a2166e48aec422911dbdb3fedb6721d8d10eee",
+  "size": 153903
+ },
+ "capitalismo-morto-fala12-peter.mp3": {
+  "sha256": "c7fedaed5944d12c2b048ad963a08e480c95ba804a7d289a9382a20ceab32628",
+  "size": 249663
+ },
+ "certeza-limites-fala01-rose.mp3": {
+  "sha256": "84d34c655ecbd995975a871964b3e8f4670a020d235f058835d29798edaf9db4",
+  "size": 218991
+ },
+ "certeza-limites-fala02-peter.mp3": {
+  "sha256": "72e0b6e9531541abbe3adeed8ed0cbb1712e160457e07e495a498703456ad363",
+  "size": 288975
+ },
+ "certeza-limites-fala03-rose.mp3": {
+  "sha256": "4d3f3dbdba68801c80a02bfb8e23fce671bf5ddfad99bcfe508bfae0df93a4e8",
+  "size": 356511
+ },
+ "certeza-limites-fala04-peter.mp3": {
+  "sha256": "a971c16263c34b66c936c3cf0b1427be68b0831b737900dcdb5a9b620ead69e4",
+  "size": 262191
+ },
+ "certeza-limites-fala05-rose.mp3": {
+  "sha256": "7039553afe9980e1921b80688c1f645258a976bf8327e7dd9486be8e07cf6cac",
+  "size": 369183
+ },
+ "certeza-limites-fala06-rose.mp3": {
+  "sha256": "336783778d975f1bcf81dbf65ce4a5ef77c1351209f52ca80160a0e7cdcbf6e3",
+  "size": 243615
+ },
+ "certeza-limites-fala07-peter.mp3": {
+  "sha256": "07cc2d7866f4192d266cd1c3d87912bacc15f8baf7e4672db8b0c9f4b680144c",
+  "size": 386463
+ },
+ "certeza-limites-fala08-peter.mp3": {
+  "sha256": "be58d7439c442086f2d4e9ecafe7d4a15b6a6ce0bf9a86a1d708e63ec2305545",
+  "size": 280911
+ },
+ "certeza-limites-fala09-rose.mp3": {
+  "sha256": "8ea8fc5b510342d9ffd816bb16c7f98d59218ab71ff3c0429400a5c1f29abe95",
+  "size": 267951
+ },
+ "certeza-limites-fala10-peter.mp3": {
+  "sha256": "1e1fac7a9ca26195092eb7a00c1332de3507ed29247710df74cc4e8b5af0d91e",
+  "size": 129855
+ },
+ "certeza-limites-fala11-rose.mp3": {
+  "sha256": "6a439e00801321bfadb41014ee2f32ce2fcef8c600b3425b111d31f91d4a85dd",
+  "size": 124815
+ },
+ "certeza-limites-fala12-peter.mp3": {
+  "sha256": "55a1393329506087d0510ee2ecb89a17e88664f0f267fdd1d02142e8f8bd80d9",
+  "size": 238431
+ },
+ "cidade-justa-fala01-rose.mp3": {
+  "sha256": "67bc05275f7fe86da28604f98cf99090adb6239cd67bbb04648ff600ee549e81",
+  "size": 252111
+ },
+ "cidade-justa-fala02-peter.mp3": {
+  "sha256": "dd26491861d1f5aa73c6a632cb578105daae9b6a4999e872fa86db148c080bd3",
+  "size": 294735
+ },
+ "cidade-justa-fala03-rose.mp3": {
+  "sha256": "f33aca355447462e7aba08db879bd09658825c6a4aaa0968cec61b69b1edb4b9",
+  "size": 288831
+ },
+ "cidade-justa-fala04-peter.mp3": {
+  "sha256": "bab4e0e73360cd7968059e000d2caefd584154a85f204bd478e54d93d574bf7a",
+  "size": 229071
+ },
+ "cidade-justa-fala05-rose.mp3": {
+  "sha256": "199c036576f94ecfa43472a2fe79da0c08855dc35a84678caf3800953010122e",
+  "size": 278031
+ },
+ "cidade-justa-fala06-rose.mp3": {
+  "sha256": "61c2170b110aa1c306097432afc10f7ea32495d0065c812fda82138f96c26bd5",
+  "size": 251535
+ },
+ "cidade-justa-fala07-peter.mp3": {
+  "sha256": "d9170781a21f71cbe379c088d192890dbf898a2baf84d31b6cabc6cef427ad2a",
+  "size": 307263
+ },
+ "cidade-justa-fala08-peter.mp3": {
+  "sha256": "8687579c45097ac4244cf9a148e9e52588ffadbc822eccca1daa9cb9912616ef",
+  "size": 266223
+ },
+ "cidade-justa-fala09-rose.mp3": {
+  "sha256": "1a6c38e97cafa221916203893fc52c28acb4ba5fe9ac51ddf6a9f09213adf6d0",
+  "size": 268383
+ },
+ "cidade-justa-fala10-peter.mp3": {
+  "sha256": "c6badbf3ec403ac35764c5de3041fd0b2ce8a8d65f04cc497525a50c217e4f74",
+  "size": 126255
+ },
+ "cidade-justa-fala11-rose.mp3": {
+  "sha256": "06989d5b57a6743b6a8fcc4195bb6ac3e0c3e462daa009d758920ab30e1e8068",
+  "size": 130431
+ },
+ "cidade-justa-fala12-peter.mp3": {
+  "sha256": "fac8648c82263158805af793120535e4fbca435f802a1d04c346038651e90098",
+  "size": 234975
+ },
+ "conhecimento-fala01-rose.mp3": {
+  "sha256": "0aeea458c200246fe079abee59fda3889d06adabc219588e4d734c6f121ab91f",
+  "size": 123231
+ },
+ "conhecimento-fala02-peter.mp3": {
+  "sha256": "03016884dc7955c69f1c645f1b1b5e21a6cbeeb565365cb79d41e664efae9824",
+  "size": 230655
+ },
+ "conhecimento-fala03-rose.mp3": {
+  "sha256": "16bd808503c6a028afe463692cc68273aed0b21e59b5292b6fde2c23b8a1ab5d",
+  "size": 235983
+ },
+ "conhecimento-fala04-peter.mp3": {
+  "sha256": "87b275431a2626af92525d9e47a0526aed3d0c6b56081da71a79fe33a0faa191",
+  "size": 195375
+ },
+ "conhecimento-fala05-rose.mp3": {
+  "sha256": "87bd48160f306de518f43bc8663f1acc2532f84537269ecbee5ec130ac0d8ec0",
+  "size": 215391
+ },
+ "conhecimento-fala06-rose.mp3": {
+  "sha256": "4ddd5f96956f29f846523d7f3d08225b8ce1bbc6c5b09b1116b2bcac48c20e6f",
+  "size": 77871
+ },
+ "conhecimento-fala07-peter.mp3": {
+  "sha256": "59d0881e3d0be5cceefb2caab815492c8b4715e00c70abed984394cfc76893a8",
+  "size": 241311
+ },
+ "conhecimento-fala08-peter.mp3": {
+  "sha256": "a6afbb1c7ef09cf0ab823c7735ba0c4861b136784c3183769edbf458212aa49a",
+  "size": 139071
+ },
+ "conhecimento-fala09-rose.mp3": {
+  "sha256": "6913225fd58cfe292b2279a14c6ee7b40fbe2e8d37d69cfcc44278e0f19f0ddc",
+  "size": 137775
+ },
+ "conhecimento-fala10-peter.mp3": {
+  "sha256": "ca18c7770bd4d8d814b2054101dd6994a7be1f5cc6d4b4246af4467606a78a5b",
+  "size": 85935
+ },
+ "conhecimento-fala11-rose.mp3": {
+  "sha256": "ddf3d7a63f210ce615f970f8cc19e47b6e10a18d1fbf3e5e2ae276b6a2e1de41",
+  "size": 84063
+ },
+ "conhecimento-fala12-peter.mp3": {
+  "sha256": "e7702b5cb846c87489f4cc997bae7c9b166e9ff4cf86d1dcce12db0c68ccfd16",
+  "size": 177663
+ },
+ "consistencia-fala01-rose.mp3": {
+  "sha256": "d01f40a64cdd24f417209e0e072307ec7a9de2664b53b7f5d6f32e7331cf7577",
+  "size": 168303
+ },
+ "consistencia-fala02-peter.mp3": {
+  "sha256": "00da0063c617d52d2f98cc0406188b650c522f62d766b027e6f1170456a1432c",
+  "size": 246063
+ },
+ "consistencia-fala03-rose.mp3": {
+  "sha256": "3db8cbf38a31ca12f452ee294596a65166b561024a8910bdacfcba6eddd9dbbe",
+  "size": 242751
+ },
+ "consistencia-fala04-peter.mp3": {
+  "sha256": "934f27deb0c5c4604771e978d23fbc340402da0abbe921d7e543f5e1986eaa30",
+  "size": 211935
+ },
+ "consistencia-fala05-rose.mp3": {
+  "sha256": "6fef84280b47856abba2cf5176f5f64e29e0bf9f52c0c25f1163fef6ac3975f5",
+  "size": 220143
+ },
+ "consistencia-fala06-rose.mp3": {
+  "sha256": "c8833fe8b096d664205c50cd67c3fda9af3a51ff6b22562abbaf928968b94a84",
+  "size": 108111
+ },
+ "consistencia-fala07-peter.mp3": {
+  "sha256": "54bc4a6a546adff5b7862b724f8ec86052e3256d37e897f921ed99d6e9dc952a",
+  "size": 221295
+ },
+ "consistencia-fala08-peter.mp3": {
+  "sha256": "876c50dc862bed3e21214837c1afd18930a31ca701ae74ca90ec9b77c139de5f",
+  "size": 184863
+ },
+ "consistencia-fala09-rose.mp3": {
+  "sha256": "3f2882c270aad38e37d946644d7702d5e31b3a1e485c7f9af7e590c6c202121f",
+  "size": 206175
+ },
+ "consistencia-fala10-peter.mp3": {
+  "sha256": "b9e9e60106c3eb3f08e1e700cae212db83e2a1add8bb466613dbd263291315f5",
+  "size": 89823
+ },
+ "consistencia-fala11-rose.mp3": {
+  "sha256": "cac77881ee308c41ab17d3a376f54a9c732967d1621f0876da1b0a131d7fdcc6",
+  "size": 81903
+ },
+ "consistencia-fala12-peter.mp3": {
+  "sha256": "9b2a42fba4fb90ed1da07e4673b4e2a76e747a954cd7ebe40d65f07dfd8a87cb",
+  "size": 182703
+ },
+ "contexto-fala01-rose.mp3": {
+  "sha256": "ad4a1d0074925550f97b454c2ba6b8950041daa6fc017c083f52807e1c70eb96",
+  "size": 206031
+ },
+ "contexto-fala02-peter.mp3": {
+  "sha256": "3038639789179f355c2e51b31c17ae4eb2df422926316629256c90f00a99987b",
+  "size": 395103
+ },
+ "contexto-fala03-rose.mp3": {
+  "sha256": "89f4bf06d073ac40b19b85a50251c91cb8442dcb757f9ce8c8b5e4a7ad3309eb",
+  "size": 367311
+ },
+ "contexto-fala04-peter.mp3": {
+  "sha256": "3378ac13941b87d44ef7e666348f57f8e4b92c9617197acac066caff71f08543",
+  "size": 269103
+ },
+ "contexto-fala05-rose.mp3": {
+  "sha256": "3bbacf269eca3302f154898108c507d34585f4d8397401ea65d471067d2070c4",
+  "size": 307263
+ },
+ "contexto-fala06-rose.mp3": {
+  "sha256": "cbf79658f812e10f70eee352ece726b34fe8362cbdf98d9edb67e983aeb83133",
+  "size": 194943
+ },
+ "contexto-fala07-peter.mp3": {
+  "sha256": "654318339978b59f393e8c8834b253c5f926b8dcac64ff453708e1f6864396f4",
+  "size": 291135
+ },
+ "contexto-fala08-peter.mp3": {
+  "sha256": "06954d79ce27667b8d6e4c3d2059f2c25f4abdb59cb341808e0d3bce74444435",
+  "size": 252975
+ },
+ "contexto-fala09-rose.mp3": {
+  "sha256": "163ea5da7de98eedd22bb9049ff392825a3fdc22216db00dc08f617fbb926606",
+  "size": 289695
+ },
+ "contexto-fala10-peter.mp3": {
+  "sha256": "cb8033e3e0177712c0e8962ad6942b61e36cf4ae6a1d22a4aade596bfc177915",
+  "size": 110991
+ },
+ "contexto-fala11-rose.mp3": {
+  "sha256": "8ad3fccfd89322d7a4a135545f223689907e5aa22754cbeeab85084c59db5b39",
+  "size": 113583
+ },
+ "contexto-fala12-peter.mp3": {
+  "sha256": "e2c07c6d3eca15e3456e372e5c8b765c9f8bb50c4e000ce576184bf852668d6a",
+  "size": 220143
+ },
+ "criacao-fala01-rose.mp3": {
+  "sha256": "aefebdd6cca10647ebdae2e6475542fab2b4f4578d3c4304795a9fe5935a3722",
+  "size": 115023
+ },
+ "criacao-fala02-peter.mp3": {
+  "sha256": "57c97d231ee7fc0ec2bc4faed12d523ceee1e1a663472f8f2c936e76bf206fdc",
+  "size": 264063
+ },
+ "criacao-fala03-rose.mp3": {
+  "sha256": "638fd8902b8c21e93285b4fe0c68ff3fe06f1b5b727ffc80ad0fe33ffef4885b",
+  "size": 270543
+ },
+ "criacao-fala04-peter.mp3": {
+  "sha256": "6b6190adae1f16e10c567cd4b926917f06945c2bd3a73f543e160050f595ae1e",
+  "size": 199983
+ },
+ "criacao-fala05-rose.mp3": {
+  "sha256": "e1310ac4214de8a4782bbb8f9ddd10be706bf36e3f4827bba5dcbdfffedab2ad",
+  "size": 225471
+ },
+ "criacao-fala06-rose.mp3": {
+  "sha256": "25bbd634646bc241266e83cc4045e312948228d5fa90b56ce1d01de429c81849",
+  "size": 98463
+ },
+ "criacao-fala07-peter.mp3": {
+  "sha256": "5a7f81c5dba9136d7525ff37e425c35243bb2bf85a32979a55f1f84697dda024",
+  "size": 219423
+ },
+ "criacao-fala08-peter.mp3": {
+  "sha256": "abbe3427fae3225fea08aaa27f49b1d09f9ceb0552fba11ce3a67e5ffa15bb72",
+  "size": 180255
+ },
+ "criacao-fala09-rose.mp3": {
+  "sha256": "758dfa20b7a9da8b1b527e80a825439275526685d896e2b24b8b1258c72ea7e9",
+  "size": 139071
+ },
+ "criacao-fala10-peter.mp3": {
+  "sha256": "951d6e258c1d0ab37f9040f34a3bb8407f583903e3fc7235bbe3190df82569e7",
+  "size": 97023
+ },
+ "criacao-fala11-rose.mp3": {
+  "sha256": "a45dba7130f6b508c601c770d52a32874b37ca53f662794ae4c1a3ebe2973824",
+  "size": 88383
+ },
+ "criacao-fala12-peter.mp3": {
+  "sha256": "1d6eccb5420946e0e2d8e135d4a1f0f22489b90839ac98f060d58d9e75877f24",
+  "size": 203151
+ },
+ "custo-fala01-rose.mp3": {
+  "sha256": "7536319233dbae9da0ed510a21a0cf9316949b027d46c25a9bb7025c306c91f1",
+  "size": 199551
+ },
+ "custo-fala02-peter.mp3": {
+  "sha256": "b2a71046771d0e938203d6e89cca84956c2d4c229fabc65e1dddd25578f16a73",
+  "size": 382575
+ },
+ "custo-fala03-rose.mp3": {
+  "sha256": "b0b529a0ca6418cc842d480132474c95eeb1d394a481ec8623819063fd0e3b1d",
+  "size": 396543
+ },
+ "custo-fala04-peter.mp3": {
+  "sha256": "a0556068aa1073e2ea539a66804fa3c806d282e54ed85e5d507ee1658d56a208",
+  "size": 214671
+ },
+ "custo-fala05-rose.mp3": {
+  "sha256": "4eb3a697bb9df76dabea80b646ec0d1cb996e8dbb00285d116683cd65af51289",
+  "size": 274863
+ },
+ "custo-fala06-rose.mp3": {
+  "sha256": "c80a8bdbd5fad569ecdf5b47e59f51a00d3d8dec6ac945828992bf2303531938",
+  "size": 215391
+ },
+ "custo-fala07-peter.mp3": {
+  "sha256": "1580bbcfea73a99d3e35f212e424ee4c4f8fc4a0213561bfd2d49d60e1965c33",
+  "size": 284943
+ },
+ "custo-fala08-peter.mp3": {
+  "sha256": "f2b4522168c6d7bb38df1d629b9a125c5fe5ee10ba6d7588d28946d9e5b36b94",
+  "size": 232671
+ },
+ "custo-fala09-rose.mp3": {
+  "sha256": "a89682f6f5f84be4559fdd15fda020c5e110974293ea98998c72b7afadada455",
+  "size": 245343
+ },
+ "custo-fala10-peter.mp3": {
+  "sha256": "693eea58a48c63802dde7f2d56678f2dd295b9be3ba0472cd79b93de85e22617",
+  "size": 102495
+ },
+ "custo-fala11-rose.mp3": {
+  "sha256": "7d125ca1810e38fceb6ef5cb5a2b1e7b3331b8c600ee161fd66050a0c405bfaf",
+  "size": 111135
+ },
+ "custo-fala12-peter.mp3": {
+  "sha256": "36be6d48fd0487d5b0a4dfaca2c6e3229d046e4f5b3298903cb8b9685f89aed2",
+  "size": 210351
+ },
+ "dados-fala01-rose.mp3": {
+  "sha256": "94f5e91671aa0f6e866c2a4123dd0fda9e419669dfbd43874bc18de8e8991a55",
+  "size": 146991
+ },
+ "dados-fala02-peter.mp3": {
+  "sha256": "18afb1b019d42c0b119b29efc37de509ae3f7c47ddf69fbc55d2c7204cad76d0",
+  "size": 230655
+ },
+ "dados-fala03-rose.mp3": {
+  "sha256": "c4fc58bdc38201ac1448b738416e6c8ad8001e72fb9d489988d51595e29bbc16",
+  "size": 194511
+ },
+ "dados-fala04-peter.mp3": {
+  "sha256": "f522c453f3e1a59ad75e7835fac1f963ef7cf80154f36f05e4fd4c457d0f00ef",
+  "size": 175791
+ },
+ "dados-fala05-rose.mp3": {
+  "sha256": "75f2663bd8dc56b73e2f4b14824ebfd5dc00e399171a7137d9946e10945c71a0",
+  "size": 174495
+ },
+ "dados-fala06-rose.mp3": {
+  "sha256": "5f8a6f1342cc4735ba46c147cba0efb6ec68b2dd29b2d80d1608739af68cc591",
+  "size": 141375
+ },
+ "dados-fala07-peter.mp3": {
+  "sha256": "fffdb175c1725eddd53b7a235daea26d878344f29677fd96d6e9aeb656bce679",
+  "size": 204303
+ },
+ "dados-fala08-peter.mp3": {
+  "sha256": "f01437ae75867cf65f02add3c14d7ccfe18fa0f7f6f01cd433d47b7346592058",
+  "size": 150303
+ },
+ "dados-fala09-rose.mp3": {
+  "sha256": "6b3265bbe09e9ad9d248a951ad632a8fdbc1b3af593a074b05d532a214760a00",
+  "size": 151455
+ },
+ "dados-fala10-peter.mp3": {
+  "sha256": "1586b043beb8dd69c5f60751284a4b22b10bdf425ad94216978a27d76dd2cd5f",
+  "size": 160095
+ },
+ "dados-fala11-rose.mp3": {
+  "sha256": "429ab1fd54c83268a51d3dfb56c3bd3c6733e0a1ba4a734ac6f84ad242e8f748",
+  "size": 129135
+ },
+ "dados-fala12-peter.mp3": {
+  "sha256": "21a486e99c5801ce938acd5510a8408d49fc93a616d0e2d970ebbdc09caea1d4",
+  "size": 171903
+ },
+ "ddd-evolutiva-fala01-rose.mp3": {
+  "sha256": "327fc4f3cfccb8ef1823a062616fb33cb5e8e0a6d45703a2b9b0ceee665bdaac",
+  "size": 132735
+ },
+ "ddd-evolutiva-fala02-peter.mp3": {
+  "sha256": "2fb6dbe5f7fabebc2a13ef51ddd75d73e43b7cbab48c3b54292fd2d716f861f8",
+  "size": 252831
+ },
+ "ddd-evolutiva-fala03-rose.mp3": {
+  "sha256": "7b919e04d4653ba9dea21bd9d714ca44d55017cc3123def43704ac06dd19892f",
+  "size": 231231
+ },
+ "ddd-evolutiva-fala04-peter.mp3": {
+  "sha256": "80453f0bfb377a20aca09efe370a4d3d94d570ce7b5f8a6590254a6bd20f72ea",
+  "size": 235551
+ },
+ "ddd-evolutiva-fala05-rose.mp3": {
+  "sha256": "fb06ebb934fb263709619c70465864b5c6b05a54796f1b736c2ae313121bd859",
+  "size": 230511
+ },
+ "ddd-evolutiva-fala06-rose.mp3": {
+  "sha256": "9c77bb0ac244561aa5ca222512f66f7c3f908eb1e17c536d923d22128f4d7837",
+  "size": 88383
+ },
+ "ddd-evolutiva-fala07-peter.mp3": {
+  "sha256": "08587a27f278f9e8cab5fa2951070d254130a17c4bdc863c4c034101fd04e219",
+  "size": 226623
+ },
+ "ddd-evolutiva-fala08-peter.mp3": {
+  "sha256": "38bafcaebbe0aed3edb7188ecd29f92450e38b6845dc183050d345ea806f6a2a",
+  "size": 152463
+ },
+ "ddd-evolutiva-fala09-rose.mp3": {
+  "sha256": "e711b3a69de78c80fd2bae98fd0dd4cdc7aaa93f77e79cbcc27777efa8ff4c06",
+  "size": 138495
+ },
+ "ddd-evolutiva-fala10-peter.mp3": {
+  "sha256": "8f0a4252a482b5ff473ecf85d8cb3a68604eb21219dc59e258218588233178a3",
+  "size": 76143
+ },
+ "ddd-evolutiva-fala11-rose.mp3": {
+  "sha256": "90a410f65ca0887d359b9a7f571cfbf3812a2b10a8e16b4ab9a66a4cffd96c1d",
+  "size": 74703
+ },
+ "ddd-evolutiva-fala12-peter.mp3": {
+  "sha256": "630c15b01c0ecac08a9b1499fa6734cc4a4133e5f6243de9494f9271a6724ce1",
+  "size": 154911
+ },
+ "deletar-fala01-rose.mp3": {
+  "sha256": "ccf5d6fcfcce5d8eba04360a873da65dfe1e7a0fc2d748e2d6806fd48a34c0fd",
+  "size": 106383
+ },
+ "deletar-fala02-peter.mp3": {
+  "sha256": "075796fa52334ca8c8d8b3d77501762b19738bf271dba78e2ccff22fcb6a3d0a",
+  "size": 284223
+ },
+ "deletar-fala03-rose.mp3": {
+  "sha256": "830adc3db149c7936899cc8fbf6268e358437fe91b892b9f272fa734cd22ab93",
+  "size": 276303
+ },
+ "deletar-fala04-peter.mp3": {
+  "sha256": "c14a5b2e1219d9761a02a63c03075039626bd5b049e567877c1f12df8d8905cf",
+  "size": 300495
+ },
+ "deletar-fala05-rose.mp3": {
+  "sha256": "3c4b0dcaf972e4ee43d593cdeb7561185d111b1c899082bc161b343c495e7172",
+  "size": 252255
+ },
+ "deletar-fala06-rose.mp3": {
+  "sha256": "d61204cbccc68b714e04b6a0f3e61fff3909b4761e6d869172c8d3605c77255f",
+  "size": 63903
+ },
+ "deletar-fala07-peter.mp3": {
+  "sha256": "ef52ef777e80ae8ee60ca9e4f9d01b344252fbba3e87f49407ef617331882305",
+  "size": 289695
+ },
+ "deletar-fala08-peter.mp3": {
+  "sha256": "c69c95f7dd8a3ed9d7a986877d6566168321e6f61176d2e909043a10e07e568c",
+  "size": 127983
+ },
+ "deletar-fala09-rose.mp3": {
+  "sha256": "3a3ac9c871d76dc21e036bbdf9919fda9206f23a2ac42ab8d97964af38f8f515",
+  "size": 137775
+ },
+ "deletar-fala10-peter.mp3": {
+  "sha256": "7b8a2dfa6f28090743ab4d3268372af7a1000d1fa334df9ce2fce7d0ddf964e9",
+  "size": 75711
+ },
+ "deletar-fala11-rose.mp3": {
+  "sha256": "6716b3f86d458996139d52476163fbc24db2edcd40551129ebf9eefb69b92d43",
+  "size": 76431
+ },
+ "deletar-fala12-peter.mp3": {
+  "sha256": "1cf4ab125a1978ce1c27eda1a620ab0b3fb6de32438a36b826a0ab9a37002bd8",
+  "size": 245343
+ },
+ "distribuido-fala01-rose.mp3": {
+  "sha256": "3d2b8ace036c688886143848cf56224f20d7afbc13789a0cceb0a5f4984343a0",
+  "size": 162255
+ },
+ "distribuido-fala02-peter.mp3": {
+  "sha256": "5f36d5dab2886430dc0b49a53b5b3085fd0ca9207e88a2cd176f8ee6e6b39b5e",
+  "size": 214671
+ },
+ "distribuido-fala03-rose.mp3": {
+  "sha256": "2ba144294c289e4b52142e78b8215b2af2277c21d3afffae8455ca7d597ab8ec",
+  "size": 191775
+ },
+ "distribuido-fala04-peter.mp3": {
+  "sha256": "e473ae3b1412aa09ea10bc034f7671ba17cc548747de2f9275fcf3142f5daa5c",
+  "size": 223455
+ },
+ "distribuido-fala05-rose.mp3": {
+  "sha256": "7646d8556a4afd416e79dd43cefbe5f981e2bf3e1b0b11e6b3d05e2783ac7e35",
+  "size": 200271
+ },
+ "distribuido-fala06-rose.mp3": {
+  "sha256": "abcb2dbf5eb22f564b64e0af01ea9d9b9a52233b1da3d92ab6a879f085acb2b5",
+  "size": 113295
+ },
+ "distribuido-fala07-peter.mp3": {
+  "sha256": "55ddb9f3e5997e6db15274cae4644aca82fad9da60b9e0b2cd7c03e321cd3540",
+  "size": 183711
+ },
+ "distribuido-fala08-peter.mp3": {
+  "sha256": "137c3f4511de54504d64b3504c9f91b9ce57a03e8e5fd05eb8702c608b8d02f3",
+  "size": 192783
+ },
+ "distribuido-fala09-rose.mp3": {
+  "sha256": "996fe2119345dcce4cd988575d1cb9f207d568448986bdf25fd0d0c1bbfaaa63",
+  "size": 220143
+ },
+ "distribuido-fala10-peter.mp3": {
+  "sha256": "ad8c2d502d982b28fae6f748a1591f3d350d33927039f73a591bd439587b7755",
+  "size": 92415
+ },
+ "distribuido-fala11-rose.mp3": {
+  "sha256": "ba331693fdfab3a655d85bcb4cb1cee0f770477ae2bc1b928d9d2e28c0121cc4",
+  "size": 83055
+ },
+ "distribuido-fala12-peter.mp3": {
+  "sha256": "8ee9ae0ffee422aba780ea4dace065a2dbfa5b3b247d9ce34a0c74b05b4cf579",
+  "size": 206751
+ },
+ "estoicismo-fala01-rose.mp3": {
+  "sha256": "9ac9084dc5e18290b940896fffab486bbb48035f1ae0f1e1a6f8874e4aa401da",
+  "size": 187743
+ },
+ "estoicismo-fala02-peter.mp3": {
+  "sha256": "b229d3e6daec0883ab1b589807f7646cef31d04f5f2dba59cb75e7d516a11524",
+  "size": 254415
+ },
+ "estoicismo-fala03-rose.mp3": {
+  "sha256": "90b381d9b51f75d699e567173d2d3fb6116e77ef3bb2a82c014e383e2a183263",
+  "size": 250671
+ },
+ "estoicismo-fala04-peter.mp3": {
+  "sha256": "90a9123f5232f313de9b2401dd882233b44dfe42b26ce8a149cecfc8849a0549",
+  "size": 194943
+ },
+ "estoicismo-fala05-rose.mp3": {
+  "sha256": "2a1dbf8eba5682a389d4db1a3bf788ae88e9c62731b66875e211a7ce2977d136",
+  "size": 252975
+ },
+ "estoicismo-fala06-rose.mp3": {
+  "sha256": "f89202ef073576f7c3d7dc0474663f91632232e95460b6ebcdafecbba5664139",
+  "size": 155775
+ },
+ "estoicismo-fala07-peter.mp3": {
+  "sha256": "bca4b574b25ab65492dc93d974f4a65a3999b19f168cb816211be0ca7b789751",
+  "size": 260895
+ },
+ "estoicismo-fala08-peter.mp3": {
+  "sha256": "36cdc20d7c51df76458ab99d84303a18cdb4561f3977971f75f70f7f0f03c21e",
+  "size": 175215
+ },
+ "estoicismo-fala09-rose.mp3": {
+  "sha256": "515dc23969d84f968bef6ee86746e8300f55d86d8a58acc62647b82f13a72ce0",
+  "size": 219855
+ },
+ "estoicismo-fala10-peter.mp3": {
+  "sha256": "786cb77d1667c945c7b9c9610206a68911cca2b938ec295c856f56cc1bcf8542",
+  "size": 161823
+ },
+ "estoicismo-fala11-rose.mp3": {
+  "sha256": "475855bad0ae8e0caee545468c90fb32478379bc9d11fafe316bd1cc895732f7",
+  "size": 153615
+ },
+ "estoicismo-fala12-peter.mp3": {
+  "sha256": "ae2d6eba3e9d6d00445b091026d030e5d48008f6d803203d698fc33ef2ba056b",
+  "size": 218271
+ },
+ "evals-fala01-rose.mp3": {
+  "sha256": "bb2dd66cec25465ee919a0de4ba7838543a0e4203b0f0d109fb9b35bf314b77a",
+  "size": 191055
+ },
+ "evals-fala02-peter.mp3": {
+  "sha256": "611270557084d9633af20f2cd7b47b36b936b2d58d16390ee87cadde3e2b32bd",
+  "size": 386031
+ },
+ "evals-fala03-rose.mp3": {
+  "sha256": "57e8d48969869a8d72f233318f02d1978fae61302df0886920fb227d1b0664e4",
+  "size": 343983
+ },
+ "evals-fala04-peter.mp3": {
+  "sha256": "4d9f966e1e210a55c9804f4dbb289ea2f6eec8180c1824da04d1ee67789d1bc0",
+  "size": 269823
+ },
+ "evals-fala05-rose.mp3": {
+  "sha256": "074fce6bcccb5802ba09d71b9387cfce652502f59cc89908356e47ed8ce0219c",
+  "size": 291711
+ },
+ "evals-fala06-rose.mp3": {
+  "sha256": "291ce5498e85d59a5358e6008ea0c7f30c82623cb27e9272aa84e210c4ba54f4",
+  "size": 213951
+ },
+ "evals-fala07-peter.mp3": {
+  "sha256": "8dc30404988c09c7ceaefe09f96e4ba927fe58606a9ccb621c1b07d6f3b11f1d",
+  "size": 276591
+ },
+ "evals-fala08-peter.mp3": {
+  "sha256": "693554cfa7a14f35f34dc9936f82c4b841f6e14ee0f8e86ff43d9bfa2339651e",
+  "size": 254271
+ },
+ "evals-fala09-rose.mp3": {
+  "sha256": "eded1db5b7f83ba2a9245fe65494b3296d7f671ef0379581315d225b34e36f20",
+  "size": 264783
+ },
+ "evals-fala10-peter.mp3": {
+  "sha256": "284fdacf8277f5164065392069b2a6228d0e843a162a1b0b57a2f5ba9bc51148",
+  "size": 115743
+ },
+ "evals-fala11-rose.mp3": {
+  "sha256": "190ee87a7dded954582a09f698a0451949cb9b5354cb9ee70ce8cb591826635b",
+  "size": 114015
+ },
+ "evals-fala12-peter.mp3": {
+  "sha256": "0cce7313d7ff38dd06d86758668348152a4792f96885014352163e81447f0e5d",
+  "size": 208335
+ },
+ "eventos-fala01-rose.mp3": {
+  "sha256": "868dcad85ea5eb5d027825309f6bb620f791d28ef059da3fb40a951f773148b8",
+  "size": 152751
+ },
+ "eventos-fala02-peter.mp3": {
+  "sha256": "72844bbbb3ffda6d81ef53447b8ce3f0e482a29c032c8ae384e906b021b69be4",
+  "size": 261183
+ },
+ "eventos-fala03-rose.mp3": {
+  "sha256": "7e236be80763073d67404ee8e3a06ee4f72d3b8102c68a6dd7d1903b1fdb0711",
+  "size": 231231
+ },
+ "eventos-fala04-peter.mp3": {
+  "sha256": "d15caf99fc3aa4b17274316210bf6d345428ba26c676716f90d196076f9b664e",
+  "size": 218991
+ },
+ "eventos-fala05-rose.mp3": {
+  "sha256": "918c11619557abff0f7d5c6bac69b223f18f6e3ca5704dfe1f67c756f4f4ea2a",
+  "size": 210783
+ },
+ "eventos-fala06-rose.mp3": {
+  "sha256": "e264129c1adcbad08a9e32f90285a86d2633ff5b2434f18518e2568e44023972",
+  "size": 119631
+ },
+ "eventos-fala07-peter.mp3": {
+  "sha256": "c5089994ca8019b116afd209ac175ee9b8cf62226765b46346d85a76c644e9f6",
+  "size": 207903
+ },
+ "eventos-fala08-peter.mp3": {
+  "sha256": "da752042b2454bc1d574c7a1bce1a195ec34d946f843b41eabf03bc5cc50eb6e",
+  "size": 222735
+ },
+ "eventos-fala09-rose.mp3": {
+  "sha256": "ab631066c47fef976c921ad09e8669786a79c3e515ef59876bfcc21691093159",
+  "size": 206463
+ },
+ "eventos-fala10-peter.mp3": {
+  "sha256": "faaad9899059757a7e6acab0cfca0a853b8aed79c250e4fbfad49cb53cdb826e",
+  "size": 83631
+ },
+ "eventos-fala11-rose.mp3": {
+  "sha256": "ee3632448eda9503bfafc453c04823f5c548de1bd4898b8195f556246c8adb72",
+  "size": 84783
+ },
+ "eventos-fala12-peter.mp3": {
+  "sha256": "d8771406fd63f41bff5c2b19767f91adba9df775fc1be0be2bee9ad5e74b5d7b",
+  "size": 200271
+ },
+ "evolutiva-fala01-rose.mp3": {
+  "sha256": "38250d0153ede5fddea5b160a11ca9ecbff5c5f5044055b0a83985253093d3ec",
+  "size": 120063
+ },
+ "evolutiva-fala02-peter.mp3": {
+  "sha256": "1aba3db3cb9cf10198b559cb5ea14c074e7eda14ab5439a5ab9ab8dc1736ff82",
+  "size": 282351
+ },
+ "evolutiva-fala03-rose.mp3": {
+  "sha256": "1df41734eab685bef2f8edf2644c758b9284ef9b825ec295c708e8b52ba13770",
+  "size": 253983
+ },
+ "evolutiva-fala04-peter.mp3": {
+  "sha256": "99e1e3a3defe245717a7308ef845a5a6fa465b55189873448ad0a9516da16802",
+  "size": 194511
+ },
+ "evolutiva-fala05-rose.mp3": {
+  "sha256": "b5dd969802b4560c545e7a43e2990dc5569626d07013439c38457a689cdf824e",
+  "size": 211215
+ },
+ "evolutiva-fala06-rose.mp3": {
+  "sha256": "34f366d49984fc4e7e395b571096357eea314b6d534c020c651640abd9257ec1",
+  "size": 91551
+ },
+ "evolutiva-fala07-peter.mp3": {
+  "sha256": "6e55fd7bf5361f2d071ffb195f23c3a48b085247881bf87c2ab0fa51035d986c",
+  "size": 219855
+ },
+ "evolutiva-fala08-peter.mp3": {
+  "sha256": "0b9aeb2937f358b0249b5ae4fe330ce9f3c866d87e29cdef8b67827eefcc027b",
+  "size": 168303
+ },
+ "evolutiva-fala09-rose.mp3": {
+  "sha256": "1c7f54c001fca57a59773f6304b8c6f136ff3345f103bd55b1220f53b5f0b98e",
+  "size": 160815
+ },
+ "evolutiva-fala10-peter.mp3": {
+  "sha256": "2578083f41f7d00c0b00c5c2b960971257a7c16a9216c5325c9bec3c9b9b9a59",
+  "size": 69951
+ },
+ "evolutiva-fala11-rose.mp3": {
+  "sha256": "04816e1250ab03a3eef04fd33573011561a0bcff0228986e2c0c38ca83f68c0f",
+  "size": 67935
+ },
+ "evolutiva-fala12-peter.mp3": {
+  "sha256": "829c3d9d77984d4f5d8f9c5a6cc9eb4226f69859d865861da0f4041d15191d1a",
+  "size": 187455
+ },
+ "fe-razao-fala01-rose.mp3": {
+  "sha256": "e749fbd65cda64ee1050f80c133a451bf4ce3d31ae22a9d9588e5a4c216dad58",
+  "size": 242895
+ },
+ "fe-razao-fala02-peter.mp3": {
+  "sha256": "5cc28e5477ca62e4b0e5f89913f732b03d0aa492015460b40d2a58a18a4f0fbb",
+  "size": 368463
+ },
+ "fe-razao-fala03-rose.mp3": {
+  "sha256": "15e501c6d33e601490193cbecd6071fd5994c948bd638c0c9779f4734e42a7cd",
+  "size": 349311
+ },
+ "fe-razao-fala04-peter.mp3": {
+  "sha256": "a463bc4579780e6628642d17b9eecb4a1899de751412135f07e0b9fe29b40f3e",
+  "size": 362991
+ },
+ "fe-razao-fala05-rose.mp3": {
+  "sha256": "f05723516ea354dd086b4bf3b53341b0c9b2fb04adba8b6824dd98282ea3c429",
+  "size": 387615
+ },
+ "fe-razao-fala06-rose.mp3": {
+  "sha256": "fc688cd89b4e76016f942bfce7347274c0699ebc2901c1e6199967a1331064aa",
+  "size": 321231
+ },
+ "fe-razao-fala07-peter.mp3": {
+  "sha256": "5e58e3a325e7ae73643a681f00696ca3234b7c91864f73d5235029dfacff5450",
+  "size": 353775
+ },
+ "fe-razao-fala08-peter.mp3": {
+  "sha256": "dc9b1e3f8399d9b7456886793c9660fd5cf14783b77e97d8acf0a619fa21d416",
+  "size": 352623
+ },
+ "fe-razao-fala09-rose.mp3": {
+  "sha256": "126cdc7596022cfa399395121fa277f23a4e674717ce8366d6be1cc2f512cbde",
+  "size": 301215
+ },
+ "fe-razao-fala10-peter.mp3": {
+  "sha256": "ff748f4f9310d4c7d5dd7894c5865efd74284107b2e6ff49276e5ea19239773a",
+  "size": 177663
+ },
+ "fe-razao-fala11-rose.mp3": {
+  "sha256": "b1ab407777232cf7ca3c6a3b7e66951dc6311ca8208340a46472814943d5bbf7",
+  "size": 173055
+ },
+ "fe-razao-fala12-peter.mp3": {
+  "sha256": "21b80fed707925b174dfcbea43b5516eb1d4a68b99e341010daa64f6b38e7864",
+  "size": 236991
+ },
+ "fins-meios-fala01-rose.mp3": {
+  "sha256": "8eed203adab9bc7c0c8bef55f4b502bc8b93ef9d7e29af8f857167ffbb9b7cad",
+  "size": 227343
+ },
+ "fins-meios-fala02-peter.mp3": {
+  "sha256": "b4e7d94400cd2220196d963bb85805691d530d6403a393acf29a81f93b30466c",
+  "size": 352623
+ },
+ "fins-meios-fala03-rose.mp3": {
+  "sha256": "b20cf9eaaeaf496f7ddc6d1213097959b8ea7c861a3057f19ea1062a4e010421",
+  "size": 321951
+ },
+ "fins-meios-fala04-peter.mp3": {
+  "sha256": "91108afd2470fc41ef09212c13e34355db6d5d37968facd319a4f7d03891185d",
+  "size": 323103
+ },
+ "fins-meios-fala05-rose.mp3": {
+  "sha256": "12cc65e5fb14da113631fa51ab34127d5f1023c7fe657cfc83eac04dd7e98cd4",
+  "size": 309135
+ },
+ "fins-meios-fala06-rose.mp3": {
+  "sha256": "00c80663b44be3b95e57fc4652acd10b8b393b08c35570c8e4931f49d7780a24",
+  "size": 282495
+ },
+ "fins-meios-fala07-peter.mp3": {
+  "sha256": "442ef14b5d463b33a661629710a805bd5e4ad3a9084ced470d75f77d029d92bc",
+  "size": 328431
+ },
+ "fins-meios-fala08-peter.mp3": {
+  "sha256": "aa9d6cfc581f1d0d3bc67863625712cdc1ab8ddf5eb6b399d46d2bb23661a065",
+  "size": 305535
+ },
+ "fins-meios-fala09-rose.mp3": {
+  "sha256": "a712854fc82ff8a3e5fa6f3e365c58531b017c106a15f1d84bfd84dfc909b5ec",
+  "size": 251391
+ },
+ "fins-meios-fala10-peter.mp3": {
+  "sha256": "c927d01e5e2b33a9504f6fb488e062758f8f854f87cd245772b972e8faf2c392",
+  "size": 156351
+ },
+ "fins-meios-fala11-rose.mp3": {
+  "sha256": "4ea4ead947d2f05a6fb07c459063697f5aefc65bb6c8368ef9dfb1a4129b023b",
+  "size": 152751
+ },
+ "fins-meios-fala12-peter.mp3": {
+  "sha256": "cfc39871d177dfd205c5d14fe9e1a823186988208ddf1fa50c27b7522577c082",
+  "size": 259743
+ },
+ "fronteiras-fala01-rose.mp3": {
+  "sha256": "42de2d00713b72975790eb04c5fa515c4c070105aabaedbaf453dc1ac644a9e7",
+  "size": 176943
+ },
+ "fronteiras-fala02-peter.mp3": {
+  "sha256": "3c8508a7c35647c4c5d73e8110fa44ee47683de684ae525c2d58702dba241f37",
+  "size": 311871
+ },
+ "fronteiras-fala03-rose.mp3": {
+  "sha256": "8a301b82771e87482ac6fa4610230c576dee28a88dfff7e80ba666bad44f86fb",
+  "size": 298623
+ },
+ "fronteiras-fala04-peter.mp3": {
+  "sha256": "428eb31acae90fb1bd35c00799c0fdcdeb6d0d85a84b5a0d2ca893285b72de27",
+  "size": 215103
+ },
+ "fronteiras-fala05-rose.mp3": {
+  "sha256": "bc276d437a6e8b6610e8ccdfc12481560b41262a1f339722099243ea220c5699",
+  "size": 283503
+ },
+ "fronteiras-fala06-rose.mp3": {
+  "sha256": "87f67bc37dd80fc3f3098755adc3f4dbc70609cc26a6ae2fb436ea76b4e5c27c",
+  "size": 161103
+ },
+ "fronteiras-fala07-peter.mp3": {
+  "sha256": "26e9a66a711561477b348dd29f5f36768b65ae1e7f1c865334097fe0a098d918",
+  "size": 297903
+ },
+ "fronteiras-fala08-peter.mp3": {
+  "sha256": "534f8f6e623c6c7fb561f0ef601452409fbf3d5973e085fd23f694333a28f1d0",
+  "size": 243615
+ },
+ "fronteiras-fala09-rose.mp3": {
+  "sha256": "f5a6f6eebd725e3fb9bc8e15a70979fdfa3b0e43f500719ad1c93e1a662ef34b",
+  "size": 273423
+ },
+ "fronteiras-fala10-peter.mp3": {
+  "sha256": "6fb0b75f4cd24de6f6c5f2b908bddc47c728c240ee7e78cee78992f0dc89aaf5",
+  "size": 179535
+ },
+ "fronteiras-fala11-rose.mp3": {
+  "sha256": "7bda4a4b8d69b5b729193c2c9a9abddf24e283e85eeee463252e7a195ebbf9a0",
+  "size": 143391
+ },
+ "fronteiras-fala12-peter.mp3": {
+  "sha256": "eddea676a0fd7833db15046445b9fa362cb7a78e6c6b9d4e09f9d6469bdc2a9f",
+  "size": 238863
+ },
+ "gof-fala01-rose.mp3": {
+  "sha256": "b534f382cfd360560c8c2c21b2da8d4dd22b0d2ef4da801df600abd9ceff0e0d",
+  "size": 227055
+ },
+ "gof-fala02-peter.mp3": {
+  "sha256": "3baaa6737fd4ae94b268167c35bfa6976fbfb2faf589d277df449cb404e05942",
+  "size": 299055
+ },
+ "gof-fala03-rose.mp3": {
+  "sha256": "c012e28974e6a600eca9fbfa098affd1fdeee3c1aeb92eebb8c7bb2aa932a398",
+  "size": 307551
+ },
+ "gof-fala04-peter.mp3": {
+  "sha256": "2e70ff5c813b1a27158dc3427c7d71443c5d8f8e6d324c3e5924190cb4a94342",
+  "size": 269535
+ },
+ "gof-fala05-rose.mp3": {
+  "sha256": "4644060dc1edafa0d6d756307db858cd70e78136c62ab7d2b664d99c798e6cec",
+  "size": 304383
+ },
+ "gof-fala06-rose.mp3": {
+  "sha256": "e2b7a406408c6ba62606dfc0646d3e4ff81c6a022f8aa14fb58ab0848e88aa1a",
+  "size": 157071
+ },
+ "gof-fala07-peter.mp3": {
+  "sha256": "88a38dd7644cd5d88402f5c5752716a83f38241df834062275a1319e695bafe5",
+  "size": 352623
+ },
+ "gof-fala08-peter.mp3": {
+  "sha256": "e100dc77043d615f7ae551d268a0a78721b14c8b2926931452953cb13f914f78",
+  "size": 342975
+ },
+ "gof-fala09-rose.mp3": {
+  "sha256": "e11b0de8e3a435fa756181b361db500c279037b05354bd1db878165b99f20adb",
+  "size": 321951
+ },
+ "gof-fala10-peter.mp3": {
+  "sha256": "7d2447564a6f73883955f356282bf97b2c8a4ff084b12ea2548275951d125b88",
+  "size": 175215
+ },
+ "gof-fala11-rose.mp3": {
+  "sha256": "7c9110b41aaffae2fc20ad8f3dd73216ca38680c0423aa23b5a633ca8c22e56f",
+  "size": 155631
+ },
+ "gof-fala12-peter.mp3": {
+  "sha256": "f08aa1fb6d009b685f3d955dfc7b6fdcfe1380ba1986aae410bf23c53703a7f9",
+  "size": 272703
+ },
+ "harness-fala01-rose.mp3": {
+  "sha256": "5d997a371fb7aed230e50617ef7c1ac559966e8fbc85e79360020a0fe46cf25f",
+  "size": 234831
+ },
+ "harness-fala02-peter.mp3": {
+  "sha256": "e399617277000c486a2ba650317df98799f7ae01485696dd9e32fa1331f42e15",
+  "size": 259455
+ },
+ "harness-fala03-rose.mp3": {
+  "sha256": "61c52ff4f9dba7a5040c0696c6aeaf1d80020c32f45aadf6122f14ed40118ad4",
+  "size": 283503
+ },
+ "harness-fala04-peter.mp3": {
+  "sha256": "3a8ec7c0b0d145f19dc86bc71d058bdf59725b116833eb36852bd7182a50708a",
+  "size": 280335
+ },
+ "harness-fala05-rose.mp3": {
+  "sha256": "aff8cc0e5e597e1b9792d816f724777200e79f9a9b6814e5bf14e841ee1f3fb0",
+  "size": 282063
+ },
+ "harness-fala06-rose.mp3": {
+  "sha256": "0c0363f967ba725706537481b6c0d4b02bde633791b1e5a51f2a804feed0fd65",
+  "size": 260751
+ },
+ "harness-fala07-peter.mp3": {
+  "sha256": "13492c140104314f7ef9d500c44e980788d304bebe13ff313932b5e6d76c1af3",
+  "size": 331455
+ },
+ "harness-fala08-peter.mp3": {
+  "sha256": "aab1dbfbbea3c42190c2011a54d3a77961d128c22a76065c8cab4f9657ee346b",
+  "size": 328575
+ },
+ "harness-fala09-rose.mp3": {
+  "sha256": "0635085c8b652914d64d8d8b0f97112d2f7661f5a1981f31c5bbaf36b180c6f4",
+  "size": 321375
+ },
+ "harness-fala10-peter.mp3": {
+  "sha256": "beae33ece19bdd9cad01bd37f2f0289ec7a6f935cae2bf408650655e7c588649",
+  "size": 160095
+ },
+ "harness-fala11-rose.mp3": {
+  "sha256": "3cfd44b593e49ff642f4bcf9c8dca9107628fe9cee4f848a9c0af4a4b8e1a6da",
+  "size": 157215
+ },
+ "harness-fala12-peter.mp3": {
+  "sha256": "808ef7d520fecf104f5e01dde79c39d0c74c24b8a7adfa718b76c470dd443034",
+  "size": 252975
+ },
+ "intervencao-fala01-rose.mp3": {
+  "sha256": "e562a40371916b753a67bf415e49bb4f8cf48d55be0639bd68e373edd148c638",
+  "size": 299631
+ },
+ "intervencao-fala02-peter.mp3": {
+  "sha256": "96ed0064d6421d01d08448e8e715a0413039c3db493aca0426463bb12243410b",
+  "size": 412815
+ },
+ "intervencao-fala03-rose.mp3": {
+  "sha256": "aaf7d2e5ec29fa9164a0667803b35d163f0aacd16d7c9d00ca12e17e85a4a010",
+  "size": 428943
+ },
+ "intervencao-fala04-peter.mp3": {
+  "sha256": "427bfd5a1d3bf1191b51752b0362df0537bf74ea26e960928b0e95208df198dc",
+  "size": 327423
+ },
+ "intervencao-fala05-rose.mp3": {
+  "sha256": "b7e934313d25cea187ec2b584b874b9cae5560d6e0eaa689514fa1d5b5426fe9",
+  "size": 358671
+ },
+ "intervencao-fala06-rose.mp3": {
+  "sha256": "a1d8eb5c27a8807c01e0e600aef2643a34ad473221fe094da2b19ecad40f0b94",
+  "size": 285231
+ },
+ "intervencao-fala07-peter.mp3": {
+  "sha256": "7431321196eb73bb04a79915236541801051a795e760078d78d71da01da69b28",
+  "size": 424623
+ },
+ "intervencao-fala08-peter.mp3": {
+  "sha256": "9c5ab037aecaf6ba9f199f9c6d4ad273ed67fabd82aa05110b040598b5f205aa",
+  "size": 307695
+ },
+ "intervencao-fala09-rose.mp3": {
+  "sha256": "2988c3808558919f6ffecd7c7a03b8dc0e2599fcf2b64e6cfad81de2c3dee6b7",
+  "size": 374511
+ },
+ "intervencao-fala10-peter.mp3": {
+  "sha256": "4b60f9028fb8c1832a260edf1ef71419051b80318940efbc173c7d5a365cd36d",
+  "size": 251391
+ },
+ "intervencao-fala11-rose.mp3": {
+  "sha256": "db314b82b8314fdeeb04673c650165aaa13e4230a5c90d87e2415cec1f3f1348",
+  "size": 243615
+ },
+ "intervencao-fala12-peter.mp3": {
+  "sha256": "448ef7cf48188e7dd861e230c9d8582dc1d069bfb6183dbcd64b1cafa43e283e",
+  "size": 344415
+ },
+ "leis-mente-fala01-rose.mp3": {
+  "sha256": "57d9a7232945e179c65e641e37553ac6ad98886c6c6faaeada4dc3c4907bbf0e",
+  "size": 265935
+ },
+ "leis-mente-fala02-peter.mp3": {
+  "sha256": "1a248e8c6dbaa062525ecd3a387605d800ae3ff98d8b51ced49df9256e97d2c9",
+  "size": 281055
+ },
+ "leis-mente-fala03-rose.mp3": {
+  "sha256": "feea07f7ee998fedff6c65fda757c5b5d77f69173dca941578afcd6bd546a807",
+  "size": 374655
+ },
+ "leis-mente-fala04-peter.mp3": {
+  "sha256": "b72407c947135d61a3ce8488e75299c768a7f524a8f8533c5a5164fa94d923d6",
+  "size": 252831
+ },
+ "leis-mente-fala05-rose.mp3": {
+  "sha256": "f27982375ebf0df493faaf2716f9fa671a8dc3a3b0ac647cf31c5d2a2a484e12",
+  "size": 368175
+ },
+ "leis-mente-fala06-rose.mp3": {
+  "sha256": "58df2be7dbeec373cb9250e5a817ff1d227f02d9744575161db529e08f0d144f",
+  "size": 258591
+ },
+ "leis-mente-fala07-peter.mp3": {
+  "sha256": "d140fb0a50c3ae7a07baf1b8316bad9f5d57360673f62f5df36ebe01b480233f",
+  "size": 325551
+ },
+ "leis-mente-fala08-peter.mp3": {
+  "sha256": "d3cedda86d954dce22a8d181c154793693135c5051fa8c9f7ea1d09cf158f6b6",
+  "size": 264783
+ },
+ "leis-mente-fala09-rose.mp3": {
+  "sha256": "436d038749d5d1399305b0b33340dcf3bc7ebf0fdb891557ee2dc5c2e4c95c2c",
+  "size": 330735
+ },
+ "leis-mente-fala10-peter.mp3": {
+  "sha256": "7b3b9d487d4b2f2ff61d99d8c998e9d77d18910a6c2b9b598a262bc60c7a2ec1",
+  "size": 162543
+ },
+ "leis-mente-fala11-rose.mp3": {
+  "sha256": "9c1b657f5e1f555bb9d84611e2e796499a21c5c6c70c428fca6dce713f92e15a",
+  "size": 179391
+ },
+ "leis-mente-fala12-peter.mp3": {
+  "sha256": "3dc6984a6075ebd88c8d5bbf3513c36bb36f90e39f3eb2d48a6709f77f9b74fb",
+  "size": 250383
+ },
+ "liberdade-fala01-rose.mp3": {
+  "sha256": "cc310fd359b6f93bb943f8605e185ddf0adaddfaebbef8dc4ed5e7f767ac3137",
+  "size": 218703
+ },
+ "liberdade-fala02-peter.mp3": {
+  "sha256": "c33ecf3298ddfeea209fcd127029c290f93731c9ad3242a0607089e336723089",
+  "size": 316191
+ },
+ "liberdade-fala03-rose.mp3": {
+  "sha256": "843f649d380acd709d9f72afb88d800b959df65cedecc37e0e4f2b0f464a06b7",
+  "size": 321375
+ },
+ "liberdade-fala04-peter.mp3": {
+  "sha256": "d9c95b2a50cd08f6e8b3cee4ebc4870c4b6af196ff972d4ce9e993952fc778a4",
+  "size": 309423
+ },
+ "liberdade-fala05-rose.mp3": {
+  "sha256": "3851110308e30844bcc6659589b1372ffe06c258ee33e1e236d4cb66853d96be",
+  "size": 319791
+ },
+ "liberdade-fala06-rose.mp3": {
+  "sha256": "937a63d7fb2b6b4879c7c658abecc927a093617ec95db978f05e6eab8c16c242",
+  "size": 314895
+ },
+ "liberdade-fala07-peter.mp3": {
+  "sha256": "515bcd1f5cb08b291ecabf5b5bb1358648f2fbda157b8666bef29d74f8965173",
+  "size": 259455
+ },
+ "liberdade-fala08-peter.mp3": {
+  "sha256": "c26a5a3614fb7d970e7932c58b46d65920ffaebadc03485d3d9f34f78ab7e634",
+  "size": 239583
+ },
+ "liberdade-fala09-rose.mp3": {
+  "sha256": "0f3a22aa995c0f4290a17be01090ebaedcca81178562353d52656e981e79658a",
+  "size": 273855
+ },
+ "liberdade-fala10-peter.mp3": {
+  "sha256": "08baf3b15c4697ce825ce0280884db89d31f3dd806921b53a17ff5752234af18",
+  "size": 190623
+ },
+ "liberdade-fala11-rose.mp3": {
+  "sha256": "d63d35f729013177aee1490a1e657125ca1b287d0d4205283c135aa1e8faefce",
+  "size": 188463
+ },
+ "liberdade-fala12-peter.mp3": {
+  "sha256": "470604e6ab1058565a74e42bbd8b99b388cf7e474349138d62bca67c74803313",
+  "size": 229791
+ },
+ "linguagem-fala01-rose.mp3": {
+  "sha256": "3717798cd61a663b8b15a8951194a59d00f8c8cb5a88d06436f96e1da6eafa74",
+  "size": 207183
+ },
+ "linguagem-fala02-peter.mp3": {
+  "sha256": "2fc73bc0b70d98eccbf2669fc4df53fb169234e8faa7ced764acaecf9cc11af1",
+  "size": 274863
+ },
+ "linguagem-fala03-rose.mp3": {
+  "sha256": "3217edd58b084d3560ea0e8f8c4d8e9d8a5b39019e328350be77ff03b5e38b21",
+  "size": 288543
+ },
+ "linguagem-fala04-peter.mp3": {
+  "sha256": "a9fe7dd252d986248cf8687f3ad0073de014331e24066d2c9aa342e7a645f220",
+  "size": 277023
+ },
+ "linguagem-fala05-rose.mp3": {
+  "sha256": "b674016f33d304539882ec7363b58379db4ab6181447116266a2b82120573328",
+  "size": 259311
+ },
+ "linguagem-fala06-rose.mp3": {
+  "sha256": "80d4be40b910a69d30f5bf4df6ef563b14a77a61739c3727b7880882330ceb05",
+  "size": 185295
+ },
+ "linguagem-fala07-peter.mp3": {
+  "sha256": "d5405297dd4101703dc2708a3aaeb425367e54bd0e59d7a15e1bf97b1ef98029",
+  "size": 265215
+ },
+ "linguagem-fala08-peter.mp3": {
+  "sha256": "35f368a725cb393c2642528e43997200bf31095c6cbabb66f1c2e51d3868cebd",
+  "size": 243903
+ },
+ "linguagem-fala09-rose.mp3": {
+  "sha256": "42d8bd17d8bb4cac1faa86cf4afb17e887d32467f6931e442b6a8f700c3fd568",
+  "size": 262911
+ },
+ "linguagem-fala10-peter.mp3": {
+  "sha256": "7b37b4a543f425d91c360c6676954afa46a36b309eafad7e0fb2295a1aea7a1e",
+  "size": 185151
+ },
+ "linguagem-fala11-rose.mp3": {
+  "sha256": "64612b9bf0d7fe5d728584f24d3d0c4a10b379c2c56199df5b9a8bfa2e348f82",
+  "size": 183135
+ },
+ "linguagem-fala12-peter.mp3": {
+  "sha256": "35d5a056e1d630271d2fc18787dba574fe137ccf8e75d9c418ae75d712a73be1",
+  "size": 260751
+ },
+ "maieutica-fala01-rose.mp3": {
+  "sha256": "4dd5649f6e5760faae0ee8c69fa466015c50fdb9b96de53aad15a52f4ef9786b",
+  "size": 244623
+ },
+ "maieutica-fala02-peter.mp3": {
+  "sha256": "83979f7b3da0ddbacdd331f69c82039f3819fbdeb9ce80600a07100e37642ae6",
+  "size": 310575
+ },
+ "maieutica-fala03-rose.mp3": {
+  "sha256": "8a61a97d9df5ed5f13af681b87f81d944e4ef59a95423d41d39fba10000a1a41",
+  "size": 283935
+ },
+ "maieutica-fala04-peter.mp3": {
+  "sha256": "00d243ae852eccf423a0722335cb8e150d0eda515eb2789167db9db7494fc473",
+  "size": 208911
+ },
+ "maieutica-fala05-rose.mp3": {
+  "sha256": "e16888b35c80f8aa327a5443ddedbb5839fe5b77e14603a9e449cf7052eb3f2f",
+  "size": 294015
+ },
+ "maieutica-fala06-rose.mp3": {
+  "sha256": "6f776bbc4d62e66878b19e4715413e904403a520fa2bb8298b947cb8b62ab4da",
+  "size": 182703
+ },
+ "maieutica-fala07-peter.mp3": {
+  "sha256": "269908b99d2f70c19bc7c7e9fe41af4e68cb8d6cc51a74ee62bbe8df6ab12fc0",
+  "size": 282783
+ },
+ "maieutica-fala08-peter.mp3": {
+  "sha256": "69c1d939c5d07aca1bacc4cba97de0573bc83c137e0743243a71c2af87c67548",
+  "size": 211791
+ },
+ "maieutica-fala09-rose.mp3": {
+  "sha256": "220da5d02def527b436b320157cdb3898204fa5f4b58ab4ba8eb26d2947160b7",
+  "size": 228351
+ },
+ "maieutica-fala10-peter.mp3": {
+  "sha256": "dc21b7094adc8f2ac42f9215b95d3ddd3ece5569ec15577b7efe523627196739",
+  "size": 184575
+ },
+ "maieutica-fala11-rose.mp3": {
+  "sha256": "3bb226cfcde425e055e06f0c6f8f1dae7afdb6ff1d421fe2da3605ed79047e04",
+  "size": 193503
+ },
+ "maieutica-fala12-peter.mp3": {
+  "sha256": "8b7775a95dd5d8a3b0b3b753a5bf45a52ae6285c33f7a3e0677b9362e5fb8a51",
+  "size": 260751
+ },
+ "majestoso-fala01-rose.mp3": {
+  "sha256": "5dcd5e277cd82ede8ddbc380808798a6ffeb8c2ceeebcf57253dc350c901f6c0",
+  "size": 151311
+ },
+ "majestoso-fala02-peter.mp3": {
+  "sha256": "b79798a837d472a4305b12d02f4623161b4bb618cbac07230d9d167e3a98ec0c",
+  "size": 223743
+ },
+ "majestoso-fala03-rose.mp3": {
+  "sha256": "e2add41c70df598696ae91e70a27a7bdcd9cd75b7e59254cae99ff35aa1ad53f",
+  "size": 216975
+ },
+ "majestoso-fala04-peter.mp3": {
+  "sha256": "d2a595f998e74098fbfc2bcae0911bb134e6744c9888eba6df11a95698061912",
+  "size": 214671
+ },
+ "majestoso-fala05-rose.mp3": {
+  "sha256": "2da5c24e091f82375f38f72e5619260a24c95e89367cee2ecc54e69b45a421df",
+  "size": 203871
+ },
+ "majestoso-fala06-rose.mp3": {
+  "sha256": "1116ef610f98096064cad61ae37a27d788a920125274bd3269e2191b994aa59f",
+  "size": 106815
+ },
+ "majestoso-fala07-peter.mp3": {
+  "sha256": "36e61cdbf900e69dc156c86c29d5f97f5a49c36dfc66ec81201df97e577b42d6",
+  "size": 198111
+ },
+ "majestoso-fala08-peter.mp3": {
+  "sha256": "a5b05be1551b65724ac0ae1dcee5e062df0f43f8674ece215297775118c4fa96",
+  "size": 191343
+ },
+ "majestoso-fala09-rose.mp3": {
+  "sha256": "4641b5ae9f25e3f455e42631c204e58af04424d235e99ee8cb5d3407f9909198",
+  "size": 200703
+ },
+ "majestoso-fala10-peter.mp3": {
+  "sha256": "664e936bae844da0c1b5651d6479852414b02555b662685ae31a33810f770fcc",
+  "size": 92991
+ },
+ "majestoso-fala11-rose.mp3": {
+  "sha256": "d2f50633bd3f9e00152353d182d3eda02481fa87914ef0355babb7d1e1a70fde",
+  "size": 83055
+ },
+ "majestoso-fala12-peter.mp3": {
+  "sha256": "9624c5b058a7fd962d816fe37fbc5b41f52c42ee0b74dd5946c7c173a4005e91",
+  "size": 189615
+ },
+ "mcp-fala01-rose.mp3": {
+  "sha256": "4b5b3ae3041a931ea27d1218d3e13eb61728fcd54f5fcef08950eaeb33cff3cb",
+  "size": 184431
+ },
+ "mcp-fala02-peter.mp3": {
+  "sha256": "38ca5a09479f930e8244f48218abea5cf6edaa0e6ddb656347a5986a3565ce02",
+  "size": 391791
+ },
+ "mcp-fala03-rose.mp3": {
+  "sha256": "ba50ec042d865e9b4dc7c1cba6b9748ce4b50d6d2bb5dfeeebb96b93b006a7d5",
+  "size": 360543
+ },
+ "mcp-fala04-peter.mp3": {
+  "sha256": "516f3ea1db3b95e4d9b5f09ecaa43e56335e402714cd844bd4c6728da64f530e",
+  "size": 247791
+ },
+ "mcp-fala05-rose.mp3": {
+  "sha256": "6f12ac114379c096c364bf2591bd2d3ca5bcf1e7881e6afe0ed2c36aa58e4325",
+  "size": 313743
+ },
+ "mcp-fala06-rose.mp3": {
+  "sha256": "feafabbba402a871b0d54ed4ce09aff0dcc48a9a5eee251937b09be5a26fccbb",
+  "size": 223455
+ },
+ "mcp-fala07-peter.mp3": {
+  "sha256": "f1a778110852da01442ceaf9bc31f69be3216de5345fe90d0e4d37efced5cf71",
+  "size": 330015
+ },
+ "mcp-fala08-peter.mp3": {
+  "sha256": "80d77a868c2edd7ff067b22d2c6fe2ed94122e39cef3888176e2b2922029d4cd",
+  "size": 238575
+ },
+ "mcp-fala09-rose.mp3": {
+  "sha256": "bda403fe0435fb1236ebca3373ab31f726287b5c2b77c123d67a5eae0bdfaf6c",
+  "size": 251823
+ },
+ "mcp-fala10-peter.mp3": {
+  "sha256": "99a5131d8adf702b4e9578e51ea5e2032ffdd8f4b90a121f6d0303b6dd38775e",
+  "size": 115311
+ },
+ "mcp-fala11-rose.mp3": {
+  "sha256": "d8602fa58990d26f74fa91f018ca40eba630e388b6c2d537a668d663bee9d140",
+  "size": 116175
+ },
+ "mcp-fala12-peter.mp3": {
+  "sha256": "5186e815b39df20ee811a670e1739ae00b8db1090280e6dbacf3529c0d82283d",
+  "size": 222303
+ },
+ "mente-fala01-rose.mp3": {
+  "sha256": "5f39e766d76e2043a18140a90a1eb087c4e3c36cbb7a14c62afd83659730ed3d",
+  "size": 121503
+ },
+ "mente-fala02-peter.mp3": {
+  "sha256": "efa4280ef11b15a7e0884d52fe65bbe2963c1d52323cf9f448a63bfc6f0944cd",
+  "size": 253551
+ },
+ "mente-fala03-rose.mp3": {
+  "sha256": "efac0a47df81548d8ef0c8f3f6d9edc5fc961ca978dd6156f480fb92cb6aec80",
+  "size": 246495
+ },
+ "mente-fala04-peter.mp3": {
+  "sha256": "9d769537c43e296f83a5fe1e2ebf41903244341496d48c6e869890f4e6aa6ccf",
+  "size": 200271
+ },
+ "mente-fala05-rose.mp3": {
+  "sha256": "7bd2984bb9cfffa0a72fcd9e33f2f1c038f728150c983739dc6043d342b55ce3",
+  "size": 215103
+ },
+ "mente-fala06-rose.mp3": {
+  "sha256": "a11f1c612aa93d01d05406da6167603554dfa519084f64122ab62730b10fc7e2",
+  "size": 96735
+ },
+ "mente-fala07-peter.mp3": {
+  "sha256": "ea49531aebd6e34c8fef6f84e7c6158f7452cf870fd4c7c06fc38cd42a461a10",
+  "size": 249951
+ },
+ "mente-fala08-peter.mp3": {
+  "sha256": "4223fc2a26aa50b89edd8e9f3baa38d8987a807d4b9667a5479890721c8d14f3",
+  "size": 159951
+ },
+ "mente-fala09-rose.mp3": {
+  "sha256": "d619ca62ab98887c40b28f02896dcf6f6e84b9c930c45c652980f1c9db5ae02a",
+  "size": 166143
+ },
+ "mente-fala10-peter.mp3": {
+  "sha256": "1a15472427b4950ace6dad3764bcbf53d967ba158c57a53e6fad565b91679af0",
+  "size": 108255
+ },
+ "mente-fala11-rose.mp3": {
+  "sha256": "da579d0b5d636a038b3d65077f1eb9f9446e04f0dd077b8d195444452e7a7314",
+  "size": 89391
+ },
+ "mente-fala12-peter.mp3": {
+  "sha256": "1bb5acb7a9325dfa932d4220a88bf1d0502e955f387873cd72936116d269de4b",
+  "size": 185871
+ },
+ "mercado-desigualdade-fala01-rose.mp3": {
+  "sha256": "37698d7f524d38ab4343f0f5597e77b80f1a82930386574082271cc768968edc",
+  "size": 222303
+ },
+ "mercado-desigualdade-fala02-peter.mp3": {
+  "sha256": "c680525d685df5beddb4518afced1e9ae8a1b9e107c7d6617ed628f7faf7375b",
+  "size": 376383
+ },
+ "mercado-desigualdade-fala03-rose.mp3": {
+  "sha256": "0760b5bb99bfd4ddaf7fed991ba9bdb6c3b979ae1fbeb7391546bee63a912763",
+  "size": 363855
+ },
+ "mercado-desigualdade-fala04-peter.mp3": {
+  "sha256": "6e554bcc21ab07c24ea4d3a030cc626fe14c2a309db20d1bb51986705df91a6b",
+  "size": 335631
+ },
+ "mercado-desigualdade-fala05-rose.mp3": {
+  "sha256": "d3e7c90b0a52f184255e4baf0eca1cb2695f29a44f8e898df57b798dd36c5dde",
+  "size": 373503
+ },
+ "mercado-desigualdade-fala06-rose.mp3": {
+  "sha256": "7299573be12ee31e17907f9c7149c4eaf2f56ffe17687e1ce438f2c55cae5d58",
+  "size": 302223
+ },
+ "mercado-desigualdade-fala07-peter.mp3": {
+  "sha256": "0ab63d1cc78e19a82d1e288819c264a509f8067fd611c57d93f53abaea3b49ac",
+  "size": 341535
+ },
+ "mercado-desigualdade-fala08-peter.mp3": {
+  "sha256": "9027e394850bd54ce0eae482a8f966e403e75a497443055eed14c69cc3eebcb8",
+  "size": 265503
+ },
+ "mercado-desigualdade-fala09-rose.mp3": {
+  "sha256": "57fccf4de8e5eecb899dac3c4cda4f00a2e345ba943c27428772ed46dd4f6c60",
+  "size": 226191
+ },
+ "mercado-desigualdade-fala10-peter.mp3": {
+  "sha256": "347b76a1731988219d0cc7a7aab3adea63716cea193b27764de7bb7ef5fdef42",
+  "size": 158943
+ },
+ "mercado-desigualdade-fala11-rose.mp3": {
+  "sha256": "f2d485b91e9c1b45dfbad4ba7b4a33e5091b71b4d920c55a3fcb2fd5a0c29e3a",
+  "size": 164703
+ },
+ "mercado-desigualdade-fala12-peter.mp3": {
+  "sha256": "39963fd574f1e6e3965cef1d5435f3f999be9d801ac579f36faa86c8ac34ddda",
+  "size": 246063
+ },
+ "microsservicos-fala01-rose.mp3": {
+  "sha256": "e1cc4c3b9b1f7461d2ff63a5f447cfa8e4328bf3115aafeac502777d286c0f48",
+  "size": 168591
+ },
+ "microsservicos-fala02-peter.mp3": {
+  "sha256": "005a406d0f9500699459b3d4b54e8e21641a370c7e7ffe02f4d49b90d9140ce0",
+  "size": 236415
+ },
+ "microsservicos-fala03-rose.mp3": {
+  "sha256": "2597c7726d1ef4d1205c2d12aa8087df88e595b0b28a8cc0c05c09820897e6f8",
+  "size": 237423
+ },
+ "microsservicos-fala04-peter.mp3": {
+  "sha256": "f86c1fa5d251dad0999b1db7d4d6ed1ab1b6548b60943b1fff4c1a8e6bbd0c6e",
+  "size": 176943
+ },
+ "microsservicos-fala05-rose.mp3": {
+  "sha256": "cbb241b08dcbd81b3ee4ec7011ca9dc07b6c7f00d0103e9f926f210cc9ffa715",
+  "size": 232095
+ },
+ "microsservicos-fala06-rose.mp3": {
+  "sha256": "1a8ee64f7e9657a131a4d59d01e5f6a52ef9a993c1446e9d890a8a39b7131ea2",
+  "size": 190623
+ },
+ "microsservicos-fala07-peter.mp3": {
+  "sha256": "dd3799271833de695b86bbd8d2cb47d620dc345f40b88f873211449f177d3988",
+  "size": 284223
+ },
+ "microsservicos-fala08-peter.mp3": {
+  "sha256": "8999fe053132f9a7f1fb079a00e9bcf35c852e96af3841af3090d5d9f7140909",
+  "size": 209775
+ },
+ "microsservicos-fala09-rose.mp3": {
+  "sha256": "0e4b6a843711ba88609f24466b40c50ddfa74eeca1b22a2b4353d4f2028ef95b",
+  "size": 227055
+ },
+ "microsservicos-fala10-peter.mp3": {
+  "sha256": "fe9aef42aa5f3330acc72a1f4b303764d0aeb0b13fa71ca0479a11cde1020d29",
+  "size": 153903
+ },
+ "microsservicos-fala11-rose.mp3": {
+  "sha256": "e7d95b67167d7e44d14f36addebbb4c974f0a50b99a2b64eba7336459b989a0e",
+  "size": 154911
+ },
+ "microsservicos-fala12-peter.mp3": {
+  "sha256": "606f04a1f573b4f8d3a4fb592b3328d6c5f41b20b8f1279a2d699b66e3b86265",
+  "size": 206463
+ },
+ "natureza-costume-fala01-rose.mp3": {
+  "sha256": "e1e50a22edc4719a6008a5c4c2abcf11e5ed02dad3a3f384ef48dcb3143ac168",
+  "size": 230943
+ },
+ "natureza-costume-fala02-peter.mp3": {
+  "sha256": "48878b1497282813b39d20211c59868ff5b1882c7d38b9b79add4f2d084b0cfd",
+  "size": 337791
+ },
+ "natureza-costume-fala03-rose.mp3": {
+  "sha256": "ac6c8ce051383fbd3dcec36bdaa06bda98aa589c812d9d6adacdd282c859b889",
+  "size": 335775
+ },
+ "natureza-costume-fala04-peter.mp3": {
+  "sha256": "5ac46ac12bfdfe64d82ca55304fc26634003934f790d847d6a1f0c830974de37",
+  "size": 315183
+ },
+ "natureza-costume-fala05-rose.mp3": {
+  "sha256": "68feb8d8ef7633a170e3913ee0a913cc75433eda236c4b27a9bd980b126a8233",
+  "size": 352335
+ },
+ "natureza-costume-fala06-rose.mp3": {
+  "sha256": "cad6f120dda48ca61fd6bd437e6781ca52c5020c48bdf07b3d8cc8260e790716",
+  "size": 314463
+ },
+ "natureza-costume-fala07-peter.mp3": {
+  "sha256": "865157dbc5a11292b08dbf68e0c480ef4bd763746f400c69c93c29fb4e4860c6",
+  "size": 300063
+ },
+ "natureza-costume-fala08-peter.mp3": {
+  "sha256": "4a6b69fa8a88a259186b20b5f30aee776f05e9fcec2f6f6a256928455888915b",
+  "size": 290991
+ },
+ "natureza-costume-fala09-rose.mp3": {
+  "sha256": "beb1ce1a7cb773e93a767d37752582e27a4367f78dce5e26e88d7a54bb4df78f",
+  "size": 230943
+ },
+ "natureza-costume-fala10-peter.mp3": {
+  "sha256": "123c91bbf680c8babcf3900b20b1f492ae27a0978ad181cfa536f1dd6893fcfa",
+  "size": 195951
+ },
+ "natureza-costume-fala11-rose.mp3": {
+  "sha256": "5ea2a9f2efee6ea5b842a14d2ef201eb6d47f63b01ffa6faa4c3fa26b515df38",
+  "size": 188751
+ },
+ "natureza-costume-fala12-peter.mp3": {
+  "sha256": "53fec4ea0609072735965a7d928d4cb8d5e133fa6ce250ed36adc7c0c8be0522",
+  "size": 252255
+ },
+ "o-que-e-arte-fala01-rose.mp3": {
+  "sha256": "90a8511a4f3cecfc35f1c5ca51abf3aa8063bd2aa0b2590f6f5af9e11cbf930c",
+  "size": 182703
+ },
+ "o-que-e-arte-fala02-peter.mp3": {
+  "sha256": "9540bbb3a987541812a42842cc4f7b2747cf63bc882d7f3b7faab82c362ef725",
+  "size": 293583
+ },
+ "o-que-e-arte-fala03-rose.mp3": {
+  "sha256": "68a5a2903a04d5950b59c330d302f78e973ca8ebbe682b60fea93d7d9d5ff328",
+  "size": 299343
+ },
+ "o-que-e-arte-fala04-peter.mp3": {
+  "sha256": "9082bfb4827891fd9475fb19e62f999c117144b644aef1970dce254c09404733",
+  "size": 324111
+ },
+ "o-que-e-arte-fala05-rose.mp3": {
+  "sha256": "91b2e004d425a04683744e0595e72961aed5d520e756729641a96cae6bc1fee8",
+  "size": 293295
+ },
+ "o-que-e-arte-fala06-rose.mp3": {
+  "sha256": "af326ecb1d497eb7e44a79fa87bdf69b04bd5be26feb8eafe0a5e7d179ded2eb",
+  "size": 291855
+ },
+ "o-que-e-arte-fala07-peter.mp3": {
+  "sha256": "ee45a862ce07096db969e587eda192bfcae7059eda16d7a3198fd4045c2d3855",
+  "size": 276303
+ },
+ "o-que-e-arte-fala08-peter.mp3": {
+  "sha256": "f6c10c5843a2d5e214d595a4249e7d4fd3e53810a352d9ca3ecb7327bf2c8777",
+  "size": 261471
+ },
+ "o-que-e-arte-fala09-rose.mp3": {
+  "sha256": "7ae6dd3b31f0b3c64d52054251a20ad52a141f590d406e53626392f8dce10138",
+  "size": 234831
+ },
+ "o-que-e-arte-fala10-peter.mp3": {
+  "sha256": "498b2ae0977c93a9c756c752772a211d6d529b738b8cdc9e52c0bf2d4eb3a826",
+  "size": 118911
+ },
+ "o-que-e-arte-fala11-rose.mp3": {
+  "sha256": "62d40ff7aaebff74a60084268c3cbc770383ddcbecf2a87c572ad0e4df4f020a",
+  "size": 125823
+ },
+ "o-que-e-arte-fala12-peter.mp3": {
+  "sha256": "b7fb3c52d7616cffd994fdbf88a95ce3e82b01eb6dad136417a2a4a219401f81",
+  "size": 248223
+ },
+ "oo-funcional-fala01-rose.mp3": {
+  "sha256": "8d29df5288cca5da947ca599cf5e33dd3486524ede8b3f0b028515db54c7acce",
+  "size": 121791
+ },
+ "oo-funcional-fala02-peter.mp3": {
+  "sha256": "b1bf4671069606572df48810a56d315111212f9537d6d6c7f3de3e0499acfc3f",
+  "size": 229791
+ },
+ "oo-funcional-fala03-rose.mp3": {
+  "sha256": "1f367fd04d897b338cf826b0ed6db5f40678f6dd95fa441d415dbbe1fab17236",
+  "size": 285375
+ },
+ "oo-funcional-fala04-peter.mp3": {
+  "sha256": "af11bac11c15883670fb42f79eae59d26e58d82b832af21e3a15d17c999555dc",
+  "size": 214095
+ },
+ "oo-funcional-fala05-rose.mp3": {
+  "sha256": "2fb10d27a99ddf0f821c35ab3ca8eb948dbdbf9655628a8afb9a79203ef23296",
+  "size": 218991
+ },
+ "oo-funcional-fala06-rose.mp3": {
+  "sha256": "bb599db8ba7cbc243e65fa1b89a72c81f05b47e2b876f650d7117fd4e3f29521",
+  "size": 153903
+ },
+ "oo-funcional-fala07-peter.mp3": {
+  "sha256": "0b293ffd75901a8ad88911210984c8ce04ae6622bd7a9db94841e437954c2d80",
+  "size": 206175
+ },
+ "oo-funcional-fala08-peter.mp3": {
+  "sha256": "7319ee681158c038cb0eb03135c0d591fde9eb6d0be848115caae25376c1dbd2",
+  "size": 165855
+ },
+ "oo-funcional-fala09-rose.mp3": {
+  "sha256": "6b43a000a2742a755dcd3d51882b5ed9ff999962f09342c42763cb43ae4fc6d2",
+  "size": 158655
+ },
+ "oo-funcional-fala10-peter.mp3": {
+  "sha256": "acb918a402f1b87611ecfad422274218607afcc097caf094d6b1b46543adaf3f",
+  "size": 85791
+ },
+ "oo-funcional-fala11-rose.mp3": {
+  "sha256": "ad93fb5fbfd446596bee2b2f1c042c74f7aff1ac50098776efd06babe36dc7db",
+  "size": 84351
+ },
+ "oo-funcional-fala12-peter.mp3": {
+  "sha256": "c9d2ab7b678b54376bdfff0822eddf6f775748ce5d6d47a9a87fb357e9998ce9",
+  "size": 175935
+ },
+ "poder-liberdade-fala01-rose.mp3": {
+  "sha256": "83d54c580e8a5c658d95d0db8ab7a225caf1295187f95afb933066f4422a1c1d",
+  "size": 234543
+ },
+ "poder-liberdade-fala02-peter.mp3": {
+  "sha256": "0b6a25fc6fe70c7e0f76b89d3b6f66a13e23b7c7f2f10b762c26a5f52afa0f0a",
+  "size": 308703
+ },
+ "poder-liberdade-fala03-rose.mp3": {
+  "sha256": "d3ec0edd70792ee98fe4b71f8c9844383b44b3f1141916fa817421d1d7fec44b",
+  "size": 368175
+ },
+ "poder-liberdade-fala04-peter.mp3": {
+  "sha256": "0928dfff777127f0a179f78ffc8dc180627c025256574994f3aba86862df7f12",
+  "size": 286383
+ },
+ "poder-liberdade-fala05-rose.mp3": {
+  "sha256": "9b3440af26404afbb049a9510c59a08fb76e1a673c53a09fb47bab513f6a5cc0",
+  "size": 309855
+ },
+ "poder-liberdade-fala06-rose.mp3": {
+  "sha256": "0fbfcaceaaab1ffe9bd732f31eb02d2bdf3b9529b19b1dc4f37e76105cd87a90",
+  "size": 305535
+ },
+ "poder-liberdade-fala07-peter.mp3": {
+  "sha256": "b1f97e80c6c47685078d2f7c52c11481da92d53edaea24a3fa0b0cc8f4695cc4",
+  "size": 289983
+ },
+ "poder-liberdade-fala08-peter.mp3": {
+  "sha256": "5f0aebddf99270988cd56756063e7760c553176bd510c21072966f8905b8db9c",
+  "size": 281055
+ },
+ "poder-liberdade-fala09-rose.mp3": {
+  "sha256": "09a512564ff245e4b7d55bd7bddbc9dc88e286e112712163055455974f3c46b1",
+  "size": 250095
+ },
+ "poder-liberdade-fala10-peter.mp3": {
+  "sha256": "44c04713f079944b79622deef418636978a7c41cc99b46016aeea86dfdf59631",
+  "size": 179823
+ },
+ "poder-liberdade-fala11-rose.mp3": {
+  "sha256": "b570665ec41831268390caf3a3a23c98856481bf494f93589b4caddc92c0d72f",
+  "size": 188031
+ },
+ "poder-liberdade-fala12-peter.mp3": {
+  "sha256": "eef0a14692c9d45735ba2f5f3d58234b7d361585948070360329916167bf744a",
+  "size": 232383
+ },
+ "progresso-fala01-rose.mp3": {
+  "sha256": "f6ae625e7ff93db5f1ed227d9e876bf816e8a2e1d56afe21e0b2fcf0ca476ebc",
+  "size": 244191
+ },
+ "progresso-fala02-peter.mp3": {
+  "sha256": "70ffd1c27b4b06b79a973aee9125273288e8659443524d1bf756609b6bfb4560",
+  "size": 333615
+ },
+ "progresso-fala03-rose.mp3": {
+  "sha256": "d433476f8ff5e6f18952c7450bc70d30c2a0b7ec44a0d403e455161003a9883f",
+  "size": 311295
+ },
+ "progresso-fala04-peter.mp3": {
+  "sha256": "8397108309e34d631294f8f2cd14417ddc446aa7ad7de5c74f68dee0ffcf006f",
+  "size": 277023
+ },
+ "progresso-fala05-rose.mp3": {
+  "sha256": "792f6fc4dfb5fe6bc1e945ce44861f7b52b5fb14dcb768c9ae65ea7955145926",
+  "size": 352623
+ },
+ "progresso-fala06-rose.mp3": {
+  "sha256": "96cf3163531c06929b2b6a05f3ae33ccb26018470521d8c8392e2b9bd5dce368",
+  "size": 313311
+ },
+ "progresso-fala07-peter.mp3": {
+  "sha256": "751286ea66f43a0f57dc9754615a867cef29b7afa934105a13495df83325ecc3",
+  "size": 290271
+ },
+ "progresso-fala08-peter.mp3": {
+  "sha256": "31eb282e7c987c626956d50b751ac52d8e2eeeaae3c60f89cb3ce5adda2e25e2",
+  "size": 292431
+ },
+ "progresso-fala09-rose.mp3": {
+  "sha256": "0464873351ec5744153a968f1efcfea432dfcca16a3294c13512e3ba7c76c710",
+  "size": 291135
+ },
+ "progresso-fala10-peter.mp3": {
+  "sha256": "09ccb7e47b0b51e02f1040aecd2ee0c3b1487378b7558945ac601c98e656bbee",
+  "size": 188031
+ },
+ "progresso-fala11-rose.mp3": {
+  "sha256": "f2cb6e29db7826bc2d430757f89f7a0a4c50a0dce718eaa6d6f7f904ad796766",
+  "size": 149295
+ },
+ "progresso-fala12-peter.mp3": {
+  "sha256": "87e4e2e830775fc0c1cb245e54a80cc7fca42423eb34db5774709ad4263cd389",
+  "size": 235263
+ },
+ "quem-governa-fala01-rose.mp3": {
+  "sha256": "c26bdd17dd3ff71033e0e99f692c7fd1b93770e3118a0424d32096de3e035efd",
+  "size": 188895
+ },
+ "quem-governa-fala02-peter.mp3": {
+  "sha256": "92f752c94dfff8b4023c600bdc2bf1c9512be350462233afadc3ee8379087cd5",
+  "size": 335775
+ },
+ "quem-governa-fala03-rose.mp3": {
+  "sha256": "0b79ae6a131cb76eb71ec50bd4ea8f3ff77b9de97009d65d9c84de5525f4e3f9",
+  "size": 304671
+ },
+ "quem-governa-fala04-peter.mp3": {
+  "sha256": "2c59c3e86070df605dd24654c96a69043067ca07eec30b86530517a4a1b4c993",
+  "size": 334623
+ },
+ "quem-governa-fala05-rose.mp3": {
+  "sha256": "623e1dc39d6335acccc4fd66954f0e528fd18a05f268d5b2bdd2da0f01ba5f3e",
+  "size": 272271
+ },
+ "quem-governa-fala06-rose.mp3": {
+  "sha256": "f34a5b1d7d8171b8912febe15ff660129b54562a0fc01b84d16f256b7ea26582",
+  "size": 331311
+ },
+ "quem-governa-fala07-peter.mp3": {
+  "sha256": "4d7d8fc410227b9ad6f9a23497fe205c4f027adb50d850b6136f4b089297690f",
+  "size": 324255
+ },
+ "quem-governa-fala08-peter.mp3": {
+  "sha256": "9b4ed6abba89f1dd46e9473177d50120906dc61d1e82c328fcb446cc9c4620a6",
+  "size": 259311
+ },
+ "quem-governa-fala09-rose.mp3": {
+  "sha256": "8c2d793a41cfba0f6b7d16911a4b2a3f61a19414cd2e72c427f288b759499a15",
+  "size": 174495
+ },
+ "quem-governa-fala10-peter.mp3": {
+  "sha256": "4724b6dbd885960fab7042a2f7908e4a58642f2585b7f6c2a0bae544d2f03228",
+  "size": 154623
+ },
+ "quem-governa-fala11-rose.mp3": {
+  "sha256": "7299477dfde6908de87be9ba1194127359555a0760f6842a6c7c1140fb7edf49",
+  "size": 185583
+ },
+ "quem-governa-fala12-peter.mp3": {
+  "sha256": "8d8d37772f1fb1300f8b416c70798da638f2229e0f03bbce17f6db7b0da84f0b",
+  "size": 242751
+ },
+ "rag-fala01-rose.mp3": {
+  "sha256": "84525488443787e60701035d87a1b3eff276af3408b01d495f6c0f15ab83aeae",
+  "size": 182271
+ },
+ "rag-fala02-peter.mp3": {
+  "sha256": "3ee7853f9b9a74a6ccd26ea0bd10de2cd7890ca5fe8493a0932c1eb5f99f2df9",
+  "size": 357231
+ },
+ "rag-fala03-rose.mp3": {
+  "sha256": "59fd3b030a02616465cefa220fd63d7526023dbc6cb78e17879324efa676c2a7",
+  "size": 339663
+ },
+ "rag-fala04-peter.mp3": {
+  "sha256": "908a228ac1435816ab7f499bb9f5af593f10c68e306b7ab606e0ba6da7464fd1",
+  "size": 242751
+ },
+ "rag-fala05-rose.mp3": {
+  "sha256": "d9f9c0600f2e2bc0d0ace6c2c2098fc3d610d464d6c391c06795ea850a26d2ee",
+  "size": 301935
+ },
+ "rag-fala06-rose.mp3": {
+  "sha256": "cae89c7674a226a81af3ef968c540a74a83d86d713f2bee6e5ac039cd23507ea",
+  "size": 214095
+ },
+ "rag-fala07-peter.mp3": {
+  "sha256": "51094726bebd442f910759c5314c47e8d94df272615bcbb08eede8cbe1530f6f",
+  "size": 299343
+ },
+ "rag-fala08-peter.mp3": {
+  "sha256": "c49be2bca6e2e50d18bf399f96cd40dcd746de62791f3db8d54afb90579b3e49",
+  "size": 257583
+ },
+ "rag-fala09-rose.mp3": {
+  "sha256": "ed654eddbb49c978f1a6a518f5b90411a3f48f3c95ee62d89af686e61169dafd",
+  "size": 260175
+ },
+ "rag-fala10-peter.mp3": {
+  "sha256": "b3cb458156ad889368dd253d8857aba98f55a4973f09f5b1303b407db6ee0ce6",
+  "size": 129135
+ },
+ "rag-fala11-rose.mp3": {
+  "sha256": "c5cd2b0c3fb0dba91447f1362ba928fd04e93b98dc16a99f922073eb39950d9b",
+  "size": 108111
+ },
+ "rag-fala12-peter.mp3": {
+  "sha256": "89bacafd69a83fe8e0161d60ec4e881dd1487d9849c9388788d106d87f960aea",
+  "size": 215823
+ },
+ "sdd-fala01-rose.mp3": {
+  "sha256": "14e7e91f43387ab4566057400ce7d4179b04524a37c1cf2ad053e5ed4f1fc39e",
+  "size": 253551
+ },
+ "sdd-fala02-peter.mp3": {
+  "sha256": "01414a6c9dc8c1998bb9da3e0feb63fb3b12ff4ecf9357566fb5dcd7741bcad9",
+  "size": 357663
+ },
+ "sdd-fala03-rose.mp3": {
+  "sha256": "42f906ff22f51a492cfddbe3657b7f25dc4fb46770dd3dbccdb599146a65fd71",
+  "size": 358815
+ },
+ "sdd-fala04-peter.mp3": {
+  "sha256": "9d309bc6e643c0ceceee2b0d9608b4c910f39a2dc5417b7b28b4b04915be0965",
+  "size": 365871
+ },
+ "sdd-fala05-rose.mp3": {
+  "sha256": "c15510aebe788ec900f271a826dca3f9403aee6c2e3a9994185c6a1e104fe04e",
+  "size": 383583
+ },
+ "sdd-fala06-rose.mp3": {
+  "sha256": "fa47f32d2c4ae59c76f053c4a540221d4bdb8c213f4cf8c5bf23ac374b5df022",
+  "size": 315615
+ },
+ "sdd-fala07-peter.mp3": {
+  "sha256": "5bcdcb2000482d848304f1d154a5135ed19e9fbafaedc8dcda24c17e11dff347",
+  "size": 373215
+ },
+ "sdd-fala08-peter.mp3": {
+  "sha256": "16e9507c80f41ccadbd7c0775ed4eae7b723c5273d46ecda01d4ce0d434631c0",
+  "size": 294735
+ },
+ "sdd-fala09-rose.mp3": {
+  "sha256": "320430070fd2f32981799fefeae96685fd99710700eb4cf07abdef4c396e686e",
+  "size": 335343
+ },
+ "sdd-fala10-peter.mp3": {
+  "sha256": "d22dce2a8187364d99935278373fa062421ae6b1e2e5ca82db80d279102876ab",
+  "size": 158655
+ },
+ "sdd-fala11-rose.mp3": {
+  "sha256": "947d7152b35791cd203fe5b58fbe753320d123f269db86951e2c886c36d39750",
+  "size": 152463
+ },
+ "sdd-fala12-peter.mp3": {
+  "sha256": "5fd88c42ec6eeac746edeaf698e4d740223eda9f7173824364746729b412b84b",
+  "size": 328143
+ },
+ "seguranca-fala01-rose.mp3": {
+  "sha256": "d9d06d663d50df61cb83d6caa2a52939eed8730175bbc323d5b058563151f714",
+  "size": 227343
+ },
+ "seguranca-fala02-peter.mp3": {
+  "sha256": "46f41a31125ee31db00ab95b0f829aa64c92a061693369a538b7d7474b422e1d",
+  "size": 348591
+ },
+ "seguranca-fala03-rose.mp3": {
+  "sha256": "d9bbcdb11562037ef8aa3ba0058242024d3a28f16c642040146a4e52e683d94a",
+  "size": 333471
+ },
+ "seguranca-fala04-peter.mp3": {
+  "sha256": "ec20ff4010f3a1256fb1e2e66ec6fabf61f194adb68ecfb42f2b825cd1e629e2",
+  "size": 305391
+ },
+ "seguranca-fala05-rose.mp3": {
+  "sha256": "19e21507334f2fd37b5cbab246f4b25ff0c5a33a1fa9d7aa8af4352e8ba57e55",
+  "size": 321231
+ },
+ "seguranca-fala06-rose.mp3": {
+  "sha256": "0c44b06cafdf3b4b228e166abc06e20f59da6c5c5c5f2ec44ae376e268f4820c",
+  "size": 244191
+ },
+ "seguranca-fala07-peter.mp3": {
+  "sha256": "4a84a12093bf4bc35c3515925b5805d95e033c92030e0ebb272e98634c9ca91d",
+  "size": 358671
+ },
+ "seguranca-fala08-peter.mp3": {
+  "sha256": "685b3b21ec86febc07d49eb9e9bf52b94cc4f9d8fa946b27aa0775a4ada907b0",
+  "size": 302511
+ },
+ "seguranca-fala09-rose.mp3": {
+  "sha256": "9660ad7718bcbf5e3c79bbc712b544dc524fda1320b9c973deafa25e674761ea",
+  "size": 271983
+ },
+ "seguranca-fala10-peter.mp3": {
+  "sha256": "6f66dd225f419967796e4b48be2672a6fc5a70c2a5dbcfb4874d6d787d936c06",
+  "size": 157935
+ },
+ "seguranca-fala11-rose.mp3": {
+  "sha256": "ec7b42f6adea6c437a47d5d5023288993de43b764dadb31164289fb2537d8dab",
+  "size": 168735
+ },
+ "seguranca-fala12-peter.mp3": {
+  "sha256": "5abfc17d51da8025dfb852260efe77b1a8d3336fdeba6881a4e27a1f1f6656b3",
+  "size": 219423
+ },
+ "semiotica-fala01-rose.mp3": {
+  "sha256": "1c71db1313259a3ae271929a4d343e2c5e2c801bfc861cbd0a2741573bd5015c",
+  "size": 245775
+ },
+ "semiotica-fala02-peter.mp3": {
+  "sha256": "fc855626a6fa56146e16edd645130513cecfcd2c48491da02a80f917e28ed613",
+  "size": 296463
+ },
+ "semiotica-fala03-rose.mp3": {
+  "sha256": "82bab7ca079464f6185f0932e887c8f9494c0b134d30b11e9edebfdcaf271b24",
+  "size": 341391
+ },
+ "semiotica-fala04-peter.mp3": {
+  "sha256": "8f8120f97fc69eda910163ac4ad624f35b364f672d91a3d1e3dc362736f7efbc",
+  "size": 271263
+ },
+ "semiotica-fala05-rose.mp3": {
+  "sha256": "892eb968cb7e90a1cf3da6882008ebf56eb59d9e2e8d5a3448e5947c68b0d2a5",
+  "size": 308991
+ },
+ "semiotica-fala06-rose.mp3": {
+  "sha256": "b47dc00ce3a7bb7513fb22e7df2a7df00e6222b64b0be8c284670f1d0c277166",
+  "size": 198255
+ },
+ "semiotica-fala07-peter.mp3": {
+  "sha256": "762dcb58ad7f04ede2dad5f11e2f6be589d2aa884e4e98e071165b67b7862dd4",
+  "size": 333903
+ },
+ "semiotica-fala08-peter.mp3": {
+  "sha256": "6dea721ee3417b2728f1af4cfa72230df7d8b0733b97a8130b0580259a59d624",
+  "size": 288543
+ },
+ "semiotica-fala09-rose.mp3": {
+  "sha256": "ea98a7e0b695b73939dc43cd5a1bba694eeb79006a74b3a8009db0299292e9b9",
+  "size": 296031
+ },
+ "semiotica-fala10-peter.mp3": {
+  "sha256": "7e92f58908e0ed14c4f6c24f0a4cc6aa9fd7417aae07e032bde832a5edd3abbf",
+  "size": 195951
+ },
+ "semiotica-fala11-rose.mp3": {
+  "sha256": "d258f981dcb0c8199c79cb0ba1387283d8161bdb248c40b54ac8ae0f7003de13",
+  "size": 172191
+ },
+ "semiotica-fala12-peter.mp3": {
+  "sha256": "2a35f23424df7d9a8584e21ea9ecb835fc1093a64e7d7ab2cc9dcfbe77476071",
+  "size": 307263
+ },
+ "simplicidade-fala01-rose.mp3": {
+  "sha256": "7143f7e3bdc83a25075ed8f56fe49c91a62430230ab106d541d5800f22e1e81b",
+  "size": 146271
+ },
+ "simplicidade-fala02-peter.mp3": {
+  "sha256": "10a3123bff4778d10f15efc2eed250e2883077926a2b61f50a8fb3cade2271ea",
+  "size": 252111
+ },
+ "simplicidade-fala03-rose.mp3": {
+  "sha256": "c0c9900085793290a740d414b1a9e8b17fccd19fb261837f7794c1c1e4f28b48",
+  "size": 229935
+ },
+ "simplicidade-fala04-peter.mp3": {
+  "sha256": "33b358916d559b4c6de4f32421f7cdef8afaa83c0037c62411287c7cd7ddae75",
+  "size": 214383
+ },
+ "simplicidade-fala05-rose.mp3": {
+  "sha256": "30b929236ee0e6f8a12ae2c713e970ce52cd5f1b9cf3c1e85b5c533fe13c3af7",
+  "size": 207183
+ },
+ "simplicidade-fala06-rose.mp3": {
+  "sha256": "030814ad5f78680bf8e3e0d2e891cb598c0804aef9ef9ad9aa4f771bb62dcca6",
+  "size": 106671
+ },
+ "simplicidade-fala07-peter.mp3": {
+  "sha256": "0b61a0b1e70fc0daa5e5824ce4149452ed28d8690ebbc81d3092fd597a2dfc8a",
+  "size": 212943
+ },
+ "simplicidade-fala08-peter.mp3": {
+  "sha256": "275b05c4d58be32b8951d2f331ecd836921dd4ef16ed90c79d6de509d4f3422a",
+  "size": 199551
+ },
+ "simplicidade-fala09-rose.mp3": {
+  "sha256": "4117ea016d95df8e6503deca01e9508d56aac59e3057795660ce861d96302a00",
+  "size": 212943
+ },
+ "simplicidade-fala10-peter.mp3": {
+  "sha256": "58a79a84584682c54d953455bd7ae0dbbc0ca3859a073f7ac325cca141d7f5da",
+  "size": 92415
+ },
+ "simplicidade-fala11-rose.mp3": {
+  "sha256": "d852025e3e91b6ad19b347d968dc0e733296c38ceba1f1ec6d20f25346abfbc5",
+  "size": 93711
+ },
+ "simplicidade-fala12-peter.mp3": {
+  "sha256": "2b65a9e85d379f93758ed164ed8683db2d82ba632ba8f5a3b6c7c1bc6db7eb84",
+  "size": 194655
+ },
+ "solid-fala01-rose.mp3": {
+  "sha256": "691ceb62a3be35966d2e38b3e50e2462f2dd94fccf0e2f0930aa483cc0a14b4b",
+  "size": 129855
+ },
+ "solid-fala02-peter.mp3": {
+  "sha256": "f9199792222d80c906587eeec4aa6eb627bd8073bbc800393255a57c86a3f5b4",
+  "size": 283215
+ },
+ "solid-fala03-rose.mp3": {
+  "sha256": "fb163a2ac465ca6f5f4f9a4680bdd57c2aee582902856caee63f893e8480a1aa",
+  "size": 280623
+ },
+ "solid-fala04-peter.mp3": {
+  "sha256": "792ddaae8b93a5221e2076cbde4e82eeaee20e4e12bfaeaf5a9651eb9a21cf58",
+  "size": 188895
+ },
+ "solid-fala05-rose.mp3": {
+  "sha256": "81a584265c1a92bc287bc6c09737f00f2c790c428bf334308b6806abc7758fc9",
+  "size": 219135
+ },
+ "solid-fala06-rose.mp3": {
+  "sha256": "3762988a60c91d9cf99adef57d77ef4864e38872dade8cb3db5af7dd993588d4",
+  "size": 119631
+ },
+ "solid-fala07-peter.mp3": {
+  "sha256": "e2bba77c229d13fd16dbda70991569652bae524cb4e06b8b212e68b3b2b79aba",
+  "size": 219135
+ },
+ "solid-fala08-peter.mp3": {
+  "sha256": "e99b2e276d3e78fc063f003b527681eb03f747ef833e5d2c380722b93452d142",
+  "size": 164415
+ },
+ "solid-fala09-rose.mp3": {
+  "sha256": "873aa73532fc1f85c31d00213f763146e56cdfbae88845be9ee2bd8dfec80ffa",
+  "size": 155775
+ },
+ "solid-fala10-peter.mp3": {
+  "sha256": "556c0da7611a5d777c60498852a7f0df74c2d79f0168325d5ade23ead729b8fb",
+  "size": 76431
+ },
+ "solid-fala11-rose.mp3": {
+  "sha256": "893a1c14c7a5ba794700bf64581907678404cf6ad852b3ae05d639e8d9f295bb",
+  "size": 64191
+ },
+ "solid-fala12-peter.mp3": {
+  "sha256": "94356f2e4e86f0e4fe976c105aafea0dddd577bf42ccbe19af20a7c4886a42ee",
+  "size": 179535
+ },
+ "spec-fala01-rose.mp3": {
+  "sha256": "42b96edf285f8e094dac2724eb4e99091138e60e17539c5a5fc81b848bc6f30b",
+  "size": 214671
+ },
+ "spec-fala02-peter.mp3": {
+  "sha256": "a68489ede7c678f336ed8646623bfffb11c19c234e299cdce3ddde8f8aae5acf",
+  "size": 389775
+ },
+ "spec-fala03-rose.mp3": {
+  "sha256": "abc392079cddb77b5304a6f898fabe1ccb1560c47162710dcda0c70276c6426e",
+  "size": 383583
+ },
+ "spec-fala04-peter.mp3": {
+  "sha256": "8b55b32536db640f673844cc1fc72a56bdfe680d9554e44be6202c4a7e71163d",
+  "size": 236991
+ },
+ "spec-fala05-rose.mp3": {
+  "sha256": "4d907809babc33ee99c2ffe7f1b8519edb804d30badfd9bd2b88a392629509d5",
+  "size": 326415
+ },
+ "spec-fala06-rose.mp3": {
+  "sha256": "ae4a917b11ebcc72216b8171ce6c93dc370b5811a2e4ae2139752822e151fdfe",
+  "size": 198255
+ },
+ "spec-fala07-peter.mp3": {
+  "sha256": "2ab5ddefb74731c6783c4758044aadb4ee97f8580a0d3205751f61b9093a8b59",
+  "size": 351615
+ },
+ "spec-fala08-peter.mp3": {
+  "sha256": "135b2ff894ab5626fb08ee3bd6671cb0e2c57458e1280dfdd119e50be044ffc3",
+  "size": 274575
+ },
+ "spec-fala09-rose.mp3": {
+  "sha256": "8bfcb5057eb3f134432896d3f5e500d4a18d778799e08fcaf62044253ee15023",
+  "size": 268095
+ },
+ "spec-fala10-peter.mp3": {
+  "sha256": "ec66d79ba617c4eb38ab9bbcb4b76890aa003f00e0a5ffc520d9f8a4ed9d5935",
+  "size": 108111
+ },
+ "spec-fala11-rose.mp3": {
+  "sha256": "e04710a77b913ae83919bc6381822ee45df0b87dc2484dc7d88372e67a5c0ecb",
+  "size": 100191
+ },
+ "spec-fala12-peter.mp3": {
+  "sha256": "ab1dad7d81b19774a0dbced815ac9afb9292cfa1c5c9411da62e6a2daa2e85c1",
+  "size": 201423
+ },
+ "tdd-fala01-rose.mp3": {
+  "sha256": "be3146d2a431c048d945a35fdfc08eb8be45b2435515e36b76d543f52679a62f",
+  "size": 168735
+ },
+ "tdd-fala02-peter.mp3": {
+  "sha256": "53681f2ac61eb46deaf5880653c93e433a8ac6a44aefa48010f61f6338e9a42a",
+  "size": 240015
+ },
+ "tdd-fala03-rose.mp3": {
+  "sha256": "81f9e66cbcc3f57624510203867e9eeba58151be81b404faf218bcc2f0c814f7",
+  "size": 237855
+ },
+ "tdd-fala04-peter.mp3": {
+  "sha256": "4d22490979e09de273f1808fab1a900db1de8f1b862eb3b8e107c72cf1ac77c3",
+  "size": 134463
+ },
+ "tdd-fala05-rose.mp3": {
+  "sha256": "7cae6338f8dbd54379a26c81a0ebe8f9967c032d3d2405635f1ed1e5fed70d8a",
+  "size": 225615
+ },
+ "tdd-fala06-rose.mp3": {
+  "sha256": "bf7e7f597c7b669d4cb94388574cc11113baf970a3b364973945853b4f08a53b",
+  "size": 139215
+ },
+ "tdd-fala07-peter.mp3": {
+  "sha256": "bb2d3a4a377473ab6177542ed0868e00c6772f583872299f12c6603353c4bd92",
+  "size": 250095
+ },
+ "tdd-fala08-peter.mp3": {
+  "sha256": "ecad353523c04850e4058084a6e1ae05f55d63ef7524264b0babd826185bd801",
+  "size": 240015
+ },
+ "tdd-fala09-rose.mp3": {
+  "sha256": "a7915382769ee6cfa48d0dc8fd3e6b9ffbd8514cc6489eb244df7478a08c401e",
+  "size": 231231
+ },
+ "tdd-fala10-peter.mp3": {
+  "sha256": "f1b1beed0ff5c381495c68f62e4aef583a42a0ea968dc900b159364d592b4788",
+  "size": 182415
+ },
+ "tdd-fala11-rose.mp3": {
+  "sha256": "129d42a7077fbfe88859d0d16b62a7508fb8a60ad28f27d915f2e14f66b3ae66",
+  "size": 180543
+ },
+ "tdd-fala12-peter.mp3": {
+  "sha256": "4f415750cdcb0b8b534ca54cfb89417c11b34a2d2874fff4fe692a447566844c",
+  "size": 204015
+ },
+ "tecnofeudalismo-fala01-rose.mp3": {
+  "sha256": "8afd82d9b68d11d1e4131c088624191bd117ea96516a69e819f5e2302b2b164d",
+  "size": 163263
+ },
+ "tecnofeudalismo-fala02-peter.mp3": {
+  "sha256": "2ab32b2bfe12b88c2e2cdbcc113cd0f2b26004c15567b39e2175cd05286829a5",
+  "size": 263775
+ },
+ "tecnofeudalismo-fala03-rose.mp3": {
+  "sha256": "04ac1a548c0bb09ff997e4bc32483c72425c7a83c6717b94cbc790bf796eabf4",
+  "size": 252975
+ },
+ "tecnofeudalismo-fala04-peter.mp3": {
+  "sha256": "706fa59c4cec8fceef16e68a7325cb5b56c26afc9923055a4b05cab11688b963",
+  "size": 269823
+ },
+ "tecnofeudalismo-fala05-rose.mp3": {
+  "sha256": "52f5fc6eb9eee67ca92d3d85d6fa8d339e6a9050e0e96f291af19946c3867bfd",
+  "size": 252255
+ },
+ "tecnofeudalismo-fala06-rose.mp3": {
+  "sha256": "88d38528ba613282e8ac885fd0ea347ea59b541ceea53ba96df646cfc667aa50",
+  "size": 221583
+ },
+ "tecnofeudalismo-fala07-peter.mp3": {
+  "sha256": "1b0c3e5e277c6ea3363a5be36cbef6d82115eb5f58b4e1773b42ec507876de8d",
+  "size": 246351
+ },
+ "tecnofeudalismo-fala08-peter.mp3": {
+  "sha256": "ce04170fc5a7ee86a3360d34fd9159629b2381bc8f64ad10cdd9c9c6ccd37aca",
+  "size": 234255
+ },
+ "tecnofeudalismo-fala09-rose.mp3": {
+  "sha256": "e161958eb09d7bf2d41513a1f2720c3502f7e12a715dfb18cfcad8b5d6748ba6",
+  "size": 278751
+ },
+ "tecnofeudalismo-fala10-peter.mp3": {
+  "sha256": "61b45ce147fc22b1d1e520df2f41adb744e547dff631e47b9a9fb5344faf43d9",
+  "size": 160671
+ },
+ "tecnofeudalismo-fala11-rose.mp3": {
+  "sha256": "41e0f2d3b1dd2807ad7476c5e60885571586d7c749bdc0750cf385f888c0e7ee",
+  "size": 201135
+ },
+ "tecnofeudalismo-fala12-peter.mp3": {
+  "sha256": "82b188762368d9740b03d79e0d7c3c89edcca6b841b3a7353a0bc7e382876e2f",
+  "size": 268095
+ },
+ "tempo-fala01-rose.mp3": {
+  "sha256": "7764f4b61fb5f1436cc22d2669e59dffb714d8e17f55b70cbd7b74b6eecb9328",
+  "size": 105375
+ },
+ "tempo-fala02-peter.mp3": {
+  "sha256": "3cbeb20373b6daede22eb5848ddfb759d90380ae66345a07f131693dc97a4528",
+  "size": 107535
+ },
+ "tempo-fala03-rose.mp3": {
+  "sha256": "373f695e10286c79697df7df1425bcd8abdcd0c17449aca9f2b09b2973359243",
+  "size": 129855
+ },
+ "tempo-fala04-peter.mp3": {
+  "sha256": "4db66e09f1a0b39bdea96707785153ebf2798e22bb80ad2395fd614b83d1a1ec",
+  "size": 83343
+ },
+ "tempo-fala05-rose.mp3": {
+  "sha256": "cfd351059162d3c9bc4e9e86d007718c1008775b8e77f8fe09920fbd7de9c098",
+  "size": 138063
+ },
+ "tempo-fala06-rose.mp3": {
+  "sha256": "98a98852f7f26b5d9d1d54fed0caedc34ef3024507a7d9727819102af1c5aa95",
+  "size": 102495
+ },
+ "tempo-fala07-peter.mp3": {
+  "sha256": "89cf35c41d9ee35fc1153fb93993742ce6cd01424bd11c29371cfff95387e5c7",
+  "size": 130431
+ },
+ "tempo-fala08-rose.mp3": {
+  "sha256": "ca9894e03a41f59e9ededa85467b512b5915b74b82004269c1ea3d62849d7409",
+  "size": 100191
+ },
+ "tempo-fala09-peter.mp3": {
+  "sha256": "b0c76d9744d08c816462cbd714b5d7ded1f9625614dfc2e4b65de6aff29980b9",
+  "size": 112863
+ },
+ "tempo-fala10-peter.mp3": {
+  "sha256": "dd2079c717113d9e131e327ecf1fae98918e00617c4452cf97d45299b9ec1c76",
+  "size": 133311
+ },
+ "vibe-fala01-rose.mp3": {
+  "sha256": "e5bacf408541eb8ed8153647e6916cc2860037aed7c778b59b8a2978d4e088ed",
+  "size": 269103
+ },
+ "vibe-fala02-peter.mp3": {
+  "sha256": "a14b9614d209e77b009f6d51b542f28187b5cd83b57a4c69443ebab5efc95650",
+  "size": 360543
+ },
+ "vibe-fala03-rose.mp3": {
+  "sha256": "374773610b71f3e47d0d35afe31690f4bf08a5d9feb437809301bd429464de09",
+  "size": 332895
+ },
+ "vibe-fala04-peter.mp3": {
+  "sha256": "cea066847885b01798d435dc42f34a9a85083448867ed16d964230038b0fdcc7",
+  "size": 340383
+ },
+ "vibe-fala05-rose.mp3": {
+  "sha256": "f1a9e4857da0471fecb5ea712dffd87382c51607bbe27e13255dd2cc51da4edb",
+  "size": 319791
+ },
+ "vibe-fala06-rose.mp3": {
+  "sha256": "37fe5b468e574feb94f1d9e445c372e154c96dfea8531140bc8b662e909b675b",
+  "size": 244335
+ },
+ "vibe-fala07-peter.mp3": {
+  "sha256": "2e050be54af7a5a7728257766919257e9212572ec70d852723152ff5829eaf75",
+  "size": 347583
+ },
+ "vibe-fala08-peter.mp3": {
+  "sha256": "804cbb768632ee852f74c792b60b8f36aa50b122dc95322915f8158dcd14aeea",
+  "size": 300495
+ },
+ "vibe-fala09-rose.mp3": {
+  "sha256": "e075e9fdaa4ad7799b0708019d0e0ad13b50bfc5b4219b869a46832a694f1427",
+  "size": 303951
+ },
+ "vibe-fala10-peter.mp3": {
+  "sha256": "d793673b929cd6a3cc311e33f2b64b3591e9f97ccc02689f85e056e49a560135",
+  "size": 153615
+ },
+ "vibe-fala11-rose.mp3": {
+  "sha256": "3f9035da4cefe6ee78ef5abbdaf1f69a1398b5acac2be0e047e96ab56cd8152b",
+  "size": 152031
+ },
+ "vibe-fala12-peter.mp3": {
+  "sha256": "78292e4c981876d67a46388007eb2baf8f143c2c4785b4a996a636a0f861d404",
+  "size": 289263
+ },
+ "vida-fala01-rose.mp3": {
+  "sha256": "64796e41fde5dd0742b4a8402d1f487e4cd5123d45ebfb585677c3f6d499dded",
+  "size": 228495
+ },
+ "vida-fala02-peter.mp3": {
+  "sha256": "0d0658b5d5d67a8b058e89257951b7aac38941103cd7ca6c1099e6e0bcb921b4",
+  "size": 311583
+ },
+ "vida-fala03-rose.mp3": {
+  "sha256": "036254ce4acc405eb7b315f801d1c8c35ea90cb945ad32e2e0278437bd79e338",
+  "size": 335343
+ },
+ "vida-fala04-peter.mp3": {
+  "sha256": "69e8fd8000de05043d9aec979d987db3bba42e1f099241afdaa7ea32e20eae45",
+  "size": 318783
+ },
+ "vida-fala05-rose.mp3": {
+  "sha256": "b49cd7fc82449f166be5989d03b6f7270801deccf650f6cf4ec43d023e2edd2e",
+  "size": 273423
+ },
+ "vida-fala06-rose.mp3": {
+  "sha256": "1f98a80c8ee2160c556cc780ff0ef226ea9b1c7cef9dea51b3ba989865ccadd9",
+  "size": 295455
+ },
+ "vida-fala07-peter.mp3": {
+  "sha256": "9a2e16b7f75da1b38718153d4dc8461992db46c5cad7d85cae8039a2a4f237c4",
+  "size": 304383
+ },
+ "vida-fala08-peter.mp3": {
+  "sha256": "d534d03fb5a46165602df98e198c52219aa6d50adbe236a1cd246a2fc5b1dd0f",
+  "size": 268095
+ },
+ "vida-fala09-rose.mp3": {
+  "sha256": "b2ec8bb5837672b1af2a584d1715686e298534278dc6a3318b2dc14048d36e65",
+  "size": 200271
+ },
+ "vida-fala10-peter.mp3": {
+  "sha256": "ddf98c1de06d85a302f3376256340a985bb93e0ac229e6385fa26c11ebeb05f6",
+  "size": 201855
+ },
+ "vida-fala11-rose.mp3": {
+  "sha256": "70c7416bdf924d0534f0e2bf3015144b37bb12a00bb51f133f6296ebd4cddb0c",
+  "size": 157503
+ },
+ "vida-fala12-peter.mp3": {
+  "sha256": "4e56db5e5fe3cedd624f3adacfec624d151d1a44ab7f61b832350a36ac364be3",
+  "size": 226335
+ },
+ "vigilancia-fala01-rose.mp3": {
+  "sha256": "8222f6e3e5b809e3a10e287b5612d707baefc79293aed68c0d390be938f82790",
+  "size": 111855
+ },
+ "vigilancia-fala02-peter.mp3": {
+  "sha256": "19fdd5a4659bd26b8f7a2f869a82807075f479f8e9469d0261b75f74df3b1737",
+  "size": 291135
+ },
+ "vigilancia-fala03-rose.mp3": {
+  "sha256": "34070200a7b8b2c151070f51a1be3e715bcd91e32e5af437b372808c7b4d8a86",
+  "size": 269103
+ },
+ "vigilancia-fala04-peter.mp3": {
+  "sha256": "e2ca36d30bd7f700170dbe0e7b0f4528bd25dd0a550f037ba1b094a9cdd300ea",
+  "size": 247791
+ },
+ "vigilancia-fala05-rose.mp3": {
+  "sha256": "f26bdbf938949ed66d223784d5b39457d189e0b781e777461635d71274625816",
+  "size": 259023
+ },
+ "vigilancia-fala06-rose.mp3": {
+  "sha256": "a886d23b56e86d88e76c18597e4768f2410509aa5277f8cf2ec4a902f121b762",
+  "size": 100335
+ },
+ "vigilancia-fala07-peter.mp3": {
+  "sha256": "700b44b9294799a4e5b4c777a893d644779fdec8280dd54d92663c0b74dea1ea",
+  "size": 267951
+ },
+ "vigilancia-fala08-peter.mp3": {
+  "sha256": "acdc4feedff814d677499117a79ad632a1ff53e44c2fde890600c3b9c2abee71",
+  "size": 130863
+ },
+ "vigilancia-fala09-rose.mp3": {
+  "sha256": "3346f873ff93a4d1daf44ed14ba20c18b905bc2ecef8299afc53f2119c874627",
+  "size": 152751
+ },
+ "vigilancia-fala10-peter.mp3": {
+  "sha256": "b8a0ef621bcb8adf8617f904f1cbdc28901b79e493f43ebbf627c983105b37ec",
+  "size": 92703
+ },
+ "vigilancia-fala11-rose.mp3": {
+  "sha256": "a7dd5c67c613cc44e8091960d40ed4c5c3cf8000a99fae4eb2f560fddfc2d59f",
+  "size": 84351
+ },
+ "vigilancia-fala12-peter.mp3": {
+  "sha256": "4adf424f2951289854c19418e6da0d667e759fdc81cdfa911b7fff78559e3fa6",
+  "size": 229215
+ },
+ "vontade-fala01-rose.mp3": {
+  "sha256": "c1c62d07f5ff9180df2080327a27a407d142016e07c99ec1e4e2cdf58fa91f9d",
+  "size": 192495
+ },
+ "vontade-fala02-rose.mp3": {
+  "sha256": "0759775da1814d2a7b54922d0865035010bd4b0833ac5621bbe7cff3fed61a3a",
+  "size": 291135
+ },
+ "vontade-fala03-peter.mp3": {
+  "sha256": "c74d93bd28f5741e2418409cc1221c135c547ea21c143164e864c8ef76f96dbf",
+  "size": 284655
+ },
+ "vontade-fala04-rose.mp3": {
+  "sha256": "1f809507342a5e5ae95f175cbffcbc18abaec1cc6917cb0fbe0482e738488d8f",
+  "size": 160671
+ },
+ "vontade-fala05-peter.mp3": {
+  "sha256": "b9da76918b233c30bf1fcfff03672f55ef0160c05a50208324e5f9d95d6d0259",
+  "size": 246783
+ },
+ "vontade-fala06-peter.mp3": {
+  "sha256": "34cb78a6096ca7f74f8c57c3ad0ce8fd160bd1af54843b770e3e886e73600b96",
+  "size": 161391
+ },
+ "vontade-fala07-rose.mp3": {
+  "sha256": "f2a2bde158dc545b6cb98521f816f51352fef07c7ca2b3ac1df939a8288b1db5",
+  "size": 243903
+ },
+ "vontade-fala08-rose.mp3": {
+  "sha256": "2c37bfd40eaa4df522372e544eae3808265f74b223d4bd8644107be6ab1ba711",
+  "size": 183711
+ },
+ "vontade-fala09-peter.mp3": {
+  "sha256": "efa7b6243cfdbf1c5f8072e04b9aee4ebcd001fb0f58eb205ab468bc0ea8b4c6",
+  "size": 216255
+ },
+ "vontade-fala10-rose.mp3": {
+  "sha256": "9760cc0449b126660aa23a990bc5f2f713f2b0b0e64ead389b16a1b118990c73",
+  "size": 152031
+ },
+ "vontade-fala11-peter.mp3": {
+  "sha256": "33fa36f168fe3ee412b65aec8020f0239d64fe6286175cd7a009c49473521c52",
+  "size": 153183
+ },
+ "vontade-fala12-peter.mp3": {
+  "sha256": "083aac7f6aee28a9e000ac051e6170135ddf1d245209770c3a018e6492069b62",
+  "size": 252543
+ },
+ "voz-fala01-rose.mp3": {
+  "sha256": "14e2ac52d5c6db01bf56b7b94e310cb9da8d6eebd1a109537705dbf57a677a5d",
+  "size": 122223
+ },
+ "voz-fala02-peter.mp3": {
+  "sha256": "df3450ea2a735aebc8b51d04f3cf5ef54a213be91fe8a9364d239288ab370a9f",
+  "size": 284511
+ },
+ "voz-fala03-rose.mp3": {
+  "sha256": "5b36e8a86b619af13830afea24d8383792c816438491e04921ad384c018148c6",
+  "size": 263343
+ },
+ "voz-fala04-peter.mp3": {
+  "sha256": "365b2990090d122d737098c1123cb5ec1263c4dbed51c4ea8d9179c1a631d64f",
+  "size": 265215
+ },
+ "voz-fala05-rose.mp3": {
+  "sha256": "3efb32767f317bd62a92df8ba8d83c35db5ba450e3828b31808dbd215ca17fcf",
+  "size": 241455
+ },
+ "voz-fala06-rose.mp3": {
+  "sha256": "d0559121bb6a5c2a1d4ae416637aaee9dd6f906f21cd3c837f60cf2c0afdef3d",
+  "size": 90975
+ },
+ "voz-fala07-peter.mp3": {
+  "sha256": "b64e1de72e948eedbdff9deb2448dadbebaa3c4c51f55516472c1cc86e5f0a34",
+  "size": 275151
+ },
+ "voz-fala08-peter.mp3": {
+  "sha256": "af0c4eed3b7bc678de13878c91848817d9179081f8509d97917f1b64ad642728",
+  "size": 137055
+ },
+ "voz-fala09-rose.mp3": {
+  "sha256": "55b948d82da890cac97ac7adf5d5a191873b1d5cc8a38e1f005ce7752dfd9b89",
+  "size": 142815
+ },
+ "voz-fala10-peter.mp3": {
+  "sha256": "f88343accae6e0d0ded08065dfd7e8d6836bdcea2383c2ce87cede37790b0648",
+  "size": 82911
+ },
+ "voz-fala11-rose.mp3": {
+  "sha256": "481ee817c4418884bcb23c34221f24bd205bf0d6da48f6eb251fd7874fb7b1a3",
+  "size": 79311
+ },
+ "voz-fala12-peter.mp3": {
+  "sha256": "818b03916d2ef82d87367748048e9ec5056116175a70625a4c4350eae700b3d3",
+  "size": 264495
+ },
+ "workflow-fala01-rose.mp3": {
+  "sha256": "a70513d5eeb4096a8d6647af8cbdbfb9d47a9806e8e0cdda39956678a48063fd",
+  "size": 276735
+ },
+ "workflow-fala02-peter.mp3": {
+  "sha256": "94b99610d586479db5827d4507531ddb25d7b6bfea8d6c7be0c05cc8b5a0fdb8",
+  "size": 358671
+ },
+ "workflow-fala03-rose.mp3": {
+  "sha256": "8f9e5949c6a6a726ac8098ce7f48e7df817fb82a9f00a9a53467b0191446c827",
+  "size": 341823
+ },
+ "workflow-fala04-peter.mp3": {
+  "sha256": "8f7ba69102a89f88c6d44730d204bf570bf93dcd65375e93ba27c08f4d8454f1",
+  "size": 276735
+ },
+ "workflow-fala05-rose.mp3": {
+  "sha256": "d24fc6108b9daa0b516575d509c425acdda18df0d0e12d14c118b92b0129e2e1",
+  "size": 296175
+ },
+ "workflow-fala06-rose.mp3": {
+  "sha256": "adbf9ce1d80c7bef76b58de0740b90960b5c771d55ff5d4b3d1b92542280f466",
+  "size": 252111
+ },
+ "workflow-fala07-peter.mp3": {
+  "sha256": "c2979098b909e2760ff5b53851b85ddff52111906f9ae18bcb95e388fc59d192",
+  "size": 342831
+ },
+ "workflow-fala08-peter.mp3": {
+  "sha256": "aee59eb7ff065982c42206d909e3356da73eedd18a86756a6a829769f1c89e81",
+  "size": 319503
+ },
+ "workflow-fala09-rose.mp3": {
+  "sha256": "d4fcadc1ce8a452863e21ce9d169906ce8357eed9f77f943a1ba0a16b5f59b34",
+  "size": 342543
+ },
+ "workflow-fala10-peter.mp3": {
+  "sha256": "6e7d442646df5e20f22150a4ba4e5e527b28652866a23c6795fa5b9ca2431890",
+  "size": 164415
+ },
+ "workflow-fala11-rose.mp3": {
+  "sha256": "78ceb7b3273e29210406f1e4ec487fdf9e358c9be107732684d4c9126087cbe8",
+  "size": 158655
+ },
+ "workflow-fala12-peter.mp3": {
+  "sha256": "e9fb01d2802413702a41b57ac05b72de42b15364535737f9bc45a1c1882d4ff1",
+  "size": 277023
+ }
+}
