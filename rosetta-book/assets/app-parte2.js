@@ -508,7 +508,7 @@
           }
         }
       ];
-      var APP_VERSION = "v1.66";
+      var APP_VERSION = "v1.67";
       var state = { query:"", cat:"Todos", lang:"pt", theme:"dark", focus:null };
       var currentBook = null;
 
