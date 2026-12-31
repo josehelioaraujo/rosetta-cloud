@@ -2604,80 +2604,173 @@
         },
         /* Fila técnica do clube: Accelerate completo */
         19: {
-          review: [
+          "review": [
             "Accelerate (2018), de Nicole Forsgren, Jez Humble e Gene Kim, é o livro que trocou a discussão sobre DevOps de opinião para evidência. Ele nasce do programa de pesquisa DORA, que durante anos ouviu dezenas de milhares de profissionais em empresas do mundo todo e aplicou estatística de verdade — análise fatorial, modelos preditivos, testes de confiabilidade — a uma pergunta simples: o que separa as equipes que entregam software bem das que vivem apagando incêndio? A resposta vem organizada em 24 capacidades técnicas, de processo, de gestão e de cultura que preveem desempenho de entrega.",
             "O achado que mudou a indústria é que velocidade e estabilidade não são opostos. Na pesquisa da época, as equipes de elite faziam deploy sob demanda, várias vezes ao dia, com lead time de menos de uma hora do commit à produção — e ainda assim quebravam menos: cerca de 46 vezes mais frequência de deploy que as equipes de baixo desempenho, lead time centenas de vezes menor, um quinto da taxa de falha nas mudanças e recuperação dezenas de vezes mais rápida. As quatro métricas que resumem isso — frequência de deploy, lead time, taxa de falha e tempo de restauração — viraram a régua padrão da engenharia. E o livro vai além: desempenho de entrega prevê desempenho da organização (lucratividade, participação de mercado, produtividade) e até satisfação e bem-estar de quem trabalha.",
             "É um livro curto, direto e honesto sobre os próprios limites: é pesquisa por questionário, mostra correlações fortes e modelos preditivos, não uma receita que funcione igual em qualquer contexto — e as métricas servem para aprender, nunca para punir pessoas ou ranquear equipes. A recomendação do clube é ler Accelerate junto dos vizinhos de estante: Projeto Fênix conta a história, SRE detalha a confiabilidade, Team Topologies desenha as equipes — e Accelerate prova, com números, por que tudo isso importa. Quem lidera, entrega ou sofre com entregas lentas e quebradiças encontra aqui o mapa do que melhorar primeiro."
           ],
-          parts: [
-            { name:"Parte I · O que encontramos", chapters:[
-              { n:1, t:"Accelerate", pt:"Accelerate: por que o software decide",
-                comment:"O capítulo de abertura coloca a tese: software deixou de ser apoio e virou o centro de praticamente toda empresa — banco, loja, hospital, governo —, então a capacidade de entregar software bem e rápido é capacidade de competir. Os autores apresentam o programa DORA e a escolha metodológica que define o livro: medir capacidades, que podem melhorar continuamente, em vez de maturidade, que sugere uma linha de chegada depois da qual nada mais precisa mudar. Fecha com o mapa das 24 capacidades que os capítulos seguintes examinam uma a uma.",
-                teaching:"Não existe linha de chegada: meça capacidades e melhore continuamente, em vez de perseguir um selo de maturidade.",
-                practice:"Vale para qualquer ofício: em vez de perguntar “já somos bons nisso?”, pergunte “quais capacidades, se melhorassem um pouco por mês, mudariam o nosso resultado?” — e acompanhe a evolução, não o título.",
-                reflection:"Onde você está tratando como “pronto” algo que deveria melhorar um pouco, sempre?" },
-              { n:2, t:"Measuring Performance", pt:"Medindo o desempenho",
-                comment:"Aqui nascem as quatro métricas que o mundo adotou: frequência de deploy e lead time medem velocidade; taxa de falha nas mudanças e tempo de restauração medem estabilidade. Agrupando as equipes em elite, alto, médio e baixo desempenho, a pesquisa mostra o resultado que desmontou o senso comum: quem entrega mais rápido também quebra menos e se recupera antes. O capítulo ainda liga desempenho de entrega a resultados da organização — lucratividade, mercado, produtividade e satisfação do cliente — e avisa contra métricas de atividade, como linhas de código ou utilização individual, que medem esforço e punem colaboração.",
-                teaching:"Velocidade e estabilidade andam juntas: quem constrói qualidade no processo entrega rápido e quebra pouco.",
-                practice:"Meça o fluxo inteiro — quanto tempo algo leva do pedido à entrega e com que frequência dá errado — em vez de medir o esforço de cada pessoa. Isso vale para uma equipe de software, uma cozinha, um consultório ou um balcão de atendimento.",
-                reflection:"Quais números você acompanha hoje medem atividade em vez de resultado — e o que eles incentivam sem você perceber?" },
-              { n:3, t:"Measuring and Changing Culture", pt:"Medindo e mudando a cultura",
-                comment:"Usando a tipologia de Ron Westrum, o livro classifica culturas como patológicas (medo, culpa, informação escondida), burocráticas (regras, departamentos, responsabilidade diluída) e generativas (missão compartilhada, informação flui, falha vira aprendizado). O achado: cultura generativa prevê desempenho de entrega e resultados da organização — e, melhor, cultura pode ser mudada. Não com cartaz na parede, mas agindo: quando as práticas mudam e as pessoas experimentam segurança para falar, a cultura acompanha. O caminho é comportamental, não declaratório.",
-                teaching:"Cultura é o que acontece quando algo dá errado: procura-se um culpado ou aprende-se com a falha?",
-                practice:"Na próxima falha — no trabalho, em casa, num projeto — troque a primeira pergunta “quem errou?” por “o que o sistema permitiu que acontecesse?”. Repetido, esse gesto muda a cultura mais que qualquer discurso.",
-                reflection:"Na sua equipe, as más notícias sobem rápido ou são escondidas até explodirem?" }
-            ]},
-            { name:"Parte II · A pesquisa", chapters:[
-              { n:4, t:"Technical Practices", pt:"Práticas técnicas",
-                comment:"O coração técnico do livro: entrega contínua. Controle de versão para tudo (código, configuração, infraestrutura), automação de build e deploy, integração contínua, desenvolvimento baseado em tronco com branches curtas, automação de testes confiável, dados de teste gerenciáveis e segurança deslocada para o início do processo. A pesquisa mostra que essas práticas preveem desempenho de entrega e reduzem a “dor do deploy” e o burnout. O mecanismo é simples: lotes pequenos e caminho automatizado até produção transformam entregar de evento temido em rotina sem graça — e rotina sem graça é elogio.",
-                teaching:"Automatize o caminho até a entrega e trabalhe em lotes pequenos: entregar deve ser rotina, não evento.",
-                practice:"Qualquer processo repetido e temido — fechar o mês, publicar um relatório, montar uma apresentação — melhora quando vira passos pequenos, frequentes e com o máximo automatizado. Se dói, faça mais vezes, em doses menores.",
-                reflection:"Qual entrega você adia porque ela é grande e assustadora — e como ela ficaria em lotes semanais?" },
-              { n:5, t:"Architecture", pt:"Arquitetura",
-                comment:"A arquitetura que prevê desempenho não é um estilo da moda: é a fracamente acoplada, em que equipes conseguem testar, implantar e mudar suas partes sem depender de outras equipes nem pedir aprovação externa. O livro é cuidadoso: isso pode existir num monólito bem organizado e pode não existir em microsserviços mal cortados — o que importa é a independência real de mudança, não o desenho no quadro. Equipes empoderadas, com autonomia sobre ferramentas e decisões, completam o quadro: arquitetura e estrutura de equipes são a mesma conversa, como Team Topologies detalha na nossa estante.",
-                teaching:"Arquitetura boa é a que permite mudar uma parte sem pedir permissão ao resto do sistema — nem da empresa.",
-                practice:"Em qualquer organização, pergunte: quantas aprovações e esperas existem entre decidir uma melhoria pequena e vê-la funcionando? Cada dependência desnecessária é arquitetura — de sistema ou de empresa — cobrando seu preço.",
-                reflection:"Onde uma mudança pequena sua fica refém de outra área, sistema ou pessoa?" },
-              { n:6, t:"Integrating Information Security into the Delivery Process", pt:"Integrando a segurança da informação ao processo de entrega",
-                comment:"Segurança tratada como portão no fim do processo atrasa tudo e ainda chega tarde; segurança integrada ao fluxo, não. As práticas que a pesquisa associa a desempenho são deslocar a segurança para o início: revisões leves e frequentes em vez de auditorias gigantes, testes de segurança automatizados na pipeline, bibliotecas e componentes pré-aprovados para os desenvolvedores usarem sem burocracia e especialistas de segurança colaborando com as equipes em vez de fiscalizando de fora. O resultado desmonta outro falso dilema: equipes de elite não escolhem entre rápido e seguro — constroem os dois juntos.",
-                teaching:"Segurança no fluxo, desde o início, protege mais e atrasa menos que segurança como portão no fim.",
-                practice:"Revisar cedo e em doses pequenas — um contrato, um orçamento, um plano — encontra o problema quando ele ainda é barato. Deixar a revisão para o final transforma qualquer achado em crise.",
-                reflection:"Qual verificação importante você só faz no fim, quando corrigir custa mais caro?" },
-              { n:7, t:"Management Practices for Software", pt:"Práticas de gestão para software",
-                comment:"Da gestão enxuta (lean), o livro traz o que a pesquisa confirma: limitar o trabalho em andamento, usar quadros visuais para enxergar o fluxo, coletar feedback de monitoramento e de quem usa, e aprovar mudanças de forma leve. O achado mais citado é o das aprovações pesadas: comitês formais de mudança (os famosos CABs) não melhoram a estabilidade — só adicionam espera. Quem aprova de verdade é o processo automatizado com testes e revisão por pares. Gestão boa, aqui, é remover espera e enxergar o trabalho, não adicionar camadas de permissão.",
-                teaching:"Limite o trabalho em andamento e aprove com leveza: comitê pesado não compra estabilidade, só compra espera.",
-                practice:"Começar menos coisas e terminar mais rápido vale para projetos, estudos e tarefas de casa. Um quadro visível do que está em andamento — e um limite honesto para ele — já muda o fluxo.",
-                reflection:"Quantas coisas você tem “em andamento” agora — e quantas terminaria se fizesse uma de cada vez?" },
-              { n:8, t:"Product Development", pt:"Desenvolvimento de produto",
-                comment:"Entregar rápido só vale se for a coisa certa. As práticas de produto que preveem desempenho são trabalhar em lotes pequenos, coletar e usar feedback de clientes de verdade, enxergar o fluxo de valor inteiro — da ideia ao usuário — e deixar as equipes experimentarem e até mudarem a especificação quando aprendem algo novo. O capítulo conecta entrega contínua a descoberta contínua: o mesmo lote pequeno que reduz risco técnico reduz risco de produto, porque cada entrega é também um teste da hipótese sobre o que o cliente quer.",
-                teaching:"Lotes pequenos e feedback de quem usa: cada entrega é um teste do que você acha que as pessoas querem.",
-                practice:"Antes de construir a versão completa de qualquer coisa — um curso, um serviço, um negócio — entregue a menor versão útil para pessoas reais e ouça. Aprender cedo é mais barato que caprichar no escuro.",
-                reflection:"Qual certeza sua sobre “o que as pessoas querem” nunca foi testada com pessoas de verdade?" },
-              { n:9, t:"Making Work Sustainable", pt:"Tornando o trabalho sustentável",
-                comment:"Este capítulo mede o custo humano: dor do deploy, retrabalho e burnout. A pesquisa mostra que práticas de entrega contínua reduzem os três — quem implanta com automação e lotes pequenos sofre menos, refaz menos e queima menos. E o inverso também aparece: trabalho insustentável cobra em qualidade, rotatividade e desempenho. O livro trata sustentabilidade do trabalho como variável de engenharia e de gestão, não como assunto privado de cada um: se o processo machuca sistematicamente, o problema é o processo.",
-                teaching:"Dor repetida é sinal do sistema, não fraqueza da pessoa: processo que machuca precisa ser redesenhado.",
-                practice:"Se uma tarefa sua dói toda vez — plantão, fechamento, entrega —, mapeie onde exatamente dói e ataque a causa: automação, lote menor, limite de trabalho. Aguentar calado não é estratégia, é dívida.",
-                reflection:"Qual dor recorrente do seu trabalho você normalizou em vez de tratar como defeito do processo?" },
-              { n:10, t:"Employee Satisfaction, Identity, and Engagement", pt:"Satisfação, identidade e engajamento dos funcionários",
-                comment:"A pesquisa mede também quem trabalha: satisfação, disposição de recomendar a empresa (o eNPS) e identidade organizacional — o quanto a pessoa se reconhece nos valores e objetivos do lugar. Os três se associam a desempenho de entrega e da organização, e a cultura generativa os alimenta. O capítulo ainda trata de diversidade com dados: equipes mais diversas se associam a melhores resultados, e ambientes inclusivos retêm as pessoas que fazem a diferença. A mensagem é direta para líderes: gente que se identifica com o lugar e recomenda trabalhar nele entrega melhor — e isso se constrói, não se decreta.",
-                teaching:"Pessoas que se identificam com o lugar e o recomendam entregam melhor: engajamento é causa, não enfeite.",
-                practice:"Pergunte a quem trabalha com você — equipe, família, voluntários — se recomendariam estar ali e por quê. As respostas dizem mais sobre o futuro do grupo que qualquer relatório.",
-                reflection:"Você recomendaria o seu lugar de trabalho a alguém de quem gosta? O que pesaria na resposta?" },
-              { n:11, t:"Leaders and Managers", pt:"Líderes e gerentes",
-                comment:"O capítulo da liderança mostra que liderança transformacional prevê as capacidades que preveem desempenho. São cinco comportamentos: visão clara e inspiradora, comunicação que dá sentido ao trabalho, estímulo intelectual para questionar o jeito atual, apoio pessoal a cada pessoa e reconhecimento pelo bom trabalho. Líderes assim não aceleram apertando o time; criam as condições — segurança, clareza, autonomia, aprendizado — para as capacidades florescerem. O livro separa ainda o papel do líder, que define direção e cultura, do gerente, que organiza o trabalho do dia a dia: os dois importam, e confundir os papéis cobra caro.",
-                teaching:"Líder não acelera apertando: cria as condições — visão, segurança, autonomia — para a equipe acelerar.",
-                practice:"Em qualquer grupo que você lidera, troque cobrança por clareza: as pessoas sabem para onde vão, podem questionar o caminho e são reconhecidas quando avançam? Isso acelera mais que pressão.",
-                reflection:"Quem você lidera sabe, com as próprias palavras, para onde o grupo está indo — e por quê?" }
-            ]},
-            { name:"Parte III · Transformação", chapters:[
-              { n:12, t:"Transformation", pt:"Transformação: o caso ING e por onde começar",
-                comment:"O fecho do livro sai da estatística e entra na prática, com o caso da transformação do banco holandês ING e orientações para começar: mapear o fluxo de valor para enxergar onde o trabalho trava, começar onde a dor é maior e o ganho é visível, medir as capacidades antes e depois, investir em comunidades de prática e tratar a mudança como melhoria contínua, não como projeto com data para acabar. A advertência final amarra o livro inteiro: copiar as ferramentas de outra empresa sem mudar capacidades, cultura e liderança só troca o nome do problema.",
-                teaching:"Comece onde dói, meça as capacidades, melhore em ciclos curtos — transformação é hábito, não projeto com fim.",
-                practice:"Para qualquer mudança grande — de carreira, de empresa, de saúde —, escolha o ponto de maior dor e menor esforço, melhore visivelmente, meça e repita. Vitórias pequenas e reais convencem mais que planos grandiosos.",
-                reflection:"Qual é o menor passo, no ponto que mais dói, que você poderia dar esta semana e medir?" }
-            ]}
+          "parts": [
+            {
+              "name": "Parte I · O que encontramos",
+              "chapters": [
+                {
+                  "n": 1,
+                  "t": "Accelerate",
+                  "pt": "Accelerate: por que o software decide",
+                  "comment": "O capítulo de abertura coloca a tese: software deixou de ser apoio e virou o centro de praticamente toda empresa — banco, loja, hospital, governo —, então a capacidade de entregar software bem e rápido é capacidade de competir. Os autores apresentam o programa DORA e a escolha metodológica que define o livro: medir capacidades, que podem melhorar continuamente, em vez de maturidade, que sugere uma linha de chegada depois da qual nada mais precisa mudar. Fecha com o mapa das 24 capacidades que os capítulos seguintes examinam uma a uma.",
+                  "teaching": "Não existe linha de chegada: meça capacidades e melhore continuamente, em vez de perseguir um selo de maturidade.",
+                  "practice": "Vale para qualquer ofício: em vez de perguntar “já somos bons nisso?”, pergunte “quais capacidades, se melhorassem um pouco por mês, mudariam o nosso resultado?” — e acompanhe a evolução, não o título.",
+                  "reflection": "Onde você está tratando como “pronto” algo que deveria melhorar um pouco, sempre?"
+                },
+                {
+                  "n": 2,
+                  "t": "Measuring Performance",
+                  "pt": "Medindo o desempenho",
+                  "comment": "Aqui nascem as quatro métricas que o mundo adotou: frequência de deploy e lead time medem velocidade; taxa de falha nas mudanças e tempo de restauração medem estabilidade. Agrupando as equipes em elite, alto, médio e baixo desempenho, a pesquisa mostra o resultado que desmontou o senso comum: quem entrega mais rápido também quebra menos e se recupera antes. O capítulo ainda liga desempenho de entrega a resultados da organização — lucratividade, mercado, produtividade e satisfação do cliente — e avisa contra métricas de atividade, como linhas de código ou utilização individual, que medem esforço e punem colaboração.",
+                  "teaching": "Velocidade e estabilidade andam juntas: quem constrói qualidade no processo entrega rápido e quebra pouco.",
+                  "practice": "Meça o fluxo inteiro — quanto tempo algo leva do pedido à entrega e com que frequência dá errado — em vez de medir o esforço de cada pessoa. Isso vale para uma equipe de software, uma cozinha, um consultório ou um balcão de atendimento.",
+                  "reflection": "Quais números você acompanha hoje medem atividade em vez de resultado — e o que eles incentivam sem você perceber?"
+                },
+                {
+                  "n": 3,
+                  "t": "Measuring and Changing Culture",
+                  "pt": "Medindo e mudando a cultura",
+                  "comment": "Usando a tipologia de Ron Westrum, o livro classifica culturas como patológicas (medo, culpa, informação escondida), burocráticas (regras, departamentos, responsabilidade diluída) e generativas (missão compartilhada, informação flui, falha vira aprendizado). O achado: cultura generativa prevê desempenho de entrega e resultados da organização — e, melhor, cultura pode ser mudada. Não com cartaz na parede, mas agindo: quando as práticas mudam e as pessoas experimentam segurança para falar, a cultura acompanha. O caminho é comportamental, não declaratório.",
+                  "teaching": "Cultura é o que acontece quando algo dá errado: procura-se um culpado ou aprende-se com a falha?",
+                  "practice": "Na próxima falha — no trabalho, em casa, num projeto — troque a primeira pergunta “quem errou?” por “o que o sistema permitiu que acontecesse?”. Repetido, esse gesto muda a cultura mais que qualquer discurso.",
+                  "reflection": "Na sua equipe, as más notícias sobem rápido ou são escondidas até explodirem?"
+                },
+                {
+                  "n": 4,
+                  "t": "Technical Practices",
+                  "pt": "Práticas técnicas",
+                  "comment": "O coração técnico do livro: entrega contínua. Controle de versão para tudo (código, configuração, infraestrutura), automação de build e deploy, integração contínua, desenvolvimento baseado em tronco com branches curtas, automação de testes confiável, dados de teste gerenciáveis e segurança deslocada para o início do processo. A pesquisa mostra que essas práticas preveem desempenho de entrega e reduzem a “dor do deploy” e o burnout. O mecanismo é simples: lotes pequenos e caminho automatizado até produção transformam entregar de evento temido em rotina sem graça — e rotina sem graça é elogio.",
+                  "teaching": "Automatize o caminho até a entrega e trabalhe em lotes pequenos: entregar deve ser rotina, não evento.",
+                  "practice": "Qualquer processo repetido e temido — fechar o mês, publicar um relatório, montar uma apresentação — melhora quando vira passos pequenos, frequentes e com o máximo automatizado. Se dói, faça mais vezes, em doses menores.",
+                  "reflection": "Qual entrega você adia porque ela é grande e assustadora — e como ela ficaria em lotes semanais?"
+                },
+                {
+                  "n": 5,
+                  "t": "Architecture",
+                  "pt": "Arquitetura",
+                  "comment": "A arquitetura que prevê desempenho não é um estilo da moda: é a fracamente acoplada, em que equipes conseguem testar, implantar e mudar suas partes sem depender de outras equipes nem pedir aprovação externa. O livro é cuidadoso: isso pode existir num monólito bem organizado e pode não existir em microsserviços mal cortados — o que importa é a independência real de mudança, não o desenho no quadro. Equipes empoderadas, com autonomia sobre ferramentas e decisões, completam o quadro: arquitetura e estrutura de equipes são a mesma conversa, como Team Topologies detalha na nossa estante.",
+                  "teaching": "Arquitetura boa é a que permite mudar uma parte sem pedir permissão ao resto do sistema — nem da empresa.",
+                  "practice": "Em qualquer organização, pergunte: quantas aprovações e esperas existem entre decidir uma melhoria pequena e vê-la funcionando? Cada dependência desnecessária é arquitetura — de sistema ou de empresa — cobrando seu preço.",
+                  "reflection": "Onde uma mudança pequena sua fica refém de outra área, sistema ou pessoa?"
+                },
+                {
+                  "n": 6,
+                  "t": "Integrating Information Security into the Delivery Process",
+                  "pt": "Integrando a segurança da informação ao processo de entrega",
+                  "comment": "Segurança tratada como portão no fim do processo atrasa tudo e ainda chega tarde; segurança integrada ao fluxo, não. As práticas que a pesquisa associa a desempenho são deslocar a segurança para o início: revisões leves e frequentes em vez de auditorias gigantes, testes de segurança automatizados na pipeline, bibliotecas e componentes pré-aprovados para os desenvolvedores usarem sem burocracia e especialistas de segurança colaborando com as equipes em vez de fiscalizando de fora. O resultado desmonta outro falso dilema: equipes de elite não escolhem entre rápido e seguro — constroem os dois juntos.",
+                  "teaching": "Segurança no fluxo, desde o início, protege mais e atrasa menos que segurança como portão no fim.",
+                  "practice": "Revisar cedo e em doses pequenas — um contrato, um orçamento, um plano — encontra o problema quando ele ainda é barato. Deixar a revisão para o final transforma qualquer achado em crise.",
+                  "reflection": "Qual verificação importante você só faz no fim, quando corrigir custa mais caro?"
+                },
+                {
+                  "n": 7,
+                  "t": "Management Practices for Software",
+                  "pt": "Práticas de gestão para software",
+                  "comment": "Da gestão enxuta (lean), o livro traz o que a pesquisa confirma: limitar o trabalho em andamento, usar quadros visuais para enxergar o fluxo, coletar feedback de monitoramento e de quem usa, e aprovar mudanças de forma leve. O achado mais citado é o das aprovações pesadas: comitês formais de mudança (os famosos CABs) não melhoram a estabilidade — só adicionam espera. Quem aprova de verdade é o processo automatizado com testes e revisão por pares. Gestão boa, aqui, é remover espera e enxergar o trabalho, não adicionar camadas de permissão.",
+                  "teaching": "Limite o trabalho em andamento e aprove com leveza: comitê pesado não compra estabilidade, só compra espera.",
+                  "practice": "Começar menos coisas e terminar mais rápido vale para projetos, estudos e tarefas de casa. Um quadro visível do que está em andamento — e um limite honesto para ele — já muda o fluxo.",
+                  "reflection": "Quantas coisas você tem “em andamento” agora — e quantas terminaria se fizesse uma de cada vez?"
+                },
+                {
+                  "n": 8,
+                  "t": "Product Development",
+                  "pt": "Desenvolvimento de produto",
+                  "comment": "Entregar rápido só vale se for a coisa certa. As práticas de produto que preveem desempenho são trabalhar em lotes pequenos, coletar e usar feedback de clientes de verdade, enxergar o fluxo de valor inteiro — da ideia ao usuário — e deixar as equipes experimentarem e até mudarem a especificação quando aprendem algo novo. O capítulo conecta entrega contínua a descoberta contínua: o mesmo lote pequeno que reduz risco técnico reduz risco de produto, porque cada entrega é também um teste da hipótese sobre o que o cliente quer.",
+                  "teaching": "Lotes pequenos e feedback de quem usa: cada entrega é um teste do que você acha que as pessoas querem.",
+                  "practice": "Antes de construir a versão completa de qualquer coisa — um curso, um serviço, um negócio — entregue a menor versão útil para pessoas reais e ouça. Aprender cedo é mais barato que caprichar no escuro.",
+                  "reflection": "Qual certeza sua sobre “o que as pessoas querem” nunca foi testada com pessoas de verdade?"
+                },
+                {
+                  "n": 9,
+                  "t": "Making Work Sustainable",
+                  "pt": "Tornando o trabalho sustentável",
+                  "comment": "Este capítulo mede o custo humano: dor do deploy, retrabalho e burnout. A pesquisa mostra que práticas de entrega contínua reduzem os três — quem implanta com automação e lotes pequenos sofre menos, refaz menos e queima menos. E o inverso também aparece: trabalho insustentável cobra em qualidade, rotatividade e desempenho. O livro trata sustentabilidade do trabalho como variável de engenharia e de gestão, não como assunto privado de cada um: se o processo machuca sistematicamente, o problema é o processo.",
+                  "teaching": "Dor repetida é sinal do sistema, não fraqueza da pessoa: processo que machuca precisa ser redesenhado.",
+                  "practice": "Se uma tarefa sua dói toda vez — plantão, fechamento, entrega —, mapeie onde exatamente dói e ataque a causa: automação, lote menor, limite de trabalho. Aguentar calado não é estratégia, é dívida.",
+                  "reflection": "Qual dor recorrente do seu trabalho você normalizou em vez de tratar como defeito do processo?"
+                },
+                {
+                  "n": 10,
+                  "t": "Employee Satisfaction, Identity, and Engagement",
+                  "pt": "Satisfação, identidade e engajamento dos funcionários",
+                  "comment": "A pesquisa mede também quem trabalha: satisfação, disposição de recomendar a empresa (o eNPS) e identidade organizacional — o quanto a pessoa se reconhece nos valores e objetivos do lugar. Os três se associam a desempenho de entrega e da organização, e a cultura generativa os alimenta. O capítulo ainda trata de diversidade com dados: equipes mais diversas se associam a melhores resultados, e ambientes inclusivos retêm as pessoas que fazem a diferença. A mensagem é direta para líderes: gente que se identifica com o lugar e recomenda trabalhar nele entrega melhor — e isso se constrói, não se decreta.",
+                  "teaching": "Pessoas que se identificam com o lugar e o recomendam entregam melhor: engajamento é causa, não enfeite.",
+                  "practice": "Pergunte a quem trabalha com você — equipe, família, voluntários — se recomendariam estar ali e por quê. As respostas dizem mais sobre o futuro do grupo que qualquer relatório.",
+                  "reflection": "Você recomendaria o seu lugar de trabalho a alguém de quem gosta? O que pesaria na resposta?"
+                },
+                {
+                  "n": 11,
+                  "t": "Leaders and Managers",
+                  "pt": "Líderes e gerentes",
+                  "comment": "O capítulo da liderança mostra que liderança transformacional prevê as capacidades que preveem desempenho. São cinco comportamentos: visão clara e inspiradora, comunicação que dá sentido ao trabalho, estímulo intelectual para questionar o jeito atual, apoio pessoal a cada pessoa e reconhecimento pelo bom trabalho. Líderes assim não aceleram apertando o time; criam as condições — segurança, clareza, autonomia, aprendizado — para as capacidades florescerem. O livro separa ainda o papel do líder, que define direção e cultura, do gerente, que organiza o trabalho do dia a dia: os dois importam, e confundir os papéis cobra caro.",
+                  "teaching": "Líder não acelera apertando: cria as condições — visão, segurança, autonomia — para a equipe acelerar.",
+                  "practice": "Em qualquer grupo que você lidera, troque cobrança por clareza: as pessoas sabem para onde vão, podem questionar o caminho e são reconhecidas quando avançam? Isso acelera mais que pressão.",
+                  "reflection": "Quem você lidera sabe, com as próprias palavras, para onde o grupo está indo — e por quê?"
+                }
+              ]
+            },
+            {
+              "name": "Parte II · A pesquisa",
+              "chapters": [
+                {
+                  "n": 12,
+                  "t": "The Science Behind This Book",
+                  "pt": "A ciência por trás deste livro",
+                  "comment": "Os autores abrem a caixa-preta do método: anos de pesquisa State of DevOps, dezenas de milhares de respostas e modelos estatísticos ligando capacidades a resultados. O capítulo existe para o leitor poder defender as conclusões diante de uma liderança cética — evidência, não opinião.",
+                  "teaching": "Conclusão forte mostra o método: quem esconde como mediu pede fé, não confiança.",
+                  "practice": "Antes de adotar qualquer “boa prática” da moda, pergunte como ela foi medida, em quem e com que margem. Vale para gestão, saúde, educação e finanças pessoais.",
+                  "reflection": "Qual prática você defende hoje sem saber como ela foi medida?"
+                },
+                {
+                  "n": 13,
+                  "t": "Introduction to Psychometrics",
+                  "pt": "Introdução à psicometria",
+                  "comment": "Medir cultura e práticas com questionários exige rigor: os autores explicam validade, confiabilidade e análise fatorial — como saber se as perguntas medem mesmo o que dizem medir. É a ponte entre opinião de corredor e instrumento científico.",
+                  "teaching": "Pergunta mal feita produz número bonito e decisão errada: medir bem precede medir muito.",
+                  "practice": "Pesquisa de clima, satisfação de cliente ou autoavaliação: antes de comemorar o índice, verifique se as perguntas capturam o fenômeno ou só o humor do dia.",
+                  "reflection": "Os números que você acompanha medem o que importa — ou o que é fácil de perguntar?"
+                },
+                {
+                  "n": 14,
+                  "t": "Why Use a Survey",
+                  "pt": "Por que usar um questionário",
+                  "comment": "Por que perguntar a pessoas em vez de só coletar dados de sistemas? Porque práticas e cultura não aparecem em log nenhum — e porque percepção de quem faz o trabalho prevê resultado melhor que muito painel. O capítulo defende o questionário bem feito contra o preconceito de que só número de máquina é sério.",
+                  "teaching": "Nem tudo que importa deixa rastro em sistema: às vezes é preciso perguntar a quem vive o processo.",
+                  "practice": "Ouvir equipe, cliente e usuário com perguntas bem desenhadas revela o que o relatório não mostra. O cuidado é desenhar a pergunta para não induzir a resposta desejada.",
+                  "reflection": "O que você só descobriria perguntando — e ainda não perguntou?"
+                },
+                {
+                  "n": 15,
+                  "t": "The Data for the Project",
+                  "pt": "Os dados do projeto",
+                  "comment": "O capítulo apresenta a base: anos de coleta, milhares de organizações, limpeza e limites dos dados. Transparência sobre amostra e viés é o que separa pesquisa de marketing — e permite ao leitor julgar até onde as conclusões viajam.",
+                  "teaching": "Dado sem procedência é boato com gráfico: amostra, período e limite fazem parte do resultado.",
+                  "practice": "Ao ler qualquer estatística — de mercado, de saúde, de eleição — pergunte quem foi ouvido, quando e quem ficou de fora. A resposta muda o peso da conclusão.",
+                  "reflection": "Da última estatística que você citou, você sabe quem foi ouvido?"
+                }
+              ]
+            },
+            {
+              "name": "Parte III · Transformação",
+              "chapters": [
+                {
+                  "n": 16,
+                  "t": "High-Performance Leadership and Management",
+                  "pt": "Liderança e gestão de alto desempenho",
+                  "comment": "O fecho do livro sai da estatística e entra na prática, com o caso da transformação do banco holandês ING e orientações para começar: mapear o fluxo de valor para enxergar onde o trabalho trava, começar onde a dor é maior e o ganho é visível, medir as capacidades antes e depois, investir em comunidades de prática e tratar a mudança como melhoria contínua, não como projeto com data para acabar. A advertência final amarra o livro inteiro: copiar as ferramentas de outra empresa sem mudar capacidades, cultura e liderança só troca o nome do problema.",
+                  "teaching": "Comece onde dói, meça as capacidades, melhore em ciclos curtos — transformação é hábito, não projeto com fim.",
+                  "practice": "Para qualquer mudança grande — de carreira, de empresa, de saúde —, escolha o ponto de maior dor e menor esforço, melhore visivelmente, meça e repita. Vitórias pequenas e reais convencem mais que planos grandiosos.",
+                  "reflection": "Qual é o menor passo, no ponto que mais dói, que você poderia dar esta semana e medir?"
+                }
+              ]
+            }
           ],
-          lessons: [
+          "lessons": [
             "Velocidade e estabilidade não são opostos: equipes de elite entregam mais rápido e quebram menos, porque constroem qualidade no processo.",
             "Meça o fluxo com as quatro métricas — frequência de entrega, lead time, taxa de falha e tempo de restauração — e nunca use métricas para punir pessoas.",
             "Meça capacidades, não maturidade: não há linha de chegada, há melhoria contínua.",
@@ -5977,13 +6070,36 @@
                   "reflection": "Quantas variantes do mesmo algoritmo vivem dentro de um único if-else?"
                 },
                 {
+                  "n": 23,
+                  "t": "Template Method",
+                  "pt": "Método template (esqueleto do algoritmo)",
+                  "comment": "O Template Method define o esqueleto de um algoritmo numa operação e deixa alguns passos para as subclasses preencherem. A estrutura geral fica fixa e revisada uma única vez; o que varia entre casos é isolado em métodos pequenos e nomeados.",
+                  "teaching": "Fixe o que é invariante e nomeie os pontos de variação: quem herda preenche passos, não reinventa o processo.",
+                  "practice": "Vale para qualquer processo repetido com variações: abertura de conta, triagem, relatório mensal. O roteiro comum fica num lugar só e cada variante responde apenas pelo que muda.",
+                  "reflection": "Em qual processo seu cada equipe reinventa o roteiro inteiro quando só dois passos variam?"
+                },
+                {
                   "n": 24,
-                  "t": "Template Method, Visitor and Conclusion",
-                  "pt": "Método template, visitante e conclusão",
-                  "comment": "O fechamento reúne o Template Method — o esqueleto do algoritmo na classe-mãe, os passos variáveis nas filhas — e o Visitor, que acrescenta operações a uma estrutura sem alterá-la, pagando com a dificuldade de acrescentar tipos novos. A conclusão amarra o catálogo: padrões se combinam, e o desenho é escolher as forças certas.",
-                  "teaching": "Esqueleto fixo com passos variáveis, ou operação nova sem tocar na estrutura: escolha pela força que muda.",
-                  "practice": "Identifique um algoritmo com passos que variam e desenhe o esqueleto comum.",
+                  "t": "Visitor",
+                  "pt": "Visitante (operações novas sem mexer nas classes)",
+                  "comment": "O Visitor separa uma operação da estrutura de objetos sobre a qual ela atua: para adicionar um comportamento novo a uma hierarquia estável, cria-se um visitante em vez de editar cada classe. O preço é simétrico — adicionar um tipo novo à hierarquia obriga a revisar todos os visitantes.",
+                  "teaching": "Visitor troca facilidade de adicionar operações por dificuldade de adicionar tipos: escolha conforme o eixo que mais muda.",
+                  "practice": "Relatórios, exportações e auditorias sobre um cadastro estável são visitantes naturais: cada nova visão nasce sem tocar no cadastro. Se os tipos mudam toda semana, o padrão vira armadilha.",
                   "reflection": "No seu sistema, o que muda mais: os tipos de objeto ou as operações sobre eles?"
+                }
+              ]
+            },
+            {
+              "name": "Conclusão",
+              "chapters": [
+                {
+                  "n": "C",
+                  "t": "Conclusion: What Design Patterns Can and Cannot Do",
+                  "pt": "Conclusão: o que os padrões podem e não podem fazer",
+                  "comment": "A conclusão amarra o catálogo: padrões são vocabulário e ponto de partida, não receita. Os autores insistem em projetar para a mudança, preferir composição a herança e programar para interfaces — e avisam que padrão aplicado sem necessidade é complexidade disfarçada de sofisticação.",
+                  "teaching": "Padrão bom é o que some na conversa: nomeia uma decisão e deixa o código mais simples do que estava.",
+                  "practice": "Numa revisão de desenho, citar o padrão pelo nome economiza explicação; empilhar padrões para impressionar cobra manutenção de quem vier depois. A pergunta certa é sempre qual mudança o padrão está preparando.",
+                  "reflection": "Qual padrão você já aplicou por elegância, e não porque uma mudança real o pedia?"
                 }
               ]
             }
@@ -6171,98 +6287,130 @@
           ],
           "parts": [
             {
-              "name": "Fundamentos e desenho",
+              "name": "Parte I · Lançando os fundamentos",
               "chapters": [
                 {
                   "n": 1,
-                  "t": "Laying the Foundation (Ch. 1–4)",
-                  "pt": "Lançando os fundamentos (cap. 1–4)",
-                  "comment": "Os capítulos iniciais situam a construção dentro do processo de software, defendem metáforas como ferramenta de pensamento e colocam a preparação — requisitos, arquitetura, plano — como parte do trabalho de programar, não como burocracia anterior a ele. Decidir bem antes custa menos que corrigir depois.",
-                  "teaching": "Construção não é digitação: é a fase em que as decisões viram código e custo.",
-                  "practice": "Antes da próxima tarefa, escreva em três linhas o problema, a abordagem e o risco principal.",
-                  "reflection": "Você começa a codar com o problema entendido ou descobre o problema codando?"
+                  "t": "Welcome to Software Construction",
+                  "pt": "Bem-vindo à construção de software",
+                  "comment": "McConnell abre definindo construção: a atividade de criar o software em si — desenhar detalhado, codificar, depurar, testar unidades e integrar. É onde mora a maior parte do tempo e dos defeitos, e portanto onde a qualidade se ganha ou se perde, muito antes do teste final.",
+                  "teaching": "Construção não é a fase menor entre desenho e teste: é o coração do trabalho e da qualidade.",
+                  "practice": "Em qualquer ofício, a etapa de fazer com as mãos concentra erro e retrabalho. Tratar essa etapa com método — em vez de pressa — paga em todas as seguintes.",
+                  "reflection": "Onde o seu trabalho concentra defeitos: no plano, na execução ou na conferência final?"
                 },
                 {
                   "n": 2,
-                  "t": "Design in Construction (Ch. 5)",
-                  "pt": "Desenho na construção (cap. 5)",
+                  "t": "Metaphors for a Richer Understanding of Software Development",
+                  "pt": "Metáforas para entender o desenvolvimento",
+                  "comment": "Escrever código, cultivar, construir uma casa, compor um sistema: cada metáfora ilumina um aspecto e esconde outro. McConnell mostra que a metáfora escolhida muda as decisões — quem pensa em construção planeja fundação; quem pensa em escrita revisa rascunho.",
+                  "teaching": "A metáfora que você usa para o trabalho decide, em silêncio, quais cuidados parecem óbvios.",
+                  "practice": "Chamar um projeto de “corrida” ou de “cultivo” muda prazo, ritmo e tolerância a erro. Escolher a metáfora com consciência é escolher o comportamento da equipe.",
+                  "reflection": "Qual metáfora governa o seu projeto hoje — e o que ela está escondendo?"
+                },
+                {
+                  "n": 3,
+                  "t": "Measure Twice, Cut Once: Upstream Prerequisites",
+                  "pt": "Meça duas vezes, corte uma: pré-requisitos",
+                  "comment": "Antes de codificar: problema definido, requisitos claros e arquitetura decidida. O capítulo quantifica o custo de pular essa etapa — defeito nascido no requisito custa ordens de magnitude mais quando descoberto em produção — e lista o que precisa estar pronto para a construção começar bem.",
+                  "teaching": "Hora gasta definindo o problema economiza dias corrigindo a solução errada.",
+                  "practice": "Reforma, cirurgia, campanha, viagem: o padrão se repete. O trabalho anterior bem feito é o que torna a execução rápida — pular a preparação é só adiar o custo com juros.",
+                  "reflection": "Qual pré-requisito você costuma pular e depois paga com retrabalho?"
+                },
+                {
+                  "n": 4,
+                  "t": "Key Construction Decisions",
+                  "pt": "Decisões-chave da construção",
+                  "comment": "Linguagem, convenções, ferramentas e o nível de formalidade do processo: decisões tomadas no início da construção que moldam tudo o que vem depois. McConnell trata cada uma como escolha consciente, com trade-offs, e não como acidente do primeiro dia.",
+                  "teaching": "Decisão de fundação tomada por acidente vira restrição permanente disfarçada de tradição.",
+                  "practice": "Ferramenta, formato e padrão escolhidos no começo de qualquer projeto cobram ou pagam por anos. Vale gastar um dia escolhendo o que vai durar mil.",
+                  "reflection": "Qual decisão inicial do seu projeto ninguém lembra de ter tomado — mas todos obedecem?"
+                }
+              ]
+            },
+            {
+              "name": "Parte II · Criando código de alta qualidade",
+              "chapters": [
+                {
+                  "n": 5,
+                  "t": "Design in Construction",
+                  "pt": "Desenho na construção",
                   "comment": "O capítulo de desenho é um tratado em miniatura: gerenciar complexidade, esconder informação, identificar o que muda, manter acoplamento frouxo e coesão alta, desenhar iterativamente. McConnell mostra que desenho não é fase única: acontece também dentro da construção, em cada rotina.",
                   "teaching": "O inimigo número um é a complexidade; todo desenho bom é uma forma de cercá-la.",
                   "practice": "Liste o que provavelmente muda no seu módulo e confira se a mudança está isolada num lugar só.",
                   "reflection": "Seu desenho esconde o que muda ou espalha a mudança pelo sistema?"
                 },
                 {
-                  "n": 3,
-                  "t": "Working Classes (Ch. 6)",
-                  "pt": "Trabalhando com classes (cap. 6)",
+                  "n": 6,
+                  "t": "Working Classes",
+                  "pt": "Trabalhando com classes",
                   "comment": "Classes como tipos abstratos de dados: interface que conta uma história consistente, encapsulamento de verdade, herança só quando é relação “é um”, composição como alternativa, e o cuidado com construtores, destrutores e cópias. É o capítulo que separa classe de saco de funções.",
                   "teaching": "Interface de classe é promessa: quem usa não deve precisar ler o interior.",
                   "practice": "Leia só a interface pública de uma classe sua e veja se ela conta uma história coerente.",
                   "reflection": "Suas classes escondem detalhes ou expõem o interior por getters?"
                 },
                 {
-                  "n": 4,
-                  "t": "High-Quality Routines (Ch. 7)",
-                  "pt": "Rotinas de alta qualidade (cap. 7)",
+                  "n": 7,
+                  "t": "High-Quality Routines",
+                  "pt": "Rotinas de alta qualidade",
                   "comment": "Rotina boa tem nome que diz o que faz, coesão funcional, poucos parâmetros e uma razão clara para existir. McConnell trata quando criar rotina, como nomear, comprimento saudável e o custo de rotinas que fazem “quase” a mesma coisa com pequenas variações escondidas.",
                   "teaching": "Rotina é a unidade de pensamento: nome e coesão decidem se ela ajuda ou atrapalha.",
                   "practice": "Renomeie uma rotina vaga para um verbo com objeto que dispense abrir o corpo dela.",
                   "reflection": "Suas rotinas têm nome de ação clara ou de gaveta genérica?"
-                }
-              ]
-            },
-            {
-              "name": "Programação defensiva e variáveis",
-              "chapters": [
+                },
                 {
-                  "n": 5,
-                  "t": "Defensive Programming (Ch. 8)",
-                  "pt": "Programação defensiva (cap. 8)",
+                  "n": 8,
+                  "t": "Defensive Programming",
+                  "pt": "Programação defensiva",
                   "comment": "Proteger o programa de entradas inválidas, de si mesmo e do futuro: validar na fronteira, asserções para o que não deveria acontecer, exceções com critério, barreiras contra dados corrompidos e o equilíbrio entre defender e não entupir o código de desconfiança.",
                   "teaching": "Defesa boa mora na fronteira; desconfiança espalhada vira ruído.",
                   "practice": "Concentre a validação de entrada num ponto e remova checagens repetidas no interior.",
                   "reflection": "Onde seu programa confia cegamente em dado que veio de fora?"
                 },
                 {
-                  "n": 6,
-                  "t": "The Pseudocode Programming Process (Ch. 9)",
-                  "pt": "O processo de programação com pseudocódigo (cap. 9)",
+                  "n": 9,
+                  "t": "The Pseudocode Programming Process",
+                  "pt": "O processo de programação com pseudocódigo",
                   "comment": "Escrever a rotina primeiro em pseudocódigo de frases claras, que depois viram comentários e guiam o código linha a linha. É desenho em escala de rotina: pensar antes de digitar, com o bônus de o comentário nascer certo em vez de ser remendado depois.",
                   "teaching": "Pensar em frases antes de pensar em sintaxe separa o problema da linguagem.",
                   "practice": "Antes da próxima rotina complexa, escreva o pseudocódigo em cinco frases e só então code.",
                   "reflection": "Você desenha a rotina ou descobre o desenho enquanto digita?"
-                },
+                }
+              ]
+            },
+            {
+              "name": "Parte III · Variáveis",
+              "chapters": [
                 {
-                  "n": 7,
-                  "t": "General Issues in Using Variables (Ch. 10)",
-                  "pt": "Questões gerais no uso de variáveis (cap. 10)",
+                  "n": 10,
+                  "t": "General Issues in Using Variables",
+                  "pt": "Questões gerais no uso de variáveis",
                   "comment": "Inicializar perto do uso, escopo mínimo, tempo de vida curto, uma variável para um propósito, ligar tarde e com critério. Variável bem tratada reduz a carga mental: quem lê sabe onde ela nasce, onde vive e quando morre.",
                   "teaching": "Escopo curto é memória curta para o leitor: menos coisas para acompanhar.",
                   "practice": "Encurte o escopo de três variáveis declaradas longe demais do primeiro uso.",
                   "reflection": "Quantas variáveis suas vivem o método inteiro sem precisar?"
                 },
                 {
-                  "n": 8,
-                  "t": "The Power of Variable Names (Ch. 11)",
-                  "pt": "O poder dos nomes de variáveis (cap. 11)",
+                  "n": 11,
+                  "t": "The Power of Variable Names",
+                  "pt": "O poder dos nomes de variáveis",
                   "comment": "Nome bom é específico, pronunciável, sem abreviação enigmática e com a unidade ou o qualificador no lugar certo — totalEmReais, nao total2. McConnell traz convenções, comprimentos saudáveis e o teste do nome: ele deve dizer o que a variável representa, não como ela é usada tecnicamente.",
                   "teaching": "Nome é a documentação que nunca sai de sincronia — se for bem escolhido.",
                   "practice": "Renomeie variáveis com unidade escondida para nomes que carreguem a unidade.",
                   "reflection": "Que nome do seu código já causou confusão de unidade, moeda ou significado?"
                 },
                 {
-                  "n": 9,
-                  "t": "Fundamental Data Types (Ch. 12)",
-                  "pt": "Tipos de dados fundamentais (cap. 12)",
+                  "n": 12,
+                  "t": "Fundamental Data Types",
+                  "pt": "Tipos de dados fundamentais",
                   "comment": "Números, caracteres, booleanos, enumerados, constantes nomeadas, arrays e ponteiros: cada tipo tem armadilhas próprias — ponto flutuante que não é dinheiro, booleano que esconde significado, número mágico sem nome. Escolher o tipo certo é eliminar uma classe inteira de bugs.",
                   "teaching": "Tipo certo é regra que o compilador fiscaliza por você.",
                   "practice": "Troque um booleano de significado escondido por um enumerado com nomes do domínio.",
                   "reflection": "Onde seu código usa número ou texto para representar o que merecia um tipo?"
                 },
                 {
-                  "n": 10,
-                  "t": "Unusual Data Types (Ch. 13)",
-                  "pt": "Tipos de dados incomuns (cap. 13)",
+                  "n": 13,
+                  "t": "Unusual Data Types",
+                  "pt": "Tipos de dados incomuns",
                   "comment": "Estruturas, ponteiros, variáveis globais e seus antídotos: agrupar o que anda junto, tratar ponteiro com disciplina e cercar o global até ele virar acesso controlado. O capítulo é um manual de sobrevivência para os tipos que mais geram bug silencioso.",
                   "teaching": "Global sem cerca é dependência que ninguém declarou.",
                   "practice": "Liste os globais do projeto e quem os altera; reduza os escritores a um dono.",
@@ -6271,111 +6419,220 @@
               ]
             },
             {
-              "name": "Controle, tabelas e qualidade",
+              "name": "Parte IV · Comandos e controle",
               "chapters": [
                 {
-                  "n": 11,
-                  "t": "Organizing Straight-Line Code and Conditionals (Ch. 14–15)",
-                  "pt": "Organizando código linear e condicionais (cap. 14–15)",
-                  "comment": "Ordenar instruções por dependência, agrupar o que pertence junto e escrever condicionais legíveis: caso normal primeiro, comparações na ordem natural, aninhamento raso, tabelas de decisão quando o if vira labirinto. Legibilidade do fluxo é metade da correção.",
-                  "teaching": "Condicional legível mostra o caso normal antes das exceções.",
-                  "practice": "Reescreva o condicional mais aninhado do seu código com retornos antecipados.",
-                  "reflection": "Seu leitor precisa desenhar um mapa para seguir o fluxo principal?"
+                  "n": 14,
+                  "t": "Organizing Straight-Line Code",
+                  "pt": "Organizando código linear",
+                  "comment": "Código que anda em linha reta também tem desenho: agrupar comandos relacionados, ordenar dependências e deixar o fluxo óbvio para quem lê. McConnell mostra como a ordem das linhas comunica — ou esconde — a lógica.",
+                  "teaching": "Ordem é comunicação: linhas agrupadas pelo sentido poupam o leitor de reconstruir a lógica.",
+                  "practice": "Receita, roteiro, formulário: a sequência em que as coisas aparecem ensina ou confunde. Agrupar o que anda junto é metade da clareza em qualquer instrução.",
+                  "reflection": "Onde o seu código — ou documento — obriga o leitor a caçar peças espalhadas?"
                 },
                 {
-                  "n": 12,
-                  "t": "Controlling Loops and Unusual Control Structures (Ch. 16–17)",
-                  "pt": "Controlando laços e estruturas incomuns (cap. 16–17)",
-                  "comment": "Laço bom tem entrada clara, saída óbvia, índice com nome e nada de truque escondido no meio. McConnell trata tipos de laço, laços aninhados, recursão com critério e o uso disciplinado de retorno, break e goto — estrutura incomum só com justificativa legível.",
-                  "teaching": "Laço deve ser lido como uma frase: começa, repete, termina — sem surpresa.",
-                  "practice": "Simplifique um laço com saídas escondidas até a condição de parada ficar óbvia.",
-                  "reflection": "Que laço seu só termina por um efeito colateral que ninguém vê?"
+                  "n": 15,
+                  "t": "Using Conditionals",
+                  "pt": "Usando condicionais",
+                  "comment": "If, else e case bem escritos: caso normal primeiro, condições positivas, aninhamento raso e tabelas de decisão quando as combinações explodem. O capítulo é um manual de como não transformar uma decisão simples num labirinto.",
+                  "teaching": "Condicional clara coloca o caminho normal em destaque e o exceção no seu lugar: o fundo.",
+                  "practice": "Regra de atendimento, critério de aprovação, triagem: decisão escrita com o caso comum primeiro é entendida — e auditada — sem esforço. Labirinto de exceções esconde erro e privilégio.",
+                  "reflection": "Qual regra sua está escrita pelo caminho da exceção, escondendo o normal?"
                 },
                 {
-                  "n": 13,
-                  "t": "Table-Driven Methods (Ch. 18)",
-                  "pt": "Métodos orientados por tabelas (cap. 18)",
+                  "n": 16,
+                  "t": "Controlling Loops",
+                  "pt": "Controlando laços",
+                  "comment": "Laço bom tem entrada clara, corpo enxuto, saída óbvia e nenhuma surpresa: McConnell cataloga os erros clássicos — índice errado, condição de parada confusa, laço que faz coisa demais — e as defesas de cada um.",
+                  "teaching": "Laço é promessa de repetição controlada: quem lê precisa ver onde começa, o que repete e onde para.",
+                  "practice": "Rotina diária, ciclo de revisão, processo repetido: repetição sem critério de parada vira desgaste. Definir a saída antes de começar é o que separa ciclo de armadilha.",
+                  "reflection": "Qual repetição na sua rotina não tem critério claro de parada?"
+                },
+                {
+                  "n": 17,
+                  "t": "Unusual Control Structures",
+                  "pt": "Estruturas de controle incomuns",
+                  "comment": "Retornos antecipados, recursão, goto e exceções: ferramentas legítimas quando usadas com parcimônia e intenção clara. McConnell separa o uso que simplifica do que vira espaguete — o critério é sempre a legibilidade de quem vem depois.",
+                  "teaching": "Estrutura incomum se justifica quando torna o fluxo mais óbvio, nunca quando exibe esperteza.",
+                  "practice": "Atalho em processo, exceção em regra, improviso em reunião: vale quando encurta o caminho de todos; quando só o autor entende, virou dívida.",
+                  "reflection": "Qual atalho seu só você sabe explicar?"
+                },
+                {
+                  "n": 18,
+                  "t": "Table-Driven Methods",
+                  "pt": "Métodos orientados por tabelas",
                   "comment": "Quando a lógica é uma lista de casos, a tabela vence o condicional: dados em vez de código, fácil de conferir, estender e corrigir sem tocar no algoritmo. McConnell mostra acessos direto, indexado e em degraus — a ideia por trás de muita configuração bem feita.",
                   "teaching": "Caso repetido é dado disfarçado de código; tabela devolve cada um ao seu lugar.",
                   "practice": "Converta uma escada de ifs de faixas ou categorias numa tabela consultável.",
                   "reflection": "Que regra sua muda toda hora e deveria ser dado, não código?"
                 },
                 {
-                  "n": 14,
-                  "t": "General Control Issues and Software-Quality Landscape (Ch. 19–20)",
-                  "pt": "Controle geral e o panorama da qualidade (cap. 19–20)",
-                  "comment": "Expressões booleanas legíveis, parênteses que ajudam, complexidade medida sem idolatria — e o mapa da qualidade: o que é qualidade de software, quanto custa cada técnica de detecção de defeitos e por que nenhuma técnica sozinha basta. Qualidade é portfólio de práticas.",
-                  "teaching": "Nenhuma técnica de qualidade sozinha pega tudo; o conjunto é que protege.",
-                  "practice": "Liste as técnicas de qualidade do seu time e o defeito típico que cada uma pega.",
-                  "reflection": "Seu time aposta tudo numa técnica só de qualidade?"
-                },
-                {
-                  "n": 15,
-                  "t": "Collaborative Construction and Developer Testing (Ch. 21–22)",
-                  "pt": "Construção colaborativa e testes do desenvolvedor (cap. 21–22)",
-                  "comment": "Revisões, programação em par e inspeções pegam defeitos que o autor não vê — com dados de eficácia que surpreendem quem só confia em teste. E o teste do desenvolvedor, bem desenhado, com casos de fronteira e estrutura que facilita o próximo teste.",
-                  "teaching": "Outro par de olhos pega o defeito que o autor já não enxerga.",
-                  "practice": "Peça revisão focada num trecho crítico e registre que tipo de defeito apareceu.",
-                  "reflection": "Suas revisões procuram defeito ou só aprovam estilo?"
-                },
-                {
-                  "n": 16,
-                  "t": "Debugging and Refactoring (Ch. 23–24)",
-                  "pt": "Depuração e refatoração (cap. 23–24)",
-                  "comment": "Depurar é método científico aplicado: reproduzir, formular hipótese, testar, corrigir a causa e não o sintoma. Refatorar é o outro lado: melhorar a estrutura sem mudar o comportamento, em passos pequenos e protegidos, sabendo quando parar e quando o remendo virou risco.",
-                  "teaching": "Corrigir o sintoma sem entender a causa é agendar o próximo bug.",
-                  "practice": "No próximo bug, escreva a hipótese antes de tocar no código e confirme com um teste.",
-                  "reflection": "Você depura com método ou muda coisas até “funcionar”?"
+                  "n": 19,
+                  "t": "General Control Issues",
+                  "pt": "Questões gerais de controle",
+                  "comment": "O fecho da parte de controle amarra complexidade: estruturas aninhadas demais, expressões booleanas confusas e o custo cognitivo de cada nível. McConnell propõe medir a complexidade e simplificar antes que ela vire defeito.",
+                  "teaching": "Complexidade de controle é defeito esperando endereço: cada nível a mais cobra leitura e erro.",
+                  "practice": "Fluxograma que ninguém segue, regra com exceção da exceção: quando o controle fica complexo demais, a operação real inventa atalhos por fora — e o desenho perde o comando.",
+                  "reflection": "Qual fluxo seu já é complexo a ponto de a prática real ter criado um caminho paralelo?"
                 }
               ]
             },
             {
-              "name": "Desempenho, estilo e o caráter",
+              "name": "Parte V · Melhorias de código",
               "chapters": [
                 {
-                  "n": 17,
-                  "t": "Code-Tuning Strategies and Techniques (Ch. 25–26)",
-                  "pt": "Estratégias e técnicas de ajuste de código (cap. 25–26)",
-                  "comment": "Otimizar com medição, não com palpite: perfil primeiro, gargalo real depois, e o catálogo de técnicas — lógica, laços, dados, expressões — com o aviso de que código rápido e ilegível costuma ser dívida disfarçada de virtude.",
-                  "teaching": "Sem medir, otimização é superstição com custo de legibilidade.",
-                  "practice": "Meça onde o tempo realmente vai antes da próxima otimização e guarde o número.",
-                  "reflection": "Que otimização sua foi feita sem medição e cobrou legibilidade?"
+                  "n": 20,
+                  "t": "The Software-Quality Landscape",
+                  "pt": "O panorama da qualidade de software",
+                  "comment": "Qualidade não é uma coisa só: correção, usabilidade, eficiência, confiabilidade, manutenibilidade e outras características competem entre si. O capítulo mapeia o terreno e mostra que técnicas diferentes caçam defeitos diferentes — nenhuma sozinha basta.",
+                  "teaching": "Qualidade é um conjunto de características em tensão: otimizar uma sem nomear as outras é trocar defeito de lugar.",
+                  "practice": "Produto, serviço, atendimento: rápido, barato, caprichado — escolher dois é legítimo; fingir os três sem custo é como nascem as decepções. Nomear a troca é o começo da qualidade.",
+                  "reflection": "Quais características de qualidade o seu trabalho promete ao mesmo tempo, sem admitir a troca?"
                 },
                 {
-                  "n": 18,
-                  "t": "How Program Size Affects Construction (Ch. 27)",
-                  "pt": "Como o tamanho do programa afeta a construção (cap. 27)",
+                  "n": 21,
+                  "t": "Collaborative Construction",
+                  "pt": "Construção colaborativa",
+                  "comment": "Revisão por pares, inspeção formal e programação em par: técnicas em que outro olhar caça o defeito que o autor não vê. McConnell apresenta evidências de que revisão bem feita encontra defeitos mais cedo e mais barato que teste.",
+                  "teaching": "Olho fresco encontra o que o autor já não enxerga: revisão é técnica de qualidade, não cerimônia.",
+                  "practice": "Texto, planilha, contrato, diagnóstico: qualquer trabalho importante ganha com uma segunda leitura estruturada antes de sair. O custo é uma hora; o defeito evitado costuma valer dias.",
+                  "reflection": "Qual entrega sua sai sem nenhum segundo olhar — e por quê?"
+                },
+                {
+                  "n": 22,
+                  "t": "Developer Testing",
+                  "pt": "Testes do desenvolvedor",
+                  "comment": "Testar o próprio código com método: casos de fronteira, classes de equivalência, dados ruins e a disciplina de escrever o teste pensando em quebrar, não em confirmar. McConnell também delimita o que teste de desenvolvedor não alcança.",
+                  "teaching": "Teste bom tenta quebrar: confirmar o caminho feliz é só o começo da conversa.",
+                  "practice": "Conferir o próprio trabalho pedindo “onde isso falha?” — na planilha, no plano, no orçamento — encontra o erro enquanto ele ainda é barato. Quem só confirma, descobre pelo cliente.",
+                  "reflection": "Na sua última entrega, você testou para quebrar ou só para confirmar?"
+                },
+                {
+                  "n": 23,
+                  "t": "Debugging",
+                  "pt": "Depuração",
+                  "comment": "Depurar como investigação: estabilizar o erro, localizar a causa com método, corrigir e verificar — em vez de mudar coisas até “funcionar”. McConnell trata depuração como habilidade central e desmonta o palpite aleatório como estratégia.",
+                  "teaching": "Depurar é investigar com hipótese: mudar até funcionar troca um defeito conhecido por dois desconhecidos.",
+                  "practice": "Carro que falha, processo que trava, sintoma que volta: reproduzir, isolar e testar hipótese vale em qualquer diagnóstico. Palpite em sequência só gasta tempo e confiança.",
+                  "reflection": "Qual problema você vem “corrigindo” por palpite, sem nunca ter reproduzido a causa?"
+                },
+                {
+                  "n": 24,
+                  "t": "Refactoring",
+                  "pt": "Refatoração",
+                  "comment": "Melhorar a estrutura interna sem mudar o comportamento: quando refatorar, quais sinais pedem refatoração e como fazê-la em passos pequenos e seguros, com testes como rede. McConnell posiciona refatoração como manutenção contínua, não como projeto heroico ocasional.",
+                  "teaching": "Refatorar em passos pequenos e frequentes mantém o código habitável; adiar transforma limpeza em demolição.",
+                  "practice": "Organizar arquivo, processo ou casa um pouco toda semana evita a grande faxina traumática. Estrutura cuidada em doses pequenas é o que mantém qualquer sistema usável por anos.",
+                  "reflection": "O que você está adiando limpar até virar um projeto grande e arriscado?"
+                },
+                {
+                  "n": 25,
+                  "t": "Code-Tuning Strategies",
+                  "pt": "Estratégias de ajuste de desempenho",
+                  "comment": "Antes de otimizar: medir. O capítulo separa estratégia de tática — onde o tempo realmente vai, o princípio de Pareto aplicado a código e por que otimização prematura cobra legibilidade sem entregar velocidade.",
+                  "teaching": "Otimize onde a medição aponta, não onde a intuição desconfia.",
+                  "practice": "Fila, custo, tempo de atendimento: quase sempre poucos pontos concentram o problema. Medir antes de mexer evita gastar esforço onde nada muda.",
+                  "reflection": "Onde você está otimizando por intuição, sem nunca ter medido?"
+                },
+                {
+                  "n": 26,
+                  "t": "Code-Tuning Techniques",
+                  "pt": "Técnicas de ajuste de desempenho",
+                  "comment": "O repertório de microajustes — tirar trabalho do laço, trocar estrutura de dados, evitar chamada cara — sempre com o aviso: técnica só depois de medição, e cada ganho conferido, porque muito “ajuste” piora ou não muda nada.",
+                  "teaching": "Técnica de desempenho sem medição antes e depois é superstição com sintaxe.",
+                  "practice": "Atalho que promete economizar tempo precisa ser cronometrado: em processo, em rota, em rotina. Sem antes e depois, ninguém sabe se o ajuste ajudou ou só complicou.",
+                  "reflection": "Qual “otimização” sua nunca foi medida depois de aplicada?"
+                }
+              ]
+            },
+            {
+              "name": "Parte VI · Considerações de sistema",
+              "chapters": [
+                {
+                  "n": 27,
+                  "t": "How Program Size Affects Construction",
+                  "pt": "Como o tamanho do programa afeta a construção",
                   "comment": "Projeto pequeno e projeto gigante são esportes diferentes: comunicação, formalidade e risco crescem com o tamanho, e as práticas que bastam para um script afundam um sistema de milhões de linhas. McConnell dá os números para calibrar o processo ao tamanho real.",
                   "teaching": "Processo certo é o que cabe no tamanho do projeto — nem folclore, nem burocracia.",
                   "practice": "Estime o tamanho real do seu sistema e confira se o processo combina com ele.",
                   "reflection": "Seu processo foi desenhado para o projeto que você tem ou para o que imagina?"
                 },
                 {
-                  "n": 19,
-                  "t": "Managing Construction and Integration (Ch. 28–29)",
-                  "pt": "Gerenciando construção e integração (cap. 28–29)",
-                  "comment": "Estimativas, prazos, configuração e integração contínua antes do nome virar moda: integrar cedo e sempre, com builds diários e fumaça testada, em vez do big bang final. O capítulo de gestão é o lembrete de que construção também se gerencia.",
-                  "teaching": "Integrar tarde é descobrir todos os problemas no mesmo dia — o pior dia.",
-                  "practice": "Reduza o intervalo entre integrações e meça quantos conflitos aparecem por vez.",
-                  "reflection": "Seu time integra em fluxo ou acumula para um dia de pânico?"
+                  "n": 28,
+                  "t": "Managing Construction",
+                  "pt": "Gerenciando a construção",
+                  "comment": "Gerenciar quem constrói: estimativas honestas, acompanhamento sem microgestão e o papel do líder técnico em proteger foco e qualidade. McConnell trata gestão da construção como disciplina própria, com números sobre produtividade e defeitos.",
+                  "teaching": "Gestão boa protege o foco de quem constrói e cobra qualidade com evidência, não com pressão.",
+                  "practice": "Equipe, obra, projeto: estimativa honesta e acompanhamento leve rendem mais que cobrança diária. Quem gerencia pelo medo recebe número bonito e defeito escondido.",
+                  "reflection": "Suas estimativas são previsões honestas ou promessas para agradar?"
                 },
                 {
-                  "n": 20,
-                  "t": "Programming Tools (Ch. 30)",
-                  "pt": "Ferramentas de programação (cap. 30)",
+                  "n": 29,
+                  "t": "Integration",
+                  "pt": "Integração",
+                  "comment": "Juntar as peças: integração incremental, builds diários e a estratégia de montar o sistema em fatias verificáveis em vez de uma grande junção final. O capítulo mostra por que o “big bang” de integração é onde projetos atrasam de uma vez.",
+                  "teaching": "Integrar cedo e em fatias transforma o grande risco final em problemas pequenos e semanais.",
+                  "practice": "Evento, lançamento, obra: montar tudo só no fim concentra o susto. Ensaiar a junção das partes ao longo do caminho é o que torna o dia final entediante — no bom sentido.",
+                  "reflection": "Onde o seu projeto guarda uma grande junção final sem nenhum ensaio antes?"
+                },
+                {
+                  "n": 30,
+                  "t": "Programming Tools",
+                  "pt": "Ferramentas de programação",
                   "comment": "Editor, depurador, analisadores, geradores, controle de versão e o ambiente como multiplicador: McConnell defende construir as próprias ferramentas quando a repetição pede e conhecer fundo as que já existem. Ferramenta certa transforma tarefa temida em rotina.",
                   "teaching": "Quem repete tarefa manual sem ferramenta está pagando imposto diário.",
                   "practice": "Crie um script para a verificação que você faz na mão antes de cada entrega.",
                   "reflection": "Que ferramenta simples seu time ainda não construiu por falta de uma tarde?"
+                }
+              ]
+            },
+            {
+              "name": "Parte VII · Artesanato de software",
+              "chapters": [
+                {
+                  "n": 31,
+                  "t": "Layout and Style",
+                  "pt": "Leiaute e estilo",
+                  "comment": "Formatação como comunicação: indentação, espaços e alinhamento que revelam a estrutura em vez de escondê-la. McConnell defende um estilo consistente — qualquer um dos bons — porque o leitor gasta atenção no conteúdo, não em decifrar a forma.",
+                  "teaching": "Estilo consistente é cortesia com o leitor: a forma some e o conteúdo aparece.",
+                  "practice": "Documento, planilha, apresentação: padrão visual consistente faz o leitor confiar e encontrar rápido. Cada página num formato cobra um pedágio de atenção.",
+                  "reflection": "Onde a inconsistência de forma está cobrando atenção que deveria ir ao conteúdo?"
                 },
                 {
-                  "n": 21,
-                  "t": "Layout, Self-Documenting Code and Personal Character (Ch. 31–33)",
-                  "pt": "Leiaute, código autodocumentado e caráter pessoal (cap. 31–33)",
-                  "comment": "O fechamento junta forma e caráter: leiaute que revela estrutura, código que se explica, comentários que acrescentam o porquê — e o capítulo final sobre o caráter do programador: humildade, curiosidade, honestidade intelectual e disciplina como vantagens técnicas reais.",
-                  "teaching": "Caráter é ferramenta técnica: humildade e curiosidade pegam bug que orgulho esconde.",
-                  "practice": "Escolha um hábito de caráter para treinar no mês: admitir erro cedo, estudar fora da bolha, revisar o próprio código.",
-                  "reflection": "Seu orgulho já escondeu um defeito que a humildade teria mostrado?"
+                  "n": 32,
+                  "t": "Self-Documenting Code",
+                  "pt": "Código autodocumentado",
+                  "comment": "O melhor comentário é o código que não precisa dele: nomes claros, estrutura óbvia e comentários reservados para o porquê, não para o quê. McConnell cataloga quando comentar ajuda e quando só repete — ou mente sobre — o código.",
+                  "teaching": "Comente a intenção e o motivo; o código bem nomeado já conta o mecanismo.",
+                  "practice": "Anotação boa em qualquer trabalho registra decisão e motivo, não repete o óbvio. Quem lê depois precisa saber por que foi assim — o como está na frente dele.",
+                  "reflection": "Suas anotações registram motivos ou só repetem o que já está visível?"
+                },
+                {
+                  "n": 33,
+                  "t": "Personal Character",
+                  "pt": "Caráter pessoal",
+                  "comment": "O capítulo mais citado do livro: inteligência e humildade, curiosidade, honestidade intelectual, comunicação e disciplina como fundamento técnico. McConnell argumenta que caráter não é enfeite moral — é o que sustenta todas as técnicas anteriores quando ninguém está olhando.",
+                  "teaching": "Técnica sem caráter vira atalho; caráter é o que mantém a qualidade quando o prazo aperta.",
+                  "practice": "Em qualquer profissão, a reputação nasce do que a pessoa faz sem plateia: admitir erro, estudar, cumprir o combinado. Habilidade abre a porta; caráter decide se ela continua aberta.",
+                  "reflection": "Qual hábito seu sustenta a qualidade quando ninguém está olhando?"
+                },
+                {
+                  "n": 34,
+                  "t": "Themes in Software Craftsmanship",
+                  "pt": "Temas do artesanato de software",
+                  "comment": "O fecho conceitual amarra os temas que atravessam o livro: atacar a complexidade, escolher o processo, escrever para pessoas, programar na linguagem e não só nela, e usar convenções como ferramenta. É o mapa para reler os capítulos anteriores como um todo.",
+                  "teaching": "Artesanato é um conjunto de temas recorrentes, não uma lista de truques: complexidade é o inimigo comum.",
+                  "practice": "Revisitar os temas do próprio ofício — o que sempre volta, onde sempre dói — transforma experiência solta em método. Quem nomeia os temas reconhece o problema novo como variação do antigo.",
+                  "reflection": "Quais são os três temas que sempre voltam no seu trabalho?"
+                },
+                {
+                  "n": 35,
+                  "t": "Where to Find More Information",
+                  "pt": "Onde encontrar mais informação",
+                  "comment": "McConnell fecha o livro apontando para fora dele: bibliografia comentada por tema para quem quer aprofundar cada capítulo. O gesto é coerente com a tese do artesanato — o livro é um mapa de estudo contínuo, não um ponto final.",
+                  "teaching": "Livro bom termina indicando o próximo: aprender o ofício é uma prateleira, não um volume.",
+                  "practice": "Monte a sua trilha de leitura por tema, com o próximo passo sempre nomeado. Quem sabe onde aprofundar não depende de algoritmo nem de moda para continuar crescendo.",
+                  "reflection": "Qual é o próximo livro da sua trilha — e por que ele, agora?"
                 }
               ]
             }
@@ -6558,6 +6815,38 @@
                   "reflection": "Que bala de prata seu time está esperando para não enfrentar o problema real?"
                 }
               ]
+            },
+            {
+              "name": "Edição de aniversário: vinte anos depois",
+              "chapters": [
+                {
+                  "n": 17,
+                  "t": "\"No Silver Bullet\" Refired",
+                  "pt": "“Sem bala de prata” revisitado",
+                  "comment": "Dez anos depois do ensaio famoso, Brooks responde aos críticos e revisa a própria previsão: programação orientada a objetos e reuso ajudaram, mas como balas de latão, não de prata. A distinção entre dificuldade essencial e acidental continua de pé — e a produtividade segue a qualidade, não o contrário.",
+                  "teaching": "Ferramenta nova ataca o acidental; o essencial — decidir o que construir — continua cobrando pensamento.",
+                  "practice": "Cada onda tecnológica promete a bala de prata da vez. O capítulo ensina a perguntar, de cada promessa, qual dificuldade ela remove de verdade e qual ela apenas desloca.",
+                  "reflection": "Qual promessa atual você está tratando como bala de prata sem separar o essencial do acidental?"
+                },
+                {
+                  "n": 18,
+                  "t": "Propositions of The Mythical Man-Month: True or False?",
+                  "pt": "Proposições do livro: verdadeiras ou falsas?",
+                  "comment": "Brooks condensa cada capítulo original em proposições nuas, sem a argumentação, e convida o leitor a julgá-las uma a uma. É o livro virando lista de teses testáveis: integridade conceitual, efeito do segundo sistema, planejar jogar um fora — cada uma esperando confirmação ou refutação da prática.",
+                  "teaching": "Uma ideia madura aceita virar proposição curta e ser testada contra a experiência alheia.",
+                  "practice": "Vale o exercício em qualquer área: resumir o que você acredita em frases curtas e procurar, de propósito, o caso que as derruba. Quem não consegue enunciar a tese não a testou ainda.",
+                  "reflection": "Quais são as suas cinco proposições profissionais — e qual delas você nunca testou de verdade?"
+                },
+                {
+                  "n": 19,
+                  "t": "The Mythical Man-Month after 20 Years",
+                  "pt": "O livro vinte anos depois",
+                  "comment": "O ensaio de atualização revisa as teses com duas décadas de indústria nas costas: integridade conceitual continua central, o modelo cascata deve ceder ao crescimento incremental, pacotes prontos mudaram o jogo e pessoas seguem sendo quase tudo. Brooks também registra a surpresa maior: milhões de computadores e uma indústria inteira de software de prateleira.",
+                  "teaching": "Revisitar as próprias teses em público, corrigindo o que o tempo derrubou, é parte do trabalho — não fraqueza.",
+                  "practice": "Projetos, carreiras e empresas ganham com a revisão periódica das premissas: o que era verdade no contexto original pode ter virado hábito caro. O capítulo é um modelo de como fazer essa revisão sem vaidade.",
+                  "reflection": "Qual premissa sua, de anos atrás, você continua obedecendo sem nunca ter revisitado?"
+                }
+              ]
             }
           ],
           "lessons": [
@@ -6581,7 +6870,7 @@
           ],
           "parts": [
             {
-              "name": "O que é arquitetura e o que ela entrega",
+              "name": "Parte I · Introdução",
               "chapters": [
                 {
                   "n": 1,
@@ -6600,7 +6889,12 @@
                   "teaching": "Atributo de qualidade não se cola no fim: nasce no desenho ou não nasce.",
                   "practice": "Escolha um atributo crítico e rastreie onde ele foi decidido — ou esquecido — no desenho.",
                   "reflection": "Que qualidade seu sistema tenta remendar porque não foi desenhada?"
-                },
+                }
+              ]
+            },
+            {
+              "name": "Parte II · Atributos de qualidade",
+              "chapters": [
                 {
                   "n": 3,
                   "t": "Understanding Quality Attributes",
@@ -6609,12 +6903,7 @@
                   "teaching": "Qualidade sem cenário e sem medida é desejo, não requisito.",
                   "practice": "Transforme um “precisa ser rápido” num cenário com estímulo, resposta e número.",
                   "reflection": "Seus requisitos de qualidade têm medida ou só adjetivo?"
-                }
-              ]
-            },
-            {
-              "name": "Táticas por atributo de qualidade",
-              "chapters": [
+                },
                 {
                   "n": 4,
                   "t": "Availability",
@@ -6626,15 +6915,33 @@
                 },
                 {
                   "n": 5,
-                  "t": "Interoperability",
-                  "pt": "Interoperabilidade",
+                  "t": "Deployability",
+                  "pt": "Implantabilidade (deployability)",
+                  "comment": "A 4ª edição reconhece a implantação como atributo de qualidade de primeira classe: quão fácil, rápido e seguro é colocar uma mudança em produção — e tirá-la de lá. Pipeline, automação e desenho para deploy contínuo viram decisão de arquitetura, não de operação.",
+                  "teaching": "Se implantar dói, a arquitetura está cobrando: deploy fácil se desenha, não se improvisa.",
+                  "practice": "Publicar uma correção, atualizar um cadastro, mudar uma regra: quanto mais barato e reversível o passo, mais vezes ele pode ser dado com segurança. Medo de publicar é sintoma de desenho.",
+                  "reflection": "O que torna publicar uma mudança assustador no seu sistema — e isso é desenho ou hábito?"
+                },
+                {
+                  "n": 6,
+                  "t": "Energy Efficiency",
+                  "pt": "Eficiência energética",
+                  "comment": "Software também consome energia — em data center, no aparelho do usuário e na bateria que acaba. O capítulo trata eficiência energética como atributo mensurável, com táticas de desenho que reduzem trabalho desnecessário sem sacrificar o serviço.",
+                  "teaching": "Trabalho desperdiçado é energia desperdiçada: eficiência começa por não fazer o que não precisa.",
+                  "practice": "Consulta que varre tudo, processo que acorda à toa, tela que recarrega sem parar: cada desperdício cobra em conta, bateria e carbono. Medir o consumo revela onde o desenho está folgado.",
+                  "reflection": "Onde o seu sistema trabalha à toa, gastando energia que ninguém pediu?"
+                },
+                {
+                  "n": 7,
+                  "t": "Integrability",
+                  "pt": "Integrabilidade",
                   "comment": "Interoperar é trocar informação e usá-la: sintaxe, semântica e protocolo precisam concordar. As táticas vão de formatos padrão a camadas de tradução e descoberta de serviços — o capítulo que conversa com toda integração que já quebrou por um campo com o mesmo nome e outro significado.",
                   "teaching": "Mesmo nome, outro significado: a integração quebra na semântica, não no formato.",
                   "practice": "Confira um campo integrado com o outro lado: nome, unidade, fuso e significado batem?",
                   "reflection": "Que integração sua funciona no formato e falha no significado?"
                 },
                 {
-                  "n": 6,
+                  "n": 8,
                   "t": "Modifiability",
                   "pt": "Modificabilidade",
                   "comment": "Modificabilidade é o custo da mudança: quem muda, o quê, quando e com que risco. Táticas de encapsulamento, intermediários, adiamento de ligação e restrição de dependências reduzem o raio de impacto — o atributo que decide se o sistema envelhece como ativo ou como passivo.",
@@ -6643,7 +6950,7 @@
                   "reflection": "Sua próxima mudança típica toca um módulo ou o sistema inteiro?"
                 },
                 {
-                  "n": 7,
+                  "n": 9,
                   "t": "Performance",
                   "pt": "Desempenho",
                   "comment": "Desempenho se desenha controlando demanda e gerenciando recursos: filas, prioridades, cache, concorrência, redução de sobrecarga. O capítulo separa latência de vazão e mostra que desempenho é atributo de arquitetura antes de ser ajuste de código.",
@@ -6652,7 +6959,16 @@
                   "reflection": "Seu gargalo é cálculo ou espera disfarçada de cálculo?"
                 },
                 {
-                  "n": 8,
+                  "n": 10,
+                  "t": "Safety",
+                  "pt": "Segurança física (safety)",
+                  "comment": "Safety é não causar dano: o atributo dos sistemas que controlam o mundo físico — transporte, saúde, indústria. O capítulo separa safety de security e apresenta táticas como redundância, monitoramento e estados seguros quando algo falha.",
+                  "teaching": "Quando o software toca o mundo físico, falhar com segurança é requisito, não bônus.",
+                  "practice": "Equipamento médico, veículo, processo industrial: o desenho precisa decidir, antes, qual é o estado seguro de cada falha. Improvisar isso no incidente é tarde demais.",
+                  "reflection": "Se o seu sistema falhar no pior momento, ele cai para um estado seguro ou perigoso?"
+                },
+                {
+                  "n": 11,
                   "t": "Security",
                   "pt": "Segurança",
                   "comment": "Segurança como atributo de arquitetura: resistir, detectar, recuperar e reagir a ataques, com táticas de autenticação, autorização, confidencialidade, integridade e auditoria. O capítulo trata ameaça como cenário de desenho, não como checklist de fim de projeto.",
@@ -6661,45 +6977,159 @@
                   "reflection": "Seu sistema sabe detectar e reagir, ou só tentar resistir?"
                 },
                 {
-                  "n": 9,
-                  "t": "Testability and Usability",
-                  "pt": "Testabilidade e usabilidade",
-                  "comment": "Testabilidade é o custo de revelar defeitos: observabilidade, controlabilidade, isolamento de falhas. Usabilidade é o custo de usar bem: aprendizado, eficiência, prevenção de erro. Os dois atributos mostram que arquitetura também serve a quem testa e a quem usa, não só a quem constrói.",
-                  "teaching": "Sistema difícil de testar esconde defeito; difícil de usar esconde valor.",
-                  "practice": "Meça quanto tempo leva para reproduzir um defeito típico no seu ambiente de teste.",
-                  "reflection": "Seu sistema foi desenhado para ser testado e usado, ou só para ser construído?"
+                  "n": 12,
+                  "t": "Testability",
+                  "pt": "Testabilidade",
+                  "comment": "Testabilidade é a facilidade de demonstrar, por teste, que o sistema faz o que deve: observabilidade, controle de estado e fronteiras que permitem isolar partes. Arquitetura que não se deixa testar cobra cada mudança com medo.",
+                  "teaching": "Sistema testável se desenha: quem não prevê o teste na arquitetura paga a conta na manutenção.",
+                  "practice": "Processo que só pode ser conferido no fim, inteiro, esconde o defeito até ele ficar caro. Pontos de conferência ao longo do caminho são desenho, não burocracia.",
+                  "reflection": "Onde o seu sistema só pode ser conferido no fim, quando corrigir já é caro?"
+                },
+                {
+                  "n": 13,
+                  "t": "Usability",
+                  "pt": "Usabilidade",
+                  "comment": "Usabilidade também é arquitetura: desfazer, cancelar, retomar, aprender sem manual — cada uma dessas qualidades exige suporte estrutural, não só uma tela bonita. O capítulo mostra as táticas por trás da experiência que parece simples.",
+                  "teaching": "Experiência simples por fora exige desenho por dentro: desfazer e retomar são decisões de arquitetura.",
+                  "practice": "Quem usa perdoa função que falta mais fácil que erro sem volta. Permitir desfazer, salvar rascunho e retomar de onde parou é respeito desenhado no sistema.",
+                  "reflection": "Qual erro do seu usuário hoje não tem volta — e deveria ter?"
+                },
+                {
+                  "n": 14,
+                  "t": "Working with Other Quality Attributes",
+                  "pt": "Trabalhando com outros atributos de qualidade",
+                  "comment": "Nem todo atributo merece um capítulo, mas todos merecem método: o capítulo ensina a tratar atributos novos — auditabilidade, portabilidade, o que o contexto pedir — com o mesmo rigor de cenário, tática e medição usado nos clássicos.",
+                  "teaching": "Atributo sem cenário e sem medida é desejo; com os dois, vira requisito de arquitetura.",
+                  "practice": "Quando surgir uma exigência nova — acessibilidade, privacidade, custo — traduza-a em cenário concreto e número acompanhável antes de prometer. É assim que desejo vira desenho.",
+                  "reflection": "Qual exigência nova você prometeu sem transformar em cenário e medida?"
                 }
               ]
             },
             {
-              "name": "Documentar, avaliar e reconstruir",
+              "name": "Parte III · Soluções arquiteturais",
               "chapters": [
                 {
-                  "n": 10,
-                  "t": "Documenting Software Architectures",
-                  "pt": "Documentando arquiteturas de software",
-                  "comment": "Documentar é escolher vistas: módulo, componente-e-conector, alocação — cada uma responde a perguntas diferentes de interessados diferentes. O capítulo ensina a documentar o suficiente para decidir e construir, sem transformar a documentação num segundo sistema para manter.",
-                  "teaching": "Uma vista só não conta o sistema: cada interessado precisa da sua pergunta respondida.",
-                  "practice": "Desenhe duas vistas do seu sistema: módulos em repouso e componentes em execução.",
-                  "reflection": "Seu diagrama único responde a quem, exatamente?"
+                  "n": 15,
+                  "t": "Software Interfaces",
+                  "pt": "Interfaces de software",
+                  "comment": "Interface é contrato: o capítulo trata desenho, evolução e documentação de interfaces como decisão arquitetural central, porque é nelas que sistemas se acoplam — e onde a mudança de um lado quebra o outro.",
+                  "teaching": "Interface bem desenhada é fronteira que protege os dois lados da mudança um do outro.",
+                  "practice": "Entre equipes, empresas e sistemas, o combinado na fronteira vale mais que a implementação de cada lado. Contrato claro e versionado evita que cada melhoria vire quebra alheia.",
+                  "reflection": "Qual fronteira sua muda sem avisar quem depende dela?"
                 },
                 {
-                  "n": 11,
-                  "t": "Architecture Evaluation",
-                  "pt": "Avaliação de arquitetura",
+                  "n": 16,
+                  "t": "Virtualization",
+                  "pt": "Virtualização",
+                  "comment": "Virtualizar é interpor uma camada que finge ser o recurso real — máquina, rede, armazenamento — ganhando isolamento, portabilidade e elasticidade ao custo de uma indireção. O capítulo mapeia onde essa troca compensa.",
+                  "teaching": "Indireção bem colocada compra liberdade de mover, isolar e escalar; mal colocada, só cobra pedágio.",
+                  "practice": "Ambiente que pode ser recriado igual em qualquer lugar — sala, filial, nuvem — reduz o “na minha máquina funciona”. Padronizar o ambiente é virtualizar a desculpa.",
+                  "reflection": "Quanto do seu problema é ambiente diferente em cada lugar?"
+                },
+                {
+                  "n": 17,
+                  "t": "The Cloud and Distributed Computing",
+                  "pt": "A nuvem e a computação distribuída",
+                  "comment": "A nuvem muda as premissas da arquitetura: recurso elástico, falha como rotina e custo por uso. O capítulo traduz atributos clássicos para esse terreno — disponibilidade, escala e economia desenhadas assumindo que peças individuais vão falhar.",
+                  "teaching": "Na nuvem, falha de peça é rotina: a arquitetura boa é a que continua de pé com peças caindo.",
+                  "practice": "Serviço que depende de um único ponto — servidor, pessoa, fornecedor — herda a fragilidade dele. Desenhar assumindo falha transforma susto em procedimento.",
+                  "reflection": "Qual é o ponto único cuja falha derruba o seu serviço inteiro?"
+                },
+                {
+                  "n": 18,
+                  "t": "Mobile Systems",
+                  "pt": "Sistemas móveis",
+                  "comment": "O celular impõe restrições próprias: bateria, rede instável, tela pequena, sensores e interrupção constante. O capítulo mostra como essas restrições viram decisões de arquitetura — o que fica no aparelho, o que vai para a nuvem e o que acontece sem conexão.",
+                  "teaching": "Desenhar para o móvel é desenhar para a interrupção: conexão e atenção vão e voltam.",
+                  "practice": "Quem usa no ônibus, na rua, entre tarefas, precisa retomar de onde parou e não perder o que fez sem sinal. Sistema que assume atenção contínua e rede perfeita exclui a vida real.",
+                  "reflection": "O seu serviço funciona sem conexão e com atenção picada — como a vida de quem usa?"
+                }
+              ]
+            },
+            {
+              "name": "Parte IV · Práticas escaláveis de arquitetura",
+              "chapters": [
+                {
+                  "n": 19,
+                  "t": "Architecturally Significant Requirements",
+                  "pt": "Requisitos arquiteturalmente significativos",
+                  "comment": "Nem todo requisito molda a arquitetura: o capítulo ensina a garimpar, entre centenas de pedidos, os poucos que realmente decidem a estrutura — os ASRs — e a registrá-los como cenários que o desenho precisa satisfazer.",
+                  "teaching": "Arquitetura se decide por poucos requisitos críticos: achá-los é metade do trabalho do arquiteto.",
+                  "practice": "Num projeto qualquer, poucos pedidos realmente moldam a solução; o resto é detalhe ajustável. Separar o estrutural do decorativo evita gastar energia onde nada se decide.",
+                  "reflection": "Quais são os três requisitos que realmente moldam o seu projeto — e você sabe nomeá-los?"
+                },
+                {
+                  "n": 20,
+                  "t": "Designing an Architecture",
+                  "pt": "Projetando uma arquitetura",
+                  "comment": "O método ADD (Attribute-Driven Design) em passos: partir dos requisitos significativos, escolher táticas e padrões que os satisfazem, decompor e repetir. Projetar vira processo repetível em vez de inspiração de arquiteto experiente.",
+                  "teaching": "Desenho bom é iterativo e guiado pelos atributos: cada decisão responde a um requisito nomeado.",
+                  "practice": "Decidir em rodadas curtas, conferindo cada escolha contra o requisito que a pediu, evita o grande desenho perfeito que desmorona no primeiro contato com a realidade.",
+                  "reflection": "Suas decisões de desenho respondem a requisitos nomeados — ou a preferências disfarçadas?"
+                },
+                {
+                  "n": 21,
+                  "t": "Evaluating an Architecture",
+                  "pt": "Avaliando uma arquitetura",
                   "comment": "Avaliar com cenários e interessados na sala: o método ATAM expõe riscos, sensibilidades e trade-offs antes que virem custo de produção. O capítulo é um roteiro de conversa estruturada sobre o que a arquitetura promete e o que ela cobra.",
                   "teaching": "Trade-off descoberto em reunião é barato; descoberto em produção é incidente.",
                   "practice": "Reúna três interessados e liste os cenários de qualidade que mais preocupam cada um.",
                   "reflection": "Que trade-off da sua arquitetura ninguém nunca disse em voz alta?"
                 },
                 {
-                  "n": 12,
-                  "t": "Architecture Reconstruction, Product Lines and the Architect",
-                  "pt": "Reconstrução, linhas de produto e o arquiteto",
-                  "comment": "O fechamento cobre reconstruir a arquitetura de sistemas legados a partir do código, desenhar linhas de produto que compartilham núcleo e o papel do arquiteto na organização: liderança técnica, comunicação e responsabilidade pelas decisões que atravessam times e anos.",
-                  "teaching": "Arquiteto não é desenhista de diagrama: é dono das decisões que o tempo cobra.",
-                  "practice": "Reconstrua, a partir do código, o mapa real de dependências de um módulo legado.",
-                  "reflection": "Quem responde, no seu time, pelas decisões que atravessam anos?"
+                  "n": 22,
+                  "t": "Documenting an Architecture",
+                  "pt": "Documentando uma arquitetura",
+                  "comment": "Documentar é escolher vistas: módulo, componente-e-conector, alocação — cada uma responde a perguntas diferentes de interessados diferentes. O capítulo ensina a documentar o suficiente para decidir e construir, sem transformar a documentação num segundo sistema para manter.",
+                  "teaching": "Uma vista só não conta o sistema: cada interessado precisa da sua pergunta respondida.",
+                  "practice": "Desenhe duas vistas do seu sistema: módulos em repouso e componentes em execução.",
+                  "reflection": "Seu diagrama único responde a quem, exatamente?"
+                },
+                {
+                  "n": 23,
+                  "t": "Managing Architecture Debt",
+                  "pt": "Gerenciando a dívida de arquitetura",
+                  "comment": "Dívida de arquitetura é o custo futuro das decisões estruturais adiadas ou mal tomadas: o capítulo ensina a diagnosticá-la, achar os pontos quentes onde ela cobra juros e planejar o pagamento antes que ela trave a evolução do sistema.",
+                  "teaching": "Dívida estrutural cobra juros em cada mudança: diagnosticar e pagar em doses é gestão, não luxo.",
+                  "practice": "Processo remendado, cadastro duplicado, regra espalhada: cada atalho antigo cobra um pedágio em toda tarefa nova. Mapear onde dói e pagar aos poucos devolve velocidade.",
+                  "reflection": "Qual dívida antiga cobra pedágio de toda tarefa nova da sua equipe?"
+                }
+              ]
+            },
+            {
+              "name": "Parte V · Arquitetura e a organização",
+              "chapters": [
+                {
+                  "n": 24,
+                  "t": "The Role of Architects in Projects",
+                  "pt": "O papel do arquiteto nos projetos",
+                  "comment": "Arquiteto não é desenhista distante: o capítulo descreve o papel dentro do projeto — negociar requisitos, guiar decisões, comunicar trade-offs e permanecer responsável pelo desenho enquanto ele vira sistema.",
+                  "teaching": "Arquitetura sem presença no projeto vira documento ignorado: o arquiteto responde pelo desenho até o fim.",
+                  "practice": "Quem desenha a solução precisa acompanhar a execução e ajustar o desenho à realidade encontrada. Entregar o plano e sumir é como o desenho perde para o improviso.",
+                  "reflection": "Quem responde pelo desenho do seu projeto depois que a execução começa?"
+                },
+                {
+                  "n": 25,
+                  "t": "Architecture Competence",
+                  "pt": "Competência em arquitetura",
+                  "comment": "Como uma organização sabe se é boa em arquitetura — e como melhora: o capítulo trata competência como capacidade institucional, com avaliação, formação e memória das decisões, em vez de depender de um arquiteto herói.",
+                  "teaching": "Competência que mora numa pessoa só é risco: instituição boa transforma saber individual em capacidade coletiva.",
+                  "practice": "Quando o especialista sai de férias ou da empresa, o que fica? Registrar decisões, formar sucessores e revisar desenhos em grupo é o que mantém a qualidade sem depender de herói.",
+                  "reflection": "Se a pessoa-chave saísse amanhã, o que a sua equipe saberia continuar sozinha?"
+                }
+              ]
+            },
+            {
+              "name": "Parte VI · Conclusões",
+              "chapters": [
+                {
+                  "n": 26,
+                  "t": "A Glimpse of the Future: Quantum Computing",
+                  "pt": "Um vislumbre do futuro: computação quântica",
+                  "comment": "O fecho olha para a computação quântica como próximo terremoto arquitetural: novos modelos de computação, impacto em criptografia e a lição de que atributos e táticas precisarão ser repensados quando o substrato mudar.",
+                  "teaching": "Quando o substrato muda, a arquitetura precisa ser repensada — quem só decorou táticas fica para trás.",
+                  "practice": "Toda virada tecnológica — nuvem, móvel, IA — premia quem entende princípios e pune quem só repete receita. Estudar o futuro cedo é barato; correr atrás depois, caro.",
+                  "reflection": "Qual mudança de substrato você está ignorando porque hoje ela ainda não cobra?"
                 }
               ]
             }
@@ -6756,21 +7186,48 @@
                 },
                 {
                   "n": 4,
-                  "t": "Web Presentation and Distribution",
-                  "pt": "Apresentação web e distribuição",
-                  "comment": "Como organizar a apresentação web — controlador, visão, template — e quando distribuir de verdade: Fowler é cético com distribuição prematura e mostra o custo de cada fronteira remota em latência, falha parcial e complexidade operacional.",
-                  "teaching": "Fronteira remota não é chamada de método: é rede, falha parcial e latência.",
-                  "practice": "Conte as fronteiras remotas de um fluxo seu e o que acontece quando cada uma falha.",
-                  "reflection": "Sua distribuição resolve um problema real ou só distribui a complexidade?"
+                  "t": "Web Presentation",
+                  "pt": "Apresentação web",
+                  "comment": "Fowler separa a apresentação web em dois desenhos: Model View Controller, que divide tela, entrada e modelo, e Page Controller/Front Controller, que organizam quem recebe cada requisição. A lição duradoura é separar apresentação de domínio para que a interface possa mudar sem arrastar as regras.",
+                  "teaching": "Tela é detalhe volátil; regra de negócio não pode morar dentro dela.",
+                  "practice": "Qualquer canal novo — aplicativo, parceiro, balcão — reaproveita o domínio se a apresentação for só uma casca. Quando a regra mora na tela, cada canal novo vira uma reescrita.",
+                  "reflection": "Se amanhã surgisse um canal novo, quantas regras você teria de copiar da tela atual?"
                 },
                 {
                   "n": 5,
-                  "t": "Concurrency, Session State and Putting It Together",
-                  "pt": "Concorrência, estado de sessão e juntando tudo",
-                  "comment": "Transações longas, bloqueios otimistas e pessimistas, onde guardar o estado da sessão e como juntar as decisões num desenho coerente. O fechamento da narrativa amarra os trade-offs: cada escolha empurra a complexidade para um lugar diferente.",
-                  "teaching": "Não existe desenho sem custo: existe escolha consciente de onde o custo mora.",
-                  "practice": "Escreva os três trade-offs centrais do seu desenho e onde cada custo mora.",
-                  "reflection": "Os custos do seu desenho foram escolhidos ou apenas aconteceram?"
+                  "t": "Concurrency",
+                  "pt": "Concorrência",
+                  "comment": "Dois usuários editando o mesmo registro ao mesmo tempo: Fowler apresenta bloqueio otimista e pessimista como as duas respostas clássicas, com o custo de cada uma — conflito detectado tarde ou espera imposta cedo. A escolha depende de quanta disputa real existe, não de preferência estética.",
+                  "teaching": "Concorrência se desenha pela probabilidade do conflito e pelo custo de perdê-lo.",
+                  "practice": "Agenda compartilhada, estoque, prontuário: onde duas pessoas podem tocar o mesmo dado, alguém precisa decidir o que acontece no choque — antes que o choque decida por você.",
+                  "reflection": "Onde o seu sistema deixa duas edições simultâneas se sobrescreverem em silêncio?"
+                },
+                {
+                  "n": 6,
+                  "t": "Session State",
+                  "pt": "Estado de sessão",
+                  "comment": "Onde guardar o que o usuário está fazendo entre uma requisição e outra: no cliente, no servidor ou no banco. Cada escolha cobra em escala, segurança e simplicidade — e a web sem estado empurra o desenho para guardar pouco e reconstruir o resto.",
+                  "teaching": "Estado de sessão é dívida de escala: guarde o mínimo e saiba onde ele mora.",
+                  "practice": "Carrinhos, rascunhos e etapas de um cadastro longo precisam sobreviver à troca de aparelho e à queda de um servidor. Decidir onde esse estado vive é decidir o que o usuário pode perder.",
+                  "reflection": "Se o servidor cair no meio do processo, o que o seu usuário perde — e ele foi avisado?"
+                },
+                {
+                  "n": 7,
+                  "t": "Distribution Strategies",
+                  "pt": "Estratégias de distribuição",
+                  "comment": "Distribuir objetos como se fossem locais é a armadilha que Fowler desmonta: chamadas remotas falham, demoram e custam ordens de magnitude mais que chamadas locais. A estratégia certa distribui fronteiras grossas e poucas, com interfaces pensadas para a rede — não objetos finos espalhados.",
+                  "teaching": "Rede não é detalhe transparente: fronteira distribuída se desenha grossa, explícita e tolerante a falha.",
+                  "practice": "Entre filiais, parceiros e serviços, cada chamada que cruza a rede precisa valer a viagem: junte o que anda junto e assuma que a resposta pode não voltar.",
+                  "reflection": "Quais chamadas do seu sistema cruzam a rede como se ela fosse gratuita e infalível?"
+                },
+                {
+                  "n": 8,
+                  "t": "Putting It All Together",
+                  "pt": "Juntando tudo",
+                  "comment": "O fecho da narrativa monta um exemplo completo com as decisões dos capítulos anteriores — camadas, domínio, mapeamento, apresentação, concorrência e distribuição — mostrando como os padrões se combinam num desenho coerente em vez de viverem isolados no catálogo.",
+                  "teaching": "Padrão isolado é vocabulário; desenho é a combinação coerente das decisões.",
+                  "practice": "Antes de adotar a peça nova da moda, monte o desenho inteiro no papel: onde cada responsabilidade mora e como as fronteiras conversam. A coerência do todo vale mais que a elegância de cada parte.",
+                  "reflection": "O desenho do seu sistema cabe numa página que outra pessoa entenda?"
                 }
               ]
             },
@@ -6778,7 +7235,7 @@
               "name": "O catálogo: domínio e fonte de dados",
               "chapters": [
                 {
-                  "n": 6,
+                  "n": 9,
                   "t": "Domain Logic Patterns",
                   "pt": "Padrões de lógica de domínio",
                   "comment": "Script de Transação, Modelo de Domínio, Módulo de Tabela e Camada de Serviço: o catálogo detalha cada forma de organizar a lógica, com estrutura e consequências. A Camada de Serviço, em especial, virou a fronteira padrão entre apresentação e domínio.",
@@ -6787,7 +7244,7 @@
                   "reflection": "Seus casos de uso têm uma porta ou cada tela entra por onde quer?"
                 },
                 {
-                  "n": 7,
+                  "n": 10,
                   "t": "Data Source Architectural Patterns",
                   "pt": "Padrões arquiteturais de fonte de dados",
                   "comment": "Gateway de Tabela, Gateway de Linha, Registro Ativo e Mapeador de Dados: quatro graus de separação entre domínio e banco. Quanto mais rico o domínio, mais o Mapeador de Dados compensa; quanto mais simples, mais o Registro Ativo acelera — com o acoplamento de brinde.",
@@ -6796,7 +7253,7 @@
                   "reflection": "Seu domínio conhece o banco mais do que deveria?"
                 },
                 {
-                  "n": 8,
+                  "n": 11,
                   "t": "Object-Relational Behavioral Patterns",
                   "pt": "Padrões comportamentais objeto-relacionais",
                   "comment": "Unidade de Trabalho, Mapa de Identidade e Carregamento Preguiçoso: os padrões que fazem o ORM parecer mágica — rastrear mudanças, garantir uma instância por linha e adiar o carregamento. Entendê-los explica tanto o desempenho quanto as surpresas de N+1 e de sessão fechada.",
@@ -6805,7 +7262,7 @@
                   "reflection": "Você entende a mágica do seu ORM ou só torce para ela funcionar?"
                 },
                 {
-                  "n": 9,
+                  "n": 12,
                   "t": "Object-Relational Structural Patterns",
                   "pt": "Padrões estruturais objeto-relacionais",
                   "comment": "Campo de Identidade, Referência de Chave Estrangeira, Tabela de Associação, Valor Embutido, LOB serializado e os mapeamentos de herança: como estruturas de objetos viram tabelas sem perder significado. É o capítulo dos detalhes que decidem se o esquema envelhece bem.",
@@ -6814,7 +7271,7 @@
                   "reflection": "Seu esquema conta a história do domínio ou a história do ORM?"
                 },
                 {
-                  "n": 10,
+                  "n": 13,
                   "t": "Object-Relational Metadata Mapping Patterns",
                   "pt": "Padrões de mapeamento por metadados",
                   "comment": "Mapeamento por Metadados e Objeto de Consulta: descrever o mapeamento em dados, não em código repetido, e montar consultas como objetos em vez de strings. São os padrões por trás das anotações do ORM e dos construtores de consulta modernos.",
@@ -6828,7 +7285,7 @@
               "name": "O catálogo: apresentação, distribuição e base",
               "chapters": [
                 {
-                  "n": 11,
+                  "n": 14,
                   "t": "Web Presentation Patterns",
                   "pt": "Padrões de apresentação web",
                   "comment": "Controlador de Modelo-Vista-Controle, Controlador de Página, Controlador Frontal, Visão de Template, Visão de Transformação e Controlador de Aplicação: as peças do MVC e seus parentes, que todo framework web monta de algum jeito. Nomear as peças separa o que é do framework do que é seu.",
@@ -6837,7 +7294,7 @@
                   "reflection": "Sua apresentação mistura controle, visão e regra em que proporção?"
                 },
                 {
-                  "n": 12,
+                  "n": 15,
                   "t": "Distribution Patterns",
                   "pt": "Padrões de distribuição",
                   "comment": "Fachada Remota e Objeto de Transferência de Dados: como atravessar a fronteira remota sem pagar uma viagem por atributo. O DTO nasceu aqui como resposta ao custo da rede — e continua vivo em toda API que agrupa dados para uma única viagem.",
@@ -6846,7 +7303,7 @@
                   "reflection": "Sua API foi desenhada para a rede ou como se fosse chamada local?"
                 },
                 {
-                  "n": 13,
+                  "n": 16,
                   "t": "Offline Concurrency Patterns",
                   "pt": "Padrões de concorrência offline",
                   "comment": "Bloqueio Otimista Offline, Bloqueio Pessimista Offline e Bloqueio de Granularidade Grossa: como lidar com dois usuários editando o mesmo dado sem transação longa segurando o banco. É o capítulo do “outro usuário alterou este registro” bem resolvido.",
@@ -6855,7 +7312,7 @@
                   "reflection": "Seu sistema detecta conflito de edição ou o último a salvar vence em silêncio?"
                 },
                 {
-                  "n": 14,
+                  "n": 17,
                   "t": "Session State Patterns",
                   "pt": "Padrões de estado de sessão",
                   "comment": "Estado de Sessão no Cliente, no Servidor e no Banco de Dados: onde mora a conversa entre requisições, com os custos de escala, segurança e simplicidade de cada endereço. O capítulo por trás de toda discussão sobre token, cookie e sessão distribuída.",
@@ -6864,7 +7321,7 @@
                   "reflection": "Seu estado de sessão escala ou prende o usuário a um servidor só?"
                 },
                 {
-                  "n": 15,
+                  "n": 18,
                   "t": "Base Patterns",
                   "pt": "Padrões de base",
                   "comment": "Gateway, Mapeador, Supertipo de Camada, Interface Separada, Registro, Objeto de Valor, Dinheiro, Caso Especial, Plugin e Stub de Serviço: as peças pequenas que sustentam os padrões grandes. O Dinheiro como objeto de valor, sozinho, já salvou muito sistema de erro de arredondamento e de moeda misturada.",
@@ -7261,157 +7718,352 @@
           ],
           "parts": [
             {
-              "name": "Fundamentos e ordenação",
+              "name": "Parte I · Fundamentos",
               "chapters": [
                 {
                   "n": 1,
-                  "t": "The Role of Algorithms and Getting Started",
-                  "pt": "O papel dos algoritmos e os primeiros passos",
-                  "comment": "Por que algoritmos importam mesmo com hardware rápido, e o primeiro estudo completo: ordenação por inserção e intercalação, com análise de pior caso e a notação que acompanha o livro inteiro. Eficiência é a diferença entre viável e impossível quando a entrada cresce.",
-                  "teaching": "Hardware rápido não salva algoritmo quadrático quando a entrada cresce.",
-                  "practice": "Estime o tempo do seu algoritmo principal com dez vezes mais dados.",
-                  "reflection": "Seu sistema sobrevive ao sucesso de ter muito mais dados?"
+                  "t": "The Role of Algorithms in Computing",
+                  "pt": "O papel dos algoritmos na computação",
+                  "comment": "O CLRS abre definindo algoritmo como procedimento computacional bem especificado e mostrando por que eficiência é moeda: com hardware finito, a diferença entre um algoritmo quadrático e um logarítmico decide o que é viável. Ordenação aparece como problema-exemplo que atravessa o livro.",
+                  "teaching": "Algoritmo é tecnologia: a escolha do procedimento decide o que cabe no tempo e no bolso.",
+                  "practice": "Rota, fila, escala, busca em cadastro: o procedimento escolhido para resolver muda o custo de tudo o que vem depois. Antes de acelerar a máquina, examine o método.",
+                  "reflection": "Qual tarefa sua é lenta por causa do método, e não da ferramenta?"
                 },
                 {
                   "n": 2,
-                  "t": "Growth of Functions and Divide-and-Conquer",
-                  "pt": "Crescimento de funções e divisão e conquista",
-                  "comment": "Notação assintótica com rigor — O, Ω, Θ — e o método de resolver recorrências, com o teorema mestre como atalho confiável. Dividir e conquistar aparece como padrão de projeto: quebrar, resolver, combinar, e analisar o custo da combinação.",
-                  "teaching": "Notação assintótica é contrato de custo: ela diz como o algoritmo envelhece.",
-                  "practice": "Classifique três rotinas suas pela ordem de crescimento e confira com medição simples.",
-                  "reflection": "Você sabe como suas rotinas envelhecem com a entrada?"
+                  "t": "Getting Started",
+                  "pt": "Primeiros passos",
+                  "comment": "Insertion sort como primeiro algoritmo completo: pseudocódigo, invariante de laço provando correção e análise de custo no pior e no caso médio. O capítulo instala o ritual do livro — especificar, provar, analisar — e apresenta merge sort como contraste de divisão e conquista.",
+                  "teaching": "Correção se prova com invariante; custo se mede no pior caso e no caso típico, não no palpite.",
+                  "practice": "Procedimento que você repete merece a mesma pergunta: o que permanece verdade a cada passo, e quanto custa quando o caso é o pior? Quem responde isso domina o processo.",
+                  "reflection": "Qual procedimento seu você nunca provou que termina certo — só torce?"
                 },
                 {
                   "n": 3,
-                  "t": "Probabilistic Analysis and Randomized Algorithms",
-                  "pt": "Análise probabilística e algoritmos aleatorizados",
-                  "comment": "Quando a entrada ou o algoritmo têm acaso, a análise muda: caso médio, indicadores e algoritmos que usam aleatoriedade para fugir do pior caso. O problema da contratação ilustra como pensar em expectativa sem perder o rigor.",
-                  "teaching": "Aleatoriedade bem usada transforma pior caso em caso raro.",
-                  "practice": "Identifique onde uma escolha aleatória protegeria seu algoritmo de entradas adversárias.",
-                  "reflection": "Seu algoritmo tem pior caso que um adversário pode forçar?"
+                  "t": "Growth of Functions",
+                  "pt": "Crescimento de funções",
+                  "comment": "A notação assintótica — O, Ω, Θ — como linguagem precisa para comparar algoritmos ignorando constantes e termos menores. O capítulo ensina a ler crescimento: é ele que decide quem vence quando a entrada fica grande.",
+                  "teaching": "Constante impressiona no pequeno; crescimento decide no grande.",
+                  "practice": "Custo que cresce com o quadrado do tamanho parece inofensivo até o tamanho dobrar. Antes de escalar qualquer operação, pergunte como o custo cresce com o volume.",
+                  "reflection": "O que na sua operação fica quatro vezes mais caro quando o volume dobra?"
                 },
                 {
                   "n": 4,
-                  "t": "Heapsort, Quicksort and Sorting in Linear Time",
-                  "pt": "Heapsort, quicksort e ordenação em tempo linear",
-                  "comment": "Os clássicos da ordenação por comparação e seus limites: heap como fila de prioridade, quicksort e sua análise, e a prova de que comparar tem piso de n log n — até que counting, radix e bucket sort escapam usando a estrutura das chaves.",
-                  "teaching": "Limite inferior também é conhecimento: saber o impossível evita procurar o milagre.",
-                  "practice": "Escolha a ordenação de um caso seu pelo tipo de chave, não pelo hábito.",
-                  "reflection": "Você ordena com o algoritmo certo para suas chaves ou com o padrão da biblioteca?"
+                  "t": "Divide-and-Conquer",
+                  "pt": "Divisão e conquista",
+                  "comment": "Recorrências e o teorema mestre: como analisar algoritmos que quebram o problema em subproblemas, resolvem recursivamente e combinam. Merge sort e multiplicação de matrizes de Strassen mostram o ganho de quebrar bem.",
+                  "teaching": "Quebrar o problema na proporção certa transforma custo quadrático em quase linear.",
+                  "practice": "Projeto grande dividido em frentes independentes, com combinação planejada, anda mais rápido que o esforço monolítico. O segredo está em onde cortar e como juntar.",
+                  "reflection": "Qual problema seu está sendo atacado inteiro, quando pedia divisão?"
                 },
                 {
                   "n": 5,
-                  "t": "Medians and Order Statistics",
-                  "pt": "Medianas e estatísticas de ordem",
-                  "comment": "Encontrar o k-ésimo menor sem ordenar tudo: seleção em tempo linear esperado e o algoritmo determinístico da mediana das medianas. O capítulo ensina que responder a pergunta certa — só a mediana — custa menos que resolver o problema inteiro.",
-                  "teaching": "Pergunta menor merece algoritmo menor: não ordene tudo para achar um elemento.",
-                  "practice": "Procure onde seu código ordena tudo só para pegar o maior, o menor ou a mediana.",
-                  "reflection": "Quantas ordenações completas suas respondem a uma pergunta pequena?"
+                  "t": "Probabilistic Analysis and Randomized Algorithms",
+                  "pt": "Análise probabilística e algoritmos aleatorizados",
+                  "comment": "Quando o acaso vira ferramenta: análise do caso médio assumindo distribuição da entrada e algoritmos que sorteiam decisões para escapar do pior caso. O problema da contratação ilustra como probabilidade muda a conta.",
+                  "teaching": "Aleatorizar a escolha pode transformar o pior caso de certeza em raridade.",
+                  "practice": "Auditoria por amostragem, rodízio de tarefas, sorteio de ordem: introduzir acaso controlado quebra padrões que o adversário — ou o hábito — explorava.",
+                  "reflection": "Onde a previsibilidade do seu processo está sendo explorada contra você?"
                 }
               ]
             },
             {
-              "name": "Estruturas de dados",
+              "name": "Parte II · Ordenação e estatísticas de ordem",
               "chapters": [
                 {
                   "n": 6,
-                  "t": "Elementary Data Structures and Hash Tables",
-                  "pt": "Estruturas elementares e tabelas hash",
-                  "comment": "Pilhas, filas, listas, árvores enraizadas — e a tabela hash, a estrutura que sustenta dicionários em toda linguagem: função de hash, encadeamento, endereçamento aberto e o custo médio constante que depende de boa distribuição.",
-                  "teaching": "Hash bom espalha; hash ruim concentra e devolve o custo quadrático.",
-                  "practice": "Confira a distribuição das chaves da sua tabela hash mais quente.",
-                  "reflection": "Suas chaves se espalham ou se amontoam nos mesmos baldes?"
+                  "t": "Heapsort",
+                  "pt": "Heapsort (ordenação por heap)",
+                  "comment": "O heap como estrutura: árvore quase completa guardada em vetor, com a propriedade de que o pai domina os filhos. Daí nascem a fila de prioridade e o heapsort — ordenação no lugar, em tempo n log n garantido.",
+                  "teaching": "Estrutura bem escolhida entrega ordenação e prioridade com a mesma peça.",
+                  "practice": "Fila de atendimento por urgência é um heap humano: quem é mais urgente sobe, sem reordenar todo mundo a cada chegada. Prioridade dinâmica pede estrutura, não lista refeita.",
+                  "reflection": "Onde você reordena tudo a cada chegada, quando bastava uma fila de prioridade?"
                 },
                 {
                   "n": 7,
-                  "t": "Binary Search Trees and Red-Black Trees",
-                  "pt": "Árvores de busca binária e rubro-negras",
-                  "comment": "Árvore de busca ordenada, suas operações e o risco de degenerar em lista; a árvore rubro-negra resolve com balanceamento por cores e rotações, garantindo altura logarítmica. É a estrutura por trás de mapas ordenados e índices.",
-                  "teaching": "Estrutura ordenada sem balanceamento vira lista disfarçada.",
-                  "practice": "Compare mapa ordenado e hash para uma busca sua que precisa de ordem ou faixa.",
-                  "reflection": "Sua busca precisa de ordem, faixa ou só de igualdade?"
+                  "t": "Quicksort",
+                  "pt": "Quicksort (ordenação rápida)",
+                  "comment": "Particionar em torno de um pivô e recursar dos dois lados: o algoritmo de ordenação mais usado na prática, rápido em média e frágil no pior caso — que a versão aleatorizada domestica. O capítulo analisa os dois destinos.",
+                  "teaching": "Quicksort vence pela constante pequena e perde quando o pivô é previsível: sorteie o pivô.",
+                  "practice": "Dividir um grupo pelo elemento do meio e tratar cada metade é estratégia que aparece em busca, negociação e triagem. O risco mora na divisão desequilibrada repetida.",
+                  "reflection": "Suas divisões de problema costumam sair equilibradas ou tortas sempre para o mesmo lado?"
                 },
                 {
                   "n": 8,
-                  "t": "Augmenting Data Structures",
-                  "pt": "Aumentando estruturas de dados",
-                  "comment": "Guardar informação extra nos nós para responder perguntas novas: estatística de ordem, intervalos sobrepostos. O capítulo ensina o método de aumentar estrutura conhecida em vez de inventar uma do zero — engenharia de estruturas com prova de custo.",
-                  "teaching": "Informação extra bem guardada transforma pergunta cara em passeio curto.",
-                  "practice": "Identifique uma pergunta repetida que um campo extra na estrutura responderia de imediato.",
-                  "reflection": "Que pergunta sua é recalculada porque a estrutura não guarda a resposta?"
+                  "t": "Sorting in Linear Time",
+                  "pt": "Ordenação em tempo linear",
+                  "comment": "Counting sort, radix sort e bucket sort quebram o limite n log n ao explorar a estrutura das chaves em vez de só compará-las — e a prova do limite inferior mostra por que comparação sozinha não passa daí.",
+                  "teaching": "Limite inferior vale para um modelo: mude o modelo, mude o limite.",
+                  "practice": "Quando a regra do jogo impõe um teto, a saída costuma estar em usar informação que a regra ignorava — categoria, faixa, formato. Conhecer o limite é o primeiro passo para contorná-lo legitimamente.",
+                  "reflection": "Qual teto você aceita sem perguntar a qual modelo ele pertence?"
+                },
+                {
+                  "n": 9,
+                  "t": "Medians and Order Statistics",
+                  "pt": "Medianas e estatísticas de ordem",
+                  "comment": "Achar o k-ésimo menor sem ordenar tudo: seleção em tempo linear esperado com pivô aleatório e o algoritmo determinístico das medianas das medianas, garantia teórica de tempo linear no pior caso.",
+                  "teaching": "Para achar o elemento certo, ordenar tudo é desperdício: selecione direto.",
+                  "practice": "Achar o cliente mediano, o preço do meio, o caso típico não exige classificar o universo inteiro. Pergunta precisa merece método preciso — e mais barato.",
+                  "reflection": "Onde você classifica tudo quando só precisava de um elemento?"
                 }
               ]
             },
             {
-              "name": "Projeto avançado e grafos",
+              "name": "Parte III · Estruturas de dados",
               "chapters": [
                 {
-                  "n": 9,
-                  "t": "Dynamic Programming and Greedy Algorithms",
-                  "pt": "Programação dinâmica e algoritmos gulosos",
-                  "comment": "Subproblemas sobrepostos e subestrutura ótima: programação dinâmica guarda respostas para não recalcular; o guloso escolhe o melhor local quando a prova permite. Corte de barras, mochila, Huffman — o capítulo que separa quem reconhece estrutura de quem força bruta.",
-                  "teaching": "Subproblema repetido pede memória; escolha local pede prova de que ela basta.",
-                  "practice": "Encontre uma recursão sua que recalcula o mesmo subproblema e guarde as respostas.",
-                  "reflection": "Seu algoritmo recalcula o que já respondeu mil vezes?"
-                },
-                {
                   "n": 10,
-                  "t": "Amortized Analysis, B-Trees and Data Structures for Disjoint Sets",
-                  "pt": "Análise amortizada, árvores B e conjuntos disjuntos",
-                  "comment": "Custo médio garantido ao longo da sequência, árvores B para disco e conjuntos disjuntos com compressão de caminho: três ideias que sustentam bancos de dados e algoritmos de grafos. A análise amortizada ensina a cobrar caro de vez em quando sem quebrar o orçamento.",
-                  "teaching": "Operação cara rara pode ser barata na média — se a análise provar.",
-                  "practice": "Identifique uma operação ocasionalmente cara do seu sistema e seu custo amortizado.",
-                  "reflection": "Seu custo é alto sempre ou só de vez em quando, com média boa?"
+                  "t": "Elementary Data Structures",
+                  "pt": "Estruturas de dados elementares",
+                  "comment": "Pilhas, filas, listas ligadas e árvores enraizadas: o vocabulário básico sobre o qual todo o resto se constrói, com ponteiros, sentinelas e a disciplina de representar estrutura com clareza.",
+                  "teaching": "Estrutura elementar bem dominada é o alfabeto: sem ela, o resto vira improviso.",
+                  "practice": "Pilha de tarefas, fila de atendimento, lista de contatos: escolher a estrutura certa para o padrão de acesso decide a facilidade de tudo o que vem depois.",
+                  "reflection": "Seu padrão de acesso é pilha, fila ou busca — e a estrutura escolhida combina com ele?"
                 },
                 {
                   "n": 11,
-                  "t": "Elementary Graph Algorithms and Minimum Spanning Trees",
-                  "pt": "Algoritmos elementares de grafos e árvores geradoras mínimas",
-                  "comment": "Busca em largura e profundidade, ordenação topológica, componentes fortemente conexos — e as árvores geradoras mínimas de Kruskal e Prim. Grafos são a língua comum de redes, dependências e mapas; este bloco dá o vocabulário e os primeiros algoritmos provados.",
-                  "teaching": "Dependência, rede e mapa são grafos: quem enxerga o grafo enxerga o algoritmo.",
-                  "practice": "Modele uma dependência do seu sistema como grafo e procure ciclos.",
-                  "reflection": "Que problema seu é um grafo disfarçado de lista de tarefas?"
+                  "t": "Hash Tables",
+                  "pt": "Tabelas hash",
+                  "comment": "Espalhar chaves por uma tabela com função hash e tratar colisões por encadeamento ou endereçamento aberto: acesso médio constante, o truque por trás de dicionários, caches e índices. O capítulo também mostra o ataque por colisão e a defesa com hash universal.",
+                  "teaching": "Hash troca ordem por velocidade: quem precisa de vizinhança ordenada deve procurar outra estrutura.",
+                  "practice": "Índice remissivo, escaninho por inicial, código de barras: acesso direto pela chave dispensa varrer o arquivo inteiro. O preço é não saber quem é o vizinho.",
+                  "reflection": "Onde você varre a lista inteira para achar o que um índice entregaria direto?"
                 },
                 {
                   "n": 12,
-                  "t": "Shortest Paths and Maximum Flow",
-                  "pt": "Caminhos mínimos e fluxo máximo",
-                  "comment": "Dijkstra, Bellman-Ford, Floyd-Warshall e os algoritmos de fluxo máximo com cortes mínimos: o coração algorítmico de rotas, redes e alocação. O capítulo mostra como a mesma ideia — relaxar arestas — resolve uma família inteira de problemas.",
-                  "teaching": "Relaxar arestas com método resolve rotas, custos e alocações.",
-                  "practice": "Modele um problema de rota ou custo seu como grafo ponderado e nomeie o algoritmo.",
-                  "reflection": "Seu problema de caminho está sendo resolvido por heurística sem necessidade?"
+                  "t": "Binary Search Trees",
+                  "pt": "Árvores binárias de busca",
+                  "comment": "A propriedade de busca — esquerda menor, direita maior — entrega busca, inserção, mínimo, sucessor e percurso ordenado, tudo proporcional à altura da árvore. O capítulo também expõe o calcanhar: árvore degenerada vira lista.",
+                  "teaching": "Árvore de busca é tão boa quanto sua altura: sem equilíbrio, vira fila disfarçada.",
+                  "practice": "Arquivo organizado por faixas, organograma de decisão, catálogo por categoria: a estrutura em árvore acelera a busca enquanto estiver equilibrada — e degrada em silêncio quando um lado pesa demais.",
+                  "reflection": "Qual estrutura sua degradou porque um lado cresceu e ninguém rebalanceou?"
+                },
+                {
+                  "n": 13,
+                  "t": "Red-Black Trees",
+                  "pt": "Árvores rubro-negras",
+                  "comment": "Colorir nós de vermelho e preto com regras que garantem altura logarítmica: rotações e recolorações mantêm a árvore equilibrada a cada inserção e remoção. É a estrutura por trás de mapas ordenados em bibliotecas reais.",
+                  "teaching": "Equilíbrio mantido por regra local dispensa reconstrução global: pequenas correções, garantia grande.",
+                  "practice": "Sistema que se corrige em doses pequenas a cada mudança não precisa de grande reforma periódica. Regra local bem desenhada mantém o todo saudável.",
+                  "reflection": "Onde uma correção pequena e frequente evitaria a grande reforma que você adia?"
+                },
+                {
+                  "n": 14,
+                  "t": "Augmenting Data Structures",
+                  "pt": "Aumentando estruturas de dados",
+                  "comment": "Enriquecer uma estrutura conhecida com informação extra mantida a cada operação: a árvore de intervalos e a estatística de ordem dinâmica mostram o método — escolher a base, guardar o dado certo em cada nó e provar que a manutenção custa pouco.",
+                  "teaching": "Estrutura conhecida mais um dado bem mantido vira estrutura nova, sem reinventar a base.",
+                  "practice": "Cadastro que já existe ganhando um campo calculado e mantido — total, prazo, status — responde perguntas novas sem sistema novo. O segredo é manter o campo a cada mudança.",
+                  "reflection": "Qual pergunta nova o seu cadastro responderia com um campo a mais, bem mantido?"
                 }
               ]
             },
             {
-              "name": "Tópicos selecionados",
+              "name": "Parte IV · Projeto e análise avançados",
               "chapters": [
                 {
-                  "n": 13,
-                  "t": "Multithreaded Algorithms, Matrix Operations and Linear Programming",
-                  "pt": "Algoritmos multithread, matrizes e programação linear",
-                  "comment": "Paralelismo com análise de trabalho e profundidade, multiplicação de matrizes e programação linear com o método simplex: tópicos que conectam algoritmos com computação paralela e otimização. O fio comum é modelar bem antes de calcular.",
-                  "teaching": "Paralelizar sem analisar trabalho e profundidade é só gastar núcleos.",
-                  "practice": "Separe, num cálculo seu, o que é trabalho total do que é caminho crítico.",
-                  "reflection": "Seu paralelismo acelera o caminho crítico ou só o resto?"
-                },
-                {
-                  "n": 14,
-                  "t": "Polynomials, Number Theory and String Matching",
-                  "pt": "Polinômios, teoria dos números e busca em textos",
-                  "comment": "FFT, aritmética modular, criptografia RSA e os algoritmos de busca em texto de Knuth-Morris-Pratt e Rabin-Karp: a matemática que sustenta segurança e busca moderna, apresentada com a mesma disciplina de prova do resto da obra.",
-                  "teaching": "Criptografia e busca rápida nascem de matemática bem aplicada, não de truque.",
-                  "practice": "Confira se sua busca em texto usa algoritmo linear ou comparação ingênua repetida.",
-                  "reflection": "Que parte do seu sistema depende de matemática que ninguém no time entende?"
-                },
-                {
                   "n": 15,
-                  "t": "Computational Geometry, NP-Completeness and Approximation",
-                  "pt": "Geometria computacional, NP-completude e aproximação",
-                  "comment": "O fechamento apresenta os limites: problemas NP-completos, como reconhecê-los, provar pertinência à classe e responder com algoritmos de aproximação com garantia. Saber que o problema é intratável muda a conversa de “otimize mais” para “aproxime com limite conhecido”.",
-                  "teaching": "Reconhecer o intratável é o primeiro passo para aproximar com garantia.",
-                  "practice": "Classifique um problema difícil seu: ele é NP-completo disfarçado de requisito?",
-                  "reflection": "Você procura solução exata para problema que pede aproximação honesta?"
+                  "t": "Dynamic Programming",
+                  "pt": "Programação dinâmica",
+                  "comment": "Subproblemas sobrepostos e subestrutura ótima: guardar a resposta de cada subproblema em tabela em vez de recalculá-la exponencialmente. Corte de hastes, multiplicação de matrizes e subsequência comum mais longa mostram o método.",
+                  "teaching": "Se o mesmo subproblema volta, guarde a resposta: memória é tempo comprado.",
+                  "practice": "Decisão que se repete com os mesmos dados — preço, rota, escala — merece tabela consultável, não recálculo heroico. Registrar o já resolvido é o que separa experiência de repetição.",
+                  "reflection": "Qual conta você refaz do zero toda vez, podendo guardar a resposta?"
+                },
+                {
+                  "n": 16,
+                  "t": "Greedy Algorithms",
+                  "pt": "Algoritmos gulosos",
+                  "comment": "Escolher sempre o melhor passo local pode ser ótimo global — quando o problema tem a propriedade da escolha gulosa. Seleção de atividades e códigos de Huffman mostram quando a ganância funciona e como provar que funciona.",
+                  "teaching": "Guloso só é ótimo com prova: sem a propriedade certa, é só pressa com boa fama.",
+                  "practice": "Atender primeiro o caso mais rápido, fechar a tarefa menor: às vezes maximiza o total, às vezes bloqueia o importante. A diferença está na estrutura do problema, não na intenção.",
+                  "reflection": "Onde a sua pressa de fechar o fácil está bloqueando o importante?"
+                },
+                {
+                  "n": 17,
+                  "t": "Amortized Analysis",
+                  "pt": "Análise amortizada",
+                  "comment": "Operação cara de vez em quando pode sair barata na média da sequência: métodos agregado, contábil e do potencial provam o custo amortizado de pilhas, contadores e tabelas dinâmicas que dobram de tamanho.",
+                  "teaching": "Julgue o custo pela sequência inteira, não pela operação mais cara isolada.",
+                  "practice": "Manutenção grande ocasional, compra de equipamento, reforma: o custo real aparece diluído no uso ao longo do tempo. Quem só olha o pico decide errado nos dois sentidos.",
+                  "reflection": "Qual custo você julga pelo pico, ignorando a sequência inteira?"
+                }
+              ]
+            },
+            {
+              "name": "Parte V · Estruturas de dados avançadas",
+              "chapters": [
+                {
+                  "n": 18,
+                  "t": "B-Trees",
+                  "pt": "Árvores B",
+                  "comment": "Árvores largas e baixas desenhadas para disco: cada nó guarda muitas chaves para minimizar acessos, e é assim que bancos de dados e sistemas de arquivos indexam bilhões de registros.",
+                  "teaching": "Estrutura boa respeita o custo do meio: quando acessar é caro, traga muito de cada vez.",
+                  "practice": "Arquivo físico, almoxarifado, biblioteca: quando ir buscar custa caro, organiza-se para trazer o máximo por viagem. O desenho segue o custo do acesso.",
+                  "reflection": "Onde você faz muitas viagens pequenas quando uma grande resolveria?"
+                },
+                {
+                  "n": 19,
+                  "t": "Fibonacci Heaps",
+                  "pt": "Heaps de Fibonacci",
+                  "comment": "Filas de prioridade com diminuição de chave quase gratuita, ao custo de uma estrutura complexa e preguiçosa que só organiza quando precisa. É a peça que acelera Dijkstra e Prim nas análises mais finas.",
+                  "teaching": "Preguiça bem desenhada — adiar a organização até ser necessária — pode ser a otimização.",
+                  "practice": "Arrumar tudo a cada chegada custa; acumular e organizar em lote, quando a consulta pede, costuma sair mais barato. Nem toda ordem precisa ser mantida o tempo todo.",
+                  "reflection": "O que você mantém organizado o tempo todo, quando bastava organizar na hora de usar?"
+                },
+                {
+                  "n": 20,
+                  "t": "van Emde Boas Trees",
+                  "pt": "Árvores de van Emde Boas",
+                  "comment": "Explorar o tamanho do universo de chaves para buscar em tempo duplamente logarítmico: a estrutura recursiva de van Emde Boas mostra como suposições sobre as chaves compram velocidade que a comparação sozinha não alcança.",
+                  "teaching": "Conhecer o universo das respostas possíveis é informação que acelera a busca.",
+                  "practice": "Faixa conhecida de valores — idade, CEP, código fechado — permite atalhos que a busca genérica não tem. Mapear o universo antes de procurar é metade do método.",
+                  "reflection": "Qual universo fechado você trata como se fosse infinito?"
+                },
+                {
+                  "n": 21,
+                  "t": "Data Structures for Disjoint Sets",
+                  "pt": "Estruturas para conjuntos disjuntos",
+                  "comment": "Union-find: manter grupos que se fundem e perguntar, quase em tempo constante, se dois elementos já estão no mesmo grupo — com compressão de caminho e união por posto. É a engrenagem de Kruskal e de problemas de conectividade.",
+                  "teaching": "Pergunta de pertencimento ao mesmo grupo merece estrutura própria, não busca repetida.",
+                  "practice": "Turmas que se fundem, empresas do mesmo grupo, pessoas ligadas por parentesco: saber rápido se dois já estão conectados evita retrabalho e ciclo. Grupo também é dado.",
+                  "reflection": "Onde você redescobre conexões que uma estrutura de grupos responderia na hora?"
+                }
+              ]
+            },
+            {
+              "name": "Parte VI · Algoritmos em grafos",
+              "chapters": [
+                {
+                  "n": 22,
+                  "t": "Elementary Graph Algorithms",
+                  "pt": "Algoritmos elementares em grafos",
+                  "comment": "Busca em largura e em profundidade: as duas travessias fundamentais que revelam distâncias, componentes, ordem topológica e componentes fortemente conexos. Quase todo algoritmo de grafo começa aqui.",
+                  "teaching": "Largura acha o mais perto; profundidade explora o caminho: escolha a travessia pela pergunta.",
+                  "practice": "Rede de contatos, dependências de tarefas, mapa de ruas: explorar por camadas ou por caminho fundo responde perguntas diferentes. Modelar como grafo já é metade da solução.",
+                  "reflection": "Qual problema seu é um grafo disfarçado de lista?"
+                },
+                {
+                  "n": 23,
+                  "t": "Minimum Spanning Trees",
+                  "pt": "Árvores geradoras mínimas",
+                  "comment": "Conectar todos os pontos pelo menor custo total: Kruskal, que cresce por arestas baratas, e Prim, que cresce a partir de um ponto — ambos sustentados pela propriedade do corte.",
+                  "teaching": "Conectar tudo pelo mínimo é problema com solução exata e rápida: não precisa de palpite.",
+                  "practice": "Rede de filiais, tubulação, cabeamento: ligar todos os pontos gastando o mínimo é pergunta clássica com método clássico. Antes de orçar no chute, modele o grafo.",
+                  "reflection": "Onde você conecta pontos por intuição, sem nunca ter calculado o mínimo?"
+                },
+                {
+                  "n": 24,
+                  "t": "Single-Source Shortest Paths",
+                  "pt": "Caminhos mais curtos de fonte única",
+                  "comment": "Dijkstra para pesos não negativos, Bellman-Ford para pesos negativos e o relaxamento como ideia central: melhorar estimativas de distância até nenhuma aresta poder melhorar mais nada.",
+                  "teaching": "Relaxar é melhorar a estimativa até estabilizar: muita otimização real tem essa forma.",
+                  "practice": "Rota com pedágios, prazo com dependências, custo acumulado: partir de uma estimativa e melhorar por trechos, até nada mais melhorar, é método que aparece em qualquer planejamento sério.",
+                  "reflection": "Suas estimativas melhoram por relaxamento ou ficam congeladas na primeira versão?"
+                },
+                {
+                  "n": 25,
+                  "t": "All-Pairs Shortest Paths",
+                  "pt": "Caminhos mais curtos entre todos os pares",
+                  "comment": "Floyd-Warshall e Johnson: distâncias entre todos os pares de vértices, com programação dinâmica sobre vértices intermediários e repesagem para domar pesos negativos.",
+                  "teaching": "Quando a pergunta é sobre todos os pares, a resposta se constrói uma vez e se consulta sempre.",
+                  "practice": "Tabela de distâncias entre cidades, prazos entre etapas, custos entre filiais: pré-calcular o mapa completo paga quando a consulta se repete. Mapa pronto vence cálculo repetido.",
+                  "reflection": "Qual consulta repetida merecia uma tabela pré-calculada?"
+                },
+                {
+                  "n": 26,
+                  "t": "Maximum Flow",
+                  "pt": "Fluxo máximo",
+                  "comment": "Quanto pode fluir da fonte ao destino respeitando capacidades: Ford-Fulkerson, caminhos aumentantes, cortes mínimos e a dualidade fluxo-corte — com aplicações de emparelhamento a alocação.",
+                  "teaching": "O gargalo do sistema é um corte: ache o corte mínimo e você achou onde investir.",
+                  "practice": "Capacidade de atendimento, vazão de processo, banda de rede: o limite real mora no corte mais estreito, não na soma das partes. Alargar fora do gargalo não muda o fluxo.",
+                  "reflection": "Qual é o corte mínimo do seu processo — e você está investindo nele ou fora dele?"
+                }
+              ]
+            },
+            {
+              "name": "Parte VII · Tópicos selecionados",
+              "chapters": [
+                {
+                  "n": 27,
+                  "t": "Multithreaded Algorithms",
+                  "pt": "Algoritmos multithread",
+                  "comment": "Paralelismo com modelo: trabalho e extensão (span) medem o ganho possível ao dividir a computação entre processadores, e o escalonamento guloso prova estar perto do ótimo.",
+                  "teaching": "Paralelizar só ajuda até o limite da parte sequencial: meça trabalho e caminho crítico.",
+                  "practice": "Equipe maior nem sempre entrega mais rápido: a parte que só pode ser feita em sequência manda no prazo. Antes de adicionar gente, ache o caminho crítico.",
+                  "reflection": "Qual parte sequencial limita o ganho de adicionar mais gente ao seu projeto?"
+                },
+                {
+                  "n": 28,
+                  "t": "Matrix Operations",
+                  "pt": "Operações com matrizes",
+                  "comment": "Multiplicação de matrizes, sistemas lineares e inversão: o capítulo conecta álgebra linear a algoritmos, mostrando custos, estabilidade numérica e por que matriz é a linguagem de grafos, dados e aprendizado de máquina.",
+                  "teaching": "Matriz é a linguagem em que dados, grafos e transformações conversam.",
+                  "practice": "Planilha de custos, tabela de distâncias, notas por aluno: pensar em matriz revela operações inteiras de uma vez, em vez de célula por célula. A representação certa encurta o raciocínio.",
+                  "reflection": "Onde você opera célula por célula o que uma visão de matriz resolveria de uma vez?"
+                },
+                {
+                  "n": 29,
+                  "t": "Linear Programming",
+                  "pt": "Programação linear",
+                  "comment": "Otimizar objetivo linear sob restrições lineares: forma padrão, simplex e dualidade — a ferramenta por trás de alocação de recursos, dieta, transporte e metade da pesquisa operacional.",
+                  "teaching": "Recurso escasso com objetivo claro é programação linear disfarçada: modele e otimize.",
+                  "practice": "Orçamento, escala de equipe, mistura de produtos: quando tudo é proporcional e há um objetivo, existe ótimo calculável. Decidir no palpite o que tem solução exata é desperdício.",
+                  "reflection": "Qual alocação sua tem objetivo e restrições claros — e ainda é decidida no palpite?"
+                },
+                {
+                  "n": 30,
+                  "t": "Polynomials and the FFT",
+                  "pt": "Polinômios e a FFT",
+                  "comment": "Multiplicar polinômios rápido com a transformada rápida de Fourier: avaliar em pontos especiais, multiplicar ponto a ponto e interpolar de volta — o truque que acelera processamento de sinais e multiplicação de números grandes.",
+                  "teaching": "Mudar de representação pode transformar operação cara em barata: avalie, opere, volte.",
+                  "practice": "Converter o problema para o domínio onde ele fica simples — e voltar com a resposta — é estratégia geral: orçamento em outra moeda, mapa em outra escala, conta em outra base.",
+                  "reflection": "Em qual domínio o seu problema difícil ficaria simples?"
+                },
+                {
+                  "n": 31,
+                  "t": "Number-Theoretic Algorithms",
+                  "pt": "Algoritmos de teoria dos números",
+                  "comment": "MDC, aritmética modular, teste de primalidade e RSA: a teoria dos números como fundamento da criptografia moderna, com algoritmos eficientes para o que parecia matemática pura.",
+                  "teaching": "Matemática “pura” de ontem é a fechadura de hoje: fundamento rende de forma imprevisível.",
+                  "practice": "Estudar base sem aplicação imediata parece luxo até virar a única saída. Quem só aprende a ferramenta do momento fica refém da próxima virada.",
+                  "reflection": "Qual fundamento você adia estudar porque “não tem uso” — ainda?"
+                },
+                {
+                  "n": 32,
+                  "t": "String Matching",
+                  "pt": "Busca em textos (string matching)",
+                  "comment": "Achar um padrão num texto sem reler tudo: autômatos, Knuth-Morris-Pratt e Rabin-Karp mostram como pré-processar o padrão para nunca voltar atrás no texto.",
+                  "teaching": "Pré-processar a pergunta acelera todas as buscas seguintes.",
+                  "practice": "Procurar termo em arquivo, padrão em relatório, nome em lista: preparar o critério uma vez e varrer sem retroceder é o que separa busca profissional de caça manual.",
+                  "reflection": "Qual busca repetida você faz sem nenhum pré-processamento?"
+                },
+                {
+                  "n": 33,
+                  "t": "Computational Geometry",
+                  "pt": "Geometria computacional",
+                  "comment": "Fecho convexo, segmentos que se cruzam e par de pontos mais próximo: algoritmos geométricos com varredura e divisão e conquista, base de mapas, robótica e computação gráfica.",
+                  "teaching": "Geometria vira algoritmo quando a pergunta espacial ganha método e prova.",
+                  "practice": "Terreno, rota, área de cobertura, ponto mais próximo: pergunta espacial bem formulada tem método exato. Medir no olho o que se calcula é fonte de erro caro.",
+                  "reflection": "Qual decisão espacial sua é tomada no olho, podendo ser calculada?"
+                },
+                {
+                  "n": 34,
+                  "t": "NP-Completeness",
+                  "pt": "NP-completude",
+                  "comment": "A fronteira do tratável: P, NP, reduções e os problemas completos para os quais ninguém conhece algoritmo rápido — e provavelmente não existe. Saber reconhecer um deles poupa anos de busca pelo impossível.",
+                  "teaching": "Reconhecer problema intratável é libertação: pare de procurar o ótimo e desenhe a aproximação.",
+                  "practice": "Escala perfeita, rota perfeita, alocação perfeita: alguns problemas não têm solução ótima calculável em tempo útil. Quem reconhece isso entrega o bom; quem não reconhece, promete o impossível.",
+                  "reflection": "Qual “solução perfeita” você persegue que talvez seja intratável por natureza?"
+                },
+                {
+                  "n": 35,
+                  "t": "Approximation Algorithms",
+                  "pt": "Algoritmos de aproximação",
+                  "comment": "Quando o ótimo é intratável, garanta uma fração provada dele: cobertura de vértices, caixeiro-viajante e escalonamento com razões de aproximação demonstradas — o bom com certificado, em vez do perfeito inalcançável.",
+                  "teaching": "Aproximação com garantia provada vale mais que ótimo prometido sem prazo.",
+                  "practice": "Entregar 90% do ideal hoje, com margem conhecida, costuma valer mais que perseguir 100% sem data. O certificado da margem é o que torna a troca honesta.",
+                  "reflection": "Onde você poderia entregar o bom com margem conhecida, em vez de esperar o perfeito?"
                 }
               ]
             }
@@ -7959,30 +8611,84 @@
               "chapters": [
                 {
                   "n": 1,
-                  "t": "The Characters of the Story and Attention and Effort",
-                  "pt": "Os personagens da história, atenção e esforço",
-                  "comment": "Sistema 1 propõe, Sistema 2 dispõe — quando dispõe: o preguiçoso controlador aceita a primeira história plausível e economiza esforço. Atenção é recurso escasso, e tarefas que competem por ela se atrapalham de forma mensurável, como no teste do gorila invisível.",
-                  "teaching": "A mente economiza esforço aceitando a primeira história plausível.",
-                  "practice": "Na próxima decisão rápida, pergunte que história seu Sistema 1 contou e o que ela omitiu.",
-                  "reflection": "Que certeza sua é só a primeira história que apareceu?"
+                  "t": "The Characters of the Story",
+                  "pt": "Os personagens da história",
+                  "comment": "Kahneman apresenta os protagonistas: o Sistema 1, rápido, intuitivo e sempre ligado, e o Sistema 2, lento, esforçado e preguiçoso. Quase tudo o que pensamos nasce do primeiro; o segundo entra quando chamado — e cobra energia por isso.",
+                  "teaching": "Você não é um pensador só: é uma intuição rápida supervisionada, mal, por um revisor preguiçoso.",
+                  "practice": "Primeira impressão de pessoa, preço, notícia: quem responde primeiro é o Sistema 1. Saber disso não o desliga, mas permite chamar o revisor nas decisões que importam.",
+                  "reflection": "Qual decisão recente sua foi só do Sistema 1, disfarçada de análise?"
                 },
                 {
                   "n": 2,
-                  "t": "The Lazy Controller, Associative Machine and Cognitive Ease",
-                  "pt": "O controlador preguiçoso, a máquina associativa e a facilidade cognitiva",
-                  "comment": "Associações disparam em cascata e o que é fácil de processar parece verdadeiro, familiar e bom: facilidade cognitiva vira ilusão de verdade. Repetição, rima e fonte legível aumentam a crença sem aumentar a evidência — terreno fértil para propaganda e autoengano.",
-                  "teaching": "Fácil de ler não é verdadeiro: facilidade vira ilusão de verdade.",
-                  "practice": "Desconfie de uma frase que você acredita porque já ouviu muitas vezes.",
-                  "reflection": "Que crença sua é só repetição bem embalada?"
+                  "t": "Attention and Effort",
+                  "pt": "Atenção e esforço",
+                  "comment": "Atenção é orçamento: tarefas do Sistema 2 competem por um recurso limitado, e esforço mental tem custo mensurável — pupila dilata, desempenho cai, a pessoa evita pensar. Quem projeta decisões precisa respeitar esse orçamento.",
+                  "teaching": "Pensar cansa de verdade: decisão importante pede atenção descansada, não sobra de energia.",
+                  "practice": "Reunião longa, formulário complexo, escolha difícil no fim do dia: a qualidade cai porque o orçamento acabou. Agendar o importante para quando há atenção é gestão, não frescura.",
+                  "reflection": "O que você decide sistematicamente com a atenção já esgotada?"
                 },
                 {
                   "n": 3,
-                  "t": "Norms, Surprises, Causes, Intuitions and Formulas",
-                  "pt": "Normas, surpresas, causas, intuições e fórmulas",
-                  "comment": "A mente constrói normas, estranha desvios e inventa causas com facilidade — inclusive onde só há acaso. E quando intuição de especialista compete com fórmula simples, a fórmula costuma vencer: até especialistas são inconsistentes consigo mesmos.",
-                  "teaching": "Inventamos causas onde só há acaso; fórmula simples vence intuição inconsistente.",
-                  "practice": "Compare uma decisão intuitiva sua com o que uma regra simples decidiria.",
-                  "reflection": "Onde sua intuição de especialista é só inconsistência com confiança?"
+                  "t": "The Lazy Controller",
+                  "pt": "O controlador preguiçoso",
+                  "comment": "O Sistema 2 é o controlador que deveria vigiar o Sistema 1 — mas é preguiçoso e endossa a intuição sem conferir. Esgotamento do ego, com ressalvas posteriores da literatura, ilustra como autocontrole e pensamento disputam o mesmo tanque.",
+                  "teaching": "O revisor interno endossa quase tudo: desconfie da primeira resposta quando o custo do erro é alto.",
+                  "practice": "Assinar sem ler, aprovar sem conferir, concordar para encerrar: o controlador preguiçoso aparece onde há cansaço e pressa. Criar pausa obrigatória antes do sim importante é defesa simples.",
+                  "reflection": "Onde o seu controlador preguiçoso assina sem conferir?"
+                },
+                {
+                  "n": 4,
+                  "t": "The Associative Machine",
+                  "pt": "A máquina associativa",
+                  "comment": "Ideias chamam ideias: priming mostra que palavras, imagens e contextos ativam associações que inclinam julgamento e comportamento sem consciência. O Sistema 1 constrói coerência associativa antes de qualquer análise.",
+                  "teaching": "O contexto em que você decide já decidiu metade: associação precede argumento.",
+                  "practice": "Ambiente, ordem das opções, palavras do formulário: tudo prepara a resposta. Quem desenha o contexto influencia a decisão — inclusive quando o contexto é você mesmo se preparando.",
+                  "reflection": "Que associações o seu ambiente de decisão está ativando sem você perceber?"
+                },
+                {
+                  "n": 5,
+                  "t": "Cognitive Ease",
+                  "pt": "Facilidade cognitiva",
+                  "comment": "O que é fácil de processar parece verdadeiro, bom e familiar: fonte legível, frase rimada, repetição. A facilidade cognitiva é um sinal que o Sistema 1 lê como verdade — e que pode ser fabricado.",
+                  "teaching": "Fluência não é evidência: o que soa fácil parece certo, mesmo quando não é.",
+                  "practice": "Propaganda, boato repetido, apresentação bonita: a facilidade de consumir vira sensação de verdade. Separar “entendi fácil” de “é verdade” é higiene mental básica.",
+                  "reflection": "O que você acredita porque ouviu muitas vezes, não porque conferiu?"
+                },
+                {
+                  "n": 6,
+                  "t": "Norms, Surprises, and Causes",
+                  "pt": "Normas, surpresas e causas",
+                  "comment": "O Sistema 1 mantém um modelo do mundo normal e reage ao que foge dele, atribuindo causas e intenções automaticamente — até a objetos. Surpresa revela a norma que você nem sabia que tinha.",
+                  "teaching": "Sua surpresa denuncia seu modelo: o que espanta mostra o que você assumia sem saber.",
+                  "practice": "Estranhar um comportamento, um preço, um resultado é informação sobre a sua expectativa. Antes de julgar o fato, vale nomear a norma que ele violou — às vezes a norma é que está errada.",
+                  "reflection": "O que te surpreendeu ultimamente — e qual norma sua isso revelou?"
+                },
+                {
+                  "n": 7,
+                  "t": "A Machine for Jumping to Conclusions",
+                  "pt": "Uma máquina de tirar conclusões precipitadas",
+                  "comment": "WYSIATI — o que você vê é tudo o que há: o Sistema 1 constrói a melhor história com a evidência disponível e ignora a que falta. Confiança nasce da coerência da história, não da quantidade de prova.",
+                  "teaching": "Confiança mede coerência da história, não qualidade da evidência: pergunte o que está faltando.",
+                  "practice": "Currículo, notícia, relato de reunião: julgamos pelo que foi mostrado e esquecemos o que não foi. Listar a evidência ausente antes de decidir é o antídoto do WYSIATI.",
+                  "reflection": "Na sua última decisão confiante, qual evidência estava faltando?"
+                },
+                {
+                  "n": 8,
+                  "t": "How Judgments Happen",
+                  "pt": "Como os julgamentos acontecem",
+                  "comment": "Avaliações básicas — gostar, temer, achar típico — acontecem automaticamente e depois são substituídas nas perguntas difíceis. Intensidade também se traduz: o Sistema 1 casa magnitudes entre dimensões diferentes sem pedir licença.",
+                  "teaching": "Julgamento difícil costuma ser julgamento fácil disfarçado: confira qual pergunta você respondeu.",
+                  "practice": "“Ele é bom para o cargo?” vira “gostei dele?” sem percebermos. Nomear a pergunta original e a substituída, lado a lado, expõe a troca.",
+                  "reflection": "Qual pergunta difícil você respondeu com uma fácil, recentemente?"
+                },
+                {
+                  "n": 9,
+                  "t": "Answering an Easier Question",
+                  "pt": "Respondendo a uma pergunta mais fácil",
+                  "comment": "Substituição e heurísticas em ação: diante da pergunta-alvo difícil, respondemos à pergunta heurística fácil e nem percebemos a troca. É o mecanismo-mãe de muitos vieses dos capítulos seguintes.",
+                  "teaching": "Se a resposta veio fácil demais para a pergunta feita, provavelmente a pergunta trocou.",
+                  "practice": "Satisfação com a vida vira humor de hoje; risco vira medo sentido. Desconfiar da resposta instantânea a pergunta complexa é o primeiro sinal de Sistema 2 acordando.",
+                  "reflection": "Qual resposta instantânea sua merece ser refeita com a pergunta original?"
                 }
               ]
             },
@@ -7990,31 +8696,85 @@
               "name": "Parte II · Heurísticas e vieses",
               "chapters": [
                 {
-                  "n": 4,
-                  "t": "The Law of Small Numbers and Anchoring",
-                  "pt": "A lei dos pequenos números e a ancoragem",
-                  "comment": "Amostras pequenas parecem representativas e geram histórias convincentes sobre o acaso; e qualquer número apresentado antes ancora a estimativa seguinte, mesmo sendo absurdo. Dois vieses que contaminam pesquisa, negociação e manchete todos os dias.",
-                  "teaching": "Amostra pequena conta história grande; número inicial ancora o juízo.",
-                  "practice": "Antes de concluir de poucos casos, pergunte o tamanho da amostra e a variação esperada.",
-                  "reflection": "Que conclusão sua nasceu de três exemplos e uma boa história?"
+                  "n": 10,
+                  "t": "The Law of Small Numbers",
+                  "pt": "A lei dos pequenos números",
+                  "comment": "Amostras pequenas produzem extremos e nós as tratamos como representativas: a lei dos grandes números é ignorada pelo Sistema 1, que vê padrão onde há ruído. Estudos pequenos “surpreendentes” são, em geral, só pequenos.",
+                  "teaching": "Amostra pequena grita; amostra grande fala: desconfie do extremo vindo de poucos casos.",
+                  "practice": "Três clientes reclamaram, dois casos deram certo: concluir daí é a lei dos pequenos números em ação. Antes de mudar a política, pergunte quantos casos sustentam a conclusão.",
+                  "reflection": "Qual conclusão sua repousa sobre meia dúzia de casos?"
                 },
                 {
-                  "n": 5,
-                  "t": "Availability, Representativeness and Regression",
-                  "pt": "Disponibilidade, representatividade e regressão",
-                  "comment": "Julgamos probabilidade pelo que vem fácil à mente, semelhança pelo estereótipo e esquecemos a regressão à média: desempenho extremo tende a voltar ao normal, com ou sem bronca. É o trio que explica medo desproporcional, diagnóstico apressado e elogio que “piora” o próximo desempenho.",
-                  "teaching": "O que vem fácil à mente não é o que é provável; extremo regressa à média.",
-                  "practice": "Compare um medo seu com a frequência real do evento temido.",
-                  "reflection": "Seu medo segue a estatística ou a manchete mais recente?"
+                  "n": 11,
+                  "t": "Anchors",
+                  "pt": "Âncoras",
+                  "comment": "Um número qualquer na mesa — preço inicial, primeira oferta, estimativa do outro — puxa o julgamento para perto dele, mesmo quando é irrelevante. Ajustar a partir da âncora é sempre insuficiente.",
+                  "teaching": "Quem fala o primeiro número ancora a conversa: chegue com a sua referência antes.",
+                  "practice": "Negociação salarial, orçamento, prazo: a primeira cifra vira centro gravitacional. Preparar a própria estimativa antes de ouvir a do outro é a defesa prática.",
+                  "reflection": "Em qual negociação você entrou sem número próprio e saiu ancorado no alheio?"
                 },
                 {
-                  "n": 6,
-                  "t": "Taming Intuitive Predictions and the Planning Fallacy",
-                  "pt": "Domando previsões intuitivas e a falácia do planejamento",
-                  "comment": "Previsões intuitivas ignoram a taxa-base e o tempo real das coisas: projetos atrasam porque planejamos pelo cenário interno, não pela história de projetos parecidos. O antídoto é a visão de fora — começar pela classe de referência, não pelo entusiasmo.",
-                  "teaching": "Plano otimista ignora a história: estime pela classe de referência.",
-                  "practice": "Estime seu próximo projeto pelo tempo real dos três últimos parecidos.",
-                  "reflection": "Seu prazo nasceu do plano ou da história?"
+                  "n": 12,
+                  "t": "The Science of Availability",
+                  "pt": "A ciência da disponibilidade",
+                  "comment": "Julgamos frequência e probabilidade pela facilidade de lembrar exemplos: o que vem fácil à mente parece comum. Mídia, vivência recente e emoção inflam a disponibilidade e distorcem o risco percebido.",
+                  "teaching": "Fácil de lembrar não é frequente: disponibilidade mede memória, não mundo.",
+                  "practice": "Acidente de avião assusta mais que o trajeto de carro diário porque um vira notícia e o outro, rotina. Conferir a taxa real antes de temer é o corretivo.",
+                  "reflection": "Qual risco você superestima porque ele é fácil de imaginar?"
+                },
+                {
+                  "n": 13,
+                  "t": "Availability, Emotion, and Risk",
+                  "pt": "Disponibilidade, emoção e risco",
+                  "comment": "Risco percebido é governado por emoção e disponibilidade, não por estatística: especialistas e público divergem porque um calcula e o outro sente. Políticas públicas nascem dessa tensão.",
+                  "teaching": "Medo mede imaginabilidade, não probabilidade: separe os dois antes de decidir.",
+                  "practice": "Investimento, saúde, segurança: decidir pelo medo sentido sem olhar a taxa real cobra caro nos dois sentidos — pânico desnecessário e descuido com o risco silencioso.",
+                  "reflection": "Onde o medo sentido está decidindo no lugar da taxa real?"
+                },
+                {
+                  "n": 14,
+                  "t": "Tom W's Specialty",
+                  "pt": "A especialidade de Tom W",
+                  "comment": "Representatividade: julgamos probabilidade pela semelhança com o estereótipo e ignoramos a taxa-base. Tom W “parece” cientista da computação, e a semelhança vence a estatística de quantos há em cada área.",
+                  "teaching": "Parecer não é ser provável: sem taxa-base, semelhança vira armadilha.",
+                  "practice": "Candidato que “tem cara” do cargo, negócio que “parece” promissor: perguntar quantos parecidos deram certo antes é a pergunta que a representatividade pula.",
+                  "reflection": "Onde a semelhança com o estereótipo está substituindo a taxa-base no seu julgamento?"
+                },
+                {
+                  "n": 15,
+                  "t": "Linda: Less Is More",
+                  "pt": "Linda: menos é mais",
+                  "comment": "A falácia da conjunção: “Linda é caixa de banco e feminista” parece mais provável que só “caixa de banco”, embora conjunção nunca possa ser mais provável que cada parte. Coerência da história vence lógica da probabilidade.",
+                  "teaching": "Detalhe que combina com a história não aumenta probabilidade: conjunção sempre reduz.",
+                  "practice": "Cenário detalhado e coerente parece mais provável que o genérico — em previsão, diagnóstico e plano. Desconfie da história boa demais: ela é menos provável, não mais.",
+                  "reflection": "Qual cenário detalhado você achou provável justamente por ser bem contado?"
+                },
+                {
+                  "n": 16,
+                  "t": "Causes Trump Statistics",
+                  "pt": "Causas vencem estatísticas",
+                  "comment": "Explicação causal concreta vence taxa-base abstrata na nossa cabeça: aceitamos a estatística quando ela vem com história causal, e a ignoramos quando é só número. A mente prefere causa a frequência.",
+                  "teaching": "Número sem história é ignorado; história sem número convence demais.",
+                  "practice": "Para mudar comportamento — seu ou da equipe — ligue a estatística a uma causa concreta e próxima. E, ao ouvir uma história convincente, peça o número que a sustenta.",
+                  "reflection": "Qual estatística importante você ignora porque ela não tem história?"
+                },
+                {
+                  "n": 17,
+                  "t": "Regression to the Mean",
+                  "pt": "Regressão à média",
+                  "comment": "Desempenho extremo tende a voltar à média na medição seguinte, sem nenhuma causa especial. Ignorar isso faz elogio parecer que piora e punição parecer que funciona — a ilusão clássica de instrutores e gestores.",
+                  "teaching": "Depois do extremo, vem a média: não credite nem culpe quem estava por perto.",
+                  "practice": "Mês recorde seguido de mês normal, aluno brilhante que “piora” após elogio: regressão explica sem vilão. Avaliar intervenção exige comparar com a média esperada, não com o pico.",
+                  "reflection": "Qual “efeito” você atribuiu a alguém que era só regressão à média?"
+                },
+                {
+                  "n": 18,
+                  "t": "Taming Intuitive Predictions",
+                  "pt": "Domando previsões intuitivas",
+                  "comment": "Previsão intuitiva ignora regressão e taxa-base, projetando a evidência atual sem desconto. Kahneman propõe o corretivo: partir da média da classe de referência e ajustar só o quanto a evidência justifica.",
+                  "teaching": "Previsão boa começa na média da classe e ajusta pouco: intuição ajusta demais.",
+                  "practice": "Prazo, orçamento, desempenho de contratação: comece pelo histórico de casos parecidos e só então ajuste pelo caso concreto. É o antídoto contra otimismo de planejamento.",
+                  "reflection": "Sua última previsão partiu da média histórica ou da intuição do caso?"
                 }
               ]
             },
@@ -8022,31 +8782,58 @@
               "name": "Parte III · Excesso de confiança",
               "chapters": [
                 {
-                  "n": 7,
-                  "t": "The Illusion of Understanding and Validity",
-                  "pt": "A ilusão de compreensão e de validade",
-                  "comment": "Depois que acontece, tudo parece óbvio: o viés retrospectivo reescreve o passado como previsível e infla nossa confiança no futuro. E especialistas com narrativas coerentes parecem válidos mesmo quando preveem mal — coerência não é acurácia.",
-                  "teaching": "“Eu sabia” depois do fato é memória reescrita, não previsão.",
-                  "practice": "Registre uma previsão sua com data e confira depois, sem editar a memória.",
-                  "reflection": "Que “eu sabia” seu nunca foi escrito antes?"
+                  "n": 19,
+                  "t": "The Illusion of Understanding",
+                  "pt": "A ilusão de compreensão",
+                  "comment": "Histórias coerentes sobre o passado criam a sensação de que entendemos — e de que preveríamos. Viés de retrospectiva faz o acontecido parecer inevitável e apaga o papel do acaso.",
+                  "teaching": "Entender depois não é prever antes: retrospectiva coerente infla a confiança.",
+                  "practice": "Após o resultado, todo mundo “sabia”. Registrar previsões antes do fato é o único antídoto honesto contra a ilusão de compreensão — em investimento, projeto e esporte.",
+                  "reflection": "O que você “sabia desde o início” sem ter registrado antes?"
                 },
                 {
-                  "n": 8,
-                  "t": "Intuitions vs. Formulas and Expert Intuition",
-                  "pt": "Intuições contra fórmulas e intuição de especialista",
-                  "comment": "Quando confiar na intuição? Em ambientes regulares, com feedback rápido e muita prática — xadrez, enfermagem, bombeiros. Fora disso, intuição confiante é só Sistema 1 sem freio. Kahneman e Klein concordam nos critérios, discordando de quase todo o resto.",
-                  "teaching": "Intuição confiável pede ambiente regular, prática longa e feedback rápido.",
-                  "practice": "Avalie uma intuição sua pelos três critérios antes de segui-la.",
-                  "reflection": "Sua intuição treinou com feedback ou só com repetição sem correção?"
+                  "n": 20,
+                  "t": "The Illusion of Validity",
+                  "pt": "A ilusão de validade",
+                  "comment": "Confiança subjetiva não mede acurácia: julgamentos coerentes parecem válidos mesmo quando o ambiente não permite previsão. A confiança dos especialistas sobrevive ao próprio histórico de erro.",
+                  "teaching": "Confiança sentida não é evidência de acerto: cobre o histórico, não a convicção.",
+                  "practice": "Consultor, analista, você mesmo: antes de confiar numa previsão, peça o registro de acertos passados em situações parecidas. Convicção sem histórico é teatro.",
+                  "reflection": "De quem você aceita previsão confiante sem nunca ter visto o histórico?"
                 },
                 {
-                  "n": 9,
-                  "t": "The Outside View and the Engine of Capitalism",
-                  "pt": "A visão de fora e o motor do capitalismo",
-                  "comment": "Excesso de confiança move empreendedores e investidores a arriscar — e a perder em média, enquanto a economia colhe os acertos. O pré-mortem é a técnica de Kahneman para furar a bolha: imaginar o fracasso e explicar, antes de aprovar o plano.",
-                  "teaching": "Pré-mortem: imagine o fracasso e explique-o antes de aprovar o plano.",
-                  "practice": "Faça um pré-mortem de dez minutos do seu próximo projeto importante.",
-                  "reflection": "Que fracasso seu plano atual se recusa a imaginar?"
+                  "n": 21,
+                  "t": "Intuitions vs. Formulas",
+                  "pt": "Intuições contra fórmulas",
+                  "comment": "Em domínios com alguma regularidade, fórmula simples com poucos fatores vence o julgamento clínico de especialistas — repetidamente. O especialista perde para o próprio modelo quando o modelo é aplicado sem exceção.",
+                  "teaching": "Fórmula simples aplicada sempre vence intuição brilhante aplicada às vezes.",
+                  "practice": "Triagem, crédito, seleção: checklist com pesos fixos costuma superar a avaliação caso a caso. Reserve a intuição para onde a fórmula não enxerga — e prove que ela enxerga.",
+                  "reflection": "Onde um checklist simples venceria o seu julgamento caso a caso?"
+                },
+                {
+                  "n": 22,
+                  "t": "Expert Intuition: When Can We Trust It?",
+                  "pt": "Intuição de especialista: quando confiar?",
+                  "comment": "Intuição confiável exige ambiente regular e oportunidade de aprender com feedback rápido e claro — xadrez e bombeiros, sim; bolsa e política, não. Sem essas condições, intuição é só confiança sem fundamento.",
+                  "teaching": "Confie na intuição onde há regularidade e feedback; fora daí, ela é palpite com sotaque de certeza.",
+                  "practice": "Antes de seguir o “faro” — seu ou alheio — pergunte: o ambiente tem padrão estável? O feedback é rápido e inequívoco? Se não, trate como hipótese, não como saber.",
+                  "reflection": "Seu faro mais confiável atua em ambiente regular com feedback claro?"
+                },
+                {
+                  "n": 23,
+                  "t": "The Outside View",
+                  "pt": "A visão de fora",
+                  "comment": "Visão de dentro planeja pelo caso; visão de fora olha a classe de casos parecidos e sua distribuição de resultados. Projetos estouram prazo e orçamento porque a visão de dentro vence sempre que ninguém impõe a de fora.",
+                  "teaching": "Planeje pela classe de referência, não pela história do seu caso.",
+                  "practice": "Antes de aprovar prazo ou orçamento, pergunte como projetos parecidos terminaram — não como este deveria terminar. A estatística da classe é o freio do otimismo.",
+                  "reflection": "Seu plano atual sobreviveria à comparação com a classe de casos parecidos?"
+                },
+                {
+                  "n": 24,
+                  "t": "The Engine of Capitalism",
+                  "pt": "O motor do capitalismo",
+                  "comment": "Otimismo excessivo move empreendedores e investidores a arriscar além do razoável — e, paradoxalmente, faz a economia andar. O capítulo separa otimismo útil de ilusão de controle e mostra o custo de cada um.",
+                  "teaching": "Otimismo constrói e cobra: o mesmo viés que funda empresas quebra investidores.",
+                  "practice": "Empreender pede otimismo; dimensionar a aposta pede frieza. Separe os dois momentos: sonhe grande na visão, calcule pequeno na exposição.",
+                  "reflection": "Onde o seu otimismo está dimensionando a aposta, em vez de só inspirar a visão?"
                 }
               ]
             },
@@ -8054,31 +8841,94 @@
               "name": "Parte IV · Escolhas",
               "chapters": [
                 {
-                  "n": 10,
-                  "t": "Bernoulli's Errors and Prospect Theory",
-                  "pt": "Os erros de Bernoulli e a teoria da perspectiva",
-                  "comment": "Não avaliamos riqueza final, avaliamos ganhos e perdas a partir de um ponto de referência — e perdas doem cerca do dobro dos ganhos equivalentes. A teoria da perspectiva, Nobel de Kahneman, descreve a escolha real melhor que a utilidade clássica.",
-                  "teaching": "Perda dói o dobro do ganho: decidimos a partir de referências, não de absolutos.",
-                  "practice": "Observe uma decisão sua mudando conforme o ponto de referência muda.",
-                  "reflection": "Que perda você evita a qualquer custo, mesmo pagando mais caro?"
+                  "n": 25,
+                  "t": "Bernoulli's Errors",
+                  "pt": "Os erros de Bernoulli",
+                  "comment": "A teoria clássica da utilidade ignora o ponto de referência: valor psicológico depende de onde você está, não só de onde chega. É a falha que a teoria da perspectiva vem corrigir.",
+                  "teaching": "Valor é relativo ao ponto de partida: a mesma quantia muda de sentido conforme a referência.",
+                  "practice": "Salário, preço, resultado: julgar sem declarar a referência esconde metade do julgamento. Antes de avaliar ganho ou perda, nomeie o ponto de onde se mede.",
+                  "reflection": "Qual avaliação sua mudaria se a referência fosse outra?"
                 },
                 {
-                  "n": 11,
-                  "t": "The Endowment Effect, Bad Events and the Fourfold Pattern",
-                  "pt": "Efeito dotação, eventos ruins e o padrão quádruplo",
-                  "comment": "O que é meu vale mais porque é meu; eventos ruins pesam mais que os bons; e o padrão quádruplo organiza risco e certeza em ganhos e perdas — explicando loteria e seguro comprados pela mesma pessoa. A mente trata probabilidade com pesos tortos nas pontas.",
-                  "teaching": "Posse infla valor; certeza e impossibilidade distorcem probabilidade.",
-                  "practice": "Precifique algo seu para vender e pergunte quanto pagaria para comprá-lo hoje.",
-                  "reflection": "Que objeto seu vale mais para você do que para qualquer comprador?"
+                  "n": 26,
+                  "t": "Prospect Theory",
+                  "pt": "Teoria da perspectiva",
+                  "comment": "O capítulo central da obra de Kahneman e Tversky: ganhos e perdas avaliados a partir de uma referência, aversão à perda cerca de duas vezes mais forte que o prazer do ganho e sensibilidade decrescente nos dois lados.",
+                  "teaching": "Perder dói o dobro de ganhar: desenhe decisões sabendo que a perda manda.",
+                  "practice": "Preço, prazo, mudança de plano: apresentar como perda ou como ganho muda a aceitação sem mudar o fato. Quem comunica decide o enquadramento — use com honestidade.",
+                  "reflection": "Qual decisão sua está sendo governada pelo medo da perda, não pelo ganho possível?"
                 },
                 {
-                  "n": 12,
-                  "t": "Rare Events, Risk Policies and Framing",
-                  "pt": "Eventos raros, políticas de risco e enquadramento",
-                  "comment": "Evento raro vívido é superestimado; decisão isolada é pior que política de risco ampla; e o mesmo fato enquadrado como ganho ou perda muda a escolha. Kahneman propõe decidir por regras largas e enquadrar com honestidade — inclusive contra si mesmo.",
-                  "teaching": "Enquadramento muda a escolha sem mudar o fato: desconfie da moldura.",
-                  "practice": "Reescreva uma decisão sua nos dois enquadramentos, ganho e perda, e compare.",
-                  "reflection": "Que escolha sua mudaria se a moldura fosse outra?"
+                  "n": 27,
+                  "t": "The Endowment Effect",
+                  "pt": "O efeito dotação",
+                  "comment": "O que é meu vale mais: possuir algo eleva seu preço psicológico, e vender dói como perda. O efeito explica relutância em trocar, negociar e abandonar — inclusive ideias e projetos.",
+                  "teaching": "Posse infla valor: o preço de vender o seu é maior que o de comprar o igual do outro.",
+                  "practice": "Projeto antigo, bem parado, opinião formada: pergunte se você compraria hoje, pelo preço que pede para largar. Se não compraria, a dotação está decidindo.",
+                  "reflection": "O que você mantém só porque já é seu?"
+                },
+                {
+                  "n": 28,
+                  "t": "Bad Events",
+                  "pt": "Eventos ruins",
+                  "comment": "Negatividade domina: eventos ruins pesam mais, são lembrados melhor e motivam mais que os bons equivalentes. A assimetria aparece em casamento, trabalho e memória — o mal é mais forte que o bem.",
+                  "teaching": "Um evento ruim apaga vários bons: proteja primeiro contra o dano, depois busque o ganho.",
+                  "practice": "Atendimento, relação, reputação: evitar o episódio desastroso vale mais que multiplicar os bons. Desenhe o processo pelo pior momento, não pelo médio.",
+                  "reflection": "Qual evento ruim evitável está custando mais que todos os seus acertos juntos?"
+                },
+                {
+                  "n": 29,
+                  "t": "The Fourfold Pattern",
+                  "pt": "O padrão quádruplo",
+                  "comment": "Probabilidade alta e baixa cruzadas com ganho e perda geram quatro atitudes: aversão ao risco no ganho provável, busca de risco na perda provável e o inverso nos eventos raros — loteria e seguro nascem do mesmo padrão.",
+                  "teaching": "Risco raro é superestimado; risco provável, subestimado: loteria e seguro são o mesmo viés.",
+                  "practice": "Apostar no improvável e se proteger demais do improvável são irmãos. Antes de pagar prêmio ou bilhete, calcule a probabilidade real e o valor esperado.",
+                  "reflection": "Onde você paga caro por proteção contra o raro e aposta no raro ao mesmo tempo?"
+                },
+                {
+                  "n": 30,
+                  "t": "Rare Events",
+                  "pt": "Eventos raros",
+                  "comment": "Eventos raros são superestimados quando imaginados vividamente e subestimados quando apenas descritos: a mente pondera possibilidade, não probabilidade. Decisões sobre risco raro nascem dessa ponderação torta.",
+                  "teaching": "Possibilidade imaginada pesa como probabilidade alta: calcule antes de temer ou apostar.",
+                  "practice": "Desastre, prêmio, doença rara: a vividez da imagem decide o orçamento. Trazer a taxa real para a mesa equilibra proteção e aposta.",
+                  "reflection": "Qual evento raro ocupa seu orçamento pelo tamanho da imagem, não da probabilidade?"
+                },
+                {
+                  "n": 31,
+                  "t": "Risk Policies",
+                  "pt": "Políticas de risco",
+                  "comment": "Decidir caso a caso sob aversão à perda produz inconsistência cara; política de risco decidida antes, para a classe de decisões, rende mais — como a seguradora que não teme cada apólice.",
+                  "teaching": "Política decidida a frio vence decisão caso a caso sob medo da perda.",
+                  "practice": "Investimento, contratação, desconto: defina a regra para a classe antes do caso concreto aparecer. Quem decide no calor do caso paga o prêmio da aversão à perda toda vez.",
+                  "reflection": "Qual decisão repetida sua ainda é tomada caso a caso, sem política prévia?"
+                },
+                {
+                  "n": 32,
+                  "t": "Keeping Score",
+                  "pt": "Mantendo o placar",
+                  "comment": "Contas mentais: separamos dinheiro e decisões em compartimentos com regras próprias, e o placar de cada conta governa o comportamento mais que o total. Fechar uma conta no prejuízo dói de um jeito especial.",
+                  "teaching": "Conta mental manda no comportamento: o total importa menos que o placar de cada gaveta.",
+                  "practice": "Orçamento por categoria, projeto por projeto, “dinheiro do prêmio”: compartimentar pode disciplinar ou distorcer. Revise se as gavetas servem ao total ou o sabotam.",
+                  "reflection": "Qual gaveta mental sua está sabotando o total?"
+                },
+                {
+                  "n": 33,
+                  "t": "Reversals",
+                  "pt": "Reversões de preferência",
+                  "comment": "Preferência inverte conforme o modo de avaliação: julgar junto ou separado, precificar ou escolher, muda o vencedor. Não há preferência única esperando ser revelada — há construção conforme a pergunta.",
+                  "teaching": "Preferência depende do modo de perguntar: desconfie de ranking sem contexto de comparação.",
+                  "practice": "Comparar candidatos lado a lado ou um a um muda o escolhido; precificar muda de novo. Antes de decidir, fixe o modo de avaliação que corresponde ao uso real.",
+                  "reflection": "Sua preferência atual sobreviveria a outro modo de comparação?"
+                },
+                {
+                  "n": 34,
+                  "t": "Frames and Reality",
+                  "pt": "Enquadramentos e realidade",
+                  "comment": "O mesmo fato enquadrado como ganho ou perda, taxa de sobrevivência ou mortalidade, muda a decisão de leigos e especialistas. Enquadramento não é enfeite: é parte do dado que a mente processa.",
+                  "teaching": "Enquadramento decide: apresente os dois lados do mesmo número antes de escolher.",
+                  "practice": "“90% de sucesso” e “10% de falha” são o mesmo fato com decisões diferentes. Exigir os dois enquadramentos, de si e dos outros, é defesa contra manipulação e autoengano.",
+                  "reflection": "Qual número você só viu enquadrado de um lado?"
                 }
               ]
             },
@@ -8086,22 +8936,49 @@
               "name": "Parte V · Dois eus",
               "chapters": [
                 {
-                  "n": 13,
-                  "t": "Two Selves, Life as a Story and Experienced Well-Being",
-                  "pt": "Dois eus, a vida como história e o bem-estar vivido",
-                  "comment": "O eu que vive sente o momento; o eu que lembra conta a história e decide o futuro — e os dois discordam sobre o que foi bom. Férias, dores e vidas são julgadas pelo pico e pelo fim, não pela soma dos momentos.",
-                  "teaching": "Quem decide é o eu que lembra; quem sente é o eu que vive.",
-                  "practice": "Avalie uma experiência sua pelo momento vivido e pela história contada; compare.",
-                  "reflection": "Você otimiza sua vida para viver ou para contar depois?"
+                  "n": 35,
+                  "t": "Two Selves",
+                  "pt": "Dois eus",
+                  "comment": "O eu que vive a experiência e o eu que lembra e conta a história são diferentes — e quem decide é o que lembra. Duração negligenciada e pico-fim governam a memória que vira escolha futura.",
+                  "teaching": "Quem decide é o eu que lembra, não o que viveu: memória editada governa a próxima escolha.",
+                  "practice": "Viagem, tratamento, projeto: avaliamos pelo pico e pelo fim, ignorando a duração. Desenhar o fim bem e registrar o vivido inteiro corrige a memória que decide.",
+                  "reflection": "Qual experiência você julga pelo pico e pelo fim, esquecendo a duração?"
                 },
                 {
-                  "n": 14,
-                  "t": "Thinking About Life and Conclusions",
-                  "pt": "Pensando sobre a vida e conclusões",
-                  "comment": "Foco ilusório: nada na vida é tão importante quanto parece enquanto pensamos nisso. Kahneman fecha com o mapa dos vieses e a defesa de desenhar ambientes de decisão — porque conhecer o viés não o desliga, mas processo bem desenhado o contorna.",
-                  "teaching": "Conhecer o viés não o desliga; processo bem desenhado o contorna.",
-                  "practice": "Desenhe um processo — lista, regra, segunda opinião — para sua decisão mais viesada.",
-                  "reflection": "Que decisão sua precisa de processo porque a intuição não basta?"
+                  "n": 36,
+                  "t": "Life as a Story",
+                  "pt": "A vida como história",
+                  "comment": "A vida é avaliada como narrativa: episódios com começo, pico e fim valem mais na memória que a soma dos momentos. O eu que lembra edita a vida como história e cobra coerência dela.",
+                  "teaching": "Vivemos momentos, mas escolhemos histórias: cuide dos fins e dos marcos.",
+                  "practice": "Carreira, relação, projeto longo: marcos e encerramentos bem desenhados mudam a avaliação do todo. Fechar ciclos com intenção é editar a própria história a favor.",
+                  "reflection": "Qual ciclo seu precisa de um fim bem desenhado para a história fechar bem?"
+                },
+                {
+                  "n": 37,
+                  "t": "Experienced Well-Being",
+                  "pt": "Bem-estar vivido",
+                  "comment": "Medir bem-estar momento a momento muda o retrato: renda compra satisfação com a vida até certo ponto, mas o bem-estar vivido do dia a dia depende de tempo, companhia e atenção. Os dois eus querem coisas diferentes.",
+                  "teaching": "Satisfação com a vida e bem-estar do dia são medidas diferentes: otimize as duas, sabendo qual é qual.",
+                  "practice": "Ganhar mais pode elevar a avaliação da vida sem melhorar a terça-feira. Proteger tempo com quem importa e atenção no presente cuida do eu que vive.",
+                  "reflection": "Sua agenda otimiza a avaliação da vida ou o bem-estar da terça-feira?"
+                },
+                {
+                  "n": 38,
+                  "t": "Thinking About Life",
+                  "pt": "Pensando sobre a vida",
+                  "comment": "Foco ilusório: ao pensar num aspecto da vida, exageramos seu peso no bem-estar total. Nada é tão importante quanto parece quando estamos pensando nisso — a frase que resume o capítulo e o livro.",
+                  "teaching": "Nada é tão importante quanto parece enquanto você pensa nisso: desconte o foco.",
+                  "practice": "Promoção, mudança, compra grande: o peso imaginado supera o vivido porque a atenção estaciona ali. Antes de decidir pelo foco, imagine a vida inteira com o fato já incorporado.",
+                  "reflection": "O que ocupa seu pensamento hoje com peso maior que o real?"
+                },
+                {
+                  "n": "C",
+                  "t": "Conclusions",
+                  "pt": "Conclusões",
+                  "comment": "O fecho amarra os dois sistemas, vieses e escolhas numa proposta prática: reconhecer os sinais de campo minado cognitivo, usar linguagem precisa para os vieses e desenhar decisões — e instituições — que ajudem o Sistema 2 a vigiar o Sistema 1.",
+                  "teaching": "Não dá para desligar o Sistema 1; dá para desenhar o ambiente para ele errar menos.",
+                  "practice": "Checklist, política de risco, visão de fora, pausa antes do sim: são desenhos de ambiente contra viés conhecido. A conclusão do livro é um programa de higiene de decisão.",
+                  "reflection": "Qual desenho simples protegeria sua próxima decisão importante do seu viés mais conhecido?"
                 }
               ]
             }
@@ -8354,6 +9231,7 @@
           "unit": "livros"
         },
         32: {
+          "unit": "temas",
           "review": [
             "Assim Falou Zaratustra, de Friedrich Nietzsche, é filosofia em forma de poema e profecia: o profeta desce da montanha para anunciar a morte de Deus, o além-do-homem como sentido da terra e o eterno retorno como teste supremo de afirmação da vida. É o livro mais famoso e mais mal compreendido de Nietzsche — citado por todos, lido com calma por poucos.",
             "A forma importa: discursos, canções, parábolas e animais simbólicos — águia e serpente — carregam ideias que um tratado não carregaria. Zaratustra não entrega sistema; entrega imagens que trabalham no leitor. Lido sem contexto, vira frase de efeito; lido com atenção, é uma escola de dizer sim à vida sem anestesia metafísica.",
@@ -8514,39 +9392,143 @@
               "chapters": [
                 {
                   "n": 1,
-                  "t": "O jardim do Éden e a cartola",
-                  "pt": "O jardim do Éden e a cartola",
-                  "comment": "“Quem é você? De onde vem o mundo?” — as cartas começam e Sofia descobre que filosofia nasce do espanto infantil que os adultos perderam. O universo como coelho tirado da cartola: quem se acostuma, não pergunta mais.",
-                  "teaching": "Filosofia começa no espanto que o hábito adormece.",
-                  "practice": "Faça uma pergunta de criança sobre algo que você trata como óbvio.",
-                  "reflection": "Que espanto você perdeu por ter se acostumado?"
+                  "t": "O Jardim do Éden",
+                  "pt": "O Jardim do Éden",
+                  "comment": "Sofia, quase quinze anos, recebe um bilhete anônimo: “Quem é você?” — e outro: “De onde vem o mundo?”. O romance abre com as perguntas que a rotina costuma enterrar e instala o espanto como ponto de partida da filosofia.",
+                  "teaching": "Filosofia começa quando a pergunta óbvia volta a incomodar.",
+                  "practice": "Quem é você, de onde vem o mundo: perguntas de criança que adulto aprende a não fazer. Reservar tempo para elas é o que mantém a curiosidade viva depois da escola.",
+                  "reflection": "Qual pergunta “de criança” você parou de fazer?"
                 },
                 {
                   "n": 2,
-                  "t": "Os filósofos da natureza e Demócrito",
-                  "pt": "Os filósofos da natureza e Demócrito",
-                  "comment": "Tales, Anaximandro, Heráclito, Parmênides e Demócrito perguntam do que o mundo é feito sem recorrer aos mitos: água, fogo, mudança, permanência, átomos. É o nascimento da explicação natural — e das perguntas que ainda fazemos.",
-                  "teaching": "Explicar sem mito foi a primeira coragem da filosofia.",
-                  "practice": "Escolha um fenômeno e explique-o sem apelar para “sempre foi assim”.",
-                  "reflection": "Que mito seu ainda explica o que a observação explicaria melhor?"
+                  "t": "A cartola",
+                  "pt": "A cartola",
+                  "comment": "O curso por correspondência começa: somos como coelhos tirados de uma cartola — a criança se espanta na ponta dos pelos, o adulto se acomoda no fundo. Filosofar é tentar subir de volta para olhar o truque.",
+                  "teaching": "O adulto se acomoda no fundo da cartola; o filósofo tenta subir pelos pelos do coelho.",
+                  "practice": "Hábito é o fundo da cartola: tudo vira óbvio e nada espanta. Cultivar espanto deliberado — olhar o familiar como estranho — é exercício de lucidez, não de ingenuidade.",
+                  "reflection": "O que virou tão óbvio para você que parou de espantar?"
                 },
                 {
                   "n": 3,
-                  "t": "Sócrates, Platão e Aristóteles",
-                  "pt": "Sócrates, Platão e Aristóteles",
-                  "comment": "O trio grego: Sócrates pergunta e morre pela pergunta; Platão divide o mundo entre sombras e Ideias, com a caverna como imagem; Aristóteles desce à terra, classifica, observa e constrói a lógica. Sofia recebe aqui o coração do curso.",
-                  "teaching": "Perguntar, idealizar, observar: três gestos que fundam o pensamento ocidental.",
-                  "practice": "Faça a pergunta socrática sobre uma certeza sua: o que você quer dizer com isso?",
-                  "reflection": "Você vive nas sombras da caverna ou já subiu alguma vez?"
+                  "t": "Os mitos",
+                  "pt": "Os mitos",
+                  "comment": "Antes da filosofia, o mito explicava o mundo com deuses e histórias: Thor, as estações, a origem das coisas. Gaarder mostra o mito como primeira tentativa de ordem — e o que a filosofia muda ao trocar história por argumento.",
+                  "teaching": "Mito é a primeira explicação: história que organiza o espanto antes do argumento.",
+                  "practice": "Toda área tem seus mitos fundadores que explicam sem provar. Reconhecê-los como história — útil, mas história — é o passo para pedir evidência sem perder o sentido.",
+                  "reflection": "Qual mito fundador da sua área você ainda trata como fato?"
                 },
                 {
                   "n": 4,
-                  "t": "Helenismo, cristianismo e Idade Média",
-                  "pt": "Helenismo, cristianismo e Idade Média",
-                  "comment": "Cínicos, estoicos, epicuristas e neoplatônicos buscam como viver bem num império; o cristianismo encontra a filosofia grega e a Idade Média a guarda nos mosteiros, com Agostinho e Tomás de Aquino tentando casar fé e razão.",
-                  "teaching": "Quando o mundo aperta, a filosofia vira arte de viver.",
-                  "practice": "Escolha um conselho estoico ou epicurista e pratique-o por uma semana.",
-                  "reflection": "Sua filosofia de vida foi escolhida ou só herdada do ambiente?"
+                  "t": "Os filósofos da natureza",
+                  "pt": "Os filósofos da natureza",
+                  "comment": "Tales, Anaximandro e Anaxímenes procuram a matéria primordial — água, o ilimitado, ar — sem recorrer aos deuses. É o nascimento da explicação natural: o mundo pode ser entendido por causas do próprio mundo.",
+                  "teaching": "Explicar a natureza pela natureza: aí nasce a ciência e a filosofia juntas.",
+                  "practice": "Diante de um fenômeno, procurar a causa no próprio sistema antes de invocar força externa é o gesto dos primeiros filósofos — e continua sendo o gesto científico básico.",
+                  "reflection": "Onde você invoca explicação externa antes de procurar a causa no próprio sistema?"
+                },
+                {
+                  "n": 5,
+                  "t": "Demócrito",
+                  "pt": "Demócrito",
+                  "comment": "Demócrito propõe os átomos: partículas indivisíveis e eternas cujas combinações formam tudo, sem plano nem propósito. É o materialismo nascendo — e uma intuição que a física levaria dois milênios para confirmar em espírito.",
+                  "teaching": "Tudo feito de peças simples combinadas: a intuição atômica organiza o mundo sem designer.",
+                  "practice": "Sistema complexo feito de peças simples repetidas — tijolo, célula, pixel, palavra — é padrão que se repete. Entender a peça e a regra de combinação é entender o todo.",
+                  "reflection": "Quais são os “átomos” do seu sistema — as peças simples que combinam tudo?"
+                },
+                {
+                  "n": 6,
+                  "t": "O destino",
+                  "pt": "O destino",
+                  "comment": "Oráculo de Delfos, Édipo e a crença grega no destino: até onde nossa vida já está escrita? O capítulo coloca a pergunta que atravessa o livro — e a vida de Sofia, que começa a desconfiar de quem escreve a dela.",
+                  "teaching": "Destino é a pergunta sobre quem escreve a história: deuses, acaso ou nós.",
+                  "practice": "Sentir-se personagem de história alheia — empresa, família, algoritmo — é experiência comum. Nomear quem escreve cada parte devolve o que pode ser reescrito.",
+                  "reflection": "Qual parte da sua história você trata como destino, podendo reescrever?"
+                },
+                {
+                  "n": 7,
+                  "t": "Sócrates",
+                  "pt": "Sócrates",
+                  "comment": "Sócrates não escreve nada, pergunta tudo e paga com a vida: “só sei que nada sei” como método. A maiêutica — partejar ideias com perguntas — vira o modelo de pensamento crítico que o livro inteiro pratica.",
+                  "teaching": "Saber que não sabe é o começo do saber: pergunta boa vale mais que resposta pronta.",
+                  "practice": "Numa reunião, quem pergunta bem muda a decisão mais que quem afirma alto. Praticar a pergunta socrática — definir termos, pedir exemplo, testar consequência — é higiene de pensamento.",
+                  "reflection": "Qual certeza sua nunca passou por uma pergunta socrática?"
+                },
+                {
+                  "n": 8,
+                  "t": "Atenas",
+                  "pt": "Atenas",
+                  "comment": "Sofia “visita” a Atenas clássica: democracia, teatro, sofistas que vendiam retórica e a tensão entre convencer e conhecer a verdade. O cenário onde Sócrates, Platão e Aristóteles vão pensar.",
+                  "teaching": "Democracia e filosofia nascem juntas: onde se debate em público, argumentar vira necessidade.",
+                  "practice": "Ambiente que premia retórica produz sofistas; ambiente que premia evidência produz ciência. Repare qual dos dois o seu meio está premiando.",
+                  "reflection": "Seu ambiente premia convencer ou conhecer?"
+                },
+                {
+                  "n": 9,
+                  "t": "Platão",
+                  "pt": "Platão",
+                  "comment": "O mundo das ideias e a alegoria da caverna: o que vemos são sombras de formas perfeitas, e filosofar é sair da caverna — com o desconforto da luz. Platão funda a metafísica ocidental neste capítulo.",
+                  "teaching": "Sair da caverna dói nos olhos: verdade nova primeiro ofusca, depois ilumina.",
+                  "practice": "Sombra na parede é a versão que recebemos do mundo — mídia, relato, indicador. Perguntar o que projeta a sombra é o gesto platônico que continua atual.",
+                  "reflection": "Qual sombra você toma pela coisa mesma?"
+                }
+              ]
+            },
+            {
+              "name": "Aristóteles, helenismo e Idade Média",
+              "chapters": [
+                {
+                  "n": 10,
+                  "t": "A cabana do major",
+                  "pt": "A cabana do major",
+                  "comment": "Sofia encontra a cabana misteriosa e um espelho que pisca: o romance começa a mostrar suas costuras, e a pergunta “quem escreve minha história?” ganha corpo. A moldura narrativa vira tema filosófico.",
+                  "teaching": "Quando a história mostra as costuras, a pergunta muda: quem está contando?",
+                  "practice": "Perceber a moldura — quem narra, quem edita, quem escolhe o ângulo — muda a leitura de qualquer relato, do jornal à reunião. A cabana é o lembrete de procurar o narrador.",
+                  "reflection": "Quem narra a história que você está vivendo no trabalho?"
+                },
+                {
+                  "n": 11,
+                  "t": "Aristóteles",
+                  "pt": "Aristóteles",
+                  "comment": "Aristóteles traz as ideias de volta à terra: forma dentro das coisas, lógica como instrumento, ética do meio-termo e o homem como animal político. O organizador do conhecimento ocidental por dois mil anos.",
+                  "teaching": "Entre Platão e Aristóteles mora a tensão eterna: ideal acima ou forma dentro das coisas.",
+                  "practice": "Classificar, definir, procurar o meio-termo entre excessos: o método aristotélico continua sendo o esqueleto de qualquer análise bem feita.",
+                  "reflection": "Onde você está no excesso que pede o meio-termo aristotélico?"
+                },
+                {
+                  "n": 12,
+                  "t": "Helenismo",
+                  "pt": "Helenismo",
+                  "comment": "Cínicos, estoicos, epicuristas e neoplatônicos: depois de Alexandre, a filosofia vira arte de viver num mundo grande e inseguro. Cada escola é uma resposta à pergunta “como ser feliz e livre?”.",
+                  "teaching": "Quando o mundo fica grande e inseguro, filosofia vira arte de viver.",
+                  "practice": "Estoicismo para o que não controlamos, epicurismo para o prazer simples, cinismo contra a convenção: o cardápio helenístico continua sendo escolhido, com outros nomes, todo dia.",
+                  "reflection": "Qual escola helenística você pratica sem saber o nome?"
+                },
+                {
+                  "n": 13,
+                  "t": "Os cartões-postais",
+                  "pt": "Os cartões-postais",
+                  "comment": "Cartões-postais do Líbano para uma tal Hilde começam a chegar na caixa de Sofia: a outra história invade a dela. O mistério do major se aprofunda e o leitor percebe que há dois planos se tocando.",
+                  "teaching": "Quando outra história invade a sua, preste atenção: a moldura está se movendo.",
+                  "practice": "Sinal fora do roteiro — dado que não encaixa, coincidência repetida — costuma anunciar que o modelo está incompleto. Tratar o estranho como pista, não como ruído, é o gesto investigativo.",
+                  "reflection": "Qual “cartão-postal” fora do roteiro você vem ignorando?"
+                },
+                {
+                  "n": 14,
+                  "t": "Duas culturas",
+                  "pt": "Duas culturas",
+                  "comment": "Indo-europeus e semitas: duas maneiras de ver o mundo — cíclica e visual contra linear e histórica — que se encontram e se misturam na formação do Ocidente. Gaarder prepara o terreno para o cristianismo e a Idade Média.",
+                  "teaching": "Culturas veem o tempo de jeitos diferentes: ciclo contra linha muda tudo o que se espera do futuro.",
+                  "practice": "Equipe que pensa em ciclos e equipe que pensa em linha reta discordam sem saber por quê. Nomear a visão de tempo por trás do conflito destrava a conversa.",
+                  "reflection": "Sua cultura de trabalho pensa em ciclo ou em linha?"
+                },
+                {
+                  "n": 15,
+                  "t": "Idade Média",
+                  "pt": "Idade Média",
+                  "comment": "Mil anos de filosofia a serviço da fé: Agostinho, Tomás de Aquino e a tentativa de conciliar razão e revelação. O capítulo desfaz o preconceito da “idade das trevas” sem esconder seus limites.",
+                  "teaching": "Razão e fé negociando por mil anos: a Idade Média pensou mais do que o apelido sugere.",
+                  "practice": "Toda época tem sua autoridade intocável e seus pensadores negociando com ela. Reconhecer a autoridade do seu tempo é o primeiro passo para pensar além dela.",
+                  "reflection": "Qual é a autoridade intocável da sua área hoje?"
                 }
               ]
             },
@@ -8554,40 +9536,99 @@
               "name": "Renascimento, racionalismo e empirismo",
               "chapters": [
                 {
-                  "n": 5,
-                  "t": "Renascimento e Barroco",
-                  "pt": "Renascimento e Barroco",
-                  "comment": "O humano volta ao centro: arte, ciência e filosofia redescobrem a Antiguidade e o indivíduo. No Barroco, a consciência da brevidade da vida vira arte e pensamento — Shakespeare e o teatro do mundo como palco.",
-                  "teaching": "Redescobrir o humano é também redescobrir sua brevidade.",
-                  "practice": "Faça algo renascentista: estude uma arte ou ciência fora da sua área por prazer.",
-                  "reflection": "Que parte humana sua ficou fora do centro da sua vida?"
+                  "n": 16,
+                  "t": "Renascimento",
+                  "pt": "Renascimento",
+                  "comment": "O homem volta ao centro: humanismo, ciência nascente, Copérnico e Galileu deslocando a Terra — e o homem — do centro do universo. A autoridade cede lugar à observação e à experiência.",
+                  "teaching": "Renascimento é trocar autoridade por observação, mesmo quando a observação humilha.",
+                  "practice": "Descobrir que não estamos no centro — do mercado, da empresa, do universo — dói e liberta. Quem aceita o deslocamento enxerga o sistema como ele é.",
+                  "reflection": "De qual centro você ainda não aceitou ser deslocado?"
                 },
                 {
-                  "n": 6,
-                  "t": "Descartes, Espinosa e Leibniz",
-                  "pt": "Descartes, Espinosa e Leibniz",
-                  "comment": "Os racionalistas: Descartes duvida de tudo até o “penso, logo existo”; Espinosa vê Deus e natureza como uma só substância; Leibniz imagina mônadas e o melhor dos mundos possíveis. A razão como fonte primeira do conhecimento.",
-                  "teaching": "Duvidar de tudo até achar o chão firme é o gesto cartesiano.",
-                  "practice": "Liste três certezas suas e o que restaria se você duvidasse de cada uma.",
-                  "reflection": "Qual é o seu “penso, logo existo”: o que você não consegue duvidar?"
+                  "n": 17,
+                  "t": "Barroco",
+                  "pt": "Barroco",
+                  "comment": "Teatro, contraste e vaidade: o Barroco pensa a vida como palco e o tempo como destruidor — Shakespeare, Calderón e o memento mori. Sofia sente o tema na própria história que lhe escapa.",
+                  "teaching": "Vida como palco: o Barroco lembra que o papel acaba e o ator sai de cena.",
+                  "practice": "Lembrar da finitude — do projeto, do cargo, da vida — não é morbidez: é o que dá peso às escolhas. Memento mori é ferramenta de priorização.",
+                  "reflection": "O que você priorizaria diferente lembrando que o papel acaba?"
                 },
                 {
-                  "n": 7,
-                  "t": "Locke, Hume e Berkeley",
-                  "pt": "Locke, Hume e Berkeley",
-                  "comment": "Os empiristas respondem: a mente nasce como folha em branco e tudo vem da experiência; Hume dissolve causa e eu em hábitos de associação; Berkeley pergunta se o mundo existe sem ser percebido. Sofia sente o chão do senso comum tremer.",
-                  "teaching": "Experiência é a fonte; hábito é o que chamamos de causa e de eu.",
-                  "practice": "Observe uma “causa” que você assume e separe observação de hábito.",
-                  "reflection": "Que certeza sua é só costume de ver uma coisa depois da outra?"
+                  "n": 18,
+                  "t": "Descartes",
+                  "pt": "Descartes",
+                  "comment": "“Penso, logo existo”: Descartes duvida de tudo para achar um fundamento indubitável e inaugura o racionalismo moderno, com a separação entre mente e matéria que ainda nos assombra.",
+                  "teaching": "Duvidar de tudo para achar um chão firme: o método cartesiano começa do zero de propósito.",
+                  "practice": "Reconstruir uma crença a partir do que resiste à dúvida é exercício que vale para plano, orçamento e convicção. O que sobra depois da dúvida metódica é fundamento.",
+                  "reflection": "O que sobra das suas certezas depois de uma dúvida metódica?"
                 },
                 {
-                  "n": 8,
-                  "t": "Iluminismo e Kant",
-                  "pt": "Iluminismo e Kant",
-                  "comment": "O Iluminismo aposta na razão e na liberdade; Kant faz a síntese: a mente não só recebe o mundo, ela o organiza com formas próprias — espaço, tempo, causalidade. Conhecemos os fenômenos; a coisa em si permanece além. E a moral ganha o imperativo categórico.",
-                  "teaching": "A mente organiza o mundo que recebe: conhecer é também construir.",
-                  "practice": "Aplique o imperativo categórico a uma decisão sua: e se todos fizessem o mesmo?",
-                  "reflection": "Você trata pessoas como fins ou como meios para seus planos?"
+                  "n": 19,
+                  "t": "Espinosa",
+                  "pt": "Espinosa",
+                  "comment": "Espinosa responde a Descartes com uma substância só: Deus ou Natureza, tudo conectado por necessidade. Liberdade, para ele, é entender a necessidade em vez de imaginar-se fora dela.",
+                  "teaching": "Liberdade não é escapar da necessidade: é entendê-la e agir com ela.",
+                  "practice": "Sistema em que tudo se conecta — economia, ecossistema, equipe — pune quem se imagina fora dele. Entender as ligações é a forma realista de liberdade.",
+                  "reflection": "Onde você se imagina fora de um sistema do qual faz parte?"
+                },
+                {
+                  "n": 20,
+                  "t": "Locke",
+                  "pt": "Locke",
+                  "comment": "Locke funda o empirismo: a mente nasce como folha em branco e todo conhecimento vem da experiência. Também nasce aqui o liberalismo político — direitos naturais e governo por consentimento.",
+                  "teaching": "Folha em branco: experiência escreve, e autoridade precisa de consentimento.",
+                  "practice": "Se conhecimento vem da experiência, exposição e prática valem mais que discurso. E se governo pede consentimento, liderança pede legitimidade renovada, não só cargo.",
+                  "reflection": "O que a sua experiência escreveu que nenhum curso ensinaria?"
+                },
+                {
+                  "n": 21,
+                  "t": "Hume",
+                  "pt": "Hume",
+                  "comment": "Hume leva o empirismo ao limite: causalidade é hábito, o eu é feixe de percepções e da observação não se deriva o dever. O ceticismo elegante que acordaria Kant do sono dogmático.",
+                  "teaching": "Causa é hábito bem-sucedido: esperamos o futuro repetir o passado porque sempre repetiu — até não repetir.",
+                  "practice": "“Sempre funcionou assim” é indução, não garantia. Planos baseados só em hábito precisam de margem para o dia em que o padrão quebra.",
+                  "reflection": "Qual “sempre foi assim” sustenta seu plano sem margem?"
+                },
+                {
+                  "n": 22,
+                  "t": "Berkeley",
+                  "pt": "Berkeley",
+                  "comment": "Berkeley radicaliza: ser é ser percebido — o mundo material só existe como ideias numa mente, sustentadas por Deus. O capítulo prepara a virada do romance: e se Sofia for ideia na mente de alguém?",
+                  "teaching": "Ser é ser percebido: a pergunta sobre quem percebe vira a pergunta sobre quem existe.",
+                  "practice": "Marca, reputação, presença digital: parte crescente da existência social é ser percebido. Cuidar da percepção sem cuidar da coisa, porém, é o idealismo virando armadilha.",
+                  "reflection": "O que em você só existe quando é percebido?"
+                },
+                {
+                  "n": 23,
+                  "t": "Bjerkely",
+                  "pt": "Bjerkely",
+                  "comment": "O nome da cabana revela o jogo: Bjerkely ecoa Berkeley, e Sofia entende que pode ser personagem no livro que o major escreve para Hilde. A filosofia do capítulo anterior vira a situação dela.",
+                  "teaching": "Descobrir-se personagem muda a pergunta: não “quem sou”, mas “quem me escreve — e posso escapar?”.",
+                  "practice": "Reconhecer-se dentro de um roteiro alheio — roteiro de empresa, de família, de época — é o primeiro passo para negociar o próprio papel em vez de só representá-lo.",
+                  "reflection": "Em qual roteiro alheio você percebeu, tarde, que era personagem?"
+                }
+              ]
+            },
+            {
+              "name": "Iluminismo e Kant",
+              "chapters": [
+                {
+                  "n": 24,
+                  "t": "Iluminismo",
+                  "pt": "Iluminismo",
+                  "comment": "Razão, direitos e progresso: o Iluminismo aposta que conhecimento liberta — Montesquieu, Voltaire, Rousseau e a Revolução Francesa no horizonte. Sofia e Alberto planejam escapar do major com a mesma fé na razão.",
+                  "teaching": "Iluminismo é a aposta de que pensar por si mesmo liberta: ouse saber.",
+                  "practice": "Direito de questionar autoridade com argumento é herança iluminista que se perde sem uso. Exercitar razão pública — discordar com evidência — mantém a herança viva.",
+                  "reflection": "Onde você delega o pensamento que o Iluminismo mandou assumir?"
+                },
+                {
+                  "n": 25,
+                  "t": "Kant",
+                  "pt": "Kant",
+                  "comment": "Kant sintetiza racionalismo e empirismo: a mente estrutura a experiência com formas próprias, conhecemos fenômenos, não a coisa em si — e a moral se funda no imperativo categórico, tratar pessoas como fins.",
+                  "teaching": "A mente não copia o mundo: ela o estrutura — e a pessoa nunca é só meio.",
+                  "practice": "Óculos mentais — categorias, métricas, modelos — moldam o que conseguimos ver. Conhecer os próprios óculos e tratar gente como fim, não recurso, é o duplo legado kantiano prático.",
+                  "reflection": "Quais óculos mentais você usa sem perceber que são óculos?"
                 }
               ]
             },
@@ -8595,63 +9636,104 @@
               "name": "Romantismo, Hegel, Kierkegaard e Marx",
               "chapters": [
                 {
-                  "n": 9,
-                  "t": "Romantismo e Hegel",
-                  "pt": "Romantismo e Hegel",
-                  "comment": "O Romantismo exalta sentimento, natureza e o eu criador; Hegel responde com o Espírito que se realiza na história por tese, antítese e síntese. Sofia vê as ideias ganharem biografia: cada época pensa contra a anterior e a carrega consigo.",
-                  "teaching": "Ideias têm história: cada época pensa contra a anterior e a carrega.",
-                  "practice": "Trace a genealogia de uma ideia sua: contra o que ela nasceu?",
-                  "reflection": "Que ideia sua é só reação à geração anterior?"
+                  "n": 26,
+                  "t": "Romantismo",
+                  "pt": "Romantismo",
+                  "comment": "Contra a razão fria, o Romantismo exalta sentimento, imaginação, natureza e o gênio criador. O mundo volta a ser mistério — e Sofia, personagem, sente o apelo de ser mais que ideia na cabeça do major.",
+                  "teaching": "Romantismo é a revolta do sentimento contra a razão que virou burocracia.",
+                  "practice": "Criatividade, intuição e vínculo com a natureza não são enfeite do trabalho sério: são fonte dele. Uma cultura só de métrica produz o mal-estar que o Romantismo já diagnosticava.",
+                  "reflection": "O que o sentimento sabe no seu trabalho que a métrica não captura?"
                 },
                 {
-                  "n": 10,
-                  "t": "Kierkegaard e Marx",
-                  "pt": "Kierkegaard e Marx",
-                  "comment": "Kierkegaard devolve a filosofia ao indivíduo que escolhe e sofre; Marx a devolve à matéria, ao trabalho e à luta de classes. Dois corretivos ao sistema hegeliano: a existência concreta e a história econômica pedem a palavra.",
-                  "teaching": "Sistema bonito não substitui existência concreta nem condições materiais.",
-                  "practice": "Nomeie uma escolha existencial sua e uma condição material que a limita.",
-                  "reflection": "Você explica sua vida só por ideias ou também por matéria e escolha?"
+                  "n": 27,
+                  "t": "Hegel",
+                  "pt": "Hegel",
+                  "comment": "Hegel pensa a história como espírito se realizando por contradições: tese, antítese, síntese. Verdade é processo, não fotografia — cada época carrega a negação que a supera.",
+                  "teaching": "Contradição não é defeito do pensamento: é o motor pelo qual ele avança.",
+                  "practice": "Conflito de ideias bem conduzido produz síntese melhor que qualquer lado sozinho. Tratar divergência como matéria-prima, não ameaça, é o gesto hegeliano útil em qualquer equipe.",
+                  "reflection": "Qual contradição atual poderia virar síntese se fosse bem conduzida?"
                 },
                 {
-                  "n": 11,
-                  "t": "Darwin e Freud",
-                  "pt": "Darwin e Freud",
-                  "comment": "Darwin tira o humano do centro biológico; Freud, do centro de si mesmo, com o inconsciente governando por baixo da razão. Sofia recebe os dois golpes — e a filosofia do século XX nasce dessa dupla humilhação criadora.",
-                  "teaching": "Não somos centro nem da natureza nem de nós mesmos — e isso liberta.",
-                  "practice": "Observe um ato seu que a razão não explica e o inconsciente talvez sim.",
-                  "reflection": "Que parte de você decide sem pedir licença à razão?"
+                  "n": 28,
+                  "t": "Kierkegaard",
+                  "pt": "Kierkegaard",
+                  "comment": "Kierkegaard devolve a filosofia ao indivíduo: verdade subjetiva, angústia da escolha e os estádios estético, ético e religioso da existência. Contra o sistema de Hegel, a pessoa concreta que precisa decidir.",
+                  "teaching": "Sistema nenhum decide por você: a escolha concreta é intransferível.",
+                  "practice": "Estádio estético busca prazer, ético assume dever, religioso aposta fé: mapear em qual estádio uma decisão mora esclarece o conflito interno. Angústia, aqui, é sinal de liberdade, não defeito.",
+                  "reflection": "Em qual estádio — prazer, dever ou fé — mora sua decisão mais difícil hoje?"
+                },
+                {
+                  "n": 29,
+                  "t": "Marx",
+                  "pt": "Marx",
+                  "comment": "Marx inverte Hegel: não é a consciência que faz a história, são as condições materiais — trabalho, propriedade, luta de classes. A filosofia desce à fábrica e vira crítica da economia política.",
+                  "teaching": "Ideias têm endereço material: quem produz e quem possui molda o que se pensa.",
+                  "practice": "Antes de discutir valores de uma organização, olhe incentivos, propriedade e quem fica com o excedente. A pergunta materialista continua sendo a que mais esclarece — e a que mais incomoda.",
+                  "reflection": "Quem fica com o excedente no seu sistema — e o que isso explica?"
                 }
               ]
             },
             {
-              "name": "O século XX e o enigma de Sofia",
+              "name": "Darwin, Freud e o nosso tempo",
               "chapters": [
                 {
-                  "n": 12,
-                  "t": "Existencialismo e Sartre",
-                  "pt": "Existencialismo e Sartre",
-                  "comment": "Existência precede essência: o humano é condenado a ser livre e a inventar-se sem desculpas. Sartre, Simone de Beauvoir e o absurdo de Camus fecham o curso com a responsabilidade radical de quem não tem roteiro pronto.",
-                  "teaching": "Sem roteiro pronto, a liberdade é condenação e dignidade ao mesmo tempo.",
-                  "practice": "Nomeie uma desculpa sua que Sartre chamaria de má-fé.",
-                  "reflection": "Você assume sua liberdade ou terceiriza a culpa?"
+                  "n": 30,
+                  "t": "Darwin",
+                  "pt": "Darwin",
+                  "comment": "Seleção natural: variação, hereditariedade e pressão do ambiente explicam a diversidade da vida sem designer. O homem volta a ser animal — parente dos outros — e a teleologia perde o trono.",
+                  "teaching": "Evolução não tem meta: tem variação, seleção e tempo — o resto é retrospectiva.",
+                  "practice": "Produto, ideia e instituição também evoluem por variação e seleção do ambiente. Gerar variantes e deixar o ambiente selecionar costuma vencer o plano perfeito desenhado de antemão.",
+                  "reflection": "Onde você planeja perfeição quando deveria gerar variantes e selecionar?"
                 },
                 {
-                  "n": 13,
-                  "t": "O Big Bang e o universo",
-                  "pt": "O Big Bang e o universo",
-                  "comment": "A cosmologia moderna entra na aula: universo em expansão, origem quente e a pergunta pelo sentido em escala cósmica. Sofia olha para as estrelas com o curso inteiro nas costas — ciência e filosofia voltam a se encontrar.",
-                  "teaching": "Olhar o cosmos com filosofia e ciência juntas devolve o espanto inicial.",
-                  "practice": "Olhe o céu por cinco minutos sem celular e anote uma pergunta que surgir.",
-                  "reflection": "Quando foi a última vez que o universo te espantou?"
+                  "n": 31,
+                  "t": "Freud",
+                  "pt": "Freud",
+                  "comment": "Freud revela o inconsciente: id, ego e superego em negociação permanente, sonhos como via régia e atos falhos como vazamentos. O eu não é senhor nem na própria casa.",
+                  "teaching": "Nem na própria casa somos senhores: o inconsciente vota em toda decisão.",
+                  "practice": "Motivo declarado e motivo real nem sempre coincidem — nos outros e em nós. Perguntar “o que mais pode estar movendo isto?” é a herança prática de Freud, sem precisar do divã.",
+                  "reflection": "Qual decisão sua tem um motivo declarado e outro, provavelmente, real?"
                 },
                 {
-                  "n": 14,
-                  "t": "A festa no jardim e a fuga",
-                  "pt": "A festa no jardim e a fuga",
-                  "comment": "A trama se revela: Sofia e Alberto são personagens do livro que o major escreve para a filha Hilde — e decidem fugir da ficção. O romance vira sua própria lição: quem percebe que é personagem pode, ao menos, escolher como agir na história.",
-                  "teaching": "Perceber o roteiro já é começar a escolher dentro dele.",
-                  "practice": "Identifique um roteiro que você segue sem ter escrito e um desvio possível.",
-                  "reflection": "Você é autor, personagem ou os dois na sua história?"
+                  "n": 32,
+                  "t": "Nosso tempo",
+                  "pt": "Nosso tempo",
+                  "comment": "Existencialismo, Sartre e a liberdade condenada: existência precede essência, somos o que fazemos de nós. O capítulo chega ao presente de Sofia — e ao leitor, que também precisa se fazer.",
+                  "teaching": "Existência precede essência: você é o que faz, não o rótulo que recebeu.",
+                  "practice": "Carreira, identidade, reputação: tratar-se como projeto em aberto, não como essência fixa, devolve agência. A má-fé é fingir que o roteiro decidiu por você.",
+                  "reflection": "Onde você usa um rótulo como desculpa para não se refazer?"
+                }
+              ]
+            },
+            {
+              "name": "A festa no jardim e o Big Bang",
+              "chapters": [
+                {
+                  "n": 33,
+                  "t": "A festa no jardim",
+                  "pt": "A festa no jardim",
+                  "comment": "A festa de aniversário de Sofia vira palco da fuga: ela e Alberto escapam do livro do major no meio da comemoração, enquanto os convidados veem o mundo se desfazer. A moldura, enfim, é atravessada.",
+                  "teaching": "Escapar do roteiro alheio acontece no meio da festa, não depois dela.",
+                  "practice": "Sair de um papel que não serve — emprego, relação, identidade — raramente tem momento perfeito. A fuga de Sofia lembra que a travessia se faz com o que se tem, quando se decide.",
+                  "reflection": "Qual fuga sua espera um momento perfeito que não vem?"
+                },
+                {
+                  "n": 34,
+                  "t": "Contraponto",
+                  "pt": "Contraponto",
+                  "comment": "Hilde termina de ler o livro que o pai escreveu para ela — o mesmo que lemos — e o contraponto entre as duas garotas fecha o desenho: leitora e personagem se olham no espelho da narrativa.",
+                  "teaching": "Ler é também ser lido pela história: o contraponto devolve o espelho ao leitor.",
+                  "practice": "Toda história que consumimos nos posiciona: personagem, leitor, autor. Perceber a própria posição — e que ela pode mudar — é o que o contraponto ensina sem dizer.",
+                  "reflection": "Na história que você consome todo dia, você é personagem, leitor ou autor?"
+                },
+                {
+                  "n": 35,
+                  "t": "O Big Bang",
+                  "pt": "O Big Bang",
+                  "comment": "Sofia e Alberto, agora invisíveis, contemplam o universo: bilhões de anos, estrelas nascendo e morrendo, e a pergunta inicial — de onde vem o mundo? — respondida com espanto renovado, não com ponto final.",
+                  "teaching": "A última resposta do livro é espanto maior: saber mais não encerra a pergunta, aprofunda.",
+                  "practice": "Escala cósmica recoloca problemas no tamanho certo sem anulá-los. Olhar o todo — universo, história, vida inteira — de vez em quando é o que impede o detalhe de virar prisão.",
+                  "reflection": "Quando foi a última vez que você olhou sua vida na escala do todo?"
                 }
               ]
             }
@@ -9231,7 +10313,7 @@
           ],
           "parts": [
             {
-              "name": "Parte I · Técnicas fundamentais",
+              "name": "Parte I · Técnicas fundamentais para lidar com pessoas",
               "chapters": [
                 {
                   "n": 1,
@@ -9263,7 +10345,7 @@
               ]
             },
             {
-              "name": "Parte II · Fazer as pessoas gostarem de você",
+              "name": "Parte II · Seis maneiras de fazer as pessoas gostarem de você",
               "chapters": [
                 {
                   "n": 4,
@@ -9276,29 +10358,56 @@
                 },
                 {
                   "n": 5,
-                  "t": "Smile, Remember Names and Be a Good Listener",
-                  "pt": "Sorria, lembre nomes e seja bom ouvinte",
-                  "comment": "Sorriso, nome lembrado e escuta de verdade: três gestos pequenos com efeito desproporcional. O nome é, para cada pessoa, o som mais doce; e ouvir com atenção é o elogio mais raro que existe.",
-                  "teaching": "Nome lembrado e escuta atenta são elogios que ninguém esquece.",
-                  "practice": "Aprenda o nome de três pessoas que você vê sempre e use-o ao cumprimentar.",
-                  "reflection": "Você ouve para entender ou só espera sua vez de falar?"
+                  "t": "Smile",
+                  "pt": "Sorria",
+                  "comment": "O sorriso é o sinal mais barato de boa vontade: quem sorri ao telefone, na recepção e na reunião muda o clima antes da primeira frase. Carnegie trata expressão como ação, não como humor.",
+                  "teaching": "Sorriso é ação, não humor: ele muda o clima antes da primeira frase.",
+                  "practice": "Atendimento, entrevista, vizinhança: a expressão de chegada decide metade da recepção. Sorrir de propósito, mesmo sem vontade inicial, costuma produzir a vontade depois.",
+                  "reflection": "Como a sua expressão de chegada está recebendo as pessoas?"
                 },
                 {
                   "n": 6,
+                  "t": "Remember That a Person's Name Is to That Person the Sweetest Sound",
+                  "pt": "Lembre que o nome da pessoa é, para ela, o som mais doce",
+                  "comment": "Nome próprio é música para quem o ouve: lembrar e usar o nome de quem atende, serve e trabalha com você é reconhecimento que nenhum elogio genérico substitui.",
+                  "teaching": "Nome lembrado é reconhecimento: ninguém é genérico para si mesmo.",
+                  "practice": "Anotar nome de cliente, colega novo, porteiro e usá-lo na próxima conversa custa segundos e rende vínculo. Esquecer sistematicamente comunica o contrário.",
+                  "reflection": "De quem você deveria saber o nome e ainda não sabe?"
+                },
+                {
+                  "n": 7,
+                  "t": "Be a Good Listener. Encourage Others to Talk About Themselves",
+                  "pt": "Seja bom ouvinte: encoraje os outros a falar de si",
+                  "comment": "Ouvir com atenção exclusiva é raro e, por isso, poderoso: quem escuta sem interromper nem preparar resposta vira, na memória do outro, um grande conversador.",
+                  "teaching": "Bom conversador, na memória alheia, é quem ouviu bem.",
+                  "practice": "Numa conversa difícil, ouvir até o fim antes de responder desarma mais que argumento. Pergunta curta e silêncio atento fazem o outro se explicar — e muitas vezes se convencer.",
+                  "reflection": "Você ouve para entender ou para preparar a resposta?"
+                },
+                {
+                  "n": 8,
                   "t": "Talk in Terms of the Other Person's Interests",
                   "pt": "Fale nos termos do interesse do outro",
                   "comment": "Conversar sobre o que interessa ao outro — e fazer o outro se sentir importante, sinceramente — abre portas que argumento não abre. Carnegie fecha a parte do gostar com a regra de ouro social: trate como quer ser tratado, começando pelo interesse alheio.",
                   "teaching": "Falar do interesse do outro abre a porta que o argumento força.",
                   "practice": "Descubra o interesse principal de alguém com quem você precisa conversar.",
                   "reflection": "Suas conversas começam pelo seu interesse ou pelo do outro?"
+                },
+                {
+                  "n": 9,
+                  "t": "Make the Other Person Feel Important — and Do It Sincerely",
+                  "pt": "Faça o outro se sentir importante — e faça com sinceridade",
+                  "comment": "O desejo de importância é motor humano central: reconhecer o valor real do outro, com sinceridade e especificidade, abre portas que bajulação genérica não abre — porque o outro percebe a diferença.",
+                  "teaching": "Importância reconhecida com sinceridade é a moeda social mais forte que existe.",
+                  "practice": "Agradecer nomeando o que a pessoa fez de concreto — não “obrigado por tudo” — faz o reconhecimento pousar. Genérico soa protocolo; específico soa verdade.",
+                  "reflection": "Quem fez algo importante por você e ouviu só um agradecimento genérico?"
                 }
               ]
             },
             {
-              "name": "Parte III · Conquistar as pessoas para seu modo de pensar",
+              "name": "Parte III · Como conquistar as pessoas para o seu modo de pensar",
               "chapters": [
                 {
-                  "n": 7,
+                  "n": 10,
                   "t": "The Only Way to Get the Best of an Argument",
                   "pt": "A única forma de vencer uma discussão",
                   "comment": "Vencer discussão e perder a pessoa é derrota disfarçada: o único jeito de ganhar um argumento é evitá-lo, respeitar a opinião alheia e nunca dizer “você está errado” de saída. Admitir o próprio erro rápido e com entusiasmo desarma o outro.",
@@ -9307,7 +10416,25 @@
                   "reflection": "Você quer estar certo ou quer resolver junto?"
                 },
                 {
-                  "n": 8,
+                  "n": 11,
+                  "t": "Show Respect for the Other Person's Opinions. Never Say, “You're Wrong”",
+                  "pt": "Respeite a opinião do outro: nunca diga “você está errado”",
+                  "comment": "Dizer “você está errado” ataca identidade, não ideia — e a pessoa defende a identidade. Respeitar a opinião alheia mantém a porta aberta para ela mesma revisá-la.",
+                  "teaching": "Quem ouve “você está errado” defende a si mesmo, não a ideia: a conversa morre aí.",
+                  "practice": "Discordar apresentando fato e pergunta, sem veredito sobre a pessoa, mantém o outro na mesa. Correção que humilha produz teimosia, não aprendizado.",
+                  "reflection": "Sua última correção atacou a ideia ou a pessoa?"
+                },
+                {
+                  "n": 12,
+                  "t": "If You Are Wrong, Admit It Quickly and Emphatically",
+                  "pt": "Se você estiver errado, admita rápida e enfaticamente",
+                  "comment": "Admitir o erro antes que apontem desarma o crítico e devolve credibilidade: quem se corrige em público ganha o respeito que a teimosia perde. A admissão rápida é força, não fraqueza.",
+                  "teaching": "Admitir rápido desarma: quem se corrige primeiro fica com a credibilidade.",
+                  "practice": "Erro em reunião, prazo furado, dado errado: dizer “errei, e aqui está a correção” antes da cobrança muda o clima inteiro. Defender o indefensável custa o dobro.",
+                  "reflection": "Qual erro você ainda defende porque admitir parece perder?"
+                },
+                {
+                  "n": 13,
                   "t": "Begin in a Friendly Way and Get the Other Saying Yes",
                   "pt": "Comece amigavelmente e faça o outro dizer sim",
                   "comment": "Começar amigável, deixar o outro falar, fazê-lo sentir que a ideia é dele e ver as coisas pelo ponto de vista dele: a sequência de Carnegie para persuadir sem humilhar. Sim inicial abre caminho; confronto inicial fecha.",
@@ -9316,21 +10443,84 @@
                   "reflection": "Suas conversas difíceis começam com ponte ou com muro?"
                 },
                 {
-                  "n": 9,
+                  "n": 14,
+                  "t": "Get the Other Person Saying “Yes, Yes” Immediately",
+                  "pt": "Faça o outro dizer “sim, sim” desde o início",
+                  "comment": "Começar pelo acordo: perguntas cuja resposta é sim constroem momentum psicológico que torna o sim maior mais fácil. Quem começa discordando trava a conversa no não.",
+                  "teaching": "Acordo pequeno no início prepara o acordo grande: momentum também é psicológico.",
+                  "practice": "Numa negociação, abrir pelo que já é comum — objetivo, prazo, problema — antes do ponto disputado muda o tom inteiro. Começar pelo conflito cristaliza posições.",
+                  "reflection": "Você abre conversas difíceis pelo acordo ou pelo conflito?"
+                },
+                {
+                  "n": 15,
+                  "t": "Let the Other Person Do a Great Deal of the Talking",
+                  "pt": "Deixe o outro falar a maior parte do tempo",
+                  "comment": "Quem fala mais numa conversa de persuasão costuma ser quem perde: deixar o outro expor razões, objeções e desejos revela o mapa onde a proposta precisa pousar.",
+                  "teaching": "Persuadir ouvindo: o outro entrega, falando, as razões que o convenceriam.",
+                  "practice": "Venda, negociação, entrevista: pergunta aberta e silêncio produzem informação que discurso nenhum produz. Falar demais é defender-se do que não foi dito.",
+                  "reflection": "Na sua última conversa importante, quem falou mais?"
+                },
+                {
+                  "n": 16,
+                  "t": "Let the Other Person Feel That the Idea Is His or Hers",
+                  "pt": "Deixe o outro sentir que a ideia é dele",
+                  "comment": "Ideia imposta encontra resistência; ideia que a pessoa sente como sua encontra defesa. Plantar a semente e deixar o outro colher a autoria é persuasão que dura.",
+                  "teaching": "Autoria sentida gera defesa: ninguém ataca a própria ideia.",
+                  "practice": "Sugerir em forma de pergunta, deixar o outro completar o desenho e dar crédito público: a proposta anda porque virou dele. Quem precisa do crédito perde a adoção.",
+                  "reflection": "Onde a sua necessidade de crédito está travando a adoção da ideia?"
+                },
+                {
+                  "n": 17,
+                  "t": "Try Honestly to See Things from the Other Person's Point of View",
+                  "pt": "Tente honestamente ver as coisas do ponto de vista do outro",
+                  "comment": "Antes de argumentar, habitar a posição alheia: o que o outro teme, ganha e perde com cada opção. Perspectiva honesta não é concordância — é mapa do terreno onde a decisão vai morar.",
+                  "teaching": "Entender o ponto de vista alheio não obriga a concordar: obriga a argumentar no terreno real.",
+                  "practice": "Conflito de equipe, cliente difícil, negociação travada: escrever a posição do outro com as palavras dele, até ele reconhecer, destrava mais que repetir a própria.",
+                  "reflection": "Você conseguiria defender a posição contrária a ponto de o outro reconhecer?"
+                },
+                {
+                  "n": 18,
+                  "t": "Be Sympathetic with the Other Person's Ideas and Desires",
+                  "pt": "Seja simpático com as ideias e desejos do outro",
+                  "comment": "“Não culpo você por sentir isso; no seu lugar, eu sentiria o mesmo”: simpatia declarada desarma defesa e abre ouvido. A frase funciona porque reconhece o sentimento antes de discutir o fato.",
+                  "teaching": "Reconhecer o sentimento antes do fato abre o ouvido que o fato sozinho não abre.",
+                  "practice": "Reclamação, conflito, má notícia: validar primeiro — sem necessariamente concordar — muda a conversa de defesa para solução. Pular a validação cobra resistência.",
+                  "reflection": "Você valida antes de corrigir, ou corrige sobre a defesa do outro?"
+                },
+                {
+                  "n": 19,
                   "t": "Appeal to the Nobler Motives",
                   "pt": "Apele aos motivos mais nobres",
                   "comment": "Pessoas agem por motivos que gostam de confessar: apelar à honra, à justiça e ao desejo de ser grande move mais que apelar ao medo ou à ganância. Dramatizar ideias e lançar desafios completam o arsenal de persuasão de Carnegie.",
                   "teaching": "Apelar ao motivo nobre move quem o medo só paralisa.",
                   "practice": "Reformule um pedido apelando ao melhor motivo da outra pessoa.",
                   "reflection": "Você apela ao medo, à ganância ou à grandeza do outro?"
+                },
+                {
+                  "n": 20,
+                  "t": "Dramatize Your Ideas",
+                  "pt": "Dramatize suas ideias",
+                  "comment": "Verdade sem encenação não vende: demonstrar, mostrar, encenar a ideia com exemplo vivo fixa o que o argumento abstrato não fixa. Carnegie aprendeu com vendedores e pregadores.",
+                  "teaching": "Ideia demonstrada convence mais que ideia apenas afirmada: mostre, não só diga.",
+                  "practice": "Apresentar proposta com protótipo, história ou demonstração ao vivo muda a recepção. Número sem cena é esquecido; cena com número fica.",
+                  "reflection": "Qual ideia sua está só afirmada, esperando uma demonstração?"
+                },
+                {
+                  "n": 21,
+                  "t": "Throw Down a Challenge",
+                  "pt": "Lance um desafio",
+                  "comment": "Pessoas respondem a desafio e competição saudável mais que a ordem: transformar tarefa em jogo com meta clara e placar visível mobiliza energia que o pedido comum não mobiliza.",
+                  "teaching": "Desafio bem lançado mobiliza o que ordem não mobiliza: orgulho também é motor.",
+                  "practice": "Meta com placar, prazo com visibilidade, competição amistosa entre equipes: desenhar o desafio é desenhar a energia. Sem placar, o desafio vira só pressão.",
+                  "reflection": "Qual tarefa sua viraria energia se virasse desafio com placar?"
                 }
               ]
             },
             {
-              "name": "Parte IV · Liderar sem ofender",
+              "name": "Parte IV · Seja um líder",
               "chapters": [
                 {
-                  "n": 10,
+                  "n": 22,
                   "t": "Begin with Praise and Call Attention to Mistakes Indirectly",
                   "pt": "Comece com elogio e aponte erros indiretamente",
                   "comment": "Liderar mudando pessoas sem ofender: começar com elogio sincero, apontar erro indiretamente, falar dos próprios erros primeiro e fazer perguntas em vez de dar ordens. A sequência protege a autoestima de quem precisa mudar.",
@@ -9339,7 +10529,25 @@
                   "reflection": "Suas correções protegem ou ferem quem precisa mudar?"
                 },
                 {
-                  "n": 11,
+                  "n": 23,
+                  "t": "Talk About Your Own Mistakes Before Criticizing the Other Person",
+                  "pt": "Fale dos seus erros antes de criticar o outro",
+                  "comment": "Quem começa confessando a própria falha ganha o direito de apontar a alheia: a crítica vira conversa entre iguais, não sentença de cima. Humildade estratégica abre o ouvido que a autoridade fecha.",
+                  "teaching": "Confessar o próprio erro primeiro transforma crítica em conversa entre iguais.",
+                  "practice": "Feedback difícil fica mais fácil de ouvir quando quem fala já se colocou no mesmo barco. “Eu já errei nisso” não é fraqueza: é ponte.",
+                  "reflection": "Você critica de cima ou de dentro do mesmo barco?"
+                },
+                {
+                  "n": 24,
+                  "t": "Ask Questions Instead of Giving Direct Orders",
+                  "pt": "Faça perguntas em vez de dar ordens diretas",
+                  "comment": "Pergunta preserva autonomia e convida a pensar; ordem direta convida a obedecer ou resistir. “O que você acha de tentar assim?” produz dono da solução, não executor ressentido.",
+                  "teaching": "Pergunta cria dono; ordem cria executor: escolha conforme o compromisso que precisa.",
+                  "practice": "Liderar por perguntas funciona quando a equipe sabe o caminho e precisa de propriedade sobre ele. Ordem direta guarda-se para emergência e segurança.",
+                  "reflection": "Onde você ordena o que uma pergunta resolveria com mais dono?"
+                },
+                {
+                  "n": 25,
                   "t": "Let the Other Person Save Face",
                   "pt": "Deixe o outro salvar a face",
                   "comment": "Ninguém muda bem humilhado: deixar o outro salvar a face, elogiar o menor progresso e dar reputação a zelar transforma resistência em esforço. Carnegie trata a dignidade como ferramenta de liderança, não como enfeite.",
@@ -9348,13 +10556,49 @@
                   "reflection": "Você dá reputação a zelar ou só aponta o que falta?"
                 },
                 {
-                  "n": 12,
+                  "n": 26,
+                  "t": "Praise the Slightest Improvement and Praise Every Improvement",
+                  "pt": "Elogie a menor melhoria — e elogie toda melhoria",
+                  "comment": "Reforço específico e frequente molda comportamento mais que crítica: elogiar o avanço pequeno, nomeando o que melhorou, ensina o caminho e alimenta a repetição.",
+                  "teaching": "Elogio específico ao avanço pequeno é o trilho por onde o comportamento novo anda.",
+                  "practice": "Aprendizado de filho, colega ou você mesmo: marcar progresso concreto sustenta esforço longo. Só apontar o que falta ensina a esconder, não a melhorar.",
+                  "reflection": "Qual avanço pequeno ao seu redor passou sem elogio específico?"
+                },
+                {
+                  "n": 27,
+                  "t": "Give the Other Person a Fine Reputation to Live Up To",
+                  "pt": "Dê ao outro uma boa reputação para ele honrar",
+                  "comment": "Tratar a pessoa como se já tivesse a qualidade que se quer dela — pontual, cuidadosa, honesta — cria reputação a honrar, e ela se esforça para não decepcionar a imagem.",
+                  "teaching": "Reputação emprestada vira compromisso: tratamos de honrar a imagem que nos deram.",
+                  "practice": "Delegar confiando e dizer por que confia produz mais que vigiar desconfiando. A expectativa declarada molda o comportamento que a confirma.",
+                  "reflection": "Que reputação você está emprestando a quem trabalha com você?"
+                },
+                {
+                  "n": 28,
+                  "t": "Use Encouragement. Make the Fault Seem Easy to Correct",
+                  "pt": "Use encorajamento: faça o erro parecer fácil de corrigir",
+                  "comment": "Quem acredita que não consegue, não tenta: apresentar a correção como alcançável e o próximo passo como pequeno destrava quem a crítica paralisou.",
+                  "teaching": "Erro apresentado como corrigível convida à tentativa; como defeito de caráter, à desistência.",
+                  "practice": "Ensinar, treinar, recuperar: quebrar a correção em passo pequeno e celebrar o primeiro avanço devolve movimento a quem travou. Tamanho do passo decide a coragem.",
+                  "reflection": "Qual correção você apresentou grande demais para ser tentada?"
+                },
+                {
+                  "n": 29,
                   "t": "Make the Fault Seem Easy to Correct",
                   "pt": "Faça o erro parecer fácil de corrigir",
                   "comment": "Encorajar, tornar o erro fácil de corrigir e fazer a pessoa ficar feliz em fazer o que você sugere: o fechamento de Carnegie é liderança como desenho de experiência — a pessoa muda porque o caminho foi feito atraente, não porque foi vencida.",
                   "teaching": "Pessoa muda quando o caminho é atraente, não quando é vencida.",
                   "practice": "Torne fácil e atraente o primeiro passo de uma mudança que você pede a alguém.",
                   "reflection": "Você desenha o caminho da mudança ou só cobra o destino?"
+                },
+                {
+                  "n": 30,
+                  "t": "Make the Other Person Happy About Doing the Thing You Suggest",
+                  "pt": "Faça o outro ficar feliz em fazer o que você sugere",
+                  "comment": "O fecho do livro amarra liderança e influência: alinhar o pedido ao interesse, orgulho e benefício de quem executa, de modo que cumprir seja ganho, não favor. Quem ganha junto, cumpre junto.",
+                  "teaching": "Pedido alinhado ao interesse de quem executa não precisa de cobrança.",
+                  "practice": "Delegar mostrando o que a pessoa ganha — aprendizado, visibilidade, alívio — muda a energia da tarefa. Tarefa que só beneficia quem pede nasce devendo motivação.",
+                  "reflection": "Na sua última delegação, o que quem executou ganhou?"
                 }
               ]
             }
@@ -10284,7 +11528,7 @@
           title:"Rosetta Book — Clube do livro de todas as áreas do conhecimento",
           description:"Rosetta Book, o clube do livro da família Rosetta: engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo, inteligência artificial, redes sociais e o radar de temas em alta — com resenha, capítulos comentados, as Lições que ficam, 88 Frases célebres com original, tradução e contexto o videocast capítulo a capítulo com Rose e Peter e o Radar comentado, com os quatro quadrantes do Thoughtworks Technology Radar.",
           subtitle:"O clube do livro da família Rosetta, agora de todas as áreas do conhecimento: engenharia de software, ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo, inteligência artificial, redes sociais e o radar de temas em alta — com resenha, comentários capítulo a capítulo, as lições que ficam, as <b>Frases célebres</b> de cada obra, o <b>Videocast</b> com Rose e Peter, capítulo a capítulo, e o <b>Radar comentado</b>, com os quatro quadrantes do Thoughtworks Technology Radar ligados aos livros da estante.",
-          stats:"<a href=\"#estante\" data-stat-go=\"livros\"><b>74</b> livros na estante</a><a href=\"#estante\" data-stat-go=\"temas\"><b>18</b> temas</a><span class=\"stats-pair\"><a href=\"#featured\" data-stat-go=\"completos\"><b>74</b> livros completos</a> · <a href=\"#estante\" data-stat-go=\"em-breve\"><b>0</b> em breve</a></span><a href=\"#featured\" data-stat-go=\"capitulos\"><b>1.111</b> capítulos, livros e temas comentados</a><a href=\"#frases-celebres\" data-stat-go=\"frases\"><b>88</b> frases célebres</a><a href=\"#videocast\" data-stat-go=\"videocast\"><b>▶</b> videocast capítulo a capítulo</a><a href=\"#radar\" data-stat-go=\"radar\"><b>4</b> quadrantes do Radar comentado</a>",
+          stats:"<a href=\"#estante\" data-stat-go=\"livros\"><b>74</b> livros na estante</a><a href=\"#estante\" data-stat-go=\"temas\"><b>18</b> temas</a><span class=\"stats-pair\"><a href=\"#featured\" data-stat-go=\"completos\"><b>74</b> livros completos</a> · <a href=\"#estante\" data-stat-go=\"em-breve\"><b>0</b> em breve</a></span><a href=\"#featured\" data-stat-go=\"capitulos\"><b>1.235</b> capítulos, livros e temas comentados</a><a href=\"#frases-celebres\" data-stat-go=\"frases\"><b>88</b> frases célebres</a><a href=\"#videocast\" data-stat-go=\"videocast\"><b>▶</b> videocast capítulo a capítulo</a><a href=\"#radar\" data-stat-go=\"radar\"><b>4</b> quadrantes do Radar comentado</a>",
           statsLabel:"Resumo do Rosetta Book", jumpLabel:"Ir para uma seção",
           jumpShelf:"Estante", jumpThemes:"Temas", jumpComplete:"Completos", jumpSoon:"Em breve", jumpQuotes:"Frases", jumpVideocast:"Videocast", jumpRadar:"Radar",
           focusShowing:"Mostrando só:", focusShowAll:"Mostrar tudo",
@@ -10410,7 +11654,7 @@
           aboutHistoryTitle:"História", aboutPurposeTitle:"Finalidade",
           aboutHistory:"<p>O Rosetta Book é o clube do livro da família Rosetta. A estante nasceu com 20 clássicos de engenharia de software e abriu para todas as áreas do conhecimento: ciência e tecnologia, finanças e negócios, filosofia, história, desenvolvimento pessoal, estoicismo, inteligência artificial, redes sociais e o radar de temas em alta. A área de IA estreou com Nexus, de Yuval Noah Harari, o livro recomendado para chamar a atenção de qualquer área nestes tempos de inteligência artificial.</p><p>Já estão completos Designing Data-Intensive Applications, Meditações, Essencialismo, Nexus, Engenheiro de Software com Mentalidade de Produto, de Drew Hoskins, Team Topologies, de Matthew Skelton e Manuel Pais, Projeto Fênix, de Gene Kim, Kevin Behr e George Spafford, A Startup Enxuta, de Eric Ries, Engenharia de IA, de Chip Huyen, Staff Engineer, de Will Larson, Building Microservices, de Sam Newman, Fundamentals of Software Architecture, de Mark Richards e Neal Ford, Clean Architecture, de Robert C. Martin, Domain-Driven Design, de Eric Evans, Aprenda Domain-Driven Design, de Vlad Khononov, Site Reliability Engineering, da equipe do Google, Refactoring, de Martin Fowler, Release It!, de Michael T. Nygard, Accelerate, de Nicole Forsgren, Jez Humble e Gene Kim , Kubernetes in Action, de Marko Lukša , Hands-On Large Language Models, de Jay Alammar e Maarten Grootendorst, Designing Machine Learning Systems, de Chip Huyen, LLM Engineer's Handbook, de Paul Iusztin e Maxime Labonne, Vida 3.0, de Max Tegmark, Superinteligência, de Nick Bostrom, Atlas da IA, de Kate Crawford, A Onda que se Aproxima, de Mustafa Suleyman (com Michael Bhaskar), e Kubernetes: Up and Running, de Brendan Burns, Joe Beda e Kelsey Hightower e Kubernetes Patterns, de Bilgin Ibryam e Roland Huß. A seção Frases célebres reúne 88 frases dos autores da estante e de clássicos que conversam com ela, começando pelas janelas quebradas de The Pragmatic Programmer. E o videocast já está no ar: Rose e Peter comentam os livros capítulo a capítulo, com diagramas e legendas. E a categoria Radar — Temas em Alta, de engenharia aplicada ao cliente, estreou com Forward Deployed Engineering, de Andrew Chatfield, já completo a pedido do clube — publicação independente, reputação ainda não formada, lida como radar e não como cânone. E A Psicologia Financeira, de Morgan Housel, entrou na prateleira de finanças: comportamento, paciência e margem para o erro, capítulo a capítulo. E Antifrágil, de Nassim Nicholas Taleb, pedido antigo do clube, entrou completo em Ciência e Tecnologia: o que ganha com o caos, opcionalidade, via negativa e pele em jogo, prólogo e 25 capítulos comentados. E Tecnofeudalismo, de Yanis Varoufakis, entrou completo em Ciência e Tecnologia: plataformas como feudos digitais, renda no lugar do lucro e a pergunta se o capitalismo já morreu — tese forte, lida com espírito crítico, capítulo a capítulo. E estreou a prateleira de Redes Sociais, com três livros completos de uma vez: A Era do Capitalismo de Vigilância, de Shoshana Zuboff (o modelo de negócio), Dez Argumentos para Você Deletar Agora Suas Redes Sociais, de Jaron Lanier (a saída pessoal) e Os Engenheiros do Caos, de Giuliano da Empoli (a máquina na política) — 38 capítulos comentados. E, a pedido do clube a partir de uma foto da Amazon, entraram completos Arquitetura de Software: As Partes Difíceis, de Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani, e Projetando Sistemas Distribuídos, de Brendan Burns — 28 capítulos comentados e dois episódios novos do videocast, o capítulo 1 de cada um com Rose e Peter. E a prateleira de Finanças e Negócios ficou completa: Pai Rico, Pai Pobre, de Robert T. Kiyosaki, O Investidor Inteligente, de Benjamin Graham, e Empresas Feitas para Vencer, de Jim Collins, entraram completos — 38 capítulos comentados e três episódios novos do videocast, o capítulo 1 de cada um com Rose e Peter. E a prateleira de História ficou completa: Armas, Germes e Aço, de Jared Diamond, Homo Deus, de Yuval Noah Harari, A Era dos Extremos, de Eric Hobsbawm, 1499: O Brasil Antes de Cabral, de Reinaldo José Lopes, e Escravidão, de Laurentino Gomes, entraram completos — 75 capítulos comentados e cinco episódios novos do videocast, o capítulo 1 de cada um com Rose e Peter. E o videocast ganhou o capítulo 1 dos clássicos técnicos Clean Code, The Pragmatic Programmer, Design Patterns, Implementing Domain-Driven Design e Code Complete, e depois, no lote 1 de 5, The Mythical Man-Month, Software Architecture in Practice, Patterns of Enterprise Application Architecture, Working Effectively with Legacy Code e The Art of Computer Programming (volume 1), e depois, no lote 2 de 5, Introduction to Algorithms, Sapiens, Uma Breve História do Tempo, O Gene Egoísta e Rápido e Devagar, e depois, no lote 3 de 5, A República, Ética a Nicômaco, Assim Falou Zaratustra, O Mundo de Sofia e Sobre a Liberdade, depois, no lote 4 de 5, Hábitos Atômicos, O Poder do Hábito, A Sutil Arte de Ligar o F*da-se, Como Fazer Amigos e Influenciar Pessoas e Cartas a Lucílio, e no lote 5 de 5, Manual de Epicteto, Discursos e Sobre a Brevidade da Vida, com Rose e Peter em PT-BR, EN e ES — e, na v1.66, o capítulo 1 dos 32 livros restantes, completando 75 episódios no ar, cobrindo 73 dos 74 livros da estante (só Meditações fica sem vídeo, por decisão do clube).</p>",
           aboutPurpose:"<p>A finalidade é transformar a leitura dos grandes livros em aprendizado que se aplica: cada livro completo traz resenha, capítulos comentados com o ensinamento de cada um, aplicação prática em qualquer contexto e uma pergunta para refletir, além das Lições que ficam para copiar e guardar.</p><p>As Frases célebres vêm sempre com a frase original, a tradução e uma breve descrição do contexto em que foi dita — o videocast leva a mesma conversa para a tela, capítulo a capítulo, e o Radar comentado acompanha os quatro quadrantes do Thoughtworks Technology Radar ligando cada tema aos livros da estante.</p>",
-          changelogItems:"<li><b>v1.66 — videocast completo:</b> Rose e Peter gravam o capítulo 1 dos 32 livros que faltavam — gestão e produto, IA prática e sociedade, arquitetura e DDD, Kubernetes e código, redes sociais, ciência e finanças, A Startup Enxuta e Projeto Fênix — com diagramas e legendas em PT-BR, EN e ES. O videocast chega a 75 episódios, cobrindo 73 dos 74 livros da estante; só Meditações fica sem vídeo, por decisão do clube.</li><li><b>v1.65 — videocast, lote 5 de 5:</b> Rose e Peter gravam a seção 1 do Manual de Epicteto (a dicotomia do controle), o discurso 1 dos Discursos (o que está em nosso poder) e o capítulo 1 de Sobre a Brevidade da Vida (não é breve, é desperdiçada), com diagramas e legendas em PT-BR, EN e ES. O videocast chega a 43 episódios e fecha a leva de 28 livros da v1.58.</li><li><b>v1.64 — videocast, lote 4 de 5:</b> Rose e Peter gravam o capítulo 1 de Hábitos Atômicos, O Poder do Hábito, A Sutil Arte de Ligar o F*da-se e Como Fazer Amigos e Influenciar Pessoas, e a Carta 1 de Cartas a Lucílio, com diagramas e legendas em PT-BR, EN e ES. O videocast chega a 40 episódios.</li><li><b>v1.63 — videocast, lote 3 de 5:</b> Rose e Peter gravam o capítulo 1 de A República, Ética a Nicômaco, Assim Falou Zaratustra, O Mundo de Sofia e Sobre a Liberdade, com diagramas e legendas em PT-BR, EN e ES. O videocast chega a 35 episódios.</li><li><b>v1.62 — videocast, lote 2 de 5:</b> Rose e Peter gravam o capítulo 1 de Introduction to Algorithms, Sapiens, Uma Breve História do Tempo, O Gene Egoísta e Rápido e Devagar, com diagramas e legendas em PT-BR, EN e ES. O videocast chega a 30 episódios.</li><li><b>v1.61 — videocast, lote 1 de 5:</b> Rose e Peter gravam o capítulo 1 de The Mythical Man-Month, Software Architecture in Practice, Patterns of Enterprise Application Architecture, Working Effectively with Legacy Code e The Art of Computer Programming (volume 1), com diagramas e legendas em PT-BR, EN e ES. O videocast chega a 25 episódios.</li><li><b>v1.60 — videocast dos clássicos técnicos, capítulo 1:</b> Rose e Peter gravam o capítulo 1 de Clean Code, The Pragmatic Programmer, Design Patterns, Implementing Domain-Driven Design e Code Complete, com diagramas e legendas em PT-BR, EN e ES. O videocast chega a 20 episódios.</li><li><b>v1.59 — comprar na Amazon e lugar para configurar o link de Associado:</b> cada livro ganha o botão “Comprar na Amazon” e o rodapé ganha o botão “Link de Associado Amazon”, onde dá para colar a tag ou o link inteiro, testar a prévia e copiar a tag para valer para todos os visitantes.</li><li><b>v1.58 — estante completa: os 28 que faltavam, todos completos:</b> a pedido do clube, entram de uma vez todos os livros que estavam em breve, com resenha, capítulos comentados e Lições que ficam nos três idiomas. <b>Técnicos (11):</b> Clean Code, The Pragmatic Programmer, Design Patterns, Implementing Domain-Driven Design, Code Complete, The Mythical Man-Month, Software Architecture in Practice, Patterns of Enterprise Application Architecture, Working Effectively with Legacy Code, The Art of Computer Programming e Introduction to Algorithms. <b>Ciência e Tecnologia (4):</b> Sapiens, Uma Breve História do Tempo, O Gene Egoísta e Rápido e Devagar. <b>Filosofia (5):</b> A República, Ética a Nicômaco, Assim Falou Zaratustra, O Mundo de Sofia e Sobre a Liberdade. <b>Desenvolvimento Pessoal (4):</b> Hábitos Atômicos, O Poder do Hábito, A Sutil Arte de Ligar o F*da-se e Como Fazer Amigos e Influenciar Pessoas. <b>Estoicismo (4):</b> Cartas a Lucílio, Manual de Epicteto, Discursos e Sobre a Brevidade da Vida. São 380 capítulos, livros e temas comentados novos — a estante fecha com 74 livros em 18 temas, <b>74 completos, 0 em breve</b> e 1.111 capítulos comentados. Os vídeos do capítulo 1 desses livros, com Rose e Peter, vêm no próximo lote, como nas prateleiras anteriores: primeiro as resenhas completas, depois o videocast.</li><li><b>v1.57 — prateleira de História completa, com vídeos:</b> a pedido do clube, seguimos com os livros de história e entram completos <b>Armas, Germes e Aço</b>, de Jared Diamond (19 capítulos: a pergunta de Yali, geografia e o destino dos continentes), <b>Homo Deus</b>, de Yuval Noah Harari (11 capítulos: fome, peste e guerra vencidas — e agora?), <b>A Era dos Extremos</b>, de Eric Hobsbawm (19 capítulos: o breve século XX, de 1914 a 1991), <b>1499: O Brasil Antes de Cabral</b>, de Reinaldo José Lopes (12 capítulos: Luzia, cidades do Xingu e o Brasil de 12 mil anos) e <b>Escravidão</b>, de Laurentino Gomes (14 capítulos: do primeiro leilão, em 1444, à morte de Zumbi). São 75 capítulos comentados, com resenha e Lições que ficam, e cinco episódios novos do videocast, Rose e Peter no capítulo 1 de cada livro, nos três idiomas — agora 15 episódios no ar. A estante segue com 74 livros em 18 temas, agora 46 completos, 28 em breve e 731 capítulos comentados.</li><li><b>v1.56 — prateleira de Finanças completa, com vídeos:</b> a pedido do clube, seguimos com os livros de finanças e entram completos <b>Pai Rico, Pai Pobre</b>, de Robert T. Kiyosaki (9 capítulos: dois pais, ativos × passivos, corrida dos ratos), <b>O Investidor Inteligente</b>, de Benjamin Graham (20 capítulos: investir × especular, Sr. Mercado e margem de segurança) e <b>Empresas Feitas para Vencer</b>, de Jim Collins (9 capítulos: liderança nível 5, primeiro quem depois o quê, porco-espinho e o volante) — resenhas, capítulos comentados e as Lições que ficam, em PT-BR, EN e ES, com leitura crítica onde o livro pede. E o videocast ganha três episódios novos, Rose e Peter no capítulo 1 de cada livro, nos três idiomas — agora 10 episódios no ar. A estante segue com 74 livros em 18 temas, agora 41 completos, 33 em breve e 656 capítulos, livros e temas comentados, além das 88 Frases célebres.</li><li><b>v1.55 — dois livros novos completos, com vídeos:</b> a pedido do clube, a partir da foto da Amazon, entram completos <b>Arquitetura de Software: As Partes Difíceis</b>, de Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani (15 capítulos: acoplamento, decomposição, dados, sagas, contratos e a análise de trade-offs), e <b>Projetando Sistemas Distribuídos</b>, de Brendan Burns (13 capítulos: sidecar, ambassador, adapter, replicação, fragmentação, scatter/gather, filas e lote coordenado) — resenhas, capítulos comentados e as Lições que ficam, em PT-BR, EN e ES. Fundamentos da Arquitetura de Software, também na foto, já estava completo na estante. E o videocast ganha dois episódios novos, Rose e Peter no capítulo 1 de cada livro, nos três idiomas — agora 7 episódios no ar. A estante vai a 74 livros em 18 temas, 38 completos, 36 em breve e 618 capítulos comentados.</li><li><b>v1.54 — Frases célebres com chevron em cada frase:</b> além do chevron por tema, cada uma das 88 frases agora vem recolhida, mostrando só a prévia, o autor e a obra; toque no chevron da frase para abrir o original, a tradução, o contexto e os botões de copiar e abrir o livro. Expandir todas e Recolher todas também abrem e fecham cada frase.</li><li><b>v1.53 — nova prateleira, três livros completos:</b> estreia o tema <b>Redes Sociais</b>, a pedido do clube, com A Era do Capitalismo de Vigilância, de Shoshana Zuboff (18 capítulos: excedente comportamental, renderização, poder instrumentário e o direito ao tempo futuro), Dez Argumentos para Você Deletar Agora Suas Redes Sociais, de Jaron Lanier (introdução, os dez argumentos e a conclusão dos gatos) e Os Engenheiros do Caos, de Giuliano da Empoli (introdução, seis capítulos e a política quântica) — resenhas críticas, 38 capítulos comentados e as Lições que ficam, em PT-BR, EN e ES. A estante vai a 72 livros em 18 temas, 36 completos e 590 capítulos comentados.</li><li><b>v1.52 — novo livro completo:</b> Tecnofeudalismo, de Yanis Varoufakis, entra na estante já completo em Ciência e Tecnologia, a pedido do clube — resenha crítica (tese forte, lida como lente e não como veredito), os 7 capítulos comentados (o lamento de Hesíodo, metamorfoses do capitalismo, capital na nuvem, os cloudalistas e a morte do lucro, como chamamos isto, o impacto global e a fuga do tecnofeudalismo) e as Lições que ficam, em PT-BR, EN e ES. A estante passa a 69 livros em 17 temas, agora 33 completos, 36 em breve, 552 capítulos, livros e temas comentados e 88 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.51 — novo livro completo:</b> Antifrágil, de Nassim Nicholas Taleb, sai do em breve e entra completo em Ciência e Tecnologia, a pedido do clube — resenha, o prólogo e os 25 capítulos comentados nos sete livros (o Antifrágil, modernidade e a negação da antifragilidade, uma visão não preditiva do mundo, opcionalidade e tecnologia, o não linear, via negativa e a ética da fragilidade) e as Lições que ficam, em PT-BR, EN e ES. A estante segue com 68 livros em 17 temas, agora 32 completos, 36 em breve, 545 capítulos, livros e temas comentados e 88 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.50 — novo livro completo:</b> A Psicologia Financeira, de Morgan Housel, sai do em breve e entra completo em Finanças e Negócios, a pedido do clube — resenha, os 20 capítulos comentados (ninguém é maluco, sorte e risco, nunca é suficiente, juros compostos, ficar rico × continuar rico, caudas, liberdade, o paradoxo do homem no carro, riqueza invisível, guardar dinheiro, razoável &gt; racional, surpresa, margem para o erro, você vai mudar, nada é de graça, você e eu, a sedução do pessimismo, acreditar em qualquer coisa, juntando tudo e confissões) e as Lições que ficam, em PT-BR, EN e ES. A estante segue com 68 livros em 17 temas, agora 31 completos, 37 em breve, 519 capítulos, livros e temas comentados e 88 Frases célebres.</li><li><b>v1.49 — novo livro completo:</b> Forward Deployed Engineering, de Andrew Chatfield, sai do em breve e entra completo no Radar — Temas em Alta, a pedido do clube — resenha honesta (publicação independente onepagecode, reputação ainda não formada, sem avaliações inventadas), os 12 temas do guia comentados (descoberta do cliente, escopo, confiança, desenho da solução, full stack, agentes de IA, integração empresarial, segurança, avaliação, implantação, adoção e do campo para o produto) e as Lições que ficam, em PT-BR, EN e ES. A estante segue com 68 livros em 17 temas, agora 30 completos, 38 em breve, 499 capítulos, livros e temas comentados e 88 Frases célebres. Os vídeos dos temas vêm depois, como combinado.</li><li><b>v1.48 — nova categoria Radar — Temas em Alta:</b> engenharia aplicada ao cliente estreia na estante com Forward Deployed Engineering, de Andrew Chatfield (onepagecode), como em breve — tema em alta, reputação ainda não formada e sem avaliações de leitores encontradas, então sem resenha inventada: a completa vem depois de confirmar conteúdo e reputação. A estante passa a 68 livros em 17 temas, 29 completos, 39 em breve, 487 capítulos comentados e 88 Frases célebres.</li><li><b>v1.47 — novo livro completo:</b> Kubernetes Patterns, de Bilgin Ibryam e Roland Huß, já na estante, entra completo e fecha a trilogia Kubernetes — resenha, os 30 capítulos comentados (padrões fundamentais, comportamentais, estruturais, de configuração, de segurança e avançados, na segunda edição de 2023), as Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. A estante segue com 67 livros em 16 temas, agora 29 completos, 38 em breve, 487 capítulos comentados e 88 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.46 — novo livro completo:</b> Kubernetes: Up and Running, de Brendan Burns, Joe Beda e Kelsey Hightower, já na estante, entra completo na prateleira de Kubernetes — resenha, os 22 capítulos comentados (velocidade e imutabilidade, pods e serviços, deployments e jobs, RBAC, service mesh, armazenamento, extensões, políticas, multicluster e organização), as Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. A estante segue com 67 livros em 16 temas, agora 28 completos, 39 em breve, 457 capítulos comentados e 86 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.45 — novo livro completo:</b> A Onda que se Aproxima, de Mustafa Suleyman (com Michael Bhaskar), já na estante, entra completo na prateleira de Inteligência Artificial — resenha, o prólogo, os 14 capítulos e o fecho comentados (Homo Technologicus, a próxima onda, estados de fracasso e através da onda, com os dez passos rumo à contenção), as Lições que ficam e 1 nova Frase célebre, em PT-BR, EN e ES. A estante segue com 67 livros em 16 temas, agora 27 completos, 40 em breve, 435 capítulos comentados e 84 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.44 — novo livro completo:</b> Atlas da IA, de Kate Crawford, já na estante, entra completo na prateleira de Inteligência Artificial — resenha, a introdução, os 6 capítulos e a conclusão comentados (Terra, Trabalho, Dados, Classificação, Afeto, Estado e Poder), as Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. A estante segue com 67 livros em 16 temas, agora 26 completos, 41 em breve, 419 capítulos comentados e 83 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.43 — novo livro completo:</b> Superinteligência, de Nick Bostrom, já na estante, entra completo na prateleira de Inteligência Artificial — resenha, os 15 capítulos comentados (caminhos e formas, poder, superpoderes e vontade, o problema do controle, estratégia e hora decisiva), as Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. A estante segue com 67 livros em 16 temas, agora 25 completos, 42 em breve, 411 capítulos comentados e 81 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.42 — novo livro completo:</b> Vida 3.0, de Max Tegmark, já na estante, entra completo na prateleira de Inteligência Artificial — resenha, o conto da Equipe Ômega, os 8 capítulos e o epílogo comentados (a conversa e a matéria inteligente, o futuro próximo e a explosão, cenários para dez mil anos, objetivos e consciência), as Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. A estante segue com 67 livros em 16 temas, agora 24 completos, 43 em breve, 396 capítulos comentados e 79 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.41 — novo livro completo:</b> LLM Engineer's Handbook, de Paul Iusztin e Maxime Labonne, já na estante, entra completo na prateleira de Inteligência Artificial — resenha, os 11 capítulos e o apêndice comentados (o LLM Twin e os dados, treinar e avaliar, servir e operar em produção), as Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. A estante segue com 67 livros em 16 temas, agora 23 completos, 44 em breve, 386 capítulos comentados e 77 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.40 — novo livro completo:</b> Designing Machine Learning Systems, de Chip Huyen, já na estante, entra completo na prateleira de Inteligência Artificial — resenha, os 11 capítulos comentados (fundamentos e dados, o modelo em produção, operação e pessoas), as Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. A estante segue com 67 livros em 16 temas, agora 22 completos, 45 em breve, 374 capítulos comentados e 75 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.39 — novo livro completo:</b> Hands-On Large Language Models, de Jay Alammar e Maarten Grootendorst, já na estante, entra completo na prateleira de Inteligência Artificial — resenha, os 12 capítulos comentados (entendendo os modelos de linguagem, usando modelos pré-treinados e treinando e ajustando), as Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. A estante segue com 67 livros em 16 temas, agora 21 completos, 46 em breve, 363 capítulos comentados e 73 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.38.1 — correção da fila:</b> o livro completo mais recente é Kubernetes in Action, de Marko Lukša, na prateleira de Kubernetes — resenha, os 18 capítulos comentados, as Lições que ficam e as Frases célebres, em PT-BR, EN e ES. O próximo da fila é Hands-On Large Language Models, já na estante. A estante fica com 67 livros em 16 temas, 20 completos, 47 em breve, 351 capítulos comentados e 71 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.37 — novo livro completo:</b> Kubernetes in Action, de Marko Lukša, já na estante, entra completo na prateleira de Kubernetes — resenha, os 18 capítulos comentados (visão geral, conceitos centrais e além do básico), as Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. O próximo da fila é Hands-On Large Language Models, já na estante. A estante segue com 67 livros em 16 temas, agora 20 completos, 47 em breve, 351 capítulos comentados e 71 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.36 — novo livro completo:</b> Accelerate, de Nicole Forsgren, Jez Humble e Gene Kim, já na estante, entra completo na prateleira de Gestão — resenha da pesquisa DORA, os 12 capítulos comentados (o que encontramos, a pesquisa e a transformação), as Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. A estante segue com 67 livros em 16 temas, agora 19 completos, 48 em breve, 333 capítulos comentados e 69 Frases célebres. Com ele, a fila técnica original do clube se completa. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.35 — novo livro completo:</b> Release It!, de Michael T. Nygard, já na estante, entra completo na prateleira de Arquitetura — resenha da 2ª edição (2018), os 17 capítulos comentados (criar estabilidade, projetar para produção, entregar o sistema e resolver problemas sistêmicos), as Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. A estante segue com 67 livros em 16 temas, agora 18 completos, 49 em breve, 321 capítulos comentados e 67 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.34 — tela cheia e TV no videocast:</b> o ícone [ ] de tela cheia agora aparece sempre no celular e ocupa a tela inteira do aparelho, com o diagrama e os controles (inclusive no iPhone); quando o aparelho oferece, surge também o botão de transmitir para a TV (AirPlay/Chromecast) — vai o som do episódio, e o diagrama continua na tela do celular. No celular os controles não cobrem mais o diagrama.</li><li><b>v1.33.1 — selo de vídeo discreto:</b> nos cards dos livros completos, o botão de vídeo virou um selo pequeno no canto, só para sinalizar que o vídeo está disponível, sem cobrir o texto \u201cAbrir a resenha e os capítulos\u201d no notebook nem no celular, em PT-BR, EN e ES.</li><li><b>v1.33 — novo livro completo:</b> Refactoring, de Martin Fowler, já na estante, entra completo na prateleira de Código Limpo — resenha da 2ª edição (2018), os 12 capítulos comentados (fundamentos e o catálogo de refatorações), as Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. A estante segue com 67 livros em 16 temas, agora 17 completos, 50 em breve, 304 capítulos comentados e 65 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.32.1 — Radar sem meses:</b> o Radar é semestral, não mensal, então o mapa de meses de 2026 saiu. Ficam só as duas edições do ano — Vol. 34 (abril) e Vol. 35 (novembro, a amostra completa comentada) — para escolher direto, em PT-BR, EN e ES.</li><li><b>v1.32 — Radar comentado:</b> nova seção separada para acompanhar o Thoughtworks Technology Radar só pelos seus quatro temas — Techniques, Tools, Platforms e Languages &amp; Frameworks — com comentários originais do clube, crédito e link para a Thoughtworks, chevrons para expandir e recolher cada quadrante e vínculos para os livros da estante quando fazem sentido. Como o Radar é semestral, as edições de 2026 são o Vol. 34, em abril, e o Vol. 35, em novembro. A amostra completa comentada é a edição mais recente disponível: Vol. 35, novembro de 2026, com os quatro quadrantes comentados em PT-BR, EN e ES.</li><li><b>v1.31.1 — tema Kubernetes navegável:</b> a trilogia Kubernetes ganhou filtro próprio e seção recolhível na estante, com chevron para expandir e recolher — Kubernetes in Action, Kubernetes: Up and Running e Kubernetes Patterns, em breve, em PT-BR, EN e ES.</li><li><b>v1.31 — novo livro completo:</b> Site Reliability Engineering, da equipe do Google, que já estava na estante, entrou completo na área de Gestão — resenha, os 34 capítulos comentados nas cinco partes do livro (Introdução, Princípios, Práticas, Gestão e Conclusões), as Lições que ficam e 2 novas Frases célebres, tudo em PT-BR, EN e ES. E a trilogia Kubernetes entrou em breve, em área própria: Kubernetes in Action, de Marko Lukša, Kubernetes: Up and Running, de Kelsey Hightower, Brendan Burns e Joe Beda, e Kubernetes Patterns, de Bilgin Ibryam e Roland Huß. Agora são 67 livros na estante, 16 temas, 16 completos, 51 em breve, 292 capítulos comentados e 63 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.30 — novo livro completo:</b> Aprenda Domain-Driven Design, de Vlad Khononov, que já estava na estante, entrou completo na área de DDD — resenha, os 16 capítulos comentados nas três partes do livro (Design estratégico, Design tático e Aplicando DDD na prática), as Lições que ficam e 2 novas Frases célebres, tudo em PT-BR, EN e ES. Agora são 15 livros completos, 258 capítulos comentados e 61 Frases célebres.</li><li><b>v1.29 — novo livro completo:</b> Domain-Driven Design, de Eric Evans, que já estava na estante, entrou completo na área de DDD — resenha, os 17 capítulos comentados nas quatro partes do livro (Colocando o modelo de domínio para trabalhar, Os blocos de construção, Refatorando rumo a uma compreensão mais profunda e Design estratégico), as Lições que ficam e 2 Frases célebres novas, em PT-BR, EN e ES. E Aprenda Domain-Driven Design, de Vlad Khononov, entrou na estante como em breve, na fila. Agora são 64 livros na estante, 14 completos, 50 em breve, 242 capítulos comentados e 61 frases. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.28 — novo livro completo:</b> Clean Architecture, de Robert C. Martin (Uncle Bob), que já estava na estante, entrou completo na área de Arquitetura — resenha, os 34 capítulos comentados nas seis partes do livro (Introdução, Paradigmas de programação, Princípios de design, Princípios de componentes, Arquitetura e Detalhes), as Lições que ficam e 2 Frases célebres novas, em PT-BR, EN e ES. Agora são 63 livros na estante, 13 completos, 50 em breve, 225 capítulos comentados e 57 frases. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.27 — novo livro completo:</b> Fundamentals of Software Architecture, de Mark Richards e Neal Ford, que já estava na estante, entrou completo na área de Arquitetura — resenha, os 24 capítulos comentados nas três partes do livro (Fundamentos, Estilos arquiteturais e Técnicas e habilidades sociais), as Lições que ficam e 2 Frases célebres novas, em PT-BR, EN e ES. Agora são 63 livros na estante, 12 completos, 51 em breve, 191 capítulos comentados e 55 frases. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.26 — videocast agrupado por livro:</b> os capítulos em vídeo ficam numa mesma seção, agrupados por livro com chevrons para expandir e recolher — o livro do episódio atual já vem aberto e os demais recolhidos, para a visualização ficar mais enxuta, com botões para expandir ou recolher todos de uma vez.</li><li><b>v1.25 — novo livro completo:</b> Building Microservices, de Sam Newman, que já estava na estante, entrou completo na área de Microsserviços — resenha da 2ª edição (2021), os 16 capítulos comentados nas três partes do livro (Fundamentos, Implementação e Pessoas), as Lições que ficam e 2 Frases célebres novas, em PT-BR, EN e ES. Agora são 63 livros na estante, 11 completos, 52 em breve, 167 capítulos comentados e 53 frases. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.24 — novo livro completo:</b> Staff Engineer, de Will Larson, entrou completo na área de Gestão — resenha, os 20 guias comentados nas quatro partes do livro (Visão geral, Operando como Staff, Conquistando o título onde você está e Decidindo trocar de empresa), as Lições que ficam e 2 Frases célebres novas, em PT-BR, EN e ES. Agora são 63 livros na estante, 10 completos, 53 em breve, 151 capítulos comentados e 51 frases. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.23 — novos livros em breve:</b> três títulos de IA entraram na lista, na área de Inteligência Artificial — Hands-On Large Language Models, de Jay Alammar e Maarten Grootendorst, Designing Machine Learning Systems, de Chip Huyen, e LLM Engineer's Handbook, de Paul Iusztin e Maxime Labonne. Agora são 62 livros na estante, 9 completos e 53 em breve, em PT-BR, EN e ES.</li><li><b>v1.22 — novo livro completo:</b> Engenharia de IA, de Chip Huyen, entrou completo na área de Inteligência Artificial — resenha, os 10 capítulos comentados com ensinamento, aplicação prática e pergunta para refletir, as Lições que ficam e 2 Frases célebres novas, em PT-BR, EN e ES. Agora são 59 livros na estante, 9 completos, 131 capítulos comentados e 49 frases.</li><li><b>v1.21 — novo videocast:</b> DDIA ganhou o episódio do capítulo 3, “Armazenamento e recuperação: por dentro do banco” — Rose e Peter direto no capítulo, sem rodeio, com diagramas e legendas em PT-BR (6:08), EN (5:36) e ES (6:22). Agora são 5 episódios no ar: toque em ▶ Vídeo cap. 1–3 no card de DDIA, no botão Videocast dentro do livro, no capítulo 3 da resenha ou no botão de próximo episódio do player. Quem pausar, continua do mesmo ponto ao voltar.</li><li><b>v1.20 — novo videocast:</b> DDIA ganhou o episódio do capítulo 2, “Modelos de dados: relacional, documento ou grafo?” — Rose e Peter direto no capítulo, sem rodeio, com diagramas e legendas em PT-BR (6:17), EN (5:52) e ES (6:19). Agora são 4 episódios no ar: toque em ▶ Vídeo cap. 1–2 no card de DDIA, no botão Videocast dentro do livro, no capítulo 2 da resenha ou no botão de próximo episódio do player. Quem pausar, continua do mesmo ponto ao voltar.</li><li><b>v1.19 — novo videocast:</b> Essencialismo, de Greg McKeown, ganhou o episódio do capítulo 1, “O essencialista: menos, porém melhor” — Rose e Peter direto no capítulo, sem rodeio, com diagramas e legendas em PT-BR (5:18), EN (5:05) e ES (5:26). Agora são 3 episódios no ar: toque em ▶ Vídeo cap. 1 no card de Essencialismo, no botão Videocast dentro do livro ou no capítulo 1 da resenha. Quem pausar, continua do mesmo ponto ao voltar.</li><li><b>v1.18 — novo livro completo:</b> A Startup Enxuta, de Eric Ries, que já estava na estante, entrou completa — resenha, os 14 capítulos comentados (incluindo o epílogo e o fechamento), Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. Agora são 58 livros na estante, 8 completos, 50 em breve, 121 capítulos comentados e 47 frases. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.17 — novo livro completo:</b> Projeto Fênix, de Gene Kim, Kevin Behr e George Spafford, entrou completo — resenha, os 35 capítulos comentados, Lições que ficam e 2 Frases célebres, em PT-BR, EN e ES. Agora são 58 livros na estante, 7 completos, 107 capítulos comentados e 45 frases.</li><li><b>v1.16 — novo livro completo:</b> Team Topologies, de Matthew Skelton e Manuel Pais, entrou completo — resenha, os 8 capítulos comentados, Lições que ficam e 2 Frases célebres, em PT-BR, EN e ES. Agora são 57 livros na estante, 6 completos, 72 capítulos comentados e 43 frases.</li><li><b>v1.15 — navegação em foco:</b> tocar em Videocast, Completos, Em breve, Temas ou Frases rola até a seção, expande só ela e recolhe o resto da página, com a barra Mostrar tudo sempre à mão para voltar. A lista do videocast mostra só os episódios no ar.</li><li><b>v1.14 — videocast em destaque:</b> a seção Videocast subiu para o topo da página, logo após a apresentação, com botão âmbar ▶ Videocast 2 como primeiro atalho da navegação — e não some mais com busca ou filtro. Toque no ▶ grande do player (ou em qualquer ponto dele pausado) e o episódio toca na hora: DDIA capítulo 1 e Nexus capítulo 1, com diagramas e legendas em PT-BR, EN e ES. Os cards de DDIA e Nexus mostram o botão ▶ Vídeo cap. 1.</li><li><b>v1.13 — novo livro completo:</b> Engenheiro de Software com Mentalidade de Produto (The Product-Minded Engineer), de Drew Hoskins, entrou completo — resenha, 9 capítulos comentados, Lições que ficam e 2 Frases célebres, em PT-BR, EN e ES. Agora são 56 livros na estante, 5 completos e 41 frases.</li><li><b>v1.12 — links do autor no iPhone:</b> LinkedIn e GitHub viraram botões maiores e fáceis de tocar (48px, com seta de link externo) no topo, no rodapé, no Sobre e nas Novidades — toque e abre direto o perfil.</li><li><b>v1.11 — fileira de navegação:</b> logo após a apresentação, atalhos visíveis para Estante 55, Temas 15, Completos 4, Em breve 51, Frases 39 e Videocast — cada um rola até a seção e já expande o destino certo.</li><li><b>v1.10 — botão Sobre:</b> a história e a finalidade do site foram para o botão Sobre, no topo — junto com autor, versão, LinkedIn e GitHub.</li><li><b>v1.9 — rodapé enxuto:</b> saiu o texto longo do rodapé — agora só Rosetta Book, Hélio Andrade, versão, LinkedIn e GitHub.</li><li><b>v1.8 — números clicáveis:</b> os números logo após a apresentação viraram links — livros e temas levam à estante, completos e capítulos aos livros completos, em breve aos livros em breve, frases às Frases célebres e videocast ao player, já expandindo o grupo certo.</li><li><b>v1.7 — tela resumida:</b> chevrons para expandir e recolher todos os temas da estante e das Frases célebres, com botões para abrir ou fechar todas de uma vez. Autor, LinkedIn e versão agora aparecem no topo e no rodapé.</li><li><b>Videocast do clube:</b> Rose e Peter comentam capítulo a capítulo em vídeo, com diagramas e legendas — e quem pausa e sai continua do mesmo ponto ao voltar.</li><li><b>Trilíngue e tema claro/escuro:</b> todo o clube em PT-BR, EN e ES, com botão de sol e lua.</li><li><b>Frases célebres:</b> 65 frases com o original, a tradução e o contexto em que foram ditas.</li><li><b>A estante:</b> 67 livros em 16 temas, com Designing Data-Intensive Applications, Meditações, Essencialismo, Nexus, Engenheiro de Software com Mentalidade de Produto, Team Topologies, Projeto Fênix, A Startup Enxuta, Engenharia de IA, Staff Engineer, Building Microservices, Fundamentals of Software Architecture, Clean Architecture, Domain-Driven Design, Aprenda Domain-Driven Design, Site Reliability Engineering e Refactoring completos.</li>",
+          changelogItems:"<li><b>v1.67 — todos os capítulos, um por um:</b> a pedido do clube, os livros que agrupavam capítulos foram abertos no sumário real, com comentário, ensinamento, prática e reflexão para cada capítulo, em PT-BR, EN e ES: <b>Code Complete</b> (35 capítulos), <b>Introduction to Algorithms</b> (35), <b>Rápido e Devagar</b> (38 capítulos e as conclusões), <b>O Mundo de Sofia</b> (35), <b>Como Fazer Amigos e Influenciar Pessoas</b> (30 princípios), <b>Software Architecture in Practice</b> (26, na 4ª edição), <b>The Mythical Man-Month</b> (19, na edição de aniversário), <b>Patterns of Enterprise Application Architecture</b> (18), <b>Accelerate</b> (16, incluindo a parte da pesquisa) e <b>Design Patterns</b> (introdução, estudo de caso, os 23 padrões e a conclusão). São 124 capítulos comentados novos: a estante segue com 74 livros completos, 0 em breve e agora <b>1.235 capítulos, livros e temas comentados</b>. As obras sem capítulos no sentido comum seguem organizadas como já estavam: Cartas a Lucílio, Manual, Discursos, Brevidade da Vida e Zaratustra por temas, e The Art of Computer Programming por volumes.</li><li><b>v1.66 — videocast completo:</b> Rose e Peter gravam o capítulo 1 dos 32 livros que faltavam — gestão e produto, IA prática e sociedade, arquitetura e DDD, Kubernetes e código, redes sociais, ciência e finanças, A Startup Enxuta e Projeto Fênix — com diagramas e legendas em PT-BR, EN e ES. O videocast chega a 75 episódios, cobrindo 73 dos 74 livros da estante; só Meditações fica sem vídeo, por decisão do clube.</li><li><b>v1.65 — videocast, lote 5 de 5:</b> Rose e Peter gravam a seção 1 do Manual de Epicteto (a dicotomia do controle), o discurso 1 dos Discursos (o que está em nosso poder) e o capítulo 1 de Sobre a Brevidade da Vida (não é breve, é desperdiçada), com diagramas e legendas em PT-BR, EN e ES. O videocast chega a 43 episódios e fecha a leva de 28 livros da v1.58.</li><li><b>v1.64 — videocast, lote 4 de 5:</b> Rose e Peter gravam o capítulo 1 de Hábitos Atômicos, O Poder do Hábito, A Sutil Arte de Ligar o F*da-se e Como Fazer Amigos e Influenciar Pessoas, e a Carta 1 de Cartas a Lucílio, com diagramas e legendas em PT-BR, EN e ES. O videocast chega a 40 episódios.</li><li><b>v1.63 — videocast, lote 3 de 5:</b> Rose e Peter gravam o capítulo 1 de A República, Ética a Nicômaco, Assim Falou Zaratustra, O Mundo de Sofia e Sobre a Liberdade, com diagramas e legendas em PT-BR, EN e ES. O videocast chega a 35 episódios.</li><li><b>v1.62 — videocast, lote 2 de 5:</b> Rose e Peter gravam o capítulo 1 de Introduction to Algorithms, Sapiens, Uma Breve História do Tempo, O Gene Egoísta e Rápido e Devagar, com diagramas e legendas em PT-BR, EN e ES. O videocast chega a 30 episódios.</li><li><b>v1.61 — videocast, lote 1 de 5:</b> Rose e Peter gravam o capítulo 1 de The Mythical Man-Month, Software Architecture in Practice, Patterns of Enterprise Application Architecture, Working Effectively with Legacy Code e The Art of Computer Programming (volume 1), com diagramas e legendas em PT-BR, EN e ES. O videocast chega a 25 episódios.</li><li><b>v1.60 — videocast dos clássicos técnicos, capítulo 1:</b> Rose e Peter gravam o capítulo 1 de Clean Code, The Pragmatic Programmer, Design Patterns, Implementing Domain-Driven Design e Code Complete, com diagramas e legendas em PT-BR, EN e ES. O videocast chega a 20 episódios.</li><li><b>v1.59 — comprar na Amazon e lugar para configurar o link de Associado:</b> cada livro ganha o botão “Comprar na Amazon” e o rodapé ganha o botão “Link de Associado Amazon”, onde dá para colar a tag ou o link inteiro, testar a prévia e copiar a tag para valer para todos os visitantes.</li><li><b>v1.58 — estante completa: os 28 que faltavam, todos completos:</b> a pedido do clube, entram de uma vez todos os livros que estavam em breve, com resenha, capítulos comentados e Lições que ficam nos três idiomas. <b>Técnicos (11):</b> Clean Code, The Pragmatic Programmer, Design Patterns, Implementing Domain-Driven Design, Code Complete, The Mythical Man-Month, Software Architecture in Practice, Patterns of Enterprise Application Architecture, Working Effectively with Legacy Code, The Art of Computer Programming e Introduction to Algorithms. <b>Ciência e Tecnologia (4):</b> Sapiens, Uma Breve História do Tempo, O Gene Egoísta e Rápido e Devagar. <b>Filosofia (5):</b> A República, Ética a Nicômaco, Assim Falou Zaratustra, O Mundo de Sofia e Sobre a Liberdade. <b>Desenvolvimento Pessoal (4):</b> Hábitos Atômicos, O Poder do Hábito, A Sutil Arte de Ligar o F*da-se e Como Fazer Amigos e Influenciar Pessoas. <b>Estoicismo (4):</b> Cartas a Lucílio, Manual de Epicteto, Discursos e Sobre a Brevidade da Vida. São 380 capítulos, livros e temas comentados novos — a estante fecha com 74 livros em 18 temas, <b>74 completos, 0 em breve</b> e 1.111 capítulos comentados. Os vídeos do capítulo 1 desses livros, com Rose e Peter, vêm no próximo lote, como nas prateleiras anteriores: primeiro as resenhas completas, depois o videocast.</li><li><b>v1.57 — prateleira de História completa, com vídeos:</b> a pedido do clube, seguimos com os livros de história e entram completos <b>Armas, Germes e Aço</b>, de Jared Diamond (19 capítulos: a pergunta de Yali, geografia e o destino dos continentes), <b>Homo Deus</b>, de Yuval Noah Harari (11 capítulos: fome, peste e guerra vencidas — e agora?), <b>A Era dos Extremos</b>, de Eric Hobsbawm (19 capítulos: o breve século XX, de 1914 a 1991), <b>1499: O Brasil Antes de Cabral</b>, de Reinaldo José Lopes (12 capítulos: Luzia, cidades do Xingu e o Brasil de 12 mil anos) e <b>Escravidão</b>, de Laurentino Gomes (14 capítulos: do primeiro leilão, em 1444, à morte de Zumbi). São 75 capítulos comentados, com resenha e Lições que ficam, e cinco episódios novos do videocast, Rose e Peter no capítulo 1 de cada livro, nos três idiomas — agora 15 episódios no ar. A estante segue com 74 livros em 18 temas, agora 46 completos, 28 em breve e 731 capítulos comentados.</li><li><b>v1.56 — prateleira de Finanças completa, com vídeos:</b> a pedido do clube, seguimos com os livros de finanças e entram completos <b>Pai Rico, Pai Pobre</b>, de Robert T. Kiyosaki (9 capítulos: dois pais, ativos × passivos, corrida dos ratos), <b>O Investidor Inteligente</b>, de Benjamin Graham (20 capítulos: investir × especular, Sr. Mercado e margem de segurança) e <b>Empresas Feitas para Vencer</b>, de Jim Collins (9 capítulos: liderança nível 5, primeiro quem depois o quê, porco-espinho e o volante) — resenhas, capítulos comentados e as Lições que ficam, em PT-BR, EN e ES, com leitura crítica onde o livro pede. E o videocast ganha três episódios novos, Rose e Peter no capítulo 1 de cada livro, nos três idiomas — agora 10 episódios no ar. A estante segue com 74 livros em 18 temas, agora 41 completos, 33 em breve e 656 capítulos, livros e temas comentados, além das 88 Frases célebres.</li><li><b>v1.55 — dois livros novos completos, com vídeos:</b> a pedido do clube, a partir da foto da Amazon, entram completos <b>Arquitetura de Software: As Partes Difíceis</b>, de Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani (15 capítulos: acoplamento, decomposição, dados, sagas, contratos e a análise de trade-offs), e <b>Projetando Sistemas Distribuídos</b>, de Brendan Burns (13 capítulos: sidecar, ambassador, adapter, replicação, fragmentação, scatter/gather, filas e lote coordenado) — resenhas, capítulos comentados e as Lições que ficam, em PT-BR, EN e ES. Fundamentos da Arquitetura de Software, também na foto, já estava completo na estante. E o videocast ganha dois episódios novos, Rose e Peter no capítulo 1 de cada livro, nos três idiomas — agora 7 episódios no ar. A estante vai a 74 livros em 18 temas, 38 completos, 36 em breve e 618 capítulos comentados.</li><li><b>v1.54 — Frases célebres com chevron em cada frase:</b> além do chevron por tema, cada uma das 88 frases agora vem recolhida, mostrando só a prévia, o autor e a obra; toque no chevron da frase para abrir o original, a tradução, o contexto e os botões de copiar e abrir o livro. Expandir todas e Recolher todas também abrem e fecham cada frase.</li><li><b>v1.53 — nova prateleira, três livros completos:</b> estreia o tema <b>Redes Sociais</b>, a pedido do clube, com A Era do Capitalismo de Vigilância, de Shoshana Zuboff (18 capítulos: excedente comportamental, renderização, poder instrumentário e o direito ao tempo futuro), Dez Argumentos para Você Deletar Agora Suas Redes Sociais, de Jaron Lanier (introdução, os dez argumentos e a conclusão dos gatos) e Os Engenheiros do Caos, de Giuliano da Empoli (introdução, seis capítulos e a política quântica) — resenhas críticas, 38 capítulos comentados e as Lições que ficam, em PT-BR, EN e ES. A estante vai a 72 livros em 18 temas, 36 completos e 590 capítulos comentados.</li><li><b>v1.52 — novo livro completo:</b> Tecnofeudalismo, de Yanis Varoufakis, entra na estante já completo em Ciência e Tecnologia, a pedido do clube — resenha crítica (tese forte, lida como lente e não como veredito), os 7 capítulos comentados (o lamento de Hesíodo, metamorfoses do capitalismo, capital na nuvem, os cloudalistas e a morte do lucro, como chamamos isto, o impacto global e a fuga do tecnofeudalismo) e as Lições que ficam, em PT-BR, EN e ES. A estante passa a 69 livros em 17 temas, agora 33 completos, 36 em breve, 552 capítulos, livros e temas comentados e 88 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.51 — novo livro completo:</b> Antifrágil, de Nassim Nicholas Taleb, sai do em breve e entra completo em Ciência e Tecnologia, a pedido do clube — resenha, o prólogo e os 25 capítulos comentados nos sete livros (o Antifrágil, modernidade e a negação da antifragilidade, uma visão não preditiva do mundo, opcionalidade e tecnologia, o não linear, via negativa e a ética da fragilidade) e as Lições que ficam, em PT-BR, EN e ES. A estante segue com 68 livros em 17 temas, agora 32 completos, 36 em breve, 545 capítulos, livros e temas comentados e 88 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.50 — novo livro completo:</b> A Psicologia Financeira, de Morgan Housel, sai do em breve e entra completo em Finanças e Negócios, a pedido do clube — resenha, os 20 capítulos comentados (ninguém é maluco, sorte e risco, nunca é suficiente, juros compostos, ficar rico × continuar rico, caudas, liberdade, o paradoxo do homem no carro, riqueza invisível, guardar dinheiro, razoável &gt; racional, surpresa, margem para o erro, você vai mudar, nada é de graça, você e eu, a sedução do pessimismo, acreditar em qualquer coisa, juntando tudo e confissões) e as Lições que ficam, em PT-BR, EN e ES. A estante segue com 68 livros em 17 temas, agora 31 completos, 37 em breve, 519 capítulos, livros e temas comentados e 88 Frases célebres.</li><li><b>v1.49 — novo livro completo:</b> Forward Deployed Engineering, de Andrew Chatfield, sai do em breve e entra completo no Radar — Temas em Alta, a pedido do clube — resenha honesta (publicação independente onepagecode, reputação ainda não formada, sem avaliações inventadas), os 12 temas do guia comentados (descoberta do cliente, escopo, confiança, desenho da solução, full stack, agentes de IA, integração empresarial, segurança, avaliação, implantação, adoção e do campo para o produto) e as Lições que ficam, em PT-BR, EN e ES. A estante segue com 68 livros em 17 temas, agora 30 completos, 38 em breve, 499 capítulos, livros e temas comentados e 88 Frases célebres. Os vídeos dos temas vêm depois, como combinado.</li><li><b>v1.48 — nova categoria Radar — Temas em Alta:</b> engenharia aplicada ao cliente estreia na estante com Forward Deployed Engineering, de Andrew Chatfield (onepagecode), como em breve — tema em alta, reputação ainda não formada e sem avaliações de leitores encontradas, então sem resenha inventada: a completa vem depois de confirmar conteúdo e reputação. A estante passa a 68 livros em 17 temas, 29 completos, 39 em breve, 487 capítulos comentados e 88 Frases célebres.</li><li><b>v1.47 — novo livro completo:</b> Kubernetes Patterns, de Bilgin Ibryam e Roland Huß, já na estante, entra completo e fecha a trilogia Kubernetes — resenha, os 30 capítulos comentados (padrões fundamentais, comportamentais, estruturais, de configuração, de segurança e avançados, na segunda edição de 2023), as Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. A estante segue com 67 livros em 16 temas, agora 29 completos, 38 em breve, 487 capítulos comentados e 88 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.46 — novo livro completo:</b> Kubernetes: Up and Running, de Brendan Burns, Joe Beda e Kelsey Hightower, já na estante, entra completo na prateleira de Kubernetes — resenha, os 22 capítulos comentados (velocidade e imutabilidade, pods e serviços, deployments e jobs, RBAC, service mesh, armazenamento, extensões, políticas, multicluster e organização), as Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. A estante segue com 67 livros em 16 temas, agora 28 completos, 39 em breve, 457 capítulos comentados e 86 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.45 — novo livro completo:</b> A Onda que se Aproxima, de Mustafa Suleyman (com Michael Bhaskar), já na estante, entra completo na prateleira de Inteligência Artificial — resenha, o prólogo, os 14 capítulos e o fecho comentados (Homo Technologicus, a próxima onda, estados de fracasso e através da onda, com os dez passos rumo à contenção), as Lições que ficam e 1 nova Frase célebre, em PT-BR, EN e ES. A estante segue com 67 livros em 16 temas, agora 27 completos, 40 em breve, 435 capítulos comentados e 84 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.44 — novo livro completo:</b> Atlas da IA, de Kate Crawford, já na estante, entra completo na prateleira de Inteligência Artificial — resenha, a introdução, os 6 capítulos e a conclusão comentados (Terra, Trabalho, Dados, Classificação, Afeto, Estado e Poder), as Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. A estante segue com 67 livros em 16 temas, agora 26 completos, 41 em breve, 419 capítulos comentados e 83 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.43 — novo livro completo:</b> Superinteligência, de Nick Bostrom, já na estante, entra completo na prateleira de Inteligência Artificial — resenha, os 15 capítulos comentados (caminhos e formas, poder, superpoderes e vontade, o problema do controle, estratégia e hora decisiva), as Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. A estante segue com 67 livros em 16 temas, agora 25 completos, 42 em breve, 411 capítulos comentados e 81 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.42 — novo livro completo:</b> Vida 3.0, de Max Tegmark, já na estante, entra completo na prateleira de Inteligência Artificial — resenha, o conto da Equipe Ômega, os 8 capítulos e o epílogo comentados (a conversa e a matéria inteligente, o futuro próximo e a explosão, cenários para dez mil anos, objetivos e consciência), as Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. A estante segue com 67 livros em 16 temas, agora 24 completos, 43 em breve, 396 capítulos comentados e 79 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.41 — novo livro completo:</b> LLM Engineer's Handbook, de Paul Iusztin e Maxime Labonne, já na estante, entra completo na prateleira de Inteligência Artificial — resenha, os 11 capítulos e o apêndice comentados (o LLM Twin e os dados, treinar e avaliar, servir e operar em produção), as Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. A estante segue com 67 livros em 16 temas, agora 23 completos, 44 em breve, 386 capítulos comentados e 77 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.40 — novo livro completo:</b> Designing Machine Learning Systems, de Chip Huyen, já na estante, entra completo na prateleira de Inteligência Artificial — resenha, os 11 capítulos comentados (fundamentos e dados, o modelo em produção, operação e pessoas), as Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. A estante segue com 67 livros em 16 temas, agora 22 completos, 45 em breve, 374 capítulos comentados e 75 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.39 — novo livro completo:</b> Hands-On Large Language Models, de Jay Alammar e Maarten Grootendorst, já na estante, entra completo na prateleira de Inteligência Artificial — resenha, os 12 capítulos comentados (entendendo os modelos de linguagem, usando modelos pré-treinados e treinando e ajustando), as Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. A estante segue com 67 livros em 16 temas, agora 21 completos, 46 em breve, 363 capítulos comentados e 73 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.38.1 — correção da fila:</b> o livro completo mais recente é Kubernetes in Action, de Marko Lukša, na prateleira de Kubernetes — resenha, os 18 capítulos comentados, as Lições que ficam e as Frases célebres, em PT-BR, EN e ES. O próximo da fila é Hands-On Large Language Models, já na estante. A estante fica com 67 livros em 16 temas, 20 completos, 47 em breve, 351 capítulos comentados e 71 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.37 — novo livro completo:</b> Kubernetes in Action, de Marko Lukša, já na estante, entra completo na prateleira de Kubernetes — resenha, os 18 capítulos comentados (visão geral, conceitos centrais e além do básico), as Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. O próximo da fila é Hands-On Large Language Models, já na estante. A estante segue com 67 livros em 16 temas, agora 20 completos, 47 em breve, 351 capítulos comentados e 71 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.36 — novo livro completo:</b> Accelerate, de Nicole Forsgren, Jez Humble e Gene Kim, já na estante, entra completo na prateleira de Gestão — resenha da pesquisa DORA, os 12 capítulos comentados (o que encontramos, a pesquisa e a transformação), as Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. A estante segue com 67 livros em 16 temas, agora 19 completos, 48 em breve, 333 capítulos comentados e 69 Frases célebres. Com ele, a fila técnica original do clube se completa. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.35 — novo livro completo:</b> Release It!, de Michael T. Nygard, já na estante, entra completo na prateleira de Arquitetura — resenha da 2ª edição (2018), os 17 capítulos comentados (criar estabilidade, projetar para produção, entregar o sistema e resolver problemas sistêmicos), as Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. A estante segue com 67 livros em 16 temas, agora 18 completos, 49 em breve, 321 capítulos comentados e 67 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.34 — tela cheia e TV no videocast:</b> o ícone [ ] de tela cheia agora aparece sempre no celular e ocupa a tela inteira do aparelho, com o diagrama e os controles (inclusive no iPhone); quando o aparelho oferece, surge também o botão de transmitir para a TV (AirPlay/Chromecast) — vai o som do episódio, e o diagrama continua na tela do celular. No celular os controles não cobrem mais o diagrama.</li><li><b>v1.33.1 — selo de vídeo discreto:</b> nos cards dos livros completos, o botão de vídeo virou um selo pequeno no canto, só para sinalizar que o vídeo está disponível, sem cobrir o texto \u201cAbrir a resenha e os capítulos\u201d no notebook nem no celular, em PT-BR, EN e ES.</li><li><b>v1.33 — novo livro completo:</b> Refactoring, de Martin Fowler, já na estante, entra completo na prateleira de Código Limpo — resenha da 2ª edição (2018), os 12 capítulos comentados (fundamentos e o catálogo de refatorações), as Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. A estante segue com 67 livros em 16 temas, agora 17 completos, 50 em breve, 304 capítulos comentados e 65 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.32.1 — Radar sem meses:</b> o Radar é semestral, não mensal, então o mapa de meses de 2026 saiu. Ficam só as duas edições do ano — Vol. 34 (abril) e Vol. 35 (novembro, a amostra completa comentada) — para escolher direto, em PT-BR, EN e ES.</li><li><b>v1.32 — Radar comentado:</b> nova seção separada para acompanhar o Thoughtworks Technology Radar só pelos seus quatro temas — Techniques, Tools, Platforms e Languages &amp; Frameworks — com comentários originais do clube, crédito e link para a Thoughtworks, chevrons para expandir e recolher cada quadrante e vínculos para os livros da estante quando fazem sentido. Como o Radar é semestral, as edições de 2026 são o Vol. 34, em abril, e o Vol. 35, em novembro. A amostra completa comentada é a edição mais recente disponível: Vol. 35, novembro de 2026, com os quatro quadrantes comentados em PT-BR, EN e ES.</li><li><b>v1.31.1 — tema Kubernetes navegável:</b> a trilogia Kubernetes ganhou filtro próprio e seção recolhível na estante, com chevron para expandir e recolher — Kubernetes in Action, Kubernetes: Up and Running e Kubernetes Patterns, em breve, em PT-BR, EN e ES.</li><li><b>v1.31 — novo livro completo:</b> Site Reliability Engineering, da equipe do Google, que já estava na estante, entrou completo na área de Gestão — resenha, os 34 capítulos comentados nas cinco partes do livro (Introdução, Princípios, Práticas, Gestão e Conclusões), as Lições que ficam e 2 novas Frases célebres, tudo em PT-BR, EN e ES. E a trilogia Kubernetes entrou em breve, em área própria: Kubernetes in Action, de Marko Lukša, Kubernetes: Up and Running, de Kelsey Hightower, Brendan Burns e Joe Beda, e Kubernetes Patterns, de Bilgin Ibryam e Roland Huß. Agora são 67 livros na estante, 16 temas, 16 completos, 51 em breve, 292 capítulos comentados e 63 Frases célebres. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.30 — novo livro completo:</b> Aprenda Domain-Driven Design, de Vlad Khononov, que já estava na estante, entrou completo na área de DDD — resenha, os 16 capítulos comentados nas três partes do livro (Design estratégico, Design tático e Aplicando DDD na prática), as Lições que ficam e 2 novas Frases célebres, tudo em PT-BR, EN e ES. Agora são 15 livros completos, 258 capítulos comentados e 61 Frases célebres.</li><li><b>v1.29 — novo livro completo:</b> Domain-Driven Design, de Eric Evans, que já estava na estante, entrou completo na área de DDD — resenha, os 17 capítulos comentados nas quatro partes do livro (Colocando o modelo de domínio para trabalhar, Os blocos de construção, Refatorando rumo a uma compreensão mais profunda e Design estratégico), as Lições que ficam e 2 Frases célebres novas, em PT-BR, EN e ES. E Aprenda Domain-Driven Design, de Vlad Khononov, entrou na estante como em breve, na fila. Agora são 64 livros na estante, 14 completos, 50 em breve, 242 capítulos comentados e 61 frases. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.28 — novo livro completo:</b> Clean Architecture, de Robert C. Martin (Uncle Bob), que já estava na estante, entrou completo na área de Arquitetura — resenha, os 34 capítulos comentados nas seis partes do livro (Introdução, Paradigmas de programação, Princípios de design, Princípios de componentes, Arquitetura e Detalhes), as Lições que ficam e 2 Frases célebres novas, em PT-BR, EN e ES. Agora são 63 livros na estante, 13 completos, 50 em breve, 225 capítulos comentados e 57 frases. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.27 — novo livro completo:</b> Fundamentals of Software Architecture, de Mark Richards e Neal Ford, que já estava na estante, entrou completo na área de Arquitetura — resenha, os 24 capítulos comentados nas três partes do livro (Fundamentos, Estilos arquiteturais e Técnicas e habilidades sociais), as Lições que ficam e 2 Frases célebres novas, em PT-BR, EN e ES. Agora são 63 livros na estante, 12 completos, 51 em breve, 191 capítulos comentados e 55 frases. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.26 — videocast agrupado por livro:</b> os capítulos em vídeo ficam numa mesma seção, agrupados por livro com chevrons para expandir e recolher — o livro do episódio atual já vem aberto e os demais recolhidos, para a visualização ficar mais enxuta, com botões para expandir ou recolher todos de uma vez.</li><li><b>v1.25 — novo livro completo:</b> Building Microservices, de Sam Newman, que já estava na estante, entrou completo na área de Microsserviços — resenha da 2ª edição (2021), os 16 capítulos comentados nas três partes do livro (Fundamentos, Implementação e Pessoas), as Lições que ficam e 2 Frases célebres novas, em PT-BR, EN e ES. Agora são 63 livros na estante, 11 completos, 52 em breve, 167 capítulos comentados e 53 frases. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.24 — novo livro completo:</b> Staff Engineer, de Will Larson, entrou completo na área de Gestão — resenha, os 20 guias comentados nas quatro partes do livro (Visão geral, Operando como Staff, Conquistando o título onde você está e Decidindo trocar de empresa), as Lições que ficam e 2 Frases célebres novas, em PT-BR, EN e ES. Agora são 63 livros na estante, 10 completos, 53 em breve, 151 capítulos comentados e 51 frases. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.23 — novos livros em breve:</b> três títulos de IA entraram na lista, na área de Inteligência Artificial — Hands-On Large Language Models, de Jay Alammar e Maarten Grootendorst, Designing Machine Learning Systems, de Chip Huyen, e LLM Engineer's Handbook, de Paul Iusztin e Maxime Labonne. Agora são 62 livros na estante, 9 completos e 53 em breve, em PT-BR, EN e ES.</li><li><b>v1.22 — novo livro completo:</b> Engenharia de IA, de Chip Huyen, entrou completo na área de Inteligência Artificial — resenha, os 10 capítulos comentados com ensinamento, aplicação prática e pergunta para refletir, as Lições que ficam e 2 Frases célebres novas, em PT-BR, EN e ES. Agora são 59 livros na estante, 9 completos, 131 capítulos comentados e 49 frases.</li><li><b>v1.21 — novo videocast:</b> DDIA ganhou o episódio do capítulo 3, “Armazenamento e recuperação: por dentro do banco” — Rose e Peter direto no capítulo, sem rodeio, com diagramas e legendas em PT-BR (6:08), EN (5:36) e ES (6:22). Agora são 5 episódios no ar: toque em ▶ Vídeo cap. 1–3 no card de DDIA, no botão Videocast dentro do livro, no capítulo 3 da resenha ou no botão de próximo episódio do player. Quem pausar, continua do mesmo ponto ao voltar.</li><li><b>v1.20 — novo videocast:</b> DDIA ganhou o episódio do capítulo 2, “Modelos de dados: relacional, documento ou grafo?” — Rose e Peter direto no capítulo, sem rodeio, com diagramas e legendas em PT-BR (6:17), EN (5:52) e ES (6:19). Agora são 4 episódios no ar: toque em ▶ Vídeo cap. 1–2 no card de DDIA, no botão Videocast dentro do livro, no capítulo 2 da resenha ou no botão de próximo episódio do player. Quem pausar, continua do mesmo ponto ao voltar.</li><li><b>v1.19 — novo videocast:</b> Essencialismo, de Greg McKeown, ganhou o episódio do capítulo 1, “O essencialista: menos, porém melhor” — Rose e Peter direto no capítulo, sem rodeio, com diagramas e legendas em PT-BR (5:18), EN (5:05) e ES (5:26). Agora são 3 episódios no ar: toque em ▶ Vídeo cap. 1 no card de Essencialismo, no botão Videocast dentro do livro ou no capítulo 1 da resenha. Quem pausar, continua do mesmo ponto ao voltar.</li><li><b>v1.18 — novo livro completo:</b> A Startup Enxuta, de Eric Ries, que já estava na estante, entrou completa — resenha, os 14 capítulos comentados (incluindo o epílogo e o fechamento), Lições que ficam e 2 novas Frases célebres, em PT-BR, EN e ES. Agora são 58 livros na estante, 8 completos, 50 em breve, 121 capítulos comentados e 47 frases. Os vídeos dos capítulos vêm depois, como combinado.</li><li><b>v1.17 — novo livro completo:</b> Projeto Fênix, de Gene Kim, Kevin Behr e George Spafford, entrou completo — resenha, os 35 capítulos comentados, Lições que ficam e 2 Frases célebres, em PT-BR, EN e ES. Agora são 58 livros na estante, 7 completos, 107 capítulos comentados e 45 frases.</li><li><b>v1.16 — novo livro completo:</b> Team Topologies, de Matthew Skelton e Manuel Pais, entrou completo — resenha, os 8 capítulos comentados, Lições que ficam e 2 Frases célebres, em PT-BR, EN e ES. Agora são 57 livros na estante, 6 completos, 72 capítulos comentados e 43 frases.</li><li><b>v1.15 — navegação em foco:</b> tocar em Videocast, Completos, Em breve, Temas ou Frases rola até a seção, expande só ela e recolhe o resto da página, com a barra Mostrar tudo sempre à mão para voltar. A lista do videocast mostra só os episódios no ar.</li><li><b>v1.14 — videocast em destaque:</b> a seção Videocast subiu para o topo da página, logo após a apresentação, com botão âmbar ▶ Videocast 2 como primeiro atalho da navegação — e não some mais com busca ou filtro. Toque no ▶ grande do player (ou em qualquer ponto dele pausado) e o episódio toca na hora: DDIA capítulo 1 e Nexus capítulo 1, com diagramas e legendas em PT-BR, EN e ES. Os cards de DDIA e Nexus mostram o botão ▶ Vídeo cap. 1.</li><li><b>v1.13 — novo livro completo:</b> Engenheiro de Software com Mentalidade de Produto (The Product-Minded Engineer), de Drew Hoskins, entrou completo — resenha, 9 capítulos comentados, Lições que ficam e 2 Frases célebres, em PT-BR, EN e ES. Agora são 56 livros na estante, 5 completos e 41 frases.</li><li><b>v1.12 — links do autor no iPhone:</b> LinkedIn e GitHub viraram botões maiores e fáceis de tocar (48px, com seta de link externo) no topo, no rodapé, no Sobre e nas Novidades — toque e abre direto o perfil.</li><li><b>v1.11 — fileira de navegação:</b> logo após a apresentação, atalhos visíveis para Estante 55, Temas 15, Completos 4, Em breve 51, Frases 39 e Videocast — cada um rola até a seção e já expande o destino certo.</li><li><b>v1.10 — botão Sobre:</b> a história e a finalidade do site foram para o botão Sobre, no topo — junto com autor, versão, LinkedIn e GitHub.</li><li><b>v1.9 — rodapé enxuto:</b> saiu o texto longo do rodapé — agora só Rosetta Book, Hélio Andrade, versão, LinkedIn e GitHub.</li><li><b>v1.8 — números clicáveis:</b> os números logo após a apresentação viraram links — livros e temas levam à estante, completos e capítulos aos livros completos, em breve aos livros em breve, frases às Frases célebres e videocast ao player, já expandindo o grupo certo.</li><li><b>v1.7 — tela resumida:</b> chevrons para expandir e recolher todos os temas da estante e das Frases célebres, com botões para abrir ou fechar todas de uma vez. Autor, LinkedIn e versão agora aparecem no topo e no rodapé.</li><li><b>Videocast do clube:</b> Rose e Peter comentam capítulo a capítulo em vídeo, com diagramas e legendas — e quem pausa e sai continua do mesmo ponto ao voltar.</li><li><b>Trilíngue e tema claro/escuro:</b> todo o clube em PT-BR, EN e ES, com botão de sol e lua.</li><li><b>Frases célebres:</b> 65 frases com o original, a tradução e o contexto em que foram ditas.</li><li><b>A estante:</b> 67 livros em 16 temas, com Designing Data-Intensive Applications, Meditações, Essencialismo, Nexus, Engenheiro de Software com Mentalidade de Produto, Team Topologies, Projeto Fênix, A Startup Enxuta, Engenharia de IA, Staff Engineer, Building Microservices, Fundamentals of Software Architecture, Clean Architecture, Domain-Driven Design, Aprenda Domain-Driven Design, Site Reliability Engineering e Refactoring completos.</li>",
           shelfTitle:"Estante <span class=\"hl\">por tema</span>",
           shelfHint:"Os temas vêm recolhidos para a tela ficar resumida: toque no chevron de um tema para abrir os livros dele. Busca e filtro abrem os temas sozinhos.",
           expandAllF:"Expandir todas", collapseAllF:"Recolher todas",
@@ -10421,7 +11665,7 @@
           title:"Rosetta Book — The book club for every field of knowledge",
           description:"Rosetta Book, the Rosetta family's book club: software engineering, science and technology, finance and business, philosophy, history, personal development, Stoicism, artificial intelligence, social media and the trending-topics radar — with reviews, chapter-by-chapter commentary, the Lessons that stay, 88 Famous quotes with the original, a translation and the context, the chapter-by-chapter videocast with Rose and Peter and the commented Radar, with the four Thoughtworks Technology Radar quadrants.",
           subtitle:"The Rosetta family's book club, now covering every field of knowledge: software engineering, science and technology, finance and business, philosophy, history, personal development, Stoicism, artificial intelligence, social media and the trending-topics radar — with reviews, chapter-by-chapter commentary, the lessons that stay, each work's <b>Famous quotes</b>, the <b>Videocast</b> with Rose and Peter, chapter by chapter, and the <b>commented Radar</b>, with the four Thoughtworks Technology Radar quadrants linked to the shelf books.",
-          stats:"<a href=\"#estante\" data-stat-go=\"livros\"><b>74</b> books on the shelf</a><a href=\"#estante\" data-stat-go=\"temas\"><b>18</b> themes</a><span class=\"stats-pair\"><a href=\"#featured\" data-stat-go=\"completos\"><b>74</b> complete books</a> · <a href=\"#estante\" data-stat-go=\"em-breve\"><b>0</b> coming soon</a></span><a href=\"#featured\" data-stat-go=\"capitulos\"><b>1,111</b> chapters, books and themes with commentary</a><a href=\"#frases-celebres\" data-stat-go=\"frases\"><b>88</b> famous quotes</a><a href=\"#videocast\" data-stat-go=\"videocast\"><b>▶</b> chapter-by-chapter videocast</a><a href=\"#radar\" data-stat-go=\"radar\"><b>4</b> commented Radar quadrants</a>",
+          stats:"<a href=\"#estante\" data-stat-go=\"livros\"><b>74</b> books on the shelf</a><a href=\"#estante\" data-stat-go=\"temas\"><b>18</b> themes</a><span class=\"stats-pair\"><a href=\"#featured\" data-stat-go=\"completos\"><b>74</b> complete books</a> · <a href=\"#estante\" data-stat-go=\"em-breve\"><b>0</b> coming soon</a></span><a href=\"#featured\" data-stat-go=\"capitulos\"><b>1,235</b> chapters, books and themes with commentary</a><a href=\"#frases-celebres\" data-stat-go=\"frases\"><b>88</b> famous quotes</a><a href=\"#videocast\" data-stat-go=\"videocast\"><b>▶</b> chapter-by-chapter videocast</a><a href=\"#radar\" data-stat-go=\"radar\"><b>4</b> commented Radar quadrants</a>",
           statsLabel:"Rosetta Book at a glance", jumpLabel:"Go to a section",
           jumpShelf:"Shelf", jumpThemes:"Themes", jumpComplete:"Complete", jumpSoon:"Coming soon", jumpQuotes:"Quotes", jumpVideocast:"Videocast", jumpRadar:"Radar",
           focusShowing:"Showing only:", focusShowAll:"Show everything",
@@ -10548,7 +11792,7 @@
           aboutPurpose:"<p>Its purpose is to turn reading great books into learning you can apply: each complete book brings a review, chapter-by-chapter commentary with each chapter’s teaching, practical application in any context and a question to reflect on, plus the Lessons that stay, ready to copy and keep.</p><p>Famous quotes always come with the original quote, a translation and a brief description of the context in which it was said — the videocast brings the same conversation to the screen, chapter by chapter, and the commented Radar follows the four Thoughtworks Technology Radar quadrants, linking each theme to the shelf books.</p>",
           githubAria:"Hélio Andrade on GitHub",
           linkedinAria:"Hélio Andrade on LinkedIn",
-          changelogItems:"<li><b>v1.66 — videocast complete:</b> Rose and Peter record chapter 1 of the 32 missing books — management and product, practical AI and society, architecture and DDD, Kubernetes and code, social networks, science and finance, The Lean Startup and The Phoenix Project — with diagrams and captions in PT-BR, EN and ES. The videocast reaches 75 episodes, covering 73 of the shelf's 74 books; only Meditations has no video, by the club's decision.</li><li><b>v1.65 — videocast, batch 5 of 5:</b> Rose and Peter record section 1 of Epictetus' Handbook (the dichotomy of control), discourse 1 of the Discourses (what is in our power) and chapter 1 of On the Shortness of Life (not short, but wasted), with diagrams and captions in PT-BR, EN and ES. The videocast reaches 43 episodes and completes the 28-book run from v1.58.</li><li><b>v1.64 — videocast, batch 4 of 5:</b> Rose and Peter record chapter 1 of Atomic Habits, The Power of Habit, The Subtle Art of Not Giving a F*ck and How to Win Friends and Influence People, and Letter 1 of Letters to Lucilius, with diagrams and captions in PT-BR, EN and ES. The videocast reaches 40 episodes.</li><li><b>v1.63 — videocast, batch 3 of 5:</b> Rose and Peter record chapter 1 of The Republic, Nicomachean Ethics, Thus Spoke Zarathustra, Sophie's World and On Liberty, with diagrams and captions in PT-BR, EN and ES. The videocast reaches 35 episodes.</li><li><b>v1.62 — videocast, batch 2 of 5:</b> Rose and Peter record chapter 1 of Introduction to Algorithms, Sapiens, A Brief History of Time, The Selfish Gene and Thinking, Fast and Slow, with diagrams and captions in PT-BR, EN and ES. The videocast reaches 30 episodes.</li><li><b>v1.61 — videocast, batch 1 of 5:</b> Rose and Peter record chapter 1 of The Mythical Man-Month, Software Architecture in Practice, Patterns of Enterprise Application Architecture, Working Effectively with Legacy Code and The Art of Computer Programming (volume 1), with diagrams and captions in PT-BR, EN and ES. The videocast reaches 25 episodes.</li><li><b>v1.60 — videocast of the technical classics, chapter 1:</b> Rose and Peter record chapter 1 of Clean Code, The Pragmatic Programmer, Design Patterns, Implementing Domain-Driven Design and Code Complete, with diagrams and captions in PT-BR, EN and ES. The videocast reaches 20 episodes.</li><li><b>v1.59 — buy on Amazon and a place to configure the Associate link:</b> every book gains a “Buy on Amazon” button and the footer gains the “Amazon Associate link” button, where you can paste the tag or the full link, test the preview and copy the tag to apply it for every visitor.</li><li><b>v1.58 — shelf complete: the missing 28, all complete:</b> at the club’s request, every book that was coming soon arrives at once, with review, commented chapters and Lessons that stay in the three languages. <b>Technical (11):</b> Clean Code, The Pragmatic Programmer, Design Patterns, Implementing Domain-Driven Design, Code Complete, The Mythical Man-Month, Software Architecture in Practice, Patterns of Enterprise Application Architecture, Working Effectively with Legacy Code, The Art of Computer Programming and Introduction to Algorithms. <b>Science and Technology (4):</b> Sapiens, A Brief History of Time, The Selfish Gene and Thinking, Fast and Slow. <b>Philosophy (5):</b> The Republic, Nicomachean Ethics, Thus Spoke Zarathustra, Sophie's World and On Liberty. <b>Personal Development (4):</b> Atomic Habits, The Power of Habit, The Subtle Art of Not Giving a F*ck and How to Win Friends and Influence People. <b>Stoicism (4):</b> Letters to Lucilius, Enchiridion, Discourses and On the Shortness of Life. That is 380 new commented chapters, books and themes — the shelf closes at 74 books in 18 themes, <b>74 complete, 0 coming soon</b> and 1,111 commented chapters. The chapter 1 videos for these books, with Rose and Peter, come in the next batch, as on previous shelves: complete reviews first, then the videocast.</li><li><b>v1.57 — History shelf complete, with videos:</b> at the club’s request, we continue with the history books and <b>Guns, Germs, and Steel</b>, by Jared Diamond (19 chapters: Yali's question, geography and the fate of continents), <b>Homo Deus</b>, by Yuval Noah Harari (11 chapters: famine, plague and war defeated — now what?), <b>The Age of Extremes</b>, by Eric Hobsbawm (19 chapters: the short twentieth century, 1914 to 1991), <b>1499: Brazil Before Cabral</b>, by Reinaldo José Lopes (12 chapters: Luzia, Xingu cities and the 12,000-year-old Brazil) and <b>Slavery</b>, by Laurentino Gomes (14 chapters: from the first auction, in 1444, to Zumbi's death) arrive complete. That is 75 chapters with commentary, with review and Lessons That Stay, and five new videocast episodes, Rose and Peter on chapter 1 of each book, in all three languages — now 15 episodes on air. The shelf remains at 74 books in 18 themes, now 46 complete, 28 coming soon and 731 chapters with commentary.</li><li><b>v1.56 — Finance shelf complete, with videos:</b> at the club’s request, we continue with the finance books and <b>Rich Dad Poor Dad</b>, by Robert T. Kiyosaki (9 chapters: two fathers, assets × liabilities, the rat race), <b>The Intelligent Investor</b>, by Benjamin Graham (20 chapters: investing × speculating, Mr. Market and margin of safety) and <b>Good to Great</b>, by Jim Collins (9 chapters: Level 5 leadership, first who then what, the hedgehog and the flywheel) arrive complete — reviews, chapters with commentary and the Lessons that stay, in PT-BR, EN and ES, read critically where the book asks for it. And the videocast gains three new episodes, Rose and Peter on chapter 1 of each book, in all three languages — now 10 episodes on air. The shelf remains at 74 books in 18 themes, now 41 complete, 33 coming soon and 656 chapters, books and themes with commentary, plus the 88 Famous quotes.</li><li><b>v1.55 — two new complete books, with videos:</b> at the club’s request, from the Amazon photo, <b>Software Architecture: The Hard Parts</b>, by Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani (15 chapters: coupling, decomposition, data, sagas, contracts and trade-off analysis), and <b>Designing Distributed Systems</b>, by Brendan Burns (13 chapters: sidecar, ambassador, adapter, replication, sharding, scatter/gather, queues and coordinated batch), arrive complete — reviews, chapters with commentary and the Lessons that stay, in PT-BR, EN and ES. Fundamentals of Software Architecture, also in the photo, was already complete on the shelf. And the videocast gains two new episodes, Rose and Peter on chapter 1 of each book, in all three languages — now 7 episodes on air. The shelf reaches 74 books in 18 themes, 38 complete, 36 coming soon and 618 chapters with commentary.</li><li><b>v1.54 — a chevron on every famous quote:</b> besides the theme chevron, each of the 88 quotes now starts collapsed, showing only a preview, the author and the work; tap the quote's chevron to open the original, the translation, the context and the copy and open-the-book buttons. Expand all and Collapse all now open and close every quote too.</li><li><b>v1.53 — new shelf, three complete books:</b> the <b>Social Media</b> theme debuts, at the club’s request, with The Age of Surveillance Capitalism, by Shoshana Zuboff (18 chapters: behavioral surplus, rendition, instrumentarian power and the right to the future tense), Ten Arguments for Deleting Your Social Media Accounts Right Now, by Jaron Lanier (introduction, the ten arguments and the cats conclusion) and The Engineers of Chaos, by Giuliano da Empoli (introduction, six chapters and quantum politics) — critical reviews, 38 chapters with commentary and the Lessons that stay, in PT-BR, EN and ES. The shelf reaches 72 books across 18 themes, 36 complete and 590 chapters with commentary.</li><li><b>v1.52 — new complete book:</b> Technofeudalism, by Yanis Varoufakis, joins the shelf already complete in Science and Technology, at the club's request — a critical review (a strong thesis, read as a lens, not a verdict), all 7 chapters with commentary (Hesiod's lament, metamorphoses of capitalism, cloud capital, the cloudalists and the demise of profit, what do we call this, the global impact and the escape from technofeudalism) and the Lessons that Stay, in PT-BR, EN and ES. The shelf now holds 69 books across 17 themes, 33 complete, 36 coming soon, 552 commented chapters, books and themes and 88 Famous Quotes. Chapter videos come later, as agreed.</li><li><b>v1.51 — new complete book:</b> Antifragile, by Nassim Nicholas Taleb, leaves coming soon and arrives complete in Science and Technology, at the club's request — review, the prologue and all 25 chapters with commentary across the seven books (the Antifragile, modernity and the denial of antifragility, a nonpredictive view of the world, optionality and technology, the nonlinear, via negativa and the ethics of fragility) and the Lessons that stay, in PT-BR, EN and ES. The shelf stays at 68 books in 17 themes, now 32 complete, 36 coming soon, 545 chapters, books and themes with commentary and 88 Famous quotes. Chapter videos come later, as agreed.</li><li><b>v1.50 — new complete book:</b> The Psychology of Money, by Morgan Housel, leaves coming soon and arrives complete in Finance and Business, at the club's request — review, all 20 chapters with commentary (no one's crazy, luck and risk, never enough, compounding, getting vs. staying wealthy, tails, freedom, the man in the car paradox, unseen wealth, save money, reasonable &gt; rational, surprise, room for error, you'll change, nothing's free, you and me, the seduction of pessimism, believing anything, all together now and confessions) and the Lessons that stay, in PT-BR, EN and ES. The shelf stays at 68 books in 17 themes, now 31 complete, 37 coming soon, 519 chapters, books and themes with commentary and 88 Famous quotes.</li><li><b>v1.49 — new complete book:</b> Forward Deployed Engineering, by Andrew Chatfield, leaves coming soon and arrives complete in Radar — Trending Topics, at the club's request — an honest review (independent onepagecode publication, reputation still unformed, no invented ratings), the guide's 12 themes with commentary (customer discovery, scope, trust, solution design, full stack, AI agents, enterprise integration, security, evaluation, deployment, adoption and from field to product) and the Lessons that stay, in PT-BR, EN and ES. The shelf stays at 68 books in 17 themes, now 30 complete, 38 coming soon, 499 chapters, books and themes with commentary and 88 Famous quotes. The theme videos come later, as agreed.</li><li><b>v1.48 — new Radar — Trending Topics category:</b> customer-facing engineering debuts on the shelf with Forward Deployed Engineering, by Andrew Chatfield (onepagecode), as coming soon — a trending topic with a reputation still unformed and no reader reviews found, so no invented review: the full one comes after confirming content and reputation. The shelf moves to 68 books in 17 themes, 29 complete, 39 coming soon, 487 commented chapters and 88 Famous quotes.</li><li><b>v1.47 — new complete book:</b> Kubernetes Patterns, by Bilgin Ibryam and Roland Huß, already on the shelf, arrives complete and closes the Kubernetes trilogy — review, the 30 commented chapters (foundational, behavioral, structural, configuration, security and advanced patterns, in the 2023 second edition), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf stays at 67 books in 16 themes, now 29 complete, 38 coming soon, 487 commented chapters and 88 Famous quotes. The chapter videos come later, as agreed.</li><li><b>v1.46 — new complete book:</b> Kubernetes: Up and Running, by Brendan Burns, Joe Beda and Kelsey Hightower, already on the shelf, joins complete on the Kubernetes shelf — review, the 22 chapters with commentary (velocity and immutability, pods and services, deployments and jobs, RBAC, service mesh, storage, extensions, policy, multicluster and organization), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf stays at 67 books in 16 themes, now 28 complete, 39 coming soon, 457 commented chapters and 86 Famous quotes. The chapter videos come later, as agreed.</li><li><b>v1.45 — new complete book:</b> The Coming Wave, by Mustafa Suleyman (with Michael Bhaskar), already on the shelf, joins complete on the Artificial Intelligence shelf — review, the prologue, the 14 chapters and the closing commented (Homo Technologicus, the next wave, states of failure and through the wave, with the ten steps toward containment), the Lessons that stay and 1 new Famous quote, in PT-BR, EN and ES. The shelf stays at 67 books in 16 themes, now 27 complete, 40 coming soon, 435 commented chapters and 84 Famous quotes. The chapter videos come later, as agreed.</li><li><b>v1.44 — new complete book:</b> Atlas of AI, by Kate Crawford, already on the shelf, joins complete on the Artificial Intelligence shelf — review, the introduction, the 6 chapters and the conclusion commented (Earth, Labor, Data, Classification, Affect, State and Power), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf stays at 67 books in 16 themes, now 26 complete, 41 coming soon, 419 commented chapters and 83 Famous quotes. Chapter videos come later, as agreed.</li><li><b>v1.43 — new complete book:</b> Superintelligence, by Nick Bostrom, already on the shelf, joins complete on the Artificial Intelligence shelf — review, the 15 chapters commented (paths and forms, power, superpowers and will, the control problem, strategy and crunch time), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf stays at 67 books in 16 themes, now 25 complete, 42 coming soon, 411 commented chapters and 81 Famous quotes. Chapter videos come later, as agreed.</li><li><b>v1.42 — new complete book:</b> Life 3.0, by Max Tegmark, already on the shelf, joins complete on the Artificial Intelligence shelf — review, the Tale of the Omega Team, the 8 chapters and the epilogue commented (the conversation and intelligent matter, the near future and the explosion, scenarios for ten thousand years, goals and consciousness), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf remains at 67 books in 16 themes, now 24 complete, 43 coming soon, 396 commented chapters and 79 Famous quotes. The chapter videos come later, as agreed.</li><li><b>v1.41 — new complete book:</b> LLM Engineer's Handbook, by Paul Iusztin and Maxime Labonne, already on the shelf, joins complete on the Artificial Intelligence shelf — review, the 11 chapters and the appendix with commentary (the LLM Twin and the data, training and evaluation, serving and operating in production), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf still holds 67 books across 16 themes, now 23 complete, 44 coming soon, 386 commented chapters and 77 Famous quotes. Chapter videos come later, as agreed.</li><li><b>v1.40 — new complete book:</b> Designing Machine Learning Systems, by Chip Huyen, already on the shelf, joins complete on the Artificial Intelligence shelf — review, the 11 commented chapters (foundations and data, the model in production, operations and people), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf still holds 67 books across 16 themes, now 22 complete, 45 coming soon, 374 commented chapters and 75 Famous quotes. Chapter videos come later, as agreed.</li><li><b>v1.39 — new complete book:</b> Hands-On Large Language Models, by Jay Alammar and Maarten Grootendorst, already on the shelf, joins complete on the Artificial Intelligence shelf — review, the 12 commented chapters (understanding language models, using pretrained models, and training and fine-tuning), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf still holds 67 books across 16 themes, now 21 complete, 46 coming soon, 363 commented chapters and 73 Famous quotes. Chapter videos come later, as agreed.</li><li><b>v1.38.1 — queue correction:</b> the most recent complete book is Kubernetes in Action, by Marko Lukša, on the Kubernetes shelf — review, the 18 commented chapters, the Lessons that stay and the Famous quotes, in PT-BR, EN and ES. Next in the queue is Hands-On Large Language Models, already on the shelf. The shelf holds 67 books across 16 themes, 20 complete, 47 coming soon, 351 commented chapters and 71 Famous quotes. Chapter videos come later, as agreed.</li><li><b>v1.37 — new complete book:</b> Kubernetes in Action, by Marko Lukša, already on the shelf, joins the Kubernetes shelf complete — review, the 18 commented chapters (overview, core concepts and beyond the basics), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. Next in the queue is Hands-On Large Language Models, already on the shelf. The shelf holds 67 books across 16 themes, now 20 complete, 47 coming soon, 351 commented chapters and 71 Famous quotes. Chapter videos come later, as agreed.</li><li><b>v1.36 — new complete book:</b> Accelerate, by Nicole Forsgren, Jez Humble and Gene Kim, already on the shelf, joins the Management shelf complete — review of the DORA research, the 12 commented chapters (what we found, the research and the transformation), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf keeps 67 books across 16 themes, now 19 complete, 48 coming soon, 333 commented chapters and 69 Famous quotes. With it, the club’s original technical queue is complete. Chapter videos come later, as agreed.</li><li><b>v1.35 — new complete book:</b> Release It!, by Michael T. Nygard, already on the shelf, joins the Architecture shelf complete — review of the 2nd edition (2018), all 17 chapters with commentary (create stability, design for production, deliver your system and solve systemic problems), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf still holds 67 books across 16 themes, now 18 complete, 49 coming soon, 321 chapters with commentary and 67 Famous quotes. The chapter videos come later, as agreed.</li><li><b>v1.34 — full screen and TV in the videocast:</b> the [ ] full-screen icon is now always visible on phones and fills the whole device screen with the diagram and controls (iPhone included); when the device offers it, a cast-to-TV button also appears (AirPlay/Chromecast) — the episode audio goes to the TV and the diagram stays on the phone screen. On phones the controls no longer cover the diagram.</li><li><b>v1.33.1 — discreet video badge:</b> on the complete-book cards, the video button is now a small badge in the corner, just to signal that a video is available, without covering the \u201cOpen the review and chapters\u201d text on laptop or phone, in PT-BR, EN and ES.</li><li><b>v1.33 — new complete book:</b> Refactoring, by Martin Fowler, already on the shelf, joins the Clean Code shelf complete — review of the 2nd edition (2018), all 12 chapters with commentary (the foundations and the refactoring catalogue), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf still holds 67 books across 16 themes, now 17 complete, 50 coming soon, 304 chapters with commentary and 65 Famous quotes. The chapter videos come later, as agreed.</li><li><b>v1.32.1 — Radar without months:</b> the Radar is twice-yearly, not monthly, so the 2026 month map is gone. Only the year’s two editions remain — Vol. 34 (April) and Vol. 35 (November, the complete commented sample) — to pick directly, in PT-BR, EN and ES.</li><li><b>v1.32 — Radar, commented:</b> a new separate section for following the Thoughtworks Technology Radar only through its four themes — Techniques, Tools, Platforms and Languages &amp; Frameworks — with original club commentary, credit and a link to Thoughtworks, chevrons to expand and collapse each quadrant and links to shelf books where they make sense. Since the Radar is twice-yearly, the 2026 editions are Vol. 34, in April, and Vol. 35, in November. The complete commented sample is the most recent edition available: Vol. 35, November 2026, with all four quadrants commented on in PT-BR, EN and ES.</li><li><b>v1.31.1 — Kubernetes theme, now navigable:</b> the Kubernetes trilogy gets its own filter and a collapsible shelf section, with a chevron to expand and collapse — Kubernetes in Action, Kubernetes: Up and Running and Kubernetes Patterns, coming soon, in PT-BR, EN and ES.</li><li><b>v1.31 — new complete book:</b> Site Reliability Engineering, by the Google team, already on the shelf, joins the Management shelf complete — review, all 34 chapters with commentary across the book’s five parts (Introduction, Principles, Practices, Management and Conclusions), the Lessons that stay and 2 new Famous quotes, all in PT-BR, EN and ES. And the Kubernetes trilogy joins as coming soon, on its own shelf: Kubernetes in Action, by Marko Lukša, Kubernetes: Up and Running, by Kelsey Hightower, Brendan Burns and Joe Beda, and Kubernetes Patterns, by Bilgin Ibryam and Roland Huß. The shelf now holds 67 books across 16 themes, 16 complete, 51 coming soon, 292 chapters with commentary and 63 Famous quotes. The chapter videos come later, as agreed.</li><li><b>v1.30 — new complete book:</b> Learning Domain-Driven Design, by Vlad Khononov, already on the shelf, joins the DDD shelf complete — review, all 16 chapters with commentary across the book’s three parts (Strategic Design, Tactical Design and Applying DDD in Practice), the Lessons that stay and 2 new Famous quotes, all in PT-BR, EN and ES. Now 15 complete books, 258 commented chapters and 61 Famous quotes.</li><li><b>v1.29 — new complete book:</b> Domain-Driven Design, by Eric Evans, already on the shelf, joins the DDD shelf complete — review, all 17 chapters with commentary across the book’s four parts (Putting the Domain Model to Work, The Building Blocks, Refactoring Toward Deeper Insight and Strategic Design), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. And Learning Domain-Driven Design, by Vlad Khononov, joins the shelf as coming soon, in the queue. The shelf now holds 64 books, 14 complete, 50 coming soon, 242 chapters with commentary and 61 quotes. The chapter videos come later, as agreed.</li><li><b>v1.28 — new complete book:</b> Clean Architecture, by Robert C. Martin (Uncle Bob), already on the shelf, joins the Architecture shelf complete — review, all 34 chapters with commentary across the book’s six parts (Introduction, Programming Paradigms, Design Principles, Component Principles, Architecture and Details), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf now holds 63 books, 13 complete, 50 coming soon, 225 chapters with commentary and 57 quotes. The chapter videos come later, as agreed.</li><li><b>v1.27 — new complete book:</b> Fundamentals of Software Architecture, by Mark Richards and Neal Ford, already on the shelf, joins the Architecture shelf complete — review, all 24 chapters with commentary across the book’s three parts (Foundations, Architecture Styles and Techniques and Soft Skills), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf now holds 63 books, 12 complete, 51 coming soon, 191 chapters with commentary and 55 quotes. The chapter videos come later, as agreed.</li><li><b>v1.26 — videocast grouped by book:</b> the chapter videos now sit in a single section, grouped by book with chevrons to expand and collapse — the current episode’s book starts open and the others collapsed, for a leaner view, with buttons to expand or collapse them all at once.</li><li><b>v1.25 — new complete book:</b> Building Microservices, by Sam Newman, already on the shelf, joins the Microservices shelf complete — review of the 2nd edition (2021), all 16 chapters with commentary across the book’s three parts (Foundation, Implementation and People), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf now holds 63 books, 11 complete, 52 coming soon, 167 chapters with commentary and 53 quotes. The chapter videos come later, as agreed.</li><li><b>v1.24 — new complete book:</b> Staff Engineer, by Will Larson, joins the Management shelf complete — review, all 20 guides with commentary across the book’s four parts (Overview, Operating at Staff, Getting the title where you are and Deciding to switch companies), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf now holds 63 books, 10 complete, 53 coming soon, 151 chapters with commentary and 51 quotes. The chapter videos come later, as agreed.</li><li><b>v1.23 — new books coming soon:</b> three AI titles join the list, on the Artificial Intelligence shelf — Hands-On Large Language Models, by Jay Alammar and Maarten Grootendorst, Designing Machine Learning Systems, by Chip Huyen, and LLM Engineer's Handbook, by Paul Iusztin and Maxime Labonne. Now 62 books on the shelf, 9 complete and 53 coming soon, in PT-BR, EN and ES.</li><li><b>v1.22 — new complete book:</b> AI Engineering, by Chip Huyen, joins the Artificial Intelligence shelf complete — review, all 10 chapters with commentary, teaching, practical application and a reflection question, the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. Now 59 books on the shelf, 9 complete, 131 chapters commented and 49 quotes.</li><li><b>v1.21 — new videocast:</b> DDIA gets its chapter 3 episode, “Storage and retrieval: inside the database” — Rose and Peter straight into the chapter, with diagrams and captions in PT-BR (6:08), EN (5:36) and ES (6:22). There are now 5 episodes live: tap ▶ Video ch. 1–3 on the DDIA card, the Videocast button inside the book, chapter 3 of the review, or the player’s next-episode button. Pause it and it picks up from the same spot when you return.</li><li><b>v1.20 — new videocast:</b> DDIA gets its chapter 2 episode, “Data models: relational, document or graph?” — Rose and Peter straight into the chapter, with diagrams and captions in PT-BR (6:17), EN (5:52) and ES (6:19). There are now 4 episodes live: tap ▶ Video ch. 1–2 on the DDIA card, the Videocast button inside the book, chapter 2 of the review, or the player’s next-episode button. Pause it and it picks up from the same spot when you return.</li><li><b>v1.19 — new videocast:</b> Essentialism, by Greg McKeown, gets its chapter 1 episode, “The essentialist: less, but better” — Rose and Peter straight into the chapter, with diagrams and captions in PT-BR (5:18), EN (5:05) and ES (5:26). There are now 3 episodes live: tap ▶ Video ch. 1 on the Essentialism card, the Videocast button inside the book, or chapter 1 of the review. Pause it and it picks up from the same spot when you return.</li><li><b>v1.18 — new complete book:</b> The Lean Startup, by Eric Ries, already on the shelf, joins the club complete — review, all 14 chapters with commentary (including the epilogue and the closing chapter), Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf now holds 58 books, 8 complete, 50 coming soon, 121 chapters with commentary and 47 quotes. The chapter videos come later, as agreed.</li><li><b>v1.17 — new complete book:</b> The Phoenix Project, by Gene Kim, Kevin Behr and George Spafford, joins the club complete — review, all 35 chapters with commentary, Lessons that stay and 2 Famous quotes, in PT-BR, EN and ES. The shelf now holds 58 books, 7 complete, 107 chapters with commentary and 45 quotes.</li><li><b>v1.16 — new complete book:</b> Team Topologies, by Matthew Skelton and Manuel Pais, joins the club complete — review, all 8 chapters with commentary, Lessons that stay and 2 Famous quotes, in PT-BR, EN and ES. The shelf now holds 57 books, 6 complete, 72 chapters with commentary and 43 quotes.</li><li><b>v1.15 — focus navigation:</b> tapping Videocast, Complete, Coming soon, Themes or Quotes scrolls to that section, expands only it and collapses the rest of the page, with a Show everything bar always at hand to go back. The videocast list shows only the episodes that are live.</li><li><b>v1.14 — videocast up front:</b> the Videocast section moved to the top of the page, right after the introduction, with an amber ▶ Videocast 2 button as the first navigation shortcut — and it no longer disappears with search or filters. Tap the big ▶ on the player (or anywhere on it while paused) and the episode plays right away: DDIA chapter 1 and Nexus chapter 1, with diagrams and captions in PT-BR, EN and ES. The DDIA and Nexus cards show the ▶ Video ch. 1 button.</li><li><b>v1.13 — new complete book:</b> The Product-Minded Engineer, by Drew Hoskins, joins the club complete — review, 9 chapters with commentary, Lessons that stay and 2 Famous quotes, in PT-BR, EN and ES. The shelf now holds 56 books, 5 complete and 41 quotes.</li><li><b>v1.12 — author links on iPhone:</b> LinkedIn and GitHub are now bigger, easy-to-tap buttons (48px, with an external-link arrow) at the top, in the footer, in About and in What’s new — tap and the profile opens right away.</li><li><b>v1.11 — navigation row:</b> right after the introduction, visible shortcuts to Shelf 55, Themes 15, Complete 4, Coming soon 51, Quotes 39 and Videocast — each one scrolls to its section and expands the right destination.</li><li><b>v1.10 — About button:</b> the site’s history and purpose moved into the About button at the top — together with the author, version, LinkedIn and GitHub.</li><li><b>v1.9 — lean footer:</b> the long footer text is gone — now just Rosetta Book, Hélio Andrade, version, LinkedIn and GitHub.</li><li><b>v1.8 — clickable numbers:</b> the numbers right after the introduction are now links — books and themes go to the shelf, complete books and chapters to the complete books, coming soon to the upcoming books, quotes to Famous quotes and videocast to the player, expanding the right group on the way.</li><li><b>v1.7 — a tidier screen:</b> chevrons to expand and collapse every theme on the shelf and in Famous quotes, with buttons to open or close them all at once. The author, his LinkedIn and the version now show at the top and in the footer.</li><li><b>Club videocast:</b> Rose and Peter comment chapter by chapter on video, with diagrams and captions — and if you pause and leave, it picks up from the same spot when you return.</li><li><b>Trilingual, light and dark:</b> the whole club in PT-BR, EN and ES, with a sun-and-moon toggle.</li><li><b>Famous quotes:</b> 65 quotes with the original, a translation and the context in which they were said.</li><li><b>The shelf:</b> 67 books across 16 themes, with Designing Data-Intensive Applications, Meditations, Essentialism, Nexus, The Product-Minded Engineer, Team Topologies, The Phoenix Project, The Lean Startup, AI Engineering, Staff Engineer, Building Microservices, Fundamentals of Software Architecture, Clean Architecture, Domain-Driven Design, Learning Domain-Driven Design, Site Reliability Engineering and Refactoring complete.</li>",
+          changelogItems:"<li><b>v1.67 — every chapter, one by one:</b> at the club\u2019s request, the books that grouped chapters were opened to their real tables of contents, with comment, teaching, practice and reflection for each chapter, in PT-BR, EN and ES: <b>Code Complete</b> (35 chapters), <b>Introduction to Algorithms</b> (35), <b>Thinking, Fast and Slow</b> (38 chapters and the conclusions), <b>Sophie\u2019s World</b> (35), <b>How to Win Friends and Influence People</b> (30 principles), <b>Software Architecture in Practice</b> (26, 4th edition), <b>The Mythical Man-Month</b> (19, anniversary edition), <b>Patterns of Enterprise Application Architecture</b> (18), <b>Accelerate</b> (16, including the research part) and <b>Design Patterns</b> (introduction, case study, the 23 patterns and the conclusion). That is 124 new commented chapters: the shelf stays at 74 complete books, 0 coming soon and now <b>1,235 commented chapters, books and themes</b>. Works without chapters in the usual sense stay organized as before: Letters to Lucilius, Enchiridion, Discourses, On the Shortness of Life and Zarathustra by themes, and The Art of Computer Programming by volumes.</li><li><b>v1.66 — videocast complete:</b> Rose and Peter record chapter 1 of the 32 missing books — management and product, practical AI and society, architecture and DDD, Kubernetes and code, social networks, science and finance, The Lean Startup and The Phoenix Project — with diagrams and captions in PT-BR, EN and ES. The videocast reaches 75 episodes, covering 73 of the shelf's 74 books; only Meditations has no video, by the club's decision.</li><li><b>v1.65 — videocast, batch 5 of 5:</b> Rose and Peter record section 1 of Epictetus' Handbook (the dichotomy of control), discourse 1 of the Discourses (what is in our power) and chapter 1 of On the Shortness of Life (not short, but wasted), with diagrams and captions in PT-BR, EN and ES. The videocast reaches 43 episodes and completes the 28-book run from v1.58.</li><li><b>v1.64 — videocast, batch 4 of 5:</b> Rose and Peter record chapter 1 of Atomic Habits, The Power of Habit, The Subtle Art of Not Giving a F*ck and How to Win Friends and Influence People, and Letter 1 of Letters to Lucilius, with diagrams and captions in PT-BR, EN and ES. The videocast reaches 40 episodes.</li><li><b>v1.63 — videocast, batch 3 of 5:</b> Rose and Peter record chapter 1 of The Republic, Nicomachean Ethics, Thus Spoke Zarathustra, Sophie's World and On Liberty, with diagrams and captions in PT-BR, EN and ES. The videocast reaches 35 episodes.</li><li><b>v1.62 — videocast, batch 2 of 5:</b> Rose and Peter record chapter 1 of Introduction to Algorithms, Sapiens, A Brief History of Time, The Selfish Gene and Thinking, Fast and Slow, with diagrams and captions in PT-BR, EN and ES. The videocast reaches 30 episodes.</li><li><b>v1.61 — videocast, batch 1 of 5:</b> Rose and Peter record chapter 1 of The Mythical Man-Month, Software Architecture in Practice, Patterns of Enterprise Application Architecture, Working Effectively with Legacy Code and The Art of Computer Programming (volume 1), with diagrams and captions in PT-BR, EN and ES. The videocast reaches 25 episodes.</li><li><b>v1.60 — videocast of the technical classics, chapter 1:</b> Rose and Peter record chapter 1 of Clean Code, The Pragmatic Programmer, Design Patterns, Implementing Domain-Driven Design and Code Complete, with diagrams and captions in PT-BR, EN and ES. The videocast reaches 20 episodes.</li><li><b>v1.59 — buy on Amazon and a place to configure the Associate link:</b> every book gains a “Buy on Amazon” button and the footer gains the “Amazon Associate link” button, where you can paste the tag or the full link, test the preview and copy the tag to apply it for every visitor.</li><li><b>v1.58 — shelf complete: the missing 28, all complete:</b> at the club’s request, every book that was coming soon arrives at once, with review, commented chapters and Lessons that stay in the three languages. <b>Technical (11):</b> Clean Code, The Pragmatic Programmer, Design Patterns, Implementing Domain-Driven Design, Code Complete, The Mythical Man-Month, Software Architecture in Practice, Patterns of Enterprise Application Architecture, Working Effectively with Legacy Code, The Art of Computer Programming and Introduction to Algorithms. <b>Science and Technology (4):</b> Sapiens, A Brief History of Time, The Selfish Gene and Thinking, Fast and Slow. <b>Philosophy (5):</b> The Republic, Nicomachean Ethics, Thus Spoke Zarathustra, Sophie's World and On Liberty. <b>Personal Development (4):</b> Atomic Habits, The Power of Habit, The Subtle Art of Not Giving a F*ck and How to Win Friends and Influence People. <b>Stoicism (4):</b> Letters to Lucilius, Enchiridion, Discourses and On the Shortness of Life. That is 380 new commented chapters, books and themes — the shelf closes at 74 books in 18 themes, <b>74 complete, 0 coming soon</b> and 1,111 commented chapters. The chapter 1 videos for these books, with Rose and Peter, come in the next batch, as on previous shelves: complete reviews first, then the videocast.</li><li><b>v1.57 — History shelf complete, with videos:</b> at the club’s request, we continue with the history books and <b>Guns, Germs, and Steel</b>, by Jared Diamond (19 chapters: Yali's question, geography and the fate of continents), <b>Homo Deus</b>, by Yuval Noah Harari (11 chapters: famine, plague and war defeated — now what?), <b>The Age of Extremes</b>, by Eric Hobsbawm (19 chapters: the short twentieth century, 1914 to 1991), <b>1499: Brazil Before Cabral</b>, by Reinaldo José Lopes (12 chapters: Luzia, Xingu cities and the 12,000-year-old Brazil) and <b>Slavery</b>, by Laurentino Gomes (14 chapters: from the first auction, in 1444, to Zumbi's death) arrive complete. That is 75 chapters with commentary, with review and Lessons That Stay, and five new videocast episodes, Rose and Peter on chapter 1 of each book, in all three languages — now 15 episodes on air. The shelf remains at 74 books in 18 themes, now 46 complete, 28 coming soon and 731 chapters with commentary.</li><li><b>v1.56 — Finance shelf complete, with videos:</b> at the club’s request, we continue with the finance books and <b>Rich Dad Poor Dad</b>, by Robert T. Kiyosaki (9 chapters: two fathers, assets × liabilities, the rat race), <b>The Intelligent Investor</b>, by Benjamin Graham (20 chapters: investing × speculating, Mr. Market and margin of safety) and <b>Good to Great</b>, by Jim Collins (9 chapters: Level 5 leadership, first who then what, the hedgehog and the flywheel) arrive complete — reviews, chapters with commentary and the Lessons that stay, in PT-BR, EN and ES, read critically where the book asks for it. And the videocast gains three new episodes, Rose and Peter on chapter 1 of each book, in all three languages — now 10 episodes on air. The shelf remains at 74 books in 18 themes, now 41 complete, 33 coming soon and 656 chapters, books and themes with commentary, plus the 88 Famous quotes.</li><li><b>v1.55 — two new complete books, with videos:</b> at the club’s request, from the Amazon photo, <b>Software Architecture: The Hard Parts</b>, by Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani (15 chapters: coupling, decomposition, data, sagas, contracts and trade-off analysis), and <b>Designing Distributed Systems</b>, by Brendan Burns (13 chapters: sidecar, ambassador, adapter, replication, sharding, scatter/gather, queues and coordinated batch), arrive complete — reviews, chapters with commentary and the Lessons that stay, in PT-BR, EN and ES. Fundamentals of Software Architecture, also in the photo, was already complete on the shelf. And the videocast gains two new episodes, Rose and Peter on chapter 1 of each book, in all three languages — now 7 episodes on air. The shelf reaches 74 books in 18 themes, 38 complete, 36 coming soon and 618 chapters with commentary.</li><li><b>v1.54 — a chevron on every famous quote:</b> besides the theme chevron, each of the 88 quotes now starts collapsed, showing only a preview, the author and the work; tap the quote's chevron to open the original, the translation, the context and the copy and open-the-book buttons. Expand all and Collapse all now open and close every quote too.</li><li><b>v1.53 — new shelf, three complete books:</b> the <b>Social Media</b> theme debuts, at the club’s request, with The Age of Surveillance Capitalism, by Shoshana Zuboff (18 chapters: behavioral surplus, rendition, instrumentarian power and the right to the future tense), Ten Arguments for Deleting Your Social Media Accounts Right Now, by Jaron Lanier (introduction, the ten arguments and the cats conclusion) and The Engineers of Chaos, by Giuliano da Empoli (introduction, six chapters and quantum politics) — critical reviews, 38 chapters with commentary and the Lessons that stay, in PT-BR, EN and ES. The shelf reaches 72 books across 18 themes, 36 complete and 590 chapters with commentary.</li><li><b>v1.52 — new complete book:</b> Technofeudalism, by Yanis Varoufakis, joins the shelf already complete in Science and Technology, at the club's request — a critical review (a strong thesis, read as a lens, not a verdict), all 7 chapters with commentary (Hesiod's lament, metamorphoses of capitalism, cloud capital, the cloudalists and the demise of profit, what do we call this, the global impact and the escape from technofeudalism) and the Lessons that Stay, in PT-BR, EN and ES. The shelf now holds 69 books across 17 themes, 33 complete, 36 coming soon, 552 commented chapters, books and themes and 88 Famous Quotes. Chapter videos come later, as agreed.</li><li><b>v1.51 — new complete book:</b> Antifragile, by Nassim Nicholas Taleb, leaves coming soon and arrives complete in Science and Technology, at the club's request — review, the prologue and all 25 chapters with commentary across the seven books (the Antifragile, modernity and the denial of antifragility, a nonpredictive view of the world, optionality and technology, the nonlinear, via negativa and the ethics of fragility) and the Lessons that stay, in PT-BR, EN and ES. The shelf stays at 68 books in 17 themes, now 32 complete, 36 coming soon, 545 chapters, books and themes with commentary and 88 Famous quotes. Chapter videos come later, as agreed.</li><li><b>v1.50 — new complete book:</b> The Psychology of Money, by Morgan Housel, leaves coming soon and arrives complete in Finance and Business, at the club's request — review, all 20 chapters with commentary (no one's crazy, luck and risk, never enough, compounding, getting vs. staying wealthy, tails, freedom, the man in the car paradox, unseen wealth, save money, reasonable &gt; rational, surprise, room for error, you'll change, nothing's free, you and me, the seduction of pessimism, believing anything, all together now and confessions) and the Lessons that stay, in PT-BR, EN and ES. The shelf stays at 68 books in 17 themes, now 31 complete, 37 coming soon, 519 chapters, books and themes with commentary and 88 Famous quotes.</li><li><b>v1.49 — new complete book:</b> Forward Deployed Engineering, by Andrew Chatfield, leaves coming soon and arrives complete in Radar — Trending Topics, at the club's request — an honest review (independent onepagecode publication, reputation still unformed, no invented ratings), the guide's 12 themes with commentary (customer discovery, scope, trust, solution design, full stack, AI agents, enterprise integration, security, evaluation, deployment, adoption and from field to product) and the Lessons that stay, in PT-BR, EN and ES. The shelf stays at 68 books in 17 themes, now 30 complete, 38 coming soon, 499 chapters, books and themes with commentary and 88 Famous quotes. The theme videos come later, as agreed.</li><li><b>v1.48 — new Radar — Trending Topics category:</b> customer-facing engineering debuts on the shelf with Forward Deployed Engineering, by Andrew Chatfield (onepagecode), as coming soon — a trending topic with a reputation still unformed and no reader reviews found, so no invented review: the full one comes after confirming content and reputation. The shelf moves to 68 books in 17 themes, 29 complete, 39 coming soon, 487 commented chapters and 88 Famous quotes.</li><li><b>v1.47 — new complete book:</b> Kubernetes Patterns, by Bilgin Ibryam and Roland Huß, already on the shelf, arrives complete and closes the Kubernetes trilogy — review, the 30 commented chapters (foundational, behavioral, structural, configuration, security and advanced patterns, in the 2023 second edition), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf stays at 67 books in 16 themes, now 29 complete, 38 coming soon, 487 commented chapters and 88 Famous quotes. The chapter videos come later, as agreed.</li><li><b>v1.46 — new complete book:</b> Kubernetes: Up and Running, by Brendan Burns, Joe Beda and Kelsey Hightower, already on the shelf, joins complete on the Kubernetes shelf — review, the 22 chapters with commentary (velocity and immutability, pods and services, deployments and jobs, RBAC, service mesh, storage, extensions, policy, multicluster and organization), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf stays at 67 books in 16 themes, now 28 complete, 39 coming soon, 457 commented chapters and 86 Famous quotes. The chapter videos come later, as agreed.</li><li><b>v1.45 — new complete book:</b> The Coming Wave, by Mustafa Suleyman (with Michael Bhaskar), already on the shelf, joins complete on the Artificial Intelligence shelf — review, the prologue, the 14 chapters and the closing commented (Homo Technologicus, the next wave, states of failure and through the wave, with the ten steps toward containment), the Lessons that stay and 1 new Famous quote, in PT-BR, EN and ES. The shelf stays at 67 books in 16 themes, now 27 complete, 40 coming soon, 435 commented chapters and 84 Famous quotes. The chapter videos come later, as agreed.</li><li><b>v1.44 — new complete book:</b> Atlas of AI, by Kate Crawford, already on the shelf, joins complete on the Artificial Intelligence shelf — review, the introduction, the 6 chapters and the conclusion commented (Earth, Labor, Data, Classification, Affect, State and Power), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf stays at 67 books in 16 themes, now 26 complete, 41 coming soon, 419 commented chapters and 83 Famous quotes. Chapter videos come later, as agreed.</li><li><b>v1.43 — new complete book:</b> Superintelligence, by Nick Bostrom, already on the shelf, joins complete on the Artificial Intelligence shelf — review, the 15 chapters commented (paths and forms, power, superpowers and will, the control problem, strategy and crunch time), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf stays at 67 books in 16 themes, now 25 complete, 42 coming soon, 411 commented chapters and 81 Famous quotes. Chapter videos come later, as agreed.</li><li><b>v1.42 — new complete book:</b> Life 3.0, by Max Tegmark, already on the shelf, joins complete on the Artificial Intelligence shelf — review, the Tale of the Omega Team, the 8 chapters and the epilogue commented (the conversation and intelligent matter, the near future and the explosion, scenarios for ten thousand years, goals and consciousness), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf remains at 67 books in 16 themes, now 24 complete, 43 coming soon, 396 commented chapters and 79 Famous quotes. The chapter videos come later, as agreed.</li><li><b>v1.41 — new complete book:</b> LLM Engineer's Handbook, by Paul Iusztin and Maxime Labonne, already on the shelf, joins complete on the Artificial Intelligence shelf — review, the 11 chapters and the appendix with commentary (the LLM Twin and the data, training and evaluation, serving and operating in production), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf still holds 67 books across 16 themes, now 23 complete, 44 coming soon, 386 commented chapters and 77 Famous quotes. Chapter videos come later, as agreed.</li><li><b>v1.40 — new complete book:</b> Designing Machine Learning Systems, by Chip Huyen, already on the shelf, joins complete on the Artificial Intelligence shelf — review, the 11 commented chapters (foundations and data, the model in production, operations and people), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf still holds 67 books across 16 themes, now 22 complete, 45 coming soon, 374 commented chapters and 75 Famous quotes. Chapter videos come later, as agreed.</li><li><b>v1.39 — new complete book:</b> Hands-On Large Language Models, by Jay Alammar and Maarten Grootendorst, already on the shelf, joins complete on the Artificial Intelligence shelf — review, the 12 commented chapters (understanding language models, using pretrained models, and training and fine-tuning), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf still holds 67 books across 16 themes, now 21 complete, 46 coming soon, 363 commented chapters and 73 Famous quotes. Chapter videos come later, as agreed.</li><li><b>v1.38.1 — queue correction:</b> the most recent complete book is Kubernetes in Action, by Marko Lukša, on the Kubernetes shelf — review, the 18 commented chapters, the Lessons that stay and the Famous quotes, in PT-BR, EN and ES. Next in the queue is Hands-On Large Language Models, already on the shelf. The shelf holds 67 books across 16 themes, 20 complete, 47 coming soon, 351 commented chapters and 71 Famous quotes. Chapter videos come later, as agreed.</li><li><b>v1.37 — new complete book:</b> Kubernetes in Action, by Marko Lukša, already on the shelf, joins the Kubernetes shelf complete — review, the 18 commented chapters (overview, core concepts and beyond the basics), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. Next in the queue is Hands-On Large Language Models, already on the shelf. The shelf holds 67 books across 16 themes, now 20 complete, 47 coming soon, 351 commented chapters and 71 Famous quotes. Chapter videos come later, as agreed.</li><li><b>v1.36 — new complete book:</b> Accelerate, by Nicole Forsgren, Jez Humble and Gene Kim, already on the shelf, joins the Management shelf complete — review of the DORA research, the 12 commented chapters (what we found, the research and the transformation), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf keeps 67 books across 16 themes, now 19 complete, 48 coming soon, 333 commented chapters and 69 Famous quotes. With it, the club’s original technical queue is complete. Chapter videos come later, as agreed.</li><li><b>v1.35 — new complete book:</b> Release It!, by Michael T. Nygard, already on the shelf, joins the Architecture shelf complete — review of the 2nd edition (2018), all 17 chapters with commentary (create stability, design for production, deliver your system and solve systemic problems), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf still holds 67 books across 16 themes, now 18 complete, 49 coming soon, 321 chapters with commentary and 67 Famous quotes. The chapter videos come later, as agreed.</li><li><b>v1.34 — full screen and TV in the videocast:</b> the [ ] full-screen icon is now always visible on phones and fills the whole device screen with the diagram and controls (iPhone included); when the device offers it, a cast-to-TV button also appears (AirPlay/Chromecast) — the episode audio goes to the TV and the diagram stays on the phone screen. On phones the controls no longer cover the diagram.</li><li><b>v1.33.1 — discreet video badge:</b> on the complete-book cards, the video button is now a small badge in the corner, just to signal that a video is available, without covering the \u201cOpen the review and chapters\u201d text on laptop or phone, in PT-BR, EN and ES.</li><li><b>v1.33 — new complete book:</b> Refactoring, by Martin Fowler, already on the shelf, joins the Clean Code shelf complete — review of the 2nd edition (2018), all 12 chapters with commentary (the foundations and the refactoring catalogue), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf still holds 67 books across 16 themes, now 17 complete, 50 coming soon, 304 chapters with commentary and 65 Famous quotes. The chapter videos come later, as agreed.</li><li><b>v1.32.1 — Radar without months:</b> the Radar is twice-yearly, not monthly, so the 2026 month map is gone. Only the year’s two editions remain — Vol. 34 (April) and Vol. 35 (November, the complete commented sample) — to pick directly, in PT-BR, EN and ES.</li><li><b>v1.32 — Radar, commented:</b> a new separate section for following the Thoughtworks Technology Radar only through its four themes — Techniques, Tools, Platforms and Languages &amp; Frameworks — with original club commentary, credit and a link to Thoughtworks, chevrons to expand and collapse each quadrant and links to shelf books where they make sense. Since the Radar is twice-yearly, the 2026 editions are Vol. 34, in April, and Vol. 35, in November. The complete commented sample is the most recent edition available: Vol. 35, November 2026, with all four quadrants commented on in PT-BR, EN and ES.</li><li><b>v1.31.1 — Kubernetes theme, now navigable:</b> the Kubernetes trilogy gets its own filter and a collapsible shelf section, with a chevron to expand and collapse — Kubernetes in Action, Kubernetes: Up and Running and Kubernetes Patterns, coming soon, in PT-BR, EN and ES.</li><li><b>v1.31 — new complete book:</b> Site Reliability Engineering, by the Google team, already on the shelf, joins the Management shelf complete — review, all 34 chapters with commentary across the book’s five parts (Introduction, Principles, Practices, Management and Conclusions), the Lessons that stay and 2 new Famous quotes, all in PT-BR, EN and ES. And the Kubernetes trilogy joins as coming soon, on its own shelf: Kubernetes in Action, by Marko Lukša, Kubernetes: Up and Running, by Kelsey Hightower, Brendan Burns and Joe Beda, and Kubernetes Patterns, by Bilgin Ibryam and Roland Huß. The shelf now holds 67 books across 16 themes, 16 complete, 51 coming soon, 292 chapters with commentary and 63 Famous quotes. The chapter videos come later, as agreed.</li><li><b>v1.30 — new complete book:</b> Learning Domain-Driven Design, by Vlad Khononov, already on the shelf, joins the DDD shelf complete — review, all 16 chapters with commentary across the book’s three parts (Strategic Design, Tactical Design and Applying DDD in Practice), the Lessons that stay and 2 new Famous quotes, all in PT-BR, EN and ES. Now 15 complete books, 258 commented chapters and 61 Famous quotes.</li><li><b>v1.29 — new complete book:</b> Domain-Driven Design, by Eric Evans, already on the shelf, joins the DDD shelf complete — review, all 17 chapters with commentary across the book’s four parts (Putting the Domain Model to Work, The Building Blocks, Refactoring Toward Deeper Insight and Strategic Design), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. And Learning Domain-Driven Design, by Vlad Khononov, joins the shelf as coming soon, in the queue. The shelf now holds 64 books, 14 complete, 50 coming soon, 242 chapters with commentary and 61 quotes. The chapter videos come later, as agreed.</li><li><b>v1.28 — new complete book:</b> Clean Architecture, by Robert C. Martin (Uncle Bob), already on the shelf, joins the Architecture shelf complete — review, all 34 chapters with commentary across the book’s six parts (Introduction, Programming Paradigms, Design Principles, Component Principles, Architecture and Details), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf now holds 63 books, 13 complete, 50 coming soon, 225 chapters with commentary and 57 quotes. The chapter videos come later, as agreed.</li><li><b>v1.27 — new complete book:</b> Fundamentals of Software Architecture, by Mark Richards and Neal Ford, already on the shelf, joins the Architecture shelf complete — review, all 24 chapters with commentary across the book’s three parts (Foundations, Architecture Styles and Techniques and Soft Skills), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf now holds 63 books, 12 complete, 51 coming soon, 191 chapters with commentary and 55 quotes. The chapter videos come later, as agreed.</li><li><b>v1.26 — videocast grouped by book:</b> the chapter videos now sit in a single section, grouped by book with chevrons to expand and collapse — the current episode’s book starts open and the others collapsed, for a leaner view, with buttons to expand or collapse them all at once.</li><li><b>v1.25 — new complete book:</b> Building Microservices, by Sam Newman, already on the shelf, joins the Microservices shelf complete — review of the 2nd edition (2021), all 16 chapters with commentary across the book’s three parts (Foundation, Implementation and People), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf now holds 63 books, 11 complete, 52 coming soon, 167 chapters with commentary and 53 quotes. The chapter videos come later, as agreed.</li><li><b>v1.24 — new complete book:</b> Staff Engineer, by Will Larson, joins the Management shelf complete — review, all 20 guides with commentary across the book’s four parts (Overview, Operating at Staff, Getting the title where you are and Deciding to switch companies), the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf now holds 63 books, 10 complete, 53 coming soon, 151 chapters with commentary and 51 quotes. The chapter videos come later, as agreed.</li><li><b>v1.23 — new books coming soon:</b> three AI titles join the list, on the Artificial Intelligence shelf — Hands-On Large Language Models, by Jay Alammar and Maarten Grootendorst, Designing Machine Learning Systems, by Chip Huyen, and LLM Engineer's Handbook, by Paul Iusztin and Maxime Labonne. Now 62 books on the shelf, 9 complete and 53 coming soon, in PT-BR, EN and ES.</li><li><b>v1.22 — new complete book:</b> AI Engineering, by Chip Huyen, joins the Artificial Intelligence shelf complete — review, all 10 chapters with commentary, teaching, practical application and a reflection question, the Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. Now 59 books on the shelf, 9 complete, 131 chapters commented and 49 quotes.</li><li><b>v1.21 — new videocast:</b> DDIA gets its chapter 3 episode, “Storage and retrieval: inside the database” — Rose and Peter straight into the chapter, with diagrams and captions in PT-BR (6:08), EN (5:36) and ES (6:22). There are now 5 episodes live: tap ▶ Video ch. 1–3 on the DDIA card, the Videocast button inside the book, chapter 3 of the review, or the player’s next-episode button. Pause it and it picks up from the same spot when you return.</li><li><b>v1.20 — new videocast:</b> DDIA gets its chapter 2 episode, “Data models: relational, document or graph?” — Rose and Peter straight into the chapter, with diagrams and captions in PT-BR (6:17), EN (5:52) and ES (6:19). There are now 4 episodes live: tap ▶ Video ch. 1–2 on the DDIA card, the Videocast button inside the book, chapter 2 of the review, or the player’s next-episode button. Pause it and it picks up from the same spot when you return.</li><li><b>v1.19 — new videocast:</b> Essentialism, by Greg McKeown, gets its chapter 1 episode, “The essentialist: less, but better” — Rose and Peter straight into the chapter, with diagrams and captions in PT-BR (5:18), EN (5:05) and ES (5:26). There are now 3 episodes live: tap ▶ Video ch. 1 on the Essentialism card, the Videocast button inside the book, or chapter 1 of the review. Pause it and it picks up from the same spot when you return.</li><li><b>v1.18 — new complete book:</b> The Lean Startup, by Eric Ries, already on the shelf, joins the club complete — review, all 14 chapters with commentary (including the epilogue and the closing chapter), Lessons that stay and 2 new Famous quotes, in PT-BR, EN and ES. The shelf now holds 58 books, 8 complete, 50 coming soon, 121 chapters with commentary and 47 quotes. The chapter videos come later, as agreed.</li><li><b>v1.17 — new complete book:</b> The Phoenix Project, by Gene Kim, Kevin Behr and George Spafford, joins the club complete — review, all 35 chapters with commentary, Lessons that stay and 2 Famous quotes, in PT-BR, EN and ES. The shelf now holds 58 books, 7 complete, 107 chapters with commentary and 45 quotes.</li><li><b>v1.16 — new complete book:</b> Team Topologies, by Matthew Skelton and Manuel Pais, joins the club complete — review, all 8 chapters with commentary, Lessons that stay and 2 Famous quotes, in PT-BR, EN and ES. The shelf now holds 57 books, 6 complete, 72 chapters with commentary and 43 quotes.</li><li><b>v1.15 — focus navigation:</b> tapping Videocast, Complete, Coming soon, Themes or Quotes scrolls to that section, expands only it and collapses the rest of the page, with a Show everything bar always at hand to go back. The videocast list shows only the episodes that are live.</li><li><b>v1.14 — videocast up front:</b> the Videocast section moved to the top of the page, right after the introduction, with an amber ▶ Videocast 2 button as the first navigation shortcut — and it no longer disappears with search or filters. Tap the big ▶ on the player (or anywhere on it while paused) and the episode plays right away: DDIA chapter 1 and Nexus chapter 1, with diagrams and captions in PT-BR, EN and ES. The DDIA and Nexus cards show the ▶ Video ch. 1 button.</li><li><b>v1.13 — new complete book:</b> The Product-Minded Engineer, by Drew Hoskins, joins the club complete — review, 9 chapters with commentary, Lessons that stay and 2 Famous quotes, in PT-BR, EN and ES. The shelf now holds 56 books, 5 complete and 41 quotes.</li><li><b>v1.12 — author links on iPhone:</b> LinkedIn and GitHub are now bigger, easy-to-tap buttons (48px, with an external-link arrow) at the top, in the footer, in About and in What’s new — tap and the profile opens right away.</li><li><b>v1.11 — navigation row:</b> right after the introduction, visible shortcuts to Shelf 55, Themes 15, Complete 4, Coming soon 51, Quotes 39 and Videocast — each one scrolls to its section and expands the right destination.</li><li><b>v1.10 — About button:</b> the site’s history and purpose moved into the About button at the top — together with the author, version, LinkedIn and GitHub.</li><li><b>v1.9 — lean footer:</b> the long footer text is gone — now just Rosetta Book, Hélio Andrade, version, LinkedIn and GitHub.</li><li><b>v1.8 — clickable numbers:</b> the numbers right after the introduction are now links — books and themes go to the shelf, complete books and chapters to the complete books, coming soon to the upcoming books, quotes to Famous quotes and videocast to the player, expanding the right group on the way.</li><li><b>v1.7 — a tidier screen:</b> chevrons to expand and collapse every theme on the shelf and in Famous quotes, with buttons to open or close them all at once. The author, his LinkedIn and the version now show at the top and in the footer.</li><li><b>Club videocast:</b> Rose and Peter comment chapter by chapter on video, with diagrams and captions — and if you pause and leave, it picks up from the same spot when you return.</li><li><b>Trilingual, light and dark:</b> the whole club in PT-BR, EN and ES, with a sun-and-moon toggle.</li><li><b>Famous quotes:</b> 65 quotes with the original, a translation and the context in which they were said.</li><li><b>The shelf:</b> 67 books across 16 themes, with Designing Data-Intensive Applications, Meditations, Essentialism, Nexus, The Product-Minded Engineer, Team Topologies, The Phoenix Project, The Lean Startup, AI Engineering, Staff Engineer, Building Microservices, Fundamentals of Software Architecture, Clean Architecture, Domain-Driven Design, Learning Domain-Driven Design, Site Reliability Engineering and Refactoring complete.</li>",
           shelfTitle:"Shelf <span class=\"hl\">by theme</span>",
           shelfHint:"Themes start collapsed to keep the screen tidy: tap a theme's chevron to open its books. Search and filters open the themes on their own.",
           expandAllF:"Expand all", collapseAllF:"Collapse all",
@@ -10559,7 +11803,7 @@
           title:"Rosetta Book — El club de lectura de todas las áreas del conocimiento",
           description:"Rosetta Book, el club de lectura de la familia Rosetta: ingeniería de software, ciencia y tecnología, finanzas y negocios, filosofía, historia, desarrollo personal, estoicismo, inteligencia artificial, redes sociales y el radar de temas en tendencia — con reseña, capítulos comentados, las Lecciones que quedan, 88 Frases célebres con original, traducción y contexto el videocast capítulo a capítulo con Rose y Peter y el Radar comentado, con los cuatro cuadrantes del Thoughtworks Technology Radar.",
           subtitle:"El club de lectura de la familia Rosetta, ahora de todas las áreas del conocimiento: ingeniería de software, ciencia y tecnología, finanzas y negocios, filosofía, historia, desarrollo personal, estoicismo, inteligencia artificial, redes sociales y el radar de temas en tendencia — con reseña, comentarios capítulo a capítulo, las lecciones que quedan, las <b>Frases célebres</b> de cada obra, el <b>Videocast</b> con Rose y Peter, capítulo a capítulo, y el <b>Radar comentado</b>, con los cuatro cuadrantes del Thoughtworks Technology Radar vinculados a los libros de la estantería.",
-          stats:"<a href=\"#estante\" data-stat-go=\"livros\"><b>74</b> libros en la estantería</a><a href=\"#estante\" data-stat-go=\"temas\"><b>18</b> temas</a><span class=\"stats-pair\"><a href=\"#featured\" data-stat-go=\"completos\"><b>74</b> libros completos</a> · <a href=\"#estante\" data-stat-go=\"em-breve\"><b>0</b> próximamente</a></span><a href=\"#featured\" data-stat-go=\"capitulos\"><b>1.111</b> capítulos, libros y temas comentados</a><a href=\"#frases-celebres\" data-stat-go=\"frases\"><b>88</b> frases célebres</a><a href=\"#videocast\" data-stat-go=\"videocast\"><b>▶</b> videocast capítulo a capítulo</a><a href=\"#radar\" data-stat-go=\"radar\"><b>4</b> cuadrantes del Radar comentado</a>",
+          stats:"<a href=\"#estante\" data-stat-go=\"livros\"><b>74</b> libros en la estantería</a><a href=\"#estante\" data-stat-go=\"temas\"><b>18</b> temas</a><span class=\"stats-pair\"><a href=\"#featured\" data-stat-go=\"completos\"><b>74</b> libros completos</a> · <a href=\"#estante\" data-stat-go=\"em-breve\"><b>0</b> próximamente</a></span><a href=\"#featured\" data-stat-go=\"capitulos\"><b>1.235</b> capítulos, libros y temas comentados</a><a href=\"#frases-celebres\" data-stat-go=\"frases\"><b>88</b> frases célebres</a><a href=\"#videocast\" data-stat-go=\"videocast\"><b>▶</b> videocast capítulo a capítulo</a><a href=\"#radar\" data-stat-go=\"radar\"><b>4</b> cuadrantes del Radar comentado</a>",
           statsLabel:"Resumen de Rosetta Book", jumpLabel:"Ir a una sección",
           jumpShelf:"Estantería", jumpThemes:"Temas", jumpComplete:"Completos", jumpSoon:"Próximamente", jumpQuotes:"Frases", jumpVideocast:"Videocast", jumpRadar:"Radar",
           focusShowing:"Mostrando solo:", focusShowAll:"Mostrar todo",
@@ -10686,7 +11930,7 @@
           aboutPurpose:"<p>Su finalidad es convertir la lectura de los grandes libros en un aprendizaje que se aplica: cada libro completo trae reseña, capítulos comentados con la enseñanza de cada uno, aplicación práctica en cualquier contexto y una pregunta para reflexionar, además de las Lecciones que quedan, listas para copiar y guardar.</p><p>Las Frases célebres vienen siempre con la frase original, la traducción y una breve descripción del contexto en que fue dicha, y el videocast lleva la misma conversación a la pantalla, capítulo a capítulo. El Radar comentado sigue los cuatro cuadrantes del Thoughtworks Technology Radar, vinculando cada tema a los libros de la estantería.</p>",
           githubAria:"GitHub de Hélio Andrade",
           linkedinAria:"LinkedIn de Hélio Andrade",
-          changelogItems:"<li><b>v1.66 — videocast completo:</b> Rose y Peter graban el capítulo 1 de los 32 libros que faltaban: gestión y producto, IA práctica y sociedad, arquitectura y DDD, Kubernetes y código, redes sociales, ciencia y finanzas, El método Lean Startup y Proyecto Fénix, con diagramas y subtítulos en PT-BR, EN y ES. El videocast llega a 75 episodios, cubriendo 73 de los 74 libros de la estantería; solo Meditaciones queda sin video, por decisión del club.</li><li><b>v1.65 — videocast, lote 5 de 5:</b> Rose y Peter graban la sección 1 del Manual de Epicteto (la dicotomía del control), el discurso 1 de los Discursos (lo que está en nuestro poder) y el capítulo 1 de Sobre la brevedad de la vida (no es breve, es desperdiciada), con diagramas y subtítulos en PT-BR, EN y ES. El videocast llega a 43 episodios y cierra la tanda de 28 libros de la v1.58.</li><li><b>v1.64 — videocast, lote 4 de 5:</b> Rose y Peter graban el capítulo 1 de Hábitos atómicos, El poder de los hábitos, El sutil arte de que te importe un carajo y Cómo ganar amigos e influir sobre las personas, y la Carta 1 de Cartas a Lucilio, con diagramas y subtítulos en PT-BR, EN y ES. El videocast llega a 40 episodios.</li><li><b>v1.63 — videocast, lote 3 de 5:</b> Rose y Peter graban el capítulo 1 de La República, Ética a Nicómaco, Así habló Zaratustra, El mundo de Sofía y Sobre la libertad, con diagramas y subtítulos en PT-BR, EN y ES. El videocast llega a 35 episodios.</li><li><b>v1.62 — videocast, lote 2 de 5:</b> Rose y Peter graban el capítulo 1 de Introduction to Algorithms, Sapiens, Historia del tiempo, El gen egoísta y Pensar rápido, pensar despacio, con diagramas y subtítulos en PT-BR, EN y ES. El videocast llega a 30 episodios.</li><li><b>v1.61 — videocast, lote 1 de 5:</b> Rose y Peter graban el capítulo 1 de The Mythical Man-Month, Software Architecture in Practice, Patterns of Enterprise Application Architecture, Working Effectively with Legacy Code y The Art of Computer Programming (volumen 1), con diagramas y subtítulos en PT-BR, EN y ES. El videocast llega a 25 episodios.</li><li><b>v1.60 — videocast de los clásicos técnicos, capítulo 1:</b> Rose y Peter graban el capítulo 1 de Clean Code, The Pragmatic Programmer, Design Patterns, Implementing Domain-Driven Design y Code Complete, con diagramas y subtítulos en PT-BR, EN y ES. El videocast llega a 20 episodios.</li><li><b>v1.59 — comprar en Amazon y un lugar para configurar el enlace de Asociado:</b> cada libro gana el botón “Comprar en Amazon” y el pie gana el botón “Enlace de Asociado de Amazon”, donde se puede pegar el tag o el enlace completo, probar la vista previa y copiar el tag para que valga para todos los visitantes.</li><li><b>v1.58 — estantería completa: los 28 que faltaban, todos completos:</b> a pedido del club, entran de una vez todos los libros que estaban próximamente, con reseña, capítulos comentados y Lecciones que quedan en los tres idiomas. <b>Técnicos (11):</b> Clean Code, The Pragmatic Programmer, Design Patterns, Implementing Domain-Driven Design, Code Complete, The Mythical Man-Month, Software Architecture in Practice, Patterns of Enterprise Application Architecture, Working Effectively with Legacy Code, The Art of Computer Programming e Introduction to Algorithms. <b>Ciencia y Tecnología (4):</b> Sapiens, Breve historia del tiempo, El gen egoísta y Pensar rápido, pensar despacio. <b>Filosofía (5):</b> La República, Ética a Nicómaco, Así habló Zaratustra, El mundo de Sofía y Sobre la libertad. <b>Desarrollo Personal (4):</b> Hábitos atómicos, El poder de los hábitos, El sutil arte de que te importe un carajo y Cómo ganar amigos e influir sobre las personas. <b>Estoicismo (4):</b> Cartas a Lucilio, Manual de Epicteto, Discursos y Sobre la brevedad de la vida. Son 380 capítulos, libros y temas comentados nuevos: la estantería cierra con 74 libros en 18 temas, <b>74 completos, 0 próximamente</b> y 1.111 capítulos comentados. Los videos del capítulo 1 de estos libros, con Rose y Peter, vienen en el próximo lote, como en las estanterías anteriores: primero las reseñas completas, después el videocast.</li><li><b>v1.57 — estantería de Historia completa, con videos:</b> a pedido del club, seguimos con los libros de historia y entran completos <b>Armas, gérmenes y acero</b>, de Jared Diamond (19 capítulos: la pregunta de Yali, geografía y el destino de los continentes), <b>Homo Deus</b>, de Yuval Noah Harari (11 capítulos: hambre, peste y guerra vencidas, ¿y ahora?), <b>Historia del siglo XX</b>, de Eric Hobsbawm (19 capítulos: el breve siglo XX, de 1914 a 1991), <b>1499: Brasil antes de Cabral</b>, de Reinaldo José Lopes (12 capítulos: Luzia, ciudades del Xingu y el Brasil de 12 mil años) y <b>Esclavitud</b>, de Laurentino Gomes (14 capítulos: del primer remate, en 1444, a la muerte de Zumbi). Son 75 capítulos comentados, con reseña y Lecciones que quedan, y cinco episodios nuevos del videocast, Rose y Peter en el capítulo 1 de cada libro, en los tres idiomas: ahora 15 episodios al aire. La estantería sigue con 74 libros en 18 temas, ahora 46 completos, 28 próximamente y 731 capítulos comentados.</li><li><b>v1.56 — estantería de Finanzas completa, con videos:</b> a pedido del club, seguimos con los libros de finanzas y entran completos <b>Padre rico, padre pobre</b>, de Robert T. Kiyosaki (9 capítulos: dos padres, activos × pasivos, carrera de la rata), <b>El inversor inteligente</b>, de Benjamin Graham (20 capítulos: invertir × especular, Sr. Mercado y margen de seguridad) y <b>Empresas que sobresalen</b>, de Jim Collins (9 capítulos: liderazgo nivel 5, primero quién después qué, el erizo y el volante): reseñas, capítulos comentados y las Lecciones que quedan, en PT-BR, EN y ES, con lectura crítica donde el libro la pide. Y el videocast gana tres episodios nuevos, Rose y Peter en el capítulo 1 de cada libro, en los tres idiomas: ahora 10 episodios al aire. La estantería sigue con 74 libros en 18 temas, ahora 41 completos, 33 próximamente y 656 capítulos, libros y temas comentados, además de las 88 Frases célebres.</li><li><b>v1.55 — dos libros nuevos completos, con videos:</b> a pedido del club, desde la foto de Amazon, entran completos <b>Arquitectura de software: las partes difíciles</b>, de Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani (15 capítulos: acoplamiento, descomposición, datos, sagas, contratos y el análisis de trade-offs), y <b>Diseñando sistemas distribuidos</b>, de Brendan Burns (13 capítulos: sidecar, ambassador, adapter, replicación, fragmentación, scatter/gather, colas y lote coordinado): reseñas, capítulos comentados y las Lecciones que quedan, en PT-BR, EN y ES. Fundamentos de arquitectura de software, también en la foto, ya estaba completo en la estantería. Y el videocast gana dos episodios nuevos, Rose y Peter en el capítulo 1 de cada libro, en los tres idiomas: ahora 7 episodios al aire. La estantería llega a 74 libros en 18 temas, 38 completos, 36 próximamente y 618 capítulos comentados.</li><li><b>v1.54 — chevrón en cada frase célebre:</b> además del chevrón por tema, cada una de las 88 frases ahora viene contraída, mostrando solo la vista previa, el autor y la obra; toca el chevrón de la frase para abrir el original, la traducción, el contexto y los botones de copiar y abrir el libro. Expandir todas y Contraer todas también abren y cierran cada frase.</li><li><b>v1.53 — nuevo estante, tres libros completos:</b> debuta el tema <b>Redes Sociales</b>, a pedido del club, con La era del capitalismo de la vigilancia, de Shoshana Zuboff (18 capítulos: excedente conductual, renderización, poder instrumentario y el derecho al tiempo futuro), Diez argumentos para borrar tus redes sociales de inmediato, de Jaron Lanier (introducción, los diez argumentos y la conclusión de los gatos) y Los ingenieros del caos, de Giuliano da Empoli (introducción, seis capítulos y la política cuántica): reseñas críticas, 38 capítulos comentados y las Lecciones que quedan, en PT-BR, EN y ES. La estantería llega a 72 libros en 18 temas, 36 completos y 590 capítulos comentados.</li><li><b>v1.52 — nuevo libro completo:</b> Tecnofeudalismo, de Yanis Varoufakis, entra en la estantería ya completo en Ciencia y Tecnología, a pedido del club: reseña crítica (tesis fuerte, leída como lente y no como veredicto), los 7 capítulos comentados (el lamento de Hesíodo, metamorfosis del capitalismo, capital en la nube, los cloudalistas y la muerte del beneficio, cómo llamamos a esto, el impacto global y la fuga del tecnofeudalismo) y las Lecciones que quedan, en PT-BR, EN y ES. La estantería pasa a 69 libros en 17 temas, ahora 33 completos, 36 próximamente, 552 capítulos, libros y temas comentados y 88 Frases célebres. Los videos de los capítulos vienen después, como se acordó.</li><li><b>v1.51 — nuevo libro completo:</b> Antifrágil, de Nassim Nicholas Taleb, sale de próximamente y entra completo en Ciencia y Tecnología, a pedido del club: reseña, el prólogo y los 25 capítulos comentados en los siete libros (lo antifrágil, la modernidad y la negación de la antifragilidad, una visión no predictiva del mundo, opcionalidad y tecnología, lo no lineal, vía negativa y la ética de la fragilidad) y las Lecciones que quedan, en PT-BR, EN y ES. La estantería sigue con 68 libros en 17 temas, ahora 32 completos, 36 próximamente, 545 capítulos, libros y temas comentados y 88 Frases célebres. Los videos de los capítulos vienen después, como se acordó.</li><li><b>v1.50 — nuevo libro completo:</b> La psicología del dinero, de Morgan Housel, sale de próximamente y entra completo en Finanzas y Negocios, a pedido del club: reseña, los 20 capítulos comentados (nadie está loco, suerte y riesgo, nunca es suficiente, interés compuesto, hacerse rico frente a seguir siendo rico, colas, libertad, la paradoja del hombre en el coche, riqueza invisible, ahorrar dinero, razonable &gt; racional, sorpresa, margen para el error, vas a cambiar, nada es gratis, tú y yo, la seducción del pesimismo, creer cualquier cosa, todo junto y confesiones) y las Lecciones que quedan, en PT-BR, EN y ES. La estantería sigue con 68 libros en 17 temas, ahora 31 completos, 37 próximamente, 519 capítulos, libros y temas comentados y 88 Frases célebres.</li><li><b>v1.49 — nuevo libro completo:</b> Forward Deployed Engineering, de Andrew Chatfield, sale de próximamente y entra completo en el Radar — Temas en tendencia, a pedido del club — reseña honesta (publicación independiente onepagecode, reputación aún sin formar, sin evaluaciones inventadas), los 12 temas de la guía comentados (descubrimiento del cliente, alcance, confianza, diseño de la solución, full stack, agentes de IA, integración empresarial, seguridad, evaluación, despliegue, adopción y del campo al producto) y las Lecciones que quedan, en PT-BR, EN y ES. La estantería sigue con 68 libros en 17 temas, ahora 30 completos, 38 próximamente, 499 capítulos, libros y temas comentados y 88 Frases célebres. Los videos de los temas vienen después, como se acordó.</li><li><b>v1.48 — nueva categoría Radar — Temas en tendencia:</b> la ingeniería aplicada al cliente debuta en la estantería con Forward Deployed Engineering, de Andrew Chatfield (onepagecode), como próximamente — tema en tendencia, reputación aún sin formar y sin evaluaciones de lectores encontradas, así que sin reseña inventada: la completa viene después de confirmar contenido y reputación. La estantería pasa a 68 libros en 17 temas, 29 completos, 39 próximamente, 487 capítulos comentados y 88 Frases célebres.</li><li><b>v1.47 — nuevo libro completo:</b> Kubernetes Patterns, de Bilgin Ibryam y Roland Huß, ya en la estantería, entra completo y cierra la trilogía Kubernetes — reseña, los 30 capítulos comentados (patrones fundamentales, de comportamiento, estructurales, de configuración, de seguridad y avanzados, en la segunda edición de 2023), las Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. La estantería sigue con 67 libros en 16 temas, ahora 29 completos, 38 próximamente, 487 capítulos comentados y 88 Frases célebres. Los videos de los capítulos vienen después, como se acordó.</li><li><b>v1.46 — nuevo libro completo:</b> Kubernetes: Up and Running, de Brendan Burns, Joe Beda y Kelsey Hightower, ya en la estantería, entra completo en la estantería de Kubernetes — reseña, los 22 capítulos comentados (velocidad e inmutabilidad, pods y servicios, deployments y jobs, RBAC, service mesh, almacenamiento, extensiones, políticas, multiclúster y organización), las Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. La estantería sigue con 67 libros en 16 temas, ahora 28 completos, 39 próximamente, 457 capítulos comentados y 86 Frases célebres. Los videos de los capítulos vienen después, como se acordó.</li><li><b>v1.45 — nuevo libro completo:</b> La ola que viene, de Mustafa Suleyman (con Michael Bhaskar), ya en la estantería, entra completo en la estantería de Inteligencia artificial — reseña, el prólogo, los 14 capítulos y el cierre comentados (Homo Technologicus, la próxima ola, estados de fracaso y a través de la ola, con los diez pasos hacia la contención), las Lecciones que quedan y 1 nueva Frase célebre, en PT-BR, EN y ES. La estantería sigue con 67 libros en 16 temas, ahora 27 completos, 40 próximamente, 435 capítulos comentados y 84 Frases célebres. Los videos de los capítulos vienen después, como se acordó.</li><li><b>v1.44 — nuevo libro completo:</b> Atlas de la IA, de Kate Crawford, ya en la estantería, entra completo en la estantería de Inteligencia artificial — reseña, la introducción, los 6 capítulos y la conclusión comentados (Tierra, Trabajo, Datos, Clasificación, Afecto, Estado y Poder), las Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. La estantería sigue con 67 libros en 16 temas, ahora 26 completos, 41 en breve, 419 capítulos comentados y 83 Frases célebres. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.43 — nuevo libro completo:</b> Superinteligencia, de Nick Bostrom, ya en la estantería, entra completo en la estantería de Inteligencia artificial — reseña, los 15 capítulos comentados (caminos y formas, poder, superpoderes y voluntad, el problema del control, estrategia y hora decisiva), las Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. La estantería sigue con 67 libros en 16 temas, ahora 25 completos, 42 en breve, 411 capítulos comentados y 81 Frases célebres. Los vídeos de los capítulos vienen después, como acordado.</li><li><b>v1.42 — nuevo libro completo:</b> Vida 3.0, de Max Tegmark, ya en la estantería, entra completo en la estantería de Inteligencia artificial — reseña, el cuento del Equipo Omega, los 8 capítulos y el epílogo comentados (la conversación y la materia inteligente, el futuro cercano y la explosión, escenarios para diez mil años, objetivos y conciencia), las Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. La estantería sigue con 67 libros en 16 temas, ahora 24 completos, 43 próximamente, 396 capítulos comentados y 79 Frases célebres. Los vídeos de los capítulos vienen después, como acordado.</li><li><b>v1.41 — nuevo libro completo:</b> LLM Engineer's Handbook, de Paul Iusztin y Maxime Labonne, ya en la estantería, entra completo en la estantería de Inteligencia artificial — reseña, los 11 capítulos y el apéndice comentados (el LLM Twin y los datos, entrenar y evaluar, servir y operar en producción), las Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. La estantería sigue con 67 libros en 16 temas, ahora 23 completos, 44 próximamente, 386 capítulos comentados y 77 Frases célebres. Los videos de los capítulos vienen después, como se acordó.</li><li><b>v1.40 — nuevo libro completo:</b> Designing Machine Learning Systems, de Chip Huyen, ya en la estantería, entra completo en la estantería de Inteligencia artificial — reseña, los 11 capítulos comentados (fundamentos y datos, el modelo en producción, operación y personas), las Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. La estantería sigue con 67 libros en 16 temas, ahora 22 completos, 45 próximamente, 374 capítulos comentados y 75 Frases célebres. Los videos de los capítulos vienen después, como se acordó.</li><li><b>v1.39 — nuevo libro completo:</b> Hands-On Large Language Models, de Jay Alammar y Maarten Grootendorst, ya en la estantería, entra completo en la estantería de Inteligencia artificial — reseña, los 12 capítulos comentados (entender los modelos de lenguaje, usar modelos preentrenados y entrenar y ajustar), las Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. La estantería sigue con 67 libros en 16 temas, ahora 21 completos, 46 próximamente, 363 capítulos comentados y 73 Frases célebres. Los videos de los capítulos vienen después, como se acordó.</li><li><b>v1.38.1 — corrección de la fila:</b> el libro completo más reciente es Kubernetes in Action, de Marko Lukša, en la estantería de Kubernetes — reseña, los 18 capítulos comentados, las Lecciones que quedan y las Frases célebres, en PT-BR, EN y ES. El siguiente de la fila es Hands-On Large Language Models, ya en la estantería. La estantería queda con 67 libros en 16 temas, 20 completos, 47 próximamente, 351 capítulos comentados y 71 Frases célebres. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.37 — nuevo libro completo:</b> Kubernetes in Action, de Marko Lukša, ya en la estantería, entra completo en la estantería de Kubernetes — reseña, los 18 capítulos comentados (visión general, conceptos centrales y más allá de lo básico), las Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. El siguiente de la fila es Hands-On Large Language Models, ya en la estantería. La estantería sigue con 67 libros en 16 temas, ahora 20 completos, 47 próximamente, 351 capítulos comentados y 71 Frases célebres. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.36 — nuevo libro completo:</b> Accelerate, de Nicole Forsgren, Jez Humble y Gene Kim, ya en la estantería, entra completo en la estantería de Gestión — reseña de la investigación DORA, los 12 capítulos comentados (lo que encontramos, la investigación y la transformación), las Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. La estantería sigue con 67 libros en 16 temas, ahora 19 completos, 48 próximamente, 333 capítulos comentados y 69 Frases célebres. Con él, la fila técnica original del club se completa. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.35 — nuevo libro completo:</b> Release It!, de Michael T. Nygard, ya en la estantería, entra completo en la estantería de Arquitectura — reseña de la 2ª edición (2018), los 17 capítulos comentados (crear estabilidad, diseñar para producción, entregar el sistema y resolver problemas sistémicos), las Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. La estantería sigue con 67 libros en 16 temas, ahora 18 completos, 49 próximamente, 321 capítulos comentados y 67 Frases célebres. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.34 — pantalla completa y TV en el videocast:</b> el icono [ ] de pantalla completa ahora se ve siempre en el celular y ocupa toda la pantalla del aparato, con el diagrama y los controles (iPhone incluido); cuando el aparato lo ofrece, aparece también el botón de transmitir a la TV (AirPlay/Chromecast) — va el sonido del episodio y el diagrama sigue en la pantalla del celular. En el celular los controles ya no tapan el diagrama.</li><li><b>v1.33.1 — sello de video discreto:</b> en las tarjetas de los libros completos, el botón de video ahora es un sello pequeño en la esquina, solo para señalar que el video está disponible, sin cubrir el texto \u201cAbrir la reseña y los capítulos\u201d en la notebook ni en el celular, en PT-BR, EN y ES.</li><li><b>v1.33 — nuevo libro completo:</b> Refactorización, de Martin Fowler, ya en la estantería, entra completo en la estantería de Código limpio — reseña de la 2ª edición (2018), los 12 capítulos comentados (los fundamentos y el catálogo de refactorizaciones), las Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. La estantería sigue con 67 libros en 16 temas, ahora 17 completos, 50 próximamente, 304 capítulos comentados y 65 Frases célebres. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.32.1 — Radar sin meses:</b> el Radar es semestral, no mensual, así que el mapa de meses de 2026 salió. Quedan solo las dos ediciones del año — Vol. 34 (abril) y Vol. 35 (noviembre, la muestra completa comentada) — para elegir directo, en PT-BR, EN y ES.</li><li><b>v1.32 — Radar comentado:</b> nueva sección separada para seguir el Thoughtworks Technology Radar solo por sus cuatro temas — Techniques, Tools, Platforms y Languages &amp; Frameworks — con comentarios originales del club, crédito y enlace a Thoughtworks, chevrones para expandir y contraer cada cuadrante y vínculos a los libros de la estantería cuando tienen sentido. Como el Radar es semestral, las ediciones de 2026 son el Vol. 34, en abril, y el Vol. 35, en noviembre. La muestra completa comentada es la edición más reciente disponible: Vol. 35, noviembre de 2026, con los cuatro cuadrantes comentados en PT-BR, EN y ES.</li><li><b>v1.31.1 — tema Kubernetes navegable:</b> la trilogía Kubernetes gana filtro propio y sección contraíble en la estantería, con chevrón para expandir y contraer: Kubernetes in Action, Kubernetes: Up and Running y Kubernetes Patterns, próximamente, en PT-BR, EN y ES.</li><li><b>v1.31 — nuevo libro completo:</b> Site Reliability Engineering, del equipo de Google, que ya estaba en la estantería, entra completo en el área de Gestión: reseña, los 34 capítulos comentados en las cinco partes del libro (Introducción, Principios, Prácticas, Gestión y Conclusiones), las Lecciones que quedan y 2 nuevas Frases célebres, todo en PT-BR, EN y ES. Y la trilogía Kubernetes entra como próximamente, en área propia: Kubernetes in Action, de Marko Lukša, Kubernetes: Up and Running, de Kelsey Hightower, Brendan Burns y Joe Beda, y Kubernetes Patterns, de Bilgin Ibryam y Roland Huß. Ahora son 67 libros en la estantería, 16 temas, 16 completos, 51 próximamente, 292 capítulos comentados y 63 Frases célebres. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.30 — nuevo libro completo:</b> Aprende Domain-Driven Design, de Vlad Khononov, que ya estaba en la estantería, entra completo en el área de DDD — reseña, los 16 capítulos comentados en las tres partes del libro (Diseño estratégico, Diseño táctico y Aplicando DDD en la práctica), las Lecciones que quedan y 2 nuevas Frases célebres, todo en PT-BR, EN y ES. Ahora son 15 libros completos, 258 capítulos comentados y 61 Frases célebres.</li><li><b>v1.29 — nuevo libro completo:</b> Domain-Driven Design, de Eric Evans, que ya estaba en la estantería, entra completo en el área de DDD — reseña, los 17 capítulos comentados en las cuatro partes del libro (Poniendo el modelo de dominio a trabajar, Los bloques de construcción, Refactorizando hacia una comprensión más profunda y Diseño estratégico), las Lecciones que quedan y 2 Frases célebres nuevas, en PT-BR, EN y ES. Y Aprende Domain-Driven Design, de Vlad Khononov, entra en la estantería como próximamente, en la fila. Ahora son 64 libros en la estantería, 14 completos, 50 próximamente, 242 capítulos comentados y 61 frases. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.28 — nuevo libro completo:</b> Clean Architecture, de Robert C. Martin (Uncle Bob), que ya estaba en la estantería, entra completo en el área de Arquitectura — reseña, los 34 capítulos comentados en las seis partes del libro (Introducción, Paradigmas de programación, Principios de diseño, Principios de componentes, Arquitectura y Detalles), las Lecciones que quedan y 2 Frases célebres nuevas, en PT-BR, EN y ES. Ahora son 63 libros en la estantería, 13 completos, 50 próximamente, 225 capítulos comentados y 57 frases. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.27 — nuevo libro completo:</b> Fundamentals of Software Architecture, de Mark Richards y Neal Ford, que ya estaba en la estantería, entra completo en el área de Arquitectura — reseña, los 24 capítulos comentados en las tres partes del libro (Fundamentos, Estilos arquitectónicos y Técnicas y habilidades sociales), las Lecciones que quedan y 2 Frases célebres nuevas, en PT-BR, EN y ES. Ahora son 63 libros en la estantería, 12 completos, 51 en breve, 191 capítulos comentados y 55 frases. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.26 — videocast agrupado por libro:</b> los capítulos en video quedan en una misma sección, agrupados por libro con chevrones para expandir y contraer: el libro del episodio actual ya viene abierto y los demás contraídos, para una visualización más ligera, con botones para expandirlos o contraerlos todos de una vez.</li><li><b>v1.25 — nuevo libro completo:</b> Building Microservices, de Sam Newman, que ya estaba en la estantería, entró completo en el área de Microservicios: reseña de la 2ª edición (2021), los 16 capítulos comentados en las tres partes del libro (Fundamentos, Implementación y Personas), las Lecciones que quedan y 2 Frases célebres nuevas, en PT-BR, EN y ES. Ahora son 63 libros en la estantería, 11 completos, 52 próximamente, 167 capítulos comentados y 53 frases. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.24 — nuevo libro completo:</b> Staff Engineer, de Will Larson, entró completo en el área de Gestión: reseña, las 20 guías comentadas en las cuatro partes del libro (Visión general, Operar como Staff, Obtener el título donde estás y Decidir cambiar de empresa), las Lecciones que quedan y 2 Frases célebres nuevas, en PT-BR, EN y ES. Ahora son 63 libros en la estantería, 10 completos, 53 próximamente, 151 capítulos comentados y 51 frases. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.23 — nuevos libros próximamente:</b> tres títulos de IA entraron en la lista, en el área de Inteligencia Artificial: Hands-On Large Language Models, de Jay Alammar y Maarten Grootendorst, Designing Machine Learning Systems, de Chip Huyen, y LLM Engineer's Handbook, de Paul Iusztin y Maxime Labonne. Ahora son 62 libros en la estantería, 9 completos y 53 próximamente, en PT-BR, EN y ES.</li><li><b>v1.22 — nuevo libro completo:</b> Ingeniería de IA, de Chip Huyen, entró completo en el área de Inteligencia Artificial: reseña, los 10 capítulos comentados con enseñanza, aplicación práctica y pregunta para reflexionar, las Lecciones que quedan y 2 Frases célebres nuevas, en PT-BR, EN y ES. Ahora son 59 libros en la estantería, 9 completos, 131 capítulos comentados y 49 frases.</li><li><b>v1.21 — nuevo videocast:</b> DDIA ganó el episodio del capítulo 3, “Almacenamiento y recuperación: dentro de la base de datos”: Rose y Peter directo al capítulo, sin rodeos, con diagramas y subtítulos en PT-BR (6:08), EN (5:36) y ES (6:22). Ahora son 5 episodios al aire: toca ▶ Video cap. 1–3 en la tarjeta de DDIA, el botón Videocast dentro del libro, el capítulo 3 de la reseña o el botón de siguiente episodio del reproductor. Si pausas, continúa desde el mismo punto al volver.</li><li><b>v1.20 — nuevo videocast:</b> DDIA ganó el episodio del capítulo 2, “Modelos de datos: ¿relacional, documento o grafo?”: Rose y Peter directo al capítulo, sin rodeos, con diagramas y subtítulos en PT-BR (6:17), EN (5:52) y ES (6:19). Ahora son 4 episodios al aire: toca ▶ Video cap. 1–2 en la tarjeta de DDIA, el botón Videocast dentro del libro, el capítulo 2 de la reseña o el botón de siguiente episodio del reproductor. Si pausas, continúa desde el mismo punto al volver.</li><li><b>v1.19 — nuevo videocast:</b> Esencialismo, de Greg McKeown, ganó el episodio del capítulo 1, “El esencialista: menos, pero mejor”: Rose y Peter directo al capítulo, sin rodeos, con diagramas y subtítulos en PT-BR (5:18), EN (5:05) y ES (5:26). Ahora son 3 episodios al aire: toca ▶ Video cap. 1 en la tarjeta de Esencialismo, el botón Videocast dentro del libro o el capítulo 1 de la reseña. Si pausas, continúa desde el mismo punto al volver.</li><li><b>v1.18 — nuevo libro completo:</b> El método Lean Startup, de Eric Ries, que ya estaba en la estantería, entró completo: reseña, los 14 capítulos comentados (incluyendo el epílogo y el cierre), Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. Ahora son 58 libros en la estantería, 8 completos, 50 próximamente, 121 capítulos comentados y 47 frases. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.17 — nuevo libro completo:</b> El Proyecto Fénix, de Gene Kim, Kevin Behr y George Spafford, entró completo: reseña, los 35 capítulos comentados, Lecciones que quedan y 2 Frases célebres, en PT-BR, EN y ES. Ahora son 58 libros en la estantería, 7 completos, 107 capítulos comentados y 45 frases.</li><li><b>v1.16 — nuevo libro completo:</b> Team Topologies, de Matthew Skelton y Manuel Pais, entró completo: reseña, los 8 capítulos comentados, Lecciones que quedan y 2 Frases célebres, en PT-BR, EN y ES. Ahora son 57 libros en la estantería, 6 completos, 72 capítulos comentados y 43 frases.</li><li><b>v1.15 — navegación en foco:</b> tocar Videocast, Completos, Próximamente, Temas o Frases desplaza hasta la sección, expande solo esa y contrae el resto de la página, con la barra Mostrar todo siempre a mano para volver. La lista del videocast muestra solo los episodios al aire.</li><li><b>v1.14 — videocast destacado:</b> la sección Videocast subió al inicio de la página, justo después de la presentación, con un botón ámbar ▶ Videocast 2 como primer atajo de navegación, y ya no desaparece con la búsqueda o los filtros. Toca el ▶ grande del reproductor (o cualquier punto pausado) y el episodio suena al instante: DDIA capítulo 1 y Nexus capítulo 1, con diagramas y subtítulos en PT-BR, EN y ES. Las tarjetas de DDIA y Nexus muestran el botón ▶ Video cap. 1.</li><li><b>v1.13 — nuevo libro completo:</b> El ingeniero de software con mentalidad de producto (The Product-Minded Engineer), de Drew Hoskins, entró completo: reseña, 9 capítulos comentados, Lecciones que quedan y 2 Frases célebres, en PT-BR, EN y ES. Ahora son 56 libros en la estantería, 5 completos y 41 frases.</li><li><b>v1.12 — enlaces del autor en iPhone:</b> LinkedIn y GitHub ahora son botones más grandes y fáciles de tocar (48px, con flecha de enlace externo) arriba, en el pie de página, en Acerca de y en Novedades: tocas y se abre el perfil.</li><li><b>v1.11 — fila de navegación:</b> justo después de la presentación, atajos visibles a Estantería 55, Temas 15, Completos 4, Próximamente 51, Frases 39 y Videocast — cada uno desplaza hasta la sección y expande el destino correcto.</li><li><b>v1.10 — botón Acerca de:</b> la historia y la finalidad del sitio fueron al botón Acerca de, arriba — junto con el autor, la versión, LinkedIn y GitHub.</li><li><b>v1.9 — pie de página breve:</b> salió el texto largo del pie — ahora solo Rosetta Book, Hélio Andrade, versión, LinkedIn y GitHub.</li><li><b>v1.8 — números clicables:</b> los números justo después de la presentación ahora son enlaces — libros y temas llevan a la estantería, completos y capítulos a los libros completos, próximamente a los libros en camino, frases a Frases célebres y videocast al reproductor, expandiendo el grupo correcto.</li><li><b>v1.7 — pantalla resumida:</b> chevrones para expandir y contraer todos los temas de la estantería y de las Frases célebres, con botones para abrirlos o cerrarlos todos de una vez. El autor, su LinkedIn y la versión ahora aparecen arriba y en el pie de página.</li><li><b>Videocast del club:</b> Rose y Peter comentan capítulo a capítulo en video, con diagramas y subtítulos, y si pausas y sales, continúa desde el mismo punto al volver.</li><li><b>Trilingüe y tema claro/oscuro:</b> todo el club en PT-BR, EN y ES, con botón de sol y luna.</li><li><b>Frases célebres:</b> 65 frases con el original, la traducción y el contexto en que fueron dichas.</li><li><b>La estantería:</b> 67 libros en 16 temas, con Designing Data-Intensive Applications, Meditaciones, Esencialismo, Nexus, El ingeniero de software con mentalidad de producto, Team Topologies, El Proyecto Fénix, El método Lean Startup, Ingeniería de IA, Staff Engineer, Building Microservices, Fundamentals of Software Architecture, Clean Architecture, Domain-Driven Design, Aprende Domain-Driven Design, Site Reliability Engineering y Refactorización completos.</li>",
+          changelogItems:"<li><b>v1.67 — todos los capítulos, uno por uno:</b> a pedido del club, los libros que agrupaban capítulos fueron abiertos en su índice real, con comentario, enseñanza, práctica y reflexión para cada capítulo, en PT-BR, EN y ES: <b>Code Complete</b> (35 capítulos), <b>Introduction to Algorithms</b> (35), <b>Pensar rápido, pensar despacio</b> (38 capítulos y las conclusiones), <b>El mundo de Sofía</b> (35), <b>Cómo ganar amigos e influir sobre las personas</b> (30 principios), <b>Software Architecture in Practice</b> (26, en la 4ª edición), <b>The Mythical Man-Month</b> (19, en la edición de aniversario), <b>Patterns of Enterprise Application Architecture</b> (18), <b>Accelerate</b> (16, incluyendo la parte de la investigación) y <b>Design Patterns</b> (introducción, estudio de caso, los 23 patrones y la conclusión). Son 124 capítulos comentados nuevos: la estantería sigue con 74 libros completos, 0 en breve y ahora <b>1.235 capítulos, libros y temas comentados</b>. Las obras sin capítulos en el sentido común siguen organizadas como ya estaban: Cartas a Lucilio, Manual, Discursos, Brevedad de la vida y Zaratustra por temas, y The Art of Computer Programming por volúmenes.</li><li><b>v1.66 — videocast completo:</b> Rose y Peter graban el capítulo 1 de los 32 libros que faltaban: gestión y producto, IA práctica y sociedad, arquitectura y DDD, Kubernetes y código, redes sociales, ciencia y finanzas, El método Lean Startup y Proyecto Fénix, con diagramas y subtítulos en PT-BR, EN y ES. El videocast llega a 75 episodios, cubriendo 73 de los 74 libros de la estantería; solo Meditaciones queda sin video, por decisión del club.</li><li><b>v1.65 — videocast, lote 5 de 5:</b> Rose y Peter graban la sección 1 del Manual de Epicteto (la dicotomía del control), el discurso 1 de los Discursos (lo que está en nuestro poder) y el capítulo 1 de Sobre la brevedad de la vida (no es breve, es desperdiciada), con diagramas y subtítulos en PT-BR, EN y ES. El videocast llega a 43 episodios y cierra la tanda de 28 libros de la v1.58.</li><li><b>v1.64 — videocast, lote 4 de 5:</b> Rose y Peter graban el capítulo 1 de Hábitos atómicos, El poder de los hábitos, El sutil arte de que te importe un carajo y Cómo ganar amigos e influir sobre las personas, y la Carta 1 de Cartas a Lucilio, con diagramas y subtítulos en PT-BR, EN y ES. El videocast llega a 40 episodios.</li><li><b>v1.63 — videocast, lote 3 de 5:</b> Rose y Peter graban el capítulo 1 de La República, Ética a Nicómaco, Así habló Zaratustra, El mundo de Sofía y Sobre la libertad, con diagramas y subtítulos en PT-BR, EN y ES. El videocast llega a 35 episodios.</li><li><b>v1.62 — videocast, lote 2 de 5:</b> Rose y Peter graban el capítulo 1 de Introduction to Algorithms, Sapiens, Historia del tiempo, El gen egoísta y Pensar rápido, pensar despacio, con diagramas y subtítulos en PT-BR, EN y ES. El videocast llega a 30 episodios.</li><li><b>v1.61 — videocast, lote 1 de 5:</b> Rose y Peter graban el capítulo 1 de The Mythical Man-Month, Software Architecture in Practice, Patterns of Enterprise Application Architecture, Working Effectively with Legacy Code y The Art of Computer Programming (volumen 1), con diagramas y subtítulos en PT-BR, EN y ES. El videocast llega a 25 episodios.</li><li><b>v1.60 — videocast de los clásicos técnicos, capítulo 1:</b> Rose y Peter graban el capítulo 1 de Clean Code, The Pragmatic Programmer, Design Patterns, Implementing Domain-Driven Design y Code Complete, con diagramas y subtítulos en PT-BR, EN y ES. El videocast llega a 20 episodios.</li><li><b>v1.59 — comprar en Amazon y un lugar para configurar el enlace de Asociado:</b> cada libro gana el botón “Comprar en Amazon” y el pie gana el botón “Enlace de Asociado de Amazon”, donde se puede pegar el tag o el enlace completo, probar la vista previa y copiar el tag para que valga para todos los visitantes.</li><li><b>v1.58 — estantería completa: los 28 que faltaban, todos completos:</b> a pedido del club, entran de una vez todos los libros que estaban próximamente, con reseña, capítulos comentados y Lecciones que quedan en los tres idiomas. <b>Técnicos (11):</b> Clean Code, The Pragmatic Programmer, Design Patterns, Implementing Domain-Driven Design, Code Complete, The Mythical Man-Month, Software Architecture in Practice, Patterns of Enterprise Application Architecture, Working Effectively with Legacy Code, The Art of Computer Programming e Introduction to Algorithms. <b>Ciencia y Tecnología (4):</b> Sapiens, Breve historia del tiempo, El gen egoísta y Pensar rápido, pensar despacio. <b>Filosofía (5):</b> La República, Ética a Nicómaco, Así habló Zaratustra, El mundo de Sofía y Sobre la libertad. <b>Desarrollo Personal (4):</b> Hábitos atómicos, El poder de los hábitos, El sutil arte de que te importe un carajo y Cómo ganar amigos e influir sobre las personas. <b>Estoicismo (4):</b> Cartas a Lucilio, Manual de Epicteto, Discursos y Sobre la brevedad de la vida. Son 380 capítulos, libros y temas comentados nuevos: la estantería cierra con 74 libros en 18 temas, <b>74 completos, 0 próximamente</b> y 1.111 capítulos comentados. Los videos del capítulo 1 de estos libros, con Rose y Peter, vienen en el próximo lote, como en las estanterías anteriores: primero las reseñas completas, después el videocast.</li><li><b>v1.57 — estantería de Historia completa, con videos:</b> a pedido del club, seguimos con los libros de historia y entran completos <b>Armas, gérmenes y acero</b>, de Jared Diamond (19 capítulos: la pregunta de Yali, geografía y el destino de los continentes), <b>Homo Deus</b>, de Yuval Noah Harari (11 capítulos: hambre, peste y guerra vencidas, ¿y ahora?), <b>Historia del siglo XX</b>, de Eric Hobsbawm (19 capítulos: el breve siglo XX, de 1914 a 1991), <b>1499: Brasil antes de Cabral</b>, de Reinaldo José Lopes (12 capítulos: Luzia, ciudades del Xingu y el Brasil de 12 mil años) y <b>Esclavitud</b>, de Laurentino Gomes (14 capítulos: del primer remate, en 1444, a la muerte de Zumbi). Son 75 capítulos comentados, con reseña y Lecciones que quedan, y cinco episodios nuevos del videocast, Rose y Peter en el capítulo 1 de cada libro, en los tres idiomas: ahora 15 episodios al aire. La estantería sigue con 74 libros en 18 temas, ahora 46 completos, 28 próximamente y 731 capítulos comentados.</li><li><b>v1.56 — estantería de Finanzas completa, con videos:</b> a pedido del club, seguimos con los libros de finanzas y entran completos <b>Padre rico, padre pobre</b>, de Robert T. Kiyosaki (9 capítulos: dos padres, activos × pasivos, carrera de la rata), <b>El inversor inteligente</b>, de Benjamin Graham (20 capítulos: invertir × especular, Sr. Mercado y margen de seguridad) y <b>Empresas que sobresalen</b>, de Jim Collins (9 capítulos: liderazgo nivel 5, primero quién después qué, el erizo y el volante): reseñas, capítulos comentados y las Lecciones que quedan, en PT-BR, EN y ES, con lectura crítica donde el libro la pide. Y el videocast gana tres episodios nuevos, Rose y Peter en el capítulo 1 de cada libro, en los tres idiomas: ahora 10 episodios al aire. La estantería sigue con 74 libros en 18 temas, ahora 41 completos, 33 próximamente y 656 capítulos, libros y temas comentados, además de las 88 Frases célebres.</li><li><b>v1.55 — dos libros nuevos completos, con videos:</b> a pedido del club, desde la foto de Amazon, entran completos <b>Arquitectura de software: las partes difíciles</b>, de Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani (15 capítulos: acoplamiento, descomposición, datos, sagas, contratos y el análisis de trade-offs), y <b>Diseñando sistemas distribuidos</b>, de Brendan Burns (13 capítulos: sidecar, ambassador, adapter, replicación, fragmentación, scatter/gather, colas y lote coordinado): reseñas, capítulos comentados y las Lecciones que quedan, en PT-BR, EN y ES. Fundamentos de arquitectura de software, también en la foto, ya estaba completo en la estantería. Y el videocast gana dos episodios nuevos, Rose y Peter en el capítulo 1 de cada libro, en los tres idiomas: ahora 7 episodios al aire. La estantería llega a 74 libros en 18 temas, 38 completos, 36 próximamente y 618 capítulos comentados.</li><li><b>v1.54 — chevrón en cada frase célebre:</b> además del chevrón por tema, cada una de las 88 frases ahora viene contraída, mostrando solo la vista previa, el autor y la obra; toca el chevrón de la frase para abrir el original, la traducción, el contexto y los botones de copiar y abrir el libro. Expandir todas y Contraer todas también abren y cierran cada frase.</li><li><b>v1.53 — nuevo estante, tres libros completos:</b> debuta el tema <b>Redes Sociales</b>, a pedido del club, con La era del capitalismo de la vigilancia, de Shoshana Zuboff (18 capítulos: excedente conductual, renderización, poder instrumentario y el derecho al tiempo futuro), Diez argumentos para borrar tus redes sociales de inmediato, de Jaron Lanier (introducción, los diez argumentos y la conclusión de los gatos) y Los ingenieros del caos, de Giuliano da Empoli (introducción, seis capítulos y la política cuántica): reseñas críticas, 38 capítulos comentados y las Lecciones que quedan, en PT-BR, EN y ES. La estantería llega a 72 libros en 18 temas, 36 completos y 590 capítulos comentados.</li><li><b>v1.52 — nuevo libro completo:</b> Tecnofeudalismo, de Yanis Varoufakis, entra en la estantería ya completo en Ciencia y Tecnología, a pedido del club: reseña crítica (tesis fuerte, leída como lente y no como veredicto), los 7 capítulos comentados (el lamento de Hesíodo, metamorfosis del capitalismo, capital en la nube, los cloudalistas y la muerte del beneficio, cómo llamamos a esto, el impacto global y la fuga del tecnofeudalismo) y las Lecciones que quedan, en PT-BR, EN y ES. La estantería pasa a 69 libros en 17 temas, ahora 33 completos, 36 próximamente, 552 capítulos, libros y temas comentados y 88 Frases célebres. Los videos de los capítulos vienen después, como se acordó.</li><li><b>v1.51 — nuevo libro completo:</b> Antifrágil, de Nassim Nicholas Taleb, sale de próximamente y entra completo en Ciencia y Tecnología, a pedido del club: reseña, el prólogo y los 25 capítulos comentados en los siete libros (lo antifrágil, la modernidad y la negación de la antifragilidad, una visión no predictiva del mundo, opcionalidad y tecnología, lo no lineal, vía negativa y la ética de la fragilidad) y las Lecciones que quedan, en PT-BR, EN y ES. La estantería sigue con 68 libros en 17 temas, ahora 32 completos, 36 próximamente, 545 capítulos, libros y temas comentados y 88 Frases célebres. Los videos de los capítulos vienen después, como se acordó.</li><li><b>v1.50 — nuevo libro completo:</b> La psicología del dinero, de Morgan Housel, sale de próximamente y entra completo en Finanzas y Negocios, a pedido del club: reseña, los 20 capítulos comentados (nadie está loco, suerte y riesgo, nunca es suficiente, interés compuesto, hacerse rico frente a seguir siendo rico, colas, libertad, la paradoja del hombre en el coche, riqueza invisible, ahorrar dinero, razonable &gt; racional, sorpresa, margen para el error, vas a cambiar, nada es gratis, tú y yo, la seducción del pesimismo, creer cualquier cosa, todo junto y confesiones) y las Lecciones que quedan, en PT-BR, EN y ES. La estantería sigue con 68 libros en 17 temas, ahora 31 completos, 37 próximamente, 519 capítulos, libros y temas comentados y 88 Frases célebres.</li><li><b>v1.49 — nuevo libro completo:</b> Forward Deployed Engineering, de Andrew Chatfield, sale de próximamente y entra completo en el Radar — Temas en tendencia, a pedido del club — reseña honesta (publicación independiente onepagecode, reputación aún sin formar, sin evaluaciones inventadas), los 12 temas de la guía comentados (descubrimiento del cliente, alcance, confianza, diseño de la solución, full stack, agentes de IA, integración empresarial, seguridad, evaluación, despliegue, adopción y del campo al producto) y las Lecciones que quedan, en PT-BR, EN y ES. La estantería sigue con 68 libros en 17 temas, ahora 30 completos, 38 próximamente, 499 capítulos, libros y temas comentados y 88 Frases célebres. Los videos de los temas vienen después, como se acordó.</li><li><b>v1.48 — nueva categoría Radar — Temas en tendencia:</b> la ingeniería aplicada al cliente debuta en la estantería con Forward Deployed Engineering, de Andrew Chatfield (onepagecode), como próximamente — tema en tendencia, reputación aún sin formar y sin evaluaciones de lectores encontradas, así que sin reseña inventada: la completa viene después de confirmar contenido y reputación. La estantería pasa a 68 libros en 17 temas, 29 completos, 39 próximamente, 487 capítulos comentados y 88 Frases célebres.</li><li><b>v1.47 — nuevo libro completo:</b> Kubernetes Patterns, de Bilgin Ibryam y Roland Huß, ya en la estantería, entra completo y cierra la trilogía Kubernetes — reseña, los 30 capítulos comentados (patrones fundamentales, de comportamiento, estructurales, de configuración, de seguridad y avanzados, en la segunda edición de 2023), las Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. La estantería sigue con 67 libros en 16 temas, ahora 29 completos, 38 próximamente, 487 capítulos comentados y 88 Frases célebres. Los videos de los capítulos vienen después, como se acordó.</li><li><b>v1.46 — nuevo libro completo:</b> Kubernetes: Up and Running, de Brendan Burns, Joe Beda y Kelsey Hightower, ya en la estantería, entra completo en la estantería de Kubernetes — reseña, los 22 capítulos comentados (velocidad e inmutabilidad, pods y servicios, deployments y jobs, RBAC, service mesh, almacenamiento, extensiones, políticas, multiclúster y organización), las Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. La estantería sigue con 67 libros en 16 temas, ahora 28 completos, 39 próximamente, 457 capítulos comentados y 86 Frases célebres. Los videos de los capítulos vienen después, como se acordó.</li><li><b>v1.45 — nuevo libro completo:</b> La ola que viene, de Mustafa Suleyman (con Michael Bhaskar), ya en la estantería, entra completo en la estantería de Inteligencia artificial — reseña, el prólogo, los 14 capítulos y el cierre comentados (Homo Technologicus, la próxima ola, estados de fracaso y a través de la ola, con los diez pasos hacia la contención), las Lecciones que quedan y 1 nueva Frase célebre, en PT-BR, EN y ES. La estantería sigue con 67 libros en 16 temas, ahora 27 completos, 40 próximamente, 435 capítulos comentados y 84 Frases célebres. Los videos de los capítulos vienen después, como se acordó.</li><li><b>v1.44 — nuevo libro completo:</b> Atlas de la IA, de Kate Crawford, ya en la estantería, entra completo en la estantería de Inteligencia artificial — reseña, la introducción, los 6 capítulos y la conclusión comentados (Tierra, Trabajo, Datos, Clasificación, Afecto, Estado y Poder), las Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. La estantería sigue con 67 libros en 16 temas, ahora 26 completos, 41 en breve, 419 capítulos comentados y 83 Frases célebres. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.43 — nuevo libro completo:</b> Superinteligencia, de Nick Bostrom, ya en la estantería, entra completo en la estantería de Inteligencia artificial — reseña, los 15 capítulos comentados (caminos y formas, poder, superpoderes y voluntad, el problema del control, estrategia y hora decisiva), las Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. La estantería sigue con 67 libros en 16 temas, ahora 25 completos, 42 en breve, 411 capítulos comentados y 81 Frases célebres. Los vídeos de los capítulos vienen después, como acordado.</li><li><b>v1.42 — nuevo libro completo:</b> Vida 3.0, de Max Tegmark, ya en la estantería, entra completo en la estantería de Inteligencia artificial — reseña, el cuento del Equipo Omega, los 8 capítulos y el epílogo comentados (la conversación y la materia inteligente, el futuro cercano y la explosión, escenarios para diez mil años, objetivos y conciencia), las Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. La estantería sigue con 67 libros en 16 temas, ahora 24 completos, 43 próximamente, 396 capítulos comentados y 79 Frases célebres. Los vídeos de los capítulos vienen después, como acordado.</li><li><b>v1.41 — nuevo libro completo:</b> LLM Engineer's Handbook, de Paul Iusztin y Maxime Labonne, ya en la estantería, entra completo en la estantería de Inteligencia artificial — reseña, los 11 capítulos y el apéndice comentados (el LLM Twin y los datos, entrenar y evaluar, servir y operar en producción), las Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. La estantería sigue con 67 libros en 16 temas, ahora 23 completos, 44 próximamente, 386 capítulos comentados y 77 Frases célebres. Los videos de los capítulos vienen después, como se acordó.</li><li><b>v1.40 — nuevo libro completo:</b> Designing Machine Learning Systems, de Chip Huyen, ya en la estantería, entra completo en la estantería de Inteligencia artificial — reseña, los 11 capítulos comentados (fundamentos y datos, el modelo en producción, operación y personas), las Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. La estantería sigue con 67 libros en 16 temas, ahora 22 completos, 45 próximamente, 374 capítulos comentados y 75 Frases célebres. Los videos de los capítulos vienen después, como se acordó.</li><li><b>v1.39 — nuevo libro completo:</b> Hands-On Large Language Models, de Jay Alammar y Maarten Grootendorst, ya en la estantería, entra completo en la estantería de Inteligencia artificial — reseña, los 12 capítulos comentados (entender los modelos de lenguaje, usar modelos preentrenados y entrenar y ajustar), las Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. La estantería sigue con 67 libros en 16 temas, ahora 21 completos, 46 próximamente, 363 capítulos comentados y 73 Frases célebres. Los videos de los capítulos vienen después, como se acordó.</li><li><b>v1.38.1 — corrección de la fila:</b> el libro completo más reciente es Kubernetes in Action, de Marko Lukša, en la estantería de Kubernetes — reseña, los 18 capítulos comentados, las Lecciones que quedan y las Frases célebres, en PT-BR, EN y ES. El siguiente de la fila es Hands-On Large Language Models, ya en la estantería. La estantería queda con 67 libros en 16 temas, 20 completos, 47 próximamente, 351 capítulos comentados y 71 Frases célebres. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.37 — nuevo libro completo:</b> Kubernetes in Action, de Marko Lukša, ya en la estantería, entra completo en la estantería de Kubernetes — reseña, los 18 capítulos comentados (visión general, conceptos centrales y más allá de lo básico), las Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. El siguiente de la fila es Hands-On Large Language Models, ya en la estantería. La estantería sigue con 67 libros en 16 temas, ahora 20 completos, 47 próximamente, 351 capítulos comentados y 71 Frases célebres. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.36 — nuevo libro completo:</b> Accelerate, de Nicole Forsgren, Jez Humble y Gene Kim, ya en la estantería, entra completo en la estantería de Gestión — reseña de la investigación DORA, los 12 capítulos comentados (lo que encontramos, la investigación y la transformación), las Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. La estantería sigue con 67 libros en 16 temas, ahora 19 completos, 48 próximamente, 333 capítulos comentados y 69 Frases célebres. Con él, la fila técnica original del club se completa. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.35 — nuevo libro completo:</b> Release It!, de Michael T. Nygard, ya en la estantería, entra completo en la estantería de Arquitectura — reseña de la 2ª edición (2018), los 17 capítulos comentados (crear estabilidad, diseñar para producción, entregar el sistema y resolver problemas sistémicos), las Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. La estantería sigue con 67 libros en 16 temas, ahora 18 completos, 49 próximamente, 321 capítulos comentados y 67 Frases célebres. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.34 — pantalla completa y TV en el videocast:</b> el icono [ ] de pantalla completa ahora se ve siempre en el celular y ocupa toda la pantalla del aparato, con el diagrama y los controles (iPhone incluido); cuando el aparato lo ofrece, aparece también el botón de transmitir a la TV (AirPlay/Chromecast) — va el sonido del episodio y el diagrama sigue en la pantalla del celular. En el celular los controles ya no tapan el diagrama.</li><li><b>v1.33.1 — sello de video discreto:</b> en las tarjetas de los libros completos, el botón de video ahora es un sello pequeño en la esquina, solo para señalar que el video está disponible, sin cubrir el texto \u201cAbrir la reseña y los capítulos\u201d en la notebook ni en el celular, en PT-BR, EN y ES.</li><li><b>v1.33 — nuevo libro completo:</b> Refactorización, de Martin Fowler, ya en la estantería, entra completo en la estantería de Código limpio — reseña de la 2ª edición (2018), los 12 capítulos comentados (los fundamentos y el catálogo de refactorizaciones), las Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. La estantería sigue con 67 libros en 16 temas, ahora 17 completos, 50 próximamente, 304 capítulos comentados y 65 Frases célebres. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.32.1 — Radar sin meses:</b> el Radar es semestral, no mensual, así que el mapa de meses de 2026 salió. Quedan solo las dos ediciones del año — Vol. 34 (abril) y Vol. 35 (noviembre, la muestra completa comentada) — para elegir directo, en PT-BR, EN y ES.</li><li><b>v1.32 — Radar comentado:</b> nueva sección separada para seguir el Thoughtworks Technology Radar solo por sus cuatro temas — Techniques, Tools, Platforms y Languages &amp; Frameworks — con comentarios originales del club, crédito y enlace a Thoughtworks, chevrones para expandir y contraer cada cuadrante y vínculos a los libros de la estantería cuando tienen sentido. Como el Radar es semestral, las ediciones de 2026 son el Vol. 34, en abril, y el Vol. 35, en noviembre. La muestra completa comentada es la edición más reciente disponible: Vol. 35, noviembre de 2026, con los cuatro cuadrantes comentados en PT-BR, EN y ES.</li><li><b>v1.31.1 — tema Kubernetes navegable:</b> la trilogía Kubernetes gana filtro propio y sección contraíble en la estantería, con chevrón para expandir y contraer: Kubernetes in Action, Kubernetes: Up and Running y Kubernetes Patterns, próximamente, en PT-BR, EN y ES.</li><li><b>v1.31 — nuevo libro completo:</b> Site Reliability Engineering, del equipo de Google, que ya estaba en la estantería, entra completo en el área de Gestión: reseña, los 34 capítulos comentados en las cinco partes del libro (Introducción, Principios, Prácticas, Gestión y Conclusiones), las Lecciones que quedan y 2 nuevas Frases célebres, todo en PT-BR, EN y ES. Y la trilogía Kubernetes entra como próximamente, en área propia: Kubernetes in Action, de Marko Lukša, Kubernetes: Up and Running, de Kelsey Hightower, Brendan Burns y Joe Beda, y Kubernetes Patterns, de Bilgin Ibryam y Roland Huß. Ahora son 67 libros en la estantería, 16 temas, 16 completos, 51 próximamente, 292 capítulos comentados y 63 Frases célebres. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.30 — nuevo libro completo:</b> Aprende Domain-Driven Design, de Vlad Khononov, que ya estaba en la estantería, entra completo en el área de DDD — reseña, los 16 capítulos comentados en las tres partes del libro (Diseño estratégico, Diseño táctico y Aplicando DDD en la práctica), las Lecciones que quedan y 2 nuevas Frases célebres, todo en PT-BR, EN y ES. Ahora son 15 libros completos, 258 capítulos comentados y 61 Frases célebres.</li><li><b>v1.29 — nuevo libro completo:</b> Domain-Driven Design, de Eric Evans, que ya estaba en la estantería, entra completo en el área de DDD — reseña, los 17 capítulos comentados en las cuatro partes del libro (Poniendo el modelo de dominio a trabajar, Los bloques de construcción, Refactorizando hacia una comprensión más profunda y Diseño estratégico), las Lecciones que quedan y 2 Frases célebres nuevas, en PT-BR, EN y ES. Y Aprende Domain-Driven Design, de Vlad Khononov, entra en la estantería como próximamente, en la fila. Ahora son 64 libros en la estantería, 14 completos, 50 próximamente, 242 capítulos comentados y 61 frases. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.28 — nuevo libro completo:</b> Clean Architecture, de Robert C. Martin (Uncle Bob), que ya estaba en la estantería, entra completo en el área de Arquitectura — reseña, los 34 capítulos comentados en las seis partes del libro (Introducción, Paradigmas de programación, Principios de diseño, Principios de componentes, Arquitectura y Detalles), las Lecciones que quedan y 2 Frases célebres nuevas, en PT-BR, EN y ES. Ahora son 63 libros en la estantería, 13 completos, 50 próximamente, 225 capítulos comentados y 57 frases. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.27 — nuevo libro completo:</b> Fundamentals of Software Architecture, de Mark Richards y Neal Ford, que ya estaba en la estantería, entra completo en el área de Arquitectura — reseña, los 24 capítulos comentados en las tres partes del libro (Fundamentos, Estilos arquitectónicos y Técnicas y habilidades sociales), las Lecciones que quedan y 2 Frases célebres nuevas, en PT-BR, EN y ES. Ahora son 63 libros en la estantería, 12 completos, 51 en breve, 191 capítulos comentados y 55 frases. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.26 — videocast agrupado por libro:</b> los capítulos en video quedan en una misma sección, agrupados por libro con chevrones para expandir y contraer: el libro del episodio actual ya viene abierto y los demás contraídos, para una visualización más ligera, con botones para expandirlos o contraerlos todos de una vez.</li><li><b>v1.25 — nuevo libro completo:</b> Building Microservices, de Sam Newman, que ya estaba en la estantería, entró completo en el área de Microservicios: reseña de la 2ª edición (2021), los 16 capítulos comentados en las tres partes del libro (Fundamentos, Implementación y Personas), las Lecciones que quedan y 2 Frases célebres nuevas, en PT-BR, EN y ES. Ahora son 63 libros en la estantería, 11 completos, 52 próximamente, 167 capítulos comentados y 53 frases. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.24 — nuevo libro completo:</b> Staff Engineer, de Will Larson, entró completo en el área de Gestión: reseña, las 20 guías comentadas en las cuatro partes del libro (Visión general, Operar como Staff, Obtener el título donde estás y Decidir cambiar de empresa), las Lecciones que quedan y 2 Frases célebres nuevas, en PT-BR, EN y ES. Ahora son 63 libros en la estantería, 10 completos, 53 próximamente, 151 capítulos comentados y 51 frases. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.23 — nuevos libros próximamente:</b> tres títulos de IA entraron en la lista, en el área de Inteligencia Artificial: Hands-On Large Language Models, de Jay Alammar y Maarten Grootendorst, Designing Machine Learning Systems, de Chip Huyen, y LLM Engineer's Handbook, de Paul Iusztin y Maxime Labonne. Ahora son 62 libros en la estantería, 9 completos y 53 próximamente, en PT-BR, EN y ES.</li><li><b>v1.22 — nuevo libro completo:</b> Ingeniería de IA, de Chip Huyen, entró completo en el área de Inteligencia Artificial: reseña, los 10 capítulos comentados con enseñanza, aplicación práctica y pregunta para reflexionar, las Lecciones que quedan y 2 Frases célebres nuevas, en PT-BR, EN y ES. Ahora son 59 libros en la estantería, 9 completos, 131 capítulos comentados y 49 frases.</li><li><b>v1.21 — nuevo videocast:</b> DDIA ganó el episodio del capítulo 3, “Almacenamiento y recuperación: dentro de la base de datos”: Rose y Peter directo al capítulo, sin rodeos, con diagramas y subtítulos en PT-BR (6:08), EN (5:36) y ES (6:22). Ahora son 5 episodios al aire: toca ▶ Video cap. 1–3 en la tarjeta de DDIA, el botón Videocast dentro del libro, el capítulo 3 de la reseña o el botón de siguiente episodio del reproductor. Si pausas, continúa desde el mismo punto al volver.</li><li><b>v1.20 — nuevo videocast:</b> DDIA ganó el episodio del capítulo 2, “Modelos de datos: ¿relacional, documento o grafo?”: Rose y Peter directo al capítulo, sin rodeos, con diagramas y subtítulos en PT-BR (6:17), EN (5:52) y ES (6:19). Ahora son 4 episodios al aire: toca ▶ Video cap. 1–2 en la tarjeta de DDIA, el botón Videocast dentro del libro, el capítulo 2 de la reseña o el botón de siguiente episodio del reproductor. Si pausas, continúa desde el mismo punto al volver.</li><li><b>v1.19 — nuevo videocast:</b> Esencialismo, de Greg McKeown, ganó el episodio del capítulo 1, “El esencialista: menos, pero mejor”: Rose y Peter directo al capítulo, sin rodeos, con diagramas y subtítulos en PT-BR (5:18), EN (5:05) y ES (5:26). Ahora son 3 episodios al aire: toca ▶ Video cap. 1 en la tarjeta de Esencialismo, el botón Videocast dentro del libro o el capítulo 1 de la reseña. Si pausas, continúa desde el mismo punto al volver.</li><li><b>v1.18 — nuevo libro completo:</b> El método Lean Startup, de Eric Ries, que ya estaba en la estantería, entró completo: reseña, los 14 capítulos comentados (incluyendo el epílogo y el cierre), Lecciones que quedan y 2 nuevas Frases célebres, en PT-BR, EN y ES. Ahora son 58 libros en la estantería, 8 completos, 50 próximamente, 121 capítulos comentados y 47 frases. Los videos de los capítulos vienen después, como acordado.</li><li><b>v1.17 — nuevo libro completo:</b> El Proyecto Fénix, de Gene Kim, Kevin Behr y George Spafford, entró completo: reseña, los 35 capítulos comentados, Lecciones que quedan y 2 Frases célebres, en PT-BR, EN y ES. Ahora son 58 libros en la estantería, 7 completos, 107 capítulos comentados y 45 frases.</li><li><b>v1.16 — nuevo libro completo:</b> Team Topologies, de Matthew Skelton y Manuel Pais, entró completo: reseña, los 8 capítulos comentados, Lecciones que quedan y 2 Frases célebres, en PT-BR, EN y ES. Ahora son 57 libros en la estantería, 6 completos, 72 capítulos comentados y 43 frases.</li><li><b>v1.15 — navegación en foco:</b> tocar Videocast, Completos, Próximamente, Temas o Frases desplaza hasta la sección, expande solo esa y contrae el resto de la página, con la barra Mostrar todo siempre a mano para volver. La lista del videocast muestra solo los episodios al aire.</li><li><b>v1.14 — videocast destacado:</b> la sección Videocast subió al inicio de la página, justo después de la presentación, con un botón ámbar ▶ Videocast 2 como primer atajo de navegación, y ya no desaparece con la búsqueda o los filtros. Toca el ▶ grande del reproductor (o cualquier punto pausado) y el episodio suena al instante: DDIA capítulo 1 y Nexus capítulo 1, con diagramas y subtítulos en PT-BR, EN y ES. Las tarjetas de DDIA y Nexus muestran el botón ▶ Video cap. 1.</li><li><b>v1.13 — nuevo libro completo:</b> El ingeniero de software con mentalidad de producto (The Product-Minded Engineer), de Drew Hoskins, entró completo: reseña, 9 capítulos comentados, Lecciones que quedan y 2 Frases célebres, en PT-BR, EN y ES. Ahora son 56 libros en la estantería, 5 completos y 41 frases.</li><li><b>v1.12 — enlaces del autor en iPhone:</b> LinkedIn y GitHub ahora son botones más grandes y fáciles de tocar (48px, con flecha de enlace externo) arriba, en el pie de página, en Acerca de y en Novedades: tocas y se abre el perfil.</li><li><b>v1.11 — fila de navegación:</b> justo después de la presentación, atajos visibles a Estantería 55, Temas 15, Completos 4, Próximamente 51, Frases 39 y Videocast — cada uno desplaza hasta la sección y expande el destino correcto.</li><li><b>v1.10 — botón Acerca de:</b> la historia y la finalidad del sitio fueron al botón Acerca de, arriba — junto con el autor, la versión, LinkedIn y GitHub.</li><li><b>v1.9 — pie de página breve:</b> salió el texto largo del pie — ahora solo Rosetta Book, Hélio Andrade, versión, LinkedIn y GitHub.</li><li><b>v1.8 — números clicables:</b> los números justo después de la presentación ahora son enlaces — libros y temas llevan a la estantería, completos y capítulos a los libros completos, próximamente a los libros en camino, frases a Frases célebres y videocast al reproductor, expandiendo el grupo correcto.</li><li><b>v1.7 — pantalla resumida:</b> chevrones para expandir y contraer todos los temas de la estantería y de las Frases célebres, con botones para abrirlos o cerrarlos todos de una vez. El autor, su LinkedIn y la versión ahora aparecen arriba y en el pie de página.</li><li><b>Videocast del club:</b> Rose y Peter comentan capítulo a capítulo en video, con diagramas y subtítulos, y si pausas y sales, continúa desde el mismo punto al volver.</li><li><b>Trilingüe y tema claro/oscuro:</b> todo el club en PT-BR, EN y ES, con botón de sol y luna.</li><li><b>Frases célebres:</b> 65 frases con el original, la traducción y el contexto en que fueron dichas.</li><li><b>La estantería:</b> 67 libros en 16 temas, con Designing Data-Intensive Applications, Meditaciones, Esencialismo, Nexus, El ingeniero de software con mentalidad de producto, Team Topologies, El Proyecto Fénix, El método Lean Startup, Ingeniería de IA, Staff Engineer, Building Microservices, Fundamentals of Software Architecture, Clean Architecture, Domain-Driven Design, Aprende Domain-Driven Design, Site Reliability Engineering y Refactorización completos.</li>",
           shelfTitle:"Estantería <span class=\"hl\">por tema</span>",
           shelfHint:"Los temas vienen contraídos para que la pantalla quede resumida: toca el chevrón de un tema para abrir sus libros. La búsqueda y el filtro abren los temas solos.",
           expandAllF:"Expandir todas", collapseAllF:"Contraer todas",
@@ -12715,28 +13959,148 @@
           }
         },
         19: {
-          en: {
-            review: [
+          "en": {
+            "review": [
               "Accelerate (2018), by Nicole Forsgren, Jez Humble and Gene Kim, is the book that moved the DevOps conversation from opinion to evidence. It grows out of the DORA research program, which for years surveyed tens of thousands of professionals in companies around the world and applied real statistics — factor analysis, predictive models, reliability tests — to a simple question: what separates teams that deliver software well from teams that live putting out fires? The answer is organized into 24 technical, process, management and cultural capabilities that predict delivery performance.",
               "The finding that changed the industry is that speed and stability are not opposites. In the research of the time, elite teams deployed on demand, several times a day, with lead times under an hour from commit to production — and still broke less: about 46 times more deployment frequency than low performers, lead times hundreds of times shorter, one fifth the change failure rate and recovery dozens of times faster. The four metrics that summarize this — deployment frequency, lead time, change failure rate and time to restore service — became engineering's standard yardstick. And the book goes further: delivery performance predicts organizational performance (profitability, market share, productivity) and even the satisfaction and well-being of the people doing the work.",
               "It is a short, direct book, honest about its own limits: it is survey research, showing strong correlations and predictive models, not a recipe that works the same in every context — and metrics exist for learning, never for punishing people or ranking teams. The club's recommendation is to read Accelerate alongside its shelf neighbors: The Phoenix Project tells the story, SRE details reliability, Team Topologies designs the teams — and Accelerate proves, with numbers, why all of it matters. Anyone who leads, delivers or suffers through slow, brittle deliveries will find here the map of what to improve first."
             ],
-            parts: ["Part One · What We Found","Part Two · The Research","Part Three · Transformation"],
-            chapters: [
-              ["","","The opening chapter states the thesis: software stopped being support and became the center of practically every company — bank, shop, hospital, government — so the ability to deliver software well and fast is the ability to compete. The authors present the DORA program and the methodological choice that defines the book: measuring capabilities, which can improve continuously, instead of maturity, which suggests a finish line after which nothing needs to change. It closes with the map of the 24 capabilities the following chapters examine one by one.","There is no finish line: measure capabilities and improve continuously instead of chasing a maturity badge.","It holds for any craft: instead of asking “are we good at this yet?”, ask “which capabilities, improving a little each month, would change our result?” — and track the evolution, not the title.","Where are you treating as “done” something that should keep improving a little, always?"],
-              ["","","Here the four metrics the world adopted are born: deployment frequency and lead time measure speed; change failure rate and time to restore measure stability. Grouping teams into elite, high, medium and low performers, the research shows the result that dismantled common sense: those who deliver faster also break less and recover sooner. The chapter also ties delivery performance to organizational outcomes — profitability, market share, productivity and customer satisfaction — and warns against activity metrics, like lines of code or individual utilization, which measure effort and punish collaboration.","Speed and stability go together: whoever builds quality into the process delivers fast and breaks little.","Measure the whole flow — how long something takes from request to delivery and how often it goes wrong — instead of measuring each person's effort. It holds for a software team, a kitchen, a clinic or a service desk.","Which numbers you track today measure activity instead of results — and what do they incentivize without your noticing?"],
-              ["","","Using Ron Westrum's typology, the book classifies cultures as pathological (fear, blame, hidden information), bureaucratic (rules, departments, diluted responsibility) and generative (shared mission, information flows, failure becomes learning). The finding: generative culture predicts delivery performance and organizational outcomes — and, better, culture can be changed. Not with a poster on the wall, but by acting: when practices change and people experience safety to speak up, culture follows. The path is behavioral, not declaratory.","Culture is what happens when something goes wrong: do you look for someone to blame, or learn from the failure?","At the next failure — at work, at home, in a project — swap the first question “who messed up?” for “what did the system allow to happen?”. Repeated, that gesture changes culture more than any speech.","In your team, does bad news travel up fast, or is it hidden until it explodes?"],
-              ["","","The book's technical heart: continuous delivery. Version control for everything (code, configuration, infrastructure), build and deployment automation, continuous integration, trunk-based development with short-lived branches, reliable test automation, manageable test data and security shifted to the start of the process. The research shows these practices predict delivery performance and reduce “deployment pain” and burnout. The mechanism is simple: small batches and an automated path to production turn delivering from a feared event into a boring routine — and boring routine is a compliment.","Automate the path to delivery and work in small batches: delivering should be routine, not an event.","Any repeated, dreaded process — closing the month, publishing a report, assembling a presentation — improves when it becomes small, frequent steps with as much as possible automated. If it hurts, do it more often, in smaller doses.","Which delivery do you postpone because it is big and scary — and what would it look like in weekly batches?"],
-              ["","","The architecture that predicts performance is not a fashionable style: it is the loosely coupled one, where teams can test, deploy and change their parts without depending on other teams or asking for external approval. The book is careful: this can exist in a well-organized monolith and can be absent in badly cut microservices — what matters is real independence of change, not the drawing on the board. Empowered teams, with autonomy over tools and decisions, complete the picture: architecture and team structure are the same conversation, as Team Topologies details on our shelf.","Good architecture lets you change one part without asking permission from the rest of the system — or the company.","In any organization, ask: how many approvals and waits stand between deciding a small improvement and seeing it working? Each unnecessary dependency is architecture — of system or of company — charging its price.","Where does a small change of yours stay hostage to another area, system or person?"],
-              ["","","Security treated as a gate at the end of the process delays everything and still arrives late; security integrated into the flow does not. The practices the research associates with performance shift security to the beginning: light, frequent reviews instead of giant audits, automated security tests in the pipeline, pre-approved libraries and components developers can use without bureaucracy, and security specialists collaborating with teams instead of policing from outside. The result dismantles another false dilemma: elite teams do not choose between fast and secure — they build both together.","Security in the flow, from the start, protects more and delays less than security as a gate at the end.","Reviewing early and in small doses — a contract, a budget, a plan — finds the problem while it is still cheap. Leaving review to the end turns any finding into a crisis.","Which important check do you only do at the end, when fixing costs the most?"],
-              ["","","From lean management, the book brings what the research confirms: limiting work in progress, using visual boards to see the flow, collecting feedback from monitoring and from users, and approving changes lightly. The most quoted finding concerns heavy approvals: formal change committees (the famous CABs) do not improve stability — they only add waiting. What really approves is the automated process with tests and peer review. Good management here is removing waiting and seeing the work, not adding layers of permission.","Limit work in progress and approve lightly: a heavy committee does not buy stability, only waiting.","Starting fewer things and finishing faster holds for projects, studies and housework. A visible board of what is in progress — and an honest limit for it — already changes the flow.","How many things do you have “in progress” right now — and how many would you finish doing one at a time?"],
-              ["","","Delivering fast only matters if it is the right thing. The product practices that predict performance are working in small batches, collecting and using real customer feedback, seeing the whole value stream — from idea to user — and letting teams experiment and even change the specification when they learn something new. The chapter connects continuous delivery to continuous discovery: the same small batch that reduces technical risk reduces product risk, because each delivery is also a test of the hypothesis about what the customer wants.","Small batches and feedback from users: each delivery is a test of what you think people want.","Before building the complete version of anything — a course, a service, a business — deliver the smallest useful version to real people and listen. Learning early is cheaper than polishing in the dark.","Which certainty of yours about “what people want” has never been tested with real people?"],
-              ["","","This chapter measures the human cost: deployment pain, rework and burnout. The research shows continuous delivery practices reduce all three — whoever deploys with automation and small batches suffers less, redoes less and burns out less. And the inverse shows up too: unsustainable work charges in quality, turnover and performance. The book treats sustainable work as an engineering and management variable, not each person's private matter: if the process hurts systematically, the problem is the process.","Repeated pain is a signal from the system, not a person's weakness: a process that hurts needs redesigning.","If a task of yours hurts every time — on-call, month closing, a delivery — map exactly where it hurts and attack the cause: automation, smaller batches, work limits. Enduring in silence is not a strategy, it is debt.","Which recurring pain in your work have you normalized instead of treating as a process defect?"],
-              ["","","The research also measures the people who work: satisfaction, willingness to recommend the company (eNPS) and organizational identity — how much a person recognizes themselves in the place's values and goals. All three associate with delivery and organizational performance, and generative culture feeds them. The chapter also treats diversity with data: more diverse teams associate with better outcomes, and inclusive environments retain the people who make the difference. The message to leaders is direct: people who identify with the place and recommend working there deliver better — and that is built, not decreed.","People who identify with the place and recommend it deliver better: engagement is a cause, not decoration.","Ask the people who work with you — team, family, volunteers — whether they would recommend being there, and why. The answers say more about the group's future than any report.","Would you recommend your workplace to someone you like? What would weigh in the answer?"],
-              ["","","The leadership chapter shows that transformational leadership predicts the capabilities that predict performance. There are five behaviors: a clear, inspiring vision, communication that gives meaning to the work, intellectual stimulation to question the current way, personal support for each person and recognition for good work. Such leaders do not accelerate by squeezing the team; they create the conditions — safety, clarity, autonomy, learning — for capabilities to flourish. The book also separates the leader's role, defining direction and culture, from the manager's, organizing day-to-day work: both matter, and confusing the roles is expensive.","A leader does not accelerate by squeezing: they create the conditions — vision, safety, autonomy — for the team to accelerate.","In any group you lead, swap pressure for clarity: do people know where they are going, can they question the path, and are they recognized when they advance? That accelerates more than pressure.","Do the people you lead know, in their own words, where the group is going — and why?"],
-              ["","","The book's closing leaves statistics and enters practice, with the transformation case of the Dutch bank ING and guidance for starting: map the value stream to see where work gets stuck, start where the pain is greatest and the gain most visible, measure capabilities before and after, invest in communities of practice and treat change as continuous improvement, not a project with an end date. The final warning ties the whole book together: copying another company's tools without changing capabilities, culture and leadership only renames the problem.","Start where it hurts, measure capabilities, improve in short cycles — transformation is a habit, not a project with an end.","For any big change — career, company, health — choose the point of greatest pain and least effort, improve visibly, measure and repeat. Small, real wins convince more than grand plans.","What is the smallest step, at the point that hurts most, that you could take this week and measure?"]
+            "parts": [
+              "Part I · What We Found",
+              "Part II · The Research",
+              "Part III · Transformation"
             ],
-            lessons: [
+            "chapters": [
+              [
+                "",
+                "",
+                "The opening chapter states the thesis: software stopped being support and became the center of practically every company — bank, shop, hospital, government — so the ability to deliver software well and fast is the ability to compete. The authors present the DORA program and the methodological choice that defines the book: measuring capabilities, which can improve continuously, instead of maturity, which suggests a finish line after which nothing needs to change. It closes with the map of the 24 capabilities the following chapters examine one by one.",
+                "There is no finish line: measure capabilities and improve continuously instead of chasing a maturity badge.",
+                "It holds for any craft: instead of asking “are we good at this yet?”, ask “which capabilities, improving a little each month, would change our result?” — and track the evolution, not the title.",
+                "Where are you treating as “done” something that should keep improving a little, always?"
+              ],
+              [
+                "",
+                "",
+                "Here the four metrics the world adopted are born: deployment frequency and lead time measure speed; change failure rate and time to restore measure stability. Grouping teams into elite, high, medium and low performers, the research shows the result that dismantled common sense: those who deliver faster also break less and recover sooner. The chapter also ties delivery performance to organizational outcomes — profitability, market share, productivity and customer satisfaction — and warns against activity metrics, like lines of code or individual utilization, which measure effort and punish collaboration.",
+                "Speed and stability go together: whoever builds quality into the process delivers fast and breaks little.",
+                "Measure the whole flow — how long something takes from request to delivery and how often it goes wrong — instead of measuring each person's effort. It holds for a software team, a kitchen, a clinic or a service desk.",
+                "Which numbers you track today measure activity instead of results — and what do they incentivize without your noticing?"
+              ],
+              [
+                "",
+                "",
+                "Using Ron Westrum's typology, the book classifies cultures as pathological (fear, blame, hidden information), bureaucratic (rules, departments, diluted responsibility) and generative (shared mission, information flows, failure becomes learning). The finding: generative culture predicts delivery performance and organizational outcomes — and, better, culture can be changed. Not with a poster on the wall, but by acting: when practices change and people experience safety to speak up, culture follows. The path is behavioral, not declaratory.",
+                "Culture is what happens when something goes wrong: do you look for someone to blame, or learn from the failure?",
+                "At the next failure — at work, at home, in a project — swap the first question “who messed up?” for “what did the system allow to happen?”. Repeated, that gesture changes culture more than any speech.",
+                "In your team, does bad news travel up fast, or is it hidden until it explodes?"
+              ],
+              [
+                "",
+                "",
+                "The book's technical heart: continuous delivery. Version control for everything (code, configuration, infrastructure), build and deployment automation, continuous integration, trunk-based development with short-lived branches, reliable test automation, manageable test data and security shifted to the start of the process. The research shows these practices predict delivery performance and reduce “deployment pain” and burnout. The mechanism is simple: small batches and an automated path to production turn delivering from a feared event into a boring routine — and boring routine is a compliment.",
+                "Automate the path to delivery and work in small batches: delivering should be routine, not an event.",
+                "Any repeated, dreaded process — closing the month, publishing a report, assembling a presentation — improves when it becomes small, frequent steps with as much as possible automated. If it hurts, do it more often, in smaller doses.",
+                "Which delivery do you postpone because it is big and scary — and what would it look like in weekly batches?"
+              ],
+              [
+                "",
+                "",
+                "The architecture that predicts performance is not a fashionable style: it is the loosely coupled one, where teams can test, deploy and change their parts without depending on other teams or asking for external approval. The book is careful: this can exist in a well-organized monolith and can be absent in badly cut microservices — what matters is real independence of change, not the drawing on the board. Empowered teams, with autonomy over tools and decisions, complete the picture: architecture and team structure are the same conversation, as Team Topologies details on our shelf.",
+                "Good architecture lets you change one part without asking permission from the rest of the system — or the company.",
+                "In any organization, ask: how many approvals and waits stand between deciding a small improvement and seeing it working? Each unnecessary dependency is architecture — of system or of company — charging its price.",
+                "Where does a small change of yours stay hostage to another area, system or person?"
+              ],
+              [
+                "",
+                "",
+                "Security treated as a gate at the end of the process delays everything and still arrives late; security integrated into the flow does not. The practices the research associates with performance shift security to the beginning: light, frequent reviews instead of giant audits, automated security tests in the pipeline, pre-approved libraries and components developers can use without bureaucracy, and security specialists collaborating with teams instead of policing from outside. The result dismantles another false dilemma: elite teams do not choose between fast and secure — they build both together.",
+                "Security in the flow, from the start, protects more and delays less than security as a gate at the end.",
+                "Reviewing early and in small doses — a contract, a budget, a plan — finds the problem while it is still cheap. Leaving review to the end turns any finding into a crisis.",
+                "Which important check do you only do at the end, when fixing costs the most?"
+              ],
+              [
+                "",
+                "",
+                "From lean management, the book brings what the research confirms: limiting work in progress, using visual boards to see the flow, collecting feedback from monitoring and from users, and approving changes lightly. The most quoted finding concerns heavy approvals: formal change committees (the famous CABs) do not improve stability — they only add waiting. What really approves is the automated process with tests and peer review. Good management here is removing waiting and seeing the work, not adding layers of permission.",
+                "Limit work in progress and approve lightly: a heavy committee does not buy stability, only waiting.",
+                "Starting fewer things and finishing faster holds for projects, studies and housework. A visible board of what is in progress — and an honest limit for it — already changes the flow.",
+                "How many things do you have “in progress” right now — and how many would you finish doing one at a time?"
+              ],
+              [
+                "",
+                "",
+                "Delivering fast only matters if it is the right thing. The product practices that predict performance are working in small batches, collecting and using real customer feedback, seeing the whole value stream — from idea to user — and letting teams experiment and even change the specification when they learn something new. The chapter connects continuous delivery to continuous discovery: the same small batch that reduces technical risk reduces product risk, because each delivery is also a test of the hypothesis about what the customer wants.",
+                "Small batches and feedback from users: each delivery is a test of what you think people want.",
+                "Before building the complete version of anything — a course, a service, a business — deliver the smallest useful version to real people and listen. Learning early is cheaper than polishing in the dark.",
+                "Which certainty of yours about “what people want” has never been tested with real people?"
+              ],
+              [
+                "",
+                "",
+                "This chapter measures the human cost: deployment pain, rework and burnout. The research shows continuous delivery practices reduce all three — whoever deploys with automation and small batches suffers less, redoes less and burns out less. And the inverse shows up too: unsustainable work charges in quality, turnover and performance. The book treats sustainable work as an engineering and management variable, not each person's private matter: if the process hurts systematically, the problem is the process.",
+                "Repeated pain is a signal from the system, not a person's weakness: a process that hurts needs redesigning.",
+                "If a task of yours hurts every time — on-call, month closing, a delivery — map exactly where it hurts and attack the cause: automation, smaller batches, work limits. Enduring in silence is not a strategy, it is debt.",
+                "Which recurring pain in your work have you normalized instead of treating as a process defect?"
+              ],
+              [
+                "",
+                "",
+                "The research also measures the people who work: satisfaction, willingness to recommend the company (eNPS) and organizational identity — how much a person recognizes themselves in the place's values and goals. All three associate with delivery and organizational performance, and generative culture feeds them. The chapter also treats diversity with data: more diverse teams associate with better outcomes, and inclusive environments retain the people who make the difference. The message to leaders is direct: people who identify with the place and recommend working there deliver better — and that is built, not decreed.",
+                "People who identify with the place and recommend it deliver better: engagement is a cause, not decoration.",
+                "Ask the people who work with you — team, family, volunteers — whether they would recommend being there, and why. The answers say more about the group's future than any report.",
+                "Would you recommend your workplace to someone you like? What would weigh in the answer?"
+              ],
+              [
+                "",
+                "",
+                "The leadership chapter shows that transformational leadership predicts the capabilities that predict performance. There are five behaviors: a clear, inspiring vision, communication that gives meaning to the work, intellectual stimulation to question the current way, personal support for each person and recognition for good work. Such leaders do not accelerate by squeezing the team; they create the conditions — safety, clarity, autonomy, learning — for capabilities to flourish. The book also separates the leader's role, defining direction and culture, from the manager's, organizing day-to-day work: both matter, and confusing the roles is expensive.",
+                "A leader does not accelerate by squeezing: they create the conditions — vision, safety, autonomy — for the team to accelerate.",
+                "In any group you lead, swap pressure for clarity: do people know where they are going, can they question the path, and are they recognized when they advance? That accelerates more than pressure.",
+                "Do the people you lead know, in their own words, where the group is going — and why?"
+              ],
+              [
+                "",
+                "",
+                "The authors open the method's black box: years of State of DevOps research, tens of thousands of responses and statistical models linking capabilities to outcomes. The chapter exists so the reader can defend the conclusions before skeptical leadership — evidence, not opinion.",
+                "A strong conclusion shows its method: whoever hides how they measured asks for faith, not trust.",
+                "Before adopting any fashionable “best practice”, ask how it was measured, on whom and with what margin. It holds for management, health, education and personal finance.",
+                "Which practice do you defend today without knowing how it was measured?"
+              ],
+              [
+                "",
+                "",
+                "Measuring culture and practices with surveys demands rigor: the authors explain validity, reliability and factor analysis — how to know whether questions really measure what they claim. It is the bridge between hallway opinion and scientific instrument.",
+                "A badly asked question produces a pretty number and a wrong decision: measuring well precedes measuring a lot.",
+                "Climate surveys, customer satisfaction or self-assessment: before celebrating the index, check whether the questions capture the phenomenon or just the mood of the day.",
+                "Do the numbers you track measure what matters — or what is easy to ask?"
+              ],
+              [
+                "",
+                "",
+                "Why ask people instead of only collecting system data? Because practices and culture appear in no log — and because the perception of those who do the work predicts outcomes better than many dashboards. The chapter defends the well-made survey against the prejudice that only machine numbers are serious.",
+                "Not everything that matters leaves a trace in a system: sometimes you must ask whoever lives the process.",
+                "Listening to team, customer and user with well-designed questions reveals what the report does not show. The care is designing the question so it does not induce the desired answer.",
+                "What would you only discover by asking — and have not asked yet?"
+              ],
+              [
+                "",
+                "",
+                "The chapter presents the base: years of collection, thousands of organizations, data cleaning and limits. Transparency about sample and bias is what separates research from marketing — and lets the reader judge how far the conclusions travel.",
+                "Data without provenance is rumor with a chart: sample, period and limits are part of the result.",
+                "When reading any statistic — market, health, election — ask who was heard, when and who was left out. The answer changes the weight of the conclusion.",
+                "Of the last statistic you quoted, do you know who was heard?"
+              ],
+              [
+                "",
+                "",
+                "The book's closing leaves statistics and enters practice, with the transformation case of the Dutch bank ING and guidance for starting: map the value stream to see where work gets stuck, start where the pain is greatest and the gain most visible, measure capabilities before and after, invest in communities of practice and treat change as continuous improvement, not a project with an end date. The final warning ties the whole book together: copying another company's tools without changing capabilities, culture and leadership only renames the problem.",
+                "Start where it hurts, measure capabilities, improve in short cycles — transformation is a habit, not a project with an end.",
+                "For any big change — career, company, health — choose the point of greatest pain and least effort, improve visibly, measure and repeat. Small, real wins convince more than grand plans.",
+                "What is the smallest step, at the point that hurts most, that you could take this week and measure?"
+              ]
+            ],
+            "lessons": [
               "Speed and stability are not opposites: elite teams deliver faster and break less, because they build quality into the process.",
               "Measure the flow with the four metrics — deployment frequency, lead time, change failure rate and time to restore — and never use metrics to punish people.",
               "Measure capabilities, not maturity: there is no finish line, there is continuous improvement.",
@@ -12749,28 +14113,148 @@
               "Transformational leadership creates the conditions: vision, safety, autonomy and recognition accelerate more than pressure."
             ]
           },
-          es: {
-            review: [
+          "es": {
+            "review": [
               "Accelerate (2018), de Nicole Forsgren, Jez Humble y Gene Kim, es el libro que cambió la discusión sobre DevOps de opinión a evidencia. Nace del programa de investigación DORA, que durante años encuestó a decenas de miles de profesionales en empresas de todo el mundo y aplicó estadística de verdad — análisis factorial, modelos predictivos, pruebas de confiabilidad — a una pregunta simple: ¿qué separa a los equipos que entregan software bien de los que viven apagando incendios? La respuesta viene organizada en 24 capacidades técnicas, de proceso, de gestión y de cultura que predicen el desempeño de entrega.",
               "El hallazgo que cambió la industria es que velocidad y estabilidad no son opuestos. En la investigación de la época, los equipos de élite desplegaban bajo demanda, varias veces al día, con un lead time de menos de una hora del commit a producción — y aun así rompían menos: unas 46 veces más frecuencia de despliegue que los equipos de bajo desempeño, lead time cientos de veces menor, un quinto de la tasa de falla en los cambios y recuperación decenas de veces más rápida. Las cuatro métricas que resumen esto — frecuencia de despliegue, lead time, tasa de falla y tiempo de restauración — se volvieron la regla estándar de la ingeniería. Y el libro va más allá: el desempeño de entrega predice el desempeño de la organización (rentabilidad, participación de mercado, productividad) e incluso la satisfacción y el bienestar de quienes trabajan.",
               "Es un libro corto, directo y honesto sobre sus propios límites: es investigación por encuesta, muestra correlaciones fuertes y modelos predictivos, no una receta que funcione igual en cualquier contexto — y las métricas sirven para aprender, nunca para castigar personas ni clasificar equipos. La recomendación del club es leer Accelerate junto a sus vecinos de estantería: El Proyecto Fénix cuenta la historia, SRE detalla la confiabilidad, Team Topologies diseña los equipos — y Accelerate prueba, con números, por qué todo eso importa. Quien lidera, entrega o sufre entregas lentas y frágiles encuentra aquí el mapa de qué mejorar primero."
             ],
-            parts: ["Parte I · Lo que encontramos","Parte II · La investigación","Parte III · Transformación"],
-            chapters: [
-              ["Accelerate: por qué el software decide","","El capítulo de apertura plantea la tesis: el software dejó de ser apoyo y se volvió el centro de prácticamente toda empresa — banco, tienda, hospital, gobierno —, así que la capacidad de entregar software bien y rápido es capacidad de competir. Los autores presentan el programa DORA y la elección metodológica que define el libro: medir capacidades, que pueden mejorar continuamente, en vez de madurez, que sugiere una línea de llegada tras la cual nada más necesita cambiar. Cierra con el mapa de las 24 capacidades que los capítulos siguientes examinan una a una.","No hay línea de llegada: mide capacidades y mejora continuamente, en vez de perseguir un sello de madurez.","Vale para cualquier oficio: en vez de preguntar «¿ya somos buenos en esto?», pregunta «¿qué capacidades, mejorando un poco cada mes, cambiarían nuestro resultado?» — y sigue la evolución, no el título.","¿Dónde estás tratando como «terminado» algo que debería mejorar un poco, siempre?"],
-              ["Midiendo el desempeño","","Aquí nacen las cuatro métricas que el mundo adoptó: frecuencia de despliegue y lead time miden velocidad; tasa de falla en los cambios y tiempo de restauración miden estabilidad. Agrupando los equipos en élite, alto, medio y bajo desempeño, la investigación muestra el resultado que desmontó el sentido común: quien entrega más rápido también rompe menos y se recupera antes. El capítulo además liga el desempeño de entrega a resultados de la organización — rentabilidad, mercado, productividad y satisfacción del cliente — y advierte contra métricas de actividad, como líneas de código o utilización individual, que miden esfuerzo y castigan la colaboración.","Velocidad y estabilidad van juntas: quien construye calidad en el proceso entrega rápido y rompe poco.","Mide el flujo entero — cuánto tarda algo del pedido a la entrega y con qué frecuencia sale mal — en vez de medir el esfuerzo de cada persona. Vale para un equipo de software, una cocina, un consultorio o un mostrador de atención.","¿Qué números que sigues hoy miden actividad en vez de resultado — y qué incentivan sin que lo notes?"],
-              ["Midiendo y cambiando la cultura","","Usando la tipología de Ron Westrum, el libro clasifica las culturas como patológicas (miedo, culpa, información escondida), burocráticas (reglas, departamentos, responsabilidad diluida) y generativas (misión compartida, la información fluye, la falla se vuelve aprendizaje). El hallazgo: la cultura generativa predice el desempeño de entrega y los resultados de la organización — y, mejor, la cultura puede cambiarse. No con un cartel en la pared, sino actuando: cuando las prácticas cambian y las personas experimentan seguridad para hablar, la cultura acompaña. El camino es conductual, no declarativo.","La cultura es lo que pasa cuando algo sale mal: ¿se busca un culpable o se aprende de la falla?","En la próxima falla — en el trabajo, en casa, en un proyecto — cambia la primera pregunta «¿quién se equivocó?» por «¿qué permitió el sistema que pasara?». Repetido, ese gesto cambia la cultura más que cualquier discurso.","En tu equipo, ¿las malas noticias suben rápido o se esconden hasta explotar?"],
-              ["Prácticas técnicas","","El corazón técnico del libro: entrega continua. Control de versiones para todo (código, configuración, infraestructura), automatización de build y despliegue, integración continua, desarrollo basado en tronco con ramas cortas, automatización de pruebas confiable, datos de prueba manejables y seguridad desplazada al inicio del proceso. La investigación muestra que estas prácticas predicen el desempeño de entrega y reducen el «dolor del despliegue» y el burnout. El mecanismo es simple: lotes pequeños y camino automatizado a producción convierten entregar de evento temido en rutina aburrida — y rutina aburrida es un elogio.","Automatiza el camino a la entrega y trabaja en lotes pequeños: entregar debe ser rutina, no evento.","Cualquier proceso repetido y temido — cerrar el mes, publicar un informe, armar una presentación — mejora cuando se vuelve pasos pequeños, frecuentes y con lo máximo automatizado. Si duele, hazlo más veces, en dosis menores.","¿Qué entrega pospones porque es grande y aterradora — y cómo se vería en lotes semanales?"],
-              ["Arquitectura","","La arquitectura que predice desempeño no es un estilo de moda: es la débilmente acoplada, donde los equipos pueden probar, desplegar y cambiar sus partes sin depender de otros equipos ni pedir aprobación externa. El libro es cuidadoso: eso puede existir en un monolito bien organizado y puede no existir en microservicios mal cortados — lo que importa es la independencia real de cambio, no el dibujo en la pizarra. Equipos empoderados, con autonomía sobre herramientas y decisiones, completan el cuadro: arquitectura y estructura de equipos son la misma conversación, como Team Topologies detalla en nuestra estantería.","La buena arquitectura permite cambiar una parte sin pedir permiso al resto del sistema — ni de la empresa.","En cualquier organización, pregunta: ¿cuántas aprobaciones y esperas hay entre decidir una mejora pequeña y verla funcionando? Cada dependencia innecesaria es arquitectura — de sistema o de empresa — cobrando su precio.","¿Dónde un cambio pequeño tuyo queda rehén de otra área, sistema o persona?"],
-              ["Integrando la seguridad de la información al proceso de entrega","","La seguridad tratada como portón al final del proceso retrasa todo y aun así llega tarde; la seguridad integrada al flujo, no. Las prácticas que la investigación asocia a desempeño desplazan la seguridad al inicio: revisiones ligeras y frecuentes en vez de auditorías gigantes, pruebas de seguridad automatizadas en la pipeline, bibliotecas y componentes preaprobados para que los desarrolladores los usen sin burocracia y especialistas de seguridad colaborando con los equipos en vez de fiscalizar desde fuera. El resultado desmonta otro falso dilema: los equipos de élite no eligen entre rápido y seguro — construyen ambos juntos.","Seguridad en el flujo, desde el inicio, protege más y retrasa menos que seguridad como portón al final.","Revisar temprano y en dosis pequeñas — un contrato, un presupuesto, un plan — encuentra el problema cuando aún es barato. Dejar la revisión para el final convierte cualquier hallazgo en crisis.","¿Qué verificación importante solo haces al final, cuando corregir cuesta más caro?"],
-              ["Prácticas de gestión para software","","De la gestión lean, el libro trae lo que la investigación confirma: limitar el trabajo en curso, usar tableros visuales para ver el flujo, recoger feedback del monitoreo y de quienes usan, y aprobar cambios de forma ligera. El hallazgo más citado es el de las aprobaciones pesadas: los comités formales de cambio (los famosos CAB) no mejoran la estabilidad — solo añaden espera. Quien aprueba de verdad es el proceso automatizado con pruebas y revisión por pares. Buena gestión, aquí, es quitar espera y ver el trabajo, no añadir capas de permiso.","Limita el trabajo en curso y aprueba con ligereza: un comité pesado no compra estabilidad, solo espera.","Empezar menos cosas y terminar más rápido vale para proyectos, estudios y tareas de casa. Un tablero visible de lo que está en curso — y un límite honesto para él — ya cambia el flujo.","¿Cuántas cosas tienes «en curso» ahora — y cuántas terminarías haciendo una por vez?"],
-              ["Desarrollo de producto","","Entregar rápido solo vale si es la cosa correcta. Las prácticas de producto que predicen desempeño son trabajar en lotes pequeños, recoger y usar feedback de clientes de verdad, ver el flujo de valor entero — de la idea al usuario — y dejar que los equipos experimenten e incluso cambien la especificación cuando aprenden algo nuevo. El capítulo conecta la entrega continua con el descubrimiento continuo: el mismo lote pequeño que reduce el riesgo técnico reduce el riesgo de producto, porque cada entrega es también una prueba de la hipótesis sobre lo que el cliente quiere.","Lotes pequeños y feedback de quienes usan: cada entrega es una prueba de lo que crees que la gente quiere.","Antes de construir la versión completa de cualquier cosa — un curso, un servicio, un negocio — entrega la versión útil más pequeña a personas reales y escucha. Aprender temprano es más barato que pulir a oscuras.","¿Qué certeza tuya sobre «lo que la gente quiere» nunca fue probada con personas de verdad?"],
-              ["Haciendo el trabajo sostenible","","Este capítulo mide el costo humano: dolor del despliegue, retrabajo y burnout. La investigación muestra que las prácticas de entrega continua reducen los tres — quien despliega con automatización y lotes pequeños sufre menos, rehace menos y se quema menos. Y el inverso también aparece: el trabajo insostenible cobra en calidad, rotación y desempeño. El libro trata la sostenibilidad del trabajo como variable de ingeniería y de gestión, no como asunto privado de cada uno: si el proceso hiere sistemáticamente, el problema es el proceso.","El dolor repetido es señal del sistema, no debilidad de la persona: un proceso que hiere necesita rediseño.","Si una tarea tuya duele cada vez — guardia, cierre, entrega —, mapea dónde duele exactamente y ataca la causa: automatización, lote menor, límite de trabajo. Aguantar en silencio no es estrategia, es deuda.","¿Qué dolor recurrente de tu trabajo normalizaste en vez de tratarlo como defecto del proceso?"],
-              ["Satisfacción, identidad y compromiso de los empleados","","La investigación mide también a quienes trabajan: satisfacción, disposición a recomendar la empresa (el eNPS) e identidad organizacional — cuánto se reconoce la persona en los valores y objetivos del lugar. Los tres se asocian a desempeño de entrega y de la organización, y la cultura generativa los alimenta. El capítulo además trata la diversidad con datos: equipos más diversos se asocian a mejores resultados, y ambientes inclusivos retienen a las personas que marcan la diferencia. El mensaje para líderes es directo: la gente que se identifica con el lugar y recomienda trabajar ahí entrega mejor — y eso se construye, no se decreta.","Las personas que se identifican con el lugar y lo recomiendan entregan mejor: el compromiso es causa, no adorno.","Pregunta a quienes trabajan contigo — equipo, familia, voluntarios — si recomendarían estar ahí y por qué. Las respuestas dicen más sobre el futuro del grupo que cualquier informe.","¿Recomendarías tu lugar de trabajo a alguien que quieres? ¿Qué pesaría en la respuesta?"],
-              ["Líderes y gerentes","","El capítulo del liderazgo muestra que el liderazgo transformacional predice las capacidades que predicen el desempeño. Son cinco conductas: visión clara e inspiradora, comunicación que da sentido al trabajo, estímulo intelectual para cuestionar la forma actual, apoyo personal a cada persona y reconocimiento por el buen trabajo. Líderes así no aceleran apretando al equipo; crean las condiciones — seguridad, claridad, autonomía, aprendizaje — para que las capacidades florezcan. El libro separa además el papel del líder, que define dirección y cultura, del gerente, que organiza el trabajo del día a día: ambos importan, y confundir los papeles sale caro.","El líder no acelera apretando: crea las condiciones — visión, seguridad, autonomía — para que el equipo acelere.","En cualquier grupo que lideres, cambia presión por claridad: ¿las personas saben a dónde van, pueden cuestionar el camino y son reconocidas cuando avanzan? Eso acelera más que la presión.","¿Quienes lideras saben, con sus propias palabras, a dónde va el grupo — y por qué?"],
-              ["Transformación: el caso ING y por dónde empezar","","El cierre del libro sale de la estadística y entra en la práctica, con el caso de transformación del banco holandés ING y orientaciones para empezar: mapear el flujo de valor para ver dónde se traba el trabajo, empezar donde el dolor es mayor y la ganancia visible, medir las capacidades antes y después, invertir en comunidades de práctica y tratar el cambio como mejora continua, no como proyecto con fecha de fin. La advertencia final amarra todo el libro: copiar las herramientas de otra empresa sin cambiar capacidades, cultura y liderazgo solo cambia el nombre del problema.","Empieza donde duele, mide las capacidades, mejora en ciclos cortos — la transformación es hábito, no proyecto con fin.","Para cualquier cambio grande — de carrera, de empresa, de salud —, elige el punto de mayor dolor y menor esfuerzo, mejora visiblemente, mide y repite. Victorias pequeñas y reales convencen más que planes grandiosos.","¿Cuál es el paso más pequeño, en el punto que más duele, que podrías dar esta semana y medir?"]
+            "parts": [
+              "Parte I · Lo que encontramos",
+              "Parte II · La investigación",
+              "Parte III · Transformación"
             ],
-            lessons: [
+            "chapters": [
+              [
+                "Accelerate: por qué el software decide",
+                "",
+                "El capítulo de apertura plantea la tesis: el software dejó de ser apoyo y se volvió el centro de prácticamente toda empresa — banco, tienda, hospital, gobierno —, así que la capacidad de entregar software bien y rápido es capacidad de competir. Los autores presentan el programa DORA y la elección metodológica que define el libro: medir capacidades, que pueden mejorar continuamente, en vez de madurez, que sugiere una línea de llegada tras la cual nada más necesita cambiar. Cierra con el mapa de las 24 capacidades que los capítulos siguientes examinan una a una.",
+                "No hay línea de llegada: mide capacidades y mejora continuamente, en vez de perseguir un sello de madurez.",
+                "Vale para cualquier oficio: en vez de preguntar «¿ya somos buenos en esto?», pregunta «¿qué capacidades, mejorando un poco cada mes, cambiarían nuestro resultado?» — y sigue la evolución, no el título.",
+                "¿Dónde estás tratando como «terminado» algo que debería mejorar un poco, siempre?"
+              ],
+              [
+                "Midiendo el desempeño",
+                "",
+                "Aquí nacen las cuatro métricas que el mundo adoptó: frecuencia de despliegue y lead time miden velocidad; tasa de falla en los cambios y tiempo de restauración miden estabilidad. Agrupando los equipos en élite, alto, medio y bajo desempeño, la investigación muestra el resultado que desmontó el sentido común: quien entrega más rápido también rompe menos y se recupera antes. El capítulo además liga el desempeño de entrega a resultados de la organización — rentabilidad, mercado, productividad y satisfacción del cliente — y advierte contra métricas de actividad, como líneas de código o utilización individual, que miden esfuerzo y castigan la colaboración.",
+                "Velocidad y estabilidad van juntas: quien construye calidad en el proceso entrega rápido y rompe poco.",
+                "Mide el flujo entero — cuánto tarda algo del pedido a la entrega y con qué frecuencia sale mal — en vez de medir el esfuerzo de cada persona. Vale para un equipo de software, una cocina, un consultorio o un mostrador de atención.",
+                "¿Qué números que sigues hoy miden actividad en vez de resultado — y qué incentivan sin que lo notes?"
+              ],
+              [
+                "Midiendo y cambiando la cultura",
+                "",
+                "Usando la tipología de Ron Westrum, el libro clasifica las culturas como patológicas (miedo, culpa, información escondida), burocráticas (reglas, departamentos, responsabilidad diluida) y generativas (misión compartida, la información fluye, la falla se vuelve aprendizaje). El hallazgo: la cultura generativa predice el desempeño de entrega y los resultados de la organización — y, mejor, la cultura puede cambiarse. No con un cartel en la pared, sino actuando: cuando las prácticas cambian y las personas experimentan seguridad para hablar, la cultura acompaña. El camino es conductual, no declarativo.",
+                "La cultura es lo que pasa cuando algo sale mal: ¿se busca un culpable o se aprende de la falla?",
+                "En la próxima falla — en el trabajo, en casa, en un proyecto — cambia la primera pregunta «¿quién se equivocó?» por «¿qué permitió el sistema que pasara?». Repetido, ese gesto cambia la cultura más que cualquier discurso.",
+                "En tu equipo, ¿las malas noticias suben rápido o se esconden hasta explotar?"
+              ],
+              [
+                "Prácticas técnicas",
+                "",
+                "El corazón técnico del libro: entrega continua. Control de versiones para todo (código, configuración, infraestructura), automatización de build y despliegue, integración continua, desarrollo basado en tronco con ramas cortas, automatización de pruebas confiable, datos de prueba manejables y seguridad desplazada al inicio del proceso. La investigación muestra que estas prácticas predicen el desempeño de entrega y reducen el «dolor del despliegue» y el burnout. El mecanismo es simple: lotes pequeños y camino automatizado a producción convierten entregar de evento temido en rutina aburrida — y rutina aburrida es un elogio.",
+                "Automatiza el camino a la entrega y trabaja en lotes pequeños: entregar debe ser rutina, no evento.",
+                "Cualquier proceso repetido y temido — cerrar el mes, publicar un informe, armar una presentación — mejora cuando se vuelve pasos pequeños, frecuentes y con lo máximo automatizado. Si duele, hazlo más veces, en dosis menores.",
+                "¿Qué entrega pospones porque es grande y aterradora — y cómo se vería en lotes semanales?"
+              ],
+              [
+                "Arquitectura",
+                "",
+                "La arquitectura que predice desempeño no es un estilo de moda: es la débilmente acoplada, donde los equipos pueden probar, desplegar y cambiar sus partes sin depender de otros equipos ni pedir aprobación externa. El libro es cuidadoso: eso puede existir en un monolito bien organizado y puede no existir en microservicios mal cortados — lo que importa es la independencia real de cambio, no el dibujo en la pizarra. Equipos empoderados, con autonomía sobre herramientas y decisiones, completan el cuadro: arquitectura y estructura de equipos son la misma conversación, como Team Topologies detalla en nuestra estantería.",
+                "La buena arquitectura permite cambiar una parte sin pedir permiso al resto del sistema — ni de la empresa.",
+                "En cualquier organización, pregunta: ¿cuántas aprobaciones y esperas hay entre decidir una mejora pequeña y verla funcionando? Cada dependencia innecesaria es arquitectura — de sistema o de empresa — cobrando su precio.",
+                "¿Dónde un cambio pequeño tuyo queda rehén de otra área, sistema o persona?"
+              ],
+              [
+                "Integrando la seguridad de la información al proceso de entrega",
+                "",
+                "La seguridad tratada como portón al final del proceso retrasa todo y aun así llega tarde; la seguridad integrada al flujo, no. Las prácticas que la investigación asocia a desempeño desplazan la seguridad al inicio: revisiones ligeras y frecuentes en vez de auditorías gigantes, pruebas de seguridad automatizadas en la pipeline, bibliotecas y componentes preaprobados para que los desarrolladores los usen sin burocracia y especialistas de seguridad colaborando con los equipos en vez de fiscalizar desde fuera. El resultado desmonta otro falso dilema: los equipos de élite no eligen entre rápido y seguro — construyen ambos juntos.",
+                "Seguridad en el flujo, desde el inicio, protege más y retrasa menos que seguridad como portón al final.",
+                "Revisar temprano y en dosis pequeñas — un contrato, un presupuesto, un plan — encuentra el problema cuando aún es barato. Dejar la revisión para el final convierte cualquier hallazgo en crisis.",
+                "¿Qué verificación importante solo haces al final, cuando corregir cuesta más caro?"
+              ],
+              [
+                "Prácticas de gestión para software",
+                "",
+                "De la gestión lean, el libro trae lo que la investigación confirma: limitar el trabajo en curso, usar tableros visuales para ver el flujo, recoger feedback del monitoreo y de quienes usan, y aprobar cambios de forma ligera. El hallazgo más citado es el de las aprobaciones pesadas: los comités formales de cambio (los famosos CAB) no mejoran la estabilidad — solo añaden espera. Quien aprueba de verdad es el proceso automatizado con pruebas y revisión por pares. Buena gestión, aquí, es quitar espera y ver el trabajo, no añadir capas de permiso.",
+                "Limita el trabajo en curso y aprueba con ligereza: un comité pesado no compra estabilidad, solo espera.",
+                "Empezar menos cosas y terminar más rápido vale para proyectos, estudios y tareas de casa. Un tablero visible de lo que está en curso — y un límite honesto para él — ya cambia el flujo.",
+                "¿Cuántas cosas tienes «en curso» ahora — y cuántas terminarías haciendo una por vez?"
+              ],
+              [
+                "Desarrollo de producto",
+                "",
+                "Entregar rápido solo vale si es la cosa correcta. Las prácticas de producto que predicen desempeño son trabajar en lotes pequeños, recoger y usar feedback de clientes de verdad, ver el flujo de valor entero — de la idea al usuario — y dejar que los equipos experimenten e incluso cambien la especificación cuando aprenden algo nuevo. El capítulo conecta la entrega continua con el descubrimiento continuo: el mismo lote pequeño que reduce el riesgo técnico reduce el riesgo de producto, porque cada entrega es también una prueba de la hipótesis sobre lo que el cliente quiere.",
+                "Lotes pequeños y feedback de quienes usan: cada entrega es una prueba de lo que crees que la gente quiere.",
+                "Antes de construir la versión completa de cualquier cosa — un curso, un servicio, un negocio — entrega la versión útil más pequeña a personas reales y escucha. Aprender temprano es más barato que pulir a oscuras.",
+                "¿Qué certeza tuya sobre «lo que la gente quiere» nunca fue probada con personas de verdad?"
+              ],
+              [
+                "Haciendo el trabajo sostenible",
+                "",
+                "Este capítulo mide el costo humano: dolor del despliegue, retrabajo y burnout. La investigación muestra que las prácticas de entrega continua reducen los tres — quien despliega con automatización y lotes pequeños sufre menos, rehace menos y se quema menos. Y el inverso también aparece: el trabajo insostenible cobra en calidad, rotación y desempeño. El libro trata la sostenibilidad del trabajo como variable de ingeniería y de gestión, no como asunto privado de cada uno: si el proceso hiere sistemáticamente, el problema es el proceso.",
+                "El dolor repetido es señal del sistema, no debilidad de la persona: un proceso que hiere necesita rediseño.",
+                "Si una tarea tuya duele cada vez — guardia, cierre, entrega —, mapea dónde duele exactamente y ataca la causa: automatización, lote menor, límite de trabajo. Aguantar en silencio no es estrategia, es deuda.",
+                "¿Qué dolor recurrente de tu trabajo normalizaste en vez de tratarlo como defecto del proceso?"
+              ],
+              [
+                "Satisfacción, identidad y compromiso de los empleados",
+                "",
+                "La investigación mide también a quienes trabajan: satisfacción, disposición a recomendar la empresa (el eNPS) e identidad organizacional — cuánto se reconoce la persona en los valores y objetivos del lugar. Los tres se asocian a desempeño de entrega y de la organización, y la cultura generativa los alimenta. El capítulo además trata la diversidad con datos: equipos más diversos se asocian a mejores resultados, y ambientes inclusivos retienen a las personas que marcan la diferencia. El mensaje para líderes es directo: la gente que se identifica con el lugar y recomienda trabajar ahí entrega mejor — y eso se construye, no se decreta.",
+                "Las personas que se identifican con el lugar y lo recomiendan entregan mejor: el compromiso es causa, no adorno.",
+                "Pregunta a quienes trabajan contigo — equipo, familia, voluntarios — si recomendarían estar ahí y por qué. Las respuestas dicen más sobre el futuro del grupo que cualquier informe.",
+                "¿Recomendarías tu lugar de trabajo a alguien que quieres? ¿Qué pesaría en la respuesta?"
+              ],
+              [
+                "Líderes y gerentes",
+                "",
+                "El capítulo del liderazgo muestra que el liderazgo transformacional predice las capacidades que predicen el desempeño. Son cinco conductas: visión clara e inspiradora, comunicación que da sentido al trabajo, estímulo intelectual para cuestionar la forma actual, apoyo personal a cada persona y reconocimiento por el buen trabajo. Líderes así no aceleran apretando al equipo; crean las condiciones — seguridad, claridad, autonomía, aprendizaje — para que las capacidades florezcan. El libro separa además el papel del líder, que define dirección y cultura, del gerente, que organiza el trabajo del día a día: ambos importan, y confundir los papeles sale caro.",
+                "El líder no acelera apretando: crea las condiciones — visión, seguridad, autonomía — para que el equipo acelere.",
+                "En cualquier grupo que lideres, cambia presión por claridad: ¿las personas saben a dónde van, pueden cuestionar el camino y son reconocidas cuando avanzan? Eso acelera más que la presión.",
+                "¿Quienes lideras saben, con sus propias palabras, a dónde va el grupo — y por qué?"
+              ],
+              [
+                "La ciencia detrás de este libro",
+                "",
+                "Los autores abren la caja negra del método: años de investigación State of DevOps, decenas de miles de respuestas y modelos estadísticos que ligan capacidades con resultados. El capítulo existe para que el lector pueda defender las conclusiones ante un liderazgo escéptico: evidencia, no opinión.",
+                "Una conclusión fuerte muestra el método: quien esconde cómo midió pide fe, no confianza.",
+                "Antes de adoptar cualquier “buena práctica” de moda, pregunta cómo fue medida, en quién y con qué margen. Vale para gestión, salud, educación y finanzas personales.",
+                "¿Qué práctica defiendes hoy sin saber cómo fue medida?"
+              ],
+              [
+                "Introducción a la psicometría",
+                "",
+                "Medir cultura y prácticas con cuestionarios exige rigor: los autores explican validez, confiabilidad y análisis factorial, cómo saber si las preguntas miden de verdad lo que dicen medir. Es el puente entre la opinión de pasillo y el instrumento científico.",
+                "Una pregunta mal hecha produce un número bonito y una decisión errada: medir bien precede a medir mucho.",
+                "Encuesta de clima, satisfacción del cliente o autoevaluación: antes de celebrar el índice, verifica si las preguntas capturan el fenómeno o solo el humor del día.",
+                "¿Los números que sigues miden lo que importa, o lo que es fácil de preguntar?"
+              ],
+              [
+                "Por qué usar un cuestionario",
+                "",
+                "¿Por qué preguntar a personas en vez de solo recoger datos de sistemas? Porque las prácticas y la cultura no aparecen en ningún registro, y porque la percepción de quien hace el trabajo predice resultados mejor que muchos paneles. El capítulo defiende el cuestionario bien hecho contra el prejuicio de que solo el número de máquina es serio.",
+                "No todo lo que importa deja rastro en un sistema: a veces hay que preguntar a quien vive el proceso.",
+                "Escuchar al equipo, al cliente y al usuario con preguntas bien diseñadas revela lo que el informe no muestra. El cuidado es diseñar la pregunta para no inducir la respuesta deseada.",
+                "¿Qué solo descubrirías preguntando, y aún no preguntaste?"
+              ],
+              [
+                "Los datos del proyecto",
+                "",
+                "El capítulo presenta la base: años de recolección, miles de organizaciones, limpieza y límites de los datos. La transparencia sobre muestra y sesgo es lo que separa investigación de marketing, y permite al lector juzgar hasta dónde viajan las conclusiones.",
+                "Dato sin procedencia es rumor con gráfico: muestra, período y límite forman parte del resultado.",
+                "Al leer cualquier estadística — de mercado, de salud, de elección — pregunta quién fue oído, cuándo y quién quedó fuera. La respuesta cambia el peso de la conclusión.",
+                "De la última estadística que citaste, ¿sabes quién fue oído?"
+              ],
+              [
+                "Transformación: el caso ING y por dónde empezar",
+                "",
+                "El cierre del libro sale de la estadística y entra en la práctica, con el caso de transformación del banco holandés ING y orientaciones para empezar: mapear el flujo de valor para ver dónde se traba el trabajo, empezar donde el dolor es mayor y la ganancia visible, medir las capacidades antes y después, invertir en comunidades de práctica y tratar el cambio como mejora continua, no como proyecto con fecha de fin. La advertencia final amarra todo el libro: copiar las herramientas de otra empresa sin cambiar capacidades, cultura y liderazgo solo cambia el nombre del problema.",
+                "Empieza donde duele, mide las capacidades, mejora en ciclos cortos — la transformación es hábito, no proyecto con fin.",
+                "Para cualquier cambio grande — de carrera, de empresa, de salud —, elige el punto de mayor dolor y menor esfuerzo, mejora visiblemente, mide y repite. Victorias pequeñas y reales convencen más que planes grandiosos.",
+                "¿Cuál es el paso más pequeño, en el punto que más duele, que podrías dar esta semana y medir?"
+              ]
+            ],
+            "lessons": [
               "Velocidad y estabilidad no son opuestos: los equipos de élite entregan más rápido y rompen menos, porque construyen calidad en el proceso.",
               "Mide el flujo con las cuatro métricas — frecuencia de despliegue, lead time, tasa de falla y tiempo de restauración — y nunca uses métricas para castigar personas.",
               "Mide capacidades, no madurez: no hay línea de llegada, hay mejora continua.",
@@ -15356,7 +16840,8 @@
               "Introduction and case study",
               "Creational patterns",
               "Structural patterns",
-              "Behavioral patterns"
+              "Behavioral patterns",
+              "Conclusion"
             ],
             "chapters": [
               [
@@ -15546,10 +17031,26 @@
               [
                 "",
                 "",
-                "The closing gathers Template Method — the algorithm's skeleton in the parent class, variable steps in the children — and Visitor, which adds operations to a structure without changing it, paying with difficulty in adding new types. The conclusion ties the catalogue together: patterns combine, and design is choosing the right forces.",
-                "Fixed skeleton with variable steps, or new operation without touching the structure: choose by the force that changes.",
-                "Identify an algorithm with varying steps and draw the common skeleton.",
-                "In your system, what changes more: the object types or the operations on them?"
+                "Template Method defines the skeleton of an algorithm in one operation and lets subclasses fill in some steps. The overall structure stays fixed and reviewed once; what varies between cases is isolated in small, named methods.",
+                "Fix what is invariant and name the variation points: subclasses fill in steps, they do not reinvent the process.",
+                "It fits any repeated process with variations: account opening, triage, monthly reports. The common script lives in one place and each variant answers only for what changes.",
+                "In which of your processes does every team reinvent the whole script when only two steps vary?"
+              ],
+              [
+                "",
+                "",
+                "Visitor separates an operation from the object structure it acts on: to add new behavior to a stable hierarchy, you create a visitor instead of editing every class. The price is symmetric — adding a new type to the hierarchy forces a review of every visitor.",
+                "Visitor trades ease of adding operations for difficulty of adding types: choose according to the axis that changes most.",
+                "Reports, exports and audits over a stable registry are natural visitors: each new view is born without touching the registry. If types change every week, the pattern becomes a trap.",
+                "In your system, what changes more: the object types or the operations over them?"
+              ],
+              [
+                "",
+                "",
+                "The conclusion ties the catalog together: patterns are vocabulary and a starting point, not a recipe. The authors insist on designing for change, preferring composition over inheritance and programming to interfaces — and warn that a pattern applied without need is complexity disguised as sophistication.",
+                "A good pattern disappears into the conversation: it names a decision and leaves the code simpler than it was.",
+                "In a design review, naming the pattern saves explanation; stacking patterns to impress charges maintenance to whoever comes next. The right question is always which change the pattern is preparing for.",
+                "Which pattern have you applied for elegance, rather than because a real change demanded it?"
               ]
             ],
             "lessons": [
@@ -15575,7 +17076,8 @@
               "Introducción y estudio de caso",
               "Patrones de creación",
               "Patrones estructurales",
-              "Patrones de comportamiento"
+              "Patrones de comportamiento",
+              "Conclusión"
             ],
             "chapters": [
               [
@@ -15763,12 +17265,28 @@
                 "¿Cuántas variantes del mismo algoritmo viven dentro de un único if-else?"
               ],
               [
-                "Método plantilla, visitante y conclusión",
+                "Método plantilla (esqueleto del algoritmo)",
                 "",
-                "El cierre reúne el Template Method —el esqueleto del algoritmo en la clase madre, los pasos variables en las hijas— y el Visitor, que agrega operaciones a una estructura sin alterarla, pagando con la dificultad de agregar tipos nuevos. La conclusión ata el catálogo: los patrones se combinan y diseñar es elegir las fuerzas correctas.",
-                "Esqueleto fijo con pasos variables u operación nueva sin tocar la estructura: elige por la fuerza que cambia.",
-                "Identifica un algoritmo con pasos que varían y dibuja el esqueleto común.",
+                "El Template Method define el esqueleto de un algoritmo en una operación y deja algunos pasos para que las subclases los completen. La estructura general queda fija y revisada una sola vez; lo que varía entre casos se aísla en métodos pequeños y con nombre.",
+                "Fija lo invariante y nombra los puntos de variación: quien hereda completa pasos, no reinventa el proceso.",
+                "Sirve para cualquier proceso repetido con variaciones: apertura de cuenta, triaje, informe mensual. El guion común vive en un solo lugar y cada variante responde solo por lo que cambia.",
+                "¿En qué proceso tuyo cada equipo reinventa el guion entero cuando solo varían dos pasos?"
+              ],
+              [
+                "Visitante (operaciones nuevas sin tocar las clases)",
+                "",
+                "El Visitor separa una operación de la estructura de objetos sobre la que actúa: para añadir un comportamiento nuevo a una jerarquía estable, se crea un visitante en vez de editar cada clase. El precio es simétrico: añadir un tipo nuevo a la jerarquía obliga a revisar todos los visitantes.",
+                "Visitor cambia facilidad para añadir operaciones por dificultad para añadir tipos: elige según el eje que más cambia.",
+                "Informes, exportaciones y auditorías sobre un registro estable son visitantes naturales: cada nueva vista nace sin tocar el registro. Si los tipos cambian cada semana, el patrón se vuelve trampa.",
                 "En tu sistema, ¿qué cambia más: los tipos de objeto o las operaciones sobre ellos?"
+              ],
+              [
+                "Conclusión: lo que los patrones pueden y no pueden hacer",
+                "",
+                "La conclusión amarra el catálogo: los patrones son vocabulario y punto de partida, no receta. Los autores insisten en diseñar para el cambio, preferir composición a herencia y programar para interfaces, y advierten que un patrón aplicado sin necesidad es complejidad disfrazada de sofisticación.",
+                "Un buen patrón desaparece en la conversación: nombra una decisión y deja el código más simple de lo que estaba.",
+                "En una revisión de diseño, nombrar el patrón ahorra explicación; apilar patrones para impresionar cobra mantenimiento a quien venga después. La pregunta correcta es siempre qué cambio está preparando el patrón.",
+                "¿Qué patrón aplicaste por elegancia, y no porque un cambio real lo pidiera?"
               ]
             ],
             "lessons": [
@@ -16071,19 +17589,46 @@
               "In the club, Code Complete is a reference and formation book: nobody reads it at once, everybody returns to it. We grouped its 33 chapters into thematic units for the commented reading, without losing any topic. Whoever crosses the work gains what the title promises: the feeling of mastering the whole craft, from variable names to the integration plan."
             ],
             "parts": [
-              "Foundations and design",
-              "Defensive programming and variables",
-              "Control, tables and quality",
-              "Performance, style and character"
+              "Part I · Laying the Foundation",
+              "Part II · Creating High-Quality Code",
+              "Part III · Variables",
+              "Part IV · Statements",
+              "Part V · Code Improvements",
+              "Part VI · System Considerations",
+              "Part VII · Software Craftsmanship"
             ],
             "chapters": [
               [
                 "",
                 "",
-                "The opening chapters place construction within the software process, defend metaphors as thinking tools and put preparation — requirements, architecture, plan — as part of programming work, not bureaucracy before it. Deciding well early costs less than fixing later.",
-                "Construction is not typing: it is the phase where decisions become code and cost.",
-                "Before the next task, write in three lines the problem, the approach and the main risk.",
-                "Do you start coding with the problem understood, or discover it while coding?"
+                "McConnell opens by defining construction: the activity of creating the software itself — detailed design, coding, debugging, unit testing and integration. It is where most of the time and defects live, and therefore where quality is won or lost, long before final testing.",
+                "Construction is not the minor phase between design and testing: it is the heart of the work and of quality.",
+                "In any craft, the hands-on stage concentrates error and rework. Treating that stage with method — instead of haste — pays off in every following one.",
+                "Where does your work concentrate defects: in the plan, in execution or in final checking?"
+              ],
+              [
+                "",
+                "",
+                "Writing code, cultivating, building a house, composing a system: each metaphor illuminates one aspect and hides another. McConnell shows the chosen metaphor changes decisions — whoever thinks construction plans foundations; whoever thinks writing revises drafts.",
+                "The metaphor you use for the work silently decides which cares seem obvious.",
+                "Calling a project a “race” or a “cultivation” changes deadlines, rhythm and error tolerance. Choosing the metaphor consciously is choosing the team's behavior.",
+                "Which metaphor governs your project today — and what is it hiding?"
+              ],
+              [
+                "",
+                "",
+                "Before coding: problem defined, requirements clear and architecture decided. The chapter quantifies the cost of skipping this stage — a defect born in requirements costs orders of magnitude more when found in production — and lists what must be ready for construction to start well.",
+                "An hour spent defining the problem saves days fixing the wrong solution.",
+                "Renovation, surgery, campaign, travel: the pattern repeats. Well-done upstream work is what makes execution fast — skipping preparation only postpones the cost with interest.",
+                "Which prerequisite do you usually skip and later pay for in rework?"
+              ],
+              [
+                "",
+                "",
+                "Language, conventions, tools and process formality: decisions made at construction's start that shape everything after. McConnell treats each as a conscious choice, with trade-offs, not as a first-day accident.",
+                "A foundation decision made by accident becomes a permanent constraint disguised as tradition.",
+                "Tool, format and standard chosen at any project's start charge or pay for years. It is worth spending a day choosing what will last a thousand.",
+                "Which initial decision in your project does nobody remember making — but everybody obeys?"
               ],
               [
                 "",
@@ -16160,18 +17705,34 @@
               [
                 "",
                 "",
-                "Order statements by dependency, group what belongs together and write readable conditionals: normal case first, comparisons in natural order, shallow nesting, decision tables when the if becomes a maze. Flow readability is half of correctness.",
-                "A readable conditional shows the normal case before the exceptions.",
-                "Rewrite your code's most nested conditional with early returns.",
-                "Does your reader need to draw a map to follow the main flow?"
+                "Straight-line code also has design: grouping related statements, ordering dependencies and making flow obvious to the reader. McConnell shows how line order communicates — or hides — the logic.",
+                "Order is communication: lines grouped by meaning spare the reader from reconstructing the logic.",
+                "Recipe, script, form: the sequence in which things appear teaches or confuses. Grouping what travels together is half of clarity in any instruction.",
+                "Where does your code — or document — force the reader to hunt for scattered pieces?"
               ],
               [
                 "",
                 "",
-                "A good loop has clear entry, obvious exit, a named index and no hidden trick in the middle. McConnell covers loop types, nested loops, recursion with criteria and disciplined use of return, break and goto — unusual structure only with readable justification.",
-                "A loop should read like a sentence: starts, repeats, ends — no surprises.",
-                "Simplify a loop with hidden exits until the stopping condition is obvious.",
-                "Which of your loops only ends through a side effect nobody sees?"
+                "Well-written if, else and case: normal case first, positive conditions, shallow nesting and decision tables when combinations explode. The chapter is a manual on not turning a simple decision into a labyrinth.",
+                "A clear conditional puts the normal path in the spotlight and the exception in its place: the background.",
+                "Service rules, approval criteria, triage: a decision written with the common case first is understood — and audited — effortlessly. A labyrinth of exceptions hides error and privilege.",
+                "Which of your rules is written by the exception path, hiding the normal?"
+              ],
+              [
+                "",
+                "",
+                "A good loop has clear entry, lean body, obvious exit and no surprises: McConnell catalogs the classic errors — wrong index, confusing stop condition, loop doing too much — and the defenses for each.",
+                "A loop is a promise of controlled repetition: the reader must see where it starts, what it repeats and where it stops.",
+                "Daily routine, review cycle, repeated process: repetition without a stop criterion becomes wear. Defining the exit before starting is what separates cycle from trap.",
+                "Which repetition in your routine has no clear stop criterion?"
+              ],
+              [
+                "",
+                "",
+                "Early returns, recursion, goto and exceptions: legitimate tools when used sparingly and with clear intent. McConnell separates the use that simplifies from the one that becomes spaghetti — the criterion is always the next reader's legibility.",
+                "An unusual structure is justified when it makes flow more obvious, never when it shows off cleverness.",
+                "Shortcut in a process, exception in a rule, improvisation in a meeting: worthwhile when it shortens everyone's path; when only the author understands, it became debt.",
+                "Which shortcut of yours can only you explain?"
               ],
               [
                 "",
@@ -16184,34 +17745,66 @@
               [
                 "",
                 "",
-                "Readable boolean expressions, helpful parentheses, complexity measured without idolatry — and the quality map: what software quality is, what each defect-detection technique costs and why no single technique suffices. Quality is a portfolio of practices.",
-                "No single quality technique catches everything; the set is what protects.",
-                "List your team's quality techniques and the typical defect each catches.",
-                "Does your team bet everything on a single quality technique?"
+                "The control part's close ties complexity together: over-nested structures, confusing boolean expressions and the cognitive cost of each level. McConnell proposes measuring complexity and simplifying before it becomes a defect.",
+                "Control complexity is a defect waiting for an address: each extra level charges reading and error.",
+                "A flowchart nobody follows, a rule with an exception to the exception: when control gets too complex, real operations invent shortcuts outside — and the design loses command.",
+                "Which of your flows is already so complex that real practice created a parallel path?"
               ],
               [
                 "",
                 "",
-                "Reviews, pair programming and inspections catch defects the author cannot see — with effectiveness data surprising whoever trusts only testing. And developer testing, well designed, with boundary cases and structure easing the next test.",
-                "Another pair of eyes catches the defect the author no longer sees.",
-                "Ask for a focused review of a critical passage and record what kind of defect appeared.",
-                "Do your reviews hunt defects, or only approve style?"
+                "Quality is not one thing: correctness, usability, efficiency, reliability, maintainability and other characteristics compete. The chapter maps the terrain and shows different techniques hunt different defects — none alone suffices.",
+                "Quality is a set of characteristics in tension: optimizing one without naming the others just moves the defect.",
+                "Product, service, care: fast, cheap, polished — choosing two is legitimate; pretending all three at no cost is how disappointments are born. Naming the trade is quality's beginning.",
+                "Which quality characteristics does your work promise at once, without admitting the trade?"
               ],
               [
                 "",
                 "",
-                "Debugging is applied scientific method: reproduce, form a hypothesis, test, fix the cause not the symptom. Refactoring is the other side: improving structure without changing behavior, in small protected steps, knowing when to stop and when the patch became risk.",
-                "Fixing the symptom without understanding the cause schedules the next bug.",
-                "On the next bug, write the hypothesis before touching code and confirm with a test.",
-                "Do you debug with method, or change things until it “works”?"
+                "Peer review, formal inspection and pair programming: techniques where another gaze hunts the defect the author cannot see. McConnell presents evidence that well-done review finds defects earlier and cheaper than testing.",
+                "Fresh eyes find what the author no longer sees: review is a quality technique, not a ceremony.",
+                "Text, spreadsheet, contract, diagnosis: any important work gains from a structured second reading before going out. The cost is an hour; the avoided defect is usually worth days.",
+                "Which of your deliveries goes out with no second look — and why?"
               ],
               [
                 "",
                 "",
-                "Optimize with measurement, not guessing: profile first, real bottleneck next, and the catalogue of techniques — logic, loops, data, expressions — with the warning that fast, unreadable code is usually debt disguised as virtue.",
-                "Without measuring, optimization is superstition with a readability cost.",
-                "Measure where time really goes before the next optimization and keep the number.",
-                "Which of your optimizations was done without measurement and charged readability?"
+                "Testing your own code with method: boundary cases, equivalence classes, bad data and the discipline of writing tests to break, not to confirm. McConnell also delimits what developer testing cannot reach.",
+                "A good test tries to break: confirming the happy path is only the conversation's start.",
+                "Checking your own work asking “where does this fail?” — in the spreadsheet, the plan, the budget — finds the error while it is still cheap. Whoever only confirms, finds out from the customer.",
+                "In your last delivery, did you test to break or only to confirm?"
+              ],
+              [
+                "",
+                "",
+                "Debugging as investigation: stabilize the error, locate the cause with method, fix and verify — instead of changing things until it “works”. McConnell treats debugging as a central skill and dismantles random guessing as strategy.",
+                "Debugging is investigating with a hypothesis: changing until it works trades one known defect for two unknown ones.",
+                "A failing car, a stuck process, a returning symptom: reproduce, isolate and test a hypothesis works in any diagnosis. Sequential guessing only spends time and trust.",
+                "Which problem have you been “fixing” by guessing, without ever reproducing the cause?"
+              ],
+              [
+                "",
+                "",
+                "Improving internal structure without changing behavior: when to refactor, which signs ask for it and how to do it in small, safe steps, with tests as a net. McConnell positions refactoring as continuous maintenance, not an occasional heroic project.",
+                "Refactoring in small, frequent steps keeps code habitable; postponing turns cleaning into demolition.",
+                "Organizing files, process or home a little every week avoids the traumatic big cleanup. Structure cared for in small doses is what keeps any system usable for years.",
+                "What are you postponing cleaning until it becomes a big, risky project?"
+              ],
+              [
+                "",
+                "",
+                "Before optimizing: measure. The chapter separates strategy from tactics — where time really goes, the Pareto principle applied to code and why premature optimization charges readability without delivering speed.",
+                "Optimize where measurement points, not where intuition suspects.",
+                "Queue, cost, service time: almost always few points concentrate the problem. Measuring before touching avoids spending effort where nothing changes.",
+                "Where are you optimizing by intuition, without ever measuring?"
+              ],
+              [
+                "",
+                "",
+                "The repertoire of micro-adjustments — taking work out of the loop, swapping data structures, avoiding expensive calls — always with the warning: technique only after measurement, and each gain verified, because much “tuning” makes things worse or changes nothing.",
+                "Performance technique without measurement before and after is superstition with syntax.",
+                "A shortcut promising to save time must be timed: in process, route, routine. Without before and after, nobody knows whether the adjustment helped or only complicated.",
+                "Which “optimization” of yours was never measured after being applied?"
               ],
               [
                 "",
@@ -16224,10 +17817,18 @@
               [
                 "",
                 "",
-                "Estimates, schedules, configuration and continuous integration before the name became fashion: integrate early and always, with daily builds and smoke tests, instead of the final big bang. The management chapter is the reminder that construction is also managed.",
-                "Integrating late is discovering every problem on the same day — the worst day.",
-                "Shorten the interval between integrations and measure how many conflicts appear each time.",
-                "Does your team integrate in flow, or accumulate toward a panic day?"
+                "Managing those who build: honest estimates, follow-up without micromanagement and the technical lead's role in protecting focus and quality. McConnell treats construction management as its own discipline, with numbers on productivity and defects.",
+                "Good management protects builders' focus and charges quality with evidence, not pressure.",
+                "Team, construction site, project: honest estimates and light follow-up yield more than daily charging. Whoever manages by fear receives pretty numbers and hidden defects.",
+                "Are your estimates honest forecasts or promises to please?"
+              ],
+              [
+                "",
+                "",
+                "Putting the pieces together: incremental integration, daily builds and the strategy of assembling the system in verifiable slices instead of one big final joining. The chapter shows why “big bang” integration is where projects get late all at once.",
+                "Integrating early and in slices turns the big final risk into small weekly problems.",
+                "Event, launch, construction: assembling everything only at the end concentrates the scare. Rehearsing the joining of parts along the way is what makes the final day boring — in the good sense.",
+                "Where does your project keep a big final joining with no rehearsal before?"
               ],
               [
                 "",
@@ -16240,10 +17841,42 @@
               [
                 "",
                 "",
-                "The closing joins form and character: layout revealing structure, code explaining itself, comments adding the why — and the final chapter on the programmer's character: humility, curiosity, intellectual honesty and discipline as real technical advantages.",
-                "Character is a technical tool: humility and curiosity catch bugs pride hides.",
-                "Pick a character habit to train this month: admit errors early, study outside the bubble, review your own code.",
-                "Has your pride ever hidden a defect humility would have shown?"
+                "Formatting as communication: indentation, spacing and alignment that reveal structure instead of hiding it. McConnell defends a consistent style — any of the good ones — because the reader spends attention on content, not on deciphering form.",
+                "Consistent style is courtesy to the reader: form disappears and content appears.",
+                "Document, spreadsheet, presentation: a consistent visual standard makes the reader trust and find things fast. Each page in a different format charges an attention toll.",
+                "Where is form inconsistency charging attention that should go to content?"
+              ],
+              [
+                "",
+                "",
+                "The best comment is code that does not need it: clear names, obvious structure and comments reserved for the why, not the what. McConnell catalogs when commenting helps and when it only repeats — or lies about — the code.",
+                "Comment the intent and the reason; well-named code already tells the mechanism.",
+                "A good note in any work records decision and reason, not repeating the obvious. Whoever reads later needs to know why it was so — the how is in front of them.",
+                "Do your notes record reasons or only repeat what is already visible?"
+              ],
+              [
+                "",
+                "",
+                "The book's most cited chapter: intelligence and humility, curiosity, intellectual honesty, communication and discipline as technical foundation. McConnell argues character is not moral decoration — it is what sustains all previous techniques when nobody is watching.",
+                "Technique without character becomes shortcut; character is what keeps quality when the deadline squeezes.",
+                "In any profession, reputation is born from what a person does without an audience: admitting error, studying, keeping agreements. Skill opens the door; character decides whether it stays open.",
+                "Which habit of yours sustains quality when nobody is watching?"
+              ],
+              [
+                "",
+                "",
+                "The conceptual close ties the themes running through the book: attacking complexity, choosing process, writing for people, programming into the language and not only in it, and using conventions as tools. It is the map for rereading previous chapters as a whole.",
+                "Craftsmanship is a set of recurring themes, not a list of tricks: complexity is the common enemy.",
+                "Revisiting your craft's themes — what always returns, where it always hurts — turns loose experience into method. Whoever names the themes recognizes the new problem as a variation of the old.",
+                "What are the three themes that always return in your work?"
+              ],
+              [
+                "",
+                "",
+                "McConnell closes the book pointing outside it: an annotated bibliography by theme for whoever wants to deepen each chapter. The gesture matches the craftsmanship thesis — the book is a map for continuous study, not an endpoint.",
+                "A good book ends indicating the next one: learning the craft is a shelf, not a volume.",
+                "Build your reading trail by theme, with the next step always named. Whoever knows where to deepen does not depend on algorithm or fashion to keep growing.",
+                "What is the next book on your trail — and why it, now?"
               ]
             ],
             "lessons": [
@@ -16266,19 +17899,46 @@
               "En el club, Code Complete es libro de consulta y de formación: nadie lo lee de una vez, todo el mundo vuelve. Agrupamos sus 33 capítulos en unidades temáticas para la lectura comentada, sin perder ningún tema. Quien atraviesa la obra gana lo que promete el título: la sensación de dominar el oficio entero, del nombre de la variable al plan de integración."
             ],
             "parts": [
-              "Fundamentos y diseño",
-              "Programación defensiva y variables",
-              "Control, tablas y calidad",
-              "Rendimiento, estilo y carácter"
+              "Parte I · Sentando las bases",
+              "Parte II · Creando código de alta calidad",
+              "Parte III · Variables",
+              "Parte IV · Sentencias y control",
+              "Parte V · Mejoras de código",
+              "Parte VI · Consideraciones de sistema",
+              "Parte VII · Artesanía de software"
             ],
             "chapters": [
               [
-                "Sentando los fundamentos (cap. 1–4)",
+                "Bienvenido a la construcción de software",
                 "",
-                "Los capítulos iniciales sitúan la construcción dentro del proceso de software, defienden las metáforas como herramienta de pensamiento y colocan la preparación —requisitos, arquitectura, plan— como parte del trabajo de programar, no como burocracia anterior. Decidir bien antes cuesta menos que corregir después.",
-                "La construcción no es teclear: es la fase en que las decisiones se vuelven código y costo.",
-                "Antes de la próxima tarea, escribe en tres líneas el problema, el enfoque y el riesgo principal.",
-                "¿Empiezas a programar con el problema entendido o lo descubres programando?"
+                "McConnell abre definiendo construcción: la actividad de crear el software en sí — diseño detallado, codificar, depurar, probar unidades e integrar. Es donde vive la mayor parte del tiempo y de los defectos, y por tanto donde la calidad se gana o se pierde, mucho antes de la prueba final.",
+                "La construcción no es la fase menor entre diseño y prueba: es el corazón del trabajo y de la calidad.",
+                "En cualquier oficio, la etapa de hacer con las manos concentra error y retrabajo. Tratar esa etapa con método — en vez de prisa — paga en todas las siguientes.",
+                "¿Dónde concentra defectos tu trabajo: en el plan, en la ejecución o en la revisión final?"
+              ],
+              [
+                "Metáforas para entender el desarrollo",
+                "",
+                "Escribir código, cultivar, construir una casa, componer un sistema: cada metáfora ilumina un aspecto y esconde otro. McConnell muestra que la metáfora elegida cambia las decisiones: quien piensa en construcción planea cimientos; quien piensa en escritura revisa borradores.",
+                "La metáfora que usas para el trabajo decide, en silencio, qué cuidados parecen obvios.",
+                "Llamar a un proyecto “carrera” o “cultivo” cambia plazos, ritmo y tolerancia al error. Elegir la metáfora con conciencia es elegir el comportamiento del equipo.",
+                "¿Qué metáfora gobierna tu proyecto hoy, y qué está escondiendo?"
+              ],
+              [
+                "Mide dos veces, corta una: prerrequisitos",
+                "",
+                "Antes de codificar: problema definido, requisitos claros y arquitectura decidida. El capítulo cuantifica el costo de saltar esta etapa — un defecto nacido en el requisito cuesta órdenes de magnitud más cuando se descubre en producción — y lista lo que debe estar listo para que la construcción empiece bien.",
+                "Una hora definiendo el problema ahorra días corrigiendo la solución errada.",
+                "Reforma, cirugía, campaña, viaje: el patrón se repite. El trabajo previo bien hecho es lo que vuelve rápida la ejecución; saltar la preparación solo aplaza el costo con intereses.",
+                "¿Qué prerrequisito sueles saltar y después pagas con retrabajo?"
+              ],
+              [
+                "Decisiones clave de la construcción",
+                "",
+                "Lenguaje, convenciones, herramientas y formalidad del proceso: decisiones tomadas al inicio de la construcción que moldean todo lo que viene después. McConnell trata cada una como elección consciente, con trade-offs, no como accidente del primer día.",
+                "Una decisión de cimiento tomada por accidente se vuelve restricción permanente disfrazada de tradición.",
+                "Herramienta, formato y estándar elegidos al comienzo de cualquier proyecto cobran o pagan por años. Vale gastar un día eligiendo lo que durará mil.",
+                "¿Qué decisión inicial de tu proyecto nadie recuerda haber tomado, pero todos obedecen?"
               ],
               [
                 "Diseño en la construcción (cap. 5)",
@@ -16353,20 +18013,36 @@
                 "¿Qué estado global tuyo explica errores que «nadie consigue reproducir»?"
               ],
               [
-                "Organizando código lineal y condicionales (cap. 14–15)",
+                "Organizando código lineal",
                 "",
-                "Ordenar instrucciones por dependencia, agrupar lo que pertenece junto y escribir condicionales legibles: caso normal primero, comparaciones en orden natural, anidamiento raso, tablas de decisión cuando el if se vuelve laberinto. La legibilidad del flujo es la mitad de la corrección.",
-                "El condicional legible muestra el caso normal antes que las excepciones.",
-                "Reescribe el condicional más anidado de tu código con retornos anticipados.",
-                "¿Tu lector necesita dibujar un mapa para seguir el flujo principal?"
+                "El código que anda en línea recta también tiene diseño: agrupar comandos relacionados, ordenar dependencias y dejar el flujo obvio para quien lee. McConnell muestra cómo el orden de las líneas comunica — o esconde — la lógica.",
+                "El orden es comunicación: líneas agrupadas por sentido ahorran al lector reconstruir la lógica.",
+                "Receta, guion, formulario: la secuencia en que aparecen las cosas enseña o confunde. Agrupar lo que anda junto es mitad de la claridad en cualquier instrucción.",
+                "¿Dónde obliga tu código — o documento — al lector a cazar piezas esparcidas?"
               ],
               [
-                "Controlando bucles y estructuras inusuales (cap. 16–17)",
+                "Usando condicionales",
                 "",
-                "El buen bucle tiene entrada clara, salida obvia, índice con nombre y ningún truco escondido en el medio. McConnell trata tipos de bucle, bucles anidados, recursión con criterio y el uso disciplinado de retorno, break y goto: estructura inusual solo con justificación legible.",
-                "El bucle debe leerse como una frase: empieza, repite, termina, sin sorpresa.",
-                "Simplifica un bucle con salidas escondidas hasta que la condición de parada sea obvia.",
-                "¿Qué bucle tuyo solo termina por un efecto secundario que nadie ve?"
+                "If, else y case bien escritos: caso normal primero, condiciones positivas, anidamiento superficial y tablas de decisión cuando las combinaciones explotan. El capítulo es un manual de cómo no convertir una decisión simple en un laberinto.",
+                "Un condicional claro pone el camino normal en destaque y la excepción en su lugar: el fondo.",
+                "Regla de atención, criterio de aprobación, triaje: una decisión escrita con el caso común primero se entiende — y se audita — sin esfuerzo. El laberinto de excepciones esconde error y privilegio.",
+                "¿Qué regla tuya está escrita por el camino de la excepción, escondiendo lo normal?"
+              ],
+              [
+                "Controlando bucles",
+                "",
+                "Un buen bucle tiene entrada clara, cuerpo enxuto, salida obvia y ninguna sorpresa: McConnell cataloga los errores clásicos — índice errado, condición de parada confusa, bucle que hace demasiado — y las defensas de cada uno.",
+                "Un bucle es promesa de repetición controlada: quien lee debe ver dónde empieza, qué repite y dónde para.",
+                "Rutina diaria, ciclo de revisión, proceso repetido: repetición sin criterio de parada se vuelve desgaste. Definir la salida antes de empezar es lo que separa ciclo de trampa.",
+                "¿Qué repetición en tu rutina no tiene criterio claro de parada?"
+              ],
+              [
+                "Estructuras de control inusuales",
+                "",
+                "Retornos anticipados, recursión, goto y excepciones: herramientas legítimas cuando se usan con parsimonia e intención clara. McConnell separa el uso que simplifica del que se vuelve espagueti: el criterio es siempre la legibilidad de quien viene después.",
+                "Una estructura inusual se justifica cuando vuelve el flujo más obvio, nunca cuando exhibe astucia.",
+                "Atajo en un proceso, excepción en una regla, improvisación en una reunión: vale cuando acorta el camino de todos; cuando solo el autor entiende, se volvió deuda.",
+                "¿Qué atajo tuyo solo tú sabes explicar?"
               ],
               [
                 "Métodos orientados por tablas (cap. 18)",
@@ -16377,36 +18053,68 @@
                 "¿Qué regla tuya cambia a cada rato y debería ser dato, no código?"
               ],
               [
-                "Control general y el panorama de la calidad (cap. 19–20)",
+                "Cuestiones generales de control",
                 "",
-                "Expresiones booleanas legibles, paréntesis que ayudan, complejidad medida sin idolatría, y el mapa de la calidad: qué es calidad de software, cuánto cuesta cada técnica de detección de defectos y por qué ninguna técnica sola basta. La calidad es portafolio de prácticas.",
-                "Ninguna técnica de calidad sola atrapa todo; el conjunto es lo que protege.",
-                "Lista las técnicas de calidad de tu equipo y el defecto típico que atrapa cada una.",
-                "¿Tu equipo apuesta todo a una sola técnica de calidad?"
+                "El cierre de la parte de control amarra la complejidad: estructuras demasiado anidadas, expresiones booleanas confusas y el costo cognitivo de cada nivel. McConnell propone medir la complejidad y simplificar antes de que se vuelva defecto.",
+                "La complejidad de control es un defecto esperando dirección: cada nivel extra cobra lectura y error.",
+                "Flujograma que nadie sigue, regla con excepción de la excepción: cuando el control se vuelve demasiado complejo, la operación real inventa atajos por fuera, y el diseño pierde el mando.",
+                "¿Qué flujo tuyo ya es tan complejo que la práctica real creó un camino paralelo?"
               ],
               [
-                "Construcción colaborativa y pruebas del desarrollador (cap. 21–22)",
+                "El panorama de la calidad de software",
                 "",
-                "Revisiones, programación en pareja e inspecciones atrapan defectos que el autor no ve, con datos de eficacia que sorprenden a quien solo confía en pruebas. Y la prueba del desarrollador, bien diseñada, con casos de frontera y estructura que facilita la próxima prueba.",
-                "Otro par de ojos atrapa el defecto que el autor ya no ve.",
-                "Pide revisión enfocada en un trecho crítico y registra qué tipo de defecto apareció.",
-                "¿Tus revisiones buscan defectos o solo aprueban estilo?"
+                "La calidad no es una sola cosa: corrección, usabilidad, eficiencia, confiabilidad, mantenibilidad y otras características compiten entre sí. El capítulo mapea el terreno y muestra que técnicas distintas cazan defectos distintos: ninguna sola basta.",
+                "La calidad es un conjunto de características en tensión: optimizar una sin nombrar las otras es cambiar el defecto de lugar.",
+                "Producto, servicio, atención: rápido, barato, esmerado — elegir dos es legítimo; fingir los tres sin costo es como nacen las decepciones. Nombrar el intercambio es el comienzo de la calidad.",
+                "¿Qué características de calidad promete tu trabajo a la vez, sin admitir el intercambio?"
               ],
               [
-                "Depuración y refactorización (cap. 23–24)",
+                "Construcción colaborativa",
                 "",
-                "Depurar es método científico aplicado: reproducir, formular hipótesis, probar, corregir la causa y no el síntoma. Refactorizar es el otro lado: mejorar la estructura sin cambiar el comportamiento, en pasos pequeños y protegidos, sabiendo cuándo parar y cuándo el remiendo se volvió riesgo.",
-                "Corregir el síntoma sin entender la causa es agendar el próximo error.",
-                "En el próximo error, escribe la hipótesis antes de tocar el código y confírmala con una prueba.",
-                "¿Depuras con método o cambias cosas hasta que «funciona»?"
+                "Revisión por pares, inspección formal y programación en par: técnicas en que otra mirada caza el defecto que el autor no ve. McConnell presenta evidencia de que la revisión bien hecha encuentra defectos más temprano y más barato que la prueba.",
+                "El ojo fresco encuentra lo que el autor ya no ve: la revisión es técnica de calidad, no ceremonia.",
+                "Texto, planilla, contrato, diagnóstico: cualquier trabajo importante gana con una segunda lectura estructurada antes de salir. El costo es una hora; el defecto evitado suele valer días.",
+                "¿Qué entrega tuya sale sin ninguna segunda mirada, y por qué?"
               ],
               [
-                "Estrategias y técnicas de ajuste de código (cap. 25–26)",
+                "Pruebas del desarrollador",
                 "",
-                "Optimizar con medición, no con corazonada: perfil primero, cuello de botella real después, y el catálogo de técnicas —lógica, bucles, datos, expresiones— con el aviso de que el código rápido e ilegible suele ser deuda disfrazada de virtud.",
-                "Sin medir, la optimización es superstición con costo de legibilidad.",
-                "Mide dónde va realmente el tiempo antes de la próxima optimización y guarda el número.",
-                "¿Qué optimización tuya se hizo sin medición y cobró legibilidad?"
+                "Probar el propio código con método: casos de frontera, clases de equivalencia, datos malos y la disciplina de escribir la prueba pensando en romper, no en confirmar. McConnell también delimita lo que la prueba del desarrollador no alcanza.",
+                "Una buena prueba intenta romper: confirmar el camino feliz es solo el comienzo de la conversación.",
+                "Revisar el propio trabajo preguntando “¿dónde falla esto?” — en la planilla, en el plan, en el presupuesto — encuentra el error mientras aún es barato. Quien solo confirma, lo descubre por el cliente.",
+                "En tu última entrega, ¿probaste para romper o solo para confirmar?"
+              ],
+              [
+                "Depuración",
+                "",
+                "Depurar como investigación: estabilizar el error, localizar la causa con método, corregir y verificar, en vez de cambiar cosas hasta que “funcione”. McConnell trata la depuración como habilidad central y desarma la conjetura aleatoria como estrategia.",
+                "Depurar es investigar con hipótesis: cambiar hasta que funcione cambia un defecto conocido por dos desconocidos.",
+                "Auto que falla, proceso que se traba, síntoma que vuelve: reproducir, aislar y probar hipótesis vale en cualquier diagnóstico. La conjetura en secuencia solo gasta tiempo y confianza.",
+                "¿Qué problema vienes “corrigiendo” por conjetura, sin haber reproducido nunca la causa?"
+              ],
+              [
+                "Refactorización",
+                "",
+                "Mejorar la estructura interna sin cambiar el comportamiento: cuándo refactorizar, qué señales lo piden y cómo hacerlo en pasos pequeños y seguros, con pruebas como red. McConnell posiciona la refactorización como mantenimiento continuo, no como proyecto heroico ocasional.",
+                "Refactorizar en pasos pequeños y frecuentes mantiene el código habitable; aplazar convierte la limpieza en demolición.",
+                "Organizar archivo, proceso o casa un poco cada semana evita la gran limpieza traumática. La estructura cuidada en dosis pequeñas es lo que mantiene cualquier sistema usable por años.",
+                "¿Qué estás aplazando limpiar hasta que se vuelva un proyecto grande y arriesgado?"
+              ],
+              [
+                "Estrategias de ajuste de desempeño",
+                "",
+                "Antes de optimizar: medir. El capítulo separa estrategia de táctica — dónde va realmente el tiempo, el principio de Pareto aplicado al código y por qué la optimización prematura cobra legibilidad sin entregar velocidad.",
+                "Optimiza donde apunta la medición, no donde sospecha la intuición.",
+                "Fila, costo, tiempo de atención: casi siempre pocos puntos concentran el problema. Medir antes de tocar evita gastar esfuerzo donde nada cambia.",
+                "¿Dónde estás optimizando por intuición, sin haber medido nunca?"
+              ],
+              [
+                "Técnicas de ajuste de desempeño",
+                "",
+                "El repertorio de microajustes — sacar trabajo del bucle, cambiar estructura de datos, evitar llamada cara — siempre con el aviso: técnica solo después de medir, y cada ganancia verificada, porque mucho “ajuste” empeora o no cambia nada.",
+                "Técnica de desempeño sin medición antes y después es superstición con sintaxis.",
+                "El atajo que promete ahorrar tiempo debe cronometrarse: en proceso, en ruta, en rutina. Sin antes y después, nadie sabe si el ajuste ayudó o solo complicó.",
+                "¿Qué “optimización” tuya nunca fue medida después de aplicada?"
               ],
               [
                 "Cómo el tamaño del programa afecta la construcción (cap. 27)",
@@ -16417,12 +18125,20 @@
                 "¿Tu proceso fue diseñado para el proyecto que tienes o para el que imaginas?"
               ],
               [
-                "Gestionando construcción e integración (cap. 28–29)",
+                "Gestionando la construcción",
                 "",
-                "Estimaciones, plazos, configuración e integración continua antes de que el nombre se volviera moda: integrar temprano y siempre, con construcciones diarias y prueba de humo, en vez del big bang final. El capítulo de gestión es el recordatorio de que la construcción también se gestiona.",
-                "Integrar tarde es descubrir todos los problemas el mismo día: el peor día.",
-                "Reduce el intervalo entre integraciones y mide cuántos conflictos aparecen cada vez.",
-                "¿Tu equipo integra en flujo o acumula para un día de pánico?"
+                "Gestionar a quien construye: estimaciones honestas, seguimiento sin microgestión y el papel del líder técnico en proteger foco y calidad. McConnell trata la gestión de la construcción como disciplina propia, con números sobre productividad y defectos.",
+                "La buena gestión protege el foco de quien construye y cobra calidad con evidencia, no con presión.",
+                "Equipo, obra, proyecto: estimación honesta y seguimiento leve rinden más que cobro diario. Quien gestiona por miedo recibe número bonito y defecto escondido.",
+                "¿Tus estimaciones son previsiones honestas o promesas para agradar?"
+              ],
+              [
+                "Integración",
+                "",
+                "Juntar las piezas: integración incremental, builds diarios y la estrategia de montar el sistema en rebanadas verificables en vez de una gran unión final. El capítulo muestra por qué el “big bang” de integración es donde los proyectos se atrasan de una vez.",
+                "Integrar temprano y en rebanadas convierte el gran riesgo final en problemas pequeños y semanales.",
+                "Evento, lanzamiento, obra: montar todo solo al final concentra el susto. Ensayar la unión de las partes en el camino es lo que vuelve aburrido el día final, en el buen sentido.",
+                "¿Dónde guarda tu proyecto una gran unión final sin ningún ensayo antes?"
               ],
               [
                 "Herramientas de programación (cap. 30)",
@@ -16433,12 +18149,44 @@
                 "¿Qué herramienta simple no ha construido tu equipo por falta de una tarde?"
               ],
               [
-                "Diseño visual, código autodocumentado y carácter personal (cap. 31–33)",
+                "Diseño y estilo",
                 "",
-                "El cierre junta forma y carácter: diseño visual que revela estructura, código que se explica, comentarios que agregan el porqué, y el capítulo final sobre el carácter del programador: humildad, curiosidad, honestidad intelectual y disciplina como ventajas técnicas reales.",
-                "El carácter es herramienta técnica: humildad y curiosidad atrapan errores que el orgullo esconde.",
-                "Elige un hábito de carácter para entrenar en el mes: admitir el error temprano, estudiar fuera de la burbuja, revisar el propio código.",
-                "¿Tu orgullo ya escondió un defecto que la humildad habría mostrado?"
+                "Formato como comunicación: indentación, espacios y alineación que revelan la estructura en vez de esconderla. McConnell defiende un estilo consistente — cualquiera de los buenos — porque el lector gasta atención en el contenido, no en descifrar la forma.",
+                "El estilo consistente es cortesía con el lector: la forma desaparece y el contenido aparece.",
+                "Documento, planilla, presentación: el estándar visual consistente hace que el lector confíe y encuentre rápido. Cada página en un formato cobra un peaje de atención.",
+                "¿Dónde está cobrando la inconsistencia de forma la atención que debería ir al contenido?"
+              ],
+              [
+                "Código autodocumentado",
+                "",
+                "El mejor comentario es el código que no lo necesita: nombres claros, estructura obvia y comentarios reservados para el porqué, no para el qué. McConnell cataloga cuándo comentar ayuda y cuándo solo repite — o miente sobre — el código.",
+                "Comenta la intención y el motivo; el código bien nombrado ya cuenta el mecanismo.",
+                "Una buena anotación en cualquier trabajo registra decisión y motivo, no repite lo obvio. Quien lee después necesita saber por qué fue así: el cómo está frente a él.",
+                "¿Tus anotaciones registran motivos o solo repiten lo que ya está visible?"
+              ],
+              [
+                "Carácter personal",
+                "",
+                "El capítulo más citado del libro: inteligencia y humildad, curiosidad, honestidad intelectual, comunicación y disciplina como fundamento técnico. McConnell argumenta que el carácter no es adorno moral: es lo que sostiene todas las técnicas anteriores cuando nadie está mirando.",
+                "La técnica sin carácter se vuelve atajo; el carácter es lo que mantiene la calidad cuando el plazo aprieta.",
+                "En cualquier profesión, la reputación nace de lo que la persona hace sin platea: admitir error, estudiar, cumplir lo combinado. La habilidad abre la puerta; el carácter decide si sigue abierta.",
+                "¿Qué hábito tuyo sostiene la calidad cuando nadie está mirando?"
+              ],
+              [
+                "Temas de la artesanía de software",
+                "",
+                "El cierre conceptual amarra los temas que atraviesan el libro: atacar la complejidad, elegir el proceso, escribir para personas, programar en el lenguaje y no solo con él, y usar convenciones como herramienta. Es el mapa para releer los capítulos anteriores como un todo.",
+                "La artesanía es un conjunto de temas recurrentes, no una lista de trucos: la complejidad es el enemigo común.",
+                "Revisitar los temas del propio oficio — lo que siempre vuelve, donde siempre duele — convierte experiencia suelta en método. Quien nombra los temas reconoce el problema nuevo como variación del antiguo.",
+                "¿Cuáles son los tres temas que siempre vuelven en tu trabajo?"
+              ],
+              [
+                "Dónde encontrar más información",
+                "",
+                "McConnell cierra el libro apuntando fuera de él: bibliografía comentada por tema para quien quiere profundizar cada capítulo. El gesto es coherente con la tesis de la artesanía: el libro es un mapa de estudio continuo, no un punto final.",
+                "Un buen libro termina indicando el siguiente: aprender el oficio es una estantería, no un volumen.",
+                "Arma tu sendero de lectura por tema, con el próximo paso siempre nombrado. Quien sabe dónde profundizar no depende de algoritmo ni de moda para seguir creciendo.",
+                "¿Cuál es el próximo libro de tu sendero, y por qué él, ahora?"
               ]
             ],
             "lessons": [
@@ -16465,7 +18213,8 @@
             "parts": [
               "The tar pit and Brooks's law",
               "Communication, documentation and the pilot",
-              "Tools, the whole and the silver bullet"
+              "Tools, the whole and the silver bullet",
+              "Anniversary edition: twenty years later"
             ],
             "chapters": [
               [
@@ -16595,6 +18344,30 @@
                 "A new tool attacks the accidental; the essence still demands thought.",
                 "Before adopting the next miracle tool, name the essential difficulty it does not solve.",
                 "Which silver bullet is your team waiting for to avoid facing the real problem?"
+              ],
+              [
+                "",
+                "",
+                "Ten years after the famous essay, Brooks answers critics and revisits his own prediction: object-oriented programming and reuse helped, but as brass bullets, not silver. The distinction between essential and accidental difficulty still stands — and productivity follows quality, not the reverse.",
+                "New tools attack the accidental; the essential — deciding what to build — still charges thinking.",
+                "Every technology wave promises the silver bullet of the moment. The chapter teaches asking, of each promise, which difficulty it truly removes and which it merely moves.",
+                "Which current promise are you treating as a silver bullet without separating the essential from the accidental?"
+              ],
+              [
+                "",
+                "",
+                "Brooks condenses each original chapter into bare propositions, stripped of argument, and invites the reader to judge them one by one. The book becomes a list of testable theses: conceptual integrity, the second-system effect, plan to throw one away — each awaiting confirmation or refutation from practice.",
+                "A mature idea accepts becoming a short proposition and being tested against other people's experience.",
+                "The exercise works in any field: summarize what you believe in short sentences and deliberately look for the case that knocks them down. Whoever cannot state the thesis has not tested it yet.",
+                "What are your five professional propositions — and which one have you never really tested?"
+              ],
+              [
+                "",
+                "",
+                "The updating essay revisits the theses with two decades of industry behind it: conceptual integrity remains central, the waterfall model should yield to incremental growth, off-the-shelf packages changed the game and people are still almost everything. Brooks also records the biggest surprise: millions of computers and a whole shrink-wrapped software industry.",
+                "Revisiting your own theses in public, correcting what time knocked down, is part of the work — not weakness.",
+                "Projects, careers and companies gain from periodically reviewing their premises: what was true in the original context may have become an expensive habit. The chapter is a model of how to do that review without vanity.",
+                "Which premise of yours, from years ago, do you still obey without ever revisiting it?"
               ]
             ],
             "lessons": [
@@ -16619,7 +18392,8 @@
             "parts": [
               "El pozo de alquitrán y la ley de Brooks",
               "Comunicación, documentación y el piloto",
-              "Herramientas, el todo y la bala de plata"
+              "Herramientas, el todo y la bala de plata",
+              "Edición de aniversario: veinte años después"
             ],
             "chapters": [
               [
@@ -16749,6 +18523,30 @@
                 "La herramienta nueva ataca lo accidental; la esencia sigue pidiendo pensamiento.",
                 "Antes de adoptar la próxima herramienta milagrosa, nombra la dificultad esencial que no resuelve.",
                 "¿Qué bala de plata está esperando tu equipo para no enfrentar el problema real?"
+              ],
+              [
+                "“Sin bala de plata” revisitado",
+                "",
+                "Diez años después del ensayo famoso, Brooks responde a los críticos y revisa su propia predicción: la programación orientada a objetos y la reutilización ayudaron, pero como balas de latón, no de plata. La distinción entre dificultad esencial y accidental sigue en pie, y la productividad sigue a la calidad, no al revés.",
+                "La herramienta nueva ataca lo accidental; lo esencial — decidir qué construir — sigue cobrando pensamiento.",
+                "Cada ola tecnológica promete la bala de plata del momento. El capítulo enseña a preguntar, de cada promesa, qué dificultad elimina de verdad y cuál solo desplaza.",
+                "¿Qué promesa actual estás tratando como bala de plata sin separar lo esencial de lo accidental?"
+              ],
+              [
+                "Proposiciones del libro: ¿verdaderas o falsas?",
+                "",
+                "Brooks condensa cada capítulo original en proposiciones desnudas, sin la argumentación, e invita al lector a juzgarlas una a una. El libro se convierte en lista de tesis comprobables: integridad conceptual, efecto del segundo sistema, planear tirar uno — cada una esperando confirmación o refutación de la práctica.",
+                "Una idea madura acepta volverse proposición corta y ser probada contra la experiencia ajena.",
+                "El ejercicio sirve en cualquier área: resumir lo que crees en frases cortas y buscar, a propósito, el caso que las derriba. Quien no puede enunciar la tesis aún no la probó.",
+                "¿Cuáles son tus cinco proposiciones profesionales, y cuál nunca probaste de verdad?"
+              ],
+              [
+                "El libro veinte años después",
+                "",
+                "El ensayo de actualización revisa las tesis con dos décadas de industria a cuestas: la integridad conceptual sigue central, el modelo cascada debe ceder al crecimiento incremental, los paquetes listos cambiaron el juego y las personas siguen siendo casi todo. Brooks también registra la sorpresa mayor: millones de computadoras y una industria entera de software de estantería.",
+                "Revisitar las propias tesis en público, corrigiendo lo que el tiempo derribó, es parte del trabajo, no debilidad.",
+                "Proyectos, carreras y empresas ganan con la revisión periódica de las premisas: lo que era verdad en el contexto original puede haberse vuelto hábito caro. El capítulo es un modelo de cómo hacer esa revisión sin vanidad.",
+                "¿Qué premisa tuya, de años atrás, sigues obedeciendo sin haberla revisitado nunca?"
               ]
             ],
             "lessons": [
@@ -16773,9 +18571,12 @@
               "In the club we read it as the “why this architecture” book: for whoever must defend a decision with argument, not taste. It is dense and demands active reading, with your own system beside you. We grouped the chapters into thematic units covering introduction, attributes, tactics, documentation, evaluation and the architect's role in the organization."
             ],
             "parts": [
-              "What architecture is and what it delivers",
-              "Tactics by quality attribute",
-              "Documenting, evaluating and reconstructing"
+              "Part I · Introduction",
+              "Part II · Quality Attributes",
+              "Part III · Architectural Solutions",
+              "Part IV · Scalable Architecture Practices",
+              "Part V · Architecture and the Organization",
+              "Part VI · Conclusions"
             ],
             "chapters": [
               [
@@ -16813,6 +18614,22 @@
               [
                 "",
                 "",
+                "The 4th edition recognizes deployment as a first-class quality attribute: how easy, fast and safe it is to put a change into production — and take it out. Pipeline, automation and design for continuous deployment become architecture decisions, not operations ones.",
+                "If deploying hurts, the architecture is charging: easy deployment is designed, not improvised.",
+                "Publishing a fix, updating a registry, changing a rule: the cheaper and more reversible the step, the more often it can be taken safely. Fear of publishing is a design symptom.",
+                "What makes publishing a change scary in your system — and is that design or habit?"
+              ],
+              [
+                "",
+                "",
+                "Software also consumes energy — in the data center, on the user's device and in the battery that runs out. The chapter treats energy efficiency as a measurable attribute, with design tactics that reduce unnecessary work without sacrificing the service.",
+                "Wasted work is wasted energy: efficiency starts with not doing what is not needed.",
+                "A query scanning everything, a process waking for nothing, a screen reloading endlessly: each waste charges in bill, battery and carbon. Measuring consumption reveals where the design is loose.",
+                "Where does your system work for nothing, spending energy nobody asked for?"
+              ],
+              [
+                "",
+                "",
                 "Interoperating is exchanging information and using it: syntax, semantics and protocol must agree. Tactics range from standard formats to translation layers and service discovery — the chapter speaking to every integration that broke over a field with the same name and another meaning.",
                 "Same name, another meaning: integration breaks on semantics, not format.",
                 "Check an integrated field with the other side: do name, unit, time zone and meaning match?",
@@ -16837,6 +18654,14 @@
               [
                 "",
                 "",
+                "Safety is not causing harm: the attribute of systems controlling the physical world — transport, health, industry. The chapter separates safety from security and presents tactics like redundancy, monitoring and safe states when something fails.",
+                "When software touches the physical world, failing safely is a requirement, not a bonus.",
+                "Medical equipment, vehicle, industrial process: the design must decide beforehand what each failure's safe state is. Improvising that during the incident is too late.",
+                "If your system fails at the worst moment, does it fall to a safe or a dangerous state?"
+              ],
+              [
+                "",
+                "",
                 "Security as an architecture attribute: resist, detect, recover from and react to attacks, with tactics of authentication, authorization, confidentiality, integrity and auditing. The chapter treats threat as a design scenario, not an end-of-project checklist.",
                 "Security designed later is a patch; designed together, it is architecture.",
                 "Write an attack scenario against your system and the designed response to it.",
@@ -16845,18 +18670,74 @@
               [
                 "",
                 "",
-                "Testability is the cost of revealing defects: observability, controllability, fault isolation. Usability is the cost of using well: learning, efficiency, error prevention. Both attributes show architecture also serves whoever tests and whoever uses, not only whoever builds.",
-                "A hard-to-test system hides defects; a hard-to-use one hides value.",
-                "Measure how long reproducing a typical defect takes in your test environment.",
-                "Was your system designed to be tested and used, or only to be built?"
+                "Testability is the ease of demonstrating, by testing, that the system does what it should: observability, state control and boundaries that allow isolating parts. Architecture that does not let itself be tested charges every change with fear.",
+                "A testable system is designed: whoever does not foresee testing in the architecture pays the bill in maintenance.",
+                "A process that can only be checked at the end, whole, hides the defect until it gets expensive. Checkpoints along the way are design, not bureaucracy.",
+                "Where can your system only be checked at the end, when fixing is already expensive?"
               ],
               [
                 "",
                 "",
-                "Documenting is choosing views: module, component-and-connector, allocation — each answers different questions from different stakeholders. The chapter teaches documenting enough to decide and build, without turning documentation into a second system to maintain.",
-                "One view alone does not tell the system: each stakeholder needs their question answered.",
-                "Draw two views of your system: modules at rest and components running.",
-                "Who, exactly, does your single diagram answer?"
+                "Usability is also architecture: undo, cancel, resume, learn without a manual — each of these qualities demands structural support, not just a pretty screen. The chapter shows the tactics behind the experience that looks simple.",
+                "Simple experience outside demands design inside: undo and resume are architecture decisions.",
+                "Users forgive a missing feature more easily than an irreversible error. Allowing undo, saving drafts and resuming where they stopped is respect designed into the system.",
+                "Which of your user's errors today has no way back — and should?"
+              ],
+              [
+                "",
+                "",
+                "Not every attribute deserves a chapter, but all deserve method: the chapter teaches treating new attributes — auditability, portability, whatever the context asks — with the same rigor of scenario, tactic and measurement used in the classics.",
+                "An attribute without scenario and measure is a wish; with both, it becomes an architecture requirement.",
+                "When a new demand appears — accessibility, privacy, cost — translate it into a concrete scenario and a trackable number before promising. That is how a wish becomes design.",
+                "Which new demand did you promise without turning it into scenario and measure?"
+              ],
+              [
+                "",
+                "",
+                "Interface is contract: the chapter treats interface design, evolution and documentation as a central architectural decision, because interfaces are where systems couple — and where one side's change breaks the other.",
+                "A well-designed interface is a boundary protecting both sides from each other's change.",
+                "Between teams, companies and systems, what is agreed at the boundary is worth more than each side's implementation. A clear, versioned contract keeps each improvement from becoming someone else's breakage.",
+                "Which of your boundaries changes without warning whoever depends on it?"
+              ],
+              [
+                "",
+                "",
+                "Virtualizing is interposing a layer pretending to be the real resource — machine, network, storage — gaining isolation, portability and elasticity at the cost of one indirection. The chapter maps where that trade pays off.",
+                "Well-placed indirection buys freedom to move, isolate and scale; badly placed, it only charges a toll.",
+                "An environment that can be recreated identically anywhere — room, branch, cloud — reduces “it works on my machine”. Standardizing the environment is virtualizing the excuse.",
+                "How much of your problem is a different environment in each place?"
+              ],
+              [
+                "",
+                "",
+                "The cloud changes architecture's premises: elastic resources, failure as routine and cost per use. The chapter translates classic attributes to this terrain — availability, scale and economy designed assuming individual pieces will fail.",
+                "In the cloud, piece failure is routine: good architecture is the one still standing with pieces falling.",
+                "A service depending on a single point — server, person, supplier — inherits its fragility. Designing assuming failure turns scare into procedure.",
+                "What is the single point whose failure brings down your whole service?"
+              ],
+              [
+                "",
+                "",
+                "The phone imposes its own constraints: battery, unstable network, small screen, sensors and constant interruption. The chapter shows how these constraints become architecture decisions — what stays on the device, what goes to the cloud and what happens offline.",
+                "Designing for mobile is designing for interruption: connection and attention come and go.",
+                "Whoever uses it on the bus, on the street, between tasks, needs to resume where they stopped and not lose what they did without signal. A system assuming continuous attention and perfect network excludes real life.",
+                "Does your service work offline and with chopped attention — like its users' lives?"
+              ],
+              [
+                "",
+                "",
+                "Not every requirement shapes architecture: the chapter teaches mining, among hundreds of requests, the few that truly decide structure — the ASRs — and recording them as scenarios the design must satisfy.",
+                "Architecture is decided by few critical requirements: finding them is half the architect's work.",
+                "In any project, few requests truly shape the solution; the rest is adjustable detail. Separating the structural from the decorative avoids spending energy where nothing is decided.",
+                "What are the three requirements that truly shape your project — and can you name them?"
+              ],
+              [
+                "",
+                "",
+                "The ADD method (Attribute-Driven Design) in steps: start from significant requirements, choose tactics and patterns satisfying them, decompose and repeat. Designing becomes a repeatable process instead of experienced-architect inspiration.",
+                "Good design is iterative and attribute-driven: each decision answers a named requirement.",
+                "Deciding in short rounds, checking each choice against the requirement that asked for it, avoids the grand perfect design that collapses on first contact with reality.",
+                "Do your design decisions answer named requirements — or disguised preferences?"
               ],
               [
                 "",
@@ -16869,10 +18750,42 @@
               [
                 "",
                 "",
-                "The closing covers reconstructing legacy systems' architecture from code, designing product lines sharing a core and the architect's role in the organization: technical leadership, communication and responsibility for decisions crossing teams and years.",
-                "An architect is not a diagram drawer: they own the decisions time collects on.",
-                "Reconstruct, from the code, the real dependency map of a legacy module.",
-                "Who answers, on your team, for decisions crossing years?"
+                "Documenting is choosing views: module, component-and-connector, allocation — each answers different questions from different stakeholders. The chapter teaches documenting enough to decide and build, without turning documentation into a second system to maintain.",
+                "One view alone does not tell the system: each stakeholder needs their question answered.",
+                "Draw two views of your system: modules at rest and components running.",
+                "Who, exactly, does your single diagram answer?"
+              ],
+              [
+                "",
+                "",
+                "Architecture debt is the future cost of postponed or badly made structural decisions: the chapter teaches diagnosing it, finding the hotspots where it charges interest and planning payment before it blocks the system's evolution.",
+                "Structural debt charges interest on every change: diagnosing and paying in doses is management, not luxury.",
+                "Patched process, duplicated registry, scattered rule: each old shortcut charges a toll on every new task. Mapping where it hurts and paying gradually returns speed.",
+                "Which old debt charges a toll on every new task of your team?"
+              ],
+              [
+                "",
+                "",
+                "The architect is not a distant draftsman: the chapter describes the role inside the project — negotiating requirements, guiding decisions, communicating trade-offs and staying responsible for the design as it becomes a system.",
+                "Architecture without presence in the project becomes an ignored document: the architect answers for the design to the end.",
+                "Whoever designs the solution must follow execution and adjust the design to the reality found. Delivering the plan and disappearing is how design loses to improvisation.",
+                "Who answers for your project's design after execution begins?"
+              ],
+              [
+                "",
+                "",
+                "How an organization knows whether it is good at architecture — and how it improves: the chapter treats competence as institutional capacity, with assessment, training and decision memory, instead of depending on a hero architect.",
+                "Competence living in one person is risk: a good institution turns individual knowledge into collective capacity.",
+                "When the specialist goes on vacation or leaves the company, what remains? Recording decisions, training successors and reviewing designs as a group is what keeps quality without depending on a hero.",
+                "If the key person left tomorrow, what could your team continue on its own?"
+              ],
+              [
+                "",
+                "",
+                "The close looks at quantum computing as the next architectural earthquake: new computation models, impact on cryptography and the lesson that attributes and tactics will need rethinking when the substrate changes.",
+                "When the substrate changes, architecture must be rethought — whoever only memorized tactics falls behind.",
+                "Every technological turn — cloud, mobile, AI — rewards whoever understands principles and punishes whoever only repeats recipes. Studying the future early is cheap; chasing it later, expensive.",
+                "Which substrate change are you ignoring because today it does not charge yet?"
               ]
             ],
             "lessons": [
@@ -16895,9 +18808,12 @@
               "En el club lo leemos como el libro del «por qué esta arquitectura»: para quien debe defender una decisión con argumento, no con gusto. Es denso y exige lectura activa, con el propio sistema al lado. Agrupamos los capítulos en unidades temáticas que cubren introducción, atributos, tácticas, documentación, evaluación y el papel del arquitecto en la organización."
             ],
             "parts": [
-              "Qué es la arquitectura y qué entrega",
-              "Tácticas por atributo de calidad",
-              "Documentar, evaluar y reconstruir"
+              "Parte I · Introducción",
+              "Parte II · Atributos de calidad",
+              "Parte III · Soluciones arquitectónicas",
+              "Parte IV · Prácticas escalables de arquitectura",
+              "Parte V · La arquitectura y la organización",
+              "Parte VI · Conclusiones"
             ],
             "chapters": [
               [
@@ -16933,6 +18849,22 @@
                 "¿Tu sistema fue diseñado para fallar bien o solo para funcionar bien?"
               ],
               [
+                "Implantabilidad (deployability)",
+                "",
+                "La 4ª edición reconoce la implantación como atributo de calidad de primera clase: cuán fácil, rápido y seguro es poner un cambio en producción, y sacarlo de ahí. Pipeline, automatización y diseño para despliegue continuo se vuelven decisión de arquitectura, no de operación.",
+                "Si implantar duele, la arquitectura está cobrando: el despliegue fácil se diseña, no se improvisa.",
+                "Publicar una corrección, actualizar un registro, cambiar una regla: cuanto más barato y reversible el paso, más veces puede darse con seguridad. El miedo a publicar es síntoma de diseño.",
+                "¿Qué vuelve aterrador publicar un cambio en tu sistema, y eso es diseño o hábito?"
+              ],
+              [
+                "Eficiencia energética",
+                "",
+                "El software también consume energía: en el centro de datos, en el aparato del usuario y en la batería que se acaba. El capítulo trata la eficiencia energética como atributo medible, con tácticas de diseño que reducen trabajo innecesario sin sacrificar el servicio.",
+                "Trabajo desperdiciado es energía desperdiciada: la eficiencia empieza por no hacer lo que no hace falta.",
+                "Consulta que barre todo, proceso que despierta en vano, pantalla que recarga sin parar: cada desperdicio cobra en cuenta, batería y carbono. Medir el consumo revela dónde el diseño está holgado.",
+                "¿Dónde trabaja tu sistema en vano, gastando energía que nadie pidió?"
+              ],
+              [
                 "Interoperabilidad",
                 "",
                 "Interoperar es intercambiar información y usarla: sintaxis, semántica y protocolo deben concordar. Las tácticas van de formatos estándar a capas de traducción y descubrimiento de servicios: el capítulo que conversa con toda integración que se rompió por un campo con el mismo nombre y otro significado.",
@@ -16957,6 +18889,14 @@
                 "¿Tu cuello de botella es cálculo o espera disfrazada de cálculo?"
               ],
               [
+                "Seguridad física (safety)",
+                "",
+                "Safety es no causar daño: el atributo de los sistemas que controlan el mundo físico — transporte, salud, industria. El capítulo separa safety de security y presenta tácticas como redundancia, monitoreo y estados seguros cuando algo falla.",
+                "Cuando el software toca el mundo físico, fallar con seguridad es requisito, no bono.",
+                "Equipo médico, vehículo, proceso industrial: el diseño debe decidir antes cuál es el estado seguro de cada fallo. Improvisar eso en el incidente es demasiado tarde.",
+                "Si tu sistema falla en el peor momento, ¿cae a un estado seguro o peligroso?"
+              ],
+              [
                 "Seguridad",
                 "",
                 "La seguridad como atributo de arquitectura: resistir, detectar, recuperarse y reaccionar a ataques, con tácticas de autenticación, autorización, confidencialidad, integridad y auditoría. El capítulo trata la amenaza como escenario de diseño, no como lista de fin de proyecto.",
@@ -16965,20 +18905,76 @@
                 "¿Tu sistema sabe detectar y reaccionar o solo intentar resistir?"
               ],
               [
-                "Testabilidad y usabilidad",
+                "Testabilidad",
                 "",
-                "La testabilidad es el costo de revelar defectos: observabilidad, controlabilidad, aislamiento de fallas. La usabilidad es el costo de usar bien: aprendizaje, eficiencia, prevención de error. Ambos atributos muestran que la arquitectura también sirve a quien prueba y a quien usa, no solo a quien construye.",
-                "El sistema difícil de probar esconde defectos; el difícil de usar esconde valor.",
-                "Mide cuánto tarda reproducir un defecto típico en tu ambiente de prueba.",
-                "¿Tu sistema fue diseñado para ser probado y usado, o solo para ser construido?"
+                "La testabilidad es la facilidad de demostrar, por prueba, que el sistema hace lo que debe: observabilidad, control de estado y fronteras que permiten aislar partes. La arquitectura que no se deja probar cobra cada cambio con miedo.",
+                "Un sistema comprobable se diseña: quien no prevé la prueba en la arquitectura paga la cuenta en el mantenimiento.",
+                "Un proceso que solo puede revisarse al final, entero, esconde el defecto hasta que se vuelve caro. Los puntos de revisión en el camino son diseño, no burocracia.",
+                "¿Dónde solo puede revisarse tu sistema al final, cuando corregir ya es caro?"
               ],
               [
-                "Documentando arquitecturas de software",
+                "Usabilidad",
                 "",
-                "Documentar es elegir vistas: módulo, componente-y-conector, asignación: cada una responde preguntas distintas de interesados distintos. El capítulo enseña a documentar lo suficiente para decidir y construir, sin convertir la documentación en un segundo sistema para mantener.",
-                "Una sola vista no cuenta el sistema: cada interesado necesita su pregunta respondida.",
-                "Dibuja dos vistas de tu sistema: módulos en reposo y componentes en ejecución.",
-                "¿A quién responde, exactamente, tu diagrama único?"
+                "La usabilidad también es arquitectura: deshacer, cancelar, retomar, aprender sin manual — cada una de estas cualidades exige soporte estructural, no solo una pantalla bonita. El capítulo muestra las tácticas detrás de la experiencia que parece simple.",
+                "La experiencia simple por fuera exige diseño por dentro: deshacer y retomar son decisiones de arquitectura.",
+                "Quien usa perdona una función que falta más fácil que un error sin vuelta. Permitir deshacer, guardar borrador y retomar donde paró es respeto diseñado en el sistema.",
+                "¿Qué error de tu usuario hoy no tiene vuelta, y debería tenerla?"
+              ],
+              [
+                "Trabajando con otros atributos de calidad",
+                "",
+                "No todo atributo merece un capítulo, pero todos merecen método: el capítulo enseña a tratar atributos nuevos — auditabilidad, portabilidad, lo que el contexto pida — con el mismo rigor de escenario, táctica y medición usado en los clásicos.",
+                "Atributo sin escenario y sin medida es deseo; con ambos, se vuelve requisito de arquitectura.",
+                "Cuando surja una exigencia nueva — accesibilidad, privacidad, costo — tradúcela en escenario concreto y número seguible antes de prometer. Así el deseo se vuelve diseño.",
+                "¿Qué exigencia nueva prometiste sin convertirla en escenario y medida?"
+              ],
+              [
+                "Interfaces de software",
+                "",
+                "La interfaz es contrato: el capítulo trata el diseño, la evolución y la documentación de interfaces como decisión arquitectónica central, porque es en ellas donde los sistemas se acoplan, y donde el cambio de un lado rompe el otro.",
+                "Una interfaz bien diseñada es frontera que protege a ambos lados del cambio del otro.",
+                "Entre equipos, empresas y sistemas, lo combinado en la frontera vale más que la implementación de cada lado. Un contrato claro y versionado evita que cada mejora se vuelva ruptura ajena.",
+                "¿Qué frontera tuya cambia sin avisar a quien depende de ella?"
+              ],
+              [
+                "Virtualización",
+                "",
+                "Virtualizar es interponer una capa que finge ser el recurso real — máquina, red, almacenamiento — ganando aislamiento, portabilidad y elasticidad al costo de una indirección. El capítulo mapea dónde ese intercambio compensa.",
+                "La indirección bien puesta compra libertad de mover, aislar y escalar; mal puesta, solo cobra peaje.",
+                "Un ambiente que puede recrearse igual en cualquier lugar — sala, sucursal, nube — reduce el “en mi máquina funciona”. Estandarizar el ambiente es virtualizar la excusa.",
+                "¿Cuánto de tu problema es un ambiente distinto en cada lugar?"
+              ],
+              [
+                "La nube y la computación distribuida",
+                "",
+                "La nube cambia las premisas de la arquitectura: recurso elástico, fallo como rutina y costo por uso. El capítulo traduce atributos clásicos a este terreno: disponibilidad, escala y economía diseñadas asumiendo que piezas individuales van a fallar.",
+                "En la nube, el fallo de pieza es rutina: la buena arquitectura es la que sigue en pie con piezas cayendo.",
+                "Un servicio que depende de un único punto — servidor, persona, proveedor — hereda su fragilidad. Diseñar asumiendo fallo convierte el susto en procedimiento.",
+                "¿Cuál es el punto único cuyo fallo derriba tu servicio entero?"
+              ],
+              [
+                "Sistemas móviles",
+                "",
+                "El celular impone restricciones propias: batería, red inestable, pantalla pequeña, sensores e interrupción constante. El capítulo muestra cómo estas restricciones se vuelven decisiones de arquitectura: qué queda en el aparato, qué va a la nube y qué pasa sin conexión.",
+                "Diseñar para el móvil es diseñar para la interrupción: conexión y atención van y vuelven.",
+                "Quien lo usa en el autobús, en la calle, entre tareas, necesita retomar donde paró y no perder lo que hizo sin señal. Un sistema que asume atención continua y red perfecta excluye la vida real.",
+                "¿Tu servicio funciona sin conexión y con atención picada, como la vida de quien lo usa?"
+              ],
+              [
+                "Requisitos arquitectónicamente significativos",
+                "",
+                "No todo requisito moldea la arquitectura: el capítulo enseña a buscar, entre cientos de pedidos, los pocos que realmente deciden la estructura — los ASR — y a registrarlos como escenarios que el diseño debe satisfacer.",
+                "La arquitectura se decide por pocos requisitos críticos: encontrarlos es mitad del trabajo del arquitecto.",
+                "En cualquier proyecto, pocos pedidos moldean de verdad la solución; el resto es detalle ajustable. Separar lo estructural de lo decorativo evita gastar energía donde nada se decide.",
+                "¿Cuáles son los tres requisitos que realmente moldean tu proyecto, y sabes nombrarlos?"
+              ],
+              [
+                "Diseñando una arquitectura",
+                "",
+                "El método ADD (Attribute-Driven Design) en pasos: partir de los requisitos significativos, elegir tácticas y patrones que los satisfacen, descomponer y repetir. Diseñar se vuelve proceso repetible en vez de inspiración de arquitecto experimentado.",
+                "El buen diseño es iterativo y guiado por los atributos: cada decisión responde a un requisito nombrado.",
+                "Decidir en rondas cortas, revisando cada elección contra el requisito que la pidió, evita el gran diseño perfecto que se derrumba en el primer contacto con la realidad.",
+                "¿Tus decisiones de diseño responden a requisitos nombrados, o a preferencias disfrazadas?"
               ],
               [
                 "Evaluación de arquitectura",
@@ -16989,12 +18985,44 @@
                 "¿Qué trade-off de tu arquitectura nadie dijo nunca en voz alta?"
               ],
               [
-                "Reconstrucción, líneas de producto y el arquitecto",
+                "Documentando arquitecturas de software",
                 "",
-                "El cierre cubre reconstruir la arquitectura de sistemas heredados desde el código, diseñar líneas de producto que comparten núcleo y el papel del arquitecto en la organización: liderazgo técnico, comunicación y responsabilidad por decisiones que atraviesan equipos y años.",
-                "El arquitecto no es dibujante de diagramas: es dueño de las decisiones que el tiempo cobra.",
-                "Reconstruye, desde el código, el mapa real de dependencias de un módulo heredado.",
-                "¿Quién responde, en tu equipo, por las decisiones que atraviesan años?"
+                "Documentar es elegir vistas: módulo, componente-y-conector, asignación: cada una responde preguntas distintas de interesados distintos. El capítulo enseña a documentar lo suficiente para decidir y construir, sin convertir la documentación en un segundo sistema para mantener.",
+                "Una sola vista no cuenta el sistema: cada interesado necesita su pregunta respondida.",
+                "Dibuja dos vistas de tu sistema: módulos en reposo y componentes en ejecución.",
+                "¿A quién responde, exactamente, tu diagrama único?"
+              ],
+              [
+                "Gestionando la deuda de arquitectura",
+                "",
+                "La deuda de arquitectura es el costo futuro de las decisiones estructurales aplazadas o mal tomadas: el capítulo enseña a diagnosticarla, hallar los puntos calientes donde cobra intereses y planear el pago antes de que trabe la evolución del sistema.",
+                "La deuda estructural cobra intereses en cada cambio: diagnosticar y pagar en dosis es gestión, no lujo.",
+                "Proceso remendado, registro duplicado, regla esparcida: cada atajo antiguo cobra un peaje en toda tarea nueva. Mapear dónde duele y pagar de a poco devuelve velocidad.",
+                "¿Qué deuda antigua cobra peaje de toda tarea nueva de tu equipo?"
+              ],
+              [
+                "El papel del arquitecto en los proyectos",
+                "",
+                "El arquitecto no es un dibujante distante: el capítulo describe el papel dentro del proyecto — negociar requisitos, guiar decisiones, comunicar trade-offs y seguir responsable del diseño mientras se vuelve sistema.",
+                "La arquitectura sin presencia en el proyecto se vuelve documento ignorado: el arquitecto responde por el diseño hasta el fin.",
+                "Quien diseña la solución debe acompañar la ejecución y ajustar el diseño a la realidad encontrada. Entregar el plan y desaparecer es como el diseño pierde contra la improvisación.",
+                "¿Quién responde por el diseño de tu proyecto después de que empieza la ejecución?"
+              ],
+              [
+                "Competencia en arquitectura",
+                "",
+                "Cómo una organización sabe si es buena en arquitectura, y cómo mejora: el capítulo trata la competencia como capacidad institucional, con evaluación, formación y memoria de las decisiones, en vez de depender de un arquitecto héroe.",
+                "La competencia que vive en una sola persona es riesgo: la buena institución convierte saber individual en capacidad colectiva.",
+                "Cuando el especialista sale de vacaciones o de la empresa, ¿qué queda? Registrar decisiones, formar sucesores y revisar diseños en grupo es lo que mantiene la calidad sin depender de héroe.",
+                "Si la persona clave saliera mañana, ¿qué sabría continuar tu equipo solo?"
+              ],
+              [
+                "Un vistazo al futuro: computación cuántica",
+                "",
+                "El cierre mira la computación cuántica como próximo terremoto arquitectónico: nuevos modelos de computación, impacto en criptografía y la lección de que atributos y tácticas deberán repensarse cuando cambie el sustrato.",
+                "Cuando cambia el sustrato, la arquitectura debe repensarse: quien solo memorizó tácticas queda atrás.",
+                "Cada giro tecnológico — nube, móvil, IA — premia a quien entiende principios y castiga a quien solo repite receta. Estudiar el futuro temprano es barato; correr detrás después, caro.",
+                "¿Qué cambio de sustrato estás ignorando porque hoy aún no cobra?"
               ]
             ],
             "lessons": [
@@ -17020,8 +19048,8 @@
             ],
             "parts": [
               "The narrative: design decisions",
-              "The catalogue: domain and data source",
-              "The catalogue: presentation, distribution and base"
+              "The catalog: domain and data source",
+              "The catalog: presentation, distribution and base"
             ],
             "chapters": [
               [
@@ -17051,18 +19079,42 @@
               [
                 "",
                 "",
-                "How to organize web presentation — controller, view, template — and when to truly distribute: Fowler is skeptical of premature distribution and shows each remote boundary's cost in latency, partial failure and operational complexity.",
-                "A remote boundary is not a method call: it is network, partial failure and latency.",
-                "Count a flow's remote boundaries and what happens when each fails.",
-                "Does your distribution solve a real problem, or only distribute complexity?"
+                "Fowler splits web presentation into two designs: Model View Controller, dividing screen, input and model, and Page Controller/Front Controller, organizing who receives each request. The lasting lesson is separating presentation from domain so the interface can change without dragging the rules along.",
+                "The screen is a volatile detail; business rules cannot live inside it.",
+                "Any new channel — app, partner, counter — reuses the domain if presentation is just a shell. When the rule lives on the screen, each new channel becomes a rewrite.",
+                "If a new channel appeared tomorrow, how many rules would you have to copy from the current screen?"
               ],
               [
                 "",
                 "",
-                "Long transactions, optimistic and pessimistic locking, where to keep session state and how to join decisions into a coherent design. The narrative's closing ties the trade-offs: each choice pushes complexity to a different place.",
-                "There is no cost-free design: there is conscious choice of where the cost lives.",
-                "Write your design's three central trade-offs and where each cost lives.",
-                "Were your design's costs chosen, or did they merely happen?"
+                "Two users editing the same record at once: Fowler presents optimistic and pessimistic locking as the two classic answers, with the cost of each — conflict detected late or waiting imposed early. The choice depends on how much real contention exists, not aesthetic preference.",
+                "Concurrency is designed by the probability of conflict and the cost of losing it.",
+                "Shared calendars, inventory, medical records: wherever two people can touch the same data, someone must decide what happens in the collision — before the collision decides for you.",
+                "Where does your system let two simultaneous edits silently overwrite each other?"
+              ],
+              [
+                "",
+                "",
+                "Where to keep what the user is doing between one request and the next: on the client, on the server or in the database. Each choice charges in scale, security and simplicity — and the stateless web pushes the design toward storing little and rebuilding the rest.",
+                "Session state is scale debt: store the minimum and know where it lives.",
+                "Carts, drafts and steps of a long registration must survive device changes and server crashes. Deciding where that state lives is deciding what the user can lose.",
+                "If the server crashes mid-process, what does your user lose — and was he warned?"
+              ],
+              [
+                "",
+                "",
+                "Distributing objects as if they were local is the trap Fowler dismantles: remote calls fail, take long and cost orders of magnitude more than local ones. The right strategy distributes coarse, few boundaries, with interfaces designed for the network — not fine objects scattered around.",
+                "The network is not a transparent detail: distributed boundaries are drawn coarse, explicit and failure-tolerant.",
+                "Between branches, partners and services, every call crossing the network must be worth the trip: bundle what travels together and assume the answer may not come back.",
+                "Which calls in your system cross the network as if it were free and infallible?"
+              ],
+              [
+                "",
+                "",
+                "The narrative's close assembles a complete example with the decisions from the previous chapters — layers, domain, mapping, presentation, concurrency and distribution — showing how patterns combine into a coherent design instead of living isolated in the catalog.",
+                "An isolated pattern is vocabulary; design is the coherent combination of decisions.",
+                "Before adopting the fashionable new piece, assemble the whole design on paper: where each responsibility lives and how the boundaries talk. The coherence of the whole is worth more than the elegance of each part.",
+                "Does your system's design fit on one page that someone else can understand?"
               ],
               [
                 "",
@@ -17195,20 +19247,44 @@
                 "¿Quién manda en tu diseño: el modelo de objetos o el esquema de la base?"
               ],
               [
-                "Presentación web y distribución",
+                "Presentación web",
                 "",
-                "Cómo organizar la presentación web —controlador, vista, plantilla— y cuándo distribuir de verdad: Fowler es escéptico con la distribución prematura y muestra el costo de cada frontera remota en latencia, falla parcial y complejidad operativa.",
-                "La frontera remota no es llamada de método: es red, falla parcial y latencia.",
-                "Cuenta las fronteras remotas de un flujo tuyo y qué ocurre cuando cada una falla.",
-                "¿Tu distribución resuelve un problema real o solo distribuye la complejidad?"
+                "Fowler separa la presentación web en dos diseños: Model View Controller, que divide pantalla, entrada y modelo, y Page Controller/Front Controller, que organizan quién recibe cada petición. La lección duradera es separar presentación de dominio para que la interfaz pueda cambiar sin arrastrar las reglas.",
+                "La pantalla es un detalle volátil; la regla de negocio no puede vivir dentro de ella.",
+                "Cualquier canal nuevo — aplicación, socio, mostrador — reutiliza el dominio si la presentación es solo una cáscara. Cuando la regla vive en la pantalla, cada canal nuevo se vuelve una reescritura.",
+                "Si mañana surgiera un canal nuevo, ¿cuántas reglas tendrías que copiar de la pantalla actual?"
               ],
               [
-                "Concurrencia, estado de sesión y juntando todo",
+                "Concurrencia",
                 "",
-                "Transacciones largas, bloqueos optimistas y pesimistas, dónde guardar el estado de sesión y cómo juntar las decisiones en un diseño coherente. El cierre de la narrativa ata los trade-offs: cada elección empuja la complejidad a un lugar distinto.",
-                "No existe diseño sin costo: existe elección consciente de dónde vive el costo.",
-                "Escribe los tres trade-offs centrales de tu diseño y dónde vive cada costo.",
-                "¿Los costos de tu diseño fueron elegidos o simplemente ocurrieron?"
+                "Dos usuarios editando el mismo registro a la vez: Fowler presenta el bloqueo optimista y el pesimista como las dos respuestas clásicas, con el costo de cada una: conflicto detectado tarde o espera impuesta temprano. La elección depende de cuánta disputa real existe, no de preferencia estética.",
+                "La concurrencia se diseña por la probabilidad del conflicto y el costo de perderlo.",
+                "Agenda compartida, inventario, historia clínica: donde dos personas pueden tocar el mismo dato, alguien debe decidir qué pasa en el choque, antes de que el choque decida por ti.",
+                "¿Dónde deja tu sistema que dos ediciones simultáneas se sobrescriban en silencio?"
+              ],
+              [
+                "Estado de sesión",
+                "",
+                "Dónde guardar lo que el usuario está haciendo entre una petición y otra: en el cliente, en el servidor o en la base de datos. Cada elección cobra en escala, seguridad y simplicidad, y la web sin estado empuja el diseño a guardar poco y reconstruir el resto.",
+                "El estado de sesión es deuda de escala: guarda el mínimo y sabe dónde vive.",
+                "Carritos, borradores y pasos de un registro largo deben sobrevivir al cambio de aparato y a la caída de un servidor. Decidir dónde vive ese estado es decidir qué puede perder el usuario.",
+                "Si el servidor cae en medio del proceso, ¿qué pierde tu usuario, y fue avisado?"
+              ],
+              [
+                "Estrategias de distribución",
+                "",
+                "Distribuir objetos como si fueran locales es la trampa que Fowler desarma: las llamadas remotas fallan, demoran y cuestan órdenes de magnitud más que las locales. La estrategia correcta distribuye fronteras gruesas y pocas, con interfaces pensadas para la red, no objetos finos esparcidos.",
+                "La red no es un detalle transparente: la frontera distribuida se diseña gruesa, explícita y tolerante a fallos.",
+                "Entre sucursales, socios y servicios, cada llamada que cruza la red debe valer el viaje: junta lo que anda junto y asume que la respuesta puede no volver.",
+                "¿Qué llamadas de tu sistema cruzan la red como si fuera gratuita e infalible?"
+              ],
+              [
+                "Juntando todo",
+                "",
+                "El cierre de la narrativa monta un ejemplo completo con las decisiones de los capítulos anteriores — capas, dominio, mapeo, presentación, concurrencia y distribución — mostrando cómo los patrones se combinan en un diseño coherente en vez de vivir aislados en el catálogo.",
+                "El patrón aislado es vocabulario; el diseño es la combinación coherente de las decisiones.",
+                "Antes de adoptar la pieza nueva de moda, monta el diseño entero en papel: dónde vive cada responsabilidad y cómo conversan las fronteras. La coherencia del todo vale más que la elegancia de cada parte.",
+                "¿El diseño de tu sistema cabe en una página que otra persona entienda?"
               ],
               [
                 "Patrones de lógica de dominio",
@@ -17947,131 +20023,294 @@
               "In the club we grouped the chapters into the work's great parts for the commented reading, covering foundations, sorting, data structures, advanced design, graphs and selected topics. It is the study companion for whoever wants a solid base — and the antidote to memorizing solutions without understanding why."
             ],
             "parts": [
-              "Foundations and sorting",
-              "Data structures",
-              "Advanced design and graphs",
-              "Selected topics"
+              "Part I · Foundations",
+              "Part II · Sorting and Order Statistics",
+              "Part III · Data Structures",
+              "Part IV · Advanced Design and Analysis Techniques",
+              "Part V · Advanced Data Structures",
+              "Part VI · Graph Algorithms",
+              "Part VII · Selected Topics"
             ],
             "chapters": [
               [
                 "",
                 "",
-                "Why algorithms matter even with fast hardware, and the first complete study: insertion and merge sort, with worst-case analysis and the notation accompanying the whole book. Efficiency is the difference between feasible and impossible when input grows.",
-                "Fast hardware does not save a quadratic algorithm when input grows.",
-                "Estimate your main algorithm's time with ten times more data.",
-                "Does your system survive the success of having much more data?"
+                "CLRS opens defining an algorithm as a well-specified computational procedure and showing why efficiency is currency: with finite hardware, the difference between a quadratic and a logarithmic algorithm decides what is feasible. Sorting appears as the example problem running through the book.",
+                "Algorithm is technology: the choice of procedure decides what fits in time and budget.",
+                "Route, queue, schedule, registry search: the chosen procedure changes the cost of everything after. Before speeding up the machine, examine the method.",
+                "Which of your tasks is slow because of the method, not the tool?"
               ],
               [
                 "",
                 "",
-                "Asymptotic notation with rigor — O, Ω, Θ — and the method for solving recurrences, with the master theorem as a reliable shortcut. Divide and conquer appears as a design pattern: break, solve, combine, and analyze the combination's cost.",
-                "Asymptotic notation is a cost contract: it says how the algorithm ages.",
-                "Classify three of your routines by growth order and check with simple measurement.",
-                "Do you know how your routines age with input?"
+                "Insertion sort as the first complete algorithm: pseudocode, loop invariant proving correctness and cost analysis in worst and average cases. The chapter installs the book's ritual — specify, prove, analyze — and presents merge sort as a divide-and-conquer contrast.",
+                "Correctness is proven with invariants; cost is measured in worst and typical cases, not by guessing.",
+                "A procedure you repeat deserves the same question: what stays true at each step, and what does it cost in the worst case? Whoever answers that masters the process.",
+                "Which of your procedures have you never proven ends correctly — only hope?"
               ],
               [
                 "",
                 "",
-                "When input or algorithm involves chance, analysis changes: average case, indicators and algorithms using randomness to escape the worst case. The hiring problem illustrates thinking in expectation without losing rigor.",
-                "Well-used randomness turns the worst case into a rare case.",
-                "Identify where a random choice would protect your algorithm from adversarial inputs.",
-                "Does your algorithm have a worst case an adversary can force?"
+                "Asymptotic notation — O, Ω, Θ — as precise language for comparing algorithms ignoring constants and lower terms. The chapter teaches reading growth: it decides who wins when input gets large.",
+                "Constants impress in the small; growth decides in the large.",
+                "Cost growing with the square of size looks harmless until size doubles. Before scaling any operation, ask how cost grows with volume.",
+                "What in your operation gets four times more expensive when volume doubles?"
               ],
               [
                 "",
                 "",
-                "The comparison-sorting classics and their limits: heap as priority queue, quicksort and its analysis, and the proof that comparing has an n log n floor — until counting, radix and bucket sort escape using key structure.",
-                "A lower bound is also knowledge: knowing the impossible avoids hunting miracles.",
-                "Choose a case's sorting by key type, not habit.",
-                "Do you sort with the right algorithm for your keys, or the library default?"
+                "Recurrences and the master theorem: how to analyze algorithms that break the problem into subproblems, solve recursively and combine. Merge sort and Strassen's matrix multiplication show the gain of breaking well.",
+                "Breaking the problem in the right proportion turns quadratic cost into near-linear.",
+                "A big project divided into independent fronts, with planned combination, moves faster than monolithic effort. The secret is where to cut and how to join.",
+                "Which of your problems is being attacked whole, when it asked for division?"
               ],
               [
                 "",
                 "",
-                "Finding the k-th smallest without sorting everything: selection in expected linear time and the deterministic median-of-medians algorithm. The chapter teaches that answering the right question — only the median — costs less than solving the whole problem.",
-                "A smaller question deserves a smaller algorithm: do not sort everything to find one element.",
-                "Look for where your code sorts everything just to get the largest, smallest or median.",
-                "How many of your full sorts answer a small question?"
+                "When chance becomes a tool: average-case analysis assuming input distribution and algorithms that randomize decisions to escape the worst case. The hiring problem illustrates how probability changes the bill.",
+                "Randomizing the choice can turn the worst case from certainty into rarity.",
+                "Sample auditing, task rotation, order drawing: introducing controlled chance breaks patterns the adversary — or habit — exploited.",
+                "Where is your process's predictability being exploited against you?"
               ],
               [
                 "",
                 "",
-                "Stacks, queues, lists, rooted trees — and the hash table, the structure sustaining dictionaries in every language: hash function, chaining, open addressing and the average constant cost depending on good distribution.",
-                "A good hash spreads; a bad one concentrates and returns quadratic cost.",
-                "Check the key distribution of your hottest hash table.",
-                "Do your keys spread out, or pile into the same buckets?"
+                "The heap as a structure: a nearly complete tree stored in an array, with the property that the parent dominates the children. From it are born the priority queue and heapsort — in-place sorting in guaranteed n log n time.",
+                "A well-chosen structure delivers sorting and priority with the same piece.",
+                "An urgency-based service queue is a human heap: whoever is most urgent rises, without reordering everyone at each arrival. Dynamic priority asks for structure, not a rebuilt list.",
+                "Where do you reorder everything at each arrival, when a priority queue would do?"
               ],
               [
                 "",
                 "",
-                "Ordered search trees, their operations and the risk of degenerating into a list; the red-black tree solves it with color balancing and rotations, guaranteeing logarithmic height. It is the structure behind ordered maps and indexes.",
-                "An ordered structure without balancing becomes a disguised list.",
-                "Compare ordered map and hash for a search of yours needing order or range.",
-                "Does your search need order, range, or only equality?"
+                "Partition around a pivot and recurse on both sides: the most used sorting algorithm in practice, fast on average and fragile in the worst case — which the randomized version tames. The chapter analyzes both fates.",
+                "Quicksort wins by its small constant and loses when the pivot is predictable: randomize the pivot.",
+                "Splitting a group by its middle element and treating each half is a strategy appearing in search, negotiation and triage. The risk lives in repeated unbalanced splitting.",
+                "Do your problem splits usually come out balanced or skewed always to the same side?"
               ],
               [
                 "",
                 "",
-                "Storing extra information in nodes to answer new questions: order statistics, overlapping intervals. The chapter teaches augmenting a known structure instead of inventing one from scratch — structure engineering with cost proof.",
-                "Well-stored extra information turns an expensive question into a short walk.",
-                "Identify a repeated question an extra field in the structure would answer immediately.",
-                "Which question of yours is recomputed because the structure does not store the answer?"
+                "Counting sort, radix sort and bucket sort break the n log n limit by exploiting key structure instead of only comparing — and the lower-bound proof shows why comparison alone cannot pass it.",
+                "A lower bound holds for a model: change the model, change the bound.",
+                "When the game's rule imposes a ceiling, the exit usually lies in using information the rule ignored — category, range, format. Knowing the limit is the first step to legitimately bypass it.",
+                "Which ceiling do you accept without asking which model it belongs to?"
               ],
               [
                 "",
                 "",
-                "Overlapping subproblems and optimal substructure: dynamic programming stores answers to avoid recomputing; greedy chooses the local best when proof allows. Rod cutting, knapsack, Huffman — the chapter separating whoever recognizes structure from whoever brute-forces.",
-                "A repeated subproblem asks for memory; a local choice asks for proof it suffices.",
-                "Find a recursion of yours recomputing the same subproblem and store the answers.",
-                "Does your algorithm recompute what it already answered a thousand times?"
+                "Finding the k-th smallest without sorting everything: selection in expected linear time with random pivot and the deterministic median-of-medians algorithm, a theoretical worst-case linear guarantee.",
+                "To find the right element, sorting everything is waste: select directly.",
+                "Finding the median customer, the middle price, the typical case does not require classifying the whole universe. A precise question deserves a precise — and cheaper — method.",
+                "Where do you classify everything when you only needed one element?"
               ],
               [
                 "",
                 "",
-                "Average cost guaranteed over the sequence, B-trees for disk and disjoint sets with path compression: three ideas sustaining databases and graph algorithms. Amortized analysis teaches charging dearly now and then without breaking the budget.",
-                "A rare expensive operation can be cheap on average — if analysis proves it.",
-                "Identify an occasionally expensive operation in your system and its amortized cost.",
-                "Is your cost always high, or only now and then, with a good average?"
+                "Stacks, queues, linked lists and rooted trees: the basic vocabulary on which everything else builds, with pointers, sentinels and the discipline of representing structure clearly.",
+                "Well-mastered elementary structure is the alphabet: without it, the rest becomes improvisation.",
+                "Task stack, service queue, contact list: choosing the right structure for the access pattern decides the ease of everything after.",
+                "Is your access pattern stack, queue or search — and does the chosen structure match it?"
               ],
               [
                 "",
                 "",
-                "Breadth- and depth-first search, topological sorting, strongly connected components — and Kruskal's and Prim's minimum spanning trees. Graphs are the common language of networks, dependencies and maps; this block gives the vocabulary and first proven algorithms.",
-                "Dependency, network and map are graphs: whoever sees the graph sees the algorithm.",
-                "Model a dependency in your system as a graph and look for cycles.",
-                "Which problem of yours is a graph disguised as a task list?"
+                "Scattering keys through a table with a hash function and treating collisions by chaining or open addressing: average constant access, the trick behind dictionaries, caches and indexes. The chapter also shows collision attacks and the universal-hashing defense.",
+                "Hash trades order for speed: whoever needs ordered neighborhood should seek another structure.",
+                "Index, pigeonhole by initial, barcode: direct access by key spares scanning the whole file. The price is not knowing who the neighbor is.",
+                "Where do you scan the whole list to find what an index would deliver directly?"
               ],
               [
                 "",
                 "",
-                "Dijkstra, Bellman-Ford, Floyd-Warshall and maximum-flow algorithms with minimum cuts: the algorithmic heart of routes, networks and allocation. The chapter shows how one idea — relaxing edges — solves a whole family of problems.",
-                "Relaxing edges with method solves routes, costs and allocations.",
-                "Model a route or cost problem of yours as a weighted graph and name the algorithm.",
-                "Is your path problem being solved by heuristic without need?"
+                "The search property — left smaller, right larger — delivers search, insertion, minimum, successor and ordered traversal, all proportional to tree height. The chapter also exposes the heel: a degenerate tree becomes a list.",
+                "A search tree is as good as its height: without balance, it becomes a disguised queue.",
+                "Archive organized by ranges, decision org chart, catalog by category: tree structure speeds search while balanced — and degrades silently when one side weighs too much.",
+                "Which of your structures degraded because one side grew and nobody rebalanced?"
               ],
               [
                 "",
                 "",
-                "Parallelism with work and span analysis, matrix multiplication and linear programming with the simplex method: topics connecting algorithms with parallel computing and optimization. The common thread is modeling well before computing.",
-                "Parallelizing without analyzing work and span is just spending cores.",
-                "Separate, in a calculation of yours, total work from critical path.",
-                "Does your parallelism speed the critical path, or only the rest?"
+                "Coloring nodes red and black with rules guaranteeing logarithmic height: rotations and recolorings keep the tree balanced at each insertion and deletion. It is the structure behind ordered maps in real libraries.",
+                "Balance kept by local rule spares global rebuilding: small corrections, big guarantee.",
+                "A system correcting itself in small doses at each change needs no periodic big reform. A well-designed local rule keeps the whole healthy.",
+                "Where would a small, frequent correction avoid the big reform you keep postponing?"
               ],
               [
                 "",
                 "",
-                "FFT, modular arithmetic, RSA cryptography and Knuth-Morris-Pratt and Rabin-Karp string matching: the mathematics sustaining modern security and search, presented with the same proof discipline as the rest of the work.",
-                "Cryptography and fast search are born of well-applied mathematics, not tricks.",
-                "Check whether your text search uses a linear algorithm or repeated naive comparison.",
-                "Which part of your system depends on mathematics nobody on the team understands?"
+                "Enriching a known structure with extra information maintained at each operation: interval trees and dynamic order statistics show the method — choose the base, store the right data in each node and prove maintenance costs little.",
+                "A known structure plus one well-maintained datum becomes a new structure, without reinventing the base.",
+                "An existing registry gaining a calculated, maintained field — total, deadline, status — answers new questions without a new system. The secret is maintaining the field at each change.",
+                "Which new question would your registry answer with one more well-maintained field?"
               ],
               [
                 "",
                 "",
-                "The closing presents the limits: NP-complete problems, how to recognize them, prove membership in the class and answer with approximation algorithms with guarantees. Knowing the problem is intractable changes the conversation from “optimize more” to “approximate with a known bound”.",
-                "Recognizing the intractable is the first step to approximating with guarantee.",
-                "Classify a hard problem of yours: is it NP-complete disguised as a requirement?",
-                "Are you seeking an exact solution for a problem asking for honest approximation?"
+                "Overlapping subproblems and optimal substructure: storing each subproblem's answer in a table instead of recomputing it exponentially. Rod cutting, matrix multiplication and longest common subsequence show the method.",
+                "If the same subproblem returns, store the answer: memory is bought time.",
+                "A decision repeating with the same data — price, route, schedule — deserves a consultable table, not heroic recomputation. Recording what is solved separates experience from repetition.",
+                "Which calculation do you redo from zero every time, when you could store the answer?"
+              ],
+              [
+                "",
+                "",
+                "Always choosing the best local step can be globally optimal — when the problem has the greedy-choice property. Activity selection and Huffman codes show when greed works and how to prove it.",
+                "Greedy is only optimal with proof: without the right property, it is just haste with good fame.",
+                "Serving the fastest case first, closing the smallest task: sometimes it maximizes the total, sometimes it blocks the important. The difference lies in the problem's structure, not intention.",
+                "Where is your haste to close the easy blocking the important?"
+              ],
+              [
+                "",
+                "",
+                "An occasionally expensive operation can be cheap across the sequence: aggregate, accounting and potential methods prove the amortized cost of stacks, counters and dynamic tables that double in size.",
+                "Judge cost by the whole sequence, not by the most expensive isolated operation.",
+                "Occasional big maintenance, equipment purchase, renovation: real cost appears diluted in use over time. Whoever only looks at the peak decides wrong in both directions.",
+                "Which cost do you judge by the peak, ignoring the whole sequence?"
+              ],
+              [
+                "",
+                "",
+                "Wide, shallow trees designed for disk: each node holds many keys to minimize accesses, and that is how databases and file systems index billions of records.",
+                "Good structure respects the medium's cost: when access is expensive, bring a lot each time.",
+                "Physical archive, warehouse, library: when fetching is expensive, you organize to bring the most per trip. Design follows access cost.",
+                "Where do you make many small trips when one big one would do?"
+              ],
+              [
+                "",
+                "",
+                "Priority queues with nearly free decrease-key, at the cost of a complex, lazy structure that only organizes when needed. It is the piece speeding up Dijkstra and Prim in the finest analyses.",
+                "Well-designed laziness — postponing organization until needed — can be the optimization.",
+                "Tidying everything at each arrival costs; accumulating and organizing in batch, when the query asks, is usually cheaper. Not every order must be kept all the time.",
+                "What do you keep organized all the time, when organizing at use time would do?"
+              ],
+              [
+                "",
+                "",
+                "Exploiting the key universe's size to search in doubly logarithmic time: the recursive van Emde Boas structure shows how assumptions about keys buy speed comparison alone cannot reach.",
+                "Knowing the universe of possible answers is information that speeds the search.",
+                "A known value range — age, ZIP code, closed code — allows shortcuts generic search lacks. Mapping the universe before searching is half the method.",
+                "Which closed universe do you treat as if it were infinite?"
+              ],
+              [
+                "",
+                "",
+                "Union-find: maintaining groups that merge and asking, almost in constant time, whether two elements are already in the same group — with path compression and union by rank. It is Kruskal's gear and connectivity problems'.",
+                "Same-group membership questions deserve their own structure, not repeated search.",
+                "Merging classes, companies of the same group, people linked by kinship: quickly knowing whether two are already connected avoids rework and cycles. Group is also data.",
+                "Where do you rediscover connections a group structure would answer instantly?"
+              ],
+              [
+                "",
+                "",
+                "Breadth-first and depth-first search: the two fundamental traversals revealing distances, components, topological order and strongly connected components. Almost every graph algorithm starts here.",
+                "Breadth finds the nearest; depth explores the path: choose traversal by the question.",
+                "Contact network, task dependencies, street map: exploring by layers or by deep path answers different questions. Modeling as a graph is already half the solution.",
+                "Which of your problems is a graph disguised as a list?"
+              ],
+              [
+                "",
+                "",
+                "Connecting all points at minimum total cost: Kruskal, growing by cheap edges, and Prim, growing from one point — both sustained by the cut property.",
+                "Connecting everything at minimum is a problem with exact, fast solution: no guessing needed.",
+                "Branch network, piping, cabling: linking all points spending the minimum is a classic question with a classic method. Before budgeting by guess, model the graph.",
+                "Where do you connect points by intuition, without ever computing the minimum?"
+              ],
+              [
+                "",
+                "",
+                "Dijkstra for nonnegative weights, Bellman-Ford for negative weights and relaxation as the central idea: improving distance estimates until no edge can improve anything more.",
+                "Relaxing is improving the estimate until it stabilizes: much real optimization has this shape.",
+                "Route with tolls, deadline with dependencies, accumulated cost: starting from an estimate and improving by stretches, until nothing improves, is a method appearing in any serious planning.",
+                "Do your estimates improve by relaxation or stay frozen in the first version?"
+              ],
+              [
+                "",
+                "",
+                "Floyd-Warshall and Johnson: distances between all vertex pairs, with dynamic programming over intermediate vertices and reweighting to tame negative weights.",
+                "When the question is about all pairs, the answer is built once and consulted always.",
+                "Distance table between cities, deadlines between stages, costs between branches: precomputing the complete map pays when the query repeats. A ready map beats repeated calculation.",
+                "Which repeated query deserved a precomputed table?"
+              ],
+              [
+                "",
+                "",
+                "How much can flow from source to sink respecting capacities: Ford-Fulkerson, augmenting paths, minimum cuts and flow-cut duality — with applications from matching to allocation.",
+                "The system's bottleneck is a cut: find the minimum cut and you found where to invest.",
+                "Service capacity, process throughput, network bandwidth: the real limit lives in the narrowest cut, not the sum of parts. Widening outside the bottleneck does not change flow.",
+                "What is your process's minimum cut — and are you investing in it or outside it?"
+              ],
+              [
+                "",
+                "",
+                "Parallelism with a model: work and span measure the possible gain of dividing computation among processors, and greedy scheduling proves near-optimal.",
+                "Parallelizing only helps up to the sequential part's limit: measure work and critical path.",
+                "A bigger team does not always deliver faster: the part that can only be done in sequence rules the deadline. Before adding people, find the critical path.",
+                "Which sequential part limits the gain of adding more people to your project?"
+              ],
+              [
+                "",
+                "",
+                "Matrix multiplication, linear systems and inversion: the chapter connects linear algebra to algorithms, showing costs, numerical stability and why matrices are the language of graphs, data and machine learning.",
+                "Matrix is the language in which data, graphs and transformations talk.",
+                "Cost spreadsheet, distance table, grades per student: thinking in matrices reveals whole operations at once, instead of cell by cell. The right representation shortens reasoning.",
+                "Where do you operate cell by cell what a matrix view would solve at once?"
+              ],
+              [
+                "",
+                "",
+                "Optimizing a linear objective under linear constraints: standard form, simplex and duality — the tool behind resource allocation, diet, transport and half of operations research.",
+                "Scarce resource with clear objective is disguised linear programming: model and optimize.",
+                "Budget, team schedule, product mix: when everything is proportional and there is an objective, a calculable optimum exists. Deciding by guess what has an exact solution is waste.",
+                "Which of your allocations has clear objective and constraints — and is still decided by guess?"
+              ],
+              [
+                "",
+                "",
+                "Multiplying polynomials fast with the Fast Fourier Transform: evaluate at special points, multiply pointwise and interpolate back — the trick speeding signal processing and big-number multiplication.",
+                "Changing representation can turn an expensive operation cheap: evaluate, operate, return.",
+                "Converting the problem to the domain where it becomes simple — and returning with the answer — is a general strategy: budget in another currency, map at another scale, account in another base.",
+                "In which domain would your hard problem become simple?"
+              ],
+              [
+                "",
+                "",
+                "GCD, modular arithmetic, primality testing and RSA: number theory as modern cryptography's foundation, with efficient algorithms for what looked like pure mathematics.",
+                "Yesterday's “pure” mathematics is today's lock: foundations pay off unpredictably.",
+                "Studying bases without immediate application looks like luxury until it becomes the only exit. Whoever only learns the moment's tool is hostage to the next turn.",
+                "Which foundation do you postpone studying because it “has no use” — yet?"
+              ],
+              [
+                "",
+                "",
+                "Finding a pattern in text without rereading everything: automata, Knuth-Morris-Pratt and Rabin-Karp show how to preprocess the pattern to never go back in the text.",
+                "Preprocessing the question speeds every following search.",
+                "Looking for a term in a file, pattern in a report, name in a list: preparing the criterion once and scanning without backtracking separates professional search from manual hunting.",
+                "Which repeated search do you do with no preprocessing?"
+              ],
+              [
+                "",
+                "",
+                "Convex hull, intersecting segments and closest pair of points: geometric algorithms with sweeping and divide-and-conquer, base of maps, robotics and computer graphics.",
+                "Geometry becomes algorithm when the spatial question gains method and proof.",
+                "Land, route, coverage area, nearest point: a well-formulated spatial question has an exact method. Eyeballing what can be calculated is a source of expensive error.",
+                "Which spatial decision of yours is made by eye, when it could be calculated?"
+              ],
+              [
+                "",
+                "",
+                "The boundary of the tractable: P, NP, reductions and the complete problems for which nobody knows a fast algorithm — and probably none exists. Recognizing one saves years searching for the impossible.",
+                "Recognizing an intractable problem is liberation: stop seeking the optimum and design the approximation.",
+                "Perfect schedule, perfect route, perfect allocation: some problems have no optimal solution computable in useful time. Whoever recognizes this delivers the good; whoever does not, promises the impossible.",
+                "Which “perfect solution” do you chase that may be intractable by nature?"
+              ],
+              [
+                "",
+                "",
+                "When the optimum is intractable, guarantee a proven fraction of it: vertex cover, traveling salesman and scheduling with demonstrated approximation ratios — the good with certificate, instead of the unreachable perfect.",
+                "Approximation with proven guarantee is worth more than an optimum promised without deadline.",
+                "Delivering 90% of the ideal today, with known margin, is usually worth more than chasing 100% with no date. The margin's certificate is what makes the trade honest.",
+                "Where could you deliver the good with known margin, instead of waiting for the perfect?"
               ]
             ],
             "lessons": [
@@ -18094,131 +20333,294 @@
               "En el club agrupamos los capítulos en las grandes partes de la obra para la lectura comentada, cubriendo fundamentos, ordenación, estructuras de datos, diseño avanzado, grafos y temas seleccionados. Es el compañero de estudio de quien quiere base sólida y el antídoto contra memorizar soluciones sin entender el porqué."
             ],
             "parts": [
-              "Fundamentos y ordenación",
-              "Estructuras de datos",
-              "Diseño avanzado y grafos",
-              "Temas seleccionados"
+              "Parte I · Fundamentos",
+              "Parte II · Ordenación y estadísticas de orden",
+              "Parte III · Estructuras de datos",
+              "Parte IV · Diseño y análisis avanzados",
+              "Parte V · Estructuras de datos avanzadas",
+              "Parte VI · Algoritmos en grafos",
+              "Parte VII · Temas seleccionados"
             ],
             "chapters": [
               [
-                "El papel de los algoritmos y los primeros pasos",
+                "El papel de los algoritmos en la computación",
                 "",
-                "Por qué los algoritmos importan aun con hardware rápido, y el primer estudio completo: ordenación por inserción e intercalación, con análisis de peor caso y la notación que acompaña todo el libro. La eficiencia es la diferencia entre viable e imposible cuando la entrada crece.",
-                "El hardware rápido no salva el algoritmo cuadrático cuando la entrada crece.",
-                "Estima el tiempo de tu algoritmo principal con diez veces más datos.",
-                "¿Tu sistema sobrevive al éxito de tener muchos más datos?"
+                "El CLRS abre definiendo algoritmo como procedimiento computacional bien especificado y mostrando por qué la eficiencia es moneda: con hardware finito, la diferencia entre un algoritmo cuadrático y uno logarítmico decide qué es viable. La ordenación aparece como problema-ejemplo que atraviesa el libro.",
+                "El algoritmo es tecnología: la elección del procedimiento decide qué cabe en el tiempo y en el bolsillo.",
+                "Ruta, fila, escala, búsqueda en registro: el procedimiento elegido cambia el costo de todo lo que viene después. Antes de acelerar la máquina, examina el método.",
+                "¿Qué tarea tuya es lenta por el método, y no por la herramienta?"
               ],
               [
-                "Crecimiento de funciones y divide y vencerás",
+                "Primeros pasos",
                 "",
-                "Notación asintótica con rigor —O, Ω, Θ— y el método de resolver recurrencias, con el teorema maestro como atajo confiable. Dividir y vencer aparece como patrón de diseño: quebrar, resolver, combinar y analizar el costo de la combinación.",
-                "La notación asintótica es contrato de costo: dice cómo envejece el algoritmo.",
-                "Clasifica tres rutinas tuyas por el orden de crecimiento y verifica con medición simple.",
-                "¿Sabes cómo envejecen tus rutinas con la entrada?"
+                "Insertion sort como primer algoritmo completo: pseudocódigo, invariante de bucle probando corrección y análisis de costo en el peor caso y en el promedio. El capítulo instala el ritual del libro — especificar, probar, analizar — y presenta merge sort como contraste de división y conquista.",
+                "La corrección se prueba con invariante; el costo se mide en el peor caso y en el típico, no en la conjetura.",
+                "Un procedimiento que repites merece la misma pregunta: ¿qué permanece verdad en cada paso, y cuánto cuesta en el peor caso? Quien responde eso domina el proceso.",
+                "¿Qué procedimiento tuyo nunca probaste que termina bien, solo esperas?"
+              ],
+              [
+                "Crecimiento de funciones",
+                "",
+                "La notación asintótica — O, Ω, Θ — como lenguaje preciso para comparar algoritmos ignorando constantes y términos menores. El capítulo enseña a leer el crecimiento: es él quien decide quién vence cuando la entrada se vuelve grande.",
+                "La constante impresiona en lo pequeño; el crecimiento decide en lo grande.",
+                "El costo que crece con el cuadrado del tamaño parece inofensivo hasta que el tamaño se duplica. Antes de escalar cualquier operación, pregunta cómo crece el costo con el volumen.",
+                "¿Qué en tu operación se vuelve cuatro veces más caro cuando el volumen se duplica?"
+              ],
+              [
+                "División y conquista",
+                "",
+                "Recurrencias y el teorema maestro: cómo analizar algoritmos que rompen el problema en subproblemas, resuelven recursivamente y combinan. Merge sort y la multiplicación de matrices de Strassen muestran la ganancia de romper bien.",
+                "Romper el problema en la proporción correcta convierte costo cuadrático en casi lineal.",
+                "Un proyecto grande dividido en frentes independientes, con combinación planeada, anda más rápido que el esfuerzo monolítico. El secreto está en dónde cortar y cómo juntar.",
+                "¿Qué problema tuyo está siendo atacado entero, cuando pedía división?"
               ],
               [
                 "Análisis probabilístico y algoritmos aleatorizados",
                 "",
-                "Cuando la entrada o el algoritmo tienen azar, el análisis cambia: caso medio, indicadores y algoritmos que usan aleatoriedad para huir del peor caso. El problema de la contratación ilustra cómo pensar en expectativa sin perder rigor.",
-                "La aleatoriedad bien usada convierte el peor caso en caso raro.",
-                "Identifica dónde una elección aleatoria protegería tu algoritmo de entradas adversarias.",
-                "¿Tu algoritmo tiene un peor caso que un adversario puede forzar?"
+                "Cuando el azar se vuelve herramienta: análisis del caso promedio asumiendo distribución de la entrada y algoritmos que sortean decisiones para escapar del peor caso. El problema de la contratación ilustra cómo la probabilidad cambia la cuenta.",
+                "Aleatorizar la elección puede convertir el peor caso de certeza en rareza.",
+                "Auditoría por muestreo, rotación de tareas, sorteo de orden: introducir azar controlado rompe patrones que el adversario — o el hábito — explotaba.",
+                "¿Dónde está siendo explotada contra ti la previsibilidad de tu proceso?"
               ],
               [
-                "Heapsort, quicksort y ordenación en tiempo lineal",
+                "Heapsort (ordenación por heap)",
                 "",
-                "Los clásicos de la ordenación por comparación y sus límites: heap como cola de prioridad, quicksort y su análisis, y la prueba de que comparar tiene piso de n log n, hasta que counting, radix y bucket sort escapan usando la estructura de las claves.",
-                "El límite inferior también es conocimiento: saber lo imposible evita buscar el milagro.",
-                "Elige la ordenación de un caso tuyo por el tipo de clave, no por el hábito.",
-                "¿Ordenas con el algoritmo correcto para tus claves o con el estándar de la biblioteca?"
+                "El heap como estructura: árbol casi completo guardado en vector, con la propiedad de que el padre domina a los hijos. De ahí nacen la fila de prioridad y el heapsort: ordenación en el lugar, en tiempo n log n garantizado.",
+                "Una estructura bien elegida entrega ordenación y prioridad con la misma pieza.",
+                "La fila de atención por urgencia es un heap humano: quien es más urgente sube, sin reordenar a todo el mundo en cada llegada. La prioridad dinámica pide estructura, no lista rehecha.",
+                "¿Dónde reordenas todo en cada llegada, cuando bastaba una fila de prioridad?"
+              ],
+              [
+                "Quicksort (ordenación rápida)",
+                "",
+                "Particionar en torno a un pivote y recursar de ambos lados: el algoritmo de ordenación más usado en la práctica, rápido en promedio y frágil en el peor caso, que la versión aleatorizada domestica. El capítulo analiza ambos destinos.",
+                "Quicksort vence por la constante pequeña y pierde cuando el pivote es previsible: sortea el pivote.",
+                "Dividir un grupo por el elemento del medio y tratar cada mitad es estrategia que aparece en búsqueda, negociación y triaje. El riesgo vive en la división desequilibrada repetida.",
+                "¿Tus divisiones de problema suelen salir equilibradas o torcidas siempre para el mismo lado?"
+              ],
+              [
+                "Ordenación en tiempo lineal",
+                "",
+                "Counting sort, radix sort y bucket sort rompen el límite n log n al explotar la estructura de las claves en vez de solo compararlas, y la prueba del límite inferior muestra por qué la comparación sola no pasa de ahí.",
+                "El límite inferior vale para un modelo: cambia el modelo, cambia el límite.",
+                "Cuando la regla del juego impone un techo, la salida suele estar en usar información que la regla ignoraba: categoría, rango, formato. Conocer el límite es el primer paso para rodearlo legítimamente.",
+                "¿Qué techo aceptas sin preguntar a qué modelo pertenece?"
               ],
               [
                 "Medianas y estadísticas de orden",
                 "",
-                "Encontrar el k-ésimo menor sin ordenar todo: selección en tiempo lineal esperado y el algoritmo determinístico de la mediana de medianas. El capítulo enseña que responder la pregunta correcta —solo la mediana— cuesta menos que resolver todo el problema.",
-                "La pregunta menor merece algoritmo menor: no ordenes todo para hallar un elemento.",
-                "Busca dónde tu código ordena todo solo para tomar el mayor, el menor o la mediana.",
-                "¿Cuántas ordenaciones completas tuyas responden a una pregunta pequeña?"
+                "Hallar el k-ésimo menor sin ordenar todo: selección en tiempo lineal esperado con pivote aleatorio y el algoritmo determinístico de las medianas de las medianas, garantía teórica de tiempo lineal en el peor caso.",
+                "Para hallar el elemento correcto, ordenar todo es desperdicio: selecciona directo.",
+                "Hallar el cliente mediano, el precio del medio, el caso típico no exige clasificar el universo entero. Una pregunta precisa merece método preciso, y más barato.",
+                "¿Dónde clasificas todo cuando solo necesitabas un elemento?"
               ],
               [
-                "Estructuras elementales y tablas hash",
+                "Estructuras de datos elementales",
                 "",
-                "Pilas, colas, listas, árboles enraizados, y la tabla hash, la estructura que sostiene diccionarios en todo lenguaje: función de hash, encadenamiento, direccionamiento abierto y el costo medio constante que depende de buena distribución.",
-                "El buen hash reparte; el malo concentra y devuelve el costo cuadrático.",
-                "Verifica la distribución de claves de tu tabla hash más caliente.",
-                "¿Tus claves se reparten o se amontonan en los mismos cubos?"
+                "Pilas, filas, listas enlazadas y árboles enraizados: el vocabulario básico sobre el que todo lo demás se construye, con punteros, centinelas y la disciplina de representar estructura con claridad.",
+                "La estructura elemental bien dominada es el alfabeto: sin ella, el resto se vuelve improvisación.",
+                "Pila de tareas, fila de atención, lista de contactos: elegir la estructura correcta para el patrón de acceso decide la facilidad de todo lo que viene después.",
+                "¿Tu patrón de acceso es pila, fila o búsqueda, y la estructura elegida combina con él?"
               ],
               [
-                "Árboles de búsqueda binaria y rojinegros",
+                "Tablas hash",
                 "",
-                "Árbol de búsqueda ordenado, sus operaciones y el riesgo de degenerar en lista; el árbol rojinegro lo resuelve con balanceo por colores y rotaciones, garantizando altura logarítmica. Es la estructura detrás de mapas ordenados e índices.",
-                "La estructura ordenada sin balanceo se vuelve lista disfrazada.",
-                "Compara mapa ordenado y hash para una búsqueda tuya que necesita orden o rango.",
-                "¿Tu búsqueda necesita orden, rango o solo igualdad?"
+                "Esparcir claves por una tabla con función hash y tratar colisiones por encadenamiento o direccionamiento abierto: acceso promedio constante, el truco detrás de diccionarios, cachés e índices. El capítulo también muestra el ataque por colisión y la defensa con hash universal.",
+                "Hash cambia orden por velocidad: quien necesita vecindad ordenada debe buscar otra estructura.",
+                "Índice, casillero por inicial, código de barras: el acceso directo por la clave dispensa barrer el archivo entero. El precio es no saber quién es el vecino.",
+                "¿Dónde barres la lista entera para hallar lo que un índice entregaría directo?"
+              ],
+              [
+                "Árboles binarios de búsqueda",
+                "",
+                "La propiedad de búsqueda — izquierda menor, derecha mayor — entrega búsqueda, inserción, mínimo, sucesor y recorrido ordenado, todo proporcional a la altura del árbol. El capítulo también expone el talón: el árbol degenerado se vuelve lista.",
+                "El árbol de búsqueda es tan bueno como su altura: sin equilibrio, se vuelve fila disfrazada.",
+                "Archivo organizado por rangos, organigrama de decisión, catálogo por categoría: la estructura en árbol acelera la búsqueda mientras esté equilibrada, y se degrada en silencio cuando un lado pesa demasiado.",
+                "¿Qué estructura tuya se degradó porque un lado creció y nadie rebalanceó?"
+              ],
+              [
+                "Árboles rojinegros",
+                "",
+                "Colorear nodos de rojo y negro con reglas que garantizan altura logarítmica: rotaciones y recoloreos mantienen el árbol equilibrado en cada inserción y eliminación. Es la estructura detrás de mapas ordenados en bibliotecas reales.",
+                "El equilibrio mantenido por regla local dispensa reconstrucción global: pequeñas correcciones, garantía grande.",
+                "Un sistema que se corrige en dosis pequeñas en cada cambio no necesita gran reforma periódica. Una regla local bien diseñada mantiene el todo saludable.",
+                "¿Dónde evitaría una corrección pequeña y frecuente la gran reforma que aplazas?"
               ],
               [
                 "Aumentando estructuras de datos",
                 "",
-                "Guardar información extra en los nodos para responder preguntas nuevas: estadística de orden, intervalos solapados. El capítulo enseña el método de aumentar una estructura conocida en vez de inventar una desde cero: ingeniería de estructuras con prueba de costo.",
-                "La información extra bien guardada convierte la pregunta cara en paseo corto.",
-                "Identifica una pregunta repetida que un campo extra en la estructura respondería de inmediato.",
-                "¿Qué pregunta tuya se recalcula porque la estructura no guarda la respuesta?"
+                "Enriquecer una estructura conocida con información extra mantenida en cada operación: el árbol de intervalos y la estadística de orden dinámica muestran el método: elegir la base, guardar el dato correcto en cada nodo y probar que el mantenimiento cuesta poco.",
+                "Estructura conocida más un dato bien mantenido se vuelve estructura nueva, sin reinventar la base.",
+                "Un registro que ya existe ganando un campo calculado y mantenido — total, plazo, estado — responde preguntas nuevas sin sistema nuevo. El secreto es mantener el campo en cada cambio.",
+                "¿Qué pregunta nueva respondería tu registro con un campo más, bien mantenido?"
               ],
               [
-                "Programación dinámica y algoritmos voraces",
+                "Programación dinámica",
                 "",
-                "Subproblemas solapados y subestructura óptima: la programación dinámica guarda respuestas para no recalcular; el voraz elige lo mejor local cuando la prueba lo permite. Corte de barras, mochila, Huffman: el capítulo que separa quien reconoce estructura de quien usa fuerza bruta.",
-                "El subproblema repetido pide memoria; la elección local pide prueba de que basta.",
-                "Encuentra una recursión tuya que recalcula el mismo subproblema y guarda las respuestas.",
-                "¿Tu algoritmo recalcula lo que ya respondió mil veces?"
+                "Subproblemas superpuestos y subestructura óptima: guardar la respuesta de cada subproblema en tabla en vez de recalcularla exponencialmente. Corte de varillas, multiplicación de matrices y subsecuencia común más larga muestran el método.",
+                "Si el mismo subproblema vuelve, guarda la respuesta: la memoria es tiempo comprado.",
+                "Una decisión que se repite con los mismos datos — precio, ruta, escala — merece tabla consultable, no recálculo heroico. Registrar lo ya resuelto separa experiencia de repetición.",
+                "¿Qué cuenta rehaces desde cero cada vez, pudiendo guardar la respuesta?"
               ],
               [
-                "Análisis amortizado, árboles B y conjuntos disjuntos",
+                "Algoritmos golosos",
                 "",
-                "Costo medio garantizado a lo largo de la secuencia, árboles B para disco y conjuntos disjuntos con compresión de camino: tres ideas que sostienen bases de datos y algoritmos de grafos. El análisis amortizado enseña a cobrar caro de vez en cuando sin romper el presupuesto.",
-                "La operación cara rara puede ser barata en promedio, si el análisis lo prueba.",
-                "Identifica una operación ocasionalmente cara de tu sistema y su costo amortizado.",
-                "¿Tu costo es alto siempre o solo de vez en cuando, con buen promedio?"
+                "Elegir siempre el mejor paso local puede ser óptimo global, cuando el problema tiene la propiedad de la elección golosa. Selección de actividades y códigos de Huffman muestran cuándo la codicia funciona y cómo probarlo.",
+                "Lo goloso solo es óptimo con prueba: sin la propiedad correcta, es solo prisa con buena fama.",
+                "Atender primero el caso más rápido, cerrar la tarea menor: a veces maximiza el total, a veces bloquea lo importante. La diferencia está en la estructura del problema, no en la intención.",
+                "¿Dónde está bloqueando tu prisa de cerrar lo fácil lo importante?"
               ],
               [
-                "Algoritmos elementales de grafos y árboles de expansión mínima",
+                "Análisis amortizado",
                 "",
-                "Búsqueda en anchura y profundidad, ordenación topológica, componentes fuertemente conexos, y los árboles de expansión mínima de Kruskal y Prim. Los grafos son la lengua común de redes, dependencias y mapas; este bloque da el vocabulario y los primeros algoritmos probados.",
-                "Dependencia, red y mapa son grafos: quien ve el grafo ve el algoritmo.",
-                "Modela una dependencia de tu sistema como grafo y busca ciclos.",
-                "¿Qué problema tuyo es un grafo disfrazado de lista de tareas?"
+                "Una operación cara de vez en cuando puede salir barata en el promedio de la secuencia: métodos agregado, contable y del potencial prueban el costo amortizado de pilas, contadores y tablas dinámicas que se duplican.",
+                "Juzga el costo por la secuencia entera, no por la operación más cara aislada.",
+                "Mantenimiento grande ocasional, compra de equipo, reforma: el costo real aparece diluido en el uso a lo largo del tiempo. Quien solo mira el pico decide mal en ambos sentidos.",
+                "¿Qué costo juzgas por el pico, ignorando la secuencia entera?"
               ],
               [
-                "Caminos mínimos y flujo máximo",
+                "Árboles B",
                 "",
-                "Dijkstra, Bellman-Ford, Floyd-Warshall y los algoritmos de flujo máximo con cortes mínimos: el corazón algorítmico de rutas, redes y asignación. El capítulo muestra cómo una misma idea —relajar aristas— resuelve una familia entera de problemas.",
-                "Relajar aristas con método resuelve rutas, costos y asignaciones.",
-                "Modela un problema de ruta o costo tuyo como grafo ponderado y nombra el algoritmo.",
-                "¿Tu problema de camino se está resolviendo por heurística sin necesidad?"
+                "Árboles anchos y bajos diseñados para disco: cada nodo guarda muchas claves para minimizar accesos, y así indexan bases de datos y sistemas de archivos miles de millones de registros.",
+                "La buena estructura respeta el costo del medio: cuando acceder es caro, trae mucho cada vez.",
+                "Archivo físico, almacén, biblioteca: cuando ir a buscar cuesta caro, se organiza para traer el máximo por viaje. El diseño sigue el costo del acceso.",
+                "¿Dónde haces muchos viajes pequeños cuando uno grande resolvería?"
               ],
               [
-                "Algoritmos multihilo, matrices y programación lineal",
+                "Heaps de Fibonacci",
                 "",
-                "Paralelismo con análisis de trabajo y profundidad, multiplicación de matrices y programación lineal con el método simplex: temas que conectan algoritmos con computación paralela y optimización. El hilo común es modelar bien antes de calcular.",
-                "Paralelizar sin analizar trabajo y profundidad es solo gastar núcleos.",
-                "Separa, en un cálculo tuyo, el trabajo total del camino crítico.",
-                "¿Tu paralelismo acelera el camino crítico o solo el resto?"
+                "Filas de prioridad con disminución de clave casi gratuita, al costo de una estructura compleja y perezosa que solo organiza cuando hace falta. Es la pieza que acelera Dijkstra y Prim en los análisis más finos.",
+                "La pereza bien diseñada — aplazar la organización hasta que haga falta — puede ser la optimización.",
+                "Ordenar todo en cada llegada cuesta; acumular y organizar en lote, cuando la consulta pide, suele salir más barato. No todo orden necesita mantenerse todo el tiempo.",
+                "¿Qué mantienes organizado todo el tiempo, cuando bastaba organizar a la hora de usar?"
               ],
               [
-                "Polinomios, teoría de números y búsqueda en textos",
+                "Árboles de van Emde Boas",
                 "",
-                "FFT, aritmética modular, criptografía RSA y los algoritmos de búsqueda en texto de Knuth-Morris-Pratt y Rabin-Karp: la matemática que sostiene la seguridad y la búsqueda moderna, presentada con la misma disciplina de prueba del resto de la obra.",
-                "La criptografía y la búsqueda rápida nacen de matemática bien aplicada, no de trucos.",
-                "Verifica si tu búsqueda en texto usa algoritmo lineal o comparación ingenua repetida.",
-                "¿Qué parte de tu sistema depende de matemática que nadie en el equipo entiende?"
+                "Explotar el tamaño del universo de claves para buscar en tiempo doblemente logarítmico: la estructura recursiva de van Emde Boas muestra cómo los supuestos sobre las claves compran velocidad que la comparación sola no alcanza.",
+                "Conocer el universo de respuestas posibles es información que acelera la búsqueda.",
+                "Un rango conocido de valores — edad, código postal, código cerrado — permite atajos que la búsqueda genérica no tiene. Mapear el universo antes de buscar es mitad del método.",
+                "¿Qué universo cerrado tratas como si fuera infinito?"
               ],
               [
-                "Geometría computacional, NP-completitud y aproximación",
+                "Estructuras para conjuntos disjuntos",
                 "",
-                "El cierre presenta los límites: problemas NP-completos, cómo reconocerlos, probar pertenencia a la clase y responder con algoritmos de aproximación con garantía. Saber que el problema es intratable cambia la conversación de «optimiza más» a «aproxima con límite conocido».",
-                "Reconocer lo intratable es el primer paso para aproximar con garantía.",
-                "Clasifica un problema difícil tuyo: ¿es NP-completo disfrazado de requisito?",
-                "¿Buscas solución exacta para un problema que pide aproximación honesta?"
+                "Union-find: mantener grupos que se funden y preguntar, casi en tiempo constante, si dos elementos ya están en el mismo grupo, con compresión de camino y unión por rango. Es el engranaje de Kruskal y de problemas de conectividad.",
+                "La pregunta de pertenencia al mismo grupo merece estructura propia, no búsqueda repetida.",
+                "Clases que se funden, empresas del mismo grupo, personas ligadas por parentesco: saber rápido si dos ya están conectados evita retrabajo y ciclo. El grupo también es dato.",
+                "¿Dónde redescubres conexiones que una estructura de grupos respondería al instante?"
+              ],
+              [
+                "Algoritmos elementales en grafos",
+                "",
+                "Búsqueda en anchura y en profundidad: las dos travesías fundamentales que revelan distancias, componentes, orden topológico y componentes fuertemente conexos. Casi todo algoritmo de grafo empieza aquí.",
+                "La anchura halla lo más cercano; la profundidad explora el camino: elige la travesía por la pregunta.",
+                "Red de contactos, dependencias de tareas, mapa de calles: explorar por capas o por camino hondo responde preguntas distintas. Modelar como grafo ya es mitad de la solución.",
+                "¿Qué problema tuyo es un grafo disfrazado de lista?"
+              ],
+              [
+                "Árboles generadores mínimos",
+                "",
+                "Conectar todos los puntos por el menor costo total: Kruskal, que crece por aristas baratas, y Prim, que crece desde un punto, ambos sostenidos por la propiedad del corte.",
+                "Conectar todo por el mínimo es un problema con solución exacta y rápida: no necesita conjetura.",
+                "Red de sucursales, tubería, cableado: ligar todos los puntos gastando el mínimo es pregunta clásica con método clásico. Antes de presupuestar al azar, modela el grafo.",
+                "¿Dónde conectas puntos por intuición, sin haber calculado nunca el mínimo?"
+              ],
+              [
+                "Caminos más cortos de fuente única",
+                "",
+                "Dijkstra para pesos no negativos, Bellman-Ford para pesos negativos y la relajación como idea central: mejorar estimaciones de distancia hasta que ninguna arista pueda mejorar nada más.",
+                "Relajar es mejorar la estimación hasta estabilizar: mucha optimización real tiene esta forma.",
+                "Ruta con peajes, plazo con dependencias, costo acumulado: partir de una estimación y mejorar por tramos, hasta que nada mejore, es método que aparece en cualquier planificación seria.",
+                "¿Tus estimaciones mejoran por relajación o quedan congeladas en la primera versión?"
+              ],
+              [
+                "Caminos más cortos entre todos los pares",
+                "",
+                "Floyd-Warshall y Johnson: distancias entre todos los pares de vértices, con programación dinámica sobre vértices intermedios y repesaje para domar pesos negativos.",
+                "Cuando la pregunta es sobre todos los pares, la respuesta se construye una vez y se consulta siempre.",
+                "Tabla de distancias entre ciudades, plazos entre etapas, costos entre sucursales: precalcular el mapa completo paga cuando la consulta se repite. El mapa listo vence al cálculo repetido.",
+                "¿Qué consulta repetida merecía una tabla precalculada?"
+              ],
+              [
+                "Flujo máximo",
+                "",
+                "Cuánto puede fluir de la fuente al destino respetando capacidades: Ford-Fulkerson, caminos aumentantes, cortes mínimos y la dualidad flujo-corte, con aplicaciones de emparejamiento a asignación.",
+                "El cuello de botella del sistema es un corte: halla el corte mínimo y hallaste dónde invertir.",
+                "Capacidad de atención, caudal de proceso, banda de red: el límite real vive en el corte más estrecho, no en la suma de las partes. Ensanchar fuera del cuello no cambia el flujo.",
+                "¿Cuál es el corte mínimo de tu proceso, y estás invirtiendo en él o fuera de él?"
+              ],
+              [
+                "Algoritmos multihilo",
+                "",
+                "Paralelismo con modelo: trabajo y extensión (span) miden la ganancia posible al dividir la computación entre procesadores, y la planificación golosa prueba estar cerca del óptimo.",
+                "Paralelizar solo ayuda hasta el límite de la parte secuencial: mide trabajo y camino crítico.",
+                "Un equipo mayor no siempre entrega más rápido: la parte que solo puede hacerse en secuencia manda en el plazo. Antes de añadir gente, halla el camino crítico.",
+                "¿Qué parte secuencial limita la ganancia de añadir más gente a tu proyecto?"
+              ],
+              [
+                "Operaciones con matrices",
+                "",
+                "Multiplicación de matrices, sistemas lineares e inversión: el capítulo conecta el álgebra lineal con los algoritmos, mostrando costos, estabilidad numérica y por qué la matriz es el lenguaje de grafos, datos y aprendizaje automático.",
+                "La matriz es el lenguaje en que datos, grafos y transformaciones conversan.",
+                "Planilla de costos, tabla de distancias, notas por alumno: pensar en matriz revela operaciones enteras de una vez, en vez de celda por celda. La representación correcta acorta el razonamiento.",
+                "¿Dónde operas celda por celda lo que una visión de matriz resolvería de una vez?"
+              ],
+              [
+                "Programación lineal",
+                "",
+                "Optimizar un objetivo lineal bajo restricciones lineales: forma estándar, simplex y dualidad, la herramienta detrás de asignación de recursos, dieta, transporte y mitad de la investigación operativa.",
+                "Recurso escaso con objetivo claro es programación lineal disfrazada: modela y optimiza.",
+                "Presupuesto, escala de equipo, mezcla de productos: cuando todo es proporcional y hay un objetivo, existe óptimo calculable. Decidir por conjetura lo que tiene solución exacta es desperdicio.",
+                "¿Qué asignación tuya tiene objetivo y restricciones claros, y aún se decide por conjetura?"
+              ],
+              [
+                "Polinomios y la FFT",
+                "",
+                "Multiplicar polinomios rápido con la transformada rápida de Fourier: evaluar en puntos especiales, multiplicar punto a punto e interpolar de vuelta, el truco que acelera procesamiento de señales y multiplicación de números grandes.",
+                "Cambiar de representación puede convertir operación cara en barata: evalúa, opera, vuelve.",
+                "Convertir el problema al dominio donde se vuelve simple — y volver con la respuesta — es estrategia general: presupuesto en otra moneda, mapa en otra escala, cuenta en otra base.",
+                "¿En qué dominio se volvería simple tu problema difícil?"
+              ],
+              [
+                "Algoritmos de teoría de números",
+                "",
+                "MCD, aritmética modular, prueba de primalidad y RSA: la teoría de números como fundamento de la criptografía moderna, con algoritmos eficientes para lo que parecía matemática pura.",
+                "La matemática “pura” de ayer es la cerradura de hoy: el fundamento rinde de forma imprevisible.",
+                "Estudiar base sin aplicación inmediata parece lujo hasta volverse la única salida. Quien solo aprende la herramienta del momento queda rehén del próximo giro.",
+                "¿Qué fundamento aplazas estudiar porque “no tiene uso”, todavía?"
+              ],
+              [
+                "Búsqueda en textos (string matching)",
+                "",
+                "Hallar un patrón en un texto sin releer todo: autómatas, Knuth-Morris-Pratt y Rabin-Karp muestran cómo preprocesar el patrón para nunca volver atrás en el texto.",
+                "Preprocesar la pregunta acelera todas las búsquedas siguientes.",
+                "Buscar un término en un archivo, patrón en un informe, nombre en una lista: preparar el criterio una vez y barrer sin retroceder separa la búsqueda profesional de la caza manual.",
+                "¿Qué búsqueda repetida haces sin ningún preprocesamiento?"
+              ],
+              [
+                "Geometría computacional",
+                "",
+                "Envolvente convexa, segmentos que se cruzan y par de puntos más cercano: algoritmos geométricos con barrido y división y conquista, base de mapas, robótica y computación gráfica.",
+                "La geometría se vuelve algoritmo cuando la pregunta espacial gana método y prueba.",
+                "Terreno, ruta, área de cobertura, punto más cercano: una pregunta espacial bien formulada tiene método exacto. Medir a ojo lo que se calcula es fuente de error caro.",
+                "¿Qué decisión espacial tuya se toma a ojo, pudiendo calcularse?"
+              ],
+              [
+                "NP-completitud",
+                "",
+                "La frontera de lo tratable: P, NP, reducciones y los problemas completos para los que nadie conoce algoritmo rápido, y probablemente no existe. Saber reconocer uno ahorra años de búsqueda de lo imposible.",
+                "Reconocer un problema intratable es liberación: deja de buscar el óptimo y diseña la aproximación.",
+                "Escala perfecta, ruta perfecta, asignación perfecta: algunos problemas no tienen solución óptima calculable en tiempo útil. Quien lo reconoce entrega lo bueno; quien no, promete lo imposible.",
+                "¿Qué “solución perfecta” persigues que quizá sea intratable por naturaleza?"
+              ],
+              [
+                "Algoritmos de aproximación",
+                "",
+                "Cuando el óptimo es intratable, garantiza una fracción probada de él: cobertura de vértices, viajante de comercio y planificación con razones de aproximación demostradas: lo bueno con certificado, en vez de lo perfecto inalcanzable.",
+                "La aproximación con garantía probada vale más que el óptimo prometido sin plazo.",
+                "Entregar 90% del ideal hoy, con margen conocido, suele valer más que perseguir 100% sin fecha. El certificado del margen es lo que vuelve honesto el intercambio.",
+                "¿Dónde podrías entregar lo bueno con margen conocido, en vez de esperar lo perfecto?"
               ]
             ],
             "lessons": [
@@ -19137,114 +21539,314 @@
               [
                 "",
                 "",
-                "System 1 proposes, System 2 disposes — when it disposes: the lazy controller accepts the first plausible story and saves effort. Attention is a scarce resource, and tasks competing for it hinder each other measurably, as in the invisible gorilla test.",
-                "The mind saves effort by accepting the first plausible story.",
-                "In the next quick decision, ask what story your System 1 told and what it omitted.",
-                "Which certainty of yours is only the first story that appeared?"
+                "Kahneman introduces the protagonists: System 1, fast, intuitive and always on, and System 2, slow, effortful and lazy. Almost everything we think is born from the first; the second enters when called — and charges energy for it.",
+                "You are not a single thinker: you are a fast intuition supervised, poorly, by a lazy reviewer.",
+                "First impression of a person, price, news: System 1 answers first. Knowing this does not switch it off, but lets you call the reviewer for decisions that matter.",
+                "Which recent decision of yours was System 1 only, disguised as analysis?"
               ],
               [
                 "",
                 "",
-                "Associations fire in cascade and what is easy to process seems true, familiar and good: cognitive ease becomes truth illusion. Repetition, rhyme and legible font increase belief without increasing evidence — fertile ground for propaganda and self-deception.",
-                "Easy to read is not true: ease becomes truth illusion.",
-                "Distrust a sentence you believe because you heard it many times.",
-                "Which belief of yours is only well-packaged repetition?"
+                "Attention is a budget: System 2 tasks compete for a limited resource, and mental effort has measurable cost — pupils dilate, performance falls, people avoid thinking. Whoever designs decisions must respect that budget.",
+                "Thinking really tires: important decisions ask for rested attention, not leftover energy.",
+                "Long meeting, complex form, hard choice at day's end: quality falls because the budget ran out. Scheduling the important for when attention exists is management, not fussiness.",
+                "What do you systematically decide with attention already exhausted?"
               ],
               [
                 "",
                 "",
-                "The mind builds norms, finds deviations strange and invents causes easily — including where there is only chance. And when expert intuition competes with a simple formula, the formula usually wins: even experts are inconsistent with themselves.",
-                "We invent causes where there is only chance; a simple formula beats inconsistent intuition.",
-                "Compare an intuitive decision of yours with what a simple rule would decide.",
-                "Where is your expert intuition only inconsistency with confidence?"
+                "System 2 is the controller that should watch System 1 — but it is lazy and endorses intuition without checking. Ego depletion, with later literature caveats, illustrates how self-control and thinking dispute the same tank.",
+                "The inner reviewer endorses almost everything: distrust the first answer when error cost is high.",
+                "Signing without reading, approving without checking, agreeing to end it: the lazy controller appears where there is tiredness and haste. Creating a mandatory pause before the important yes is simple defense.",
+                "Where does your lazy controller sign without checking?"
               ],
               [
                 "",
                 "",
-                "Small samples seem representative and generate convincing stories about chance; and any number presented beforehand anchors the next estimate, even if absurd. Two biases contaminating research, negotiation and headlines every day.",
-                "A small sample tells a big story; an initial number anchors judgment.",
-                "Before concluding from few cases, ask the sample size and expected variation.",
-                "Which conclusion of yours was born of three examples and a good story?"
+                "Ideas call ideas: priming shows words, images and contexts activate associations tilting judgment and behavior without awareness. System 1 builds associative coherence before any analysis.",
+                "The context in which you decide already decided half: association precedes argument.",
+                "Environment, option order, form wording: everything prepares the answer. Whoever designs the context influences the decision — including when the context is you preparing yourself.",
+                "Which associations is your decision environment activating without you noticing?"
               ],
               [
                 "",
                 "",
-                "We judge probability by what comes easily to mind, similarity by stereotype and forget regression to the mean: extreme performance tends back to normal, with or without scolding. It is the trio explaining disproportionate fear, hasty diagnosis and praise that “worsens” next performance.",
-                "What comes easily to mind is not what is probable; extremes regress to the mean.",
-                "Compare a fear of yours with the feared event's real frequency.",
-                "Does your fear follow statistics or the most recent headline?"
+                "What is easy to process seems true, good and familiar: legible font, rhyming phrase, repetition. Cognitive ease is a signal System 1 reads as truth — and which can be manufactured.",
+                "Fluency is not evidence: what sounds easy seems right, even when it is not.",
+                "Advertising, repeated rumor, pretty presentation: ease of consuming becomes a feeling of truth. Separating “I understood easily” from “it is true” is basic mental hygiene.",
+                "What do you believe because you heard it many times, not because you checked?"
               ],
               [
                 "",
                 "",
-                "Intuitive predictions ignore base rates and things' real time: projects run late because we plan by the inside scenario, not the history of similar projects. The antidote is the outside view — start from the reference class, not enthusiasm.",
-                "An optimistic plan ignores history: estimate by the reference class.",
-                "Estimate your next project by the real time of the last three similar ones.",
-                "Was your deadline born of the plan or of history?"
+                "System 1 maintains a model of the normal world and reacts to what escapes it, automatically attributing causes and intentions — even to objects. Surprise reveals the norm you did not know you had.",
+                "Your surprise denounces your model: what amazes shows what you assumed unknowingly.",
+                "Finding a behavior, price or result strange is information about your expectation. Before judging the fact, name the norm it violated — sometimes the norm is what is wrong.",
+                "What surprised you lately — and which of your norms did it reveal?"
               ],
               [
                 "",
                 "",
-                "After it happens, everything seems obvious: hindsight bias rewrites the past as predictable and inflates our confidence in the future. And experts with coherent narratives seem valid even when predicting poorly — coherence is not accuracy.",
-                "“I knew it” after the fact is rewritten memory, not prediction.",
-                "Record a prediction of yours with a date and check later, without editing memory.",
-                "Which “I knew it” of yours was never written beforehand?"
+                "WYSIATI — what you see is all there is: System 1 builds the best story with available evidence and ignores what is missing. Confidence is born from story coherence, not evidence quantity.",
+                "Confidence measures story coherence, not evidence quality: ask what is missing.",
+                "Résumé, news, meeting report: we judge by what was shown and forget what was not. Listing absent evidence before deciding is WYSIATI's antidote.",
+                "In your last confident decision, which evidence was missing?"
               ],
               [
                 "",
                 "",
-                "When to trust intuition? In regular environments, with fast feedback and much practice — chess, nursing, firefighters. Outside that, confident intuition is only System 1 without brakes. Kahneman and Klein agree on the criteria, disagreeing on almost everything else.",
-                "Reliable intuition asks for regular environment, long practice and fast feedback.",
-                "Evaluate an intuition of yours by the three criteria before following it.",
-                "Did your intuition train with feedback, or only repetition without correction?"
+                "Basic assessments — liking, fearing, finding typical — happen automatically and later substitute in hard questions. Intensity also translates: System 1 matches magnitudes across different dimensions without asking permission.",
+                "A hard judgment is usually an easy judgment in disguise: check which question you answered.",
+                "“Is he good for the role?” becomes “did I like him?” without our noticing. Naming the original and substituted questions, side by side, exposes the swap.",
+                "Which hard question did you answer with an easy one, recently?"
               ],
               [
                 "",
                 "",
-                "Overconfidence moves entrepreneurs and investors to risk — and lose on average, while the economy harvests the hits. The premortem is Kahneman's technique to pierce the bubble: imagine failure and explain it, before approving the plan.",
-                "Premortem: imagine failure and explain it before approving the plan.",
-                "Do a ten-minute premortem of your next important project.",
-                "Which failure does your current plan refuse to imagine?"
+                "Substitution and heuristics in action: facing the hard target question, we answer the easy heuristic question and do not even notice the swap. It is the mother mechanism of many following chapters' biases.",
+                "If the answer came too easily for the question asked, the question probably swapped.",
+                "Life satisfaction becomes today's mood; risk becomes felt fear. Distrusting the instant answer to a complex question is System 2's first sign of waking.",
+                "Which instant answer of yours deserves redoing with the original question?"
               ],
               [
                 "",
                 "",
-                "We do not evaluate final wealth; we evaluate gains and losses from a reference point — and losses hurt about twice equivalent gains. Prospect theory, Kahneman's Nobel work, describes real choice better than classical utility.",
-                "Loss hurts twice the gain: we decide from references, not absolutes.",
-                "Observe a decision of yours changing as the reference point changes.",
-                "Which loss do you avoid at any cost, even paying more?"
+                "Small samples produce extremes and we treat them as representative: the law of large numbers is ignored by System 1, which sees pattern where there is noise. Small “surprising” studies are generally just small.",
+                "A small sample shouts; a large sample speaks: distrust extremes coming from few cases.",
+                "Three customers complained, two cases worked: concluding from that is the law of small numbers in action. Before changing policy, ask how many cases sustain the conclusion.",
+                "Which of your conclusions rests on half a dozen cases?"
               ],
               [
                 "",
                 "",
-                "What is mine is worth more because it is mine; bad events weigh more than good ones; and the fourfold pattern organizes risk and certainty in gains and losses — explaining lottery and insurance bought by the same person. The mind treats probability with crooked weights at the ends.",
-                "Possession inflates value; certainty and impossibility distort probability.",
-                "Price something of yours to sell and ask how much you would pay to buy it today.",
-                "Which object of yours is worth more to you than to any buyer?"
+                "Any number on the table — initial price, first offer, the other's estimate — pulls judgment near it, even when irrelevant. Adjusting from the anchor is always insufficient.",
+                "Whoever says the first number anchors the conversation: arrive with your reference first.",
+                "Salary negotiation, budget, deadline: the first figure becomes gravitational center. Preparing your own estimate before hearing the other's is the practical defense.",
+                "In which negotiation did you enter without your own number and leave anchored to theirs?"
               ],
               [
                 "",
                 "",
-                "A vivid rare event is overestimated; an isolated decision is worse than a broad risk policy; and the same fact framed as gain or loss changes choice. Kahneman proposes deciding by broad rules and framing honestly — including against oneself.",
-                "Framing changes choice without changing fact: distrust the frame.",
-                "Rewrite a decision of yours in both frames, gain and loss, and compare.",
-                "Which choice of yours would change if the frame were another?"
+                "We judge frequency and probability by ease of recalling examples: what comes easily to mind seems common. Media, recent experience and emotion inflate availability and distort perceived risk.",
+                "Easy to recall is not frequent: availability measures memory, not the world.",
+                "A plane crash scares more than the daily car trip because one becomes news and the other, routine. Checking the real rate before fearing is the corrective.",
+                "Which risk do you overestimate because it is easy to imagine?"
               ],
               [
                 "",
                 "",
-                "The experiencing self feels the moment; the remembering self tells the story and decides the future — and the two disagree on what was good. Vacations, pains and lives are judged by peak and end, not the sum of moments.",
-                "Who decides is the remembering self; who feels is the experiencing self.",
-                "Evaluate an experience of yours by the lived moment and the told story; compare.",
-                "Do you optimize your life to live, or to tell later?"
+                "Perceived risk is governed by emotion and availability, not statistics: experts and public diverge because one calculates and the other feels. Public policies are born from this tension.",
+                "Fear measures imaginability, not probability: separate the two before deciding.",
+                "Investment, health, safety: deciding by felt fear without looking at the real rate charges dearly both ways — unnecessary panic and neglect of silent risk.",
+                "Where is felt fear deciding in place of the real rate?"
               ],
               [
                 "",
                 "",
-                "Focusing illusion: nothing in life is as important as it seems while we think about it. Kahneman closes with the bias map and the defense of designing decision environments — because knowing a bias does not switch it off, but well-designed process bypasses it.",
-                "Knowing a bias does not switch it off; well-designed process bypasses it.",
-                "Design a process — list, rule, second opinion — for your most biased decision.",
-                "Which decision of yours needs process because intuition is not enough?"
+                "Representativeness: we judge probability by similarity to the stereotype and ignore the base rate. Tom W “looks like” a computer scientist, and similarity beats the statistics of how many there are in each field.",
+                "Looking like is not being probable: without base rate, similarity becomes a trap.",
+                "A candidate who “looks like” the role, a business that “looks” promising: asking how many similar ones worked before is the question representativeness skips.",
+                "Where is similarity to the stereotype replacing base rate in your judgment?"
+              ],
+              [
+                "",
+                "",
+                "The conjunction fallacy: “Linda is a bank teller and feminist” seems more probable than just “bank teller”, although a conjunction can never be more probable than each part. Story coherence beats probability logic.",
+                "Detail matching the story does not raise probability: conjunction always reduces it.",
+                "A detailed, coherent scenario seems more probable than the generic one — in forecasting, diagnosis and planning. Distrust the too-good story: it is less probable, not more.",
+                "Which detailed scenario did you find probable precisely because it was well told?"
+              ],
+              [
+                "",
+                "",
+                "Concrete causal explanation beats abstract base rate in our heads: we accept statistics when they come with a causal story, and ignore them when they are just numbers. The mind prefers cause to frequency.",
+                "Number without story is ignored; story without number convinces too much.",
+                "To change behavior — yours or the team's — link the statistic to a concrete, near cause. And when hearing a convincing story, ask for the number sustaining it.",
+                "Which important statistic do you ignore because it has no story?"
+              ],
+              [
+                "",
+                "",
+                "Extreme performance tends to return to the mean in the next measurement, with no special cause. Ignoring this makes praise look like it worsens and punishment look like it works — the classic illusion of instructors and managers.",
+                "After the extreme comes the mean: do not credit or blame whoever was nearby.",
+                "Record month followed by normal month, brilliant student who “worsens” after praise: regression explains without a villain. Evaluating intervention requires comparing with the expected mean, not the peak.",
+                "Which “effect” did you attribute to someone that was only regression to the mean?"
+              ],
+              [
+                "",
+                "",
+                "Intuitive prediction ignores regression and base rate, projecting current evidence without discount. Kahneman proposes the corrective: start from the reference class mean and adjust only as much as evidence justifies.",
+                "Good prediction starts at the class mean and adjusts little: intuition adjusts too much.",
+                "Deadline, budget, hiring performance: start from the history of similar cases and only then adjust for the concrete case. It is the antidote to planning optimism.",
+                "Did your last prediction start from the historical mean or case intuition?"
+              ],
+              [
+                "",
+                "",
+                "Coherent stories about the past create the feeling we understand — and would have predicted. Hindsight bias makes what happened seem inevitable and erases chance's role.",
+                "Understanding after is not predicting before: coherent retrospect inflates confidence.",
+                "After the result, everybody “knew”. Recording predictions before the fact is the only honest antidote to the illusion of understanding — in investment, projects and sport.",
+                "What did you “know from the start” without recording it before?"
+              ],
+              [
+                "",
+                "",
+                "Subjective confidence does not measure accuracy: coherent judgments seem valid even when the environment allows no prediction. Experts' confidence survives their own error history.",
+                "Felt confidence is not evidence of correctness: demand the track record, not the conviction.",
+                "Consultant, analyst, yourself: before trusting a prediction, ask for the record of past hits in similar situations. Conviction without history is theater.",
+                "From whom do you accept confident prediction without ever seeing the track record?"
+              ],
+              [
+                "",
+                "",
+                "In domains with some regularity, a simple formula with few factors beats experts' clinical judgment — repeatedly. The expert loses to his own model when the model is applied without exception.",
+                "A simple formula applied always beats brilliant intuition applied sometimes.",
+                "Triage, credit, selection: a checklist with fixed weights usually outperforms case-by-case evaluation. Reserve intuition for where the formula cannot see — and prove it sees.",
+                "Where would a simple checklist beat your case-by-case judgment?"
+              ],
+              [
+                "",
+                "",
+                "Reliable intuition demands a regular environment and opportunity to learn with fast, clear feedback — chess and firefighters, yes; stock market and politics, no. Without these conditions, intuition is just unfounded confidence.",
+                "Trust intuition where there is regularity and feedback; outside that, it is guessing with an accent of certainty.",
+                "Before following the “nose” — yours or another's — ask: does the environment have a stable pattern? Is feedback fast and unequivocal? If not, treat it as hypothesis, not knowledge.",
+                "Does your most trusted nose operate in a regular environment with clear feedback?"
+              ],
+              [
+                "",
+                "",
+                "The inside view plans by the case; the outside view looks at the class of similar cases and their outcome distribution. Projects blow deadlines and budgets because the inside view wins whenever nobody imposes the outside one.",
+                "Plan by the reference class, not by your case's story.",
+                "Before approving deadline or budget, ask how similar projects ended — not how this one should end. Class statistics are optimism's brake.",
+                "Would your current plan survive comparison with the class of similar cases?"
+              ],
+              [
+                "",
+                "",
+                "Excessive optimism moves entrepreneurs and investors to risk beyond reasonable — and, paradoxically, makes the economy move. The chapter separates useful optimism from illusion of control and shows each one's cost.",
+                "Optimism builds and charges: the same bias founding companies breaks investors.",
+                "Entrepreneuring asks optimism; sizing the bet asks coldness. Separate the two moments: dream big in vision, calculate small in exposure.",
+                "Where is your optimism sizing the bet, instead of only inspiring the vision?"
+              ],
+              [
+                "",
+                "",
+                "Classical utility theory ignores the reference point: psychological value depends on where you are, not only where you arrive. It is the flaw prospect theory comes to correct.",
+                "Value is relative to the starting point: the same amount changes meaning with the reference.",
+                "Salary, price, result: judging without declaring the reference hides half the judgment. Before evaluating gain or loss, name the point from which it is measured.",
+                "Which of your evaluations would change if the reference were another?"
+              ],
+              [
+                "",
+                "",
+                "The central chapter of Kahneman and Tversky's work: gains and losses evaluated from a reference, loss aversion about twice as strong as gain pleasure and diminishing sensitivity on both sides.",
+                "Losing hurts twice as much as gaining pleases: design decisions knowing loss rules.",
+                "Price, deadline, plan change: presenting as loss or gain changes acceptance without changing the fact. Whoever communicates decides the framing — use it honestly.",
+                "Which of your decisions is governed by fear of loss, not possible gain?"
+              ],
+              [
+                "",
+                "",
+                "What is mine is worth more: owning something raises its psychological price, and selling hurts like loss. The effect explains reluctance to trade, negotiate and abandon — including ideas and projects.",
+                "Ownership inflates value: the price of selling yours is higher than buying the other's equal.",
+                "Old project, idle asset, formed opinion: ask whether you would buy today, at the price you ask to let go. If you would not buy, endowment is deciding.",
+                "What do you keep only because it is already yours?"
+              ],
+              [
+                "",
+                "",
+                "Negativity dominates: bad events weigh more, are remembered better and motivate more than equivalent good ones. The asymmetry appears in marriage, work and memory — bad is stronger than good.",
+                "One bad event erases several good ones: protect first against harm, then seek gain.",
+                "Service, relationship, reputation: avoiding the disastrous episode is worth more than multiplying the good ones. Design the process by the worst moment, not the average.",
+                "Which avoidable bad event is costing more than all your hits together?"
+              ],
+              [
+                "",
+                "",
+                "High and low probability crossed with gain and loss generate four attitudes: risk aversion in probable gain, risk seeking in probable loss and the inverse in rare events — lottery and insurance are born from the same pattern.",
+                "Rare risk is overestimated; probable risk, underestimated: lottery and insurance are the same bias.",
+                "Betting on the improbable and over-protecting against the improbable are siblings. Before paying premium or ticket, calculate real probability and expected value.",
+                "Where do you pay dearly for protection against the rare and bet on the rare at the same time?"
+              ],
+              [
+                "",
+                "",
+                "Rare events are overestimated when vividly imagined and underestimated when merely described: the mind weights possibility, not probability. Decisions about rare risk are born from this crooked weighting.",
+                "Imagined possibility weighs like high probability: calculate before fearing or betting.",
+                "Disaster, prize, rare disease: image vividness decides the budget. Bringing the real rate to the table balances protection and bet.",
+                "Which rare event occupies your budget by image size, not probability?"
+              ],
+              [
+                "",
+                "",
+                "Deciding case by case under loss aversion produces expensive inconsistency; a risk policy decided beforehand, for the decision class, yields more — like the insurer not fearing each policy.",
+                "A policy decided cold beats case-by-case decision under fear of loss.",
+                "Investment, hiring, discount: define the rule for the class before the concrete case appears. Whoever decides in the case's heat pays the loss-aversion premium every time.",
+                "Which repeated decision of yours is still made case by case, without prior policy?"
+              ],
+              [
+                "",
+                "",
+                "Mental accounts: we separate money and decisions into compartments with their own rules, and each account's score governs behavior more than the total. Closing an account at a loss hurts in a special way.",
+                "Mental accounting rules behavior: the total matters less than each drawer's score.",
+                "Budget by category, project by project, “prize money”: compartmentalizing can discipline or distort. Review whether the drawers serve the total or sabotage it.",
+                "Which mental drawer of yours is sabotaging the total?"
+              ],
+              [
+                "",
+                "",
+                "Preference reverses with evaluation mode: judging together or separately, pricing or choosing, changes the winner. There is no single preference waiting to be revealed — there is construction according to the question.",
+                "Preference depends on how you ask: distrust ranking without comparison context.",
+                "Comparing candidates side by side or one by one changes the chosen; pricing changes again. Before deciding, fix the evaluation mode matching real use.",
+                "Would your current preference survive another comparison mode?"
+              ],
+              [
+                "",
+                "",
+                "The same fact framed as gain or loss, survival or mortality rate, changes laypeople's and experts' decisions. Framing is not decoration: it is part of the data the mind processes.",
+                "Framing decides: present both sides of the same number before choosing.",
+                "“90% success” and “10% failure” are the same fact with different decisions. Demanding both framings, from yourself and others, is defense against manipulation and self-deception.",
+                "Which number have you only seen framed from one side?"
+              ],
+              [
+                "",
+                "",
+                "The self living the experience and the self remembering and telling the story are different — and the remembering one decides. Duration neglect and peak-end govern the memory becoming future choice.",
+                "The remembering self decides, not the experiencing one: edited memory governs the next choice.",
+                "Trip, treatment, project: we evaluate by peak and end, ignoring duration. Designing the end well and recording the whole lived experience corrects the deciding memory.",
+                "Which experience do you judge by peak and end, forgetting duration?"
+              ],
+              [
+                "",
+                "",
+                "Life is evaluated as narrative: episodes with beginning, peak and end are worth more in memory than the sum of moments. The remembering self edits life as a story and charges coherence from it.",
+                "We live moments but choose stories: care for endings and milestones.",
+                "Career, relationship, long project: well-designed milestones and closures change the whole's evaluation. Closing cycles with intention is editing your own story in your favor.",
+                "Which of your cycles needs a well-designed end for the story to close well?"
+              ],
+              [
+                "",
+                "",
+                "Measuring well-being moment by moment changes the picture: income buys life satisfaction up to a point, but day-to-day experienced well-being depends on time, company and attention. The two selves want different things.",
+                "Life satisfaction and daily well-being are different measures: optimize both, knowing which is which.",
+                "Earning more can raise life evaluation without improving Tuesday. Protecting time with who matters and attention in the present cares for the experiencing self.",
+                "Does your schedule optimize life evaluation or Tuesday's well-being?"
+              ],
+              [
+                "",
+                "",
+                "Focusing illusion: when thinking about one aspect of life, we exaggerate its weight in total well-being. Nothing is as important as it seems while we are thinking about it — the sentence summarizing the chapter and the book.",
+                "Nothing is as important as it seems while you think about it: discount the focus.",
+                "Promotion, move, big purchase: imagined weight exceeds lived weight because attention parks there. Before deciding by focus, imagine the whole life with the fact already incorporated.",
+                "What occupies your thought today with weight greater than the real?"
+              ],
+              [
+                "",
+                "",
+                "The close ties the two systems, biases and choices into a practical proposal: recognize cognitive minefield signs, use precise language for biases and design decisions — and institutions — helping System 2 watch System 1.",
+                "You cannot switch off System 1; you can design the environment for it to err less.",
+                "Checklist, risk policy, outside view, pause before yes: these are environment designs against known bias. The book's conclusion is a decision-hygiene program.",
+                "Which simple design would protect your next important decision from your best-known bias?"
               ]
             ],
             "lessons": [
@@ -19275,116 +21877,316 @@
             ],
             "chapters": [
               [
-                "Los personajes de la historia, atención y esfuerzo",
+                "Los personajes de la historia",
                 "",
-                "El Sistema 1 propone, el Sistema 2 dispone, cuando dispone: el controlador perezoso acepta la primera historia plausible y ahorra esfuerzo. La atención es recurso escaso, y las tareas que compiten por ella se estorban de forma medible, como en la prueba del gorila invisible.",
-                "La mente ahorra esfuerzo aceptando la primera historia plausible.",
-                "En la próxima decisión rápida, pregunta qué historia contó tu Sistema 1 y qué omitió.",
-                "¿Qué certeza tuya es solo la primera historia que apareció?"
+                "Kahneman presenta a los protagonistas: el Sistema 1, rápido, intuitivo y siempre encendido, y el Sistema 2, lento, esforzado y perezoso. Casi todo lo que pensamos nace del primero; el segundo entra cuando es llamado, y cobra energía por eso.",
+                "No eres un solo pensador: eres una intuición rápida supervisada, mal, por un revisor perezoso.",
+                "Primera impresión de persona, precio, noticia: quien responde primero es el Sistema 1. Saberlo no lo apaga, pero permite llamar al revisor en las decisiones que importan.",
+                "¿Qué decisión reciente tuya fue solo del Sistema 1, disfrazada de análisis?"
               ],
               [
-                "El controlador perezoso, la máquina asociativa y la facilidad cognitiva",
+                "Atención y esfuerzo",
                 "",
-                "Las asociaciones disparan en cascada y lo fácil de procesar parece verdadero, familiar y bueno: la facilidad cognitiva se vuelve ilusión de verdad. Repetición, rima y fuente legible aumentan la creencia sin aumentar la evidencia: terreno fértil para propaganda y autoengaño.",
-                "Fácil de leer no es verdadero: la facilidad se vuelve ilusión de verdad.",
-                "Desconfía de una frase que crees porque ya la oíste muchas veces.",
-                "¿Qué creencia tuya es solo repetición bien embalada?"
+                "La atención es presupuesto: las tareas del Sistema 2 compiten por un recurso limitado, y el esfuerzo mental tiene costo medible: la pupila se dilata, el desempeño cae, la persona evita pensar. Quien diseña decisiones debe respetar ese presupuesto.",
+                "Pensar cansa de verdad: la decisión importante pide atención descansada, no sobra de energía.",
+                "Reunión larga, formulario complejo, elección difícil al final del día: la calidad cae porque el presupuesto se acabó. Agendar lo importante para cuando hay atención es gestión, no capricho.",
+                "¿Qué decides sistemáticamente con la atención ya agotada?"
               ],
               [
-                "Normas, sorpresas, causas, intuiciones y fórmulas",
+                "El controlador perezoso",
                 "",
-                "La mente construye normas, extraña desvíos e inventa causas con facilidad, incluso donde solo hay azar. Y cuando la intuición de especialista compite con una fórmula simple, la fórmula suele vencer: hasta los especialistas son inconsistentes consigo mismos.",
-                "Inventamos causas donde solo hay azar; la fórmula simple vence la intuición inconsistente.",
-                "Compara una decisión intuitiva tuya con lo que decidiría una regla simple.",
-                "¿Dónde tu intuición de especialista es solo inconsistencia con confianza?"
+                "El Sistema 2 es el controlador que debería vigilar al Sistema 1, pero es perezoso y respalda la intuición sin revisar. El agotamiento del ego, con salvedades posteriores de la literatura, ilustra cómo autocontrol y pensamiento disputan el mismo tanque.",
+                "El revisor interno respalda casi todo: desconfía de la primera respuesta cuando el costo del error es alto.",
+                "Firmar sin leer, aprobar sin revisar, acordar para terminar: el controlador perezoso aparece donde hay cansancio y prisa. Crear una pausa obligatoria antes del sí importante es defensa simple.",
+                "¿Dónde firma tu controlador perezoso sin revisar?"
               ],
               [
-                "La ley de los pequeños números y el anclaje",
+                "La máquina asociativa",
                 "",
-                "Las muestras pequeñas parecen representativas y generan historias convincentes sobre el azar; y cualquier número presentado antes ancla la estimación siguiente, aunque sea absurdo. Dos sesgos que contaminan investigación, negociación y titulares todos los días.",
-                "La muestra pequeña cuenta historia grande; el número inicial ancla el juicio.",
-                "Antes de concluir de pocos casos, pregunta el tamaño de la muestra y la variación esperada.",
-                "¿Qué conclusión tuya nació de tres ejemplos y una buena historia?"
+                "Las ideas llaman ideas: el priming muestra que palabras, imágenes y contextos activan asociaciones que inclinan juicio y comportamiento sin conciencia. El Sistema 1 construye coherencia asociativa antes de cualquier análisis.",
+                "El contexto en que decides ya decidió la mitad: la asociación precede al argumento.",
+                "Ambiente, orden de las opciones, palabras del formulario: todo prepara la respuesta. Quien diseña el contexto influye en la decisión, incluso cuando el contexto eres tú preparándote.",
+                "¿Qué asociaciones está activando tu ambiente de decisión sin que lo notes?"
               ],
               [
-                "Disponibilidad, representatividad y regresión",
+                "Facilidad cognitiva",
                 "",
-                "Juzgamos probabilidad por lo que viene fácil a la mente, semejanza por el estereotipo y olvidamos la regresión a la media: el desempeño extremo tiende a volver a lo normal, con o sin regaño. Es el trío que explica miedo desproporcionado, diagnóstico apresurado y elogio que «empeora» el próximo desempeño.",
-                "Lo que viene fácil a la mente no es lo probable; lo extremo regresa a la media.",
-                "Compara un miedo tuyo con la frecuencia real del evento temido.",
-                "¿Tu miedo sigue la estadística o el titular más reciente?"
+                "Lo que es fácil de procesar parece verdadero, bueno y familiar: fuente legible, frase rimada, repetición. La facilidad cognitiva es una señal que el Sistema 1 lee como verdad, y que puede fabricarse.",
+                "La fluidez no es evidencia: lo que suena fácil parece cierto, incluso cuando no lo es.",
+                "Publicidad, rumor repetido, presentación bonita: la facilidad de consumir se vuelve sensación de verdad. Separar “entendí fácil” de “es verdad” es higiene mental básica.",
+                "¿Qué crees porque lo oíste muchas veces, no porque lo revisaste?"
               ],
               [
-                "Domando predicciones intuitivas y la falacia de la planificación",
+                "Normas, sorpresas y causas",
                 "",
-                "Las predicciones intuitivas ignoran la tasa base y el tiempo real de las cosas: los proyectos se atrasan porque planificamos por el escenario interno, no por la historia de proyectos parecidos. El antídoto es la visión de fuera: empezar por la clase de referencia, no por el entusiasmo.",
-                "El plan optimista ignora la historia: estima por la clase de referencia.",
-                "Estima tu próximo proyecto por el tiempo real de los tres últimos parecidos.",
-                "¿Tu plazo nació del plan o de la historia?"
+                "El Sistema 1 mantiene un modelo del mundo normal y reacciona a lo que escapa de él, atribuyendo causas e intenciones automáticamente, incluso a objetos. La sorpresa revela la norma que ni sabías que tenías.",
+                "Tu sorpresa denuncia tu modelo: lo que asombra muestra lo que asumías sin saber.",
+                "Extrañar un comportamiento, un precio, un resultado es información sobre tu expectativa. Antes de juzgar el hecho, vale nombrar la norma que violó: a veces la norma es la que está errada.",
+                "¿Qué te sorprendió últimamente, y qué norma tuya reveló?"
               ],
               [
-                "La ilusión de comprensión y de validez",
+                "Una máquina de sacar conclusiones precipitadas",
                 "",
-                "Después de que ocurre, todo parece obvio: el sesgo retrospectivo reescribe el pasado como predecible e infla nuestra confianza en el futuro. Y los especialistas con narrativas coherentes parecen válidos aun cuando prevén mal: coherencia no es exactitud.",
-                "«Yo lo sabía» después del hecho es memoria reescrita, no predicción.",
-                "Registra una predicción tuya con fecha y verifica después, sin editar la memoria.",
-                "¿Qué «yo lo sabía» tuyo nunca se escribió antes?"
+                "WYSIATI — lo que ves es todo lo que hay: el Sistema 1 construye la mejor historia con la evidencia disponible e ignora la que falta. La confianza nace de la coherencia de la historia, no de la cantidad de prueba.",
+                "La confianza mide coherencia de la historia, no calidad de la evidencia: pregunta qué falta.",
+                "Currículo, noticia, relato de reunión: juzgamos por lo mostrado y olvidamos lo que no fue. Listar la evidencia ausente antes de decidir es el antídoto del WYSIATI.",
+                "En tu última decisión confiada, ¿qué evidencia faltaba?"
               ],
               [
-                "Intuiciones contra fórmulas e intuición de especialista",
+                "Cómo ocurren los juicios",
                 "",
-                "¿Cuándo confiar en la intuición? En ambientes regulares, con feedback rápido y mucha práctica: ajedrez, enfermería, bomberos. Fuera de eso, la intuición confiada es solo Sistema 1 sin freno. Kahneman y Klein concuerdan en los criterios, discrepando en casi todo lo demás.",
-                "La intuición confiable pide ambiente regular, práctica larga y feedback rápido.",
-                "Evalúa una intuición tuya por los tres criterios antes de seguirla.",
-                "¿Tu intuición entrenó con feedback o solo con repetición sin corrección?"
+                "Las evaluaciones básicas — gustar, temer, hallar típico — ocurren automáticamente y después se sustituyen en las preguntas difíciles. La intensidad también se traduce: el Sistema 1 casa magnitudes entre dimensiones distintas sin pedir permiso.",
+                "Un juicio difícil suele ser un juicio fácil disfrazado: revisa qué pregunta respondiste.",
+                "“¿Es bueno para el cargo?” se vuelve “¿me gustó?” sin que lo notemos. Nombrar la pregunta original y la sustituida, lado a lado, expone el cambio.",
+                "¿Qué pregunta difícil respondiste con una fácil, recientemente?"
               ],
               [
-                "La visión de fuera y el motor del capitalismo",
+                "Respondiendo a una pregunta más fácil",
                 "",
-                "El exceso de confianza mueve a emprendedores e inversores a arriesgar, y a perder en promedio, mientras la economía cosecha los aciertos. El premortem es la técnica de Kahneman para pinchar la burbuja: imaginar el fracaso y explicarlo, antes de aprobar el plan.",
-                "Premortem: imagina el fracaso y explícalo antes de aprobar el plan.",
-                "Haz un premortem de diez minutos de tu próximo proyecto importante.",
-                "¿Qué fracaso se niega a imaginar tu plan actual?"
+                "Sustitución y heurísticas en acción: ante la pregunta-objetivo difícil, respondemos a la pregunta heurística fácil y ni notamos el cambio. Es el mecanismo madre de muchos sesgos de los capítulos siguientes.",
+                "Si la respuesta vino demasiado fácil para la pregunta hecha, probablemente la pregunta cambió.",
+                "La satisfacción con la vida se vuelve humor de hoy; el riesgo se vuelve miedo sentido. Desconfiar de la respuesta instantánea a una pregunta compleja es la primera señal del Sistema 2 despertando.",
+                "¿Qué respuesta instantánea tuya merece rehacerse con la pregunta original?"
               ],
               [
-                "Los errores de Bernoulli y la teoría de la perspectiva",
+                "La ley de los pequeños números",
                 "",
-                "No evaluamos riqueza final; evaluamos ganancias y pérdidas desde un punto de referencia, y las pérdidas duelen cerca del doble que las ganancias equivalentes. La teoría de la perspectiva, Nobel de Kahneman, describe la elección real mejor que la utilidad clásica.",
-                "La pérdida duele el doble que la ganancia: decidimos desde referencias, no absolutos.",
-                "Observa una decisión tuya cambiando conforme cambia el punto de referencia.",
-                "¿Qué pérdida evitas a cualquier costo, aun pagando más caro?"
+                "Las muestras pequeñas producen extremos y las tratamos como representativas: la ley de los grandes números es ignorada por el Sistema 1, que ve patrón donde hay ruido. Los estudios pequeños “sorprendentes” son, en general, solo pequeños.",
+                "La muestra pequeña grita; la grande habla: desconfía del extremo venido de pocos casos.",
+                "Tres clientes reclamaron, dos casos salieron bien: concluir de ahí es la ley de los pequeños números en acción. Antes de cambiar la política, pregunta cuántos casos sostienen la conclusión.",
+                "¿Qué conclusión tuya reposa sobre media docena de casos?"
               ],
               [
-                "Efecto dotación, eventos malos y el patrón cuádruple",
+                "Anclas",
                 "",
-                "Lo mío vale más porque es mío; los eventos malos pesan más que los buenos; y el patrón cuádruple organiza riesgo y certeza en ganancias y pérdidas, explicando lotería y seguro comprados por la misma persona. La mente trata la probabilidad con pesos torcidos en los extremos.",
-                "La posesión infla el valor; certeza e imposibilidad distorsionan la probabilidad.",
-                "Pon precio a algo tuyo para vender y pregunta cuánto pagarías para comprarlo hoy.",
-                "¿Qué objeto tuyo vale más para ti que para cualquier comprador?"
+                "Un número cualquiera en la mesa — precio inicial, primera oferta, estimación del otro — tira del juicio hacia cerca de él, incluso cuando es irrelevante. Ajustar desde el ancla es siempre insuficiente.",
+                "Quien dice el primer número ancla la conversación: llega con tu referencia antes.",
+                "Negociación salarial, presupuesto, plazo: la primera cifra se vuelve centro gravitacional. Preparar la propia estimación antes de oír la del otro es la defensa práctica.",
+                "¿En qué negociación entraste sin número propio y saliste anclado en el ajeno?"
               ],
               [
-                "Eventos raros, políticas de riesgo y encuadre",
+                "La ciencia de la disponibilidad",
                 "",
-                "El evento raro vívido se sobreestima; la decisión aislada es peor que la política de riesgo amplia; y el mismo hecho encuadrado como ganancia o pérdida cambia la elección. Kahneman propone decidir por reglas amplias y encuadrar con honestidad, incluso contra uno mismo.",
-                "El encuadre cambia la elección sin cambiar el hecho: desconfía del marco.",
-                "Reescribe una decisión tuya en ambos encuadres, ganancia y pérdida, y compara.",
-                "¿Qué elección tuya cambiaría si el marco fuera otro?"
+                "Juzgamos frecuencia y probabilidad por la facilidad de recordar ejemplos: lo que viene fácil a la mente parece común. Medios, vivencia reciente y emoción inflan la disponibilidad y distorsionan el riesgo percibido.",
+                "Fácil de recordar no es frecuente: la disponibilidad mide memoria, no mundo.",
+                "Un accidente de avión asusta más que el trayecto diario en auto porque uno se vuelve noticia y el otro, rutina. Revisar la tasa real antes de temer es el correctivo.",
+                "¿Qué riesgo sobreestimas porque es fácil de imaginar?"
               ],
               [
-                "Dos yoes, la vida como historia y el bienestar vivido",
+                "Disponibilidad, emoción y riesgo",
                 "",
-                "El yo que vive siente el momento; el yo que recuerda cuenta la historia y decide el futuro, y ambos discrepan sobre lo que fue bueno. Vacaciones, dolores y vidas se juzgan por el pico y el fin, no por la suma de los momentos.",
-                "Quien decide es el yo que recuerda; quien siente es el yo que vive.",
-                "Evalúa una experiencia tuya por el momento vivido y la historia contada; compara.",
-                "¿Optimizas tu vida para vivir o para contar después?"
+                "El riesgo percibido es gobernado por emoción y disponibilidad, no por estadística: especialistas y público divergen porque uno calcula y el otro siente. Las políticas públicas nacen de esta tensión.",
+                "El miedo mide imaginabilidad, no probabilidad: separa ambos antes de decidir.",
+                "Inversión, salud, seguridad: decidir por el miedo sentido sin mirar la tasa real cobra caro en ambos sentidos: pánico innecesario y descuido con el riesgo silencioso.",
+                "¿Dónde está decidiendo el miedo sentido en lugar de la tasa real?"
               ],
               [
-                "Pensando sobre la vida y conclusiones",
+                "La especialidad de Tom W",
                 "",
-                "Ilusión de foco: nada en la vida es tan importante como parece mientras pensamos en ello. Kahneman cierra con el mapa de sesgos y la defensa de diseñar ambientes de decisión, porque conocer el sesgo no lo apaga, pero el proceso bien diseñado lo rodea.",
-                "Conocer el sesgo no lo apaga; el proceso bien diseñado lo rodea.",
-                "Diseña un proceso —lista, regla, segunda opinión— para tu decisión más sesgada.",
-                "¿Qué decisión tuya necesita proceso porque la intuición no basta?"
+                "Representatividad: juzgamos probabilidad por la semejanza con el estereotipo e ignoramos la tasa base. Tom W “parece” científico de la computación, y la semejanza vence a la estadística de cuántos hay en cada área.",
+                "Parecer no es ser probable: sin tasa base, la semejanza se vuelve trampa.",
+                "Candidato que “tiene cara” del cargo, negocio que “parece” prometedor: preguntar cuántos parecidos salieron bien antes es la pregunta que la representatividad salta.",
+                "¿Dónde está sustituyendo la semejanza con el estereotipo a la tasa base en tu juicio?"
+              ],
+              [
+                "Linda: menos es más",
+                "",
+                "La falacia de la conjunción: “Linda es cajera de banco y feminista” parece más probable que solo “cajera de banco”, aunque la conjunción nunca puede ser más probable que cada parte. La coherencia de la historia vence a la lógica de la probabilidad.",
+                "El detalle que combina con la historia no aumenta la probabilidad: la conjunción siempre reduce.",
+                "Un escenario detallado y coherente parece más probable que el genérico, en previsión, diagnóstico y plan. Desconfía de la historia demasiado buena: es menos probable, no más.",
+                "¿Qué escenario detallado hallaste probable justamente por estar bien contado?"
+              ],
+              [
+                "Las causas vencen a las estadísticas",
+                "",
+                "La explicación causal concreta vence a la tasa base abstracta en nuestra cabeza: aceptamos la estadística cuando viene con historia causal, y la ignoramos cuando es solo número. La mente prefiere causa a frecuencia.",
+                "Número sin historia es ignorado; historia sin número convence demasiado.",
+                "Para cambiar comportamiento — tuyo o del equipo — liga la estadística a una causa concreta y cercana. Y, al oír una historia convincente, pide el número que la sostiene.",
+                "¿Qué estadística importante ignoras porque no tiene historia?"
+              ],
+              [
+                "Regresión a la media",
+                "",
+                "El desempeño extremo tiende a volver a la media en la medición siguiente, sin ninguna causa especial. Ignorar esto hace que el elogio parezca empeorar y el castigo parezca funcionar: la ilusión clásica de instructores y gestores.",
+                "Después del extremo viene la media: no acredites ni culpes a quien estaba cerca.",
+                "Mes récord seguido de mes normal, alumno brillante que “empeora” tras el elogio: la regresión explica sin villano. Evaluar intervención exige comparar con la media esperada, no con el pico.",
+                "¿Qué “efecto” atribuiste a alguien que era solo regresión a la media?"
+              ],
+              [
+                "Domando previsiones intuitivas",
+                "",
+                "La previsión intuitiva ignora regresión y tasa base, proyectando la evidencia actual sin descuento. Kahneman propone el correctivo: partir de la media de la clase de referencia y ajustar solo lo que la evidencia justifica.",
+                "La buena previsión empieza en la media de la clase y ajusta poco: la intuición ajusta demasiado.",
+                "Plazo, presupuesto, desempeño de contratación: empieza por el historial de casos parecidos y solo entonces ajusta por el caso concreto. Es el antídoto contra el optimismo de planificación.",
+                "¿Tu última previsión partió de la media histórica o de la intuición del caso?"
+              ],
+              [
+                "La ilusión de comprensión",
+                "",
+                "Las historias coherentes sobre el pasado crean la sensación de que entendemos, y de que habríamos previsto. El sesgo de retrospectiva hace que lo ocurrido parezca inevitable y borra el papel del azar.",
+                "Entender después no es prever antes: la retrospectiva coherente infla la confianza.",
+                "Tras el resultado, todo el mundo “sabía”. Registrar previsiones antes del hecho es el único antídoto honesto contra la ilusión de comprensión, en inversión, proyecto y deporte.",
+                "¿Qué “sabías desde el inicio” sin haberlo registrado antes?"
+              ],
+              [
+                "La ilusión de validez",
+                "",
+                "La confianza subjetiva no mide exactitud: juicios coherentes parecen válidos incluso cuando el ambiente no permite previsión. La confianza de los especialistas sobrevive a su propio historial de error.",
+                "La confianza sentida no es evidencia de acierto: pide el historial, no la convicción.",
+                "Consultor, analista, tú mismo: antes de confiar en una previsión, pide el registro de aciertos pasados en situaciones parecidas. Convicción sin historial es teatro.",
+                "¿De quién aceptas previsión confiada sin haber visto nunca el historial?"
+              ],
+              [
+                "Intuiciones contra fórmulas",
+                "",
+                "En dominios con alguna regularidad, una fórmula simple con pocos factores vence al juicio clínico de especialistas, repetidamente. El especialista pierde contra su propio modelo cuando el modelo se aplica sin excepción.",
+                "La fórmula simple aplicada siempre vence a la intuición brillante aplicada a veces.",
+                "Triaje, crédito, selección: una lista de verificación con pesos fijos suele superar la evaluación caso a caso. Reserva la intuición para donde la fórmula no ve, y prueba que ve.",
+                "¿Dónde vencería una lista simple a tu juicio caso a caso?"
+              ],
+              [
+                "Intuición de especialista: ¿cuándo confiar?",
+                "",
+                "La intuición confiable exige ambiente regular y oportunidad de aprender con retroalimentación rápida y clara: ajedrez y bomberos, sí; bolsa y política, no. Sin esas condiciones, la intuición es solo confianza sin fundamento.",
+                "Confía en la intuición donde hay regularidad y retroalimentación; fuera de ahí, es conjetura con acento de certeza.",
+                "Antes de seguir el “olfato” — tuyo o ajeno — pregunta: ¿el ambiente tiene patrón estable? ¿La retroalimentación es rápida e inequívoca? Si no, trátalo como hipótesis, no como saber.",
+                "¿Tu olfato más confiable actúa en ambiente regular con retroalimentación clara?"
+              ],
+              [
+                "La visión de fuera",
+                "",
+                "La visión de dentro planea por el caso; la de fuera mira la clase de casos parecidos y su distribución de resultados. Los proyectos explotan plazo y presupuesto porque la visión de dentro vence siempre que nadie impone la de fuera.",
+                "Planea por la clase de referencia, no por la historia de tu caso.",
+                "Antes de aprobar plazo o presupuesto, pregunta cómo terminaron proyectos parecidos, no cómo este debería terminar. La estadística de la clase es el freno del optimismo.",
+                "¿Tu plan actual sobreviviría a la comparación con la clase de casos parecidos?"
+              ],
+              [
+                "El motor del capitalismo",
+                "",
+                "El optimismo excesivo mueve a emprendedores e inversores a arriesgar más allá de lo razonable y, paradójicamente, hace andar la economía. El capítulo separa optimismo útil de ilusión de control y muestra el costo de cada uno.",
+                "El optimismo construye y cobra: el mismo sesgo que funda empresas quiebra inversores.",
+                "Emprender pide optimismo; dimensionar la apuesta pide frialdad. Separa los dos momentos: sueña grande en la visión, calcula pequeño en la exposición.",
+                "¿Dónde está dimensionando tu optimismo la apuesta, en vez de solo inspirar la visión?"
+              ],
+              [
+                "Los errores de Bernoulli",
+                "",
+                "La teoría clásica de la utilidad ignora el punto de referencia: el valor psicológico depende de dónde estás, no solo de dónde llegas. Es la falla que la teoría de la perspectiva viene a corregir.",
+                "El valor es relativo al punto de partida: la misma cantidad cambia de sentido según la referencia.",
+                "Salario, precio, resultado: juzgar sin declarar la referencia esconde mitad del juicio. Antes de evaluar ganancia o pérdida, nombra el punto desde donde se mide.",
+                "¿Qué evaluación tuya cambiaría si la referencia fuera otra?"
+              ],
+              [
+                "Teoría de la perspectiva",
+                "",
+                "El capítulo central de la obra de Kahneman y Tversky: ganancias y pérdidas evaluadas desde una referencia, aversión a la pérdida cerca del doble de fuerte que el placer de la ganancia y sensibilidad decreciente en ambos lados.",
+                "Perder duele el doble de lo que agrada ganar: diseña decisiones sabiendo que la pérdida manda.",
+                "Precio, plazo, cambio de plan: presentar como pérdida o como ganancia cambia la aceptación sin cambiar el hecho. Quien comunica decide el encuadre: úsalo con honestidad.",
+                "¿Qué decisión tuya está gobernada por el miedo a la pérdida, no por la ganancia posible?"
+              ],
+              [
+                "El efecto dotación",
+                "",
+                "Lo que es mío vale más: poseer algo eleva su precio psicológico, y vender duele como pérdida. El efecto explica la reluctancia a cambiar, negociar y abandonar, incluso ideas y proyectos.",
+                "La posesión infla el valor: el precio de vender lo tuyo es mayor que el de comprar lo igual del otro.",
+                "Proyecto antiguo, bien parado, opinión formada: pregunta si comprarías hoy, por el precio que pides para soltar. Si no comprarías, la dotación está decidiendo.",
+                "¿Qué mantienes solo porque ya es tuyo?"
+              ],
+              [
+                "Eventos malos",
+                "",
+                "La negatividad domina: los eventos malos pesan más, se recuerdan mejor y motivan más que los buenos equivalentes. La asimetría aparece en matrimonio, trabajo y memoria: lo malo es más fuerte que lo bueno.",
+                "Un evento malo borra varios buenos: protege primero contra el daño, después busca la ganancia.",
+                "Atención, relación, reputación: evitar el episodio desastroso vale más que multiplicar los buenos. Diseña el proceso por el peor momento, no por el promedio.",
+                "¿Qué evento malo evitable está costando más que todos tus aciertos juntos?"
+              ],
+              [
+                "El patrón cuádruple",
+                "",
+                "Probabilidad alta y baja cruzadas con ganancia y pérdida generan cuatro actitudes: aversión al riesgo en la ganancia probable, búsqueda de riesgo en la pérdida probable y lo inverso en eventos raros: lotería y seguro nacen del mismo patrón.",
+                "El riesgo raro es sobreestimado; el probable, subestimado: lotería y seguro son el mismo sesgo.",
+                "Apostar en lo improbable y protegerse demasiado de lo improbable son hermanos. Antes de pagar prima o billete, calcula la probabilidad real y el valor esperado.",
+                "¿Dónde pagas caro por protección contra lo raro y apuestas en lo raro al mismo tiempo?"
+              ],
+              [
+                "Eventos raros",
+                "",
+                "Los eventos raros son sobreestimados cuando se imaginan vívidamente y subestimados cuando solo se describen: la mente pondera posibilidad, no probabilidad. Las decisiones sobre riesgo raro nacen de esa ponderación torcida.",
+                "La posibilidad imaginada pesa como probabilidad alta: calcula antes de temer o apostar.",
+                "Desastre, premio, enfermedad rara: la viveza de la imagen decide el presupuesto. Traer la tasa real a la mesa equilibra protección y apuesta.",
+                "¿Qué evento raro ocupa tu presupuesto por el tamaño de la imagen, no de la probabilidad?"
+              ],
+              [
+                "Políticas de riesgo",
+                "",
+                "Decidir caso a caso bajo aversión a la pérdida produce inconsistencia cara; una política de riesgo decidida antes, para la clase de decisiones, rinde más, como la aseguradora que no teme cada póliza.",
+                "La política decidida en frío vence a la decisión caso a caso bajo miedo a la pérdida.",
+                "Inversión, contratación, descuento: define la regla para la clase antes de que aparezca el caso concreto. Quien decide en el calor del caso paga la prima de la aversión a la pérdida cada vez.",
+                "¿Qué decisión repetida tuya aún se toma caso a caso, sin política previa?"
+              ],
+              [
+                "Manteniendo el marcador",
+                "",
+                "Cuentas mentales: separamos dinero y decisiones en compartimentos con reglas propias, y el marcador de cada cuenta gobierna el comportamiento más que el total. Cerrar una cuenta en pérdida duele de un modo especial.",
+                "La cuenta mental manda en el comportamiento: el total importa menos que el marcador de cada cajón.",
+                "Presupuesto por categoría, proyecto por proyecto, “dinero del premio”: compartimentar puede disciplinar o distorsionar. Revisa si los cajones sirven al total o lo sabotean.",
+                "¿Qué cajón mental tuyo está saboteando el total?"
+              ],
+              [
+                "Reversiones de preferencia",
+                "",
+                "La preferencia se invierte según el modo de evaluación: juzgar junto o separado, poner precio o elegir, cambia el vencedor. No hay una preferencia única esperando ser revelada: hay construcción según la pregunta.",
+                "La preferencia depende del modo de preguntar: desconfía del ranking sin contexto de comparación.",
+                "Comparar candidatos lado a lado o uno a uno cambia el elegido; poner precio cambia de nuevo. Antes de decidir, fija el modo de evaluación que corresponde al uso real.",
+                "¿Tu preferencia actual sobreviviría a otro modo de comparación?"
+              ],
+              [
+                "Encuadres y realidad",
+                "",
+                "El mismo hecho encuadrado como ganancia o pérdida, tasa de supervivencia o mortalidad, cambia la decisión de legos y especialistas. El encuadre no es adorno: es parte del dato que la mente procesa.",
+                "El encuadre decide: presenta ambos lados del mismo número antes de elegir.",
+                "“90% de éxito” y “10% de fallo” son el mismo hecho con decisiones distintas. Exigir ambos encuadres, de ti y de los otros, es defensa contra manipulación y autoengaño.",
+                "¿Qué número solo viste encuadrado de un lado?"
+              ],
+              [
+                "Dos yoes",
+                "",
+                "El yo que vive la experiencia y el yo que recuerda y cuenta la historia son distintos, y quien decide es el que recuerda. La duración descuidada y el pico-final gobiernan la memoria que se vuelve elección futura.",
+                "Quien decide es el yo que recuerda, no el que vivió: la memoria editada gobierna la próxima elección.",
+                "Viaje, tratamiento, proyecto: evaluamos por el pico y por el fin, ignorando la duración. Diseñar bien el fin y registrar lo vivido entero corrige la memoria que decide.",
+                "¿Qué experiencia juzgas por el pico y por el fin, olvidando la duración?"
+              ],
+              [
+                "La vida como historia",
+                "",
+                "La vida es evaluada como narrativa: episodios con comienzo, pico y fin valen más en la memoria que la suma de los momentos. El yo que recuerda edita la vida como historia y le cobra coherencia.",
+                "Vivimos momentos, pero elegimos historias: cuida los fines y los hitos.",
+                "Carrera, relación, proyecto largo: hitos y cierres bien diseñados cambian la evaluación del todo. Cerrar ciclos con intención es editar la propia historia a favor.",
+                "¿Qué ciclo tuyo necesita un fin bien diseñado para que la historia cierre bien?"
+              ],
+              [
+                "Bienestar vivido",
+                "",
+                "Medir el bienestar momento a momento cambia el retrato: el ingreso compra satisfacción con la vida hasta cierto punto, pero el bienestar vivido del día a día depende de tiempo, compañía y atención. Los dos yoes quieren cosas distintas.",
+                "Satisfacción con la vida y bienestar del día son medidas distintas: optimiza ambas, sabiendo cuál es cuál.",
+                "Ganar más puede elevar la evaluación de la vida sin mejorar el martes. Proteger tiempo con quien importa y atención en el presente cuida al yo que vive.",
+                "¿Tu agenda optimiza la evaluación de la vida o el bienestar del martes?"
+              ],
+              [
+                "Pensando sobre la vida",
+                "",
+                "Ilusión de foco: al pensar en un aspecto de la vida, exageramos su peso en el bienestar total. Nada es tan importante como parece cuando estamos pensando en eso: la frase que resume el capítulo y el libro.",
+                "Nada es tan importante como parece mientras piensas en eso: descuenta el foco.",
+                "Ascenso, mudanza, compra grande: el peso imaginado supera al vivido porque la atención se estaciona ahí. Antes de decidir por el foco, imagina la vida entera con el hecho ya incorporado.",
+                "¿Qué ocupa tu pensamiento hoy con peso mayor que el real?"
+              ],
+              [
+                "Conclusiones",
+                "",
+                "El cierre amarra los dos sistemas, sesgos y elecciones en una propuesta práctica: reconocer las señales de campo minado cognitivo, usar lenguaje preciso para los sesgos y diseñar decisiones — e instituciones — que ayuden al Sistema 2 a vigilar al Sistema 1.",
+                "No se puede apagar el Sistema 1; se puede diseñar el ambiente para que yerre menos.",
+                "Lista de verificación, política de riesgo, visión de fuera, pausa antes del sí: son diseños de ambiente contra sesgo conocido. La conclusión del libro es un programa de higiene de decisión.",
+                "¿Qué diseño simple protegería tu próxima decisión importante de tu sesgo más conocido?"
               ]
             ],
             "lessons": [
@@ -20078,122 +22880,293 @@
             ],
             "parts": [
               "The Garden of Eden and the Greeks",
-              "Renaissance, rationalism and empiricism",
+              "Aristotle, Hellenism and the Middle Ages",
+              "Renaissance, Rationalism and Empiricism",
+              "The Enlightenment and Kant",
               "Romanticism, Hegel, Kierkegaard and Marx",
-              "The twentieth century and Sophie's enigma"
+              "Darwin, Freud and Our Own Time",
+              "The Garden Party and the Big Bang"
             ],
             "chapters": [
               [
-                "The Garden of Eden and the top hat",
+                "The Garden of Eden",
                 "",
-                "“Who are you? Where does the world come from?” — the letters begin and Sophie discovers philosophy is born of childlike wonder adults lost. The universe as rabbit from the hat: whoever gets used to it stops asking.",
-                "Philosophy begins in the wonder habit puts to sleep.",
-                "Ask a child's question about something you treat as obvious.",
-                "Which wonder did you lose by getting used to things?"
+                "Sophie, almost fifteen, receives an anonymous note: “Who are you?” — and another: “Where does the world come from?”. The novel opens with the questions routine usually buries and installs wonder as philosophy's starting point.",
+                "Philosophy begins when the obvious question starts bothering again.",
+                "Who are you, where does the world come from: child questions adults learn not to ask. Reserving time for them keeps curiosity alive after school.",
+                "Which “child question” did you stop asking?"
               ],
               [
-                "The natural philosophers and Democritus",
+                "The Top Hat",
                 "",
-                "Thales, Anaximander, Heraclitus, Parmenides and Democritus ask what the world is made of without resorting to myths: water, fire, change, permanence, atoms. It is natural explanation's birth — and of questions we still ask.",
-                "Explaining without myth was philosophy's first courage.",
-                "Pick a phenomenon and explain it without appealing to “it has always been so”.",
-                "Which myth of yours still explains what observation would explain better?"
+                "The correspondence course begins: we are like rabbits pulled from a top hat — the child wonders at the tip of the hairs, the adult settles at the bottom. Philosophizing is trying to climb back up to see the trick.",
+                "The adult settles at the hat's bottom; the philosopher tries climbing up the rabbit's hairs.",
+                "Habit is the hat's bottom: everything becomes obvious and nothing amazes. Cultivating deliberate wonder — looking at the familiar as strange — is an exercise in lucidity, not naivety.",
+                "What became so obvious to you that it stopped amazing?"
               ],
               [
-                "Socrates, Plato and Aristotle",
+                "The Myths",
                 "",
-                "The Greek trio: Socrates asks and dies for the question; Plato divides the world between shadows and Ideas, with the cave as image; Aristotle descends to earth, classifies, observes and builds logic. Sophie receives the course's heart here.",
-                "Ask, idealize, observe: three gestures founding Western thought.",
-                "Ask the Socratic question about a certainty of yours: what do you mean by that?",
-                "Do you live in the cave's shadows, or have you climbed out once?"
+                "Before philosophy, myth explained the world with gods and stories: Thor, the seasons, the origin of things. Gaarder shows myth as the first attempt at order — and what philosophy changes by trading story for argument.",
+                "Myth is the first explanation: a story organizing wonder before argument.",
+                "Every field has its founding myths explaining without proving. Recognizing them as story — useful, but story — is the step to demanding evidence without losing meaning.",
+                "Which founding myth of your field do you still treat as fact?"
               ],
               [
-                "Hellenism, Christianity and the Middle Ages",
+                "The Natural Philosophers",
                 "",
-                "Cynics, Stoics, Epicureans and Neoplatonists seek how to live well in an empire; Christianity meets Greek philosophy and the Middle Ages guards it in monasteries, with Augustine and Thomas Aquinas trying to marry faith and reason.",
-                "When the world tightens, philosophy becomes the art of living.",
-                "Pick a Stoic or Epicurean counsel and practice it for a week.",
-                "Was your life philosophy chosen, or only inherited from the environment?"
+                "Thales, Anaximander and Anaximenes seek the primordial matter — water, the boundless, air — without resorting to gods. It is natural explanation's birth: the world can be understood by the world's own causes.",
+                "Explaining nature by nature: there science and philosophy are born together.",
+                "Facing a phenomenon, seeking the cause in the system itself before invoking external force is the first philosophers' gesture — and remains the basic scientific gesture.",
+                "Where do you invoke external explanation before seeking the cause in the system itself?"
               ],
               [
-                "Renaissance and Baroque",
+                "Democritus",
                 "",
-                "The human returns to center: art, science and philosophy rediscover Antiquity and the individual. In the Baroque, awareness of life's brevity becomes art and thought — Shakespeare and the world-theater as stage.",
-                "Rediscovering the human is also rediscovering its brevity.",
-                "Do something Renaissance-like: study an art or science outside your field for pleasure.",
-                "Which human part of yours fell outside your life's center?"
+                "Democritus proposes atoms: indivisible, eternal particles whose combinations form everything, without plan or purpose. It is materialism being born — and an intuition physics would take two millennia to confirm in spirit.",
+                "Everything made of simple pieces combined: the atomic intuition organizes the world without a designer.",
+                "A complex system made of repeated simple pieces — brick, cell, pixel, word — is a repeating pattern. Understanding the piece and the combination rule is understanding the whole.",
+                "What are your system's “atoms” — the simple pieces combining everything?"
               ],
               [
-                "Descartes, Spinoza and Leibniz",
+                "Fate",
                 "",
-                "The rationalists: Descartes doubts everything until “I think, therefore I am”; Spinoza sees God and nature as one substance; Leibniz imagines monads and the best of possible worlds. Reason as knowledge's first source.",
-                "Doubting everything until finding firm ground is the Cartesian gesture.",
-                "List three certainties of yours and what would remain if you doubted each.",
-                "What is your “I think, therefore I am”: what can you not doubt?"
+                "The Delphic oracle, Oedipus and Greek belief in fate: how far is our life already written? The chapter poses the question running through the book — and Sophie's life, as she begins suspecting who writes hers.",
+                "Fate is the question of who writes the story: gods, chance or us.",
+                "Feeling like a character in someone else's story — company, family, algorithm — is a common experience. Naming who writes each part returns what can be rewritten.",
+                "Which part of your story do you treat as fate, when you could rewrite it?"
               ],
               [
-                "Locke, Hume and Berkeley",
+                "Socrates",
                 "",
-                "The empiricists answer: the mind is born a blank slate and everything comes from experience; Hume dissolves cause and self into association habits; Berkeley asks whether the world exists unperceived. Sophie feels common sense's ground tremble.",
-                "Experience is the source; habit is what we call cause and self.",
-                "Observe a “cause” you assume and separate observation from habit.",
-                "Which certainty of yours is only custom of seeing one thing after another?"
+                "Socrates writes nothing, asks everything and pays with his life: “I know that I know nothing” as method. Maieutics — midwifing ideas with questions — becomes the critical-thinking model the whole book practices.",
+                "Knowing you do not know is knowledge's beginning: a good question is worth more than a ready answer.",
+                "In a meeting, whoever asks well changes the decision more than whoever asserts loudly. Practicing the Socratic question — defining terms, asking examples, testing consequences — is thought hygiene.",
+                "Which certainty of yours never passed a Socratic question?"
               ],
               [
-                "Enlightenment and Kant",
+                "Athens",
                 "",
-                "The Enlightenment bets on reason and freedom; Kant makes the synthesis: the mind does not only receive the world, it organizes it with its own forms — space, time, causality. We know phenomena; the thing-in-itself remains beyond. And morality gains the categorical imperative.",
-                "The mind organizes the world it receives: knowing is also constructing.",
-                "Apply the categorical imperative to a decision of yours: what if everyone did the same?",
-                "Do you treat people as ends, or as means to your plans?"
+                "Sophie “visits” classical Athens: democracy, theater, sophists selling rhetoric and the tension between convincing and knowing truth. The setting where Socrates, Plato and Aristotle will think.",
+                "Democracy and philosophy are born together: where public debate happens, arguing becomes necessity.",
+                "An environment rewarding rhetoric produces sophists; one rewarding evidence produces science. Notice which of the two your milieu is rewarding.",
+                "Does your environment reward convincing or knowing?"
               ],
               [
-                "Romanticism and Hegel",
+                "Plato",
                 "",
-                "Romanticism exalts feeling, nature and the creative self; Hegel answers with Spirit realizing itself in history through thesis, antithesis and synthesis. Sophie sees ideas gain biography: each age thinks against the previous and carries it along.",
-                "Ideas have history: each age thinks against the previous and carries it.",
-                "Trace an idea of yours' genealogy: against what was it born?",
-                "Which idea of yours is only reaction to the previous generation?"
+                "The world of ideas and the allegory of the cave: what we see are shadows of perfect forms, and philosophizing is leaving the cave — with light's discomfort. Plato founds Western metaphysics in this chapter.",
+                "Leaving the cave hurts the eyes: new truth first dazzles, then illuminates.",
+                "Shadow on the wall is the version of the world we receive — media, report, indicator. Asking what projects the shadow is the Platonic gesture that remains current.",
+                "Which shadow do you take for the thing itself?"
               ],
               [
-                "Kierkegaard and Marx",
+                "The Major's Cabin",
                 "",
-                "Kierkegaard returns philosophy to the individual who chooses and suffers; Marx returns it to matter, labor and class struggle. Two correctives to the Hegelian system: concrete existence and economic history ask for the floor.",
-                "A beautiful system replaces neither concrete existence nor material conditions.",
-                "Name an existential choice of yours and a material condition limiting it.",
-                "Do you explain your life only by ideas, or also by matter and choice?"
+                "Sophie finds the mysterious cabin and a mirror that winks: the novel begins showing its seams, and the question “who writes my story?” gains body. The narrative frame becomes philosophical theme.",
+                "When the story shows its seams, the question changes: who is telling?",
+                "Noticing the frame — who narrates, who edits, who chooses the angle — changes any account's reading, from newspaper to meeting. The cabin is the reminder to seek the narrator.",
+                "Who narrates the story you are living at work?"
               ],
               [
-                "Darwin and Freud",
+                "Aristotle",
                 "",
-                "Darwin removes humans from the biological center; Freud, from their own center, with the unconscious governing beneath reason. Sophie receives both blows — and twentieth-century philosophy is born of this double creative humiliation.",
-                "We are center neither of nature nor of ourselves — and that frees.",
-                "Observe an act of yours reason does not explain and the unconscious perhaps does.",
-                "Which part of you decides without asking reason's permission?"
+                "Aristotle brings ideas back to earth: form inside things, logic as instrument, ethics of the mean and man as political animal. Western knowledge's organizer for two thousand years.",
+                "Between Plato and Aristotle lives the eternal tension: ideal above or form inside things.",
+                "Classifying, defining, seeking the mean between excesses: the Aristotelian method remains any well-done analysis's skeleton.",
+                "Where are you in the excess asking for the Aristotelian mean?"
               ],
               [
-                "Existentialism and Sartre",
+                "Hellenism",
                 "",
-                "Existence precedes essence: humans are condemned to be free and invent themselves without excuses. Sartre, Simone de Beauvoir and Camus's absurd close the course with radical responsibility of whoever has no ready script.",
-                "Without a ready script, freedom is condemnation and dignity at once.",
-                "Name an excuse of yours Sartre would call bad faith.",
-                "Do you assume your freedom, or outsource the blame?"
+                "Cynics, Stoics, Epicureans and Neoplatonists: after Alexander, philosophy becomes the art of living in a large, insecure world. Each school is an answer to “how to be happy and free?”.",
+                "When the world becomes large and insecure, philosophy becomes the art of living.",
+                "Stoicism for what we do not control, Epicureanism for simple pleasure, Cynicism against convention: the Hellenistic menu keeps being chosen, under other names, every day.",
+                "Which Hellenistic school do you practice without knowing its name?"
               ],
               [
-                "The Big Bang and the universe",
+                "The Postcards",
                 "",
-                "Modern cosmology enters the lesson: expanding universe, hot origin and the meaning question at cosmic scale. Sophie looks at the stars with the whole course on her back — science and philosophy meet again.",
-                "Looking at the cosmos with philosophy and science together returns the initial wonder.",
-                "Look at the sky for five minutes without a phone and note a question arising.",
-                "When was the last time the universe amazed you?"
+                "Postcards from Lebanon to a certain Hilde begin arriving in Sophie's mailbox: the other story invades hers. The major's mystery deepens and the reader notices two planes touching.",
+                "When another story invades yours, pay attention: the frame is moving.",
+                "An off-script signal — data that does not fit, repeated coincidence — usually announces the model is incomplete. Treating the strange as clue, not noise, is the investigative gesture.",
+                "Which off-script “postcard” have you been ignoring?"
               ],
               [
-                "The garden party and the escape",
+                "Two Cultures",
                 "",
-                "The plot reveals itself: Sophie and Alberto are characters in the book the major writes for his daughter Hilde — and decide to flee the fiction. The novel becomes its own lesson: whoever realizes they are a character can at least choose how to act in the story.",
-                "Perceiving the script is already beginning to choose within it.",
-                "Identify a script you follow without having written it and a possible deviation.",
-                "Are you author, character, or both in your story?"
+                "Indo-Europeans and Semites: two ways of seeing the world — cyclical and visual against linear and historical — meeting and mixing in the West's formation. Gaarder prepares the ground for Christianity and the Middle Ages.",
+                "Cultures see time differently: cycle against line changes everything expected of the future.",
+                "A team thinking in cycles and one thinking in straight line disagree without knowing why. Naming the time view behind the conflict unlocks the conversation.",
+                "Does your work culture think in cycle or in line?"
+              ],
+              [
+                "The Middle Ages",
+                "",
+                "A thousand years of philosophy serving faith: Augustine, Thomas Aquinas and the attempt to reconcile reason and revelation. The chapter undoes the “dark ages” prejudice without hiding its limits.",
+                "Reason and faith negotiating for a thousand years: the Middle Ages thought more than the nickname suggests.",
+                "Every era has its untouchable authority and its thinkers negotiating with it. Recognizing your time's authority is the first step to thinking beyond it.",
+                "What is your field's untouchable authority today?"
+              ],
+              [
+                "The Renaissance",
+                "",
+                "Man returns to the center: humanism, nascent science, Copernicus and Galileo displacing Earth — and man — from the universe's center. Authority yields to observation and experience.",
+                "Renaissance is trading authority for observation, even when observation humiliates.",
+                "Discovering we are not at the center — of the market, the company, the universe — hurts and frees. Whoever accepts the displacement sees the system as it is.",
+                "From which center have you not yet accepted being displaced?"
+              ],
+              [
+                "The Baroque",
+                "",
+                "Theater, contrast and vanity: the Baroque thinks life as stage and time as destroyer — Shakespeare, Calderón and memento mori. Sophie feels the theme in her own escaping story.",
+                "Life as stage: the Baroque recalls the role ends and the actor leaves the scene.",
+                "Remembering finitude — of project, role, life — is not morbidity: it is what gives choices weight. Memento mori is a prioritization tool.",
+                "What would you prioritize differently remembering the role ends?"
+              ],
+              [
+                "Descartes",
+                "",
+                "“I think, therefore I am”: Descartes doubts everything to find an indubitable foundation and inaugurates modern rationalism, with the mind-matter separation still haunting us.",
+                "Doubting everything to find firm ground: the Cartesian method starts from zero on purpose.",
+                "Rebuilding a belief from what resists doubt is an exercise worth for plans, budgets and convictions. What remains after methodical doubt is foundation.",
+                "What remains of your certainties after methodical doubt?"
+              ],
+              [
+                "Spinoza",
+                "",
+                "Spinoza answers Descartes with one substance only: God or Nature, everything connected by necessity. Freedom, for him, is understanding necessity instead of imagining oneself outside it.",
+                "Freedom is not escaping necessity: it is understanding it and acting with it.",
+                "A system where everything connects — economy, ecosystem, team — punishes whoever imagines themselves outside it. Understanding the links is freedom's realistic form.",
+                "Where do you imagine yourself outside a system you are part of?"
+              ],
+              [
+                "Locke",
+                "",
+                "Locke founds empiricism: the mind is born a blank slate and all knowledge comes from experience. Political liberalism is also born here — natural rights and government by consent.",
+                "Blank slate: experience writes, and authority needs consent.",
+                "If knowledge comes from experience, exposure and practice are worth more than discourse. And if government asks consent, leadership asks renewed legitimacy, not just title.",
+                "What did your experience write that no course would teach?"
+              ],
+              [
+                "Hume",
+                "",
+                "Hume takes empiricism to the limit: causality is habit, the self is a bundle of perceptions and ought cannot be derived from observation. The elegant skepticism that would wake Kant from dogmatic slumber.",
+                "Cause is successful habit: we expect the future to repeat the past because it always did — until it does not.",
+                "“It always worked this way” is induction, not guarantee. Plans based only on habit need margin for the day the pattern breaks.",
+                "Which “it always was so” sustains your plan without margin?"
+              ],
+              [
+                "Berkeley",
+                "",
+                "Berkeley radicalizes: to be is to be perceived — the material world exists only as ideas in a mind, sustained by God. The chapter prepares the novel's turn: what if Sophie is an idea in someone's mind?",
+                "To be is to be perceived: the question of who perceives becomes the question of who exists.",
+                "Brand, reputation, digital presence: a growing part of social existence is being perceived. Caring for perception without caring for the thing, though, is idealism becoming a trap.",
+                "What in you only exists when perceived?"
+              ],
+              [
+                "Bjerkely",
+                "",
+                "The cabin's name reveals the game: Bjerkely echoes Berkeley, and Sophie understands she may be a character in the book the major writes for Hilde. The previous chapter's philosophy becomes her situation.",
+                "Discovering yourself a character changes the question: not “who am I”, but “who writes me — and can I escape?”.",
+                "Recognizing yourself inside someone else's script — company, family, era script — is the first step to negotiating your own role instead of only playing it.",
+                "In which other's script did you notice, late, that you were a character?"
+              ],
+              [
+                "The Enlightenment",
+                "",
+                "Reason, rights and progress: the Enlightenment bets knowledge liberates — Montesquieu, Voltaire, Rousseau and the French Revolution on the horizon. Sophie and Alberto plan escaping the major with the same faith in reason.",
+                "Enlightenment is the bet that thinking for yourself liberates: dare to know.",
+                "The right to question authority with argument is an Enlightenment inheritance lost without use. Exercising public reason — disagreeing with evidence — keeps the inheritance alive.",
+                "Where do you delegate the thinking the Enlightenment told you to assume?"
+              ],
+              [
+                "Kant",
+                "",
+                "Kant synthesizes rationalism and empiricism: the mind structures experience with its own forms, we know phenomena, not the thing-in-itself — and morality is founded on the categorical imperative, treating people as ends.",
+                "The mind does not copy the world: it structures it — and a person is never only a means.",
+                "Mental glasses — categories, metrics, models — shape what we can see. Knowing your own glasses and treating people as ends, not resources, is Kant's double practical legacy.",
+                "Which mental glasses do you use without noticing they are glasses?"
+              ],
+              [
+                "Romanticism",
+                "",
+                "Against cold reason, Romanticism exalts feeling, imagination, nature and the creative genius. The world becomes mystery again — and Sophie, a character, feels the call to be more than an idea in the major's head.",
+                "Romanticism is feeling's revolt against reason turned bureaucracy.",
+                "Creativity, intuition and bond with nature are not decoration on serious work: they are its source. A metrics-only culture produces the malaise Romanticism already diagnosed.",
+                "What does feeling know in your work that metrics do not capture?"
+              ],
+              [
+                "Hegel",
+                "",
+                "Hegel thinks history as spirit realizing itself through contradictions: thesis, antithesis, synthesis. Truth is process, not photograph — each era carries the negation overcoming it.",
+                "Contradiction is not thought's defect: it is the motor by which it advances.",
+                "Well-led idea conflict produces synthesis better than either side alone. Treating divergence as raw material, not threat, is the useful Hegelian gesture in any team.",
+                "Which current contradiction could become synthesis if well led?"
+              ],
+              [
+                "Kierkegaard",
+                "",
+                "Kierkegaard returns philosophy to the individual: subjective truth, choice's anguish and existence's aesthetic, ethical and religious stages. Against Hegel's system, the concrete person who must decide.",
+                "No system decides for you: concrete choice is non-transferable.",
+                "The aesthetic stage seeks pleasure, the ethical assumes duty, the religious bets faith: mapping which stage a decision lives in clarifies inner conflict. Anguish, here, is freedom's sign, not defect.",
+                "In which stage — pleasure, duty or faith — does your hardest decision live today?"
+              ],
+              [
+                "Marx",
+                "",
+                "Marx inverts Hegel: it is not consciousness making history, it is material conditions — labor, property, class struggle. Philosophy descends to the factory and becomes critique of political economy.",
+                "Ideas have a material address: who produces and who owns shapes what is thought.",
+                "Before discussing an organization's values, look at incentives, property and who keeps the surplus. The materialist question remains the one that most clarifies — and most bothers.",
+                "Who keeps the surplus in your system — and what does that explain?"
+              ],
+              [
+                "Darwin",
+                "",
+                "Natural selection: variation, heredity and environmental pressure explain life's diversity without a designer. Man becomes animal again — kin to the others — and teleology loses the throne.",
+                "Evolution has no goal: it has variation, selection and time — the rest is retrospect.",
+                "Product, idea and institution also evolve by variation and environmental selection. Generating variants and letting the environment select usually beats the perfect plan drawn beforehand.",
+                "Where do you plan perfection when you should generate variants and select?"
+              ],
+              [
+                "Freud",
+                "",
+                "Freud reveals the unconscious: id, ego and superego in permanent negotiation, dreams as royal road and slips as leaks. The ego is not master even in its own house.",
+                "Not even in our own house are we masters: the unconscious votes in every decision.",
+                "Declared motive and real motive do not always coincide — in others and in us. Asking “what else may be moving this?” is Freud's practical inheritance, without needing the couch.",
+                "Which of your decisions has a declared motive and another, probably, real one?"
+              ],
+              [
+                "Our Own Time",
+                "",
+                "Existentialism, Sartre and condemned freedom: existence precedes essence, we are what we make of ourselves. The chapter reaches Sophie's present — and the reader, who must also make themselves.",
+                "Existence precedes essence: you are what you do, not the label you received.",
+                "Career, identity, reputation: treating yourself as open project, not fixed essence, returns agency. Bad faith is pretending the script decided for you.",
+                "Where do you use a label as excuse not to remake yourself?"
+              ],
+              [
+                "The Garden Party",
+                "",
+                "Sophie's birthday party becomes the escape's stage: she and Alberto flee the major's book amid the celebration, while guests watch the world unravel. The frame, at last, is crossed.",
+                "Escaping someone else's script happens mid-party, not after it.",
+                "Leaving a role that no longer fits — job, relationship, identity — rarely has a perfect moment. Sophie's escape recalls the crossing is made with what one has, when one decides.",
+                "Which escape of yours awaits a perfect moment that never comes?"
+              ],
+              [
+                "Counterpoint",
+                "",
+                "Hilde finishes reading the book her father wrote for her — the same we read — and the counterpoint between the two girls closes the design: reader and character look at each other in narrative's mirror.",
+                "Reading is also being read by the story: counterpoint returns the mirror to the reader.",
+                "Every story we consume positions us: character, reader, author. Noticing your own position — and that it can change — is what counterpoint teaches without saying.",
+                "In the story you consume every day, are you character, reader or author?"
+              ],
+              [
+                "The Big Bang",
+                "",
+                "Sophie and Alberto, now invisible, contemplate the universe: billions of years, stars being born and dying, and the initial question — where does the world come from? — answered with renewed wonder, not a full stop.",
+                "The book's last answer is greater wonder: knowing more does not close the question, it deepens it.",
+                "Cosmic scale puts problems back to right size without annulling them. Looking at the whole — universe, history, entire life — now and then keeps detail from becoming prison.",
+                "When was the last time you looked at your life at the whole's scale?"
               ]
             ],
             "lessons": [
@@ -20217,122 +23190,293 @@
             ],
             "parts": [
               "El jardín del Edén y los griegos",
+              "Aristóteles, helenismo y Edad Media",
               "Renacimiento, racionalismo y empirismo",
+              "Ilustración y Kant",
               "Romanticismo, Hegel, Kierkegaard y Marx",
-              "El siglo XX y el enigma de Sofía"
+              "Darwin, Freud y nuestro tiempo",
+              "La fiesta en el jardín y la gran explosión"
             ],
             "chapters": [
               [
-                "El jardín del Edén y la galera",
+                "El jardín del Edén",
                 "",
-                "«¿Quién eres? ¿De dónde viene el mundo?» — las cartas empiezan y Sofía descubre que la filosofía nace del asombro infantil que los adultos perdieron. El universo como conejo sacado de la galera: quien se acostumbra, no pregunta más.",
-                "La filosofía empieza en el asombro que el hábito adormece.",
-                "Haz una pregunta de niño sobre algo que tratas como obvio.",
-                "¿Qué asombro perdiste por haberte acostumbrado?"
+                "Sofía, casi quince años, recibe una nota anónima: “¿Quién eres?” — y otra: “¿De dónde viene el mundo?”. La novela abre con las preguntas que la rutina suele enterrar e instala el asombro como punto de partida de la filosofía.",
+                "La filosofía empieza cuando la pregunta obvia vuelve a incomodar.",
+                "Quién eres, de dónde viene el mundo: preguntas de niño que el adulto aprende a no hacer. Reservar tiempo para ellas mantiene viva la curiosidad después de la escuela.",
+                "¿Qué pregunta “de niño” dejaste de hacer?"
               ],
               [
-                "Los filósofos de la naturaleza y Demócrito",
+                "El sombrero de copa",
                 "",
-                "Tales, Anaximandro, Heráclito, Parménides y Demócrito preguntan de qué está hecho el mundo sin recurrir a los mitos: agua, fuego, cambio, permanencia, átomos. Es el nacimiento de la explicación natural y de las preguntas que aún hacemos.",
-                "Explicar sin mito fue el primer valor de la filosofía.",
-                "Elige un fenómeno y explícalo sin apelar a «siempre fue así».",
-                "¿Qué mito tuyo aún explica lo que la observación explicaría mejor?"
+                "El curso por correspondencia empieza: somos como conejos sacados de un sombrero de copa: el niño se asombra en la punta de los pelos, el adulto se acomoda en el fondo. Filosofar es intentar subir de vuelta para mirar el truco.",
+                "El adulto se acomoda en el fondo del sombrero; el filósofo intenta subir por los pelos del conejo.",
+                "El hábito es el fondo del sombrero: todo se vuelve obvio y nada asombra. Cultivar asombro deliberado — mirar lo familiar como extraño — es ejercicio de lucidez, no de ingenuidad.",
+                "¿Qué se volvió tan obvio para ti que dejó de asombrar?"
               ],
               [
-                "Sócrates, Platón y Aristóteles",
+                "Los mitos",
                 "",
-                "El trío griego: Sócrates pregunta y muere por la pregunta; Platón divide el mundo entre sombras e Ideas, con la caverna como imagen; Aristóteles baja a la tierra, clasifica, observa y construye la lógica. Sofía recibe aquí el corazón del curso.",
-                "Preguntar, idealizar, observar: tres gestos que fundan el pensamiento occidental.",
-                "Haz la pregunta socrática sobre una certeza tuya: ¿qué quieres decir con eso?",
-                "¿Vives en las sombras de la caverna o ya subiste alguna vez?"
+                "Antes de la filosofía, el mito explicaba el mundo con dioses e historias: Thor, las estaciones, el origen de las cosas. Gaarder muestra el mito como primer intento de orden, y lo que la filosofía cambia al trocar historia por argumento.",
+                "El mito es la primera explicación: historia que organiza el asombro antes del argumento.",
+                "Toda área tiene sus mitos fundadores que explican sin probar. Reconocerlos como historia — útil, pero historia — es el paso para pedir evidencia sin perder el sentido.",
+                "¿Qué mito fundador de tu área aún tratas como hecho?"
               ],
               [
-                "Helenismo, cristianismo y Edad Media",
+                "Los filósofos de la naturaleza",
                 "",
-                "Cínicos, estoicos, epicúreos y neoplatónicos buscan cómo vivir bien en un imperio; el cristianismo encuentra la filosofía griega y la Edad Media la guarda en los monasterios, con Agustín y Tomás de Aquino intentando casar fe y razón.",
-                "Cuando el mundo aprieta, la filosofía se vuelve arte de vivir.",
-                "Elige un consejo estoico o epicúreo y practícalo por una semana.",
-                "¿Tu filosofía de vida fue elegida o solo heredada del ambiente?"
+                "Tales, Anaximandro y Anaxímenes buscan la materia primordial — agua, lo ilimitado, aire — sin recurrir a los dioses. Es el nacimiento de la explicación natural: el mundo puede entenderse por causas del propio mundo.",
+                "Explicar la naturaleza por la naturaleza: ahí nacen la ciencia y la filosofía juntas.",
+                "Ante un fenómeno, buscar la causa en el propio sistema antes de invocar fuerza externa es el gesto de los primeros filósofos, y sigue siendo el gesto científico básico.",
+                "¿Dónde invocas explicación externa antes de buscar la causa en el propio sistema?"
               ],
               [
-                "Renacimiento y Barroco",
+                "Demócrito",
                 "",
-                "El humano vuelve al centro: arte, ciencia y filosofía redescubren la Antigüedad y el individuo. En el Barroco, la conciencia de la brevedad de la vida se vuelve arte y pensamiento: Shakespeare y el teatro del mundo como escenario.",
-                "Redescubrir lo humano es también redescubrir su brevedad.",
-                "Haz algo renacentista: estudia un arte o ciencia fuera de tu área por placer.",
-                "¿Qué parte humana tuya quedó fuera del centro de tu vida?"
+                "Demócrito propone los átomos: partículas indivisibles y eternas cuyas combinaciones forman todo, sin plan ni propósito. Es el materialismo naciendo, y una intuición que la física tardaría dos milenios en confirmar en espíritu.",
+                "Todo hecho de piezas simples combinadas: la intuición atómica organiza el mundo sin diseñador.",
+                "Un sistema complejo hecho de piezas simples repetidas — ladrillo, célula, píxel, palabra — es un patrón que se repite. Entender la pieza y la regla de combinación es entender el todo.",
+                "¿Cuáles son los “átomos” de tu sistema, las piezas simples que combinan todo?"
               ],
               [
-                "Descartes, Spinoza y Leibniz",
+                "El destino",
                 "",
-                "Los racionalistas: Descartes duda de todo hasta el «pienso, luego existo»; Spinoza ve a Dios y la naturaleza como una sola sustancia; Leibniz imagina mónadas y el mejor de los mundos posibles. La razón como fuente primera del conocimiento.",
-                "Dudar de todo hasta hallar el suelo firme es el gesto cartesiano.",
-                "Lista tres certezas tuyas y lo que quedaría si dudaras de cada una.",
-                "¿Cuál es tu «pienso, luego existo»: qué no consigues dudar?"
+                "Oráculo de Delfos, Edipo y la creencia griega en el destino: ¿hasta dónde nuestra vida ya está escrita? El capítulo pone la pregunta que atraviesa el libro, y la vida de Sofía, que empieza a desconfiar de quién escribe la suya.",
+                "El destino es la pregunta sobre quién escribe la historia: dioses, azar o nosotros.",
+                "Sentirse personaje de historia ajena — empresa, familia, algoritmo — es experiencia común. Nombrar quién escribe cada parte devuelve lo que puede reescribirse.",
+                "¿Qué parte de tu historia tratas como destino, pudiendo reescribirla?"
               ],
               [
-                "Locke, Hume y Berkeley",
+                "Sócrates",
                 "",
-                "Los empiristas responden: la mente nace como hoja en blanco y todo viene de la experiencia; Hume disuelve causa y yo en hábitos de asociación; Berkeley pregunta si el mundo existe sin ser percibido. Sofía siente temblar el suelo del sentido común.",
-                "La experiencia es la fuente; el hábito es lo que llamamos causa y yo.",
-                "Observa una «causa» que asumes y separa observación de hábito.",
-                "¿Qué certeza tuya es solo costumbre de ver una cosa después de otra?"
+                "Sócrates no escribe nada, pregunta todo y paga con la vida: “solo sé que nada sé” como método. La mayéutica — parir ideas con preguntas — se vuelve el modelo de pensamiento crítico que todo el libro practica.",
+                "Saber que no sabes es el comienzo del saber: una buena pregunta vale más que una respuesta lista.",
+                "En una reunión, quien pregunta bien cambia la decisión más que quien afirma alto. Practicar la pregunta socrática — definir términos, pedir ejemplo, probar consecuencia — es higiene de pensamiento.",
+                "¿Qué certeza tuya nunca pasó por una pregunta socrática?"
               ],
               [
-                "Ilustración y Kant",
+                "Atenas",
                 "",
-                "La Ilustración apuesta por la razón y la libertad; Kant hace la síntesis: la mente no solo recibe el mundo, lo organiza con formas propias: espacio, tiempo, causalidad. Conocemos los fenómenos; la cosa en sí permanece más allá. Y la moral gana el imperativo categórico.",
-                "La mente organiza el mundo que recibe: conocer es también construir.",
-                "Aplica el imperativo categórico a una decisión tuya: ¿y si todos hicieran lo mismo?",
-                "¿Tratas a las personas como fines o como medios para tus planes?"
+                "Sofía “visita” la Atenas clásica: democracia, teatro, sofistas que vendían retórica y la tensión entre convencer y conocer la verdad. El escenario donde Sócrates, Platón y Aristóteles van a pensar.",
+                "Democracia y filosofía nacen juntas: donde se debate en público, argumentar se vuelve necesidad.",
+                "Un ambiente que premia retórica produce sofistas; uno que premia evidencia produce ciencia. Observa cuál de los dos está premiando tu medio.",
+                "¿Tu ambiente premia convencer o conocer?"
               ],
               [
-                "Romanticismo y Hegel",
+                "Platón",
                 "",
-                "El Romanticismo exalta sentimiento, naturaleza y el yo creador; Hegel responde con el Espíritu que se realiza en la historia por tesis, antítesis y síntesis. Sofía ve las ideas ganar biografía: cada época piensa contra la anterior y la carga consigo.",
-                "Las ideas tienen historia: cada época piensa contra la anterior y la carga.",
-                "Traza la genealogía de una idea tuya: ¿contra qué nació?",
-                "¿Qué idea tuya es solo reacción a la generación anterior?"
+                "El mundo de las ideas y la alegoría de la caverna: lo que vemos son sombras de formas perfectas, y filosofar es salir de la caverna, con la incomodidad de la luz. Platón funda la metafísica occidental en este capítulo.",
+                "Salir de la caverna duele en los ojos: la verdad nueva primero ofusca, después ilumina.",
+                "La sombra en la pared es la versión que recibimos del mundo: medios, relato, indicador. Preguntar qué proyecta la sombra es el gesto platónico que sigue actual.",
+                "¿Qué sombra tomas por la cosa misma?"
               ],
               [
-                "Kierkegaard y Marx",
+                "La cabaña del mayor",
                 "",
-                "Kierkegaard devuelve la filosofía al individuo que elige y sufre; Marx la devuelve a la materia, al trabajo y a la lucha de clases. Dos correctivos al sistema hegeliano: la existencia concreta y la historia económica piden la palabra.",
-                "El sistema bonito no sustituye la existencia concreta ni las condiciones materiales.",
-                "Nombra una elección existencial tuya y una condición material que la limita.",
-                "¿Explicas tu vida solo por ideas o también por materia y elección?"
+                "Sofía encuentra la cabaña misteriosa y un espejo que guiña: la novela empieza a mostrar sus costuras, y la pregunta “¿quién escribe mi historia?” gana cuerpo. El marco narrativo se vuelve tema filosófico.",
+                "Cuando la historia muestra las costuras, la pregunta cambia: ¿quién está contando?",
+                "Percibir el marco — quién narra, quién edita, quién elige el ángulo — cambia la lectura de cualquier relato, del diario a la reunión. La cabaña es el recordatorio de buscar al narrador.",
+                "¿Quién narra la historia que estás viviendo en el trabajo?"
               ],
               [
-                "Darwin y Freud",
+                "Aristóteles",
                 "",
-                "Darwin quita al humano del centro biológico; Freud, del centro de sí mismo, con el inconsciente gobernando por debajo de la razón. Sofía recibe ambos golpes, y la filosofía del siglo XX nace de esa doble humillación creadora.",
-                "No somos centro ni de la naturaleza ni de nosotros mismos, y eso libera.",
-                "Observa un acto tuyo que la razón no explica y el inconsciente quizá sí.",
-                "¿Qué parte de ti decide sin pedir permiso a la razón?"
+                "Aristóteles trae las ideas de vuelta a la tierra: forma dentro de las cosas, lógica como instrumento, ética del término medio y el hombre como animal político. El organizador del conocimiento occidental por dos mil años.",
+                "Entre Platón y Aristóteles vive la tensión eterna: ideal arriba o forma dentro de las cosas.",
+                "Clasificar, definir, buscar el término medio entre excesos: el método aristotélico sigue siendo el esqueleto de cualquier análisis bien hecho.",
+                "¿Dónde estás en el exceso que pide el término medio aristotélico?"
               ],
               [
-                "Existencialismo y Sartre",
+                "Helenismo",
                 "",
-                "La existencia precede a la esencia: el humano está condenado a ser libre e inventarse sin excusas. Sartre, Simone de Beauvoir y el absurdo de Camus cierran el curso con la responsabilidad radical de quien no tiene guion listo.",
-                "Sin guion listo, la libertad es condena y dignidad a la vez.",
-                "Nombra una excusa tuya que Sartre llamaría mala fe.",
-                "¿Asumes tu libertad o tercerizas la culpa?"
+                "Cínicos, estoicos, epicúreos y neoplatónicos: después de Alejandro, la filosofía se vuelve arte de vivir en un mundo grande e inseguro. Cada escuela es una respuesta a “¿cómo ser feliz y libre?”.",
+                "Cuando el mundo se vuelve grande e inseguro, la filosofía se vuelve arte de vivir.",
+                "Estoicismo para lo que no controlamos, epicureísmo para el placer simple, cinismo contra la convención: el menú helenístico sigue eligiéndose, con otros nombres, cada día.",
+                "¿Qué escuela helenística practicas sin saber el nombre?"
               ],
               [
-                "El Big Bang y el universo",
+                "Las tarjetas postales",
                 "",
-                "La cosmología moderna entra en la clase: universo en expansión, origen caliente y la pregunta por el sentido a escala cósmica. Sofía mira las estrellas con todo el curso a cuestas: ciencia y filosofía vuelven a encontrarse.",
-                "Mirar el cosmos con filosofía y ciencia juntas devuelve el asombro inicial.",
-                "Mira el cielo por cinco minutos sin celular y anota una pregunta que surja.",
-                "¿Cuándo fue la última vez que el universo te asombró?"
+                "Tarjetas postales del Líbano para una tal Hilde empiezan a llegar al buzón de Sofía: la otra historia invade la suya. El misterio del mayor se profundiza y el lector percibe que hay dos planos tocándose.",
+                "Cuando otra historia invade la tuya, presta atención: el marco se está moviendo.",
+                "Una señal fuera del guion — dato que no encaja, coincidencia repetida — suele anunciar que el modelo está incompleto. Tratar lo extraño como pista, no como ruido, es el gesto investigativo.",
+                "¿Qué “tarjeta postal” fuera del guion vienes ignorando?"
               ],
               [
-                "La fiesta en el jardín y la fuga",
+                "Dos culturas",
                 "",
-                "La trama se revela: Sofía y Alberto son personajes del libro que el mayor escribe para su hija Hilde, y deciden huir de la ficción. La novela se vuelve su propia lección: quien percibe que es personaje puede, al menos, elegir cómo actuar en la historia.",
-                "Percibir el guion ya es empezar a elegir dentro de él.",
-                "Identifica un guion que sigues sin haberlo escrito y un desvío posible.",
-                "¿Eres autor, personaje o ambos en tu historia?"
+                "Indoeuropeos y semitas: dos maneras de ver el mundo — cíclica y visual contra lineal e histórica — que se encuentran y se mezclan en la formación de Occidente. Gaarder prepara el terreno para el cristianismo y la Edad Media.",
+                "Las culturas ven el tiempo de modos distintos: ciclo contra línea cambia todo lo que se espera del futuro.",
+                "Un equipo que piensa en ciclos y otro en línea recta discrepan sin saber por qué. Nombrar la visión de tiempo detrás del conflicto destraba la conversación.",
+                "¿Tu cultura de trabajo piensa en ciclo o en línea?"
+              ],
+              [
+                "La Edad Media",
+                "",
+                "Mil años de filosofía al servicio de la fe: Agustín, Tomás de Aquino y el intento de conciliar razón y revelación. El capítulo deshace el prejuicio de la “edad de las tinieblas” sin esconder sus límites.",
+                "Razón y fe negociando por mil años: la Edad Media pensó más de lo que el apodo sugiere.",
+                "Toda época tiene su autoridad intocable y sus pensadores negociando con ella. Reconocer la autoridad de tu tiempo es el primer paso para pensar más allá de ella.",
+                "¿Cuál es la autoridad intocable de tu área hoy?"
+              ],
+              [
+                "El Renacimiento",
+                "",
+                "El hombre vuelve al centro: humanismo, ciencia naciente, Copérnico y Galileo desplazando a la Tierra — y al hombre — del centro del universo. La autoridad cede lugar a la observación y la experiencia.",
+                "Renacimiento es cambiar autoridad por observación, incluso cuando la observación humilla.",
+                "Descubrir que no estamos en el centro — del mercado, de la empresa, del universo — duele y libera. Quien acepta el desplazamiento ve el sistema como es.",
+                "¿De qué centro aún no aceptaste ser desplazado?"
+              ],
+              [
+                "La época barroca",
+                "",
+                "Teatro, contraste y vanidad: el Barroco piensa la vida como palco y el tiempo como destructor: Shakespeare, Calderón y el memento mori. Sofía siente el tema en su propia historia que se le escapa.",
+                "La vida como palco: el Barroco recuerda que el papel acaba y el actor sale de escena.",
+                "Recordar la finitud — del proyecto, del cargo, de la vida — no es morbosidad: es lo que da peso a las elecciones. Memento mori es herramienta de priorización.",
+                "¿Qué priorizarías distinto recordando que el papel acaba?"
+              ],
+              [
+                "Descartes",
+                "",
+                "“Pienso, luego existo”: Descartes duda de todo para hallar un fundamento indudable e inaugura el racionalismo moderno, con la separación entre mente y materia que aún nos persigue.",
+                "Dudar de todo para hallar suelo firme: el método cartesiano empieza de cero a propósito.",
+                "Reconstruir una creencia desde lo que resiste a la duda es ejercicio que vale para plan, presupuesto y convicción. Lo que sobra tras la duda metódica es fundamento.",
+                "¿Qué sobra de tus certezas tras una duda metódica?"
+              ],
+              [
+                "Spinoza",
+                "",
+                "Spinoza responde a Descartes con una sola sustancia: Dios o Naturaleza, todo conectado por necesidad. Libertad, para él, es entender la necesidad en vez de imaginarse fuera de ella.",
+                "La libertad no es escapar de la necesidad: es entenderla y actuar con ella.",
+                "Un sistema en que todo se conecta — economía, ecosistema, equipo — castiga a quien se imagina fuera de él. Entender los enlaces es la forma realista de libertad.",
+                "¿Dónde te imaginas fuera de un sistema del que formas parte?"
+              ],
+              [
+                "Locke",
+                "",
+                "Locke funda el empirismo: la mente nace como hoja en blanco y todo conocimiento viene de la experiencia. También nace aquí el liberalismo político: derechos naturales y gobierno por consentimiento.",
+                "Hoja en blanco: la experiencia escribe, y la autoridad necesita consentimiento.",
+                "Si el conocimiento viene de la experiencia, exposición y práctica valen más que discurso. Y si el gobierno pide consentimiento, el liderazgo pide legitimidad renovada, no solo cargo.",
+                "¿Qué escribió tu experiencia que ningún curso enseñaría?"
+              ],
+              [
+                "Hume",
+                "",
+                "Hume lleva el empirismo al límite: la causalidad es hábito, el yo es haz de percepciones y de la observación no se deriva el deber. El escepticismo elegante que despertaría a Kant del sueño dogmático.",
+                "La causa es hábito exitoso: esperamos que el futuro repita el pasado porque siempre repitió, hasta no repetir.",
+                "“Siempre funcionó así” es inducción, no garantía. Los planes basados solo en hábito necesitan margen para el día en que el patrón se rompe.",
+                "¿Qué “siempre fue así” sostiene tu plan sin margen?"
+              ],
+              [
+                "Berkeley",
+                "",
+                "Berkeley radicaliza: ser es ser percibido: el mundo material solo existe como ideas en una mente, sostenidas por Dios. El capítulo prepara el giro de la novela: ¿y si Sofía fuera idea en la mente de alguien?",
+                "Ser es ser percibido: la pregunta sobre quién percibe se vuelve la pregunta sobre quién existe.",
+                "Marca, reputación, presencia digital: parte creciente de la existencia social es ser percibido. Cuidar la percepción sin cuidar la cosa, sin embargo, es el idealismo volviéndose trampa.",
+                "¿Qué en ti solo existe cuando es percibido?"
+              ],
+              [
+                "Bjerkely",
+                "",
+                "El nombre de la cabaña revela el juego: Bjerkely ecoa a Berkeley, y Sofía entiende que puede ser personaje en el libro que el mayor escribe para Hilde. La filosofía del capítulo anterior se vuelve su situación.",
+                "Descubrirse personaje cambia la pregunta: no “quién soy”, sino “quién me escribe, ¿y puedo escapar?”.",
+                "Reconocerse dentro de un guion ajeno — guion de empresa, de familia, de época — es el primer paso para negociar el propio papel en vez de solo representarlo.",
+                "¿En qué guion ajeno percibiste, tarde, que eras personaje?"
+              ],
+              [
+                "La Ilustración",
+                "",
+                "Razón, derechos y progreso: la Ilustración apuesta que el conocimiento libera: Montesquieu, Voltaire, Rousseau y la Revolución Francesa en el horizonte. Sofía y Alberto planean escapar del mayor con la misma fe en la razón.",
+                "La Ilustración es la apuesta de que pensar por ti mismo libera: atrévete a saber.",
+                "El derecho de cuestionar la autoridad con argumento es herencia ilustrada que se pierde sin uso. Ejercitar la razón pública — discrepar con evidencia — mantiene viva la herencia.",
+                "¿Dónde delegas el pensamiento que la Ilustración mandó asumir?"
+              ],
+              [
+                "Kant",
+                "",
+                "Kant sintetiza racionalismo y empirismo: la mente estructura la experiencia con formas propias, conocemos fenómenos, no la cosa en sí, y la moral se funda en el imperativo categórico, tratar personas como fines.",
+                "La mente no copia el mundo: lo estructura, y la persona nunca es solo medio.",
+                "Gafas mentales — categorías, métricas, modelos — moldean lo que podemos ver. Conocer las propias gafas y tratar gente como fin, no recurso, es el doble legado kantiano práctico.",
+                "¿Qué gafas mentales usas sin percibir que son gafas?"
+              ],
+              [
+                "El Romanticismo",
+                "",
+                "Contra la razón fría, el Romanticismo exalta sentimiento, imaginación, naturaleza y el genio creador. El mundo vuelve a ser misterio, y Sofía, personaje, siente el llamado de ser más que idea en la cabeza del mayor.",
+                "El Romanticismo es la revuelta del sentimiento contra la razón que se volvió burocracia.",
+                "Creatividad, intuición y vínculo con la naturaleza no son adorno del trabajo serio: son su fuente. Una cultura solo de métricas produce el malestar que el Romanticismo ya diagnosticaba.",
+                "¿Qué sabe el sentimiento en tu trabajo que la métrica no captura?"
+              ],
+              [
+                "Hegel",
+                "",
+                "Hegel piensa la historia como espíritu realizándose por contradicciones: tesis, antítesis, síntesis. La verdad es proceso, no fotografía: cada época carga la negación que la supera.",
+                "La contradicción no es defecto del pensamiento: es el motor por el cual avanza.",
+                "El conflicto de ideas bien conducido produce síntesis mejor que cualquier lado solo. Tratar la divergencia como materia prima, no amenaza, es el gesto hegeliano útil en cualquier equipo.",
+                "¿Qué contradicción actual podría volverse síntesis si fuera bien conducida?"
+              ],
+              [
+                "Kierkegaard",
+                "",
+                "Kierkegaard devuelve la filosofía al individuo: verdad subjetiva, angustia de la elección y los estadios estético, ético y religioso de la existencia. Contra el sistema de Hegel, la persona concreta que necesita decidir.",
+                "Ningún sistema decide por ti: la elección concreta es intransferible.",
+                "El estadio estético busca placer, el ético asume deber, el religioso apuesta fe: mapear en qué estadio vive una decisión aclara el conflicto interno. La angustia, aquí, es señal de libertad, no defecto.",
+                "¿En qué estadio — placer, deber o fe — vive tu decisión más difícil hoy?"
+              ],
+              [
+                "Marx",
+                "",
+                "Marx invierte a Hegel: no es la conciencia la que hace la historia, son las condiciones materiales: trabajo, propiedad, lucha de clases. La filosofía baja a la fábrica y se vuelve crítica de la economía política.",
+                "Las ideas tienen dirección material: quién produce y quién posee moldea lo que se piensa.",
+                "Antes de discutir valores de una organización, mira incentivos, propiedad y quién se queda con el excedente. La pregunta materialista sigue siendo la que más aclara, y la que más incomoda.",
+                "¿Quién se queda con el excedente en tu sistema, y qué explica eso?"
+              ],
+              [
+                "Darwin",
+                "",
+                "Selección natural: variación, herencia y presión del ambiente explican la diversidad de la vida sin diseñador. El hombre vuelve a ser animal — pariente de los otros — y la teleología pierde el trono.",
+                "La evolución no tiene meta: tiene variación, selección y tiempo; el resto es retrospectiva.",
+                "Producto, idea e institución también evolucionan por variación y selección del ambiente. Generar variantes y dejar que el ambiente seleccione suele vencer al plan perfecto diseñado de antemano.",
+                "¿Dónde planeas perfección cuando deberías generar variantes y seleccionar?"
+              ],
+              [
+                "Freud",
+                "",
+                "Freud revela el inconsciente: ello, yo y superyó en negociación permanente, sueños como vía regia y actos fallidos como filtraciones. El yo no es señor ni en su propia casa.",
+                "Ni en la propia casa somos señores: el inconsciente vota en toda decisión.",
+                "Motivo declarado y motivo real no siempre coinciden, en los otros y en nosotros. Preguntar “¿qué más puede estar moviendo esto?” es la herencia práctica de Freud, sin necesitar el diván.",
+                "¿Qué decisión tuya tiene un motivo declarado y otro, probablemente, real?"
+              ],
+              [
+                "Nuestro tiempo",
+                "",
+                "Existencialismo, Sartre y la libertad condenada: la existencia precede a la esencia, somos lo que hacemos de nosotros. El capítulo llega al presente de Sofía, y al lector, que también necesita hacerse.",
+                "La existencia precede a la esencia: eres lo que haces, no la etiqueta que recibiste.",
+                "Carrera, identidad, reputación: tratarse como proyecto abierto, no como esencia fija, devuelve agencia. La mala fe es fingir que el guion decidió por ti.",
+                "¿Dónde usas una etiqueta como excusa para no rehacerte?"
+              ],
+              [
+                "La fiesta en el jardín",
+                "",
+                "La fiesta de cumpleaños de Sofía se vuelve palco de la fuga: ella y Alberto escapan del libro del mayor en medio de la celebración, mientras los invitados ven el mundo deshacerse. El marco, al fin, es atravesado.",
+                "Escapar del guion ajeno ocurre en medio de la fiesta, no después de ella.",
+                "Salir de un papel que no sirve — empleo, relación, identidad — raramente tiene momento perfecto. La fuga de Sofía recuerda que la travesía se hace con lo que se tiene, cuando se decide.",
+                "¿Qué fuga tuya espera un momento perfecto que no viene?"
+              ],
+              [
+                "Contrapunto",
+                "",
+                "Hilde termina de leer el libro que su padre escribió para ella — el mismo que leemos — y el contrapunto entre las dos chicas cierra el diseño: lectora y personaje se miran en el espejo de la narrativa.",
+                "Leer es también ser leído por la historia: el contrapunto devuelve el espejo al lector.",
+                "Toda historia que consumimos nos posiciona: personaje, lector, autor. Percibir la propia posición — y que puede cambiar — es lo que el contrapunto enseña sin decir.",
+                "En la historia que consumes cada día, ¿eres personaje, lector o autor?"
+              ],
+              [
+                "La gran explosión",
+                "",
+                "Sofía y Alberto, ahora invisibles, contemplan el universo: miles de millones de años, estrellas naciendo y muriendo, y la pregunta inicial — ¿de dónde viene el mundo? — respondida con asombro renovado, no con punto final.",
+                "La última respuesta del libro es asombro mayor: saber más no cierra la pregunta, la profundiza.",
+                "La escala cósmica recoloca los problemas en el tamaño correcto sin anularlos. Mirar el todo — universo, historia, vida entera — de vez en cuando impide que el detalle se vuelva prisión.",
+                "¿Cuándo fue la última vez que miraste tu vida en la escala del todo?"
               ]
             ],
             "lessons": [
@@ -21295,9 +24439,9 @@
               "In the club we grouped the 30 principles into thematic units by the work's four parts, critically reading what aged and what remains. It is the book to reread before a hard conversation — and to practice one principle per week, as Carnegie asked his students."
             ],
             "parts": [
-              "Part I · Fundamental Techniques",
-              "Part II · Ways to Make People Like You",
-              "Part III · Win People to Your Way of Thinking",
+              "Part I · Fundamental Techniques in Handling People",
+              "Part II · Six Ways to Make People Like You",
+              "Part III · How to Win People to Your Way of Thinking",
               "Part IV · Be a Leader"
             ],
             "chapters": [
@@ -21336,10 +24480,26 @@
               [
                 "",
                 "",
-                "Smile, remembered name and real listening: three small gestures with disproportionate effect. A name is, for each person, the sweetest sound; and listening attentively is the rarest compliment there is.",
-                "A remembered name and attentive listening are compliments nobody forgets.",
-                "Learn the names of three people you always see and use them when greeting.",
-                "Do you listen to understand, or only wait your turn to speak?"
+                "The smile is goodwill's cheapest signal: whoever smiles on the phone, at reception and in the meeting changes the climate before the first sentence. Carnegie treats expression as action, not mood.",
+                "Smile is action, not mood: it changes the climate before the first sentence.",
+                "Service, interview, neighborhood: arrival expression decides half the reception. Smiling on purpose, even without initial desire, usually produces the desire afterward.",
+                "How is your arrival expression receiving people?"
+              ],
+              [
+                "",
+                "",
+                "One's own name is music to whoever hears it: remembering and using the name of whoever serves and works with you is recognition no generic praise replaces.",
+                "A remembered name is recognition: nobody is generic to themselves.",
+                "Noting a customer's, new colleague's, doorman's name and using it next conversation costs seconds and yields bond. Systematically forgetting communicates the opposite.",
+                "Whose name should you know and still do not?"
+              ],
+              [
+                "",
+                "",
+                "Listening with exclusive attention is rare and therefore powerful: whoever listens without interrupting or preparing answers becomes, in the other's memory, a great conversationalist.",
+                "A good conversationalist, in others' memory, is whoever listened well.",
+                "In a hard conversation, listening to the end before answering disarms more than argument. A short question and attentive silence make the other explain themselves — and often convince themselves.",
+                "Do you listen to understand or to prepare your answer?"
               ],
               [
                 "",
@@ -21352,10 +24512,34 @@
               [
                 "",
                 "",
+                "The desire for importance is a central human motor: recognizing the other's real value, sincerely and specifically, opens doors generic flattery does not — because the other perceives the difference.",
+                "Importance recognized sincerely is the strongest social currency there is.",
+                "Thanking by naming what the person concretely did — not “thanks for everything” — makes recognition land. Generic sounds like protocol; specific sounds like truth.",
+                "Who did something important for you and heard only generic thanks?"
+              ],
+              [
+                "",
+                "",
                 "Winning an argument and losing the person is disguised defeat: the only way to win an argument is to avoid it, respect the other's opinion and never say “you're wrong” upfront. Admitting your own error quickly and enthusiastically disarms the other.",
                 "Winning the argument and losing the person is losing twice.",
                 "In the next disagreement, start from the point where the other is right.",
                 "Do you want to be right, or solve together?"
+              ],
+              [
+                "",
+                "",
+                "Saying “you're wrong” attacks identity, not idea — and the person defends identity. Respecting the other's opinion keeps the door open for them to revise it themselves.",
+                "Whoever hears “you're wrong” defends themselves, not the idea: the conversation dies there.",
+                "Disagreeing by presenting fact and question, without verdict on the person, keeps the other at the table. Correction that humiliates produces stubbornness, not learning.",
+                "Did your last correction attack the idea or the person?"
+              ],
+              [
+                "",
+                "",
+                "Admitting error before it is pointed out disarms the critic and returns credibility: whoever corrects themselves in public gains the respect stubbornness loses. Quick admission is strength, not weakness.",
+                "Admitting quickly disarms: whoever corrects themselves first keeps the credibility.",
+                "Error in meeting, blown deadline, wrong data: saying “I erred, and here is the correction” before being charged changes the whole climate. Defending the indefensible costs double.",
+                "Which error do you still defend because admitting feels like losing?"
               ],
               [
                 "",
@@ -21368,10 +24552,66 @@
               [
                 "",
                 "",
+                "Start with agreement: questions whose answer is yes build psychological momentum making the bigger yes easier. Whoever starts disagreeing locks the conversation in no.",
+                "Small agreement at the start prepares big agreement: momentum is also psychological.",
+                "In negotiation, opening with what is already common — objective, deadline, problem — before the disputed point changes the whole tone. Starting with conflict crystallizes positions.",
+                "Do you open hard conversations with agreement or conflict?"
+              ],
+              [
+                "",
+                "",
+                "Whoever talks most in a persuasion conversation usually loses: letting the other expose reasons, objections and desires reveals the map where the proposal must land.",
+                "Persuading by listening: the other delivers, talking, the reasons that would convince them.",
+                "Sale, negotiation, interview: open question and silence produce information no speech produces. Talking too much is defending yourself from what was not said.",
+                "In your last important conversation, who talked more?"
+              ],
+              [
+                "",
+                "",
+                "An imposed idea meets resistance; an idea the person feels as theirs meets defense. Planting the seed and letting the other harvest authorship is persuasion that lasts.",
+                "Felt authorship generates defense: nobody attacks their own idea.",
+                "Suggesting as a question, letting the other complete the design and giving public credit: the proposal moves because it became theirs. Whoever needs the credit loses adoption.",
+                "Where is your need for credit blocking the idea's adoption?"
+              ],
+              [
+                "",
+                "",
+                "Before arguing, inhabit the other's position: what they fear, gain and lose with each option. Honest perspective is not agreement — it is a map of the terrain where the decision will live.",
+                "Understanding the other's viewpoint does not oblige agreement: it obliges arguing on real terrain.",
+                "Team conflict, difficult customer, stuck negotiation: writing the other's position in their words, until they recognize it, unlocks more than repeating your own.",
+                "Could you defend the opposing position to the point the other recognizes it?"
+              ],
+              [
+                "",
+                "",
+                "“I don't blame you for feeling that; in your place, I would feel the same”: declared sympathy disarms defense and opens ears. The sentence works because it recognizes feeling before discussing fact.",
+                "Recognizing feeling before fact opens the ear fact alone does not open.",
+                "Complaint, conflict, bad news: validating first — without necessarily agreeing — changes conversation from defense to solution. Skipping validation charges resistance.",
+                "Do you validate before correcting, or correct over the other's defense?"
+              ],
+              [
+                "",
+                "",
                 "People act from motives they like to confess: appealing to honor, justice and the desire to be great moves more than appealing to fear or greed. Dramatizing ideas and throwing challenges complete Carnegie's persuasion arsenal.",
                 "Appealing to the noble motive moves whoever fear only paralyzes.",
                 "Reformulate a request appealing to the other person's best motive.",
                 "Do you appeal to the other's fear, greed or greatness?"
+              ],
+              [
+                "",
+                "",
+                "Truth without staging does not sell: demonstrating, showing, staging the idea with a living example fixes what abstract argument does not. Carnegie learned from salespeople and preachers.",
+                "A demonstrated idea convinces more than a merely asserted one: show, do not only tell.",
+                "Presenting a proposal with prototype, story or live demonstration changes reception. Number without scene is forgotten; scene with number stays.",
+                "Which idea of yours is only asserted, awaiting a demonstration?"
+              ],
+              [
+                "",
+                "",
+                "People respond to challenge and healthy competition more than orders: turning a task into a game with clear goal and visible score mobilizes energy the common request does not.",
+                "A well-thrown challenge mobilizes what orders do not: pride is also a motor.",
+                "Goal with scoreboard, deadline with visibility, friendly competition between teams: designing the challenge is designing the energy. Without a scoreboard, challenge becomes mere pressure.",
+                "Which task of yours would become energy if it became a challenge with a scoreboard?"
               ],
               [
                 "",
@@ -21384,6 +24624,22 @@
               [
                 "",
                 "",
+                "Whoever starts confessing their own fault earns the right to point out the other's: criticism becomes conversation between equals, not sentence from above. Strategic humility opens the ear authority closes.",
+                "Confessing your own error first turns criticism into conversation between equals.",
+                "Hard feedback becomes easier to hear when the speaker has already placed themselves in the same boat. “I have erred in this” is not weakness: it is a bridge.",
+                "Do you criticize from above or from inside the same boat?"
+              ],
+              [
+                "",
+                "",
+                "Question preserves autonomy and invites thinking; direct order invites obeying or resisting. “What do you think of trying this way?” produces a solution owner, not a resentful executor.",
+                "Question creates owner; order creates executor: choose by the commitment you need.",
+                "Leading by questions works when the team knows the path and needs ownership of it. Direct orders are kept for emergency and safety.",
+                "Where do you order what a question would solve with more ownership?"
+              ],
+              [
+                "",
+                "",
                 "Nobody changes well humiliated: letting the other save face, praising the smallest progress and giving a reputation to live up to turns resistance into effort. Carnegie treats dignity as a leadership tool, not decoration.",
                 "Preserved dignity becomes effort; humiliation becomes resistance.",
                 "Publicly praise a small progress of someone trying to change.",
@@ -21392,10 +24648,42 @@
               [
                 "",
                 "",
+                "Specific, frequent reinforcement shapes behavior more than criticism: praising small advance, naming what improved, teaches the path and feeds repetition.",
+                "Specific praise of small advance is the rail new behavior walks on.",
+                "Learning of child, colleague or yourself: marking concrete progress sustains long effort. Only pointing at what is missing teaches hiding, not improving.",
+                "Which small advance around you passed without specific praise?"
+              ],
+              [
+                "",
+                "",
+                "Treating the person as if they already had the quality wanted from them — punctual, careful, honest — creates a reputation to live up to, and they strive not to disappoint the image.",
+                "Borrowed reputation becomes commitment: we try to honor the image given us.",
+                "Delegating with trust and saying why you trust produces more than watching with distrust. Declared expectation shapes the behavior confirming it.",
+                "What reputation are you lending to whoever works with you?"
+              ],
+              [
+                "",
+                "",
+                "Whoever believes they cannot, does not try: presenting correction as reachable and the next step as small unlocks whoever criticism paralyzed.",
+                "Error presented as correctable invites attempt; as character defect, surrender.",
+                "Teaching, training, recovering: breaking correction into a small step and celebrating the first advance returns movement to whoever froze. Step size decides courage.",
+                "Which correction did you present too big to be attempted?"
+              ],
+              [
+                "",
+                "",
                 "Encourage, make the fault easy to correct and make the person happy to do what you suggest: Carnegie's closing is leadership as experience design — the person changes because the path was made attractive, not because they were defeated.",
                 "A person changes when the path is attractive, not when defeated.",
                 "Make easy and attractive the first step of a change you ask of someone.",
                 "Do you design change's path, or only charge for the destination?"
+              ],
+              [
+                "",
+                "",
+                "The book's close ties leadership and influence: aligning the request to the executor's interest, pride and benefit, so complying is gain, not favor. Whoever gains together, complies together.",
+                "A request aligned to the executor's interest needs no charging.",
+                "Delegating showing what the person gains — learning, visibility, relief — changes the task's energy. A task only benefiting the requester is born owing motivation.",
+                "In your last delegation, what did the executor gain?"
               ]
             ],
             "lessons": [
@@ -21418,10 +24706,10 @@
               "En el club agrupamos los 30 principios en unidades temáticas por las cuatro partes de la obra, con lectura crítica de lo que envejeció y lo que permanece. Es el libro para releer antes de una conversación difícil y practicar un principio por semana, como Carnegie pedía a sus alumnos."
             ],
             "parts": [
-              "Parte I · Técnicas fundamentales",
-              "Parte II · Hacer que las personas te aprecien",
-              "Parte III · Ganar a las personas para tu modo de pensar",
-              "Parte IV · Liderar sin ofender"
+              "Parte I · Técnicas fundamentales para tratar con personas",
+              "Parte II · Seis maneras de hacer que las personas gusten de ti",
+              "Parte III · Cómo conquistar a las personas para tu modo de pensar",
+              "Parte IV · Sé un líder"
             ],
             "chapters": [
               [
@@ -21457,12 +24745,28 @@
                 "¿Tus conversaciones son sobre los demás o siempre vuelven a ti?"
               ],
               [
-                "Sonríe, recuerda nombres y sé buen oyente",
+                "Sonríe",
                 "",
-                "Sonrisa, nombre recordado y escucha de verdad: tres gestos pequeños con efecto desproporcionado. El nombre es, para cada persona, el sonido más dulce; y escuchar con atención es el elogio más raro que existe.",
-                "El nombre recordado y la escucha atenta son elogios que nadie olvida.",
-                "Aprende el nombre de tres personas que ves siempre y úsalo al saludar.",
-                "¿Escuchas para entender o solo esperas tu turno de hablar?"
+                "La sonrisa es la señal más barata de buena voluntad: quien sonríe al teléfono, en la recepción y en la reunión cambia el clima antes de la primera frase. Carnegie trata la expresión como acción, no como humor.",
+                "La sonrisa es acción, no humor: cambia el clima antes de la primera frase.",
+                "Atención, entrevista, vecindario: la expresión de llegada decide mitad de la recepción. Sonreír a propósito, incluso sin ganas iniciales, suele producir las ganas después.",
+                "¿Cómo está recibiendo tu expresión de llegada a las personas?"
+              ],
+              [
+                "Recuerda que el nombre de una persona es, para ella, el sonido más dulce",
+                "",
+                "El nombre propio es música para quien lo oye: recordar y usar el nombre de quien atiende, sirve y trabaja contigo es reconocimiento que ningún elogio genérico sustituye.",
+                "El nombre recordado es reconocimiento: nadie es genérico para sí mismo.",
+                "Anotar el nombre de cliente, colega nuevo, portero y usarlo en la próxima conversación cuesta segundos y rinde vínculo. Olvidar sistemáticamente comunica lo contrario.",
+                "¿De quién deberías saber el nombre y aún no sabes?"
+              ],
+              [
+                "Sé buen oyente: anima a los otros a hablar de sí",
+                "",
+                "Escuchar con atención exclusiva es raro y, por eso, poderoso: quien escucha sin interrumpir ni preparar respuesta se vuelve, en la memoria del otro, un gran conversador.",
+                "Buen conversador, en la memoria ajena, es quien escuchó bien.",
+                "En una conversación difícil, escuchar hasta el fin antes de responder desarma más que el argumento. Una pregunta corta y silencio atento hacen que el otro se explique, y muchas veces se convenza.",
+                "¿Escuchas para entender o para preparar la respuesta?"
               ],
               [
                 "Habla en términos del interés del otro",
@@ -21473,12 +24777,36 @@
                 "¿Tus conversaciones empiezan por tu interés o por el del otro?"
               ],
               [
+                "Haz que la otra persona se sienta importante, y hazlo con sinceridad",
+                "",
+                "El deseo de importancia es motor humano central: reconocer el valor real del otro, con sinceridad y especificidad, abre puertas que la adulación genérica no abre, porque el otro percibe la diferencia.",
+                "La importancia reconocida con sinceridad es la moneda social más fuerte que existe.",
+                "Agradecer nombrando lo que la persona hizo de concreto — no “gracias por todo” — hace que el reconocimiento aterrice. Lo genérico suena a protocolo; lo específico suena a verdad.",
+                "¿Quién hizo algo importante por ti y oyó solo un agradecimiento genérico?"
+              ],
+              [
                 "La única forma de vencer una discusión",
                 "",
                 "Vencer una discusión y perder a la persona es derrota disfrazada: la única forma de ganar un argumento es evitarlo, respetar la opinión ajena y nunca decir «estás equivocado» de salida. Admitir el propio error rápido y con entusiasmo desarma al otro.",
                 "Ganar la discusión y perder a la persona es perder dos veces.",
                 "En el próximo desacuerdo, empieza por el punto en que el otro tiene razón.",
                 "¿Quieres tener razón o resolver juntos?"
+              ],
+              [
+                "Respeta la opinión del otro: nunca digas “estás equivocado”",
+                "",
+                "Decir “estás equivocado” ataca la identidad, no la idea, y la persona defiende la identidad. Respetar la opinión ajena mantiene la puerta abierta para que ella misma la revise.",
+                "Quien oye “estás equivocado” se defiende a sí mismo, no a la idea: la conversación muere ahí.",
+                "Discrepar presentando hecho y pregunta, sin veredicto sobre la persona, mantiene al otro en la mesa. La corrección que humilla produce terquedad, no aprendizaje.",
+                "¿Tu última corrección atacó la idea o a la persona?"
+              ],
+              [
+                "Si estás equivocado, admítelo rápida y enfáticamente",
+                "",
+                "Admitir el error antes de que lo señalen desarma al crítico y devuelve credibilidad: quien se corrige en público gana el respeto que la terquedad pierde. La admisión rápida es fuerza, no debilidad.",
+                "Admitir rápido desarma: quien se corrige primero se queda con la credibilidad.",
+                "Error en reunión, plazo incumplido, dato errado: decir “erré, y aquí está la corrección” antes del cobro cambia el clima entero. Defender lo indefendible cuesta el doble.",
+                "¿Qué error aún defiendes porque admitir parece perder?"
               ],
               [
                 "Empieza amigablemente y haz que el otro diga sí",
@@ -21489,12 +24817,68 @@
                 "¿Tus conversaciones difíciles empiezan con puente o con muro?"
               ],
               [
+                "Haz que la otra persona diga “sí, sí” desde el inicio",
+                "",
+                "Empezar por el acuerdo: preguntas cuya respuesta es sí construyen momentum psicológico que vuelve más fácil el sí mayor. Quien empieza discrepando traba la conversación en el no.",
+                "El acuerdo pequeño al inicio prepara el acuerdo grande: el momentum también es psicológico.",
+                "En una negociación, abrir por lo que ya es común — objetivo, plazo, problema — antes del punto disputado cambia el tono entero. Empezar por el conflicto cristaliza posiciones.",
+                "¿Abres conversaciones difíciles por el acuerdo o por el conflicto?"
+              ],
+              [
+                "Deja que la otra persona hable la mayor parte del tiempo",
+                "",
+                "Quien habla más en una conversación de persuasión suele perder: dejar que el otro exponga razones, objeciones y deseos revela el mapa donde la propuesta debe aterrizar.",
+                "Persuadir escuchando: el otro entrega, hablando, las razones que lo convencerían.",
+                "Venta, negociación, entrevista: pregunta abierta y silencio producen información que ningún discurso produce. Hablar demasiado es defenderse de lo que no fue dicho.",
+                "En tu última conversación importante, ¿quién habló más?"
+              ],
+              [
+                "Deja que la otra persona sienta que la idea es suya",
+                "",
+                "Una idea impuesta encuentra resistencia; una idea que la persona siente como suya encuentra defensa. Plantar la semilla y dejar que el otro coseche la autoría es persuasión que dura.",
+                "La autoría sentida genera defensa: nadie ataca su propia idea.",
+                "Sugerir en forma de pregunta, dejar que el otro complete el diseño y dar crédito público: la propuesta anda porque se volvió suya. Quien necesita el crédito pierde la adopción.",
+                "¿Dónde está trabando tu necesidad de crédito la adopción de la idea?"
+              ],
+              [
+                "Intenta honestamente ver las cosas desde el punto de vista del otro",
+                "",
+                "Antes de argumentar, habitar la posición ajena: qué teme, gana y pierde el otro con cada opción. La perspectiva honesta no es concordancia: es mapa del terreno donde la decisión va a vivir.",
+                "Entender el punto de vista ajeno no obliga a concordar: obliga a argumentar en el terreno real.",
+                "Conflicto de equipo, cliente difícil, negociación trabada: escribir la posición del otro con sus palabras, hasta que la reconozca, destraba más que repetir la propia.",
+                "¿Podrías defender la posición contraria hasta que el otro la reconozca?"
+              ],
+              [
+                "Sé simpático con las ideas y deseos del otro",
+                "",
+                "“No te culpo por sentir eso; en tu lugar, yo sentiría lo mismo”: la simpatía declarada desarma la defensa y abre el oído. La frase funciona porque reconoce el sentimiento antes de discutir el hecho.",
+                "Reconocer el sentimiento antes del hecho abre el oído que el hecho solo no abre.",
+                "Reclamo, conflicto, mala noticia: validar primero — sin necesariamente concordar — cambia la conversación de defensa a solución. Saltar la validación cobra resistencia.",
+                "¿Validas antes de corregir, o corriges sobre la defensa del otro?"
+              ],
+              [
                 "Apela a los motivos más nobles",
                 "",
                 "Las personas actúan por motivos que les gusta confesar: apelar al honor, a la justicia y al deseo de ser grande mueve más que apelar al miedo o a la codicia. Dramatizar ideas y lanzar desafíos completan el arsenal de persuasión de Carnegie.",
                 "Apelar al motivo noble mueve a quien el miedo solo paraliza.",
                 "Reformula un pedido apelando al mejor motivo de la otra persona.",
                 "¿Apelas al miedo, a la codicia o a la grandeza del otro?"
+              ],
+              [
+                "Dramatiza tus ideas",
+                "",
+                "La verdad sin escenificación no vende: demostrar, mostrar, escenificar la idea con ejemplo vivo fija lo que el argumento abstracto no fija. Carnegie aprendió de vendedores y predicadores.",
+                "La idea demostrada convence más que la idea apenas afirmada: muestra, no solo digas.",
+                "Presentar una propuesta con prototipo, historia o demostración en vivo cambia la recepción. El número sin escena se olvida; la escena con número queda.",
+                "¿Qué idea tuya está solo afirmada, esperando una demostración?"
+              ],
+              [
+                "Lanza un desafío",
+                "",
+                "Las personas responden a desafío y competencia saludable más que a la orden: convertir una tarea en juego con meta clara y marcador visible moviliza energía que el pedido común no moviliza.",
+                "El desafío bien lanzado moviliza lo que la orden no moviliza: el orgullo también es motor.",
+                "Meta con marcador, plazo con visibilidad, competencia amistosa entre equipos: diseñar el desafío es diseñar la energía. Sin marcador, el desafío se vuelve solo presión.",
+                "¿Qué tarea tuya se volvería energía si se volviera desafío con marcador?"
               ],
               [
                 "Empieza con elogio y señala errores indirectamente",
@@ -21505,6 +24889,22 @@
                 "¿Tus correcciones protegen o hieren a quien debe cambiar?"
               ],
               [
+                "Habla de tus errores antes de criticar al otro",
+                "",
+                "Quien empieza confesando la propia falla gana el derecho de señalar la ajena: la crítica se vuelve conversación entre iguales, no sentencia desde arriba. La humildad estratégica abre el oído que la autoridad cierra.",
+                "Confesar el propio error primero convierte la crítica en conversación entre iguales.",
+                "La retroalimentación difícil se vuelve más fácil de oír cuando quien habla ya se puso en el mismo barco. “Yo ya erré en esto” no es debilidad: es puente.",
+                "¿Criticas desde arriba o desde dentro del mismo barco?"
+              ],
+              [
+                "Haz preguntas en vez de dar órdenes directas",
+                "",
+                "La pregunta preserva autonomía e invita a pensar; la orden directa invita a obedecer o resistir. “¿Qué te parece intentar así?” produce dueño de la solución, no ejecutor resentido.",
+                "La pregunta crea dueño; la orden crea ejecutor: elige según el compromiso que necesitas.",
+                "Liderar por preguntas funciona cuando el equipo sabe el camino y necesita propiedad sobre él. La orden directa se guarda para emergencia y seguridad.",
+                "¿Dónde ordenas lo que una pregunta resolvería con más dueño?"
+              ],
+              [
                 "Deja que el otro salve la cara",
                 "",
                 "Nadie cambia bien humillado: dejar que el otro salve la cara, elogiar el menor progreso y dar reputación que cuidar convierte resistencia en esfuerzo. Carnegie trata la dignidad como herramienta de liderazgo, no como adorno.",
@@ -21513,12 +24913,44 @@
                 "¿Das reputación que cuidar o solo señalas lo que falta?"
               ],
               [
+                "Elogia la menor mejora, y elogia toda mejora",
+                "",
+                "El refuerzo específico y frecuente moldea comportamiento más que la crítica: elogiar el avance pequeño, nombrando lo que mejoró, enseña el camino y alimenta la repetición.",
+                "El elogio específico al avance pequeño es el riel por donde anda el comportamiento nuevo.",
+                "Aprendizaje de hijo, colega o de ti mismo: marcar progreso concreto sostiene esfuerzo largo. Solo señalar lo que falta enseña a esconder, no a mejorar.",
+                "¿Qué avance pequeño a tu alrededor pasó sin elogio específico?"
+              ],
+              [
+                "Dale al otro una buena reputación para honrar",
+                "",
+                "Tratar a la persona como si ya tuviera la cualidad que se quiere de ella — puntual, cuidadosa, honesta — crea una reputación para honrar, y ella se esfuerza por no decepcionar la imagen.",
+                "La reputación prestada se vuelve compromiso: tratamos de honrar la imagen que nos dieron.",
+                "Delegar confiando y decir por qué confías produce más que vigilar desconfiando. La expectativa declarada moldea el comportamiento que la confirma.",
+                "¿Qué reputación estás prestando a quien trabaja contigo?"
+              ],
+              [
+                "Usa aliento: haz que el error parezca fácil de corregir",
+                "",
+                "Quien cree que no puede, no intenta: presentar la corrección como alcanzable y el próximo paso como pequeño destraba a quien la crítica paralizó.",
+                "El error presentado como corregible invita al intento; como defecto de carácter, a la renuncia.",
+                "Enseñar, entrenar, recuperar: romper la corrección en paso pequeño y celebrar el primer avance devuelve movimiento a quien se trabó. El tamaño del paso decide el coraje.",
+                "¿Qué corrección presentaste demasiado grande para ser intentada?"
+              ],
+              [
                 "Haz que el error parezca fácil de corregir",
                 "",
                 "Alentar, hacer el error fácil de corregir y hacer que la persona quede feliz de hacer lo que sugieres: el cierre de Carnegie es liderazgo como diseño de experiencia: la persona cambia porque el camino se hizo atractivo, no porque fue vencida.",
                 "La persona cambia cuando el camino es atractivo, no cuando es vencida.",
                 "Haz fácil y atractivo el primer paso de un cambio que pides a alguien.",
                 "¿Diseñas el camino del cambio o solo cobras el destino?"
+              ],
+              [
+                "Haz que la otra persona esté feliz de hacer lo que sugieres",
+                "",
+                "El cierre del libro amarra liderazgo e influencia: alinear el pedido al interés, orgullo y beneficio de quien ejecuta, de modo que cumplir sea ganancia, no favor. Quien gana junto, cumple junto.",
+                "El pedido alineado al interés de quien ejecuta no necesita cobro.",
+                "Delegar mostrando lo que la persona gana — aprendizaje, visibilidad, alivio — cambia la energía de la tarea. Una tarea que solo beneficia a quien pide nace debiendo motivación.",
+                "En tu última delegación, ¿qué ganó quien ejecutó?"
               ]
             ],
             "lessons": [
