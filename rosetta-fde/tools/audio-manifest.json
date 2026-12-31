@@ -1,0 +1,706 @@
+{
+ "cen01-cena1-rose.mp3": {
+  "sha256": "08f45432cf6804da681cda4b96c1efaaf8cf69274c5e43f3baa1cc6907f480b0",
+  "size": 120207
+ },
+ "cen01-cena2-peter.mp3": {
+  "sha256": "928a175e6c18275cb46e0d616223cb507009add1990a09b60032422dfc1b57d9",
+  "size": 220719
+ },
+ "cen01-cena3-rose.mp3": {
+  "sha256": "ee76be4d8aa6e738a8d4ab3cdb54136de95ee0001d91ad9933c92da63b48dc74",
+  "size": 206031
+ },
+ "cen01-cena4-peter.mp3": {
+  "sha256": "60fc8989f30e721be22133f61438f6ab46bce6a09319e5382090e0e83e9ab767",
+  "size": 219279
+ },
+ "cen01-cena5-rose.mp3": {
+  "sha256": "d0b31bf636017ce491335ad08b5a87729b7c183779adb6943fd02211223451a4",
+  "size": 304959
+ },
+ "cen01-cena6-peter.mp3": {
+  "sha256": "d2395e9ff283f2cd6121832ee32e51fa58268d52c6beaf10808711c51afff177",
+  "size": 211359
+ },
+ "cen01-cena7-rose.mp3": {
+  "sha256": "6a55354f87312555f65d8825fe3a895bf021e0c446a81dffadfb1097e5b2fce9",
+  "size": 107391
+ },
+ "cen01-cena8-peter.mp3": {
+  "sha256": "f853d98838162ade6f8f6caa7e33f757a5e55f54cc7862859a18065b82adf586",
+  "size": 273279
+ },
+ "cen02-cena1-rose.mp3": {
+  "sha256": "f4999a250c4c1c39ba1b365ff1bd859e1eb11a9d4268ecb1855815d10ecffd46",
+  "size": 108111
+ },
+ "cen02-cena2-peter.mp3": {
+  "sha256": "7ae9f0f94af8db1323d72636d40f91820d7e5cfc02d5f1b17695c33cbc844896",
+  "size": 197967
+ },
+ "cen02-cena3-rose.mp3": {
+  "sha256": "81189e636b4f1bd8d139d41f29ba4d702e1f664ae1a5619d44e736344fa3dfef",
+  "size": 212799
+ },
+ "cen02-cena4-peter.mp3": {
+  "sha256": "fa53e0ba79532c21b254783ef80a86e99022b40196c8c9ee13e74c838f1a53f2",
+  "size": 251247
+ },
+ "cen02-cena5-rose.mp3": {
+  "sha256": "81c60fa1da7b619c47522ae7cc927b07294485576f86b7d81ca01d6a2f733e9d",
+  "size": 289839
+ },
+ "cen02-cena6-peter.mp3": {
+  "sha256": "ee2db2cd1705a409af0fed5360a3fb5bc01d0d5bb7cfb20fdf825a80fa311778",
+  "size": 204447
+ },
+ "cen02-cena7-rose.mp3": {
+  "sha256": "227a9c3fe0ce89db5d5534351a50e88628003844414dd9014d3d96b87f58bca8",
+  "size": 120639
+ },
+ "cen02-cena8-peter.mp3": {
+  "sha256": "525eb09ad950e6c68bce606098529a2901153b7450bc6114cdc01d2f98e40f2b",
+  "size": 245199
+ },
+ "cen03-cena1-rose.mp3": {
+  "sha256": "529f5e3038c3c35159a816a97011d23d8c5444257b64c5706b98d563558af816",
+  "size": 112719
+ },
+ "cen03-cena2-peter.mp3": {
+  "sha256": "6f7afc76fc5cdf40b62c74c35ac36ab471fea848cf2822acfd6a6f5ed275f1b8",
+  "size": 199407
+ },
+ "cen03-cena3-rose.mp3": {
+  "sha256": "33e849a2096cd82e37a98a0d814c6b8513f1c7249598faa4ff466a2bba6d4d47",
+  "size": 194367
+ },
+ "cen03-cena4-peter.mp3": {
+  "sha256": "c13614138523842fbf3ea95730c4d646857381290251847da885fcbafe5850c2",
+  "size": 227487
+ },
+ "cen03-cena5-rose.mp3": {
+  "sha256": "986124ae092ac68bbf29afc2e689b48098c2387c2dc500718c3a17b7b5ce53f8",
+  "size": 266079
+ },
+ "cen03-cena6-peter.mp3": {
+  "sha256": "c729dd21c063b9a9bf53a4829f7a6524a39111591da667dd0573140539acc60e",
+  "size": 203151
+ },
+ "cen03-cena7-rose.mp3": {
+  "sha256": "422ff3e84184695c0793e6489cc269106e433d1f55f8f977496f12eda4b11eee",
+  "size": 122799
+ },
+ "cen03-cena8-peter.mp3": {
+  "sha256": "567d7a21064979ab210fc47861a5b8b26da066245795416044ecc8b055566e4e",
+  "size": 252399
+ },
+ "cen04-cena1-rose.mp3": {
+  "sha256": "2911646b9fbef934de2aad1952774706bc38cd692a572d4ac3696be9497a73d5",
+  "size": 113871
+ },
+ "cen04-cena2-peter.mp3": {
+  "sha256": "3ab753fc0ec00df9186410f5843c6aedce98ae4b2598fae176b0ba67c2d6edb0",
+  "size": 201279
+ },
+ "cen04-cena3-rose.mp3": {
+  "sha256": "65ef55be7c0ebbcc969ac19ff6081b84a1be0da76766f4f6b53437c99812df55",
+  "size": 212511
+ },
+ "cen04-cena4-peter.mp3": {
+  "sha256": "35be4a6163b1af6f21d8e242080b24abd7a2afb6f0ac0747375c8a56dfad89dc",
+  "size": 257439
+ },
+ "cen04-cena5-rose.mp3": {
+  "sha256": "c00ad06db4bd0baa69b6d06b961fc1721712886be5f67fc69c174e78bc312f49",
+  "size": 268527
+ },
+ "cen04-cena6-peter.mp3": {
+  "sha256": "ac6a680c35e0a78fa7dbaead49f30589e073c1d2876793ed7a790a9d3db0d0d4",
+  "size": 229071
+ },
+ "cen04-cena7-rose.mp3": {
+  "sha256": "e28f7d806026480a27041b660888ff8f47161b230fdcb4d9cfb2b1b781074c22",
+  "size": 127119
+ },
+ "cen04-cena8-peter.mp3": {
+  "sha256": "3d8579e1a16d4b21e0f911b5e8f9e1c7d54c269aa85152b34820aa59163c1473",
+  "size": 252831
+ },
+ "cen05-cena1-rose.mp3": {
+  "sha256": "5428ce865fdfd39e9a77b8f12850cf669a842d4c83e9ebfe1a1f8130afc95148",
+  "size": 115167
+ },
+ "cen05-cena2-peter.mp3": {
+  "sha256": "05d56d7f2d7367b1cfeb805e6fff18bd7ebcd5b891e787f85a7b3c670b4dd3dd",
+  "size": 193647
+ },
+ "cen05-cena3-rose.mp3": {
+  "sha256": "69dfb158ef0186fb71aea708a642bb12528556b288f4f0d9f247be3ce672a685",
+  "size": 195519
+ },
+ "cen05-cena4-peter.mp3": {
+  "sha256": "767c85636de31d77758d9ff1674089084b02b302ad65fd06b5b6c624e447c59f",
+  "size": 224319
+ },
+ "cen05-cena5-rose.mp3": {
+  "sha256": "0cdc02a57fde4a21c22a42fd2e2f54226c6e99df2a5464ad4edd873ec8c2031b",
+  "size": 267807
+ },
+ "cen05-cena6-peter.mp3": {
+  "sha256": "e3b4f75cba0ad13b8f487ed7674869ec23d3e98e1504dc4c576ab7a681849f33",
+  "size": 203727
+ },
+ "cen05-cena7-rose.mp3": {
+  "sha256": "97cd3fa17387b78c6abdb77140e587b27af8f874777cdd2cfd94827962d6a681",
+  "size": 119199
+ },
+ "cen05-cena8-peter.mp3": {
+  "sha256": "621af3e28edabbeca3b51b0a2ec8ab889ae16116c7638595abd53ff6ed58b825",
+  "size": 260319
+ },
+ "cen06-cena1-rose.mp3": {
+  "sha256": "c3f4dbb81fc1496b2a8ee4e4f6e60acced1eb28b36a5c2cb628e583974d7eec0",
+  "size": 105807
+ },
+ "cen06-cena2-peter.mp3": {
+  "sha256": "05602897a12e5e48f5a0fb6d3e4695ffe92759da4f5bd1341a8ff28477b4c731",
+  "size": 197391
+ },
+ "cen06-cena3-rose.mp3": {
+  "sha256": "f5564f6c819c8bef7e7cc17854e54010b31957267826ff63e6492d33d3f3056d",
+  "size": 182559
+ },
+ "cen06-cena4-peter.mp3": {
+  "sha256": "dcb189c9faccc4e425d9cd1beabed0d63de543cdd240e7ea70623f30fdb326a1",
+  "size": 220431
+ },
+ "cen06-cena5-rose.mp3": {
+  "sha256": "03f8a580a9a664db384d48925cff9c725503b387f31ced1fb020cee21307c8e0",
+  "size": 264351
+ },
+ "cen06-cena6-peter.mp3": {
+  "sha256": "935555bc941bdde18f0ae1daede8798ce6b3bc574544f5186555d79ad66ec803",
+  "size": 193359
+ },
+ "cen06-cena7-rose.mp3": {
+  "sha256": "a9020e8169212d3925cf176ef5f41dab26cd543c3743dd382a35d68d1548ced4",
+  "size": 114159
+ },
+ "cen06-cena8-peter.mp3": {
+  "sha256": "931af401538ea16246a4f3a9ca29fd2ddfe9a021bd8a530cf49f3b2aa783376a",
+  "size": 259887
+ },
+ "cen07-cena1-rose.mp3": {
+  "sha256": "372f8931dc5f75660c2fd6088a1c929844850431397044628f2b28cdce315cdf",
+  "size": 113439
+ },
+ "cen07-cena2-peter.mp3": {
+  "sha256": "efa18b996fb0b60c98b4236eb9361d1e72a0ab9121c46921e24ff7742a87a1be",
+  "size": 222879
+ },
+ "cen07-cena3-rose.mp3": {
+  "sha256": "deb730b17f41994548eb48b521ec36c68eccc36a68ac78590b2741f2602304dc",
+  "size": 202287
+ },
+ "cen07-cena4-peter.mp3": {
+  "sha256": "f6bcb1777a1a35310f3a53265c6cdeb2b527f2591e31d8749e3740f133c3dcc8",
+  "size": 242607
+ },
+ "cen07-cena5-rose.mp3": {
+  "sha256": "0dde029155a1fffdf3220c4f9f73adf1116c717e48338b8ffbffefcdb3e779fb",
+  "size": 283359
+ },
+ "cen07-cena6-peter.mp3": {
+  "sha256": "b6cedf47d6e2259f3588c8a42a84acbbe6b7ea0110f5faddee749224e1617946",
+  "size": 208047
+ },
+ "cen07-cena7-rose.mp3": {
+  "sha256": "6d0a3d2194c615aebf349fc906d1552ea140f82c72bebc49d08200a5872738b3",
+  "size": 122367
+ },
+ "cen07-cena8-peter.mp3": {
+  "sha256": "0e76b1d05594edc678c5e16d207c40257732014854d66baabc30341e6fdb422d",
+  "size": 245487
+ },
+ "cen08-cena1-rose.mp3": {
+  "sha256": "6993027c2831cc6fbf284aa3f65d7c0fd785e5fbc93c00efa406994ca2f78176",
+  "size": 114879
+ },
+ "cen08-cena2-peter.mp3": {
+  "sha256": "f1e364243cde4de76d31b1aa166b717604b4fccf5a225d2b44a3c7153e8fef2d",
+  "size": 216687
+ },
+ "cen08-cena3-rose.mp3": {
+  "sha256": "caed6c99b94023f9aee2aa346fdc43f648f8604595485ac641fde363b7bd112e",
+  "size": 196671
+ },
+ "cen08-cena4-peter.mp3": {
+  "sha256": "6e5cb50c55d00b7050d47db16630a6efb753c9d5300d659d128f1d047253e007",
+  "size": 254559
+ },
+ "cen08-cena5-rose.mp3": {
+  "sha256": "72b0f8aa20155a6ffbe366acd2e5d26d25857c2deff67a840f2117c33ae7deef",
+  "size": 273999
+ },
+ "cen08-cena6-peter.mp3": {
+  "sha256": "94dbf8ebfae377018741bf1a47527e0aed702b2140fd24b4ed17f06554cba958",
+  "size": 218559
+ },
+ "cen08-cena7-rose.mp3": {
+  "sha256": "48283e5515ac05170fad08cc7ebfead3231fab4f08c8dc090ca2571053fa5a44",
+  "size": 136767
+ },
+ "cen08-cena8-peter.mp3": {
+  "sha256": "e05f2b16f70553134b792f4ea73298391d9920a0b0657dfd751e024a12da91e0",
+  "size": 251247
+ },
+ "cen09-cena1-rose.mp3": {
+  "sha256": "afbbfa6fdb62b147b5e133f501a92f883df3e9f29c018a4694f1aa78d98e7054",
+  "size": 128559
+ },
+ "cen09-cena2-peter.mp3": {
+  "sha256": "8ec7f0189edd1749a4ef14684770be1a9fd51097aa3533bac7dc9f7849cf3388",
+  "size": 191919
+ },
+ "cen09-cena3-rose.mp3": {
+  "sha256": "f8980aca8fa6fdb7c82152eaf19cb8ec29d163a6a907f7dc8f6c6b67e06f44c2",
+  "size": 198111
+ },
+ "cen09-cena4-peter.mp3": {
+  "sha256": "b6922c43152e8eac8428a39b2922eab41f722d6fd50150b5653e4d8226ad6501",
+  "size": 252399
+ },
+ "cen09-cena5-rose.mp3": {
+  "sha256": "46640a209c8d60535b894faf8f23c2a06aae12890a6788954621d1b3dbf3c1f3",
+  "size": 260031
+ },
+ "cen09-cena6-peter.mp3": {
+  "sha256": "d29193f5b71ac2109f5c53cee62b6f3843e105f1e46e40a52ea283b0065df4cc",
+  "size": 201711
+ },
+ "cen09-cena7-rose.mp3": {
+  "sha256": "4f26a383fd16f499947656bf64d447e64267b5d449de2ddf865bfc5782c07d88",
+  "size": 130287
+ },
+ "cen09-cena8-peter.mp3": {
+  "sha256": "c7add94ffa10db4ab1cab1d97df7fe4d0b35a66f6f99d95cce0d66bdf6419e33",
+  "size": 260607
+ },
+ "cen10-cena1-rose.mp3": {
+  "sha256": "306296527bf8ced37e34516a4f852bfdcc305c932989eb1994a4a2a4c349fad4",
+  "size": 113007
+ },
+ "cen10-cena2-peter.mp3": {
+  "sha256": "1377bceb44c3fb20fa455f6882fde75d1e7f1bc06750d0adbff26dd0a336b1c3",
+  "size": 215391
+ },
+ "cen10-cena3-rose.mp3": {
+  "sha256": "79970f4ba1c9c757931fc36ab51a787c5a4555dcbfef6e80c542d6bd55d18a06",
+  "size": 214959
+ },
+ "cen10-cena4-peter.mp3": {
+  "sha256": "9015aa8d1a369815e832057a717cc8c82da8268e3cccf4c4abef9de5f241afe3",
+  "size": 272991
+ },
+ "cen10-cena5-rose.mp3": {
+  "sha256": "f465f84deac4513b8fb8ef2842891870971772d6c9a32f8a194b4fcad5b7e898",
+  "size": 285519
+ },
+ "cen10-cena6-peter.mp3": {
+  "sha256": "54aa1f42aab511a0a5517242686860856c66aa50c440e007a313d2118cc204c6",
+  "size": 210207
+ },
+ "cen10-cena7-rose.mp3": {
+  "sha256": "b7e1c6e7ef605844296a2bd46133843cdc0b2eb822bb0b98dbdd348d1d1c8060",
+  "size": 130287
+ },
+ "cen10-cena8-peter.mp3": {
+  "sha256": "731ee5dac92b57b704ea3fd69b94164a6725a143360a69cd0a408436eb25088c",
+  "size": 259887
+ },
+ "ep01-cena1-rose.mp3": {
+  "sha256": "77b3975934556a675cf44c17fe26d4120092a0e7a0e6083537f78179ac621721",
+  "size": 90831
+ },
+ "ep01-cena2-peter.mp3": {
+  "sha256": "53ade19eb4c24bbdb16434ca9754da7d723d73de9c9739f8abd21cc17778fb0f",
+  "size": 71679
+ },
+ "ep01-cena3-rose.mp3": {
+  "sha256": "963f7f2b00903ab986aa21f357c3554164a7e7aae8ef5403031a470056890c15",
+  "size": 107391
+ },
+ "ep01-cena4-peter.mp3": {
+  "sha256": "e4f3f963501499a4f30818c8e97213909628a25ca5cd619924337eeb6dcdb229",
+  "size": 237999
+ },
+ "ep01-cena5-rose.mp3": {
+  "sha256": "72d165067dec5aa452deb062d8b0ba65cd8b8ac899acf830d5c6fd24b6ed08af",
+  "size": 136911
+ },
+ "ep01-cena6-peter.mp3": {
+  "sha256": "c3a38f65d44faa54ed13f6bea515fa133223af55d215385c392d6cbbbc34b87b",
+  "size": 171327
+ },
+ "ep01-cena7-rose.mp3": {
+  "sha256": "b41ebf945daf06567efabc899d6de5c183a43167e13a10ba09e18a2a727b833b",
+  "size": 65919
+ },
+ "ep01-cena8-peter.mp3": {
+  "sha256": "159d41b455525e193582f6b3b6d3713dee44358080ae1bf0aa27197f3fcbf65a",
+  "size": 79887
+ },
+ "ep02-cena1-rose.mp3": {
+  "sha256": "d4f5a4eeeae6e35e2b041ec824a6963aecc21143f063ea88b862fd08782f60a2",
+  "size": 97167
+ },
+ "ep02-cena2-peter.mp3": {
+  "sha256": "b473162c557f7e531f3cbee916c92fcc5b0124c51348b46f0c921d3138264fe9",
+  "size": 58431
+ },
+ "ep02-cena3-rose.mp3": {
+  "sha256": "89cf9b0359cca4fde9deb32f66a4427d2eecc83f168926f1e42872e1d21f76fc",
+  "size": 118047
+ },
+ "ep02-cena4-peter.mp3": {
+  "sha256": "523aa62e757814c5e1433531e3ee55a01da58620873d5bbb84620953e17e7e3d",
+  "size": 173487
+ },
+ "ep02-cena5-rose.mp3": {
+  "sha256": "08b89b65ff1336c5bb9a7ab5eb003f1333facfeea68af878e141e71d2cd90b0c",
+  "size": 207759
+ },
+ "ep02-cena6-peter.mp3": {
+  "sha256": "1e54d3a94e6103f765b39528b0120a32d66d3f77e96d4e728ce8b1ad93e30f69",
+  "size": 122079
+ },
+ "ep02-cena7-rose.mp3": {
+  "sha256": "b319255a14eea45a8b786f02b382f377b1acf68a9d827c63d3664e6193541f6c",
+  "size": 64911
+ },
+ "ep02-cena8-peter.mp3": {
+  "sha256": "d39e6b7e6d58957cd2925dfae48b12556996c26bc167be2a78775ec84697286d",
+  "size": 82191
+ },
+ "ep03-cena1-rose.mp3": {
+  "sha256": "ea5a90e8ba02d527e5acd6153921f25193846991058b5c06a056f477862d0eae",
+  "size": 92271
+ },
+ "ep03-cena2-peter.mp3": {
+  "sha256": "ec5654fd058170895682361332b7d3c73880c9577d6411cde72409d77d873b05",
+  "size": 59007
+ },
+ "ep03-cena3-rose.mp3": {
+  "sha256": "5e87575ee33b89dfe314c64a5c034eeca16ae72264554630d62840b0dd26edca",
+  "size": 183567
+ },
+ "ep03-cena4-peter.mp3": {
+  "sha256": "91d496198a68dc2486ed56cd3fbebdf868b15e7780e196efd53062bd2ea683d4",
+  "size": 136191
+ },
+ "ep03-cena5-rose.mp3": {
+  "sha256": "8bfce3ebb983dc7891681064cdf0fd2f83063dad2d08f51341319e0c3facb5dc",
+  "size": 144111
+ },
+ "ep03-cena6-peter.mp3": {
+  "sha256": "5af14eab0aef8307ffc5044637b793e6753dd967368d31d7bad467b84388f0a1",
+  "size": 146127
+ },
+ "ep03-cena7-rose.mp3": {
+  "sha256": "7a31ed685a5ad65aeb86bc3ea0704df94ccd31085a6fe9d932724b012a9a5651",
+  "size": 75999
+ },
+ "ep03-cena8-peter.mp3": {
+  "sha256": "7a11725ce563ccb479ee691360379125febd5bb5ad314ec68862534ba3575014",
+  "size": 91551
+ },
+ "ep04-cena1-rose.mp3": {
+  "sha256": "000045348d009f7d8226d6d26fe867f215cac237de346158130f4d13f18e1805",
+  "size": 93999
+ },
+ "ep04-cena2-peter.mp3": {
+  "sha256": "5397d41d3878a6619994ac14a31294e12243bd4d4a19428fccaf6203c33394ab",
+  "size": 75711
+ },
+ "ep04-cena3-rose.mp3": {
+  "sha256": "b3ad43342bd08fbced372f981fab6a6e6325fd04220d3543a50a6f04737d9185",
+  "size": 136767
+ },
+ "ep04-cena4-peter.mp3": {
+  "sha256": "e7f5eb16091bf6aa0bcaa1149cc04f0688fbf832c324829fb662964e8bfefc8c",
+  "size": 154191
+ },
+ "ep04-cena5-rose.mp3": {
+  "sha256": "87c6d5e9c85fa7d53685a84f6e8789d1b4aa6bdb19c4f8e10233cf06fbe22b10",
+  "size": 144399
+ },
+ "ep04-cena6-peter.mp3": {
+  "sha256": "98e8bec648c399c8f0d81f9b6797efeabd2ae4a300159c3654aa209972505520",
+  "size": 140367
+ },
+ "ep04-cena7-rose.mp3": {
+  "sha256": "5749fab876163b51763ef614339c006e0901186728e598a74843cbcd3b478377",
+  "size": 68367
+ },
+ "ep04-cena8-peter.mp3": {
+  "sha256": "5714f2a67b6ef0075e83ad6035f1e848f4ab1b6c5ec63bbed1fae8475ba95bab",
+  "size": 64479
+ },
+ "ep05-cena1-rose.mp3": {
+  "sha256": "21dc0c74ab3690cb02413291d136c587e2f73bd953f6d636f8959bb610da240c",
+  "size": 97167
+ },
+ "ep05-cena2-peter.mp3": {
+  "sha256": "6335d4d64031d6f05433de8bad00ecb7d469297a7fce11c436a6c16b723d76f9",
+  "size": 67791
+ },
+ "ep05-cena3-rose.mp3": {
+  "sha256": "1ec6709d57da1f3245bed976446616ba23dc86a81b49f67998b46b91ae201939",
+  "size": 144111
+ },
+ "ep05-cena4-peter.mp3": {
+  "sha256": "fac2a53d4ca4bfa2c660712eba547a35fd871253390cdce0ce8650f3b20f51fd",
+  "size": 143679
+ },
+ "ep05-cena5-rose.mp3": {
+  "sha256": "082745b157576e8327d9af66d34ae85a3fa3d820cf4a3181f6d44952ad012c0c",
+  "size": 137199
+ },
+ "ep05-cena6-peter.mp3": {
+  "sha256": "568747c608d9abdca6eb8b377d8a2df511807936082b9312cd055099a5c7bd7d",
+  "size": 131007
+ },
+ "ep05-cena7-rose.mp3": {
+  "sha256": "5158c2f4c13681f1c94d62450fe04700bba004750ae89e045ed28e007305a54f",
+  "size": 68367
+ },
+ "ep05-cena8-peter.mp3": {
+  "sha256": "c70a21291504659b72e50b16579ca601e8b2c793b03f9f9eb9727168feb5784f",
+  "size": 71247
+ },
+ "ep06-cena1-rose.mp3": {
+  "sha256": "32bbe0b1df5aa6c5e0384dd56db5307e168b0daa77c4a6ba92abf0270fc43e85",
+  "size": 84351
+ },
+ "ep06-cena2-peter.mp3": {
+  "sha256": "26ce20649deed24a7441cbcef366857b038bf9301f76f21c741ce7018d6b7485",
+  "size": 73551
+ },
+ "ep06-cena3-rose.mp3": {
+  "sha256": "ef2e4f5b68b7fb4ff5be1d3eb6b4171ba3a6a8fd5cbaf62139087cb88492422f",
+  "size": 122367
+ },
+ "ep06-cena4-peter.mp3": {
+  "sha256": "305494bd7d73683334f192b074bf7058e5882254dcd6f571bdba3ee60ee5a61c",
+  "size": 124671
+ },
+ "ep06-cena5-rose.mp3": {
+  "sha256": "f32f4f00fc0818bcae717614236ec9aa7819ac835147bd51a73c393895a1f126",
+  "size": 139359
+ },
+ "ep06-cena6-peter.mp3": {
+  "sha256": "a3eb678bdae140429b5998b09474ea98852053760797a89a4407c09889cab4a7",
+  "size": 122079
+ },
+ "ep06-cena7-rose.mp3": {
+  "sha256": "b70304741b5cfb20afd43f9688f2b897fa9d2cb14a538acb793f2b72acdb8a9b",
+  "size": 85791
+ },
+ "ep06-cena8-peter.mp3": {
+  "sha256": "fb4b3849ae9fb4c983713a7513b627ccf63f2073b4cd62e212433db363678a39",
+  "size": 69231
+ },
+ "ep07-cena1-rose.mp3": {
+  "sha256": "3a25ef0c2d298994fa3d12a22e50cd18cd49531438d54b10f9065a500d0cc370",
+  "size": 114447
+ },
+ "ep07-cena2-peter.mp3": {
+  "sha256": "baf6d849657e4b8c9ef8d879f32569f77b7513fbb5ac2a72f5ba051cb09323a8",
+  "size": 66927
+ },
+ "ep07-cena3-rose.mp3": {
+  "sha256": "b3bc6c5f4c9354448cc46f962ccd86d0fd34659010dfceb90af07c4814c05e67",
+  "size": 147999
+ },
+ "ep07-cena4-peter.mp3": {
+  "sha256": "a145c2fc9be0d4027ad5c565293ca5dee58f17c0f494c6596927d7a933ef3a55",
+  "size": 168879
+ },
+ "ep07-cena5-rose.mp3": {
+  "sha256": "4c42f0e82d93271bb61776453caa509fed2e26256c5d188c56e876778c2f9e21",
+  "size": 109407
+ },
+ "ep07-cena6-peter.mp3": {
+  "sha256": "a94919e7dabf094e1b09e2c50d0332813c6e08856556a25efff219db5766f2f8",
+  "size": 128847
+ },
+ "ep07-cena7-rose.mp3": {
+  "sha256": "61c5dc5574d774448256a052d7987fb593f0d8dba79995ebd3caaff02c02fcc7",
+  "size": 94287
+ },
+ "ep07-cena8-peter.mp3": {
+  "sha256": "276540cbd0e619f197e44ae0167ad7b844ca7fc8224c54f14893c69ffeec72f8",
+  "size": 64047
+ },
+ "ep08-cena1-rose.mp3": {
+  "sha256": "f5a6461a94ecfb325b57eddd7c8f6fb7dcd23f583689cdaf05874a04f1eeec62",
+  "size": 99327
+ },
+ "ep08-cena2-peter.mp3": {
+  "sha256": "103c196dd185e33ce5bb99325dcb243f187930bda64ffa40a2b5253352a17e2c",
+  "size": 57711
+ },
+ "ep08-cena3-rose.mp3": {
+  "sha256": "121fc11c1e34f6b535f5894e2158812b10beb83f03a23855ef1784696fa3c30d",
+  "size": 174639
+ },
+ "ep08-cena4-peter.mp3": {
+  "sha256": "b8cc6d20ea9f5b92a2d06b386fb5de9eff2108d0487dda1c0a38593780530f10",
+  "size": 144399
+ },
+ "ep08-cena5-rose.mp3": {
+  "sha256": "76d51c7b650c6e49a4abf141c78f302fb5f2a50294830f6afb2f18a5bd26ffc4",
+  "size": 167439
+ },
+ "ep08-cena6-peter.mp3": {
+  "sha256": "1e8c6e0c146ebb09f35ea808fe8002445b9c755988366c0e7fede288875fafef",
+  "size": 145119
+ },
+ "ep08-cena7-rose.mp3": {
+  "sha256": "ebc2c4b764c9d1a1054781316dc98a5a614baac8271f3b5c6c96eb429b8bd9d2",
+  "size": 74559
+ },
+ "ep08-cena8-peter.mp3": {
+  "sha256": "f3741e9dd74f1835e14c7861cbab8401925a9bb4c7f7024e20ee1c736be966f3",
+  "size": 67647
+ },
+ "ep09-cena1-rose.mp3": {
+  "sha256": "28c9f718cee6ddd3e19fd22ccb7a6776fac3d9054c17d6feadcc3ad18214b3cc",
+  "size": 103071
+ },
+ "ep09-cena2-peter.mp3": {
+  "sha256": "7baa769301dbcb28aa19f9e201e7a80a99f720785ba2243f63909021adf826d1",
+  "size": 82767
+ },
+ "ep09-cena3-rose.mp3": {
+  "sha256": "78a31eabf8e823e9aa6f57fd6016428fca85bf6dbe086c1ddb74411b118092d0",
+  "size": 173631
+ },
+ "ep09-cena4-peter.mp3": {
+  "sha256": "761524b35f4b78baf8b91c735a677d358480293ca0e8eafe3c651cf26ba5a848",
+  "size": 123807
+ },
+ "ep09-cena5-rose.mp3": {
+  "sha256": "dcf43d5b134f7c75074c80fb4cb785ce11864fcff6c3665d88baf9dc67b5e07f",
+  "size": 128559
+ },
+ "ep09-cena6-peter.mp3": {
+  "sha256": "de1b3a3e0e5477a6e938296f4c2434c3340c4fa87c9c3e3269d4a39b728a755c",
+  "size": 115167
+ },
+ "ep09-cena7-rose.mp3": {
+  "sha256": "8b0ab87a28eba49725e15f7deb23ddb8b33c1eb37ae9ba98c516d7335b98576c",
+  "size": 68511
+ },
+ "ep09-cena8-peter.mp3": {
+  "sha256": "bc5bfc75a29c0bde2e73775abfede799a0aa4702ae3b5e673dcfebc2743cfbd4",
+  "size": 66207
+ },
+ "ep10-cena1-rose.mp3": {
+  "sha256": "fff21895e3a764c6c54190e5637c3922bcd9a36780f42da4a0b707a36c76119a",
+  "size": 95151
+ },
+ "ep10-cena2-peter.mp3": {
+  "sha256": "da1f26a2fbd1ce877b67dca9ba560d1e7c3db109b0b78962ffc676f46d7d83a8",
+  "size": 67647
+ },
+ "ep10-cena3-rose.mp3": {
+  "sha256": "5e98abcf45423381d3425427ba80eef3907001cdf231216e6eb9fc9c7d9a4779",
+  "size": 128271
+ },
+ "ep10-cena4-peter.mp3": {
+  "sha256": "1922a5081a21b577f26dde19705c67f129d5073acb72c206e609eacddeb4f6cd",
+  "size": 123231
+ },
+ "ep10-cena5-rose.mp3": {
+  "sha256": "df747c715c114a4c89d9653073b35331879b9b555f6a0f09d36bb25704b8dbf9",
+  "size": 107967
+ },
+ "ep10-cena6-peter.mp3": {
+  "sha256": "cc1d06c002978bf118321fab6f44c96fff6c1698b438a84df65d044fef9783ac",
+  "size": 126399
+ },
+ "ep10-cena7-rose.mp3": {
+  "sha256": "182fe04c118de4126ce49e4318a5f2f2d908251215c35bedf0419ad766112163",
+  "size": 68367
+ },
+ "ep10-cena8-peter.mp3": {
+  "sha256": "93b57ca7e879770685a14230741bce429f159baf093e58dc081b7d9bdc6a6f4c",
+  "size": 59007
+ },
+ "ep11-cena1-rose.mp3": {
+  "sha256": "b0a014020e7e74bca59fbd1b4439cef332f4e93bdf48bbbc84e97dc0b6d09de2",
+  "size": 95727
+ },
+ "ep11-cena2-peter.mp3": {
+  "sha256": "19e2cba8598d8e7e63ed14e8132695bf1c071fc1711ae387c929533b82a686dd",
+  "size": 64191
+ },
+ "ep11-cena3-rose.mp3": {
+  "sha256": "85ffb9141b8bca63011fa211934e5a9d95e5907c48f224c2fcad6a3464b77fe1",
+  "size": 143391
+ },
+ "ep11-cena4-peter.mp3": {
+  "sha256": "3f38a95a175cb1882ee4710031f76af9701cb8ae2dd277436d8d6fe15eedc4e8",
+  "size": 145839
+ },
+ "ep11-cena5-rose.mp3": {
+  "sha256": "85d08838be9a9c968679f299b1ae2af29508bb93821b5e867251055bb491afdc",
+  "size": 114159
+ },
+ "ep11-cena6-peter.mp3": {
+  "sha256": "5e277006e25ccdf60acdb3a593a1c5aaaf539e563f276d51780531d51c9354a8",
+  "size": 105807
+ },
+ "ep11-cena7-rose.mp3": {
+  "sha256": "0a6c20be36ce0e5d6af2cd8c6b6d96536e12d7b7cd4b19f7fe386db4c93a8047",
+  "size": 69087
+ },
+ "ep11-cena8-peter.mp3": {
+  "sha256": "d76841f9f796927470e0aa1a7cb18c2beebf80606ec4779690f64ee1bbbfa804",
+  "size": 56991
+ },
+ "ep12-cena1-rose.mp3": {
+  "sha256": "ee37a2028ac92199aba2b829575485957a73ec8a5fd257f6de632cd10c37aa7d",
+  "size": 85071
+ },
+ "ep12-cena2-peter.mp3": {
+  "sha256": "0e064a0239aeeba1d87932a3172df96344585f9861ac7ad37c5d6e7b66d10475",
+  "size": 67071
+ },
+ "ep12-cena3-rose.mp3": {
+  "sha256": "395a037a44a957b7d8a7105a968c81244fee3ea3e43ef5982383b11538112b83",
+  "size": 209487
+ },
+ "ep12-cena4-peter.mp3": {
+  "sha256": "e315406d34bbe0aa19813db23d9fda505a4ce6c3f41fb33de8283d55110eac74",
+  "size": 191199
+ },
+ "ep12-cena5-rose.mp3": {
+  "sha256": "19d4c964fe5b03ec516d77e48a441cc024d517a1ee68cf2449092960ee0c50d5",
+  "size": 158511
+ },
+ "ep12-cena6-peter.mp3": {
+  "sha256": "798f8e93dc065ba6222bebd108536012f32378ea04decb12747e9cb42db32a75",
+  "size": 137199
+ },
+ "ep12-cena7-rose.mp3": {
+  "sha256": "71d18695ccd332e4012556c4ffece5bbbf9ad2ef80008602fcd336636ed634b7",
+  "size": 70239
+ },
+ "ep12-cena8-peter.mp3": {
+  "sha256": "c1f2cf0bbf84b358ea1f234b408c674f2bd61c605152b84a2c715dc792ce2c72",
+  "size": 66351
+ }
+}
