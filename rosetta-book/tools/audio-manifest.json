@@ -191,6 +191,114 @@
   "sha256": "ac8cc06a73ac446f6228546255db7a6df256d20ab54f0b08f7987940bff989db",
   "size": 1055757
  },
+ "ddia-cap-04-en.mp3": {
+  "sha256": "d3f42b1edf906a7c14a0ec8b02afe4f77cf3387fdbc4b9fac3fca93e0208a6a1",
+  "size": 526845
+ },
+ "ddia-cap-04-es.mp3": {
+  "sha256": "89f9dacbe54eea47ffbb54eed6813f4e78f4a4f323ebae4d5aa3de3738246694",
+  "size": 563277
+ },
+ "ddia-cap-04-pt.mp3": {
+  "sha256": "fa8d97faddc0d6651143ac5440d96f60c5498db200b249beaa3b515f2ef3d6be",
+  "size": 547293
+ },
+ "ddia-cap-05-en.mp3": {
+  "sha256": "bc77619fb3dabe8e98b48797990896c9bf3717a6d8351940f430d87fb403962e",
+  "size": 563565
+ },
+ "ddia-cap-05-es.mp3": {
+  "sha256": "f94d3e711d2bb664673d26e66f0edb3f06389c385ede695d416fe40dcc8793ae",
+  "size": 589629
+ },
+ "ddia-cap-05-pt.mp3": {
+  "sha256": "578c79b4313bf3c459a04b0cf25d190a589bf30b9c2f74b163ce9b7cc82ef95c",
+  "size": 618861
+ },
+ "ddia-cap-06-en.mp3": {
+  "sha256": "81d5edffb410a038b9f82d7c7d2a0b0fb62a95fe68ea7edc1d1914127914cd2a",
+  "size": 521085
+ },
+ "ddia-cap-06-es.mp3": {
+  "sha256": "4eaf5cc36559f58b12d3f99071bf1c937c942bcaa17bafa5d725247f89da1bd0",
+  "size": 525549
+ },
+ "ddia-cap-06-pt.mp3": {
+  "sha256": "823794cae0fbc62f6f08cadc0b223213a33472ae4ad42710716a247adc6dbc0f",
+  "size": 521661
+ },
+ "ddia-cap-07-en.mp3": {
+  "sha256": "c199fb0e8ef783e0911ec31bf95385575473d9bd493eb90e98408df5940997cd",
+  "size": 589053
+ },
+ "ddia-cap-07-es.mp3": {
+  "sha256": "fdddd24379e3ac617fe45ec6cdc301dcc10b11f035070be1bea1c6d87080b5b7",
+  "size": 571197
+ },
+ "ddia-cap-07-pt.mp3": {
+  "sha256": "315e876d99068e7d1c469482f160005f2439813232226cafb68a7ade5b635246",
+  "size": 586173
+ },
+ "ddia-cap-08-en.mp3": {
+  "sha256": "3ca4cd5cf10d3d8e36321adea3cd77b144b169ee2110510d22fb918b631ad248",
+  "size": 625053
+ },
+ "ddia-cap-08-es.mp3": {
+  "sha256": "bdb691e8db984753ed8cac68c9371dfbc5cdedcdb0a9fba2f0d9574364d2d5ac",
+  "size": 667821
+ },
+ "ddia-cap-08-pt.mp3": {
+  "sha256": "e74d0fbdd53b91b91035f8aaa4954504854c55f9e78e742cd6a36073ed8c5b5b",
+  "size": 591789
+ },
+ "ddia-cap-09-en.mp3": {
+  "sha256": "23f51cb166616087164fc987d0c3c821015d422370087fd4ac1bd662961eec3e",
+  "size": 557373
+ },
+ "ddia-cap-09-es.mp3": {
+  "sha256": "ec6f040739b8af2f133385cf5d5bcd5b2be56081fa092df2016da7da9702d43d",
+  "size": 588765
+ },
+ "ddia-cap-09-pt.mp3": {
+  "sha256": "8c09d59a0b75424e545b8bfdecb59c7f2fab4d9687710ba8060473ae30de48cb",
+  "size": 581853
+ },
+ "ddia-cap-10-en.mp3": {
+  "sha256": "729e3e0138bdf1d40120072f26675d26a16ad52fc89548380dc290f2f38b0156",
+  "size": 742125
+ },
+ "ddia-cap-10-es.mp3": {
+  "sha256": "e99e8485b00c36bb87b11c84c8c150197e209c6aa342e34581ae68adf1f7e0f4",
+  "size": 589917
+ },
+ "ddia-cap-10-pt.mp3": {
+  "sha256": "4e2b057c9731c25b3b6c02921a1a87724c883096eea6073ee18c7f6e01c72a02",
+  "size": 577677
+ },
+ "ddia-cap-11-en.mp3": {
+  "sha256": "2cdf9568b9348dc2c651c13c5df7269185e84c83f00824950ddc2aaf9ed2c07a",
+  "size": 501213
+ },
+ "ddia-cap-11-es.mp3": {
+  "sha256": "e0c2b21b1815e2f68e00f11ec4a0586469022f923ba9467c828ea292dd9709fc",
+  "size": 563997
+ },
+ "ddia-cap-11-pt.mp3": {
+  "sha256": "500a41c62dca4a306e18052680afb9e9680cd90960fcc4a11a79ba5f20fb763a",
+  "size": 535341
+ },
+ "ddia-cap-12-en.mp3": {
+  "sha256": "3c321ecd67d06e0383cff8f10318c8b251b3f265ed056078810bd89bcc0747d6",
+  "size": 564285
+ },
+ "ddia-cap-12-es.mp3": {
+  "sha256": "0fde4e76d2d73ca767b74bdfea498087962a42a5bbfa3b5e3ebfbed4951f480c",
+  "size": 642477
+ },
+ "ddia-cap-12-pt.mp3": {
+  "sha256": "a946277d9ac29d926164d54a9e341c53ef4fde8a72e55a1cfdb0a10ab0fb01e3",
+  "size": 647373
+ },
  "design-patterns-cap-01-en.mp3": {
   "sha256": "2e72fdf24c2dbd479e2b69323ee9554876d5a18ff71af637c76acef5c15c0d32",
   "size": 1000911
@@ -322,6 +430,234 @@
  "escravidao-cap-01-pt.mp3": {
   "sha256": "91e36e69095eaa0393e528e055a72ba2e5a30fdb197c08b6963c3a027c4bcabe",
   "size": 1231743
+ },
+ "essencialismo-cap-02-en.mp3": {
+  "sha256": "e836fec9148d0daec759e07a4922b40db7d8cc25ab42c97115985fa5748e6f93",
+  "size": 328719
+ },
+ "essencialismo-cap-02-es.mp3": {
+  "sha256": "1f455628a4220b025a12b106df98de5e694ee662668ccfb8b043a56e15dbc38b",
+  "size": 361839
+ },
+ "essencialismo-cap-02-pt.mp3": {
+  "sha256": "3e0fb089a27eac203234c742ca966bb1e58098d3af3ba222e44f05f3c67888e6",
+  "size": 357951
+ },
+ "essencialismo-cap-03-en.mp3": {
+  "sha256": "5d399905c49cfc61b57b41de5231797787a352b4a58a8db5d0eb97112e83dfff",
+  "size": 318639
+ },
+ "essencialismo-cap-03-es.mp3": {
+  "sha256": "ba0ae3eca8611e31f070bd4e2b9fa0dd9070b10c5ddfa1f4bed9ada91bd9474b",
+  "size": 355647
+ },
+ "essencialismo-cap-03-pt.mp3": {
+  "sha256": "520d876eaee4cd97b9f5b57fbac12f4a95ad340017a42fba99f699f7b5be7883",
+  "size": 354639
+ },
+ "essencialismo-cap-04-en.mp3": {
+  "sha256": "4972d572385845d884fd26f9af0da8c145d887f8caa910285b8ff126412d5cc7",
+  "size": 306687
+ },
+ "essencialismo-cap-04-es.mp3": {
+  "sha256": "056bf50919efa80dcd3ea831c3706d78db1835bd6821a437426b40155913e5b6",
+  "size": 307119
+ },
+ "essencialismo-cap-04-pt.mp3": {
+  "sha256": "ce6be76575ae43ef1bafc29f750a09778a4b1114fc8bc1a29940c23890d45565",
+  "size": 328287
+ },
+ "essencialismo-cap-05-en.mp3": {
+  "sha256": "c42aa04ac16d3ebfd841a876edaa0b91c128dcd68c2c2de728a1a243ae2b7c48",
+  "size": 299631
+ },
+ "essencialismo-cap-05-es.mp3": {
+  "sha256": "586d5073614f59c3dd707b29ca13a4c3ac55ab28d68c972f5e7c7075df88cf82",
+  "size": 343551
+ },
+ "essencialismo-cap-05-pt.mp3": {
+  "sha256": "62c467661238b146b812923e18e6122f04e907b285a621cdb750b51a97036077",
+  "size": 344271
+ },
+ "essencialismo-cap-06-en.mp3": {
+  "sha256": "36917e0392b169a4e354774fa033c0972c24d110ca453b3e927163b5a290fa2e",
+  "size": 317199
+ },
+ "essencialismo-cap-06-es.mp3": {
+  "sha256": "006d1b1227a89d611bdb1ee518e2fb8c35b9e313d9f4aacecf92c901489a19b4",
+  "size": 347727
+ },
+ "essencialismo-cap-06-pt.mp3": {
+  "sha256": "7c8317021a737c596f54de4daf43dc94139692e52b16ca517f1404903fec8058",
+  "size": 349167
+ },
+ "essencialismo-cap-07-en.mp3": {
+  "sha256": "287c7c8eab320bfef88a744dc9c29280cb3787dda75bf7b6e5410a563db358cc",
+  "size": 304671
+ },
+ "essencialismo-cap-07-es.mp3": {
+  "sha256": "82f7c6fceb40da6908862d852faf23953a0156bd77e7659d28408d2d3df7031a",
+  "size": 334479
+ },
+ "essencialismo-cap-07-pt.mp3": {
+  "sha256": "342db32535abc1a8916779f3159c8f8712273d0370aefcbdbda3311bcee16d58",
+  "size": 332319
+ },
+ "essencialismo-cap-08-en.mp3": {
+  "sha256": "47d1feb03177baf021bb66d60af364f50f667910e4a96923cc8d9c2050c6248b",
+  "size": 290991
+ },
+ "essencialismo-cap-08-es.mp3": {
+  "sha256": "fd4aeb511d1e41fc26e5761896944ceaff09766aa8f3de77574a26005076b732",
+  "size": 321951
+ },
+ "essencialismo-cap-08-pt.mp3": {
+  "sha256": "38f47d0a2c0a3d4f8dc9e107b9cff76f5b4491ac4af708dc8986bd1862714fbe",
+  "size": 321519
+ },
+ "essencialismo-cap-09-en.mp3": {
+  "sha256": "7ea840ad77d0c0065144d2122e0f637d8840d4639d0032bcf5fffbbb2e6b5776",
+  "size": 307839
+ },
+ "essencialismo-cap-09-es.mp3": {
+  "sha256": "d60070f9f3256878f3b1c11b71ef2dc74dfb3567a4f8762590312e41ac286e9d",
+  "size": 327279
+ },
+ "essencialismo-cap-09-pt.mp3": {
+  "sha256": "4ef7732050a998ead0e3e7e641819e9af943cf679a2251418b37892c7a753b6f",
+  "size": 332751
+ },
+ "essencialismo-cap-10-en.mp3": {
+  "sha256": "bc9aa4959d72902a0fa08d2ab29177ada9304aa122d1c4d11ebb30d741defbbf",
+  "size": 300207
+ },
+ "essencialismo-cap-10-es.mp3": {
+  "sha256": "eaf0b7edd409df5cd9ea86b34108755c44e5ad1572481941d563800c2d92f195",
+  "size": 312447
+ },
+ "essencialismo-cap-10-pt.mp3": {
+  "sha256": "de01dd99c10fe69ab634ddef1e7fe02c823a373843860f2c2b01a2fb5260cc9f",
+  "size": 322527
+ },
+ "essencialismo-cap-11-en.mp3": {
+  "sha256": "b72d93fd40a44c972f968e1385971127f53541b297d6cfdd2f44b9f8a4416baf",
+  "size": 325407
+ },
+ "essencialismo-cap-11-es.mp3": {
+  "sha256": "6769c67fa441ad4dc05c49b011f44a158ffabee037d670f79fd8ab7e39893092",
+  "size": 336927
+ },
+ "essencialismo-cap-11-pt.mp3": {
+  "sha256": "13ea1168805b73a6589a383bf4a54a1a200da7384a3728723cb9fabe596fc2ef",
+  "size": 331887
+ },
+ "essencialismo-cap-12-en.mp3": {
+  "sha256": "c73692507be81bcccfa8aeb42a720304071fc03d4e977766c769b42ffcf73ff7",
+  "size": 300351
+ },
+ "essencialismo-cap-12-es.mp3": {
+  "sha256": "626ce5941a0cb4b3f2c24de6d53144fc53ed3422da8becd61db1dfb8031d7ae0",
+  "size": 324687
+ },
+ "essencialismo-cap-12-pt.mp3": {
+  "sha256": "99e27c29d441cdfced52e1556b37cf18c9ec7b6cdd0fdc7efee245fcaee2def5",
+  "size": 317199
+ },
+ "essencialismo-cap-13-en.mp3": {
+  "sha256": "6474bb5c6ae62a0a171c4c0cded3fb67ba5a5ca07a924f9189b190943c08d36a",
+  "size": 291567
+ },
+ "essencialismo-cap-13-es.mp3": {
+  "sha256": "ae990a6c5949fdf0f18c118408e80c0c9aa7b6f70e68a43c154cba5f325f169b",
+  "size": 321087
+ },
+ "essencialismo-cap-13-pt.mp3": {
+  "sha256": "d99998cc3c04b45b17b3162627132de3b669d585247399c269cfc223740e9b2a",
+  "size": 322527
+ },
+ "essencialismo-cap-14-en.mp3": {
+  "sha256": "58faa65fadc85d59112154f24d253482ae184ae8deeb311c985e6cc548c9927c",
+  "size": 314751
+ },
+ "essencialismo-cap-14-es.mp3": {
+  "sha256": "b6fe1d2446efbec09eb7fd79a860db8d770739749365f6428da0feaf2a465694",
+  "size": 334767
+ },
+ "essencialismo-cap-14-pt.mp3": {
+  "sha256": "0300b62a8e3cfa183c95d979d44db9b7d92d45862178d3d6d5ea9361f58ae262",
+  "size": 345567
+ },
+ "essencialismo-cap-15-en.mp3": {
+  "sha256": "bf31ad7cf5af88c81091939f604d782d711ba35f06d628b5f25fa588119d6875",
+  "size": 292719
+ },
+ "essencialismo-cap-15-es.mp3": {
+  "sha256": "63da1f8f1ba16d8c5a8bb3fe92a268ec344e45a5263c634e9afa2f663567df30",
+  "size": 318639
+ },
+ "essencialismo-cap-15-pt.mp3": {
+  "sha256": "ff5ff365a71e428fc4cd56698a5d26740717a1b4f74aa56c290322c183838ca4",
+  "size": 303951
+ },
+ "essencialismo-cap-16-en.mp3": {
+  "sha256": "6b5f728667b23cf038bb0bae96bfb07489b1850c57dfe132fe3d67224be70063",
+  "size": 302367
+ },
+ "essencialismo-cap-16-es.mp3": {
+  "sha256": "9c5b33a3d5e17726e6bb97f4d68ba8ed6ccb76ca47150c1035be2112a4dcaa76",
+  "size": 329151
+ },
+ "essencialismo-cap-16-pt.mp3": {
+  "sha256": "983f834cd6f0c6e1944f417ea29160c9e3a109c4fea1e38cf89eb3c4292054bd",
+  "size": 332751
+ },
+ "essencialismo-cap-17-en.mp3": {
+  "sha256": "0525288e681999332762196d4b96e35f9aeeba6efb993887a82c49150d7dd329",
+  "size": 289839
+ },
+ "essencialismo-cap-17-es.mp3": {
+  "sha256": "c366979ecc644caf9cc082317508d8bdaeba6348c25ffe14e0ccd340907bf070",
+  "size": 321807
+ },
+ "essencialismo-cap-17-pt.mp3": {
+  "sha256": "e92afd6a2c9c3367cd2ad5f1ecab403bbed55447dc32f9b8e26f1bb7d1687d60",
+  "size": 311871
+ },
+ "essencialismo-cap-18-en.mp3": {
+  "sha256": "8d449c92e6b49f90df93df657448ccec46c3f26e34b0e714efdc9b12be0a3b66",
+  "size": 279759
+ },
+ "essencialismo-cap-18-es.mp3": {
+  "sha256": "624bbc71a1eb8c8d9e0c4dbbb1d0061d1ad91bc759a4e8a83d75e4a0e06783a1",
+  "size": 331167
+ },
+ "essencialismo-cap-18-pt.mp3": {
+  "sha256": "7c640439ebb63fd02df7d112d9618f13cca8cac2945295906123f10029617f67",
+  "size": 310719
+ },
+ "essencialismo-cap-19-en.mp3": {
+  "sha256": "7b8c10a3158b1624a63ff03ba4cab803ebc5dbc9905aa7fd12a742fb732f6544",
+  "size": 297759
+ },
+ "essencialismo-cap-19-es.mp3": {
+  "sha256": "2ef3afebbff86b385d56a826611d7780197a1780f7b923bac61bc20020878bb7",
+  "size": 328719
+ },
+ "essencialismo-cap-19-pt.mp3": {
+  "sha256": "a04cfe253986571f56b1632d1259883e223b2be0e9f18ea9de75ea889284232b",
+  "size": 324687
+ },
+ "essencialismo-cap-20-en.mp3": {
+  "sha256": "f45d06933cf0e3ba6077d7de25f89ee986c0461c44b751e5f71d5506724babc6",
+  "size": 286527
+ },
+ "essencialismo-cap-20-es.mp3": {
+  "sha256": "271f6d34cc9e71f2aa5c3b01150aa10d9a66e2c575d25df5cf629501523be63b",
+  "size": 333039
+ },
+ "essencialismo-cap-20-pt.mp3": {
+  "sha256": "ef6ad4a8f96c36da499fb5597ccf005ad9525b5e6b00af73787777735c897856",
+  "size": 323967
  },
  "etica-a-nicomaco-cap-01-en.mp3": {
   "sha256": "5030f090d81619438a7e800fcd6ee1cbdca02c9a313cdf6665ec47635736fc86",
@@ -539,6 +875,126 @@
   "sha256": "3b902acb694be7b8ca417e41ac8d2b545210335d6a4e5497e6c635bacc1293b9",
   "size": 937551
  },
+ "nexus-cap-02-en.mp3": {
+  "sha256": "d3b25b9ab4baaaefcef5afa6bfe1f3bee76c35cc2aacf3078614959edd32edc3",
+  "size": 336207
+ },
+ "nexus-cap-02-es.mp3": {
+  "sha256": "ec7b03ee1630c7e16c0456659cbb52f6dd1227610b752923b659f5ef5715bdfe",
+  "size": 380991
+ },
+ "nexus-cap-02-pt.mp3": {
+  "sha256": "0f6e8347d75ccd8a49589b73f95e628a9dfe29b2ea6f5cb8cc212927f95b534c",
+  "size": 363711
+ },
+ "nexus-cap-03-en.mp3": {
+  "sha256": "e25ccd2192208e0b28e59dd7898b506f272be676cf79652b7ceb21fb084941af",
+  "size": 364719
+ },
+ "nexus-cap-03-es.mp3": {
+  "sha256": "907f89d11b006934452e55cde42fccfef5549372e35a2808e826ed85a6e2ac14",
+  "size": 398127
+ },
+ "nexus-cap-03-pt.mp3": {
+  "sha256": "8376a13241e7af387a89fd79846c86c4e68baebdd35fdec4cebf79678924e803",
+  "size": 412671
+ },
+ "nexus-cap-04-en.mp3": {
+  "sha256": "119bb9318a3d29550f2aa8c585b1ba33d7ab4ad68d80d6cfdc34c6116d16c4de",
+  "size": 361839
+ },
+ "nexus-cap-04-es.mp3": {
+  "sha256": "817ae5aa7b02f39c19019d82e1308d1f5a11591cad44e4c3dde1f5be99ab935b",
+  "size": 378831
+ },
+ "nexus-cap-04-pt.mp3": {
+  "sha256": "5429dd59f286561d40917a6bb3b2408dc9cd7ca30502a5d329212815c97032f6",
+  "size": 367311
+ },
+ "nexus-cap-05-en.mp3": {
+  "sha256": "2a1e35d2cb7d6a8bf08cd83cd6c36328fe10a1a1642dd8c1878c01b9c8596818",
+  "size": 424767
+ },
+ "nexus-cap-05-es.mp3": {
+  "sha256": "3db4cfea3cea6aabbd0cfdf01c94b39a4f1efe2dd30051e2751824297829af27",
+  "size": 444351
+ },
+ "nexus-cap-05-pt.mp3": {
+  "sha256": "94d7cd0d6992496cb76b93382f68e40fb66b5a721358afe26fad0f7881abbb6d",
+  "size": 452271
+ },
+ "nexus-cap-06-en.mp3": {
+  "sha256": "a5a957ce2b192b42c1d5ed47e6c80093e0f0c3d386cfb8818e98d4ead6a04dea",
+  "size": 370191
+ },
+ "nexus-cap-06-es.mp3": {
+  "sha256": "504d65ae704c2c60246c61b29fef6c4d6f51b1b0419aa91c555e822c899632ae",
+  "size": 396111
+ },
+ "nexus-cap-06-pt.mp3": {
+  "sha256": "e279ac61df027e0d72d953826ae2846239b744e28de2d31a0148fcb510fa0440",
+  "size": 407199
+ },
+ "nexus-cap-07-en.mp3": {
+  "sha256": "652e9ee1c6f87849b70fed1a4c06075b35e97df737af39ec54ef92b6f869c029",
+  "size": 336927
+ },
+ "nexus-cap-07-es.mp3": {
+  "sha256": "e5e8a9141478326da1d7bd2e6a3214defe23f5331160ad45e2cb1bb12cd13a32",
+  "size": 373359
+ },
+ "nexus-cap-07-pt.mp3": {
+  "sha256": "3f1c368ba2978a98c1b001c11d1f17804be5bc7067c5f875018e8b1acc31bc6f",
+  "size": 354927
+ },
+ "nexus-cap-08-en.mp3": {
+  "sha256": "ea5f942101e6bc37de464444cb88f2ba1510d8fa9755fd8bdfe3d0de4f3035fd",
+  "size": 344847
+ },
+ "nexus-cap-08-es.mp3": {
+  "sha256": "6cfe0e264457feb570a76606cb506a65665531be05699383f77502aad8207287",
+  "size": 388911
+ },
+ "nexus-cap-08-pt.mp3": {
+  "sha256": "8ef1098575a3bcb93534891c887a5532fdf7a3a0041c9c9124a4cce836d7fe9b",
+  "size": 388047
+ },
+ "nexus-cap-09-en.mp3": {
+  "sha256": "dd2c4768eb32bdd70c8a8258f978d548239fbff917179447259b27bab91d6315",
+  "size": 371919
+ },
+ "nexus-cap-09-es.mp3": {
+  "sha256": "854576ba3744adfb1bf05be300cb30507e8c3f830d0c69d639cead4691d617ef",
+  "size": 404751
+ },
+ "nexus-cap-09-pt.mp3": {
+  "sha256": "db1358d60ab756f65c7e71be7f4e1c51d3a9bc1604043a6bbc2f84a2bca7c235",
+  "size": 401151
+ },
+ "nexus-cap-10-en.mp3": {
+  "sha256": "38edd62a25c758c91fd87437466e02375952fa384016c43e47564a9fb24fc56e",
+  "size": 367887
+ },
+ "nexus-cap-10-es.mp3": {
+  "sha256": "686741e2459ba252a4692b3e99c2af6e71086597b0a4308167d7a0fe3c269696",
+  "size": 401871
+ },
+ "nexus-cap-10-pt.mp3": {
+  "sha256": "83627acf420216ad2fe5c2c8cdfb6869b756ff71ed72cdc4392cce69ee52f890",
+  "size": 399279
+ },
+ "nexus-cap-11-en.mp3": {
+  "sha256": "046e27ee7094cbfd0cb0fa4d26c33c367feef8923fa1c70544b98ca6487d5cb7",
+  "size": 400287
+ },
+ "nexus-cap-11-es.mp3": {
+  "sha256": "4809d7e3d148e808eed8a0c6bc11b2d7a847cfe750c085ec424ca2f9eb49f4ab",
+  "size": 424911
+ },
+ "nexus-cap-11-pt.mp3": {
+  "sha256": "53fd768c51a371194077c9d68bf23f790ba8096c5b9a26315c282cc70c1a23d7",
+  "size": 427647
+ },
  "onda-que-se-aproxima-cap-01-en.mp3": {
   "sha256": "a8aebd0e10bef3d589d05f2ff34b854a9d4777e4dd435bc53a4de86f44ee30b3",
   "size": 1008255
@@ -574,6 +1030,174 @@
  "partes-dificeis-cap-01-pt.mp3": {
   "sha256": "445ebf4240752b4d94a64a80a0798a393d1b780007a5fe97a99b27b88e78cdd3",
   "size": 1594480
+ },
+ "partes-dificeis-cap-02-en.mp3": {
+  "sha256": "d37ede6dfd8ff9ba1edc838289d9b4213dca30cfeb399dc958200764752b6aa3",
+  "size": 382719
+ },
+ "partes-dificeis-cap-02-es.mp3": {
+  "sha256": "a6f0479ab0437e571a1a0a93994098bbbbcf450655364803597ee8c4f4959468",
+  "size": 441039
+ },
+ "partes-dificeis-cap-02-pt.mp3": {
+  "sha256": "8126f5207f4ff7d7c9b76187d6bee74c7147fec21a153772a7bf0b082bddfbc8",
+  "size": 431679
+ },
+ "partes-dificeis-cap-03-en.mp3": {
+  "sha256": "bb14fd357f2a62a8f8aaeb3ba2628527536d46da94acc3f29ecdcd8b2af1c330",
+  "size": 394527
+ },
+ "partes-dificeis-cap-03-es.mp3": {
+  "sha256": "60bb4fe352c879f425eab81c4250b4f9f4c350eee39e2351e0232dff1924d949",
+  "size": 437439
+ },
+ "partes-dificeis-cap-03-pt.mp3": {
+  "sha256": "f1fd13cc65321f5c0157ce4610af3027accfc73adceab36a6df66f40b24d5a4e",
+  "size": 422751
+ },
+ "partes-dificeis-cap-04-en.mp3": {
+  "sha256": "425d230061957afe431a8a1de2ac266809f6a520ca7f7ae09db14b2e7de95e5b",
+  "size": 389487
+ },
+ "partes-dificeis-cap-04-es.mp3": {
+  "sha256": "b1e915916321a5ee104d22db418975d9ffcee3762aa02e8b872c71035df6c1fa",
+  "size": 427647
+ },
+ "partes-dificeis-cap-04-pt.mp3": {
+  "sha256": "4b3ba5018c6f6ac360bc20177624ddd058cdeae29f94a89a2383fd851112d225",
+  "size": 441039
+ },
+ "partes-dificeis-cap-05-en.mp3": {
+  "sha256": "baa14e07d3cc0ec10a9583cc547bf7ac03611b43cdd73ba8640ef4cddd929e56",
+  "size": 378687
+ },
+ "partes-dificeis-cap-05-es.mp3": {
+  "sha256": "54aaa918cc1b0d61ed7c820d1f3a06bd8d8ce58b1f6a3e46355d0470a32e14c8",
+  "size": 424047
+ },
+ "partes-dificeis-cap-05-pt.mp3": {
+  "sha256": "36db1787ebe0aaa83e5957f3bfed225a05bef3cd6ab5451c53058ccd0fae24dd",
+  "size": 413679
+ },
+ "partes-dificeis-cap-06-en.mp3": {
+  "sha256": "2135f9ef685de58d3f067fe60d475b892e5b990de2f85c913f403c78a20960af",
+  "size": 386607
+ },
+ "partes-dificeis-cap-06-es.mp3": {
+  "sha256": "49700ab9947c87217c3ef2c3d9b7937a1a894f5adb1f349c4973fb2e2867ede1",
+  "size": 418287
+ },
+ "partes-dificeis-cap-06-pt.mp3": {
+  "sha256": "cf26b1e2b82acb78daaa0a0e9053bcdeb096413591160c6d61276b5736685b0a",
+  "size": 416559
+ },
+ "partes-dificeis-cap-07-en.mp3": {
+  "sha256": "546c81088cfdd5e484e3a111ba07fc29e5bce5b351f9391b2fccb32309f45edf",
+  "size": 388767
+ },
+ "partes-dificeis-cap-07-es.mp3": {
+  "sha256": "1fa6d7f8df077d8ed5b8d5d5526e6c386a9ec211c6840a64e487bb7201937de7",
+  "size": 418719
+ },
+ "partes-dificeis-cap-07-pt.mp3": {
+  "sha256": "272fcdaf57714c386a2da7e0756509bc342c0efe5379e0fef13be3ae40edb77a",
+  "size": 419727
+ },
+ "partes-dificeis-cap-08-en.mp3": {
+  "sha256": "1ac78914f5f41dc4a961e15e642cb8388cb1dc5e917b0efceb9ca36fc739f2bf",
+  "size": 374079
+ },
+ "partes-dificeis-cap-08-es.mp3": {
+  "sha256": "d26cf61898919082f823d0a386d27fb90c847d6a89b584fd445edb9ff05d0727",
+  "size": 406767
+ },
+ "partes-dificeis-cap-08-pt.mp3": {
+  "sha256": "9f89fa5ccd276118876b6c6cfab006540ec608125e91ab0a6b0237db610a4d9e",
+  "size": 422319
+ },
+ "partes-dificeis-cap-09-en.mp3": {
+  "sha256": "36ecb88517728a335fe1cca50c4a0ce82dadb39c4f5fd0f278a53e8842cf3094",
+  "size": 370047
+ },
+ "partes-dificeis-cap-09-es.mp3": {
+  "sha256": "b6929d0cd2238016993959dc4d1d0839267b739ed657faa6367fe635d4d851c0",
+  "size": 409647
+ },
+ "partes-dificeis-cap-09-pt.mp3": {
+  "sha256": "a5af52d3c6928ef5b68355cf0a5ddcab4b4c95e49e9c968c1eb2c8950cc45467",
+  "size": 402447
+ },
+ "partes-dificeis-cap-10-en.mp3": {
+  "sha256": "3f03035cf80b15855518b8ca6062d4b9183be36e6bba4851a97cfcf41f7626d9",
+  "size": 380991
+ },
+ "partes-dificeis-cap-10-es.mp3": {
+  "sha256": "4ab06738e782993f239087b058cae5fade1a3564fd9c3fda52e6d93fe6ebe048",
+  "size": 408351
+ },
+ "partes-dificeis-cap-10-pt.mp3": {
+  "sha256": "cb4de0df7f5fb2f46892e4a980b0a253a8d0f345d041966d754c38558cc424a7",
+  "size": 396399
+ },
+ "partes-dificeis-cap-11-en.mp3": {
+  "sha256": "16eaeec9b4881c688e20306a8f23e6f1e18f7b465259ebe40647a24fbbdc9fab",
+  "size": 384159
+ },
+ "partes-dificeis-cap-11-es.mp3": {
+  "sha256": "df4268c5e0a75c4005e4f1ce4df5014392cff8239259f313310180cce71baf2e",
+  "size": 412239
+ },
+ "partes-dificeis-cap-11-pt.mp3": {
+  "sha256": "863cac4db9b7ce3ed90db3dd29d90a6a27a2f27ef2f98671b2852f71c0820ac7",
+  "size": 424911
+ },
+ "partes-dificeis-cap-12-en.mp3": {
+  "sha256": "90aa2a374f4d1b274698adda7fd4ee1d7e1ce27c4bebe26b23a020cb48596db6",
+  "size": 378399
+ },
+ "partes-dificeis-cap-12-es.mp3": {
+  "sha256": "576c403aba351106dd7633cbca98f7fcb09c979e749efd87f837d21aff064449",
+  "size": 407919
+ },
+ "partes-dificeis-cap-12-pt.mp3": {
+  "sha256": "7e81094dc697e09aa28d503a78d945bca5f64bdd7aca6790a6eb3ca2fb61a1bd",
+  "size": 414399
+ },
+ "partes-dificeis-cap-13-en.mp3": {
+  "sha256": "2a82aa0f102bfcc12f52e16a5a867345a7a5c006b20ef15d7e736919d4b62e79",
+  "size": 374511
+ },
+ "partes-dificeis-cap-13-es.mp3": {
+  "sha256": "46c4400173d125a6e64b23d4f44e9f8b56658b1b2cbd6016d316df269e1fd9b8",
+  "size": 420159
+ },
+ "partes-dificeis-cap-13-pt.mp3": {
+  "sha256": "c30af778a72f6acbcea02b2f99ff55a6d82346e2bc4b8cdbe7a3a703e8309818",
+  "size": 411231
+ },
+ "partes-dificeis-cap-14-en.mp3": {
+  "sha256": "6d7c269fdc5446c32b4e25b3fb5ebb69944fe44b1674adf7bcbd25b81edad1a9",
+  "size": 378687
+ },
+ "partes-dificeis-cap-14-es.mp3": {
+  "sha256": "d9cf07e9a8bb1812effbeb907edc3f71f56c74c9b263caa4bf4ff9e38c0d02e6",
+  "size": 405759
+ },
+ "partes-dificeis-cap-14-pt.mp3": {
+  "sha256": "4034a907049608c5e4969d11447c0906ce38c2f40840849b148801f32bdfb4b5",
+  "size": 430959
+ },
+ "partes-dificeis-cap-15-en.mp3": {
+  "sha256": "c90154dcc070314de32299bbefe073d544925a6a135e817bfe555ed744622b81",
+  "size": 367167
+ },
+ "partes-dificeis-cap-15-es.mp3": {
+  "sha256": "48d7cdc5958725260ab12490d84cbf7be90d6dd3ebd594503a1379b079ba5151",
+  "size": 414687
+ },
+ "partes-dificeis-cap-15-pt.mp3": {
+  "sha256": "9fe0b48d9f7e5fd7ed87a62093b6e2e7f49dd8956a1bd9c7eeb4ac7e7bf06f35",
+  "size": 407631
  },
  "poder-do-habito-cap-01-en.mp3": {
   "sha256": "7b4e93dd72666eabf4cec924ae2a97533d6218445304fe918a63ca8d9444ad60",
@@ -706,6 +1330,150 @@
  "sistemas-distribuidos-cap-01-pt.mp3": {
   "sha256": "6160f97fd6719585b324a1191e404c636f5844681128a890869b463f2f6d74c4",
   "size": 1540015
+ },
+ "sistemas-distribuidos-cap-02-en.mp3": {
+  "sha256": "685fb4e7d0eda740f69dcd303523d8cb56bd36dd128c062a50508b91c14a82d9",
+  "size": 360687
+ },
+ "sistemas-distribuidos-cap-02-es.mp3": {
+  "sha256": "484592a4fbb48a076765671c26225856e6dfed73704a517153c1eb04939231f6",
+  "size": 399711
+ },
+ "sistemas-distribuidos-cap-02-pt.mp3": {
+  "sha256": "ff17c5cb949a02dc3c0435aee964ec0365d6cf1f14cc991ee993547079bf12a3",
+  "size": 396831
+ },
+ "sistemas-distribuidos-cap-03-en.mp3": {
+  "sha256": "8b7594316f30d364596cb88113329df4b691233f9ce85eeaab48bb627dfe4475",
+  "size": 321519
+ },
+ "sistemas-distribuidos-cap-03-es.mp3": {
+  "sha256": "c2965c9762e200d51675551f92ba2d0dc79f26733440d8563f80167a6f5bafe8",
+  "size": 373791
+ },
+ "sistemas-distribuidos-cap-03-pt.mp3": {
+  "sha256": "88a3ecd2df00f4ab8d2f685474c7a858cc1543b5c93724c721961bddda88e6fc",
+  "size": 355647
+ },
+ "sistemas-distribuidos-cap-04-en.mp3": {
+  "sha256": "0504373c333953a52f4a5cc048238647455d4620cb33f14b663d5918fe88b787",
+  "size": 337071
+ },
+ "sistemas-distribuidos-cap-04-es.mp3": {
+  "sha256": "3cf296f8f78cb0c6f5c9a3c3b8a2962ae3f41822292a6736c7678d0e9568cbaf",
+  "size": 383727
+ },
+ "sistemas-distribuidos-cap-04-pt.mp3": {
+  "sha256": "2aaff9a11270cf007e9e24ca378f0afc48942dd73a0915987c1cb8ca1783c464",
+  "size": 362271
+ },
+ "sistemas-distribuidos-cap-05-en.mp3": {
+  "sha256": "0481712d4ae2a6d1bbff42339a4336d05b4d5c9227cd85f077cce0b9d59099bc",
+  "size": 341967
+ },
+ "sistemas-distribuidos-cap-05-es.mp3": {
+  "sha256": "c93295e1fb5886e29ea39d9b6e12cf8335751da30623db7ce94864d3e4eba9fe",
+  "size": 385311
+ },
+ "sistemas-distribuidos-cap-05-pt.mp3": {
+  "sha256": "fe4355552731343de780e21724f8462b306f7ac4fc1ece20bdaddce6535b20d9",
+  "size": 400431
+ },
+ "sistemas-distribuidos-cap-06-en.mp3": {
+  "sha256": "a5e0d31c04b6822dc4667a4ea19bbd11ba797f6cdbce2b12e441ce5d5f4eb349",
+  "size": 354927
+ },
+ "sistemas-distribuidos-cap-06-es.mp3": {
+  "sha256": "e71b996c6ea88189859ac45a0fb78939c1e0c37e9cd7dacb24782238c3660343",
+  "size": 417567
+ },
+ "sistemas-distribuidos-cap-06-pt.mp3": {
+  "sha256": "cbe0aa278ec621e9d76708040eb5794095e4f2aa6660b6fcbbb2987e3a3e98a1",
+  "size": 417711
+ },
+ "sistemas-distribuidos-cap-07-en.mp3": {
+  "sha256": "392ac0d9da1c2bddfdfb64a0aef5fa77ffd9d0a9f0fb4c1c4628ec124c3d55aa",
+  "size": 383151
+ },
+ "sistemas-distribuidos-cap-07-es.mp3": {
+  "sha256": "bf47618655da76c5d84a34c7dfe370a005f29299ad02454703c19b5a417a1161",
+  "size": 425487
+ },
+ "sistemas-distribuidos-cap-07-pt.mp3": {
+  "sha256": "cbfe860f0059f1082a1ab4fdb172667300a708c952dc4f67ed1d45ad2fc41a4c",
+  "size": 409647
+ },
+ "sistemas-distribuidos-cap-08-en.mp3": {
+  "sha256": "7bd4e1e4bc617a64bd89daf6b4d2479aff35d32b7cb16d6d72fc2717cab0cf4a",
+  "size": 356079
+ },
+ "sistemas-distribuidos-cap-08-es.mp3": {
+  "sha256": "6e053b86c217ec8569b7020b490f8226609838b28b6ec81edb40dcfbbb1c9703",
+  "size": 402879
+ },
+ "sistemas-distribuidos-cap-08-pt.mp3": {
+  "sha256": "41089b676f14d6d3681e9738959a552388aca7122edfc116bf7f9c675dcd840c",
+  "size": 401439
+ },
+ "sistemas-distribuidos-cap-09-en.mp3": {
+  "sha256": "1dd62202cbe3e4c40646b57d7957d70e3b557996a6a33775f83deaf8b4103be7",
+  "size": 344559
+ },
+ "sistemas-distribuidos-cap-09-es.mp3": {
+  "sha256": "07c2322a48e66f94701cb3c0c7301c84146bbbd70515f8395b70256aed2e0232",
+  "size": 382719
+ },
+ "sistemas-distribuidos-cap-09-pt.mp3": {
+  "sha256": "011cfd1b89488032342a6564d4fe88baab6bd0804a77e1fba0548e4b4d143e72",
+  "size": 376239
+ },
+ "sistemas-distribuidos-cap-10-en.mp3": {
+  "sha256": "276facd9b75fea4547b35d88487901dd2f808ec3668eaa9c5836c8c9467ad6b2",
+  "size": 335199
+ },
+ "sistemas-distribuidos-cap-10-es.mp3": {
+  "sha256": "26115ce3eb1166c3206f096b630e9c77d1fb135849f64e8f4fdc72df2d64eaef",
+  "size": 382287
+ },
+ "sistemas-distribuidos-cap-10-pt.mp3": {
+  "sha256": "a108dd4e5df4a9185732e1d9e3e387806ad7c250ca9136b788aa4b7765d459c8",
+  "size": 375807
+ },
+ "sistemas-distribuidos-cap-11-en.mp3": {
+  "sha256": "b2797b28e02fee0ca8b0b20ecca5caa8fc7c6ab19f83458a6006afdc3ed3821b",
+  "size": 331167
+ },
+ "sistemas-distribuidos-cap-11-es.mp3": {
+  "sha256": "5092ee6b1633a8b617b9903641781208dfe9d04d319781b1ca553af840cb438c",
+  "size": 388479
+ },
+ "sistemas-distribuidos-cap-11-pt.mp3": {
+  "sha256": "6a2286659a3425c39735a1ccecb54ea80861c83ea51090c3673752119479032b",
+  "size": 375807
+ },
+ "sistemas-distribuidos-cap-12-en.mp3": {
+  "sha256": "bfdd9df56de7d55313a0b2dad74592499e18b518a7d3256c2e90d93e31f8bbf5",
+  "size": 324687
+ },
+ "sistemas-distribuidos-cap-12-es.mp3": {
+  "sha256": "aa1405dc15178ebb4e4bc78399f5d22466ba7117ec68533e669a8db3d7ad9a76",
+  "size": 377391
+ },
+ "sistemas-distribuidos-cap-12-pt.mp3": {
+  "sha256": "2f314fe51666e66cdfa8b8a247fedce9983446545930276cd36272decb1c7af3",
+  "size": 377967
+ },
+ "sistemas-distribuidos-cap-13-en.mp3": {
+  "sha256": "a1e4712e8a6fb7f2c8b72aa0efb937ff5d6e75b04a352ea1643711bb9cb54e11",
+  "size": 370479
+ },
+ "sistemas-distribuidos-cap-13-es.mp3": {
+  "sha256": "3ffa8125ad230aa7f5d413762ed6ebf8d168af74828c8d3efbdaa79369a71058",
+  "size": 392799
+ },
+ "sistemas-distribuidos-cap-13-pt.mp3": {
+  "sha256": "99585245b5bf24982bfb31cc80845d9becdf2efbd17195cf3ea86fc22f24ee55",
+  "size": 381567
  },
  "sobre-a-liberdade-cap-01-en.mp3": {
   "sha256": "d8fa56fc4870de220bf5e004399287a50d7222ff23d55caffc774a9496f0a9f0",
