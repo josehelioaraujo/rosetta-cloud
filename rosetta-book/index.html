@@ -799,6 +799,19 @@
       .vc-book-panel{display:none;padding:2px 10px 10px}
       .vc-book-group.open .vc-book-panel{display:grid;gap:8px}
       .vc-book-panel .vc-row{background:var(--panel2);padding:10px 12px;gap:11px;border-radius:11px}
+      .vc-all-chapters-btn{width:100%;min-height:46px;cursor:pointer;border:1px solid rgba(233,180,76,.55);background:rgba(233,180,76,.12);color:var(--amber);border-radius:11px;font:inherit;font-weight:800;font-size:.94rem;padding:10px 14px;text-align:center}
+      .vc-all-chapters-btn:hover,.vc-all-chapters-btn:active{background:rgba(233,180,76,.2)}
+      /* Lista completa de capítulos ao clicar no livro: episódio no ar tem
+         play; capítulo ainda sem vídeo mostra o número e abre o comentário. */
+      .vc-part-label{margin:8px 2px 0;font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--faint)}
+      .vc-ch-num{flex:none;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);color:var(--muted);font-family:"IBM Plex Mono",monospace;font-size:.82rem;font-weight:700}
+      .vc-row-pending{opacity:.82}
+      .vc-row-pending .vc-row-meta b{font-weight:700}
+      .vc-pending-tag{flex:none;font-family:"IBM Plex Mono",monospace;font-size:.62rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);white-space:nowrap;border:1px solid var(--line);border-radius:999px;padding:4px 8px}
+      @media (max-width:640px){.vc-pending-tag{display:none}}
+      .vc-cta-btns{display:flex;gap:10px;flex-wrap:wrap}
+      .chapters-jump-btn{display:inline-flex;align-items:center;cursor:pointer;border:1px solid rgba(233,180,76,.55);background:transparent;color:var(--amber);border-radius:999px;font:inherit;font-weight:800;font-size:.94rem;padding:11px 18px;min-height:46px}
+      .chapters-jump-btn:hover,.chapters-jump-btn:active{background:rgba(233,180,76,.14)}
       .vc-ep-play{
         flex:none;width:36px;height:36px;border-radius:50%;display:flex;
         align-items:center;justify-content:center;
@@ -1204,7 +1217,7 @@
             <svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
           </a>
           <button type="button" class="version-badge" data-open-changelog aria-haspopup="dialog">
-            <span id="versionLabel">Versão</span> <span class="version-num">v1.67</span>
+            <span id="versionLabel">Versão</span> <span class="version-num">v1.70</span>
             <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
           </button>
         </p>
@@ -1248,7 +1261,7 @@
           <p class="featured-label" id="vcKicker">Podcast em vídeo · Rose e Peter</p>
           <div class="vc-head">
             <h2 id="vcTitle">Videocast <span class="hl">do clube</span></h2>
-            <p id="vcIntro">Rose e Peter comentam os ensinamentos de cada capítulo em vídeo, um episódio por capítulo dos livros completos — direto ao capítulo, sem repetir a história da Pedra de Roseta. No ar, 75 episódios: DDIA, capítulos 1, 2 e 3, e o capítulo 1 de todos os outros livros da estante — 73 dos 74 livros com vídeo, de Clean Code a Projeto Fênix, passando por arquitetura, DDD, microsserviços, Kubernetes, gestão, inteligência artificial, redes sociais, ciência, finanças e estoicismo (só Meditações fica sem vídeo, por decisão do clube), com diagramas e legendas em PT-BR, EN e ES. Os episódios ficam agrupados por livro: toque no chevron para expandir ou recolher os capítulos.</p>
+            <p id="vcIntro">Rose e Peter comentam os livros em vídeo, capítulo a capítulo — direto ao capítulo, sem repetir a história da Pedra de Roseta, com diagramas e legendas em PT-BR, EN e ES. No ar, 139 episódios: cinco livros inteiros em vídeo — Designing Data-Intensive Applications, Nexus, Essencialismo, Arquitetura de Software: As Partes Difíceis e Projetando Sistemas Distribuídos — e o capítulo 1 de todos os outros livros da estante, 73 dos 74 livros com vídeo (só Meditações fica sem vídeo, por decisão do clube). Toque num livro para ver a lista de todos os capítulos dele: os que já têm vídeo tocam no play; os demais estão em produção, livro a livro, até todos os 1.235 capítulos estarem em vídeo — e enquanto isso o toque abre o comentário do capítulo.</p>
             <p class="vc-resume-note">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M12 7v5l3.5 2"/></svg>
               <span id="vcResumeNote">Pausou e saiu? Ao voltar, o episódio continua do mesmo ponto neste aparelho, como no YouTube.</span>
@@ -1261,7 +1274,7 @@
                 <div class="vc-stage" id="vcStage">
                   <span class="vc-stage-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5Z"/></svg></span>
                   <h3 id="vcStageTitle">Rose e Peter, capítulo a capítulo</h3>
-                  <p id="vcStageText">Episódios no ar: DDIA, capítulos 1, 2 e 3, Nexus, capítulo 1, Essencialismo, capítulo 1, As Partes Difíceis, capítulo 1, e Projetando Sistemas Distribuídos, capítulo 1 — é só apertar o play.</p>
+                  <p id="vcStageText">No ar: DDIA inteiro, capítulos 1 a 12, e o capítulo 1 de cada livro da estante. Toque num livro abaixo para ver todos os capítulos dele — é só apertar o play.</p>
                 </div>
                 <div class="vc-diagram" id="vcDiagram" hidden></div>
                 <div class="vc-caption" id="vcCaption" hidden></div>
@@ -1396,7 +1409,7 @@
 
       <footer>
         <p class="footer-author">
-          <span>Rosetta Book <span class="version-num">v1.67</span> · <span id="footerCreatorLabel">criado por</span> <b>Hélio Andrade</b></span>
+          <span>Rosetta Book <span class="version-num">v1.70</span> · <span id="footerCreatorLabel">criado por</span> <b>Hélio Andrade</b></span>
           <a class="linkedin-link" href="https://www.linkedin.com/in/helio-andrade-b8b5517/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Hélio Andrade">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
             LinkedIn
@@ -1453,7 +1466,7 @@
         <h3 id="aboutPurposeTitle">Finalidade</h3>
         <div id="aboutPurpose"><p>A finalidade é transformar a leitura dos grandes livros em aprendizado que se aplica: cada livro completo traz resenha, capítulos comentados com o ensinamento de cada um, aplicação prática em qualquer contexto e uma pergunta para refletir, além das Lições que ficam para copiar e guardar.</p><p>As Frases célebres vêm sempre com a frase original, a tradução e uma breve descrição do contexto em que foi dita — e o videocast leva a mesma conversa para a tela, capítulo a capítulo.</p></div>
         <div class="about-meta">
-          <span>Rosetta Book <span class="version-num">v1.67</span> · <span id="aboutCreatorLabel">criado por</span> <b>Hélio Andrade</b></span>
+          <span>Rosetta Book <span class="version-num">v1.70</span> · <span id="aboutCreatorLabel">criado por</span> <b>Hélio Andrade</b></span>
           <a class="linkedin-link" href="https://www.linkedin.com/in/helio-andrade-b8b5517/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Hélio Andrade">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
             LinkedIn

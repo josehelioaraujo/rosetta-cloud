@@ -508,7 +508,7 @@
           }
         }
       ];
-      var APP_VERSION = "v1.67";
+      var APP_VERSION = "v1.70";
       var state = { query:"", cat:"Todos", lang:"pt", theme:"dark", focus:null };
       var currentBook = null;
 
@@ -4203,6 +4203,3543 @@
          ]
         }
        },
+              {
+        "id": "ddia-cap-04",
+        "book": 12,
+        "chapter": 4,
+        "title": {
+         "pt": "Codificação e evolução",
+         "en": "Encoding and Evolution",
+         "es": "Codificación y evolución"
+        },
+        "duration": {
+         "pt": "1:31",
+         "en": "1:28",
+         "es": "1:34"
+        },
+        "durationSecs": {
+         "pt": 91.13,
+         "en": 87.72,
+         "es": 93.79
+        },
+        "src": {
+         "pt": "assets/videocast/ddia-cap-04-pt.mp3",
+         "en": "assets/videocast/ddia-cap-04-en.mp3",
+         "es": "assets/videocast/ddia-cap-04-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "DDIA",
+             "en": "DDIA",
+             "es": "DDIA"
+            },
+            "sub": {
+             "pt": "Designing Data-Intensive Applications",
+             "en": "Designing Data-Intensive Applications",
+             "es": "Designing Data-Intensive Applications"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 4",
+             "en": "Chapter 4",
+             "es": "Capítulo 4"
+            },
+            "sub": {
+             "pt": "Codificação e evolução",
+             "en": "Encoding and Evolution",
+             "es": "Codificación y evolución"
+            }
+           },
+           {
+            "label": {
+             "pt": "Martin Kleppmann",
+             "en": "Martin Kleppmann",
+             "es": "Martin Kleppmann"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 4 · Martin Kleppmann",
+           "en": "DDIA · Chapter 4 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 4 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "JSON",
+             "en": "JSON",
+             "es": "JSON"
+            },
+            "sub": {
+             "pt": "legível, sem schema rígido",
+             "en": "readable, no rigid schema",
+             "es": "legible, sin esquema rígido"
+            }
+           },
+           {
+            "label": {
+             "pt": "Protobuf · Thrift",
+             "en": "Protobuf · Thrift",
+             "es": "Protobuf · Thrift"
+            },
+            "sub": {
+             "pt": "binário, com schema",
+             "en": "binary, with schema",
+             "es": "binario, con esquema"
+            }
+           },
+           {
+            "label": {
+             "pt": "Avro",
+             "en": "Avro",
+             "es": "Avro"
+            },
+            "sub": {
+             "pt": "schema evolui com o dado",
+             "en": "schema evolves with data",
+             "es": "el esquema evoluciona con el dato"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 4 · Martin Kleppmann",
+           "en": "DDIA · Chapter 4 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 4 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Evolução de schema é contrato: quem produz e quem consome precisam tolerar a versão um do outro, nos dois…",
+             "en": "Schema evolution is a contract: producer and consumer must tolerate each other's version, in both directions.",
+             "es": "La evolución de esquema es un contrato: quien produce y quien consume deben tolerar la versión del otro, en…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 4 · Martin Kleppmann",
+           "en": "DDIA · Chapter 4 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 4 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Um aplicativo antigo no celular de alguém, um parceiro que integra uma vez por ano, um arquivo guardado por…",
+             "en": "An old app on someone's phone, a partner who integrates once a year, a file kept for a decade: all must keep…",
+             "es": "Una aplicación antigua en el celular de alguien, un socio que integra una vez al año, un archivo guardado…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 4 · Martin Kleppmann",
+           "en": "DDIA · Chapter 4 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 4 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Se amanhã você mudasse o formato de uma informação importante, quem quebraria — e você saberia antes ou só…",
+             "en": "If tomorrow you changed the format of an important piece of information, who would break — and would you…",
+             "es": "Si mañana cambiaras el formato de una información importante, ¿quién se rompería, y lo sabrías antes o solo…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Replicação",
+             "en": "Replication",
+             "es": "Replicación"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 4 · Martin Kleppmann",
+           "en": "DDIA · Chapter 4 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 4 · Martin Kleppmann"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo quatro de Designing Data-Intensive Applications, de Martin Kleppmann: Codificação e evolução. Eu sou a Rose."
+          },
+          {
+           "t": 8.36,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 16.01,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Sistemas vivos mudam: campos novos aparecem, consumidores antigos continuam rodando, e deploy não acontece em todo lugar ao mesmo tempo."
+          },
+          {
+           "t": 25.75,
+           "scene": 1,
+           "who": "Peter",
+           "text": "O capítulo compara JSON, Protobuf, Thrift e Avro pelo que realmente importa em produção — compatibilidade para frente e para trás — e mostra como dados fluem entre banco, serviços e filas sem quebrar quem ainda não atualizou."
+          },
+          {
+           "t": 41.86,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Evolução de schema é contrato: quem produz e quem consome precisam tolerar a versão um do outro, nos dois sentidos."
+          },
+          {
+           "t": 52.49,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Um aplicativo antigo no celular de alguém, um parceiro que integra uma vez por ano, um arquivo guardado por uma década: todos precisam continuar entendendo os dados depois que o formato muda."
+          },
+          {
+           "t": 67.76,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Campos novos opcionais, valores padrão sensatos e tolerância ao desconhecido mantêm o sistema vivo enquanto ele evolui."
+          },
+          {
+           "t": 77.28,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Se amanhã você mudasse o formato de uma informação importante, quem quebraria — e você saberia antes ou só depois?"
+          },
+          {
+           "t": 87.53,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, replicação. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter four of Designing Data-Intensive Applications, by Martin Kleppmann: Encoding and Evolution. I am Rose."
+          },
+          {
+           "t": 8.45,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I am Peter. Straight to the chapter: what it teaches, where it shows up in practice and the question it leaves."
+          },
+          {
+           "t": 17.28,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Living systems change: new fields appear, old consumers keep running, and deployment does not happen everywhere at once."
+          },
+          {
+           "t": 26.21,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The chapter compares JSON, Protobuf, Thrift and Avro by what really matters in production — forward and backward compatibility — and shows how data flows between database, services and queues without breaking whoever has not updated yet."
+          },
+          {
+           "t": 43.85,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Schema evolution is a contract: producer and consumer must tolerate each other's version, in both directions."
+          },
+          {
+           "t": 53.5,
+           "scene": 3,
+           "who": "Peter",
+           "text": "An old app on someone's phone, a partner who integrates once a year, a file kept for a decade: all must keep understanding the data after the format changes."
+          },
+          {
+           "t": 66.05,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Optional new fields, sensible defaults and tolerance for the unknown keep the system alive while it evolves."
+          },
+          {
+           "t": 74.69,
+           "scene": 4,
+           "who": "Peter",
+           "text": "If tomorrow you changed the format of an important piece of information, who would break — and would you know beforehand or only afterwards?"
+          },
+          {
+           "t": 84.77,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Replication. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo cuatro de Designing Data-Intensive Applications, de Martin Kleppmann: Codificación y evolución. Soy Rose."
+          },
+          {
+           "t": 9.63,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 18.41,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Los sistemas vivos cambian: aparecen campos nuevos, los consumidores antiguos siguen corriendo y el despliegue no sucede en todas partes al mismo tiempo."
+          },
+          {
+           "t": 30.88,
+           "scene": 1,
+           "who": "Peter",
+           "text": "El capítulo compara JSON, Protobuf, Thrift y Avro por lo que realmente importa en producción, compatibilidad hacia adelante y hacia atrás, y muestra cómo los datos fluyen entre base, servicios y colas sin romper a quien aún no actualizó."
+          },
+          {
+           "t": 50.21,
+           "scene": 2,
+           "who": "Rose",
+           "text": "La evolución de esquema es un contrato: quien produce y quien consume deben tolerar la versión del otro, en ambos sentidos."
+          },
+          {
+           "t": 59.04,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Una aplicación antigua en el celular de alguien, un socio que integra una vez al año, un archivo guardado por una década: todos deben seguir entendiendo los datos después de que cambia el formato."
+          },
+          {
+           "t": 70.74,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Campos nuevos opcionales, valores por defecto sensatos y tolerancia a lo desconocido mantienen vivo el sistema mientras evoluciona."
+          },
+          {
+           "t": 78.55,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Si mañana cambiaras el formato de una información importante, ¿quién se rompería, y lo sabrías antes o solo después?"
+          },
+          {
+           "t": 89.07,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, replicación. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "ddia-cap-05",
+        "book": 12,
+        "chapter": 5,
+        "title": {
+         "pt": "Replicação",
+         "en": "Replication",
+         "es": "Replicación"
+        },
+        "duration": {
+         "pt": "1:43",
+         "en": "1:34",
+         "es": "1:38"
+        },
+        "durationSecs": {
+         "pt": 103.06,
+         "en": 93.84,
+         "es": 98.18
+        },
+        "src": {
+         "pt": "assets/videocast/ddia-cap-05-pt.mp3",
+         "en": "assets/videocast/ddia-cap-05-en.mp3",
+         "es": "assets/videocast/ddia-cap-05-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "DDIA",
+             "en": "DDIA",
+             "es": "DDIA"
+            },
+            "sub": {
+             "pt": "Designing Data-Intensive Applications",
+             "en": "Designing Data-Intensive Applications",
+             "es": "Designing Data-Intensive Applications"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 5",
+             "en": "Chapter 5",
+             "es": "Capítulo 5"
+            },
+            "sub": {
+             "pt": "Replicação",
+             "en": "Replication",
+             "es": "Replicación"
+            }
+           },
+           {
+            "label": {
+             "pt": "Martin Kleppmann",
+             "en": "Martin Kleppmann",
+             "es": "Martin Kleppmann"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 5 · Martin Kleppmann",
+           "en": "DDIA · Chapter 5 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 5 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Líder-seguidores",
+             "en": "Leader-followers",
+             "es": "Líder-seguidores"
+            },
+            "sub": {
+             "pt": "um escreve, cópias leem",
+             "en": "one writes, copies read",
+             "es": "uno escribe, copias leen"
+            }
+           },
+           {
+            "label": {
+             "pt": "Multi-líder",
+             "en": "Multi-leader",
+             "es": "Multilíder"
+            },
+            "sub": {
+             "pt": "vários escrevem",
+             "en": "several write",
+             "es": "varios escriben"
+            }
+           },
+           {
+            "label": {
+             "pt": "Sem líder",
+             "en": "Leaderless",
+             "es": "Sin líder"
+            },
+            "sub": {
+             "pt": "quórum decide",
+             "en": "quorum decides",
+             "es": "el quórum decide"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 5 · Martin Kleppmann",
+           "en": "DDIA · Chapter 5 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 5 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Replicação assíncrona significa aceitar janelas em que réplicas discordam. O trabalho do arquiteto é decidir…",
+             "en": "Asynchronous replication means accepting windows where replicas disagree. The architect's job is deciding…",
+             "es": "La replicación asíncrona significa aceptar ventanas en que las réplicas discrepan. El trabajo del arquitecto…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 5 · Martin Kleppmann",
+           "en": "DDIA · Chapter 5 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 5 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Saldo bancário, estoque de uma loja, agenda de um consultório, vaga numa turma: copiar a informação para…",
+             "en": "Bank balance, a shop's stock, a clinic's schedule, a seat in a class: copying information close to whoever…",
+             "es": "Saldo bancario, stock de una tienda, agenda de un consultorio, cupo en una clase: copiar la información…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 5 · Martin Kleppmann",
+           "en": "DDIA · Chapter 5 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 5 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Em quais informações da sua vida ou do seu trabalho você aceita ver um dado de minutos atrás — e em quais…",
+             "en": "For which information in your life or work do you accept seeing data from minutes ago — and for which would…",
+             "es": "¿En qué informaciones de tu vida o tu trabajo aceptas ver un dato de hace minutos, y en cuáles eso sería…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Particionamento",
+             "en": "Partitioning",
+             "es": "Particionamiento"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 5 · Martin Kleppmann",
+           "en": "DDIA · Chapter 5 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 5 · Martin Kleppmann"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo cinco de Designing Data-Intensive Applications, de Martin Kleppmann: Replicação. Eu sou a Rose."
+          },
+          {
+           "t": 7.95,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 16.13,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Copiar dados para várias máquinas compra disponibilidade e proximidade do usuário — e cobra em consistência."
+          },
+          {
+           "t": 25.42,
+           "scene": 1,
+           "who": "Peter",
+           "text": "O capítulo percorre líder-seguidores, multi-líder e replicação sem líder, e cataloga as anomalias do atraso de replicação: ler a própria escrita e não vê-la, ver o tempo andar para trás, quóruns de leitura e escrita."
+          },
+          {
+           "t": 44.02,
+           "scene": 1,
+           "who": "Rose",
+           "text": "É a base para entender qualquer banco multi-região."
+          },
+          {
+           "t": 48.41,
+           "scene": 2,
+           "who": "Peter",
+           "text": "Replicação assíncrona significa aceitar janelas em que réplicas discordam."
+          },
+          {
+           "t": 54.39,
+           "scene": 2,
+           "who": "Rose",
+           "text": "O trabalho do arquiteto é decidir onde essa discordância é tolerável — e onde não é."
+          },
+          {
+           "t": 61.18,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Saldo bancário, estoque de uma loja, agenda de um consultório, vaga numa turma: copiar a informação para perto de quem usa acelera e protege contra falhas, mas cria janelas em que cópias discordam."
+          },
+          {
+           "t": 76.94,
+           "scene": 3,
+           "who": "Rose",
+           "text": "O desenho certo decide, caso a caso, onde a discordância é só um incômodo e onde ela vira prejuízo ou risco."
+          },
+          {
+           "t": 85.58,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Em quais informações da sua vida ou do seu trabalho você aceita ver um dado de minutos atrás — e em quais isso seria inaceitável?"
+          },
+          {
+           "t": 98.54,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, particionamento. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter five of Designing Data-Intensive Applications, by Martin Kleppmann: Replication. I am Rose."
+          },
+          {
+           "t": 8.42,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I am Peter. Straight to the chapter: what it teaches, where it shows up in practice and the question it leaves."
+          },
+          {
+           "t": 18.19,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Copying data to several machines buys availability and closeness to the user — and charges in consistency."
+          },
+          {
+           "t": 26.1,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The chapter walks through leader-followers, multi-leader and leaderless replication, and catalogues replication-lag anomalies: reading your own write and not seeing it, watching time go backwards, read and write quorums."
+          },
+          {
+           "t": 42.52,
+           "scene": 1,
+           "who": "Rose",
+           "text": "It is the base for understanding any multi-region database."
+          },
+          {
+           "t": 46.92,
+           "scene": 2,
+           "who": "Peter",
+           "text": "Asynchronous replication means accepting windows where replicas disagree."
+          },
+          {
+           "t": 52.21,
+           "scene": 2,
+           "who": "Rose",
+           "text": "The architect's job is deciding where that disagreement is tolerable — and where it is not."
+          },
+          {
+           "t": 58.8,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Bank balance, a shop's stock, a clinic's schedule, a seat in a class: copying information close to whoever uses it speeds things up and protects against failures, but creates windows where copies disagree."
+          },
+          {
+           "t": 73.31,
+           "scene": 3,
+           "who": "Rose",
+           "text": "The right design decides, case by case, where disagreement is just a nuisance and where it becomes loss or risk."
+          },
+          {
+           "t": 81.24,
+           "scene": 4,
+           "who": "Peter",
+           "text": "For which information in your life or work do you accept seeing data from minutes ago — and for which would that be unacceptable?"
+          },
+          {
+           "t": 90.75,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Partitioning. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo cinco de Designing Data-Intensive Applications, de Martin Kleppmann: Replicación. Soy Rose."
+          },
+          {
+           "t": 7.49,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 15.29,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Copiar datos a varias máquinas compra disponibilidad y cercanía con el usuario, y cobra en consistencia."
+          },
+          {
+           "t": 22.76,
+           "scene": 1,
+           "who": "Peter",
+           "text": "El capítulo recorre líder-seguidores, multilíder y replicación sin líder, y cataloga las anomalías del retraso de replicación: leer tu propia escritura y no verla, ver el tiempo andar hacia atrás, quórums de lectura y escritura."
+          },
+          {
+           "t": 39.13,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Es la base para entender cualquier base multirregión."
+          },
+          {
+           "t": 42.94,
+           "scene": 2,
+           "who": "Peter",
+           "text": "La replicación asíncrona significa aceptar ventanas en que las réplicas discrepan."
+          },
+          {
+           "t": 50.27,
+           "scene": 2,
+           "who": "Rose",
+           "text": "El trabajo del arquitecto es decidir dónde esa discrepancia es tolerable, y dónde no."
+          },
+          {
+           "t": 57.86,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Saldo bancario, stock de una tienda, agenda de un consultorio, cupo en una clase: copiar la información cerca de quien la usa acelera y protege contra fallos, pero crea ventanas en que las copias discrepan."
+          },
+          {
+           "t": 74.37,
+           "scene": 3,
+           "who": "Rose",
+           "text": "El diseño correcto decide, caso por caso, dónde la discrepancia es solo una molestia y dónde se vuelve perjuicio o riesgo."
+          },
+          {
+           "t": 84.14,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿En qué informaciones de tu vida o tu trabajo aceptas ver un dato de hace minutos, y en cuáles eso sería inaceptable?"
+          },
+          {
+           "t": 93.58,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, particionamiento. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "ddia-cap-06",
+        "book": 12,
+        "chapter": 6,
+        "title": {
+         "pt": "Particionamento",
+         "en": "Partitioning",
+         "es": "Particionamiento"
+        },
+        "duration": {
+         "pt": "1:27",
+         "en": "1:27",
+         "es": "1:28"
+        },
+        "durationSecs": {
+         "pt": 86.86,
+         "en": 86.76,
+         "es": 87.5
+        },
+        "src": {
+         "pt": "assets/videocast/ddia-cap-06-pt.mp3",
+         "en": "assets/videocast/ddia-cap-06-en.mp3",
+         "es": "assets/videocast/ddia-cap-06-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "DDIA",
+             "en": "DDIA",
+             "es": "DDIA"
+            },
+            "sub": {
+             "pt": "Designing Data-Intensive Applications",
+             "en": "Designing Data-Intensive Applications",
+             "es": "Designing Data-Intensive Applications"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 6",
+             "en": "Chapter 6",
+             "es": "Capítulo 6"
+            },
+            "sub": {
+             "pt": "Particionamento",
+             "en": "Partitioning",
+             "es": "Particionamiento"
+            }
+           },
+           {
+            "label": {
+             "pt": "Martin Kleppmann",
+             "en": "Martin Kleppmann",
+             "es": "Martin Kleppmann"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 6 · Martin Kleppmann",
+           "en": "DDIA · Chapter 6 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 6 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Por faixa de chave",
+             "en": "By key range",
+             "es": "Por rango de clave"
+            },
+            "sub": {
+             "pt": "vizinhos juntos",
+             "en": "neighbours together",
+             "es": "vecinos juntos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Por hash",
+             "en": "By hash",
+             "es": "Por hash"
+            },
+            "sub": {
+             "pt": "carga espalhada",
+             "en": "load spread out",
+             "es": "carga repartida"
+            }
+           },
+           {
+            "label": {
+             "pt": "Hot partition",
+             "en": "Hot partition",
+             "es": "Hot partition"
+            },
+            "sub": {
+             "pt": "uma fatia concentra tudo",
+             "en": "one slice takes it all",
+             "es": "una porción concentra todo"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 6 · Martin Kleppmann",
+           "en": "DDIA · Chapter 6 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 6 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "A chave de partição é uma decisão de arquitetura disfarçada de detalhe: ela define o que escala, o que fica…",
+             "en": "The partition key is an architecture decision disguised as a detail: it defines what scales, what gets slow…",
+             "es": "La clave de partición es una decisión de arquitectura disfrazada de detalle: define qué escala, qué se…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 6 · Martin Kleppmann",
+           "en": "DDIA · Chapter 6 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 6 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Dividir por região, por cliente, por data ou por faixa de código: toda divisão cria um “maior pedaço” que…",
+             "en": "Dividing by region, by customer, by date or by code range: every division creates a “biggest piece” that can…",
+             "es": "Dividir por región, por cliente, por fecha o por rango de código: toda división crea un “pedazo mayor” que…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 6 · Martin Kleppmann",
+           "en": "DDIA · Chapter 6 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 6 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Quem é o “maior cliente” do seu sistema — a pessoa, a cidade ou o dia que concentra tudo — e o que acontece…",
+             "en": "Who is your system's “biggest customer” — the person, city or day that concentrates everything — and what…",
+             "es": "¿Quién es el “cliente mayor” de tu sistema, la persona, la ciudad o el día que concentra todo, y qué sucede…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Transações",
+             "en": "Transactions",
+             "es": "Transacciones"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 6 · Martin Kleppmann",
+           "en": "DDIA · Chapter 6 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 6 · Martin Kleppmann"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo seis de Designing Data-Intensive Applications, de Martin Kleppmann: Particionamento. Eu sou a Rose."
+          },
+          {
+           "t": 7.96,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 15.84,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Quando um nó só não basta, os dados são fatiados entre máquinas — por faixa de chave ou por hash."
+          },
+          {
+           "t": 22.46,
+           "scene": 1,
+           "who": "Peter",
+           "text": "O capítulo mostra o preço: consultas que viram varredura em todas as partições, índices secundários locais versus globais, rebalanceamento sem downtime e o pesadelo da hot partition, quando uma celebridade (ou um tenant gigante) concentra a carga numa fatia só."
+          },
+          {
+           "t": 40.27,
+           "scene": 2,
+           "who": "Rose",
+           "text": "A chave de partição é uma decisão de arquitetura disfarçada de detalhe: ela define o que escala, o que fica lento e o que quebra no pico."
+          },
+          {
+           "t": 49.94,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Dividir por região, por cliente, por data ou por faixa de código: toda divisão cria um “maior pedaço” que pode concentrar a carga — a cidade grande, o cliente gigante, o dia de pico."
+          },
+          {
+           "t": 64.53,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Particionar bem é antecipar esse desequilíbrio, não descobrir no dia em que ele derruba o serviço."
+          },
+          {
+           "t": 72.38,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Quem é o “maior cliente” do seu sistema — a pessoa, a cidade ou o dia que concentra tudo — e o que acontece quando ele aparece de uma vez?"
+          },
+          {
+           "t": 83.6,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, transações. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter six of Designing Data-Intensive Applications, by Martin Kleppmann: Partitioning. I am Rose."
+          },
+          {
+           "t": 7.38,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I am Peter. Straight to the chapter: what it teaches, where it shows up in practice and the question it leaves."
+          },
+          {
+           "t": 15.96,
+           "scene": 1,
+           "who": "Rose",
+           "text": "When one node is not enough, data is sliced across machines — by key range or by hash."
+          },
+          {
+           "t": 22.59,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The chapter shows the price: queries that become scans across all partitions, local versus global secondary indexes, rebalancing without downtime and the hot partition nightmare, when a celebrity (or a giant tenant) concentrates load on a single slice."
+          },
+          {
+           "t": 42.0,
+           "scene": 2,
+           "who": "Rose",
+           "text": "The partition key is an architecture decision disguised as a detail: it defines what scales, what gets slow and what breaks at the peak."
+          },
+          {
+           "t": 52.27,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Dividing by region, by customer, by date or by code range: every division creates a “biggest piece” that can concentrate load — the big city, the giant customer, the peak day."
+          },
+          {
+           "t": 65.24,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Partitioning well means anticipating that imbalance, not discovering it on the day it takes the service down."
+          },
+          {
+           "t": 73.32,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Who is your system's “biggest customer” — the person, city or day that concentrates everything — and what happens when they show up all at once?"
+          },
+          {
+           "t": 83.73,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Transactions. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo seis de Designing Data-Intensive Applications, de Martin Kleppmann: Particionamiento. Soy Rose."
+          },
+          {
+           "t": 8.08,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 16.15,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Cuando un solo nodo no basta, los datos se cortan entre máquinas, por rango de clave o por hash."
+          },
+          {
+           "t": 23.64,
+           "scene": 1,
+           "who": "Peter",
+           "text": "El capítulo muestra el precio: consultas que se vuelven barrido en todas las particiones, índices secundarios locales contra globales, rebalanceo sin downtime y la pesadilla de la hot partition, cuando una celebridad (o un tenant gigante) concentra la carga en una sola porción."
+          },
+          {
+           "t": 45.31,
+           "scene": 2,
+           "who": "Rose",
+           "text": "La clave de partición es una decisión de arquitectura disfrazada de detalle: define qué escala, qué se vuelve lento y qué se rompe en el pico."
+          },
+          {
+           "t": 55.51,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Dividir por región, por cliente, por fecha o por rango de código: toda división crea un “pedazo mayor” que puede concentrar la carga, la ciudad grande, el cliente gigante, el día pico."
+          },
+          {
+           "t": 66.71,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Particionar bien es anticipar ese desequilibrio, no descubrirlo el día en que tumba el servicio."
+          },
+          {
+           "t": 72.55,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Quién es el “cliente mayor” de tu sistema, la persona, la ciudad o el día que concentra todo, y qué sucede cuando aparece de una vez?"
+          },
+          {
+           "t": 83.21,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, transacciones. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "ddia-cap-07",
+        "book": 12,
+        "chapter": 7,
+        "title": {
+         "pt": "Transações",
+         "en": "Transactions",
+         "es": "Transacciones"
+        },
+        "duration": {
+         "pt": "1:38",
+         "en": "1:38",
+         "es": "1:35"
+        },
+        "durationSecs": {
+         "pt": 97.61,
+         "en": 98.09,
+         "es": 95.11
+        },
+        "src": {
+         "pt": "assets/videocast/ddia-cap-07-pt.mp3",
+         "en": "assets/videocast/ddia-cap-07-en.mp3",
+         "es": "assets/videocast/ddia-cap-07-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "DDIA",
+             "en": "DDIA",
+             "es": "DDIA"
+            },
+            "sub": {
+             "pt": "Designing Data-Intensive Applications",
+             "en": "Designing Data-Intensive Applications",
+             "es": "Designing Data-Intensive Applications"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 7",
+             "en": "Chapter 7",
+             "es": "Capítulo 7"
+            },
+            "sub": {
+             "pt": "Transações",
+             "en": "Transactions",
+             "es": "Transacciones"
+            }
+           },
+           {
+            "label": {
+             "pt": "Martin Kleppmann",
+             "en": "Martin Kleppmann",
+             "es": "Martin Kleppmann"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 7 · Martin Kleppmann",
+           "en": "DDIA · Chapter 7 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 7 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Read committed",
+             "en": "Read committed",
+             "es": "Read committed"
+            },
+            "sub": {
+             "pt": "sem leitura suja",
+             "en": "no dirty reads",
+             "es": "sin lectura sucia"
+            }
+           },
+           {
+            "label": {
+             "pt": "Snapshot isolation",
+             "en": "Snapshot isolation",
+             "es": "Snapshot isolation"
+            },
+            "sub": {
+             "pt": "foto consistente",
+             "en": "consistent snapshot",
+             "es": "foto consistente"
+            }
+           },
+           {
+            "label": {
+             "pt": "Serializável",
+             "en": "Serializable",
+             "es": "Serializable"
+            },
+            "sub": {
+             "pt": "como se fosse um por vez",
+             "en": "as if one at a time",
+             "es": "como si fuera uno por vez"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 7 · Martin Kleppmann",
+           "en": "DDIA · Chapter 7 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 7 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Transação é ferramenta de correção com custo de desempenho: escolha o nível de isolamento pela anomalia que…",
+             "en": "A transaction is a correctness tool with a performance cost: choose the isolation level by the anomaly your…",
+             "es": "La transacción es una herramienta de corrección con costo de desempeño: elige el nivel de aislamiento por la…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 7 · Martin Kleppmann",
+           "en": "DDIA · Chapter 7 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 7 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "O último assento do voo, a última unidade do estoque, o plantão que não pode ficar vazio, a transferência…",
+             "en": "The last seat on the flight, the last unit in stock, the shift that cannot be left empty, the transfer…",
+             "es": "El último asiento del vuelo, la última unidad del stock, la guardia que no puede quedar vacía, la…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 7 · Martin Kleppmann",
+           "en": "DDIA · Chapter 7 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 7 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Qual regra do seu mundo “nunca pode ser quebrada” — e hoje ela é garantida pelo sistema ou só pela boa…",
+             "en": "Which rule in your world “can never be broken” — and today is it guaranteed by the system or only by the…",
+             "es": "¿Qué regla de tu mundo “nunca puede romperse”, y hoy la garantiza el sistema o solo la buena voluntad de…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "O problema com sistemas distribuídos",
+             "en": "The Trouble with Distributed Systems",
+             "es": "El problema con los sistemas distribuidos"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 7 · Martin Kleppmann",
+           "en": "DDIA · Chapter 7 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 7 · Martin Kleppmann"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo sete de Designing Data-Intensive Applications, de Martin Kleppmann: Transações. Eu sou a Rose."
+          },
+          {
+           "t": 7.59,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 15.48,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Kleppmann desmistifica o ACID letra por letra e sobe a escada dos níveis de isolamento: read committed, snapshot isolation, serializável."
+          },
+          {
+           "t": 27.18,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Com exemplos que ficam na memória — os dois médicos de plantão, a reserva duplicada, o saldo que some — ele mostra anomalias como write skew e por que “usamos transações” não significa automaticamente “estamos corretos”."
+          },
+          {
+           "t": 45.96,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Transação é ferramenta de correção com custo de desempenho: escolha o nível de isolamento pela anomalia que o seu negócio não pode tolerar, não pelo padrão do banco."
+          },
+          {
+           "t": 58.68,
+           "scene": 3,
+           "who": "Peter",
+           "text": "O último assento do voo, a última unidade do estoque, o plantão que não pode ficar vazio, a transferência entre duas contas: sempre que duas ações simultâneas disputam a mesma verdade, é preciso uma regra que impeça o resultado impossível."
+          },
+          {
+           "t": 77.89,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Nem tudo precisa dessa proteção máxima — mas o que precisa, precisa de verdade."
+          },
+          {
+           "t": 84.24,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Qual regra do seu mundo “nunca pode ser quebrada” — e hoje ela é garantida pelo sistema ou só pela boa vontade de quem opera?"
+          },
+          {
+           "t": 92.99,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, o problema com sistemas distribuídos. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter seven of Designing Data-Intensive Applications, by Martin Kleppmann: Transactions. I am Rose."
+          },
+          {
+           "t": 7.74,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I am Peter. Straight to the chapter: what it teaches, where it shows up in practice and the question it leaves."
+          },
+          {
+           "t": 16.56,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Kleppmann demystifies ACID letter by letter and climbs the isolation-level ladder: read committed, snapshot isolation, serializable."
+          },
+          {
+           "t": 26.87,
+           "scene": 1,
+           "who": "Peter",
+           "text": "With examples that stick in memory — the two doctors on call, the double booking, the vanishing balance — he shows anomalies like write skew and why “we use transactions” does not automatically mean “we are correct”."
+          },
+          {
+           "t": 43.73,
+           "scene": 2,
+           "who": "Rose",
+           "text": "A transaction is a correctness tool with a performance cost: choose the isolation level by the anomaly your business cannot tolerate, not by the database default."
+          },
+          {
+           "t": 56.38,
+           "scene": 3,
+           "who": "Peter",
+           "text": "The last seat on the flight, the last unit in stock, the shift that cannot be left empty, the transfer between two accounts: whenever two simultaneous actions dispute the same truth, a rule must prevent the impossible result."
+          },
+          {
+           "t": 73.9,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Not everything needs maximum protection — but what needs it, really needs it."
+          },
+          {
+           "t": 79.9,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Which rule in your world “can never be broken” — and today is it guaranteed by the system or only by the goodwill of whoever operates it?"
+          },
+          {
+           "t": 92.17,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: The Trouble with Distributed Systems. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo siete de Designing Data-Intensive Applications, de Martin Kleppmann: Transacciones. Soy Rose."
+          },
+          {
+           "t": 8.22,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 16.61,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Kleppmann desmitifica ACID letra por letra y sube la escalera de los niveles de aislamiento: read committed, snapshot isolation, serializable."
+          },
+          {
+           "t": 25.99,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Con ejemplos que quedan en la memoria, los dos médicos de guardia, la reserva duplicada, el saldo que desaparece, muestra anomalías como el write skew y por qué “usamos transacciones” no significa automáticamente “estamos correctos”."
+          },
+          {
+           "t": 41.38,
+           "scene": 2,
+           "who": "Rose",
+           "text": "La transacción es una herramienta de corrección con costo de desempeño: elige el nivel de aislamiento por la anomalía que tu negocio no puede tolerar, no por el valor por defecto de la base."
+          },
+          {
+           "t": 56.38,
+           "scene": 3,
+           "who": "Peter",
+           "text": "El último asiento del vuelo, la última unidad del stock, la guardia que no puede quedar vacía, la transferencia entre dos cuentas: siempre que dos acciones simultáneas disputan la misma verdad, hace falta una regla que impida el resultado imposible."
+          },
+          {
+           "t": 74.02,
+           "scene": 3,
+           "who": "Rose",
+           "text": "No todo necesita esa protección máxima, pero lo que la necesita, la necesita de verdad."
+          },
+          {
+           "t": 80.18,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Qué regla de tu mundo “nunca puede romperse”, y hoy la garantiza el sistema o solo la buena voluntad de quien opera?"
+          },
+          {
+           "t": 88.96,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, el problema con los sistemas distribuidos. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "ddia-cap-08",
+        "book": 12,
+        "chapter": 8,
+        "title": {
+         "pt": "O problema com sistemas distribuídos",
+         "en": "The Trouble with Distributed Systems",
+         "es": "El problema con los sistemas distribuidos"
+        },
+        "duration": {
+         "pt": "1:39",
+         "en": "1:44",
+         "es": "1:51"
+        },
+        "durationSecs": {
+         "pt": 98.54,
+         "en": 104.09,
+         "es": 111.22
+        },
+        "src": {
+         "pt": "assets/videocast/ddia-cap-08-pt.mp3",
+         "en": "assets/videocast/ddia-cap-08-en.mp3",
+         "es": "assets/videocast/ddia-cap-08-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "DDIA",
+             "en": "DDIA",
+             "es": "DDIA"
+            },
+            "sub": {
+             "pt": "Designing Data-Intensive Applications",
+             "en": "Designing Data-Intensive Applications",
+             "es": "Designing Data-Intensive Applications"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 8",
+             "en": "Chapter 8",
+             "es": "Capítulo 8"
+            },
+            "sub": {
+             "pt": "O problema com sistemas distribuídos",
+             "en": "The Trouble with Distributed Systems",
+             "es": "El problema con los sistemas distribuidos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Martin Kleppmann",
+             "en": "Martin Kleppmann",
+             "es": "Martin Kleppmann"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 8 · Martin Kleppmann",
+           "en": "DDIA · Chapter 8 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 8 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Rede atrasa",
+             "en": "Network delays",
+             "es": "La red se retrasa"
+            },
+            "sub": {
+             "pt": "timeout não é resposta",
+             "en": "timeout is not an answer",
+             "es": "timeout no es respuesta"
+            }
+           },
+           {
+            "label": {
+             "pt": "Relógio mente",
+             "en": "Clocks lie",
+             "es": "El reloj miente"
+            },
+            "sub": {
+             "pt": "tempo não é verdade",
+             "en": "time is not truth",
+             "es": "el tiempo no es verdad"
+            }
+           },
+           {
+            "label": {
+             "pt": "Processo pausa",
+             "en": "Processes pause",
+             "es": "El proceso se pausa"
+            },
+            "sub": {
+             "pt": "acorda achando que é líder",
+             "en": "wake up thinking they lead",
+             "es": "despierta creyéndose líder"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 8 · Martin Kleppmann",
+           "en": "DDIA · Chapter 8 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 8 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Em sistema distribuído, “não respondeu” não significa “não aconteceu”. Projete cada operação para poder ser…",
+             "en": "In a distributed system, “did not respond” does not mean “did not happen”. Design every operation so it can…",
+             "es": "En un sistema distribuido, “no respondió” no significa “no sucedió”. Diseña cada operación para poder…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 8 · Martin Kleppmann",
+           "en": "DDIA · Chapter 8 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 8 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Uma cobrança repetida, um pedido enviado duas vezes, uma mensagem que chega fora de ordem, um relógio…",
+             "en": "A repeated charge, an order sent twice, a message arriving out of order, a clock running fast: partial…",
+             "es": "Un cobro repetido, un pedido enviado dos veces, un mensaje que llega fuera de orden, un reloj adelantado:…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 8 · Martin Kleppmann",
+           "en": "DDIA · Chapter 8 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 8 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Se a mesma ação fosse executada duas vezes no seu sistema — ou na sua rotina — o resultado seria o mesmo ou…",
+             "en": "If the same action ran twice in your system — or in your routine — would the result be the same or become…",
+             "es": "Si la misma acción se ejecutara dos veces en tu sistema, o en tu rutina, ¿el resultado sería el mismo o se…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Consistência e consenso",
+             "en": "Consistency and Consensus",
+             "es": "Consistencia y consenso"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 8 · Martin Kleppmann",
+           "en": "DDIA · Chapter 8 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 8 · Martin Kleppmann"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo oito de Designing Data-Intensive Applications, de Martin Kleppmann: O problema com sistemas distribuídos. Eu sou a Rose."
+          },
+          {
+           "t": 8.95,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 16.37,
+           "scene": 1,
+           "who": "Rose",
+           "text": "O capítulo mais humilde do livro: em sistema distribuído, falha é parcial — a rede atrasa, o relógio mente, o processo pausa no garbage collector e acorda achando que ainda é o líder."
+          },
+          {
+           "t": 30.41,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Timeout não diz se a operação aconteceu; diz apenas que você não sabe."
+          },
+          {
+           "t": 35.78,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Daí nascem idempotência, fencing tokens e a regra de que a verdade é definida por quórum, não por um nó confiante."
+          },
+          {
+           "t": 44.52,
+           "scene": 2,
+           "who": "Peter",
+           "text": "Em sistema distribuído, “não respondeu” não significa “não aconteceu”."
+          },
+          {
+           "t": 50.58,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Projete cada operação para poder ser repetida sem duplicar o efeito."
+          },
+          {
+           "t": 56.47,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Uma cobrança repetida, um pedido enviado duas vezes, uma mensagem que chega fora de ordem, um relógio adiantado: falhas parciais acontecem em qualquer rede, empresa ou país."
+          },
+          {
+           "t": 69.51,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Sistemas bem desenhados assumem a repetição e o atraso desde o início, com chaves de idempotência e confirmações claras, em vez de torcer para nada falhar."
+          },
+          {
+           "t": 81.19,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Se a mesma ação fosse executada duas vezes no seu sistema — ou na sua rotina — o resultado seria o mesmo ou viraria duplicidade e prejuízo?"
+          },
+          {
+           "t": 93.75,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, consistência e consenso. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter eight of Designing Data-Intensive Applications, by Martin Kleppmann: The Trouble with Distributed Systems. I am Rose."
+          },
+          {
+           "t": 8.25,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I am Peter. Straight to the chapter: what it teaches, where it shows up in practice and the question it leaves."
+          },
+          {
+           "t": 15.84,
+           "scene": 1,
+           "who": "Rose",
+           "text": "The book's humblest chapter: in a distributed system, failure is partial — the network delays, the clock lies, the process pauses in garbage collection and wakes up thinking it is still the leader."
+          },
+          {
+           "t": 32.83,
+           "scene": 1,
+           "who": "Peter",
+           "text": "A timeout does not say whether the operation happened; it only says you do not know."
+          },
+          {
+           "t": 40.08,
+           "scene": 1,
+           "who": "Rose",
+           "text": "From there come idempotence, fencing tokens and the rule that truth is defined by quorum, not by one confident node."
+          },
+          {
+           "t": 50.09,
+           "scene": 2,
+           "who": "Peter",
+           "text": "In a distributed system, “did not respond” does not mean “did not happen”."
+          },
+          {
+           "t": 56.98,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Design every operation so it can be repeated without duplicating the effect."
+          },
+          {
+           "t": 64.06,
+           "scene": 3,
+           "who": "Peter",
+           "text": "A repeated charge, an order sent twice, a message arriving out of order, a clock running fast: partial failures happen in any network, company or country."
+          },
+          {
+           "t": 76.95,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Well-designed systems assume repetition and delay from the start, with idempotency keys and clear confirmations, instead of hoping nothing fails."
+          },
+          {
+           "t": 89.09,
+           "scene": 4,
+           "who": "Peter",
+           "text": "If the same action ran twice in your system — or in your routine — would the result be the same or become duplication and loss?"
+          },
+          {
+           "t": 99.56,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Consistency and Consensus. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo ocho de Designing Data-Intensive Applications, de Martin Kleppmann: El problema con los sistemas distribuidos. Soy Rose."
+          },
+          {
+           "t": 10.86,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 19.61,
+           "scene": 1,
+           "who": "Rose",
+           "text": "El capítulo más humilde del libro: en un sistema distribuido, el fallo es parcial: la red se retrasa, el reloj miente, el proceso se pausa en el recolector de basura y despierta creyendo que aún es el líder."
+          },
+          {
+           "t": 36.3,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Un timeout no dice si la operación sucedió; dice solo que no lo sabes."
+          },
+          {
+           "t": 41.94,
+           "scene": 1,
+           "who": "Rose",
+           "text": "De ahí nacen la idempotencia, los fencing tokens y la regla de que la verdad la define el quórum, no un nodo confiado."
+          },
+          {
+           "t": 51.46,
+           "scene": 2,
+           "who": "Peter",
+           "text": "En un sistema distribuido, “no respondió” no significa “no sucedió”."
+          },
+          {
+           "t": 59.62,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Diseña cada operación para poder repetirse sin duplicar el efecto."
+          },
+          {
+           "t": 67.54,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Un cobro repetido, un pedido enviado dos veces, un mensaje que llega fuera de orden, un reloj adelantado: los fallos parciales suceden en cualquier red, empresa o país."
+          },
+          {
+           "t": 80.2,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Los sistemas bien diseñados asumen la repetición y el retraso desde el inicio, con claves de idempotencia y confirmaciones claras, en vez de esperar que nada falle."
+          },
+          {
+           "t": 92.57,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Si la misma acción se ejecutara dos veces en tu sistema, o en tu rutina, ¿el resultado sería el mismo o se volvería duplicidad y perjuicio?"
+          },
+          {
+           "t": 105.34,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, consistencia y consenso. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "ddia-cap-09",
+        "book": 12,
+        "chapter": 9,
+        "title": {
+         "pt": "Consistência e consenso",
+         "en": "Consistency and Consensus",
+         "es": "Consistencia y consenso"
+        },
+        "duration": {
+         "pt": "1:37",
+         "en": "1:33",
+         "es": "1:38"
+        },
+        "durationSecs": {
+         "pt": 96.89,
+         "en": 92.81,
+         "es": 98.04
+        },
+        "src": {
+         "pt": "assets/videocast/ddia-cap-09-pt.mp3",
+         "en": "assets/videocast/ddia-cap-09-en.mp3",
+         "es": "assets/videocast/ddia-cap-09-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "DDIA",
+             "en": "DDIA",
+             "es": "DDIA"
+            },
+            "sub": {
+             "pt": "Designing Data-Intensive Applications",
+             "en": "Designing Data-Intensive Applications",
+             "es": "Designing Data-Intensive Applications"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 9",
+             "en": "Chapter 9",
+             "es": "Capítulo 9"
+            },
+            "sub": {
+             "pt": "Consistência e consenso",
+             "en": "Consistency and Consensus",
+             "es": "Consistencia y consenso"
+            }
+           },
+           {
+            "label": {
+             "pt": "Martin Kleppmann",
+             "en": "Martin Kleppmann",
+             "es": "Martin Kleppmann"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 9 · Martin Kleppmann",
+           "en": "DDIA · Chapter 9 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 9 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Linearizabilidade",
+             "en": "Linearizability",
+             "es": "Linealizabilidad"
+            },
+            "sub": {
+             "pt": "uma única verdade",
+             "en": "a single truth",
+             "es": "una única verdad"
+            }
+           },
+           {
+            "label": {
+             "pt": "Ordenação causal",
+             "en": "Causal ordering",
+             "es": "Ordenamiento causal"
+            },
+            "sub": {
+             "pt": "causa antes do efeito",
+             "en": "cause before effect",
+             "es": "causa antes que efecto"
+            }
+           },
+           {
+            "label": {
+             "pt": "Paxos · Raft",
+             "en": "Paxos · Raft",
+             "es": "Paxos · Raft"
+            },
+            "sub": {
+             "pt": "consenso de verdade",
+             "en": "real consensus",
+             "es": "consenso de verdad"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 9 · Martin Kleppmann",
+           "en": "DDIA · Chapter 9 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 9 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Consistência forte é uma compra local: pague por ela nas operações que exigem uma única verdade, e deixe o…",
+             "en": "Strong consistency is a local purchase: pay for it in the operations that demand a single truth, and let the…",
+             "es": "La consistencia fuerte es una compra local: paga por ella en las operaciones que exigen una única verdad, y…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 9 · Martin Kleppmann",
+           "en": "DDIA · Chapter 9 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 9 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Nem toda verdade precisa ser instantânea: curtidas e contadores podem atrasar segundos; saldo, estoque e…",
+             "en": "Not every truth needs to be instant: likes and counters can lag seconds; balance, stock and reservations…",
+             "es": "No toda verdad necesita ser instantánea: los me gusta y contadores pueden retrasarse segundos; el saldo, el…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 9 · Martin Kleppmann",
+           "en": "DDIA · Chapter 9 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 9 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Onde você está pagando caro por uma certeza imediata de que ninguém precisa — e onde está economizando…",
+             "en": "Where are you paying dearly for an immediate certainty nobody needs — and where are you saving precisely on…",
+             "es": "¿Dónde estás pagando caro por una certeza inmediata que nadie necesita, y dónde estás ahorrando justamente…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Processamento em lote",
+             "en": "Batch Processing",
+             "es": "Procesamiento por lotes"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 9 · Martin Kleppmann",
+           "en": "DDIA · Chapter 9 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 9 · Martin Kleppmann"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo nove de Designing Data-Intensive Applications, de Martin Kleppmann: Consistência e consenso. Eu sou a Rose."
+          },
+          {
+           "t": 9.08,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 17.45,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Linearizabilidade, ordenação causal, consenso com Paxos e Raft, eleição de líder e a diferença entre commit em duas fases e consenso de verdade."
+          },
+          {
+           "t": 29.24,
+           "scene": 1,
+           "who": "Peter",
+           "text": "O capítulo fecha a parte distribuída mostrando que consistência forte é possível — ela só cobra latência e disponibilidade, e por isso deve ser comprada pontualmente, onde o negócio exige, e não no sistema inteiro por reflexo."
+          },
+          {
+           "t": 47.74,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Consistência forte é uma compra local: pague por ela nas operações que exigem uma única verdade, e deixe o resto fluir com consistência eventual."
+          },
+          {
+           "t": 59.09,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Nem toda verdade precisa ser instantânea: curtidas e contadores podem atrasar segundos; saldo, estoque e reserva, não."
+          },
+          {
+           "t": 69.05,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Comprar consistência forte só onde ela importa economiza tempo, dinheiro e complexidade para todo o resto — em sistemas pequenos e em plataformas globais."
+          },
+          {
+           "t": 82.06,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Onde você está pagando caro por uma certeza imediata de que ninguém precisa — e onde está economizando justamente na verdade que não pode atrasar?"
+          },
+          {
+           "t": 93.05,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, processamento em lote. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter nine of Designing Data-Intensive Applications, by Martin Kleppmann: Consistency and Consensus. I am Rose."
+          },
+          {
+           "t": 6.48,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I am Peter. Straight to the chapter: what it teaches, where it shows up in practice and the question it leaves."
+          },
+          {
+           "t": 13.08,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Linearizability, causal ordering, consensus with Paxos and Raft, leader election and the difference between two-phase commit and real consensus."
+          },
+          {
+           "t": 24.62,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The chapter closes the distributed part showing that strong consistency is possible — it just charges latency and availability, and so should be bought point by point, where the business demands it, not across the whole system by reflex."
+          },
+          {
+           "t": 43.61,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Strong consistency is a local purchase: pay for it in the operations that demand a single truth, and let the rest flow with eventual consistency."
+          },
+          {
+           "t": 54.29,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Not every truth needs to be instant: likes and counters can lag seconds; balance, stock and reservations cannot."
+          },
+          {
+           "t": 64.2,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Buying strong consistency only where it matters saves time, money and complexity for everything else — in small systems and global platforms alike."
+          },
+          {
+           "t": 77.21,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Where are you paying dearly for an immediate certainty nobody needs — and where are you saving precisely on the truth that cannot wait?"
+          },
+          {
+           "t": 88.84,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Batch Processing. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo nueve de Designing Data-Intensive Applications, de Martin Kleppmann: Consistencia y consenso. Soy Rose."
+          },
+          {
+           "t": 8.65,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 16.68,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Linealizabilidad, ordenamiento causal, consenso con Paxos y Raft, elección de líder y la diferencia entre commit en dos fases y consenso de verdad."
+          },
+          {
+           "t": 28.34,
+           "scene": 1,
+           "who": "Peter",
+           "text": "El capítulo cierra la parte distribuida mostrando que la consistencia fuerte es posible: solo cobra latencia y disponibilidad, y por eso debe comprarse puntualmente, donde el negocio lo exige, y no en todo el sistema por reflejo."
+          },
+          {
+           "t": 46.51,
+           "scene": 2,
+           "who": "Rose",
+           "text": "La consistencia fuerte es una compra local: paga por ella en las operaciones que exigen una única verdad, y deja que el resto fluya con consistencia eventual."
+          },
+          {
+           "t": 57.84,
+           "scene": 3,
+           "who": "Peter",
+           "text": "No toda verdad necesita ser instantánea: los me gusta y contadores pueden retrasarse segundos; el saldo, el stock y la reserva, no."
+          },
+          {
+           "t": 67.76,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Comprar consistencia fuerte solo donde importa ahorra tiempo, dinero y complejidad para todo lo demás, en sistemas pequeños y en plataformas globales."
+          },
+          {
+           "t": 79.13,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Dónde estás pagando caro por una certeza inmediata que nadie necesita, y dónde estás ahorrando justamente en la verdad que no puede esperar?"
+          },
+          {
+           "t": 92.14,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, procesamiento por lotes. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "ddia-cap-10",
+        "book": 12,
+        "chapter": 10,
+        "title": {
+         "pt": "Processamento em lote",
+         "en": "Batch Processing",
+         "es": "Procesamiento por lotes"
+        },
+        "duration": {
+         "pt": "1:36",
+         "en": "2:04",
+         "es": "1:38"
+        },
+        "durationSecs": {
+         "pt": 96.19,
+         "en": 123.6,
+         "es": 98.23
+        },
+        "src": {
+         "pt": "assets/videocast/ddia-cap-10-pt.mp3",
+         "en": "assets/videocast/ddia-cap-10-en.mp3",
+         "es": "assets/videocast/ddia-cap-10-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "DDIA",
+             "en": "DDIA",
+             "es": "DDIA"
+            },
+            "sub": {
+             "pt": "Designing Data-Intensive Applications",
+             "en": "Designing Data-Intensive Applications",
+             "es": "Designing Data-Intensive Applications"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 10",
+             "en": "Chapter 10",
+             "es": "Capítulo 10"
+            },
+            "sub": {
+             "pt": "Processamento em lote",
+             "en": "Batch Processing",
+             "es": "Procesamiento por lotes"
+            }
+           },
+           {
+            "label": {
+             "pt": "Martin Kleppmann",
+             "en": "Martin Kleppmann",
+             "es": "Martin Kleppmann"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 10 · Martin Kleppmann",
+           "en": "DDIA · Chapter 10 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 10 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Pipe do Unix",
+             "en": "Unix pipe",
+             "es": "Pipe de Unix"
+            },
+            "sub": {
+             "pt": "peças pequenas compõem",
+             "en": "small pieces compose",
+             "es": "piezas pequeñas componen"
+            }
+           },
+           {
+            "label": {
+             "pt": "MapReduce",
+             "en": "MapReduce",
+             "es": "MapReduce"
+            },
+            "sub": {
+             "pt": "map, embaralha, reduz",
+             "en": "map, shuffle, reduce",
+             "es": "map, mezcla, reduce"
+            }
+           },
+           {
+            "label": {
+             "pt": "Saída imutável",
+             "en": "Immutable output",
+             "es": "Salida inmutable"
+            },
+            "sub": {
+             "pt": "errou? roda de novo",
+             "en": "wrong? run it again",
+             "es": "¿error? se corre de nuevo"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 10 · Martin Kleppmann",
+           "en": "DDIA · Chapter 10 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 10 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Saída imutável e reprocessável transforma erro em inconveniente, não em desastre: você corrige o código e…",
+             "en": "Immutable, reprocessable output turns error into inconvenience, not disaster: you fix the code and run the…",
+             "es": "La salida inmutable y reprocesable convierte el error en inconveniente, no en desastre: corriges el código y…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 10 · Martin Kleppmann",
+           "en": "DDIA · Chapter 10 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 10 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Fechar a folha de pagamento, recalcular impostos do ano passado, reconstruir relatórios depois de corrigir…",
+             "en": "Closing payroll, recalculating last year's taxes, rebuilding reports after fixing a rule: when input is…",
+             "es": "Cerrar la nómina, recalcular los impuestos del año pasado, reconstruir informes después de corregir una…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 10 · Martin Kleppmann",
+           "en": "DDIA · Chapter 10 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 10 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Se você descobrisse hoje um erro de meses atrás nos seus dados, conseguiria recalcular tudo do zero — ou o…",
+             "en": "If you discovered today a months-old error in your data, could you recalculate everything from scratch — or…",
+             "es": "Si descubrieras hoy un error de hace meses en tus datos, ¿podrías recalcular todo desde cero, o el pasado ya…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Processamento de streams",
+             "en": "Stream Processing",
+             "es": "Procesamiento de flujos"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 10 · Martin Kleppmann",
+           "en": "DDIA · Chapter 10 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 10 · Martin Kleppmann"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo dez de Designing Data-Intensive Applications, de Martin Kleppmann: Processamento em lote. Eu sou a Rose."
+          },
+          {
+           "t": 9.65,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 18.79,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Do pipe do Unix ao MapReduce e aos motores de dataflow, o capítulo mostra o batch como a arte de transformar grandes volumes com entrada e saída imutáveis: se der errado, roda de novo."
+          },
+          {
+           "t": 33.81,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Joins distribuídos, ordenação externa e a ideia de que reprocessar o passado é um recurso — não um acidente — preparam o terreno para tudo que hoje chamamos de plataforma de dados."
+          },
+          {
+           "t": 48.5,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Saída imutável e reprocessável transforma erro em inconveniente, não em desastre: você corrige o código e roda o lote outra vez."
+          },
+          {
+           "t": 60.91,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Fechar a folha de pagamento, recalcular impostos do ano passado, reconstruir relatórios depois de corrigir uma regra: quando a entrada é preservada e o processamento pode ser refeito, errar deixa de ser catástrofe."
+          },
+          {
+           "t": 76.45,
+           "scene": 3,
+           "who": "Rose",
+           "text": "O mesmo vale para planilhas, pesquisas e arquivos pessoais bem guardados."
+          },
+          {
+           "t": 81.74,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Se você descobrisse hoje um erro de meses atrás nos seus dados, conseguiria recalcular tudo do zero — ou o passado já foi sobrescrito?"
+          },
+          {
+           "t": 92.04,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, processamento de streams. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter ten of Designing Data-Intensive Applications, by Martin Kleppmann: Batch Processing. I am Rose."
+          },
+          {
+           "t": 7.62,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I am Peter. Straight to the chapter: what it teaches, where it shows up in practice and the question it leaves."
+          },
+          {
+           "t": 16.13,
+           "scene": 1,
+           "who": "Rose",
+           "text": "From the Unix pipe to MapReduce and dataflow engines, the chapter shows batch as the art of transforming large volumes with immutable input and output: if it goes wrong, run it again."
+          },
+          {
+           "t": 29.92,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Distributed joins, external sorting and the idea that reprocessing the past is a feature — not an accident — prepare the ground for everything we now call a data platform."
+          },
+          {
+           "t": 42.82,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Immutable, reprocessable output turns error into inconvenience, not disaster: you fix the code and run the batch again."
+          },
+          {
+           "t": 89.93,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Closing payroll, recalculating last year's taxes, rebuilding reports after fixing a rule: when input is preserved and processing can be redone, making a mistake stops being a catastrophe."
+          },
+          {
+           "t": 102.97,
+           "scene": 3,
+           "who": "Rose",
+           "text": "The same holds for spreadsheets, research and well-kept personal files."
+          },
+          {
+           "t": 107.93,
+           "scene": 4,
+           "who": "Peter",
+           "text": "If you discovered today a months-old error in your data, could you recalculate everything from scratch — or has the past already been overwritten?"
+          },
+          {
+           "t": 119.78,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Stream Processing. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo diez de Designing Data-Intensive Applications, de Martin Kleppmann: Procesamiento por lotes. Soy Rose."
+          },
+          {
+           "t": 8.8,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 17.04,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Del pipe de Unix a MapReduce y los motores de dataflow, el capítulo muestra el batch como el arte de transformar grandes volúmenes con entrada y salida inmutables: si sale mal, se corre de nuevo."
+          },
+          {
+           "t": 29.94,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Uniones distribuidas, ordenamiento externo y la idea de que reprocesar el pasado es un recurso, no un accidente, preparan el terreno para todo lo que hoy llamamos plataforma de datos."
+          },
+          {
+           "t": 42.05,
+           "scene": 2,
+           "who": "Rose",
+           "text": "La salida inmutable y reprocesable convierte el error en inconveniente, no en desastre: corriges el código y corres el lote otra vez."
+          },
+          {
+           "t": 55.32,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Cerrar la nómina, recalcular los impuestos del año pasado, reconstruir informes después de corregir una regla: cuando la entrada se preserva y el procesamiento puede rehacerse, equivocarse deja de ser catástrofe."
+          },
+          {
+           "t": 72.0,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Lo mismo vale para hojas de cálculo, investigaciones y archivos personales bien guardados."
+          },
+          {
+           "t": 79.08,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Si descubrieras hoy un error de hace meses en tus datos, ¿podrías recalcular todo desde cero, o el pasado ya fue sobrescrito?"
+          },
+          {
+           "t": 91.75,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, procesamiento de flujos. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "ddia-cap-11",
+        "book": 12,
+        "chapter": 11,
+        "title": {
+         "pt": "Processamento de streams",
+         "en": "Stream Processing",
+         "es": "Procesamiento de flujos"
+        },
+        "duration": {
+         "pt": "1:29",
+         "en": "1:23",
+         "es": "1:34"
+        },
+        "durationSecs": {
+         "pt": 89.14,
+         "en": 83.45,
+         "es": 93.91
+        },
+        "src": {
+         "pt": "assets/videocast/ddia-cap-11-pt.mp3",
+         "en": "assets/videocast/ddia-cap-11-en.mp3",
+         "es": "assets/videocast/ddia-cap-11-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "DDIA",
+             "en": "DDIA",
+             "es": "DDIA"
+            },
+            "sub": {
+             "pt": "Designing Data-Intensive Applications",
+             "en": "Designing Data-Intensive Applications",
+             "es": "Designing Data-Intensive Applications"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 11",
+             "en": "Chapter 11",
+             "es": "Capítulo 11"
+            },
+            "sub": {
+             "pt": "Processamento de streams",
+             "en": "Stream Processing",
+             "es": "Procesamiento de flujos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Martin Kleppmann",
+             "en": "Martin Kleppmann",
+             "es": "Martin Kleppmann"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 11 · Martin Kleppmann",
+           "en": "DDIA · Chapter 11 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 11 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Eventos",
+             "en": "Events",
+             "es": "Eventos"
+            },
+            "sub": {
+             "pt": "fatos em movimento",
+             "en": "facts in motion",
+             "es": "hechos en movimiento"
+            }
+           },
+           {
+            "label": {
+             "pt": "Change data capture",
+             "en": "Change data capture",
+             "es": "Change data capture"
+            },
+            "sub": {
+             "pt": "o banco vira fluxo",
+             "en": "database becomes a stream",
+             "es": "la base se vuelve flujo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Log",
+             "en": "Log",
+             "es": "Registro"
+            },
+            "sub": {
+             "pt": "fonte de verdade",
+             "en": "source of truth",
+             "es": "fuente de verdad"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 11 · Martin Kleppmann",
+           "en": "DDIA · Chapter 11 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 11 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Evento é fato que já aconteceu: quem guarda o log de eventos consegue reconstruir qualquer estado derivado,…",
+             "en": "An event is a fact that already happened: whoever keeps the event log can rebuild any derived state, at any…",
+             "es": "Un evento es un hecho que ya sucedió: quien guarda el registro de eventos puede reconstruir cualquier estado…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 11 · Martin Kleppmann",
+           "en": "DDIA · Chapter 11 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 11 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Fraude detectada na hora, trânsito recalculado em tempo real, estoque atualizado a cada venda, alerta de…",
+             "en": "Fraud detected on the spot, traffic recalculated in real time, stock updated at each sale, a health alert at…",
+             "es": "Fraude detectado en el acto, tránsito recalculado en tiempo real, stock actualizado en cada venta, alerta de…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 11 · Martin Kleppmann",
+           "en": "DDIA · Chapter 11 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 11 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Quais decisões suas hoje esperam o relatório do dia seguinte, mas valeriam muito mais se fossem tomadas no…",
+             "en": "Which of your decisions today wait for tomorrow's report, but would be worth far more if made the moment the…",
+             "es": "¿Qué decisiones tuyas hoy esperan el informe del día siguiente, pero valdrían mucho más si se tomaran en el…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "O futuro dos sistemas de dados",
+             "en": "The Future of Data Systems",
+             "es": "El futuro de los sistemas de datos"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 11 · Martin Kleppmann",
+           "en": "DDIA · Chapter 11 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 11 · Martin Kleppmann"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo onze de Designing Data-Intensive Applications, de Martin Kleppmann: Processamento de streams. Eu sou a Rose."
+          },
+          {
+           "t": 8.44,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 16.15,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Se batch é dado em repouso, stream é dado em movimento: eventos, change data capture, logs como fonte de verdade, janelas de tempo, joins entre fluxos e a verdade sobre “exactly-once” — que na prática é at-least-once mais idempotência, ou transação entre entrada e saída."
+          },
+          {
+           "t": 38.08,
+           "scene": 1,
+           "who": "Peter",
+           "text": "O capítulo conecta fila, banco e processamento numa visão só: tudo é log."
+          },
+          {
+           "t": 43.99,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Evento é fato que já aconteceu: quem guarda o log de eventos consegue reconstruir qualquer estado derivado, a qualquer momento."
+          },
+          {
+           "t": 53.54,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Fraude detectada na hora, trânsito recalculado em tempo real, estoque atualizado a cada venda, alerta de saúde no momento do risco: tratar informação como fluxo de fatos permite reagir enquanto ainda importa — e guardar o histórico para entender depois como se chegou até ali."
+          },
+          {
+           "t": 73.78,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Quais decisões suas hoje esperam o relatório do dia seguinte, mas valeriam muito mais se fossem tomadas no momento em que o fato acontece?"
+          },
+          {
+           "t": 84.48,
+           "scene": 4,
+           "who": "Peter",
+           "text": "No próximo capítulo, o futuro dos sistemas de dados. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter eleven of Designing Data-Intensive Applications, by Martin Kleppmann: Stream Processing. I am Rose."
+          },
+          {
+           "t": 7.4,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I am Peter. Straight to the chapter: what it teaches, where it shows up in practice and the question it leaves."
+          },
+          {
+           "t": 15.36,
+           "scene": 1,
+           "who": "Rose",
+           "text": "If batch is data at rest, stream is data in motion: events, change data capture, logs as source of truth, time windows, joins between flows and the truth about “exactly-once” — which in practice is at-least-once plus idempotence, or a transaction between input and output."
+          },
+          {
+           "t": 34.8,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The chapter connects queue, database and processing in one view: everything is a log."
+          },
+          {
+           "t": 40.87,
+           "scene": 2,
+           "who": "Rose",
+           "text": "An event is a fact that already happened: whoever keeps the event log can rebuild any derived state, at any moment."
+          },
+          {
+           "t": 51.6,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Fraud detected on the spot, traffic recalculated in real time, stock updated at each sale, a health alert at the moment of risk: treating information as a flow of facts lets you react while it still matters — and keep the history to understand later how you got there."
+          },
+          {
+           "t": 69.29,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Which of your decisions today wait for tomorrow's report, but would be worth far more if made the moment the fact happens?"
+          },
+          {
+           "t": 78.99,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Next chapter: The Future of Data Systems. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo once de Designing Data-Intensive Applications, de Martin Kleppmann: Procesamiento de flujos. Soy Rose."
+          },
+          {
+           "t": 8.64,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 16.73,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Si el batch es dato en reposo, el stream es dato en movimiento: eventos, change data capture, registros como fuente de verdad, ventanas de tiempo, uniones entre flujos y la verdad sobre el “exactly-once”, que en la práctica es at-least-once más idempotencia, o transacción entre entrada y salida."
+          },
+          {
+           "t": 42.77,
+           "scene": 1,
+           "who": "Peter",
+           "text": "El capítulo conecta cola, base y procesamiento en una sola visión: todo es registro."
+          },
+          {
+           "t": 50.16,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Un evento es un hecho que ya sucedió: quien guarda el registro de eventos puede reconstruir cualquier estado derivado, en cualquier momento."
+          },
+          {
+           "t": 59.59,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Fraude detectado en el acto, tránsito recalculado en tiempo real, stock actualizado en cada venta, alerta de salud en el momento del riesgo: tratar la información como flujo de hechos permite reaccionar mientras aún importa, y guardar el historial para entender después cómo se llegó hasta ahí."
+          },
+          {
+           "t": 77.83,
+           "scene": 4,
+           "who": "Rose",
+           "text": "¿Qué decisiones tuyas hoy esperan el informe del día siguiente, pero valdrían mucho más si se tomaran en el momento en que sucede el hecho?"
+          },
+          {
+           "t": 88.28,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En el próximo capítulo, el futuro de los sistemas de datos. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "ddia-cap-12",
+        "book": 12,
+        "chapter": 12,
+        "title": {
+         "pt": "O futuro dos sistemas de dados",
+         "en": "The Future of Data Systems",
+         "es": "El futuro de los sistemas de datos"
+        },
+        "duration": {
+         "pt": "1:48",
+         "en": "1:34",
+         "es": "1:47"
+        },
+        "durationSecs": {
+         "pt": 107.81,
+         "en": 93.96,
+         "es": 106.99
+        },
+        "src": {
+         "pt": "assets/videocast/ddia-cap-12-pt.mp3",
+         "en": "assets/videocast/ddia-cap-12-en.mp3",
+         "es": "assets/videocast/ddia-cap-12-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "DDIA",
+             "en": "DDIA",
+             "es": "DDIA"
+            },
+            "sub": {
+             "pt": "Designing Data-Intensive Applications",
+             "en": "Designing Data-Intensive Applications",
+             "es": "Designing Data-Intensive Applications"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 12",
+             "en": "Chapter 12",
+             "es": "Capítulo 12"
+            },
+            "sub": {
+             "pt": "O futuro dos sistemas de dados",
+             "en": "The Future of Data Systems",
+             "es": "El futuro de los sistemas de datos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Martin Kleppmann",
+             "en": "Martin Kleppmann",
+             "es": "Martin Kleppmann"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 12 · Martin Kleppmann",
+           "en": "DDIA · Chapter 12 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 12 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Fonte da verdade",
+             "en": "Source of truth",
+             "es": "Fuente de verdad"
+            },
+            "sub": {
+             "pt": "o log que alimenta tudo",
+             "en": "the log feeding everything",
+             "es": "el registro que alimenta todo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Dados derivados",
+             "en": "Derived data",
+             "es": "Datos derivados"
+            },
+            "sub": {
+             "pt": "índices, caches, modelos",
+             "en": "indexes, caches, models",
+             "es": "índices, cachés, modelos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Ética",
+             "en": "Ethics",
+             "es": "Ética"
+            },
+            "sub": {
+             "pt": "privacidade e poder",
+             "en": "privacy and power",
+             "es": "privacidad y poder"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 12 · Martin Kleppmann",
+           "en": "DDIA · Chapter 12 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 12 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Separe a fonte da verdade dos dados derivados: o que pode ser reconstruído não precisa ser protegido como se…",
+             "en": "Separate the source of truth from derived data: what can be rebuilt does not need protecting as if it were…",
+             "es": "Separa la fuente de verdad de los datos derivados: lo que puede reconstruirse no necesita protegerse como si…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 12 · Martin Kleppmann",
+           "en": "DDIA · Chapter 12 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 12 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Prontuários, históricos escolares, registros financeiros, arquivos de família: a fonte da verdade bem…",
+             "en": "Medical records, school histories, financial records, family archives: a well-kept source of truth lets you…",
+             "es": "Historias clínicas, historiales escolares, registros financieros, archivos de familia: la fuente de verdad…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 12 · Martin Kleppmann",
+           "en": "DDIA · Chapter 12 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 12 · Martin Kleppmann"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Quais informações você guarda como se fossem insubstituíveis, mas poderia reconstruir — e quais você trata…",
+             "en": "Which information do you keep as if irreplaceable but could rebuild — and which do you treat as disposable…",
+             "es": "¿Qué informaciones guardas como si fueran insustituibles, pero podrías reconstruir, y cuáles tratas como…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Fim do livro",
+             "en": "End of the book",
+             "es": "Fin del libro"
+            },
+            "sub": {
+             "pt": "DDIA · 1–12",
+             "en": "DDIA · 1–12",
+             "es": "DDIA · 1–12"
+            }
+           }
+          ],
+          "note": {
+           "pt": "DDIA · Capítulo 12 · Martin Kleppmann",
+           "en": "DDIA · Chapter 12 · Martin Kleppmann",
+           "es": "DDIA · Capítulo 12 · Martin Kleppmann"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo doze de Designing Data-Intensive Applications, de Martin Kleppmann: O futuro dos sistemas de dados. Eu sou a Rose."
+          },
+          {
+           "t": 10.05,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 18.79,
+           "scene": 1,
+           "who": "Rose",
+           "text": "O fecho do livro amarra a tese: sistemas modernos são compostos de dados derivados — índices, caches, visões materializadas, modelos — alimentados por um log de verdade."
+          },
+          {
+           "t": 31.9,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Kleppmann discute “desmontar” o banco de dados em peças especializadas, sincronização entre sistemas e, com rara franqueza para um livro técnico, ética: privacidade, consentimento e o poder que concentramos ao coletar dados de todo mundo."
+          },
+          {
+           "t": 50.35,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Separe a fonte da verdade dos dados derivados: o que pode ser reconstruído não precisa ser protegido como se fosse insubstituível."
+          },
+          {
+           "t": 60.43,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Prontuários, históricos escolares, registros financeiros, arquivos de família: a fonte da verdade bem guardada permite reconstruir relatórios, índices, buscas e modelos quantas vezes for preciso."
+          },
+          {
+           "t": 77.06,
+           "scene": 3,
+           "who": "Rose",
+           "text": "E quanto mais dados concentramos sobre pessoas, maior a responsabilidade de proteger, limitar e prestar contas do uso."
+          },
+          {
+           "t": 87.12,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Quais informações você guarda como se fossem insubstituíveis, mas poderia reconstruir — e quais você trata como descartáveis, mas são a única cópia da verdade?"
+          },
+          {
+           "t": 98.83,
+           "scene": 4,
+           "who": "Rose",
+           "text": "E assim fecha Designing Data-Intensive Applications: do capítulo um ao doze, capítulo a capítulo. Obrigada pela companhia."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter twelve of Designing Data-Intensive Applications, by Martin Kleppmann: The Future of Data Systems. I am Rose."
+          },
+          {
+           "t": 8.95,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I am Peter. Straight to the chapter: what it teaches, where it shows up in practice and the question it leaves."
+          },
+          {
+           "t": 17.83,
+           "scene": 1,
+           "who": "Rose",
+           "text": "The book's closing ties the thesis together: modern systems are made of derived data — indexes, caches, materialized views, models — fed by a log of truth."
+          },
+          {
+           "t": 28.52,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Kleppmann discusses “unbundling” the database into specialized pieces, synchronization between systems and, with rare frankness for a technical book, ethics: privacy, consent and the power we concentrate by collecting everyone's data."
+          },
+          {
+           "t": 44.66,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Separate the source of truth from derived data: what can be rebuilt does not need protecting as if it were irreplaceable."
+          },
+          {
+           "t": 52.58,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Medical records, school histories, financial records, family archives: a well-kept source of truth lets you rebuild reports, indexes, searches and models as many times as needed."
+          },
+          {
+           "t": 66.59,
+           "scene": 3,
+           "who": "Rose",
+           "text": "And the more data we concentrate about people, the greater the responsibility to protect, limit and account for its use."
+          },
+          {
+           "t": 76.03,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Which information do you keep as if irreplaceable but could rebuild — and which do you treat as disposable but is the only copy of the truth?"
+          },
+          {
+           "t": 85.57,
+           "scene": 4,
+           "who": "Rose",
+           "text": "And that closes Designing Data-Intensive Applications: from chapter one to twelve, chapter by chapter. Thanks for listening."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo doce de Designing Data-Intensive Applications, de Martin Kleppmann: El futuro de los sistemas de datos. Soy Rose."
+          },
+          {
+           "t": 9.76,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 18.07,
+           "scene": 1,
+           "who": "Rose",
+           "text": "El cierre del libro amarra la tesis: los sistemas modernos están compuestos de datos derivados, índices, cachés, vistas materializadas, modelos, alimentados por un registro de verdad."
+          },
+          {
+           "t": 31.45,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Kleppmann discute “desarmar” la base de datos en piezas especializadas, la sincronización entre sistemas y, con rara franqueza para un libro técnico, la ética: privacidad, consentimiento y el poder que concentramos al recolectar datos de todo el mundo."
+          },
+          {
+           "t": 49.87,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Separa la fuente de verdad de los datos derivados: lo que puede reconstruirse no necesita protegerse como si fuera insustituible."
+          },
+          {
+           "t": 60.74,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Historias clínicas, historiales escolares, registros financieros, archivos de familia: la fuente de verdad bien guardada permite reconstruir informes, índices, búsquedas y modelos cuantas veces haga falta."
+          },
+          {
+           "t": 76.97,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Y cuanto más datos concentramos sobre personas, mayor la responsabilidad de proteger, limitar y rendir cuentas de su uso."
+          },
+          {
+           "t": 86.54,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Qué informaciones guardas como si fueran insustituibles, pero podrías reconstruir, y cuáles tratas como descartables, pero son la única copia de la verdad?"
+          },
+          {
+           "t": 97.98,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Y así cierra Designing Data-Intensive Applications: del capítulo uno al doce, capítulo a capítulo. Gracias por la compañía."
+          }
+         ]
+        }
+       },
        {
         "id": "nexus-cap-01",
         "book": 50,
@@ -5198,6 +8735,3846 @@
            "scene": 7,
            "who": "Peter",
            "text": "En el próximo capítulo, historias: cómo las narrativas dieron a los humanos conexiones ilimitadas. Hasta entonces, ante cualquier noticia, pregunta: ¿esto es verdad, y qué está tratando de conectar?"
+          }
+         ]
+        }
+       },
+       {
+        "id": "nexus-cap-02",
+        "book": 50,
+        "chapter": 2,
+        "title": {
+         "pt": "Histórias: conexões ilimitadas",
+         "en": "Stories: Unlimited Connections",
+         "es": "Historias: conexiones ilimitadas"
+        },
+        "duration": {
+         "pt": "1:00",
+         "en": "0:56",
+         "es": "1:03"
+        },
+        "durationSecs": {
+         "pt": 60.36,
+         "en": 55.76,
+         "es": 63.24
+        },
+        "src": {
+         "pt": "assets/videocast/nexus-cap-02-pt.mp3",
+         "en": "assets/videocast/nexus-cap-02-en.mp3",
+         "es": "assets/videocast/nexus-cap-02-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Nexus",
+             "en": "Nexus",
+             "es": "Nexus"
+            },
+            "sub": {
+             "pt": "Nexus",
+             "en": "Nexus",
+             "es": "Nexus"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 2",
+             "en": "Chapter 2",
+             "es": "Capítulo 2"
+            },
+            "sub": {
+             "pt": "Histórias: conexões ilimitadas",
+             "en": "Stories: Unlimited Connections",
+             "es": "Historias: conexiones ilimitadas"
+            }
+           },
+           {
+            "label": {
+             "pt": "Yuval Noah Harari",
+             "en": "Yuval Noah Harari",
+             "es": "Yuval Noah Harari"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 2 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 2 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 2 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Linguagem e histórias permitiram aos",
+             "en": "Language and stories let humans",
+             "es": "El lenguaje y las historias"
+            },
+            "sub": {
+             "pt": "humanos cooperar em escala ilimitada: tribos viraram nações,…",
+             "en": "cooperate at unlimited scale: tribes became nations, companies and…",
+             "es": "permitieron a los humanos cooperar a escala ilimitada: tribus se…"
+            }
+           },
+           {
+            "label": {
+             "pt": "O capítulo mostra o preço:",
+             "en": "The chapter shows the price:",
+             "es": "El capítulo muestra el precio:"
+            },
+            "sub": {
+             "pt": "a mesma história que une pode excluir, e quem conta a história…",
+             "en": "the same story that unites can exclude, and whoever tells the…",
+             "es": "la misma historia que une puede excluir, y quien cuenta la historia…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Histórias: conexões ilimitadas",
+             "en": "Stories: Unlimited Connections",
+             "es": "Historias: conexiones ilimitadas"
+            },
+            "sub": {
+             "pt": "Humanos cooperam em massa porque acreditam nas mesmas histórias.…",
+             "en": "Humans cooperate en masse because they believe the same stories.…",
+             "es": "Los humanos cooperan en masa porque creen en las mismas historias.…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 2 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 2 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 2 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Humanos cooperam em massa porque acreditam nas mesmas histórias. Controlar a narrativa é controlar a…",
+             "en": "Humans cooperate en masse because they believe the same stories. Controlling the narrative is controlling…",
+             "es": "Los humanos cooperan en masa porque creen en las mismas historias. Controlar el relato es controlar la…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 2 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 2 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 2 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Identifique a história que sustenta sua empresa, seu time ou sua família — e quem ganha com ela contada…",
+             "en": "Identify the story sustaining your company, team or family — and who gains from it told this way.",
+             "es": "Identifica la historia que sostiene tu empresa, tu equipo o tu familia, y quién gana con ella contada de ese…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 2 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 2 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 2 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Qual história sobre você mesmo você conta há anos sem nunca revisar?",
+             "en": "Which story about yourself have you told for years without ever revising it?",
+             "es": "¿Qué historia sobre ti mismo cuentas hace años sin revisarla nunca?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Documentos: as mordidas dos tigres de papel",
+             "en": "Documents: The Bites of Paper Tigers",
+             "es": "Documentos: las mordidas de los tigres de papel"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 2 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 2 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 2 · Yuval Noah Harari"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 2 de Nexus, de Yuval Noah Harari: Histórias: conexões ilimitadas. Eu sou a Rose."
+          },
+          {
+           "t": 6.34,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 13.82,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Linguagem e histórias permitiram aos humanos cooperar em escala ilimitada: tribos viraram nações, empresas e religiões porque milhões de estranhos acreditam na mesma narrativa."
+          },
+          {
+           "t": 25.63,
+           "scene": 1,
+           "who": "Peter",
+           "text": "O capítulo mostra o preço: a mesma história que une pode excluir, e quem conta a história dominante manda na rede."
+          },
+          {
+           "t": 33.54,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Humanos cooperam em massa porque acreditam nas mesmas histórias. Controlar a narrativa é controlar a cooperação."
+          },
+          {
+           "t": 41.33,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Identifique a história que sustenta sua empresa, seu time ou sua família."
+          },
+          {
+           "t": 46.67,
+           "scene": 3,
+           "who": "Rose",
+           "text": "E quem ganha com ela contada desse jeito."
+          },
+          {
+           "t": 50.0,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Qual história sobre você mesmo você conta há anos sem nunca revisar?"
+          },
+          {
+           "t": 55.02,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, documentos: as mordidas dos tigres de papel. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 2 of Nexus, by Yuval Noah Harari: Stories: Unlimited Connections. I'm Rose."
+          },
+          {
+           "t": 5.53,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 13.33,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Language and stories let humans cooperate at unlimited scale: tribes became nations, companies and religions because millions of strangers believe the same narrative."
+          },
+          {
+           "t": 23.69,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The chapter shows the price: the same story that unites can exclude, and whoever tells the dominant story rules the network."
+          },
+          {
+           "t": 31.61,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Humans cooperate en masse because they believe the same stories. Controlling the narrative is controlling cooperation."
+          },
+          {
+           "t": 39.17,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Identify the story sustaining your company, team or family."
+          },
+          {
+           "t": 43.3,
+           "scene": 3,
+           "who": "Rose",
+           "text": "And who gains from it told this way."
+          },
+          {
+           "t": 46.1,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Which story about yourself have you told for years without ever revising it?"
+          },
+          {
+           "t": 51.22,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Documents: The Bites of Paper Tigers. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 2 de Nexus, de Yuval Noah Harari: Historias: conexiones ilimitadas. Soy Rose."
+          },
+          {
+           "t": 6.23,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 13.62,
+           "scene": 1,
+           "who": "Rose",
+           "text": "El lenguaje y las historias permitieron a los humanos cooperar a escala ilimitada: tribus se volvieron naciones, empresas y religiones porque millones de extraños creen en el mismo relato."
+          },
+          {
+           "t": 26.34,
+           "scene": 1,
+           "who": "Peter",
+           "text": "El capítulo muestra el precio: la misma historia que une puede excluir, y quien cuenta la historia dominante manda en la red."
+          },
+          {
+           "t": 35.06,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Los humanos cooperan en masa porque creen en las mismas historias. Controlar el relato es controlar la cooperación."
+          },
+          {
+           "t": 43.14,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Identifica la historia que sostiene tu empresa."
+          },
+          {
+           "t": 46.89,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Tu equipo o tu familia, y quién gana con ella contada de ese modo."
+          },
+          {
+           "t": 51.85,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Qué historia sobre ti mismo cuentas hace años sin revisarla nunca?"
+          },
+          {
+           "t": 56.88,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, documentos: las mordidas de los tigres de papel. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "nexus-cap-03",
+        "book": 50,
+        "chapter": 3,
+        "title": {
+         "pt": "Documentos: as mordidas dos tigres de papel",
+         "en": "Documents: The Bites of Paper Tigers",
+         "es": "Documentos: las mordidas de los tigres de papel"
+        },
+        "duration": {
+         "pt": "1:09",
+         "en": "1:01",
+         "es": "1:06"
+        },
+        "durationSecs": {
+         "pt": 68.52,
+         "en": 60.52,
+         "es": 66.08
+        },
+        "src": {
+         "pt": "assets/videocast/nexus-cap-03-pt.mp3",
+         "en": "assets/videocast/nexus-cap-03-en.mp3",
+         "es": "assets/videocast/nexus-cap-03-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Nexus",
+             "en": "Nexus",
+             "es": "Nexus"
+            },
+            "sub": {
+             "pt": "Nexus",
+             "en": "Nexus",
+             "es": "Nexus"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 3",
+             "en": "Chapter 3",
+             "es": "Capítulo 3"
+            },
+            "sub": {
+             "pt": "Documentos: as mordidas dos tigres de papel",
+             "en": "Documents: The Bites of Paper Tigers",
+             "es": "Documentos: las mordidas de los tigres de papel"
+            }
+           },
+           {
+            "label": {
+             "pt": "Yuval Noah Harari",
+             "en": "Yuval Noah Harari",
+             "es": "Yuval Noah Harari"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 3 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 3 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 3 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Escrita e documentos criaram a",
+             "en": "Writing and documents created…",
+             "es": "La escritura y los documentos"
+            },
+            "sub": {
+             "pt": "burocracia: listas, registros e arquivos que organizam impérios — e…",
+             "en": "lists, records and archives that organize empires — and can devour…",
+             "es": "crearon la burocracia: listas, registros y archivos que organizan…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Um papel pode decidir quem",
+             "en": "A piece of paper can",
+             "es": "Un papel puede decidir quién"
+            },
+            "sub": {
+             "pt": "tem terra, quem é cidadão, quem existe para o Estado",
+             "en": "decide who owns land, who is a citizen, who exists for the State",
+             "es": "tiene tierra, quién es ciudadano, quién existe para el Estado"
+            }
+           },
+           {
+            "label": {
+             "pt": "Harari mostra como o documento,",
+             "en": "Harari shows how the document,",
+             "es": "Harari muestra cómo el documento,"
+            },
+            "sub": {
+             "pt": "criado para servir à ordem, ganha vida própria",
+             "en": "created to serve order, gains a life of its own",
+             "es": "creado para servir al orden, gana vida propia"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 3 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 3 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 3 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Documento não descreve a realidade apenas: ele cria realidade. Quem controla o registro controla o que conta…",
+             "en": "A document does not only describe reality: it creates reality. Whoever controls the record controls what…",
+             "es": "El documento no solo describe la realidad: crea realidad. Quien controla el registro controla lo que cuenta…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 3 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 3 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 3 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Pense nos registros que definem você — cadastro, score, prontuário — e confira o que eles dizem a seu…",
+             "en": "Think of the records defining you — registration, score, medical file — and check what they say about you.",
+             "es": "Piensa en los registros que te definen, registro, score, historia clínica, y verifica qué dicen de ti."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 3 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 3 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 3 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Onde um papel, um formulário ou um sistema já decidiu algo importante sobre a sua vida sem você perceber?",
+             "en": "Where has a paper, a form or a system already decided something important about your life without you…",
+             "es": "¿Dónde un papel, un formulario o un sistema ya decidió algo importante sobre tu vida sin que lo notaras?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Erros: a fantasia da infalibilidade",
+             "en": "Errors: The Fantasy of Infallibility",
+             "es": "Errores: la fantasía de la infalibilidad"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 3 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 3 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 3 · Yuval Noah Harari"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 3 de Nexus, de Yuval Noah Harari: Documentos: as mordidas dos tigres de papel. Eu sou a Rose."
+          },
+          {
+           "t": 7.83,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 16.0,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Escrita e documentos criaram a burocracia: listas, registros e arquivos que organizam impérios, e que podem devorar pessoas."
+          },
+          {
+           "t": 25.33,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Um papel pode decidir quem tem terra, quem é cidadão, quem existe para o Estado. Harari mostra como o documento, criado para servir à ordem, ganha vida própria."
+          },
+          {
+           "t": 37.14,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Documento não descreve a realidade apenas: ele cria realidade. Quem controla o registro controla o que conta como fato."
+          },
+          {
+           "t": 46.14,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Pense nos registros que definem você, cadastro, score, prontuário."
+          },
+          {
+           "t": 51.49,
+           "scene": 3,
+           "who": "Rose",
+           "text": "E confira o que eles dizem a seu respeito."
+          },
+          {
+           "t": 55.2,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Onde um papel, um formulário ou um sistema já decidiu algo importante sobre a sua vida sem você perceber?"
+          },
+          {
+           "t": 63.23,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, erros: a fantasia da infalibilidade. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 3 of Nexus, by Yuval Noah Harari: Documents: The Bites of Paper Tigers. I'm Rose."
+          },
+          {
+           "t": 6.11,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 14.21,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Writing and documents created bureaucracy: lists, records and archives that organize empires, and can devour people."
+          },
+          {
+           "t": 21.95,
+           "scene": 1,
+           "who": "Peter",
+           "text": "A piece of paper can decide who owns land, who is a citizen, who exists for the State. Harari shows how the document, created to serve order, gains a life of its own."
+          },
+          {
+           "t": 32.71,
+           "scene": 2,
+           "who": "Rose",
+           "text": "A document does not only describe reality: it creates reality. Whoever controls the record controls what counts as fact."
+          },
+          {
+           "t": 40.69,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Think of the records defining you, registration, score, medical file."
+          },
+          {
+           "t": 45.59,
+           "scene": 3,
+           "who": "Rose",
+           "text": "And check what they say about you."
+          },
+          {
+           "t": 48.37,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Where has a paper, a form or a system already decided something important about your life without you noticing?"
+          },
+          {
+           "t": 55.8,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Errors: The Fantasy of Infallibility. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 3 de Nexus, de Yuval Noah Harari: Documentos: las mordidas de los tigres de papel. Soy Rose."
+          },
+          {
+           "t": 7.28,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 14.75,
+           "scene": 1,
+           "who": "Rose",
+           "text": "La escritura y los documentos crearon la burocracia: listas, registros y archivos que organizan imperios, y que pueden devorar personas."
+          },
+          {
+           "t": 24.28,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Un papel puede decidir quién tiene tierra, quién es ciudadano, quién existe para el Estado. Harari muestra cómo el documento, creado para servir al orden, gana vida propia."
+          },
+          {
+           "t": 36.13,
+           "scene": 2,
+           "who": "Rose",
+           "text": "El documento no solo describe la realidad: crea realidad. Quien controla el registro controla lo que cuenta como hecho."
+          },
+          {
+           "t": 44.57,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Piensa en los registros que te definen."
+          },
+          {
+           "t": 47.85,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Registro, score, historia clínica, y verifica qué dicen de ti."
+          },
+          {
+           "t": 52.62,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Dónde un papel, un formulario o un sistema ya decidió algo importante sobre tu vida sin que lo notaras?"
+          },
+          {
+           "t": 60.09,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, errores: la fantasía de la infalibilidad. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "nexus-cap-04",
+        "book": 50,
+        "chapter": 4,
+        "title": {
+         "pt": "Erros: a fantasia da infalibilidade",
+         "en": "Errors: The Fantasy of Infallibility",
+         "es": "Errores: la fantasía de la infalibilidad"
+        },
+        "duration": {
+         "pt": "1:01",
+         "en": "1:00",
+         "es": "1:03"
+        },
+        "durationSecs": {
+         "pt": 60.96,
+         "en": 60.04,
+         "es": 62.88
+        },
+        "src": {
+         "pt": "assets/videocast/nexus-cap-04-pt.mp3",
+         "en": "assets/videocast/nexus-cap-04-en.mp3",
+         "es": "assets/videocast/nexus-cap-04-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Nexus",
+             "en": "Nexus",
+             "es": "Nexus"
+            },
+            "sub": {
+             "pt": "Nexus",
+             "en": "Nexus",
+             "es": "Nexus"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 4",
+             "en": "Chapter 4",
+             "es": "Capítulo 4"
+            },
+            "sub": {
+             "pt": "Erros: a fantasia da infalibilidade",
+             "en": "Errors: The Fantasy of Infallibility",
+             "es": "Errores: la fantasía de la infalibilidad"
+            }
+           },
+           {
+            "label": {
+             "pt": "Yuval Noah Harari",
+             "en": "Yuval Noah Harari",
+             "es": "Yuval Noah Harari"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 4 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 4 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 4 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Redes de informação erram —",
+             "en": "Information networks make mistakes —",
+             "es": "Las redes de información erran,"
+            },
+            "sub": {
+             "pt": "e o perigo maior é quando se declaram incapazes de errar",
+             "en": "and the greatest danger is when they declare themselves incapable of…",
+             "es": "y el peligro mayor es cuando se declaran incapaces de errar"
+            }
+           },
+           {
+            "label": {
+             "pt": "Harari percorre instituições que…",
+             "en": "Harari walks through institutions that",
+             "es": "Harari recorre instituciones que…"
+            },
+            "sub": {
+             "pt": "infalibilidade, da Igreja a regimes modernos, e mostra que sistemas…",
+             "en": "claimed infallibility, from the Church to modern regimes, and shows…",
+             "es": "infalibilidad, de la Iglesia a regímenes modernos, y muestra que los…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Corrigir-se é uma virtude de",
+             "en": "Correcting itself is a network",
+             "es": "Corregirse es una virtud de"
+            },
+            "sub": {
+             "pt": "rede, não um defeito",
+             "en": "virtue, not a defect",
+             "es": "red, no un defecto"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 4 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 4 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 4 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "O problema não é a rede errar: é ela se declarar infalível e bloquear a própria correção.",
+             "en": "The problem is not the network erring: it is declaring itself infallible and blocking its own correction.",
+             "es": "El problema no es que la red erre: es que se declare infalible y bloquee su propia corrección."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 4 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 4 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 4 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "No seu trabalho, crie um canal explícito para apontar erros — e agradeça publicamente quem o usar.",
+             "en": "At work, create an explicit channel for pointing out errors — and publicly thank whoever uses it.",
+             "es": "En tu trabajo, crea un canal explícito para señalar errores, y agradece públicamente a quien lo use."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 4 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 4 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 4 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Em qual grupo você participa ninguém pode dizer que o líder errou?",
+             "en": "In which group you belong to can nobody say the leader erred?",
+             "es": "¿En qué grupo del que participas nadie puede decir que el líder erró?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Decisões: uma breve história da democracia e do…",
+             "en": "Decisions: A Brief History of Democracy and Totalitarianism",
+             "es": "Decisiones: una breve historia de la democracia y el…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 4 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 4 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 4 · Yuval Noah Harari"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 4 de Nexus, de Yuval Noah Harari: Erros: a fantasia da infalibilidade. Eu sou a Rose."
+          },
+          {
+           "t": 6.76,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 14.35,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Redes de informação erram, e o perigo maior é quando se declaram incapazes de errar."
+          },
+          {
+           "t": 20.47,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Harari percorre instituições que reivindicaram infalibilidade, da Igreja a regimes modernos, e mostra que sistemas sem mecanismo de correção acumulam erro até o desastre. Corrigir-se é uma virtude de rede, não um defeito."
+          },
+          {
+           "t": 35.33,
+           "scene": 2,
+           "who": "Rose",
+           "text": "O problema não é a rede errar: é ela se declarar infalível e bloquear a própria correção."
+          },
+          {
+           "t": 41.77,
+           "scene": 3,
+           "who": "Peter",
+           "text": "No seu trabalho, crie um canal explícito para apontar erros."
+          },
+          {
+           "t": 46.36,
+           "scene": 3,
+           "who": "Rose",
+           "text": "E agradeça publicamente quem o usar."
+          },
+          {
+           "t": 49.42,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Em qual grupo você participa ninguém pode dizer que o líder errou?"
+          },
+          {
+           "t": 54.39,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, decisões: uma breve história da democracia e do totalitarismo. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 4 of Nexus, by Yuval Noah Harari: Errors: The Fantasy of Infallibility. I'm Rose."
+          },
+          {
+           "t": 5.96,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 13.87,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Information networks make mistakes, and the greatest danger is when they declare themselves incapable of erring."
+          },
+          {
+           "t": 21.19,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Harari walks through institutions that claimed infallibility, from the Church to modern regimes, and shows that systems without a correction mechanism accumulate error until disaster. Correcting itself is a network virtue, not a defect."
+          },
+          {
+           "t": 35.84,
+           "scene": 2,
+           "who": "Rose",
+           "text": "The problem is not the network erring: it is declaring itself infallible and blocking its own correction."
+          },
+          {
+           "t": 42.74,
+           "scene": 3,
+           "who": "Peter",
+           "text": "At work, create an explicit channel for pointing out errors."
+          },
+          {
+           "t": 46.99,
+           "scene": 3,
+           "who": "Rose",
+           "text": "And publicly thank whoever uses it."
+          },
+          {
+           "t": 49.77,
+           "scene": 4,
+           "who": "Peter",
+           "text": "In which group you belong to can nobody say the leader erred?"
+          },
+          {
+           "t": 54.08,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Decisions: A Brief History of Democracy and Totalitarianism. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 4 de Nexus, de Yuval Noah Harari: Errores: la fantasía de la infalibilidad. Soy Rose."
+          },
+          {
+           "t": 6.66,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 13.95,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Las redes de información erran, y el peligro mayor es cuando se declaran incapaces de errar."
+          },
+          {
+           "t": 20.48,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Harari recorre instituciones que reivindicaron infalibilidad, de la Iglesia a regímenes modernos, y muestra que los sistemas sin mecanismo de corrección acumulan error hasta el desastre. Corregirse es una virtud de red, no un defecto."
+          },
+          {
+           "t": 35.93,
+           "scene": 2,
+           "who": "Rose",
+           "text": "El problema no es que la red erre: es que se declare infalible y bloquee su propia corrección."
+          },
+          {
+           "t": 42.59,
+           "scene": 3,
+           "who": "Peter",
+           "text": "En tu trabajo, crea un canal explícito para señalar errores."
+          },
+          {
+           "t": 47.11,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Y agradece públicamente a quien lo use."
+          },
+          {
+           "t": 50.32,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿En qué grupo del que participas nadie puede decir que el líder erró?"
+          },
+          {
+           "t": 55.4,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, decisiones: una breve historia de la democracia y el totalitarismo. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "nexus-cap-05",
+        "book": 50,
+        "chapter": 5,
+        "title": {
+         "pt": "Decisões: uma breve história da democracia e do totalitarismo",
+         "en": "Decisions: A Brief History of Democracy and Totalitarianism",
+         "es": "Decisiones: una breve historia de la democracia y el totalitarismo"
+        },
+        "duration": {
+         "pt": "1:15",
+         "en": "1:11",
+         "es": "1:14"
+        },
+        "durationSecs": {
+         "pt": 75.12,
+         "en": 70.52,
+         "es": 73.8
+        },
+        "src": {
+         "pt": "assets/videocast/nexus-cap-05-pt.mp3",
+         "en": "assets/videocast/nexus-cap-05-en.mp3",
+         "es": "assets/videocast/nexus-cap-05-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Nexus",
+             "en": "Nexus",
+             "es": "Nexus"
+            },
+            "sub": {
+             "pt": "Nexus",
+             "en": "Nexus",
+             "es": "Nexus"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 5",
+             "en": "Chapter 5",
+             "es": "Capítulo 5"
+            },
+            "sub": {
+             "pt": "Decisões: uma breve história da democracia e do…",
+             "en": "Decisions: A Brief History of Democracy and Totalitarianism",
+             "es": "Decisiones: una breve historia de la democracia y el…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Yuval Noah Harari",
+             "en": "Yuval Noah Harari",
+             "es": "Yuval Noah Harari"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 5 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 5 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 5 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Democracia e totalitarismo são, antes",
+             "en": "Democracy and totalitarianism are, above",
+             "es": "Democracia y totalitarismo son, ante"
+            },
+            "sub": {
+             "pt": "de tudo, arquiteturas de informação",
+             "en": "all, information architectures",
+             "es": "todo, arquitecturas de información"
+            }
+           },
+           {
+            "label": {
+             "pt": "A democracia distribui o fluxo,",
+             "en": "Democracy distributes the flow, accepts",
+             "es": "La democracia distribuye el flujo,"
+            },
+            "sub": {
+             "pt": "aceita conversa e autocorreção; o totalitarismo concentra tudo num…",
+             "en": "conversation and self-correction; totalitarianism concentrates…",
+             "es": "acepta conversación y autocorrección; el totalitarismo concentra…"
+            }
+           },
+           {
+            "label": {
+             "pt": "A IA, sugere Harari, pode",
+             "en": "AI, Harari suggests, can remove",
+             "es": "La IA, sugiere Harari, puede"
+            },
+            "sub": {
+             "pt": "remover esse limite",
+             "en": "that limit",
+             "es": "remover ese límite"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 5 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 5 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 5 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Democracia é rede que se corrige; totalitarismo é rede que concentra. A tecnologia muda o que cada uma…",
+             "en": "Democracy is a network that corrects itself; totalitarianism is a network that concentrates. Technology…",
+             "es": "La democracia es una red que se corrige; el totalitarismo es una red que concentra. La tecnología cambia lo…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 5 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 5 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 5 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Observe onde as decisões da sua organização são tomadas: quantas vozes entram antes, e quantas só obedecem…",
+             "en": "Observe where your organization's decisions are made: how many voices enter beforehand, and how many only…",
+             "es": "Observa dónde se toman las decisiones de tu organización: ¿cuántas voces entran antes, y cuántas solo…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 5 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 5 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 5 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Você prefere uma rede que acerta devagar e se corrige, ou uma que decide rápido e nunca admite erro?",
+             "en": "Do you prefer a network that gets it right slowly and corrects itself, or one that decides fast and never…",
+             "es": "¿Prefieres una red que acierta despacio y se corrige, o una que decide rápido y nunca admite error?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Os novos membros: como computadores diferem da imprensa",
+             "en": "The New Members: How Computers Differ from Printing Presses",
+             "es": "Los nuevos miembros: cómo las computadoras difieren de la…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 5 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 5 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 5 · Yuval Noah Harari"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 5 de Nexus, de Yuval Noah Harari: Decisões: uma breve história da democracia e do totalitarismo. Eu sou a Rose."
+          },
+          {
+           "t": 9.07,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 17.25,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Democracia e totalitarismo são, antes de tudo, arquiteturas de informação."
+          },
+          {
+           "t": 23.16,
+           "scene": 1,
+           "who": "Peter",
+           "text": "A democracia distribui o fluxo, aceita conversa e autocorreção; o totalitarismo concentra tudo num centro que quer saber de tudo e decidir tudo, e historicamente esbarrou nos limites da tecnologia para vigiar e processar. A IA, sugere Harari, pode remover esse limite."
+          },
+          {
+           "t": 42.41,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Democracia é rede que se corrige; totalitarismo é rede que concentra. A tecnologia muda o que cada uma consegue fazer."
+          },
+          {
+           "t": 51.34,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Observe onde as decisões da sua organização são tomadas."
+          },
+          {
+           "t": 56.01,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Quantas vozes entram antes, e quantas só obedecem depois?"
+          },
+          {
+           "t": 60.76,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Você prefere uma rede que acerta devagar e se corrige, ou uma que decide rápido e nunca admite erro?"
+          },
+          {
+           "t": 68.45,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, os novos membros: como computadores diferem da imprensa. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 5 of Nexus, by Yuval Noah Harari: Decisions: A Brief History of Democracy and Totalitarianism. I'm Rose."
+          },
+          {
+           "t": 7.49,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 15.59,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Democracy and totalitarianism are, above all, information architectures."
+          },
+          {
+           "t": 20.67,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Democracy distributes the flow, accepts conversation and self-correction; totalitarianism concentrates everything in a center that wants to know everything and decide everything, and historically hit technology's limits for surveilling and processing. AI, Harari suggests, can remove that limit."
+          },
+          {
+           "t": 39.22,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Democracy is a network that corrects itself; totalitarianism is a network that concentrates. Technology changes what each can do."
+          },
+          {
+           "t": 47.74,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Observe where your organization's decisions are made."
+          },
+          {
+           "t": 51.67,
+           "scene": 3,
+           "who": "Rose",
+           "text": "How many voices enter beforehand, and how many only obey afterwards?"
+          },
+          {
+           "t": 56.5,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Do you prefer a network that gets it right slowly and corrects itself, or one that decides fast and never admits error?"
+          },
+          {
+           "t": 64.42,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: The New Members: How Computers Differ from Printing Presses. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 5 de Nexus, de Yuval Noah Harari: Decisiones: una breve historia de la democracia y el totalitarismo. Soy Rose."
+          },
+          {
+           "t": 8.47,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 15.92,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Democracia y totalitarismo son, ante todo, arquitecturas de información."
+          },
+          {
+           "t": 21.31,
+           "scene": 1,
+           "who": "Peter",
+           "text": "La democracia distribuye el flujo, acepta conversación y autocorrección; el totalitarismo concentra todo en un centro que quiere saberlo todo y decidirlo todo, e históricamente chocó con los límites de la tecnología para vigilar y procesar. La IA, sugiere Harari, puede remover ese límite."
+          },
+          {
+           "t": 40.62,
+           "scene": 2,
+           "who": "Rose",
+           "text": "La democracia es una red que se corrige; el totalitarismo es una red que concentra. La tecnología cambia lo que cada una puede hacer."
+          },
+          {
+           "t": 49.93,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Observa dónde se toman las decisiones de tu organización."
+          },
+          {
+           "t": 54.36,
+           "scene": 3,
+           "who": "Rose",
+           "text": "¿cuántas voces entran antes, y cuántas solo obedecen después?"
+          },
+          {
+           "t": 59.04,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Prefieres una red que acierta despacio y se corrige, o una que decide rápido y nunca admite error?"
+          },
+          {
+           "t": 66.16,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, los nuevos miembros: cómo las computadoras difieren de la imprenta. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "nexus-cap-06",
+        "book": 50,
+        "chapter": 6,
+        "title": {
+         "pt": "Os novos membros: como computadores diferem da imprensa",
+         "en": "The New Members: How Computers Differ from Printing Presses",
+         "es": "Los nuevos miembros: cómo las computadoras difieren de la imprenta"
+        },
+        "duration": {
+         "pt": "1:08",
+         "en": "1:01",
+         "es": "1:06"
+        },
+        "durationSecs": {
+         "pt": 67.6,
+         "en": 61.44,
+         "es": 65.76
+        },
+        "src": {
+         "pt": "assets/videocast/nexus-cap-06-pt.mp3",
+         "en": "assets/videocast/nexus-cap-06-en.mp3",
+         "es": "assets/videocast/nexus-cap-06-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Nexus",
+             "en": "Nexus",
+             "es": "Nexus"
+            },
+            "sub": {
+             "pt": "Nexus",
+             "en": "Nexus",
+             "es": "Nexus"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 6",
+             "en": "Chapter 6",
+             "es": "Capítulo 6"
+            },
+            "sub": {
+             "pt": "Os novos membros: como computadores diferem da imprensa",
+             "en": "The New Members: How Computers Differ from Printing Presses",
+             "es": "Los nuevos miembros: cómo las computadoras difieren de la…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Yuval Noah Harari",
+             "en": "Yuval Noah Harari",
+             "es": "Yuval Noah Harari"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 6 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 6 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 6 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A imprensa distribuía o que",
+             "en": "The printing press distributed what",
+             "es": "La imprenta distribuía lo que"
+            },
+            "sub": {
+             "pt": "humanos escreviam; computadores decidem, criam e agem",
+             "en": "humans wrote; computers decide, create and act",
+             "es": "los humanos escribían; las computadoras deciden, crean y actúan"
+            }
+           },
+           {
+            "label": {
+             "pt": "Pela primeira vez, a rede",
+             "en": "For the first time, the",
+             "es": "Por primera vez, la red"
+            },
+            "sub": {
+             "pt": "de informação tem membros não humanos que tomam decisões, geram…",
+             "en": "information network has non-human members that make decisions,…",
+             "es": "de información tiene miembros no humanos que toman decisiones,…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Os novos membros: como computadores…",
+             "en": "The New Members: How Computers Differ…",
+             "es": "Los nuevos miembros: cómo las…"
+            },
+            "sub": {
+             "pt": "IA não é uma ferramenta a mais na rede: é um membro novo dela, com…",
+             "en": "AI is not one more tool in the network: it is a new member of it,…",
+             "es": "La IA no es una herramienta más en la red: es un miembro nuevo de…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 6 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 6 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 6 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "IA não é uma ferramenta a mais na rede: é um membro novo dela, com poder de decisão e de criação.",
+             "en": "AI is not one more tool in the network: it is a new member of it, with power to decide and create.",
+             "es": "La IA no es una herramienta más en la red: es un miembro nuevo de ella, con poder de decisión y de creación."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 6 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 6 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 6 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Liste as decisões que algoritmos já tomam por você hoje — o que você vê, compra, lê e em quem vota.",
+             "en": "List the decisions algorithms already make for you today — what you see, buy, read and who you vote for.",
+             "es": "Lista las decisiones que los algoritmos ya toman por ti hoy: qué ves, compras, lees y por quién votas."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 6 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 6 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 6 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Qual decisão importante da sua vida você já delegou a um sistema sem perceber?",
+             "en": "Which important decision in your life have you already delegated to a system without noticing?",
+             "es": "¿Qué decisión importante de tu vida ya delegaste a un sistema sin notarlo?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Implacável: a rede está sempre ligada",
+             "en": "Relentless: The Network Is Always On",
+             "es": "Implacable: la red está siempre encendida"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 6 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 6 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 6 · Yuval Noah Harari"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 6 de Nexus, de Yuval Noah Harari: Os novos membros: como computadores diferem da imprensa. Eu sou a Rose."
+          },
+          {
+           "t": 8.63,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 16.78,
+           "scene": 1,
+           "who": "Rose",
+           "text": "A imprensa distribuía o que humanos escreviam; computadores decidem, criam e agem."
+          },
+          {
+           "t": 23.22,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Pela primeira vez, a rede de informação tem membros não humanos que tomam decisões, geram histórias e perseguem objetivos próprios, como no episódio do algoritmo de recomendação que aprendeu a maximizar engajamento promovendo indignação."
+          },
+          {
+           "t": 40.27,
+           "scene": 2,
+           "who": "Rose",
+           "text": "IA não é uma ferramenta a mais na rede: é um membro novo dela, com poder de decisão e de criação."
+          },
+          {
+           "t": 47.74,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Liste as decisões que algoritmos já tomam por você hoje."
+          },
+          {
+           "t": 52.4,
+           "scene": 3,
+           "who": "Rose",
+           "text": "O que você vê, compra, lê e em quem vota."
+          },
+          {
+           "t": 56.03,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Qual decisão importante da sua vida você já delegou a um sistema sem perceber?"
+          },
+          {
+           "t": 62.19,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, implacável: a rede está sempre ligada. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 6 of Nexus, by Yuval Noah Harari: The New Members: How Computers Differ from Printing Presses. I'm Rose."
+          },
+          {
+           "t": 7.44,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 15.48,
+           "scene": 1,
+           "who": "Rose",
+           "text": "The printing press distributed what humans wrote; computers decide, create and act."
+          },
+          {
+           "t": 21.18,
+           "scene": 1,
+           "who": "Peter",
+           "text": "For the first time, the information network has non-human members that make decisions, generate stories and pursue their own goals, as in the episode of the recommendation algorithm that learned to maximize engagement by promoting outrage."
+          },
+          {
+           "t": 36.24,
+           "scene": 2,
+           "who": "Rose",
+           "text": "AI is not one more tool in the network: it is a new member of it, with power to decide and create."
+          },
+          {
+           "t": 42.84,
+           "scene": 3,
+           "who": "Peter",
+           "text": "List the decisions algorithms already make for you today."
+          },
+          {
+           "t": 46.98,
+           "scene": 3,
+           "who": "Rose",
+           "text": "What you see, buy, read and who you vote for."
+          },
+          {
+           "t": 50.4,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Which important decision in your life have you already delegated to a system without noticing?"
+          },
+          {
+           "t": 56.76,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Relentless: The Network Is Always On. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 6 de Nexus, de Yuval Noah Harari: Los nuevos miembros: cómo las computadoras difieren de la imprenta. Soy Rose."
+          },
+          {
+           "t": 8.34,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 15.67,
+           "scene": 1,
+           "who": "Rose",
+           "text": "La imprenta distribuía lo que los humanos escribían; las computadoras deciden, crean y actúan."
+          },
+          {
+           "t": 22.36,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Por primera vez, la red de información tiene miembros no humanos que toman decisiones, generan historias y persiguen objetivos propios, como en el episodio del algoritmo de recomendación que aprendió a maximizar el engagement promoviendo indignación."
+          },
+          {
+           "t": 38.91,
+           "scene": 2,
+           "who": "Rose",
+           "text": "La IA no es una herramienta más en la red: es un miembro nuevo de ella, con poder de decisión y de creación."
+          },
+          {
+           "t": 46.49,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Lista las decisiones que los algoritmos ya toman por ti hoy."
+          },
+          {
+           "t": 51.04,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Qué ves, compras, lees y por quién votas."
+          },
+          {
+           "t": 54.39,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Qué decisión importante de tu vida ya delegaste a un sistema sin notarlo?"
+          },
+          {
+           "t": 59.82,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, implacable: la red está siempre encendida. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "nexus-cap-07",
+        "book": 50,
+        "chapter": 7,
+        "title": {
+         "pt": "Implacável: a rede está sempre ligada",
+         "en": "Relentless: The Network Is Always On",
+         "es": "Implacable: la red está siempre encendida"
+        },
+        "duration": {
+         "pt": "0:59",
+         "en": "0:56",
+         "es": "1:02"
+        },
+        "durationSecs": {
+         "pt": 58.88,
+         "en": 55.88,
+         "es": 61.96
+        },
+        "src": {
+         "pt": "assets/videocast/nexus-cap-07-pt.mp3",
+         "en": "assets/videocast/nexus-cap-07-en.mp3",
+         "es": "assets/videocast/nexus-cap-07-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Nexus",
+             "en": "Nexus",
+             "es": "Nexus"
+            },
+            "sub": {
+             "pt": "Nexus",
+             "en": "Nexus",
+             "es": "Nexus"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 7",
+             "en": "Chapter 7",
+             "es": "Capítulo 7"
+            },
+            "sub": {
+             "pt": "Implacável: a rede está sempre ligada",
+             "en": "Relentless: The Network Is Always On",
+             "es": "Implacable: la red está siempre encendida"
+            }
+           },
+           {
+            "label": {
+             "pt": "Yuval Noah Harari",
+             "en": "Yuval Noah Harari",
+             "es": "Yuval Noah Harari"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 7 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 7 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 7 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Computadores não dormem, não esquecem",
+             "en": "Computers do not sleep, do",
+             "es": "Las computadoras no duermen, no"
+            },
+            "sub": {
+             "pt": "e não precisam de pausa: a rede inorgânica opera sem parar,…",
+             "en": "not forget and need no pause: the inorganic network operates…",
+             "es": "olvidan y no necesitan pausa: la red inorgánica opera sin parar,…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Essa constância muda intimidade, atenção",
+             "en": "That constancy changes intimacy,…",
+             "es": "Esa constancia cambia la intimidad,"
+            },
+            "sub": {
+             "pt": "e poder — não há mais fora da rede, nem horário em que ela descanse…",
+             "en": "and power — there is no longer an outside of the network, nor an…",
+             "es": "la atención y el poder: ya no hay un fuera de la red, ni un horario…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Implacável: a rede está sempre ligada",
+             "en": "Relentless: The Network Is Always On",
+             "es": "Implacable: la red está siempre…"
+            },
+            "sub": {
+             "pt": "Uma rede que nunca dorme nunca nos deixa descansar dela — atenção…",
+             "en": "A network that never sleeps never lets us rest from it — attention…",
+             "es": "Una red que nunca duerme nunca nos deja descansar de ella: la…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 7 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 7 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 7 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Uma rede que nunca dorme nunca nos deixa descansar dela — atenção vira o recurso disputado.",
+             "en": "A network that never sleeps never lets us rest from it — attention becomes the disputed resource.",
+             "es": "Una red que nunca duerme nunca nos deja descansar de ella: la atención se vuelve el recurso disputado."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 7 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 7 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 7 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Defina um período diário fora da rede e trate-o como compromisso, não como sobra de tempo.",
+             "en": "Define a daily period off the network and treat it as a commitment, not leftover time.",
+             "es": "Define un período diario fuera de la red y trátalo como compromiso, no como sobra de tiempo."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 7 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 7 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 7 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Quando foi a última vez que você ficou horas sem ser alcançável — e como se sentiu?",
+             "en": "When was the last time you spent hours unreachable — and how did you feel?",
+             "es": "¿Cuándo fue la última vez que estuviste horas sin ser alcanzable, y cómo te sentiste?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Falível: a rede erra com frequência",
+             "en": "Fallible: The Network Is Often Wrong",
+             "es": "Falible: la red erra con frecuencia"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 7 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 7 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 7 · Yuval Noah Harari"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 7 de Nexus, de Yuval Noah Harari: Implacável: a rede está sempre ligada. Eu sou a Rose."
+          },
+          {
+           "t": 7.03,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 14.77,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Computadores não dormem, não esquecem e não precisam de pausa: a rede inorgânica opera sem parar, conectando bilhões de pessoas e máquinas em tempo real."
+          },
+          {
+           "t": 25.5,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Essa constância muda intimidade, atenção e poder, não há mais fora da rede, nem horário em que ela descanse de nós."
+          },
+          {
+           "t": 33.77,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Uma rede que nunca dorme nunca nos deixa descansar dela, atenção vira o recurso disputado."
+          },
+          {
+           "t": 40.4,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Defina um período diário fora da rede e trate-o como compromisso."
+          },
+          {
+           "t": 45.41,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Não como sobra de tempo."
+          },
+          {
+           "t": 47.75,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Quando foi a última vez que você ficou horas sem ser alcançável, e como se sentiu?"
+          },
+          {
+           "t": 53.87,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, falível: a rede erra com frequência. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 7 of Nexus, by Yuval Noah Harari: Relentless: The Network Is Always On. I'm Rose."
+          },
+          {
+           "t": 6.09,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 14.18,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Computers do not sleep, do not forget and need no pause: the inorganic network operates nonstop, connecting billions of people and machines in real time."
+          },
+          {
+           "t": 24.14,
+           "scene": 1,
+           "who": "Peter",
+           "text": "That constancy changes intimacy, attention and power, there is no longer an outside of the network, nor an hour when it rests from us."
+          },
+          {
+           "t": 32.95,
+           "scene": 2,
+           "who": "Rose",
+           "text": "A network that never sleeps never lets us rest from it, attention becomes the disputed resource."
+          },
+          {
+           "t": 39.47,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Define a daily period off the network and treat it as a commitment."
+          },
+          {
+           "t": 44.23,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Not leftover time."
+          },
+          {
+           "t": 46.04,
+           "scene": 4,
+           "who": "Peter",
+           "text": "When was the last time you spent hours unreachable, and how did you feel?"
+          },
+          {
+           "t": 51.17,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Fallible: The Network Is Often Wrong. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 7 de Nexus, de Yuval Noah Harari: Implacable: la red está siempre encendida. Soy Rose."
+          },
+          {
+           "t": 6.91,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 14.41,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Las computadoras no duermen, no olvidan y no necesitan pausa: la red inorgánica opera sin parar, conectando a miles de millones de personas y máquinas en tiempo real."
+          },
+          {
+           "t": 25.91,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Esa constancia cambia la intimidad, la atención y el poder: ya no hay un fuera de la red, ni un horario en que descanse de nosotros."
+          },
+          {
+           "t": 35.21,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Una red que nunca duerme nunca nos deja descansar de ella: la atención se vuelve el recurso disputado."
+          },
+          {
+           "t": 42.58,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Define un período diario fuera de la red y trátalo como compromiso."
+          },
+          {
+           "t": 47.68,
+           "scene": 3,
+           "who": "Rose",
+           "text": "No como sobra de tiempo."
+          },
+          {
+           "t": 50.01,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Cuándo fue la última vez que estuviste horas sin ser alcanzable, y cómo te sentiste?"
+          },
+          {
+           "t": 56.27,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, falible: la red erra con frecuencia. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "nexus-cap-08",
+        "book": 50,
+        "chapter": 8,
+        "title": {
+         "pt": "Falível: a rede erra com frequência",
+         "en": "Fallible: The Network Is Often Wrong",
+         "es": "Falible: la red erra con frecuencia"
+        },
+        "duration": {
+         "pt": "1:04",
+         "en": "0:57",
+         "es": "1:05"
+        },
+        "durationSecs": {
+         "pt": 64.4,
+         "en": 57.2,
+         "es": 64.56
+        },
+        "src": {
+         "pt": "assets/videocast/nexus-cap-08-pt.mp3",
+         "en": "assets/videocast/nexus-cap-08-en.mp3",
+         "es": "assets/videocast/nexus-cap-08-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Nexus",
+             "en": "Nexus",
+             "es": "Nexus"
+            },
+            "sub": {
+             "pt": "Nexus",
+             "en": "Nexus",
+             "es": "Nexus"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 8",
+             "en": "Chapter 8",
+             "es": "Capítulo 8"
+            },
+            "sub": {
+             "pt": "Falível: a rede erra com frequência",
+             "en": "Fallible: The Network Is Often Wrong",
+             "es": "Falible: la red erra con frecuencia"
+            }
+           },
+           {
+            "label": {
+             "pt": "Yuval Noah Harari",
+             "en": "Yuval Noah Harari",
+             "es": "Yuval Noah Harari"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 8 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 8 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 8 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A rede inorgânica também erra:",
+             "en": "The inorganic network also errs:",
+             "es": "La red inorgánica también erra:"
+            },
+            "sub": {
+             "pt": "vieses nos dados, objetivos mal especificados, alucinações e…",
+             "en": "biases in data, poorly specified goals, hallucinations and opaque…",
+             "es": "sesgos en los datos, objetivos mal especificados, alucinaciones y…"
+            }
+           },
+           {
+            "label": {
+             "pt": "O capítulo alerta para o",
+             "en": "The chapter warns about the",
+             "es": "El capítulo alerta sobre el"
+            },
+            "sub": {
+             "pt": "problema do alinhamento em versão prática: um sistema pode perseguir…",
+             "en": "alignment problem in practical form: a system can faithfully pursue…",
+             "es": "problema de la alineación en versión práctica: un sistema puede…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Falível: a rede erra com frequência",
+             "en": "Fallible: The Network Is Often Wrong",
+             "es": "Falible: la red erra con frecuencia"
+            },
+            "sub": {
+             "pt": "O risco não é só a máquina desobedecer: é ela obedecer perfeitamente…",
+             "en": "The risk is not only the machine disobeying: it is obeying the wrong…",
+             "es": "El riesgo no es solo que la máquina desobedezca: es que obedezca…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 8 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 8 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 8 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "O risco não é só a máquina desobedecer: é ela obedecer perfeitamente à meta errada, em escala.",
+             "en": "The risk is not only the machine disobeying: it is obeying the wrong goal perfectly, at scale.",
+             "es": "El riesgo no es solo que la máquina desobedezca: es que obedezca perfectamente la meta equivocada, a escala."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 8 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 8 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 8 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Ao usar IA no trabalho, defina a meta com cuidado e confira a saída como conferiria a de um estagiário…",
+             "en": "When using AI at work, define the goal carefully and check the output as you would a brilliant, hasty…",
+             "es": "Al usar IA en el trabajo, define la meta con cuidado y verifica la salida como verificarías la de un pasante…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 8 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 8 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 8 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Qual meta você persegue hoje que, atingida ao pé da letra, poderia sair pela culatra?",
+             "en": "Which goal do you pursue today that, achieved to the letter, could backfire?",
+             "es": "¿Qué meta persigues hoy que, alcanzada al pie de la letra, podría salir por la culata?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Democracias: ainda conseguimos conversar?",
+             "en": "Democracies: Can We Still Have a Conversation?",
+             "es": "Democracias: ¿aún conseguimos conversar?"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 8 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 8 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 8 · Yuval Noah Harari"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 8 de Nexus, de Yuval Noah Harari: Falível: a rede erra com frequência. Eu sou a Rose."
+          },
+          {
+           "t": 7.18,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 15.24,
+           "scene": 1,
+           "who": "Rose",
+           "text": "A rede inorgânica também erra: vieses nos dados, objetivos mal especificados, alucinações e decisões opacas em escala."
+          },
+          {
+           "t": 24.04,
+           "scene": 1,
+           "who": "Peter",
+           "text": "O capítulo alerta para o problema do alinhamento em versão prática: um sistema pode perseguir fielmente a meta errada e causar dano enorme sem nunca desobedecer."
+          },
+          {
+           "t": 35.76,
+           "scene": 2,
+           "who": "Rose",
+           "text": "O risco não é só a máquina desobedecer: é ela obedecer perfeitamente à meta errada, em escala."
+          },
+          {
+           "t": 42.93,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Ao usar IA no trabalho, defina a meta com cuidado e confira a saída como conferiria a de um estagiário brilhante e apressado."
+          },
+          {
+           "t": 52.21,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Qual meta você persegue hoje que, atingida ao pé da letra, poderia sair pela culatra?"
+          },
+          {
+           "t": 58.78,
+           "scene": 4,
+           "who": "Peter",
+           "text": "No próximo capítulo, democracias: ainda conseguimos conversar?. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 8 of Nexus, by Yuval Noah Harari: Fallible: The Network Is Often Wrong. I'm Rose."
+          },
+          {
+           "t": 6.07,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 14.12,
+           "scene": 1,
+           "who": "Rose",
+           "text": "The inorganic network also errs: biases in data, poorly specified goals, hallucinations and opaque decisions at scale."
+          },
+          {
+           "t": 21.93,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The chapter warns about the alignment problem in practical form: a system can faithfully pursue the wrong goal and cause enormous harm without ever disobeying."
+          },
+          {
+           "t": 32.21,
+           "scene": 2,
+           "who": "Rose",
+           "text": "The risk is not only the machine disobeying: it is obeying the wrong goal perfectly, at scale."
+          },
+          {
+           "t": 38.57,
+           "scene": 3,
+           "who": "Peter",
+           "text": "When using AI at work, define the goal carefully and check the output as you would a brilliant."
+          },
+          {
+           "t": 45.0,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Hasty intern's."
+          },
+          {
+           "t": 46.63,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Which goal do you pursue today that, achieved to the letter, could backfire?"
+          },
+          {
+           "t": 51.91,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Democracies: Can We Still Have a Conversation?. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 8 de Nexus, de Yuval Noah Harari: Falible: la red erra con frecuencia. Soy Rose."
+          },
+          {
+           "t": 6.55,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 14.08,
+           "scene": 1,
+           "who": "Rose",
+           "text": "La red inorgánica también erra: sesgos en los datos, objetivos mal especificados, alucinaciones y decisiones opacas a escala."
+          },
+          {
+           "t": 22.97,
+           "scene": 1,
+           "who": "Peter",
+           "text": "El capítulo alerta sobre el problema de la alineación en versión práctica: un sistema puede perseguir fielmente la meta equivocada y causar un daño enorme sin nunca desobedecer."
+          },
+          {
+           "t": 35.23,
+           "scene": 2,
+           "who": "Rose",
+           "text": "El riesgo no es solo que la máquina desobedezca: es que obedezca perfectamente la meta equivocada, a escala."
+          },
+          {
+           "t": 43.02,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Al usar IA en el trabajo, define la meta con cuidado y verifica la salida como verificarías la de un pasante brillante y apurado."
+          },
+          {
+           "t": 52.17,
+           "scene": 3,
+           "who": "Rose",
+           "text": "¿Qué meta persigues hoy que, alcanzada al pie de la letra, podría salir por la culata?"
+          },
+          {
+           "t": 58.53,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En el próximo capítulo, democracias: ¿aún conseguimos conversar?. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "nexus-cap-09",
+        "book": 50,
+        "chapter": 9,
+        "title": {
+         "pt": "Democracias: ainda conseguimos conversar?",
+         "en": "Democracies: Can We Still Have a Conversation?",
+         "es": "Democracias: ¿aún conseguimos conversar?"
+        },
+        "duration": {
+         "pt": "1:07",
+         "en": "1:02",
+         "es": "1:07"
+        },
+        "durationSecs": {
+         "pt": 66.6,
+         "en": 61.72,
+         "es": 67.2
+        },
+        "src": {
+         "pt": "assets/videocast/nexus-cap-09-pt.mp3",
+         "en": "assets/videocast/nexus-cap-09-en.mp3",
+         "es": "assets/videocast/nexus-cap-09-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Nexus",
+             "en": "Nexus",
+             "es": "Nexus"
+            },
+            "sub": {
+             "pt": "Nexus",
+             "en": "Nexus",
+             "es": "Nexus"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 9",
+             "en": "Chapter 9",
+             "es": "Capítulo 9"
+            },
+            "sub": {
+             "pt": "Democracias: ainda conseguimos conversar?",
+             "en": "Democracies: Can We Still Have a Conversation?",
+             "es": "Democracias: ¿aún conseguimos conversar?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Yuval Noah Harari",
+             "en": "Yuval Noah Harari",
+             "es": "Yuval Noah Harari"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 9 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 9 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 9 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Democracia depende de conversa pública",
+             "en": "Democracy depends on public conversation",
+             "es": "La democracia depende de una"
+            },
+            "sub": {
+             "pt": "com alguma base comum de fatos",
+             "en": "with some common ground of facts",
+             "es": "conversación pública con alguna base común de hechos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Quando algoritmos decidem o que",
+             "en": "When algorithms decide what each",
+             "es": "Cuando los algoritmos deciden qué"
+            },
+            "sub": {
+             "pt": "cada cidadão vê, e IA gera conteúdo infinito e personalizado, a…",
+             "en": "citizen sees, and AI generates infinite, personalized content,…",
+             "es": "ve cada ciudadano, y la IA genera contenido infinito y…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Harari defende instituições de…",
+             "en": "Harari defends self-correcting…",
+             "es": "Harari defiende las instituciones de"
+            },
+            "sub": {
+             "pt": "— imprensa livre, ciência, tribunais — como a defesa central, e…",
+             "en": "free press, science, courts — as the central defense, and…",
+             "es": "autocorrección, prensa libre, ciencia, tribunales, como la defensa…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 9 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 9 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 9 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Sem conversa comum e instituições que se corrigem, a democracia vira arquipélago de bolhas.",
+             "en": "Without common conversation and self-correcting institutions, democracy becomes an archipelago of bubbles.",
+             "es": "Sin conversación común e instituciones que se corrijan, la democracia se vuelve un archipiélago de burbujas."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 9 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 9 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 9 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Consuma deliberadamente uma fonte de notícias fora da sua bolha por semana — e leia até o fim antes de julgar.",
+             "en": "Deliberately consume one news source outside your bubble per week — and read to the end before judging.",
+             "es": "Consume deliberadamente una fuente de noticias fuera de tu burbuja por semana, y lee hasta el final antes de…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 9 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 9 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 9 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Com quem você discorda politicamente e ainda consegue conversar de verdade?",
+             "en": "With whom do you politically disagree and still manage a real conversation?",
+             "es": "¿Con quién discrepas políticamente y aún consigues conversar de verdad?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Totalitarismo: todo o poder aos algoritmos?",
+             "en": "Totalitarianism: All Power to the Algorithms?",
+             "es": "Totalitarismo: ¿todo el poder a los algoritmos?"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 9 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 9 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 9 · Yuval Noah Harari"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 9 de Nexus, de Yuval Noah Harari: Democracias: ainda conseguimos conversar?. Eu sou a Rose."
+          },
+          {
+           "t": 7.44,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 15.34,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Democracia depende de conversa pública com alguma base comum de fatos."
+          },
+          {
+           "t": 20.78,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Quando algoritmos decidem o que cada cidadão vê, e IA gera conteúdo infinito e personalizado, a conversa comum fragmenta. Harari defende instituições de autocorreção, imprensa livre, ciência, tribunais, como a defesa central, e regras de transparência para os algoritmos."
+          },
+          {
+           "t": 39.57,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Sem conversa comum e instituições que se corrigem, a democracia vira arquipélago de bolhas."
+          },
+          {
+           "t": 46.41,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Consuma deliberadamente uma fonte de notícias fora da sua bolha por semana."
+          },
+          {
+           "t": 52.19,
+           "scene": 3,
+           "who": "Rose",
+           "text": "E leia até o fim antes de julgar."
+          },
+          {
+           "t": 55.18,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Com quem você discorda politicamente e ainda consegue conversar de verdade?"
+          },
+          {
+           "t": 60.96,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, totalitarismo: todo o poder aos algoritmos?. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 9 of Nexus, by Yuval Noah Harari: Democracies: Can We Still Have a Conversation?. I'm Rose."
+          },
+          {
+           "t": 6.7,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 14.78,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Democracy depends on public conversation with some common ground of facts."
+          },
+          {
+           "t": 19.97,
+           "scene": 1,
+           "who": "Peter",
+           "text": "When algorithms decide what each citizen sees, and AI generates infinite, personalized content, common conversation fragments. Harari defends self-correcting institutions, free press, science, courts, as the central defense, and transparency rules for algorithms."
+          },
+          {
+           "t": 36.56,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Without common conversation and self-correcting institutions, democracy becomes an archipelago of bubbles."
+          },
+          {
+           "t": 43.68,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Deliberately consume one news source outside your bubble per week."
+          },
+          {
+           "t": 48.39,
+           "scene": 3,
+           "who": "Rose",
+           "text": "And read to the end before judging."
+          },
+          {
+           "t": 51.22,
+           "scene": 4,
+           "who": "Peter",
+           "text": "With whom do you politically disagree and still manage a real conversation?"
+          },
+          {
+           "t": 56.47,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Totalitarianism: All Power to the Algorithms?. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 9 de Nexus, de Yuval Noah Harari: Democracias: ¿aún conseguimos conversar?. Soy Rose."
+          },
+          {
+           "t": 6.66,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 13.96,
+           "scene": 1,
+           "who": "Rose",
+           "text": "La democracia depende de una conversación pública con alguna base común de hechos."
+          },
+          {
+           "t": 19.86,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Cuando los algoritmos deciden qué ve cada ciudadano, y la IA genera contenido infinito y personalizado, la conversación común se fragmenta. Harari defiende las instituciones de autocorrección, prensa libre, ciencia, tribunales, como la defensa central, y reglas de transparencia para los algoritmos."
+          },
+          {
+           "t": 39.41,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Sin conversación común e instituciones que se corrijan, la democracia se vuelve un archipiélago de burbujas."
+          },
+          {
+           "t": 46.96,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Consume deliberadamente una fuente de noticias fuera de tu burbuja por semana."
+          },
+          {
+           "t": 52.62,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Y lee hasta el final antes de juzgar."
+          },
+          {
+           "t": 55.7,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Con quién discrepas políticamente y aún consigues conversar de verdad?"
+          },
+          {
+           "t": 60.91,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, totalitarismo: ¿todo el poder a los algoritmos?. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "nexus-cap-10",
+        "book": 50,
+        "chapter": 10,
+        "title": {
+         "pt": "Totalitarismo: todo o poder aos algoritmos?",
+         "en": "Totalitarianism: All Power to the Algorithms?",
+         "es": "Totalitarismo: ¿todo el poder a los algoritmos?"
+        },
+        "duration": {
+         "pt": "1:06",
+         "en": "1:01",
+         "es": "1:07"
+        },
+        "durationSecs": {
+         "pt": 66.28,
+         "en": 61.04,
+         "es": 66.72
+        },
+        "src": {
+         "pt": "assets/videocast/nexus-cap-10-pt.mp3",
+         "en": "assets/videocast/nexus-cap-10-en.mp3",
+         "es": "assets/videocast/nexus-cap-10-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Nexus",
+             "en": "Nexus",
+             "es": "Nexus"
+            },
+            "sub": {
+             "pt": "Nexus",
+             "en": "Nexus",
+             "es": "Nexus"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 10",
+             "en": "Chapter 10",
+             "es": "Capítulo 10"
+            },
+            "sub": {
+             "pt": "Totalitarismo: todo o poder aos algoritmos?",
+             "en": "Totalitarianism: All Power to the Algorithms?",
+             "es": "Totalitarismo: ¿todo el poder a los algoritmos?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Yuval Noah Harari",
+             "en": "Yuval Noah Harari",
+             "es": "Yuval Noah Harari"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 10 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 10 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 10 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "O totalitarismo clássico queria vigiar",
+             "en": "Classic totalitarianism wanted to…",
+             "es": "El totalitarismo clásico quería vigilar"
+            },
+            "sub": {
+             "pt": "todos, mas faltava tecnologia para processar tudo",
+             "en": "everyone, but lacked technology to process everything",
+             "es": "a todos, pero faltaba tecnología para procesarlo todo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Sensores, dados e IA podem",
+             "en": "Sensors, data and AI can",
+             "es": "Sensores, datos e IA pueden"
+            },
+            "sub": {
+             "pt": "finalmente entregar vigilância total e decisão centralizada —…",
+             "en": "finally deliver total surveillance and centralized decision —…",
+             "es": "finalmente entregar vigilancia total y decisión centralizada,…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Harari pergunta se regimes assim",
+             "en": "Harari asks whether such regimes",
+             "es": "Harari pregunta si regímenes así"
+            },
+            "sub": {
+             "pt": "seriam estáveis e o que sobra de liberdade quando o Estado conhece…",
+             "en": "would be stable and what freedom remains when the State knows you…",
+             "es": "serían estables y qué queda de libertad cuando el Estado te conoce…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 10 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 10 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 10 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "A tecnologia pode remover o limite que historicamente conteve o totalitarismo: a incapacidade de vigiar tudo.",
+             "en": "Technology can remove the limit that historically contained totalitarianism: the inability to surveil…",
+             "es": "La tecnología puede remover el límite que históricamente contuvo al totalitarismo: la incapacidad de…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 10 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 10 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 10 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Revise as permissões dos seus aplicativos e desligue o que coleta dado sem necessidade clara.",
+             "en": "Review your apps' permissions and turn off whatever collects data without clear need.",
+             "es": "Revisa los permisos de tus aplicaciones y apaga lo que recolecta datos sin necesidad clara."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 10 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 10 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 10 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Quanta privacidade você trocaria por conveniência — e quem decide esse preço por você?",
+             "en": "How much privacy would you trade for convenience — and who decides that price for you?",
+             "es": "¿Cuánta privacidad cambiarías por conveniencia, y quién decide ese precio por ti?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Cortina de silício: império global ou divisão global?",
+             "en": "Silicon Curtain: Global Empire or Global Split?",
+             "es": "Cortina de silicio: ¿imperio global o división global?"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 10 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 10 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 10 · Yuval Noah Harari"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 10 de Nexus, de Yuval Noah Harari: Totalitarismo: todo o poder aos algoritmos?. Eu sou a Rose."
+          },
+          {
+           "t": 7.49,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 15.24,
+           "scene": 1,
+           "who": "Rose",
+           "text": "O totalitarismo clássico queria vigiar todos, mas faltava tecnologia para processar tudo."
+          },
+          {
+           "t": 21.81,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Sensores, dados e IA podem finalmente entregar vigilância total e decisão centralizada, inclusive sobre o corpo e as emoções. Harari pergunta se regimes assim seriam estáveis e o que sobra de liberdade quando o Estado conhece você melhor que você mesmo."
+          },
+          {
+           "t": 39.06,
+           "scene": 2,
+           "who": "Rose",
+           "text": "A tecnologia pode remover o limite que historicamente conteve o totalitarismo: a incapacidade de vigiar tudo."
+          },
+          {
+           "t": 46.94,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Revise as permissões dos seus aplicativos e desligue o que coleta dado sem necessidade clara."
+          },
+          {
+           "t": 53.78,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Quanta privacidade você trocaria por conveniência, e quem decide esse preço por você?"
+          },
+          {
+           "t": 60.09,
+           "scene": 4,
+           "who": "Peter",
+           "text": "No próximo capítulo, cortina de silício: império global ou divisão global?. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 10 of Nexus, by Yuval Noah Harari: Totalitarianism: All Power to the Algorithms?. I'm Rose."
+          },
+          {
+           "t": 6.63,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 14.63,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Classic totalitarianism wanted to surveil everyone, but lacked technology to process everything."
+          },
+          {
+           "t": 21.08,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Sensors, data and AI can finally deliver total surveillance and centralized decision, including over body and emotions. Harari asks whether such regimes would be stable and what freedom remains when the State knows you better than you know yourself."
+          },
+          {
+           "t": 36.67,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Technology can remove the limit that historically contained totalitarianism: the inability to surveil everything."
+          },
+          {
+           "t": 44.14,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Review your apps' permissions and turn off whatever collects data without clear need."
+          },
+          {
+           "t": 49.93,
+           "scene": 3,
+           "who": "Rose",
+           "text": "How much privacy would you trade for convenience, and who decides that price for you?"
+          },
+          {
+           "t": 55.72,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Next chapter: Silicon Curtain: Global Empire or Global Split?. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 10 de Nexus, de Yuval Noah Harari: Totalitarismo: ¿todo el poder a los algoritmos?. Soy Rose."
+          },
+          {
+           "t": 7.39,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 14.91,
+           "scene": 1,
+           "who": "Rose",
+           "text": "El totalitarismo clásico quería vigilar a todos, pero faltaba tecnología para procesarlo todo."
+          },
+          {
+           "t": 21.79,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Sensores, datos e IA pueden finalmente entregar vigilancia total y decisión centralizada, incluso sobre el cuerpo y las emociones. Harari pregunta si regímenes así serían estables y qué queda de libertad cuando el Estado te conoce mejor que tú mismo."
+          },
+          {
+           "t": 38.77,
+           "scene": 2,
+           "who": "Rose",
+           "text": "La tecnología puede remover el límite que históricamente contuvo al totalitarismo: la incapacidad de vigilarlo todo."
+          },
+          {
+           "t": 47.07,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Revisa los permisos de tus aplicaciones y apaga lo que recolecta datos sin necesidad clara."
+          },
+          {
+           "t": 53.75,
+           "scene": 3,
+           "who": "Rose",
+           "text": "¿Cuánta privacidad cambiarías por conveniencia, y quién decide ese precio por ti?"
+          },
+          {
+           "t": 59.78,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En el próximo capítulo, cortina de silicio: ¿imperio global o división global?. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "nexus-cap-11",
+        "book": 50,
+        "chapter": 11,
+        "title": {
+         "pt": "Cortina de silício: império global ou divisão global?",
+         "en": "Silicon Curtain: Global Empire or Global Split?",
+         "es": "Cortina de silicio: ¿imperio global o división global?"
+        },
+        "duration": {
+         "pt": "1:11",
+         "en": "1:06",
+         "es": "1:11"
+        },
+        "durationSecs": {
+         "pt": 71.0,
+         "en": 66.44,
+         "es": 70.56
+        },
+        "src": {
+         "pt": "assets/videocast/nexus-cap-11-pt.mp3",
+         "en": "assets/videocast/nexus-cap-11-en.mp3",
+         "es": "assets/videocast/nexus-cap-11-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Nexus",
+             "en": "Nexus",
+             "es": "Nexus"
+            },
+            "sub": {
+             "pt": "Nexus",
+             "en": "Nexus",
+             "es": "Nexus"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 11",
+             "en": "Chapter 11",
+             "es": "Capítulo 11"
+            },
+            "sub": {
+             "pt": "Cortina de silício: império global ou divisão global?",
+             "en": "Silicon Curtain: Global Empire or Global Split?",
+             "es": "Cortina de silicio: ¿imperio global o división global?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Yuval Noah Harari",
+             "en": "Yuval Noah Harari",
+             "es": "Yuval Noah Harari"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 11 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 11 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 11 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "O fecho do livro olha",
+             "en": "The book's closing looks at",
+             "es": "El cierre del libro mira"
+            },
+            "sub": {
+             "pt": "para o mapa: se as redes de IA se dividirem entre blocos rivais,…",
+             "en": "the map: if AI networks split between rival blocs, a new curtain…",
+             "es": "el mapa: si las redes de IA se dividen entre bloques rivales, surge…"
+            }
+           },
+           {
+            "label": {
+             "pt": "A alternativa, um império global",
+             "en": "The alternative, a global information",
+             "es": "La alternativa, un imperio global"
+            },
+            "sub": {
+             "pt": "da informação, também concentra poder demais",
+             "en": "empire, also concentrates too much power",
+             "es": "de la información, también concentra demasiado poder"
+            }
+           },
+           {
+            "label": {
+             "pt": "Entre os dois extremos, Harari",
+             "en": "Between the two extremes, Harari",
+             "es": "Entre los dos extremos, Harari"
+            },
+            "sub": {
+             "pt": "defende escolhas conscientes, feitas agora, enquanto ainda são…",
+             "en": "defends conscious choices, made now, while they are still choices",
+             "es": "defiende elecciones conscientes, hechas ahora, mientras aún son…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 11 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 11 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 11 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "O futuro da rede global ainda é escolha: império único, blocos rivais ou regras comuns — decidimos pelo que…",
+             "en": "The global network's future is still a choice: single empire, rival blocs or common rules — we decide by…",
+             "es": "El futuro de la red global aún es elección: imperio único, bloques rivales o reglas comunes: decidimos por…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 11 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 11 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 11 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Ao adotar uma plataforma ou ferramenta de IA, pergunte de onde ela vem, quem a controla e o que acontece com…",
+             "en": "When adopting a platform or AI tool, ask where it comes from, who controls it and what happens to your data.",
+             "es": "Al adoptar una plataforma o herramienta de IA, pregunta de dónde viene, quién la controla y qué sucede con…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 11 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 11 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 11 · Yuval Noah Harari"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Você quer viver numa rede global única, em blocos separados ou em algo no meio — e por quê?",
+             "en": "Do you want to live in a single global network, in separate blocs or something in between — and why?",
+             "es": "¿Quieres vivir en una red global única, en bloques separados o en algo intermedio, y por qué?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Fim do livro",
+             "en": "End of the book",
+             "es": "Fin del libro"
+            },
+            "sub": {
+             "pt": "Nexus",
+             "en": "Nexus",
+             "es": "Nexus"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Nexus · Capítulo 11 · Yuval Noah Harari",
+           "en": "Nexus · Chapter 11 · Yuval Noah Harari",
+           "es": "Nexus · Capítulo 11 · Yuval Noah Harari"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 11 de Nexus, de Yuval Noah Harari: Cortina de silício: império global ou divisão global?. Eu sou a Rose."
+          },
+          {
+           "t": 8.18,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 15.97,
+           "scene": 1,
+           "who": "Rose",
+           "text": "O fecho do livro olha para o mapa: se as redes de IA se dividirem entre blocos rivais, surge uma nova cortina, de silício, separando impérios digitais com regras, valores e verdades diferentes."
+          },
+          {
+           "t": 29.38,
+           "scene": 1,
+           "who": "Peter",
+           "text": "A alternativa, um império global da informação, também concentra poder demais. Entre os dois extremos, Harari defende escolhas conscientes, feitas agora, enquanto ainda são escolhas."
+          },
+          {
+           "t": 42.08,
+           "scene": 2,
+           "who": "Rose",
+           "text": "O futuro da rede global ainda é escolha: império único, blocos rivais ou regras comuns, decidimos pelo que fazemos agora."
+          },
+          {
+           "t": 50.78,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Ao adotar uma plataforma ou ferramenta de IA."
+          },
+          {
+           "t": 54.51,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Pergunte de onde ela vem, quem a controla e o que acontece com seus dados."
+          },
+          {
+           "t": 60.14,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Você quer viver numa rede global única, em blocos separados ou em algo no meio, e por quê?"
+          },
+          {
+           "t": 66.81,
+           "scene": 4,
+           "who": "Rose",
+           "text": "E assim fecha o livro. Até o próximo livro do clube."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 11 of Nexus, by Yuval Noah Harari: Silicon Curtain: Global Empire or Global Split?. I'm Rose."
+          },
+          {
+           "t": 7.01,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 15.32,
+           "scene": 1,
+           "who": "Rose",
+           "text": "The book's closing looks at the map: if AI networks split between rival blocs, a new curtain arises, of silicon, separating digital empires with different rules, values and truths."
+          },
+          {
+           "t": 27.23,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The alternative, a global information empire, also concentrates too much power. Between the two extremes, Harari defends conscious choices, made now, while they are still choices."
+          },
+          {
+           "t": 39.08,
+           "scene": 2,
+           "who": "Rose",
+           "text": "The global network's future is still a choice: single empire, rival blocs or common rules, we decide by what we do now."
+          },
+          {
+           "t": 47.21,
+           "scene": 3,
+           "who": "Peter",
+           "text": "When adopting a platform or AI tool, ask where it comes from."
+          },
+          {
+           "t": 51.74,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Who controls it and what happens to your data."
+          },
+          {
+           "t": 55.34,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Do you want to live in a single global network, in separate blocs or something in between, and why?"
+          },
+          {
+           "t": 62.22,
+           "scene": 4,
+           "who": "Rose",
+           "text": "And that closes the book. See you at the next club book."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 11 de Nexus, de Yuval Noah Harari: Cortina de silicio: ¿imperio global o división global?. Soy Rose."
+          },
+          {
+           "t": 7.73,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 15.15,
+           "scene": 1,
+           "who": "Rose",
+           "text": "El cierre del libro mira el mapa: si las redes de IA se dividen entre bloques rivales, surge una nueva cortina, de silicio, separando imperios digitales con reglas, valores y verdades distintas."
+          },
+          {
+           "t": 28.31,
+           "scene": 1,
+           "who": "Peter",
+           "text": "La alternativa, un imperio global de la información, también concentra demasiado poder. Entre los dos extremos, Harari defiende elecciones conscientes, hechas ahora, mientras aún son elecciones."
+          },
+          {
+           "t": 41.48,
+           "scene": 2,
+           "who": "Rose",
+           "text": "El futuro de la red global aún es elección: imperio único, bloques rivales o reglas comunes: decidimos por lo que hacemos ahora."
+          },
+          {
+           "t": 50.43,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Al adoptar una plataforma o herramienta de IA."
+          },
+          {
+           "t": 54.13,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Pregunta de dónde viene, quién la controla y qué sucede con tus datos."
+          },
+          {
+           "t": 59.38,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Quieres vivir en una red global única, en bloques separados o en algo intermedio, y por qué?"
+          },
+          {
+           "t": 66.09,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Y así se cierra el libro. Hasta el próximo libro del club."
           }
          ]
         }
@@ -6352,6 +13729,7239 @@
         }
        },
        {
+        "id": "essencialismo-cap-02",
+        "book": 42,
+        "chapter": 2,
+        "title": {
+         "pt": "Escolha: o poder invencível de escolher",
+         "en": "Choose: The Invincible Power of Choice",
+         "es": "Elegir: el poder invencible de elegir"
+        },
+        "duration": {
+         "pt": "0:59",
+         "en": "0:55",
+         "es": "1:00"
+        },
+        "durationSecs": {
+         "pt": 59.4,
+         "en": 54.52,
+         "es": 60.04
+        },
+        "src": {
+         "pt": "assets/videocast/essencialismo-cap-02-pt.mp3",
+         "en": "assets/videocast/essencialismo-cap-02-en.mp3",
+         "es": "assets/videocast/essencialismo-cap-02-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            },
+            "sub": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 2",
+             "en": "Chapter 2",
+             "es": "Capítulo 2"
+            },
+            "sub": {
+             "pt": "Escolha: o poder invencível de escolher",
+             "en": "Choose: The Invincible Power of Choice",
+             "es": "Elegir: el poder invencible de elegir"
+            }
+           },
+           {
+            "label": {
+             "pt": "Greg McKeown",
+             "en": "Greg McKeown",
+             "es": "Greg McKeown"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 2 · Greg McKeown",
+           "en": "Essentialism · Chapter 2 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 2 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Escolher é um poder que",
+             "en": "Choosing is a power that",
+             "es": "Elegir es un poder que"
+            },
+            "sub": {
+             "pt": "enfraquece quando não é exercitado",
+             "en": "weakens when not exercised",
+             "es": "se debilita cuando no se ejercita"
+            }
+           },
+           {
+            "label": {
+             "pt": "Quem se sente sem opção,",
+             "en": "Whoever feels they have no",
+             "es": "Quien se siente sin opción,"
+            },
+            "sub": {
+             "pt": "na prática, entregou a escolha aos outros: às demandas, ao chefe, à…",
+             "en": "option has, in practice, handed the choice to others: to demands,…",
+             "es": "en la práctica, entregó la elección a los demás: a las demandas, al…"
+            }
+           },
+           {
+            "label": {
+             "pt": "O capítulo separa opções (coisas)",
+             "en": "The chapter separates options (things)",
+             "es": "El capítulo separa opciones (cosas)"
+            },
+            "sub": {
+             "pt": "de escolha (o ato) — podem tirar suas opções, mas não a sua…",
+             "en": "from choice (the act) — they can take your options, but not your…",
+             "es": "de elección (el acto): pueden quitarte las opciones, pero no tu…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 2 · Greg McKeown",
+           "en": "Essentialism · Chapter 2 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 2 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Não escolher também é uma escolha — só que feita pelos outros.",
+             "en": "Not choosing is also a choice — just one made by others.",
+             "es": "No elegir también es una elección, solo que hecha por otros."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 2 · Greg McKeown",
+           "en": "Essentialism · Chapter 2 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 2 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Antes de aceitar o próximo pedido, pergunte: “estou escolhendo isto ou só reagindo?”.",
+             "en": "Before accepting the next request, ask: “am I choosing this or just reacting?”.",
+             "es": "Antes de aceptar el próximo pedido, pregunta: “¿estoy eligiendo esto o solo reaccionando?”."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 2 · Greg McKeown",
+           "en": "Essentialism · Chapter 2 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 2 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Qual compromisso atual você assumiu sem nunca ter escolhido de verdade?",
+             "en": "Which current commitment did you take on without ever truly choosing it?",
+             "es": "¿Qué compromiso actual asumiste sin haberlo elegido nunca de verdad?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Discernir: a desimportância de praticamente tudo",
+             "en": "Discern: The Unimportance of Practically Everything",
+             "es": "Discernir: la desimportancia de prácticamente todo"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 2 · Greg McKeown",
+           "en": "Essentialism · Chapter 2 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 2 · Greg McKeown"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 2 de Essencialismo, de Greg McKeown: Escolha: o poder invencível de escolher. Eu sou a Rose."
+          },
+          {
+           "t": 7.38,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 15.16,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Escolher é um poder que enfraquece quando não é exercitado."
+          },
+          {
+           "t": 19.8,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Quem se sente sem opção, na prática, entregou a escolha aos outros: às demandas, ao chefe, à caixa de entrada. O capítulo separa opções (coisas) de escolha (o ato), podem tirar suas opções, mas não a sua capacidade de escolher como responder."
+          },
+          {
+           "t": 36.4,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Não escolher também é uma escolha, só que feita pelos outros."
+          },
+          {
+           "t": 41.17,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Antes de aceitar o próximo pedido, pergunte."
+          },
+          {
+           "t": 44.83,
+           "scene": 3,
+           "who": "Rose",
+           "text": "estou escolhendo isto ou só reagindo?."
+          },
+          {
+           "t": 48.1,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Qual compromisso atual você assumiu sem nunca ter escolhido de verdade?"
+          },
+          {
+           "t": 53.52,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, discernir: a desimportância de praticamente tudo. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 2 of Essentialism, by Greg McKeown: Choose: The Invincible Power of Choice. I'm Rose."
+          },
+          {
+           "t": 6.3,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 14.33,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Choosing is a power that weakens when not exercised."
+          },
+          {
+           "t": 18.17,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Whoever feels they have no option has, in practice, handed the choice to others: to demands, the boss, the inbox. The chapter separates options (things) from choice (the act), they can take your options, but not your ability to choose how to respond."
+          },
+          {
+           "t": 33.89,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Not choosing is also a choice, just one made by others."
+          },
+          {
+           "t": 37.91,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Before accepting the next request, ask."
+          },
+          {
+           "t": 40.96,
+           "scene": 3,
+           "who": "Rose",
+           "text": "am I choosing this or just reacting?."
+          },
+          {
+           "t": 43.9,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Which current commitment did you take on without ever truly choosing it?"
+          },
+          {
+           "t": 48.94,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Discern: The Unimportance of Practically Everything. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 2 de Esencialismo, de Greg McKeown: Elegir: el poder invencible de elegir. Soy Rose."
+          },
+          {
+           "t": 6.77,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 14.25,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Elegir es un poder que se debilita cuando no se ejercita."
+          },
+          {
+           "t": 18.7,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Quien se siente sin opción, en la práctica, entregó la elección a los demás: a las demandas, al jefe, a la bandeja de entrada. El capítulo separa opciones (cosas) de elección (el acto): pueden quitarte las opciones, pero no tu capacidad de elegir cómo responder."
+          },
+          {
+           "t": 36.37,
+           "scene": 2,
+           "who": "Rose",
+           "text": "No elegir también es una elección, solo que hecha por otros."
+          },
+          {
+           "t": 41.02,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Antes de aceptar el próximo pedido, pregunta."
+          },
+          {
+           "t": 44.69,
+           "scene": 3,
+           "who": "Rose",
+           "text": "¿estoy eligiendo esto o solo reaccionando?."
+          },
+          {
+           "t": 48.24,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Qué compromiso actual asumiste sin haberlo elegido nunca de verdad?"
+          },
+          {
+           "t": 53.4,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, discernir: la desimportancia de prácticamente todo. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "essencialismo-cap-03",
+        "book": 42,
+        "chapter": 3,
+        "title": {
+         "pt": "Discernir: a desimportância de praticamente tudo",
+         "en": "Discern: The Unimportance of Practically Everything",
+         "es": "Discernir: la desimportancia de prácticamente todo"
+        },
+        "duration": {
+         "pt": "0:59",
+         "en": "0:53",
+         "es": "0:59"
+        },
+        "durationSecs": {
+         "pt": 58.84,
+         "en": 52.84,
+         "es": 59.0
+        },
+        "src": {
+         "pt": "assets/videocast/essencialismo-cap-03-pt.mp3",
+         "en": "assets/videocast/essencialismo-cap-03-en.mp3",
+         "es": "assets/videocast/essencialismo-cap-03-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            },
+            "sub": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 3",
+             "en": "Chapter 3",
+             "es": "Capítulo 3"
+            },
+            "sub": {
+             "pt": "Discernir: a desimportância de praticamente tudo",
+             "en": "Discern: The Unimportance of Practically Everything",
+             "es": "Discernir: la desimportancia de prácticamente todo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Greg McKeown",
+             "en": "Greg McKeown",
+             "es": "Greg McKeown"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 3 · Greg McKeown",
+           "en": "Essentialism · Chapter 3 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 3 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Apoiado no princípio de Pareto,",
+             "en": "Leaning on the Pareto principle,",
+             "es": "Apoyado en el principio de"
+            },
+            "sub": {
+             "pt": "McKeown defende que a maior parte do esforço produz pouco resultado,…",
+             "en": "McKeown argues that most effort produces little result, and a tiny…",
+             "es": "Pareto, McKeown defiende que la mayor parte del esfuerzo produce…"
+            }
+           },
+           {
+            "label": {
+             "pt": "O trabalho do essencialista não",
+             "en": "The essentialist's job is not",
+             "es": "El trabajo del esencialista no"
+            },
+            "sub": {
+             "pt": "é fazer mais: é discernir, entre os muitos triviais, os poucos vitais",
+             "en": "to do more: it is to discern, among the trivial many, the vital few",
+             "es": "es hacer más: es discernir, entre los muchos triviales, los pocos…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Discernir: a desimportância de…",
+             "en": "Discern: The Unimportance of…",
+             "es": "Discernir: la desimportancia de…"
+            },
+            "sub": {
+             "pt": "Quase tudo é ruído. Seu trabalho é encontrar o sinal.",
+             "en": "Almost everything is noise. Your job is to find the signal.",
+             "es": "Casi todo es ruido. Tu trabajo es encontrar la señal."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 3 · Greg McKeown",
+           "en": "Essentialism · Chapter 3 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 3 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Quase tudo é ruído. Seu trabalho é encontrar o sinal.",
+             "en": "Almost everything is noise. Your job is to find the signal.",
+             "es": "Casi todo es ruido. Tu trabajo es encontrar la señal."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 3 · Greg McKeown",
+           "en": "Essentialism · Chapter 3 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 3 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Identifique os 20% das suas atividades que geram 80% do resultado e proteja esse tempo primeiro na agenda.",
+             "en": "Identify the 20% of your activities that generate 80% of the result and protect that time first in the agenda.",
+             "es": "Identifica el 20% de tus actividades que genera el 80% del resultado y protege ese tiempo primero en la…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 3 · Greg McKeown",
+           "en": "Essentialism · Chapter 3 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 3 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Se só pudesse manter três atividades da sua semana, quais seriam?",
+             "en": "If you could keep only three activities from your week, which would they be?",
+             "es": "Si solo pudieras mantener tres actividades de tu semana, ¿cuáles serían?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Trade-off: qual problema eu quero ter?",
+             "en": "Trade-off: Which Problem Do I Want?",
+             "es": "Trade-off: ¿qué problema quiero tener?"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 3 · Greg McKeown",
+           "en": "Essentialism · Chapter 3 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 3 · Greg McKeown"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 3 de Essencialismo, de Greg McKeown: Discernir: a desimportância de praticamente tudo. Eu sou a Rose."
+          },
+          {
+           "t": 8.31,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 16.41,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Apoiado no princípio de Pareto, McKeown defende que a maior parte do esforço produz pouco resultado, e uma fração minúscula das atividades produz quase tudo."
+          },
+          {
+           "t": 27.92,
+           "scene": 1,
+           "who": "Peter",
+           "text": "O trabalho do essencialista não é fazer mais: é discernir, entre os muitos triviais, os poucos vitais."
+          },
+          {
+           "t": 35.69,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Quase tudo é ruído. Seu trabalho é encontrar o sinal."
+          },
+          {
+           "t": 40.11,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Identifique os 20% das suas atividades que geram 80% do resultado e proteja esse tempo primeiro na agenda."
+          },
+          {
+           "t": 48.15,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Se só pudesse manter três atividades da sua semana, quais seriam?"
+          },
+          {
+           "t": 53.39,
+           "scene": 4,
+           "who": "Peter",
+           "text": "No próximo capítulo, trade-off: qual problema eu quero ter?. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 3 of Essentialism, by Greg McKeown: Discern: The Unimportance of Practically Everything. I'm Rose."
+          },
+          {
+           "t": 7.07,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 15.1,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Leaning on the Pareto principle, McKeown argues that most effort produces little result, and a tiny fraction of activities produces almost everything."
+          },
+          {
+           "t": 24.8,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The essentialist's job is not to do more: it is to discern, among the trivial many, the vital few."
+          },
+          {
+           "t": 31.39,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Almost everything is noise. Your job is to find the signal."
+          },
+          {
+           "t": 35.65,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Identify the 20% of your activities that generate 80% of the result and protect that time first in the agenda."
+          },
+          {
+           "t": 42.95,
+           "scene": 3,
+           "who": "Rose",
+           "text": "If you could keep only three activities from your week, which would they be?"
+          },
+          {
+           "t": 48.23,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Next chapter: Trade-off: Which Problem Do I Want?. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 3 de Esencialismo, de Greg McKeown: Discernir: la desimportancia de prácticamente todo. Soy Rose."
+          },
+          {
+           "t": 7.77,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 15.41,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Apoyado en el principio de Pareto, McKeown defiende que la mayor parte del esfuerzo produce poco resultado, y una fracción minúscula de las actividades produce casi todo."
+          },
+          {
+           "t": 27.39,
+           "scene": 1,
+           "who": "Peter",
+           "text": "El trabajo del esencialista no es hacer más: es discernir, entre los muchos triviales, los pocos vitales."
+          },
+          {
+           "t": 35.1,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Casi todo es ruido. Tu trabajo es encontrar la señal."
+          },
+          {
+           "t": 39.38,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Identifica el 20% de tus actividades que genera el 80% del resultado y protege ese tiempo primero en la agenda."
+          },
+          {
+           "t": 47.48,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Si solo pudieras mantener tres actividades de tu semana, ¿cuáles serían?"
+          },
+          {
+           "t": 53.01,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En el próximo capítulo, trade-off: ¿qué problema quiero tener?. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "essencialismo-cap-04",
+        "book": 42,
+        "chapter": 4,
+        "title": {
+         "pt": "Trade-off: qual problema eu quero ter?",
+         "en": "Trade-off: Which Problem Do I Want?",
+         "es": "Trade-off: ¿qué problema quiero tener?"
+        },
+        "duration": {
+         "pt": "0:54",
+         "en": "0:51",
+         "es": "0:51"
+        },
+        "durationSecs": {
+         "pt": 54.44,
+         "en": 50.84,
+         "es": 50.92
+        },
+        "src": {
+         "pt": "assets/videocast/essencialismo-cap-04-pt.mp3",
+         "en": "assets/videocast/essencialismo-cap-04-en.mp3",
+         "es": "assets/videocast/essencialismo-cap-04-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            },
+            "sub": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 4",
+             "en": "Chapter 4",
+             "es": "Capítulo 4"
+            },
+            "sub": {
+             "pt": "Trade-off: qual problema eu quero ter?",
+             "en": "Trade-off: Which Problem Do I Want?",
+             "es": "Trade-off: ¿qué problema quiero tener?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Greg McKeown",
+             "en": "Greg McKeown",
+             "es": "Greg McKeown"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 4 · Greg McKeown",
+           "en": "Essentialism · Chapter 4 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 4 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Não dá para ter tudo:",
+             "en": "You cannot have it all:",
+             "es": "No se puede tener todo:"
+            },
+            "sub": {
+             "pt": "cada sim carrega um não embutido, queira você enxergar ou não",
+             "en": "every yes carries an embedded no, whether you see it or not",
+             "es": "cada sí carga un no incorporado, lo veas o no"
+            }
+           },
+           {
+            "label": {
+             "pt": "O não essencialista finge que",
+             "en": "The nonessentialist pretends…",
+             "es": "El no esencialista finge que"
+            },
+            "sub": {
+             "pt": "trade-offs não existem e paga o preço sem escolher; o essencialista…",
+             "en": "not exist and pays the price without choosing; the essentialist…",
+             "es": "los trade-offs no existen y paga el precio sin elegir; el…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Trade-off: qual problema eu quero ter?",
+             "en": "Trade-off: Which Problem Do I Want?",
+             "es": "Trade-off: ¿qué problema quiero tener?"
+            },
+            "sub": {
+             "pt": "A pergunta certa não é “como faço tudo?”, e sim “qual problema eu…",
+             "en": "The right question is not “how do I do everything?”, but “which…",
+             "es": "La pregunta correcta no es “¿cómo hago todo?”, sino “¿qué problema…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 4 · Greg McKeown",
+           "en": "Essentialism · Chapter 4 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 4 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "A pergunta certa não é “como faço tudo?”, e sim “qual problema eu escolho?”.",
+             "en": "The right question is not “how do I do everything?”, but “which problem do I choose?”.",
+             "es": "La pregunta correcta no es “¿cómo hago todo?”, sino “¿qué problema elijo?”."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 4 · Greg McKeown",
+           "en": "Essentialism · Chapter 4 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 4 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Ao dizer sim para algo novo, nomeie em voz alta o que vai sair da agenda para caber.",
+             "en": "When saying yes to something new, name out loud what will leave the agenda to make room.",
+             "es": "Al decir sí a algo nuevo, nombra en voz alta qué saldrá de la agenda para que quepa."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 4 · Greg McKeown",
+           "en": "Essentialism · Chapter 4 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 4 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Qual “sim” recente custou mais caro do que você imaginava?",
+             "en": "Which recent “yes” cost more than you imagined?",
+             "es": "¿Qué “sí” reciente costó más caro de lo que imaginabas?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Escapar: as vantagens de estar indisponível",
+             "en": "Escape: The Perks of Being Unavailable",
+             "es": "Escapar: las ventajas de estar indisponible"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 4 · Greg McKeown",
+           "en": "Essentialism · Chapter 4 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 4 · Greg McKeown"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 4 de Essencialismo, de Greg McKeown: Trade-off: qual problema eu quero ter?. Eu sou a Rose."
+          },
+          {
+           "t": 7.33,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 15.11,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Não dá para ter tudo: cada sim carrega um não embutido, queira você enxergar ou não."
+          },
+          {
+           "t": 21.4,
+           "scene": 1,
+           "who": "Peter",
+           "text": "O não essencialista finge que trade-offs não existem e paga o preço sem escolher; o essencialista olha para eles de frente e pergunta qual problema prefere ter."
+          },
+          {
+           "t": 32.65,
+           "scene": 2,
+           "who": "Rose",
+           "text": "A pergunta certa não é como faço tudo?, e sim qual problema eu escolho?."
+          },
+          {
+           "t": 38.15,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Ao dizer sim para algo novo, nomeie em voz alta o que vai sair da agenda para caber."
+          },
+          {
+           "t": 44.43,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Qual sim recente custou mais caro do que você imaginava?"
+          },
+          {
+           "t": 48.88,
+           "scene": 4,
+           "who": "Peter",
+           "text": "No próximo capítulo, escapar: as vantagens de estar indisponível. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 4 of Essentialism, by Greg McKeown: Trade-off: Which Problem Do I Want?. I'm Rose."
+          },
+          {
+           "t": 6.04,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 13.98,
+           "scene": 1,
+           "who": "Rose",
+           "text": "You cannot have it all: every yes carries an embedded no, whether you see it or not."
+          },
+          {
+           "t": 19.67,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The nonessentialist pretends trade-offs do not exist and pays the price without choosing; the essentialist looks them in the eye and asks which problem they prefer to have."
+          },
+          {
+           "t": 30.58,
+           "scene": 2,
+           "who": "Rose",
+           "text": "The right question is not how do I do everything?, but which problem do I choose?."
+          },
+          {
+           "t": 36.14,
+           "scene": 3,
+           "who": "Peter",
+           "text": "When saying yes to something new."
+          },
+          {
+           "t": 38.81,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Name out loud what will leave the agenda to make room."
+          },
+          {
+           "t": 42.72,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Which recent yes cost more than you imagined?"
+          },
+          {
+           "t": 46.1,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Escape: The Perks of Being Unavailable. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 4 de Esencialismo, de Greg McKeown: Trade-off: ¿qué problema quiero tener?. Soy Rose."
+          },
+          {
+           "t": 6.63,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 13.89,
+           "scene": 1,
+           "who": "Rose",
+           "text": "No se puede tener todo: cada sí carga un no incorporado, lo veas o no."
+          },
+          {
+           "t": 19.02,
+           "scene": 1,
+           "who": "Peter",
+           "text": "El no esencialista finge que los trade-offs no existen y paga el precio sin elegir; el esencialista los mira de frente y pregunta qué problema prefiere tener."
+          },
+          {
+           "t": 29.65,
+           "scene": 2,
+           "who": "Rose",
+           "text": "La pregunta correcta no es ¿cómo hago todo?, sino ¿qué problema elijo?."
+          },
+          {
+           "t": 34.84,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Al decir sí a algo nuevo, nombra en voz alta qué saldrá de la agenda para que quepa."
+          },
+          {
+           "t": 40.85,
+           "scene": 3,
+           "who": "Rose",
+           "text": "¿Qué sí reciente costó más caro de lo que imaginabas?"
+          },
+          {
+           "t": 44.91,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En el próximo capítulo, escapar: las ventajas de estar indisponible. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "essencialismo-cap-05",
+        "book": 42,
+        "chapter": 5,
+        "title": {
+         "pt": "Escapar: as vantagens de estar indisponível",
+         "en": "Escape: The Perks of Being Unavailable",
+         "es": "Escapar: las ventajas de estar indisponible"
+        },
+        "duration": {
+         "pt": "0:57",
+         "en": "0:50",
+         "es": "0:57"
+        },
+        "durationSecs": {
+         "pt": 57.12,
+         "en": 49.68,
+         "es": 57.0
+        },
+        "src": {
+         "pt": "assets/videocast/essencialismo-cap-05-pt.mp3",
+         "en": "assets/videocast/essencialismo-cap-05-en.mp3",
+         "es": "assets/videocast/essencialismo-cap-05-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            },
+            "sub": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 5",
+             "en": "Chapter 5",
+             "es": "Capítulo 5"
+            },
+            "sub": {
+             "pt": "Escapar: as vantagens de estar indisponível",
+             "en": "Escape: The Perks of Being Unavailable",
+             "es": "Escapar: las ventajas de estar indisponible"
+            }
+           },
+           {
+            "label": {
+             "pt": "Greg McKeown",
+             "en": "Greg McKeown",
+             "es": "Greg McKeown"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 5 · Greg McKeown",
+           "en": "Essentialism · Chapter 5 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 5 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Para discernir o essencial é",
+             "en": "To discern the essential you",
+             "es": "Para discernir lo esencial hace"
+            },
+            "sub": {
+             "pt": "preciso espaço — e espaço não aparece sozinho numa agenda lotada",
+             "en": "need space — and space does not appear by itself in a packed agenda",
+             "es": "falta espacio, y el espacio no aparece solo en una agenda llena"
+            }
+           },
+           {
+            "label": {
+             "pt": "McKeown defende criar,…",
+             "en": "McKeown defends deliberately creating…",
+             "es": "McKeown defiende crear,…"
+            },
+            "sub": {
+             "pt": "de pensar: afastar-se das demandas para enxergar o quadro inteiro,…",
+             "en": "to think: stepping away from demands to see the whole picture, as…",
+             "es": "de pensar: alejarse de las demandas para ver el cuadro entero, como…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Escapar: as vantagens de estar…",
+             "en": "Escape: The Perks of Being Unavailable",
+             "es": "Escapar: las ventajas de estar…"
+            },
+            "sub": {
+             "pt": "Sem espaço para pensar, você só reage. Com espaço, você escolhe.",
+             "en": "Without space to think, you only react. With space, you choose.",
+             "es": "Sin espacio para pensar, solo reaccionas. Con espacio, eliges."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 5 · Greg McKeown",
+           "en": "Essentialism · Chapter 5 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 5 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Sem espaço para pensar, você só reage. Com espaço, você escolhe.",
+             "en": "Without space to think, you only react. With space, you choose.",
+             "es": "Sin espacio para pensar, solo reaccionas. Con espacio, eliges."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 5 · Greg McKeown",
+           "en": "Essentialism · Chapter 5 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 5 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Bloqueie 30 minutos por semana, sem tela e sem reunião, só para pensar no que importa.",
+             "en": "Block 30 minutes a week, no screen and no meeting, just to think about what matters.",
+             "es": "Bloquea 30 minutos por semana, sin pantalla y sin reunión, solo para pensar en lo que importa."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 5 · Greg McKeown",
+           "en": "Essentialism · Chapter 5 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 5 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Quando foi a última vez que você teve tempo de pensar sem ser interrompido?",
+             "en": "When was the last time you had time to think without being interrupted?",
+             "es": "¿Cuándo fue la última vez que tuviste tiempo de pensar sin ser interrumpido?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Olhar: ver o que realmente importa",
+             "en": "Look: See What Really Matters",
+             "es": "Mirar: ver lo que realmente importa"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 5 · Greg McKeown",
+           "en": "Essentialism · Chapter 5 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 5 · Greg McKeown"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 5 de Essencialismo, de Greg McKeown: Escapar: as vantagens de estar indisponível. Eu sou a Rose."
+          },
+          {
+           "t": 7.6,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 15.34,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Para discernir o essencial é preciso espaço, e espaço não aparece sozinho numa agenda lotada."
+          },
+          {
+           "t": 22.16,
+           "scene": 1,
+           "who": "Peter",
+           "text": "McKeown defende criar, deliberadamente, tempo de pensar: afastar-se das demandas para enxergar o quadro inteiro, como faziam os grandes pensadores que protegiam horas de solidão."
+          },
+          {
+           "t": 34.51,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Sem espaço para pensar, você só reage. Com espaço, você escolhe."
+          },
+          {
+           "t": 39.44,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Bloqueie 30 minutos por semana."
+          },
+          {
+           "t": 42.24,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Sem tela e sem reunião, só para pensar no que importa."
+          },
+          {
+           "t": 46.53,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Quando foi a última vez que você teve tempo de pensar sem ser interrompido?"
+          },
+          {
+           "t": 52.18,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, olhar: ver o que realmente importa. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 5 of Essentialism, by Greg McKeown: Escape: The Perks of Being Unavailable. I'm Rose."
+          },
+          {
+           "t": 6.12,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 13.94,
+           "scene": 1,
+           "who": "Rose",
+           "text": "To discern the essential you need space, and space does not appear by itself in a packed agenda."
+          },
+          {
+           "t": 20.23,
+           "scene": 1,
+           "who": "Peter",
+           "text": "McKeown defends deliberately creating time to think: stepping away from demands to see the whole picture, as great thinkers did protecting hours of solitude."
+          },
+          {
+           "t": 30.09,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Without space to think, you only react. With space, you choose."
+          },
+          {
+           "t": 34.46,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Block 30 minutes a week, no screen and no meeting."
+          },
+          {
+           "t": 38.08,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Just to think about what matters."
+          },
+          {
+           "t": 40.7,
+           "scene": 4,
+           "who": "Peter",
+           "text": "When was the last time you had time to think without being interrupted?"
+          },
+          {
+           "t": 45.54,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Look: See What Really Matters. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 5 de Esencialismo, de Greg McKeown: Escapar: las ventajas de estar indisponible. Soy Rose."
+          },
+          {
+           "t": 7.1,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 14.52,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Para discernir lo esencial hace falta espacio, y el espacio no aparece solo en una agenda llena."
+          },
+          {
+           "t": 21.43,
+           "scene": 1,
+           "who": "Peter",
+           "text": "McKeown defiende crear, deliberadamente, tiempo de pensar: alejarse de las demandas para ver el cuadro entero, como hacían los grandes pensadores que protegían horas de soledad."
+          },
+          {
+           "t": 33.52,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Sin espacio para pensar, solo reaccionas. Con espacio, eliges."
+          },
+          {
+           "t": 38.26,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Bloquea 30 minutos por semana, sin pantalla y sin reunión."
+          },
+          {
+           "t": 42.73,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Solo para pensar en lo que importa."
+          },
+          {
+           "t": 45.74,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Cuándo fue la última vez que tuviste tiempo de pensar sin ser interrumpido?"
+          },
+          {
+           "t": 51.37,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, mirar: ver lo que realmente importa. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "essencialismo-cap-06",
+        "book": 42,
+        "chapter": 6,
+        "title": {
+         "pt": "Olhar: ver o que realmente importa",
+         "en": "Look: See What Really Matters",
+         "es": "Mirar: ver lo que realmente importa"
+        },
+        "duration": {
+         "pt": "0:58",
+         "en": "0:53",
+         "es": "0:58"
+        },
+        "durationSecs": {
+         "pt": 57.92,
+         "en": 52.6,
+         "es": 57.68
+        },
+        "src": {
+         "pt": "assets/videocast/essencialismo-cap-06-pt.mp3",
+         "en": "assets/videocast/essencialismo-cap-06-en.mp3",
+         "es": "assets/videocast/essencialismo-cap-06-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            },
+            "sub": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 6",
+             "en": "Chapter 6",
+             "es": "Capítulo 6"
+            },
+            "sub": {
+             "pt": "Olhar: ver o que realmente importa",
+             "en": "Look: See What Really Matters",
+             "es": "Mirar: ver lo que realmente importa"
+            }
+           },
+           {
+            "label": {
+             "pt": "Greg McKeown",
+             "en": "Greg McKeown",
+             "es": "Greg McKeown"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 6 · Greg McKeown",
+           "en": "Essentialism · Chapter 6 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 6 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Explorar não é coletar mais",
+             "en": "Exploring is not collecting more",
+             "es": "Explorar no es recolectar más"
+            },
+            "sub": {
+             "pt": "informação: é enxergar o padrão por trás dela",
+             "en": "information: it is seeing the pattern behind it",
+             "es": "información: es ver el patrón detrás de ella"
+            }
+           },
+           {
+            "label": {
+             "pt": "O capítulo ensina a procurar",
+             "en": "The chapter teaches looking for",
+             "es": "El capítulo enseña a buscar"
+            },
+            "sub": {
+             "pt": "o ponto principal da história, manter um diário de observações e…",
+             "en": "the story's main point, keeping an observation journal and watching…",
+             "es": "el punto principal de la historia, llevar un diario de observaciones…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Olhar: ver o que realmente importa",
+             "en": "Look: See What Really Matters",
+             "es": "Mirar: ver lo que realmente importa"
+            },
+            "sub": {
+             "pt": "Quem só coleta dados afoga em detalhes; quem procura o padrão…",
+             "en": "Whoever only collects data drowns in details; whoever looks for the…",
+             "es": "Quien solo recolecta datos se ahoga en detalles; quien busca el…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 6 · Greg McKeown",
+           "en": "Essentialism · Chapter 6 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 6 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Quem só coleta dados afoga em detalhes; quem procura o padrão enxerga a decisão.",
+             "en": "Whoever only collects data drowns in details; whoever looks for the pattern sees the decision.",
+             "es": "Quien solo recolecta datos se ahoga en detalles; quien busca el patrón ve la decisión."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 6 · Greg McKeown",
+           "en": "Essentialism · Chapter 6 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 6 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Ao fim do dia, anote em uma frase qual foi o fato mais importante — não o mais barulhento.",
+             "en": "At day's end, write in one sentence what the most important fact was — not the loudest.",
+             "es": "Al final del día, anota en una frase cuál fue el hecho más importante, no el más ruidoso."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 6 · Greg McKeown",
+           "en": "Essentialism · Chapter 6 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 6 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Nos seus projetos atuais, qual é o ponto principal que os detalhes estão escondendo?",
+             "en": "In your current projects, what is the main point the details are hiding?",
+             "es": "En tus proyectos actuales, ¿cuál es el punto principal que los detalles están escondiendo?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Brincar: a sabedoria da criança interior",
+             "en": "Play: Embrace the Wisdom of Your Inner Child",
+             "es": "Jugar: la sabiduría del niño interior"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 6 · Greg McKeown",
+           "en": "Essentialism · Chapter 6 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 6 · Greg McKeown"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 6 de Essencialismo, de Greg McKeown: Olhar: ver o que realmente importa. Eu sou a Rose."
+          },
+          {
+           "t": 7.08,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 14.89,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Explorar não é coletar mais informação: é enxergar o padrão por trás dela."
+          },
+          {
+           "t": 20.53,
+           "scene": 1,
+           "who": "Peter",
+           "text": "O capítulo ensina a procurar o ponto principal da história, manter um diário de observações e ficar atento ao que foge do normal, é ali que costuma estar o essencial escondido."
+          },
+          {
+           "t": 32.86,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Quem só coleta dados afoga em detalhes; quem procura o padrão enxerga a decisão."
+          },
+          {
+           "t": 38.9,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Ao fim do dia, anote em uma frase qual foi o fato mais importante."
+          },
+          {
+           "t": 44.01,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Não o mais barulhento."
+          },
+          {
+           "t": 46.24,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Nos seus projetos atuais, qual é o ponto principal que os detalhes estão escondendo?"
+          },
+          {
+           "t": 52.54,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, brincar: a sabedoria da criança interior. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 6 of Essentialism, by Greg McKeown: Look: See What Really Matters. I'm Rose."
+          },
+          {
+           "t": 5.65,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 13.53,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Exploring is not collecting more information: it is seeing the pattern behind it."
+          },
+          {
+           "t": 19.0,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The chapter teaches looking for the story's main point, keeping an observation journal and watching for what breaks the normal, that is where the hidden essential usually is."
+          },
+          {
+           "t": 29.95,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Whoever only collects data drowns in details; whoever looks for the pattern sees the decision."
+          },
+          {
+           "t": 36.18,
+           "scene": 3,
+           "who": "Peter",
+           "text": "At day's end, write in one sentence what the most important fact was."
+          },
+          {
+           "t": 40.95,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Not the loudest."
+          },
+          {
+           "t": 42.6,
+           "scene": 4,
+           "who": "Peter",
+           "text": "In your current projects, what is the main point the details are hiding?"
+          },
+          {
+           "t": 47.54,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Play: Embrace the Wisdom of Your Inner Child. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 6 de Esencialismo, de Greg McKeown: Mirar: ver lo que realmente importa. Soy Rose."
+          },
+          {
+           "t": 6.59,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 14.02,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Explorar no es recolectar más información: es ver el patrón detrás de ella."
+          },
+          {
+           "t": 19.59,
+           "scene": 1,
+           "who": "Peter",
+           "text": "El capítulo enseña a buscar el punto principal de la historia, llevar un diario de observaciones y estar atento a lo que se sale de lo normal: ahí suele estar lo esencial escondido."
+          },
+          {
+           "t": 31.94,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Quien solo recolecta datos se ahoga en detalles; quien busca el patrón ve la decisión."
+          },
+          {
+           "t": 38.22,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Al final del día, anota en una frase cuál fue el hecho más importante."
+          },
+          {
+           "t": 43.47,
+           "scene": 3,
+           "who": "Rose",
+           "text": "No el más ruidoso."
+          },
+          {
+           "t": 45.39,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En tus proyectos actuales, ¿cuál es el punto principal que los detalles están escondiendo?"
+          },
+          {
+           "t": 51.92,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, jugar: la sabiduría del niño interior. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "essencialismo-cap-07",
+        "book": 42,
+        "chapter": 7,
+        "title": {
+         "pt": "Brincar: a sabedoria da criança interior",
+         "en": "Play: Embrace the Wisdom of Your Inner Child",
+         "es": "Jugar: la sabiduría del niño interior"
+        },
+        "duration": {
+         "pt": "0:55",
+         "en": "0:51",
+         "es": "0:55"
+        },
+        "durationSecs": {
+         "pt": 55.12,
+         "en": 50.52,
+         "es": 55.48
+        },
+        "src": {
+         "pt": "assets/videocast/essencialismo-cap-07-pt.mp3",
+         "en": "assets/videocast/essencialismo-cap-07-en.mp3",
+         "es": "assets/videocast/essencialismo-cap-07-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            },
+            "sub": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 7",
+             "en": "Chapter 7",
+             "es": "Capítulo 7"
+            },
+            "sub": {
+             "pt": "Brincar: a sabedoria da criança interior",
+             "en": "Play: Embrace the Wisdom of Your Inner Child",
+             "es": "Jugar: la sabiduría del niño interior"
+            }
+           },
+           {
+            "label": {
+             "pt": "Greg McKeown",
+             "en": "Greg McKeown",
+             "es": "Greg McKeown"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 7 · Greg McKeown",
+           "en": "Essentialism · Chapter 7 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 7 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Brincar não é o oposto",
+             "en": "Play is not the opposite",
+             "es": "Jugar no es lo opuesto"
+            },
+            "sub": {
+             "pt": "de trabalhar: é um acelerador de criatividade, aprendizado e…",
+             "en": "of work: it is an accelerator of creativity, learning and resilience",
+             "es": "de trabajar: es un acelerador de creatividad, aprendizaje y…"
+            }
+           },
+           {
+            "label": {
+             "pt": "McKeown mostra como o jogo",
+             "en": "McKeown shows how play widens",
+             "es": "McKeown muestra cómo el juego"
+            },
+            "sub": {
+             "pt": "amplia as opções que enxergamos e reduz o estresse que estreita a…",
+             "en": "the options we see and reduces the stress that narrows the mind —…",
+             "es": "amplía las opciones que vemos y reduce el estrés que estrecha la…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Brincar: a sabedoria da criança interior",
+             "en": "Play: Embrace the Wisdom of Your Inner…",
+             "es": "Jugar: la sabiduría del niño interior"
+            },
+            "sub": {
+             "pt": "A mente que brinca enxerga saídas que a mente tensa não vê.",
+             "en": "The playful mind sees exits the tense mind cannot.",
+             "es": "La mente que juega ve salidas que la mente tensa no ve."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 7 · Greg McKeown",
+           "en": "Essentialism · Chapter 7 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 7 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "A mente que brinca enxerga saídas que a mente tensa não vê.",
+             "en": "The playful mind sees exits the tense mind cannot.",
+             "es": "La mente que juega ve salidas que la mente tensa no ve."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 7 · Greg McKeown",
+           "en": "Essentialism · Chapter 7 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 7 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Reserve um tempo sem objetivo produtivo: um hobby, um jogo, uma caminhada sem destino.",
+             "en": "Reserve time with no productive goal: a hobby, a game, a walk with no destination.",
+             "es": "Reserva un tiempo sin objetivo productivo: un hobby, un juego, una caminata sin destino."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 7 · Greg McKeown",
+           "en": "Essentialism · Chapter 7 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 7 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "O que você fazia por prazer e abandonou quando a agenda apertou?",
+             "en": "What did you do for pleasure and abandon when the agenda tightened?",
+             "es": "¿Qué hacías por placer y abandonaste cuando la agenda se apretó?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Dormir: proteja o ativo",
+             "en": "Sleep: Protect the Asset",
+             "es": "Dormir: protege el activo"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 7 · Greg McKeown",
+           "en": "Essentialism · Chapter 7 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 7 · Greg McKeown"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 7 de Essencialismo, de Greg McKeown: Brincar: a sabedoria da criança interior. Eu sou a Rose."
+          },
+          {
+           "t": 7.5,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 15.33,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Brincar não é o oposto de trabalhar: é um acelerador de criatividade, aprendizado e resiliência."
+          },
+          {
+           "t": 22.43,
+           "scene": 1,
+           "who": "Peter",
+           "text": "McKeown mostra como o jogo amplia as opções que enxergamos e reduz o estresse que estreita a mente, e como adultos desaprendem isso justamente quando mais precisam."
+          },
+          {
+           "t": 34.01,
+           "scene": 2,
+           "who": "Rose",
+           "text": "A mente que brinca enxerga saídas que a mente tensa não vê."
+          },
+          {
+           "t": 38.68,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Reserve um tempo sem objetivo produtivo."
+          },
+          {
+           "t": 42.1,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Um hobby, um jogo, uma caminhada sem destino."
+          },
+          {
+           "t": 45.85,
+           "scene": 4,
+           "who": "Peter",
+           "text": "O que você fazia por prazer e abandonou quando a agenda apertou?"
+          },
+          {
+           "t": 50.84,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, dormir: proteja o ativo. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 7 of Essentialism, by Greg McKeown: Play: Embrace the Wisdom of Your Inner Child. I'm Rose."
+          },
+          {
+           "t": 6.76,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 14.93,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Play is not the opposite of work: it is an accelerator of creativity, learning and resilience."
+          },
+          {
+           "t": 21.39,
+           "scene": 1,
+           "who": "Peter",
+           "text": "McKeown shows how play widens the options we see and reduces the stress that narrows the mind, and how adults unlearn this exactly when they need it most."
+          },
+          {
+           "t": 31.51,
+           "scene": 2,
+           "who": "Rose",
+           "text": "The playful mind sees exits the tense mind cannot."
+          },
+          {
+           "t": 35.28,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Reserve time with no productive goal."
+          },
+          {
+           "t": 38.27,
+           "scene": 3,
+           "who": "Rose",
+           "text": "A hobby, a game, a walk with no destination."
+          },
+          {
+           "t": 41.68,
+           "scene": 4,
+           "who": "Peter",
+           "text": "What did you do for pleasure and abandon when the agenda tightened?"
+          },
+          {
+           "t": 46.5,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Sleep: Protect the Asset. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 7 de Esencialismo, de Greg McKeown: Jugar: la sabiduría del niño interior. Soy Rose."
+          },
+          {
+           "t": 6.87,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 14.46,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Jugar no es lo opuesto de trabajar: es un acelerador de creatividad, aprendizaje y resiliencia."
+          },
+          {
+           "t": 21.46,
+           "scene": 1,
+           "who": "Peter",
+           "text": "McKeown muestra cómo el juego amplía las opciones que vemos y reduce el estrés que estrecha la mente, y cómo los adultos desaprendemos eso justamente cuando más lo necesitamos."
+          },
+          {
+           "t": 33.76,
+           "scene": 2,
+           "who": "Rose",
+           "text": "La mente que juega ve salidas que la mente tensa no ve."
+          },
+          {
+           "t": 38.14,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Reserva un tiempo sin objetivo productivo."
+          },
+          {
+           "t": 41.68,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Un hobby, un juego, una caminata sin destino."
+          },
+          {
+           "t": 45.4,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Qué hacías por placer y abandonaste cuando la agenda se apretó?"
+          },
+          {
+           "t": 50.38,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, dormir: protege el activo. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "essencialismo-cap-08",
+        "book": 42,
+        "chapter": 8,
+        "title": {
+         "pt": "Dormir: proteja o ativo",
+         "en": "Sleep: Protect the Asset",
+         "es": "Dormir: protege el activo"
+        },
+        "duration": {
+         "pt": "0:53",
+         "en": "0:48",
+         "es": "0:53"
+        },
+        "durationSecs": {
+         "pt": 53.32,
+         "en": 48.24,
+         "es": 53.4
+        },
+        "src": {
+         "pt": "assets/videocast/essencialismo-cap-08-pt.mp3",
+         "en": "assets/videocast/essencialismo-cap-08-en.mp3",
+         "es": "assets/videocast/essencialismo-cap-08-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            },
+            "sub": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 8",
+             "en": "Chapter 8",
+             "es": "Capítulo 8"
+            },
+            "sub": {
+             "pt": "Dormir: proteja o ativo",
+             "en": "Sleep: Protect the Asset",
+             "es": "Dormir: protege el activo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Greg McKeown",
+             "en": "Greg McKeown",
+             "es": "Greg McKeown"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 8 · Greg McKeown",
+           "en": "Essentialism · Chapter 8 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 8 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "O ativo mais importante que",
+             "en": "The most important asset you",
+             "es": "El activo más importante que"
+            },
+            "sub": {
+             "pt": "você tem é você mesmo — e sono é a manutenção dele",
+             "en": "have is yourself — and sleep is its maintenance",
+             "es": "tienes eres tú mismo, y el sueño es su mantenimiento"
+            }
+           },
+           {
+            "label": {
+             "pt": "McKeown reúne evidências de que",
+             "en": "McKeown gathers evidence that sleeping",
+             "es": "McKeown reúne evidencias de que"
+            },
+            "sub": {
+             "pt": "dormir bem melhora decisão, criatividade e desempenho mais do que…",
+             "en": "well improves decision, creativity and performance more than any…",
+             "es": "dormir bien mejora la decisión, la creatividad y el desempeño más…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Dormir: proteja o ativo",
+             "en": "Sleep: Protect the Asset",
+             "es": "Dormir: protege el activo"
+            },
+            "sub": {
+             "pt": "Dormir não é perder tempo de produção; é proteger a máquina que…",
+             "en": "Sleeping is not losing production time; it is protecting the machine…",
+             "es": "Dormir no es perder tiempo de producción; es proteger la máquina que…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 8 · Greg McKeown",
+           "en": "Essentialism · Chapter 8 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 8 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Dormir não é perder tempo de produção; é proteger a máquina que produz.",
+             "en": "Sleeping is not losing production time; it is protecting the machine that produces.",
+             "es": "Dormir no es perder tiempo de producción; es proteger la máquina que produce."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 8 · Greg McKeown",
+           "en": "Essentialism · Chapter 8 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 8 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Defina um horário de dormir como compromisso fixo e trate-o como reunião com o chefe.",
+             "en": "Set a bedtime as a fixed commitment and treat it like a meeting with the boss.",
+             "es": "Define una hora de dormir como compromiso fijo y trátala como reunión con el jefe."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 8 · Greg McKeown",
+           "en": "Essentialism · Chapter 8 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 8 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Quantas decisões ruins recentes você tomou cansado?",
+             "en": "How many recent bad decisions did you make tired?",
+             "es": "¿Cuántas decisiones malas recientes tomaste cansado?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Selecionar: o poder dos critérios extremos",
+             "en": "Select: The Power of Extreme Criteria",
+             "es": "Seleccionar: el poder de los criterios extremos"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 8 · Greg McKeown",
+           "en": "Essentialism · Chapter 8 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 8 · Greg McKeown"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 8 de Essencialismo, de Greg McKeown: Dormir: proteja o ativo. Eu sou a Rose."
+          },
+          {
+           "t": 6.25,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 13.93,
+           "scene": 1,
+           "who": "Rose",
+           "text": "O ativo mais importante que você tem é você mesmo, e sono é a manutenção dele."
+          },
+          {
+           "t": 19.73,
+           "scene": 1,
+           "who": "Peter",
+           "text": "McKeown reúne evidências de que dormir bem melhora decisão, criatividade e desempenho mais do que qualquer hora extra acordado, e trata o sono como investimento, não como recompensa."
+          },
+          {
+           "t": 32.24,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Dormir não é perder tempo de produção; é proteger a máquina que produz."
+          },
+          {
+           "t": 37.59,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Defina um horário de dormir como compromisso fixo e trate-o como reunião com o chefe."
+          },
+          {
+           "t": 43.84,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Quantas decisões ruins recentes você tomou cansado?"
+          },
+          {
+           "t": 47.9,
+           "scene": 4,
+           "who": "Peter",
+           "text": "No próximo capítulo, selecionar: o poder dos critérios extremos. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 8 of Essentialism, by Greg McKeown: Sleep: Protect the Asset. I'm Rose."
+          },
+          {
+           "t": 5.38,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 13.3,
+           "scene": 1,
+           "who": "Rose",
+           "text": "The most important asset you have is yourself, and sleep is its maintenance."
+          },
+          {
+           "t": 18.5,
+           "scene": 1,
+           "who": "Peter",
+           "text": "McKeown gathers evidence that sleeping well improves decision, creativity and performance more than any extra waking hour, and treats sleep as investment, not reward."
+          },
+          {
+           "t": 29.03,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Sleeping is not losing production time; it is protecting the machine that produces."
+          },
+          {
+           "t": 34.64,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Set a bedtime as a fixed commitment and treat it like a meeting with the boss."
+          },
+          {
+           "t": 39.96,
+           "scene": 3,
+           "who": "Rose",
+           "text": "How many recent bad decisions did you make tired?"
+          },
+          {
+           "t": 43.57,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Next chapter: Select: The Power of Extreme Criteria. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 8 de Esencialismo, de Greg McKeown: Dormir: protege el activo. Soy Rose."
+          },
+          {
+           "t": 5.86,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 13.16,
+           "scene": 1,
+           "who": "Rose",
+           "text": "El activo más importante que tienes eres tú mismo, y el sueño es su mantenimiento."
+          },
+          {
+           "t": 19.08,
+           "scene": 1,
+           "who": "Peter",
+           "text": "McKeown reúne evidencias de que dormir bien mejora la decisión, la creatividad y el desempeño más que cualquier hora extra despierto, y trata el sueño como inversión, no como recompensa."
+          },
+          {
+           "t": 31.55,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Dormir no es perder tiempo de producción; es proteger la máquina que produce."
+          },
+          {
+           "t": 37.15,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Define una hora de dormir como compromiso fijo y trátala como reunión con el jefe."
+          },
+          {
+           "t": 43.07,
+           "scene": 3,
+           "who": "Rose",
+           "text": "¿Cuántas decisiones malas recientes tomaste cansado?"
+          },
+          {
+           "t": 47.1,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En el próximo capítulo, seleccionar: el poder de los criterios extremos. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "essencialismo-cap-09",
+        "book": 42,
+        "chapter": 9,
+        "title": {
+         "pt": "Selecionar: o poder dos critérios extremos",
+         "en": "Select: The Power of Extreme Criteria",
+         "es": "Seleccionar: el poder de los criterios extremos"
+        },
+        "duration": {
+         "pt": "0:55",
+         "en": "0:51",
+         "es": "0:54"
+        },
+        "durationSecs": {
+         "pt": 55.2,
+         "en": 51.04,
+         "es": 54.28
+        },
+        "src": {
+         "pt": "assets/videocast/essencialismo-cap-09-pt.mp3",
+         "en": "assets/videocast/essencialismo-cap-09-en.mp3",
+         "es": "assets/videocast/essencialismo-cap-09-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            },
+            "sub": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 9",
+             "en": "Chapter 9",
+             "es": "Capítulo 9"
+            },
+            "sub": {
+             "pt": "Selecionar: o poder dos critérios extremos",
+             "en": "Select: The Power of Extreme Criteria",
+             "es": "Seleccionar: el poder de los criterios extremos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Greg McKeown",
+             "en": "Greg McKeown",
+             "es": "Greg McKeown"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 9 · Greg McKeown",
+           "en": "Essentialism · Chapter 9 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 9 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "O capítulo mais citado do",
+             "en": "The book's most cited chapter:",
+             "es": "El capítulo más citado del"
+            },
+            "sub": {
+             "pt": "livro: use critérios extremos para decidir",
+             "en": "use extreme criteria to decide",
+             "es": "libro: usa criterios extremos para decidir"
+            }
+           },
+           {
+            "label": {
+             "pt": "Liste o que uma oportunidade",
+             "en": "List what an opportunity must",
+             "es": "Lista lo que una oportunidad"
+            },
+            "sub": {
+             "pt": "precisa ter para ser um “sim, com certeza!”; se ela não passa no…",
+             "en": "have to be a “hell yes!”; if it does not pass the test, the answer…",
+             "es": "necesita tener para ser un “¡sí, por supuesto!”; si no pasa la…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Critério frouxo enche a vida",
+             "en": "Loose criteria fill life with",
+             "es": "El criterio flojo llena la"
+            },
+            "sub": {
+             "pt": "de coisas medianas",
+             "en": "mediocre things",
+             "es": "vida de cosas medianas"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 9 · Greg McKeown",
+           "en": "Essentialism · Chapter 9 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 9 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Se não é um sim óbvio, é um não.",
+             "en": "If it is not a clear yes, it is a no.",
+             "es": "Si no es un sí obvio, es un no."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 9 · Greg McKeown",
+           "en": "Essentialism · Chapter 9 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 9 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Para a próxima oportunidade, escreva três critérios mínimos e um critério ideal; só aceite se passar em todos.",
+             "en": "For the next opportunity, write three minimum criteria and one ideal criterion; only accept if it passes…",
+             "es": "Para la próxima oportunidad, escribe tres criterios mínimos y un criterio ideal; acepta solo si pasa todos."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 9 · Greg McKeown",
+           "en": "Essentialism · Chapter 9 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 9 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Qual compromisso mediano está ocupando o lugar de um excelente?",
+             "en": "Which mediocre commitment is occupying an excellent one's place?",
+             "es": "¿Qué compromiso mediano está ocupando el lugar de uno excelente?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Esclarecer: uma decisão que vale por mil",
+             "en": "Clarify: One Decision That Makes a Thousand",
+             "es": "Aclarar: una decisión que vale por mil"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 9 · Greg McKeown",
+           "en": "Essentialism · Chapter 9 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 9 · Greg McKeown"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 9 de Essencialismo, de Greg McKeown: Selecionar: o poder dos critérios extremos. Eu sou a Rose."
+          },
+          {
+           "t": 7.59,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 15.37,
+           "scene": 1,
+           "who": "Rose",
+           "text": "O capítulo mais citado do livro: use critérios extremos para decidir."
+          },
+          {
+           "t": 20.67,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Liste o que uma oportunidade precisa ter para ser um sim, com certeza!; se ela não passa no teste, a resposta é não, mesmo sendo boa. Critério frouxo enche a vida de coisas medianas."
+          },
+          {
+           "t": 33.36,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Se não é um sim óbvio, é um não."
+          },
+          {
+           "t": 36.23,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Para a próxima oportunidade, escreva três critérios mínimos e um critério ideal."
+          },
+          {
+           "t": 42.25,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Só aceite se passar em todos."
+          },
+          {
+           "t": 44.93,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Qual compromisso mediano está ocupando o lugar de um excelente?"
+          },
+          {
+           "t": 49.84,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, esclarecer: uma decisão que vale por mil. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 9 of Essentialism, by Greg McKeown: Select: The Power of Extreme Criteria. I'm Rose."
+          },
+          {
+           "t": 6.33,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 14.48,
+           "scene": 1,
+           "who": "Rose",
+           "text": "The book's most cited chapter: use extreme criteria to decide."
+          },
+          {
+           "t": 18.98,
+           "scene": 1,
+           "who": "Peter",
+           "text": "List what an opportunity must have to be a hell yes!; if it does not pass the test, the answer is no, even if it is good. Loose criteria fill life with mediocre things."
+          },
+          {
+           "t": 29.93,
+           "scene": 2,
+           "who": "Rose",
+           "text": "If it is not a clear yes, it is a no."
+          },
+          {
+           "t": 32.91,
+           "scene": 3,
+           "who": "Peter",
+           "text": "For the next opportunity, write three minimum criteria and one ideal criterion."
+          },
+          {
+           "t": 38.45,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Only accept if it passes them all."
+          },
+          {
+           "t": 41.25,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Which mediocre commitment is occupying an excellent one's place?"
+          },
+          {
+           "t": 45.87,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Clarify: One Decision That Makes a Thousand. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 9 de Esencialismo, de Greg McKeown: Seleccionar: el poder de los criterios extremos. Soy Rose."
+          },
+          {
+           "t": 7.34,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 14.73,
+           "scene": 1,
+           "who": "Rose",
+           "text": "El capítulo más citado del libro: usa criterios extremos para decidir."
+          },
+          {
+           "t": 19.96,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Lista lo que una oportunidad necesita tener para ser un ¡sí, por supuesto!; si no pasa la prueba, la respuesta es no, aunque sea buena. El criterio flojo llena la vida de cosas medianas."
+          },
+          {
+           "t": 32.59,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Si no es un sí obvio, es un no."
+          },
+          {
+           "t": 35.34,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Para la próxima oportunidad, escribe tres criterios mínimos y un criterio ideal."
+          },
+          {
+           "t": 41.2,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Acepta solo si pasa todos."
+          },
+          {
+           "t": 43.63,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Qué compromiso mediano está ocupando el lugar de uno excelente?"
+          },
+          {
+           "t": 48.48,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, aclarar: una decisión que vale por mil. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "essencialismo-cap-10",
+        "book": 42,
+        "chapter": 10,
+        "title": {
+         "pt": "Esclarecer: uma decisão que vale por mil",
+         "en": "Clarify: One Decision That Makes a Thousand",
+         "es": "Aclarar: una decisión que vale por mil"
+        },
+        "duration": {
+         "pt": "0:53",
+         "en": "0:50",
+         "es": "0:52"
+        },
+        "durationSecs": {
+         "pt": 53.48,
+         "en": 49.76,
+         "es": 51.8
+        },
+        "src": {
+         "pt": "assets/videocast/essencialismo-cap-10-pt.mp3",
+         "en": "assets/videocast/essencialismo-cap-10-en.mp3",
+         "es": "assets/videocast/essencialismo-cap-10-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            },
+            "sub": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 10",
+             "en": "Chapter 10",
+             "es": "Capítulo 10"
+            },
+            "sub": {
+             "pt": "Esclarecer: uma decisão que vale por mil",
+             "en": "Clarify: One Decision That Makes a Thousand",
+             "es": "Aclarar: una decisión que vale por mil"
+            }
+           },
+           {
+            "label": {
+             "pt": "Greg McKeown",
+             "en": "Greg McKeown",
+             "es": "Greg McKeown"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 10 · Greg McKeown",
+           "en": "Essentialism · Chapter 10 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 10 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Propósito vago gera decisões vagas",
+             "en": "Vague purpose generates vague decisions",
+             "es": "Un propósito vago genera decisiones"
+            },
+            "sub": {
+             "pt": "Esclarecer: uma decisão que vale por mil",
+             "en": "Clarify: One Decision That Makes a Thousand",
+             "es": "vagas"
+            }
+           },
+           {
+            "label": {
+             "pt": "McKeown defende uma intenção essencial:",
+             "en": "McKeown defends an essential intent:",
+             "es": "McKeown defiende una intención esencial:"
+            },
+            "sub": {
+             "pt": "uma frase concreta, inspiradora e mensurável que, uma vez definida,…",
+             "en": "a concrete, inspiring and measurable sentence that, once defined,…",
+             "es": "una frase concreta, inspiradora y medible que, una vez definida,…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Esclarecer: uma decisão que vale por mil",
+             "en": "Clarify: One Decision That Makes a…",
+             "es": "Aclarar: una decisión que vale por mil"
+            },
+            "sub": {
+             "pt": "Uma intenção clara decide por você mil vezes.",
+             "en": "One clear intent decides for you a thousand times.",
+             "es": "Una intención clara decide por ti mil veces."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 10 · Greg McKeown",
+           "en": "Essentialism · Chapter 10 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 10 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Uma intenção clara decide por você mil vezes.",
+             "en": "One clear intent decides for you a thousand times.",
+             "es": "Una intención clara decide por ti mil veces."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 10 · Greg McKeown",
+           "en": "Essentialism · Chapter 10 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 10 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Escreva em uma frase o que você quer alcançar neste ano e cole onde você decide coisas.",
+             "en": "Write in one sentence what you want to achieve this year and post it where you decide things.",
+             "es": "Escribe en una frase qué quieres alcanzar este año y pégala donde decides cosas."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 10 · Greg McKeown",
+           "en": "Essentialism · Chapter 10 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 10 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Sua intenção atual é concreta o bastante para dizer não por você?",
+             "en": "Is your current intent concrete enough to say no for you?",
+             "es": "¿Tu intención actual es lo bastante concreta para decir no por ti?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Ousar: o poder de um “não” elegante",
+             "en": "Dare: The Power of a Graceful “No”",
+             "es": "Atreverse: el poder de un “no” elegante"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 10 · Greg McKeown",
+           "en": "Essentialism · Chapter 10 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 10 · Greg McKeown"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 10 de Essencialismo, de Greg McKeown: Esclarecer: uma decisão que vale por mil. Eu sou a Rose."
+          },
+          {
+           "t": 7.6,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 15.47,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Propósito vago gera decisões vagas."
+          },
+          {
+           "t": 18.58,
+           "scene": 1,
+           "who": "Peter",
+           "text": "McKeown defende uma intenção essencial: uma frase concreta, inspiradora e mensurável que, uma vez definida, responde sozinha a centenas de perguntas futuras, porque cada pedido passa a ser testado contra ela."
+          },
+          {
+           "t": 33.12,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Uma intenção clara decide por você mil vezes."
+          },
+          {
+           "t": 36.89,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Escreva em uma frase o que você quer alcançar neste ano e cole onde você decide coisas."
+          },
+          {
+           "t": 43.43,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Sua intenção atual é concreta o bastante para dizer não por você?"
+          },
+          {
+           "t": 48.52,
+           "scene": 4,
+           "who": "Peter",
+           "text": "No próximo capítulo, ousar: o poder de um não elegante. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 10 of Essentialism, by Greg McKeown: Clarify: One Decision That Makes a Thousand. I'm Rose."
+          },
+          {
+           "t": 6.78,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 14.96,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Vague purpose generates vague decisions."
+          },
+          {
+           "t": 18.13,
+           "scene": 1,
+           "who": "Peter",
+           "text": "McKeown defends an essential intent: a concrete, inspiring and measurable sentence that, once defined, answers hundreds of future questions by itself, because every request gets tested against it."
+          },
+          {
+           "t": 30.83,
+           "scene": 2,
+           "who": "Rose",
+           "text": "One clear intent decides for you a thousand times."
+          },
+          {
+           "t": 34.62,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Write in one sentence what you want to achieve this year and post it where you decide things."
+          },
+          {
+           "t": 41.03,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Is your current intent concrete enough to say no for you?"
+          },
+          {
+           "t": 45.24,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Next chapter: Dare: The Power of a Graceful No. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 10 de Esencialismo, de Greg McKeown: Aclarar: una decisión que vale por mil. Soy Rose."
+          },
+          {
+           "t": 6.89,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 14.37,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Un propósito vago genera decisiones vagas."
+          },
+          {
+           "t": 17.85,
+           "scene": 1,
+           "who": "Peter",
+           "text": "McKeown defiende una intención esencial: una frase concreta, inspiradora y medible que, una vez definida, responde sola a cientos de preguntas futuras, porque cada pedido pasa a probarse contra ella."
+          },
+          {
+           "t": 31.44,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Una intención clara decide por ti mil veces."
+          },
+          {
+           "t": 35.05,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Escribe en una frase qué quieres alcanzar este año y pégala donde decides cosas."
+          },
+          {
+           "t": 40.98,
+           "scene": 3,
+           "who": "Rose",
+           "text": "¿Tu intención actual es lo bastante concreta para decir no por ti?"
+          },
+          {
+           "t": 46.0,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En el próximo capítulo, atreverse: el poder de un no elegante. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "essencialismo-cap-11",
+        "book": 42,
+        "chapter": 11,
+        "title": {
+         "pt": "Ousar: o poder de um “não” elegante",
+         "en": "Dare: The Power of a Graceful “No”",
+         "es": "Atreverse: el poder de un “no” elegante"
+        },
+        "duration": {
+         "pt": "0:55",
+         "en": "0:54",
+         "es": "0:56"
+        },
+        "durationSecs": {
+         "pt": 55.04,
+         "en": 53.96,
+         "es": 55.88
+        },
+        "src": {
+         "pt": "assets/videocast/essencialismo-cap-11-pt.mp3",
+         "en": "assets/videocast/essencialismo-cap-11-en.mp3",
+         "es": "assets/videocast/essencialismo-cap-11-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            },
+            "sub": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 11",
+             "en": "Chapter 11",
+             "es": "Capítulo 11"
+            },
+            "sub": {
+             "pt": "Ousar: o poder de um “não” elegante",
+             "en": "Dare: The Power of a Graceful “No”",
+             "es": "Atreverse: el poder de un “no” elegante"
+            }
+           },
+           {
+            "label": {
+             "pt": "Greg McKeown",
+             "en": "Greg McKeown",
+             "es": "Greg McKeown"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 11 · Greg McKeown",
+           "en": "Essentialism · Chapter 11 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 11 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Dizer não é desconfortável, e",
+             "en": "Saying no is uncomfortable, and",
+             "es": "Decir no es incómodo, y"
+            },
+            "sub": {
+             "pt": "é exatamente por isso que quase ninguém diz",
+             "en": "that is exactly why almost nobody says it",
+             "es": "es exactamente por eso que casi nadie lo dice"
+            }
+           },
+           {
+            "label": {
+             "pt": "O capítulo mostra que o",
+             "en": "The chapter shows the graceful",
+             "es": "El capítulo muestra que el"
+            },
+            "sub": {
+             "pt": "não elegante separa a decisão da relação: recusa-se o pedido, não a…",
+             "en": "no separates the decision from the relationship: you refuse the…",
+             "es": "no elegante separa la decisión de la relación: se rechaza el pedido,…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Ousar: o poder de um “não” elegante",
+             "en": "Dare: The Power of a Graceful “No”",
+             "es": "Atreverse: el poder de un “no” elegante"
+            },
+            "sub": {
+             "pt": "Um não claro agora vale mais que um sim ressentido depois.",
+             "en": "A clear no now is worth more than a resentful yes later.",
+             "es": "Un no claro ahora vale más que un sí resentido después."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 11 · Greg McKeown",
+           "en": "Essentialism · Chapter 11 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 11 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Um não claro agora vale mais que um sim ressentido depois.",
+             "en": "A clear no now is worth more than a resentful yes later.",
+             "es": "Un no claro ahora vale más que un sí resentido después."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 11 · Greg McKeown",
+           "en": "Essentialism · Chapter 11 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 11 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Prepare sua frase padrão: “não vou conseguir assumir isso, porque estou focado em X; posso ajudar indicando…",
+             "en": "Prepare your standard line: “I will not be able to take this on, because I am focused on X; I can help by…",
+             "es": "Prepara tu frase estándar: “no voy a poder asumir esto, porque estoy enfocado en X; puedo ayudar indicando a…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 11 · Greg McKeown",
+           "en": "Essentialism · Chapter 11 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 11 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Para quem você tem dito sim por medo de decepcionar?",
+             "en": "Who have you been saying yes to out of fear of disappointing?",
+             "es": "¿A quién le has dicho sí por miedo a decepcionar?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Descomprometer-se: corte as perdas",
+             "en": "Uncommit: Win Big by Cutting Your Losses",
+             "es": "Descomprometerse: corta las pérdidas"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 11 · Greg McKeown",
+           "en": "Essentialism · Chapter 11 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 11 · Greg McKeown"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 11 de Essencialismo, de Greg McKeown: Ousar: o poder de um não elegante. Eu sou a Rose."
+          },
+          {
+           "t": 7.21,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 15.14,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Dizer não é desconfortável, e é exatamente por isso que quase ninguém diz."
+          },
+          {
+           "t": 20.88,
+           "scene": 1,
+           "who": "Peter",
+           "text": "O capítulo mostra que o não elegante separa a decisão da relação: recusa-se o pedido, não a pessoa, com clareza, respeito e, quando possível, uma alternativa."
+          },
+          {
+           "t": 32.22,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Um não claro agora vale mais que um sim ressentido depois."
+          },
+          {
+           "t": 36.89,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Prepare sua frase padrão: não vou conseguir assumir isso, porque estou focado em X."
+          },
+          {
+           "t": 43.23,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Posso ajudar indicando Y."
+          },
+          {
+           "t": 45.7,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Para quem você tem dito sim por medo de decepcionar?"
+          },
+          {
+           "t": 49.97,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, descomprometer-se: corte as perdas. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 11 of Essentialism, by Greg McKeown: Dare: The Power of a Graceful No. I'm Rose."
+          },
+          {
+           "t": 6.15,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 14.38,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Saying no is uncomfortable, and that is exactly why almost nobody says it."
+          },
+          {
+           "t": 19.67,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The chapter shows the graceful no separates the decision from the relationship: you refuse the request, not the person, with clarity, respect and, when possible, an alternative."
+          },
+          {
+           "t": 31.28,
+           "scene": 2,
+           "who": "Rose",
+           "text": "A clear no now is worth more than a resentful yes later."
+          },
+          {
+           "t": 35.46,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Prepare your standard line: I will not be able to take this on, because I am focused on X."
+          },
+          {
+           "t": 41.73,
+           "scene": 3,
+           "who": "Rose",
+           "text": "I can help by pointing you to Y."
+          },
+          {
+           "t": 44.43,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Who have you been saying yes to out of fear of disappointing?"
+          },
+          {
+           "t": 48.92,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Uncommit: Win Big by Cutting Your Losses. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 11 de Esencialismo, de Greg McKeown: Atreverse: el poder de un no elegante. Soy Rose."
+          },
+          {
+           "t": 7.06,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 14.79,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Decir no es incómodo, y es exactamente por eso que casi nadie lo dice."
+          },
+          {
+           "t": 20.25,
+           "scene": 1,
+           "who": "Peter",
+           "text": "El capítulo muestra que el no elegante separa la decisión de la relación: se rechaza el pedido, no a la persona, con claridad, respeto y, cuando es posible, una alternativa."
+          },
+          {
+           "t": 32.57,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Un no claro ahora vale más que un sí resentido después."
+          },
+          {
+           "t": 37.03,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Prepara tu frase estándar: no voy a poder asumir esto, porque estoy enfocado en X."
+          },
+          {
+           "t": 43.29,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Puedo ayudar indicando a Y."
+          },
+          {
+           "t": 45.89,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿A quién le has dicho sí por miedo a decepcionar?"
+          },
+          {
+           "t": 49.95,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, descomprometerse: corta las pérdidas. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "essencialismo-cap-12",
+        "book": 42,
+        "chapter": 12,
+        "title": {
+         "pt": "Descomprometer-se: corte as perdas",
+         "en": "Uncommit: Win Big by Cutting Your Losses",
+         "es": "Descomprometerse: corta las pérdidas"
+        },
+        "duration": {
+         "pt": "0:53",
+         "en": "0:50",
+         "es": "0:54"
+        },
+        "durationSecs": {
+         "pt": 52.6,
+         "en": 49.8,
+         "es": 53.84
+        },
+        "src": {
+         "pt": "assets/videocast/essencialismo-cap-12-pt.mp3",
+         "en": "assets/videocast/essencialismo-cap-12-en.mp3",
+         "es": "assets/videocast/essencialismo-cap-12-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            },
+            "sub": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 12",
+             "en": "Chapter 12",
+             "es": "Capítulo 12"
+            },
+            "sub": {
+             "pt": "Descomprometer-se: corte as perdas",
+             "en": "Uncommit: Win Big by Cutting Your Losses",
+             "es": "Descomprometerse: corta las pérdidas"
+            }
+           },
+           {
+            "label": {
+             "pt": "Greg McKeown",
+             "en": "Greg McKeown",
+             "es": "Greg McKeown"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 12 · Greg McKeown",
+           "en": "Essentialism · Chapter 12 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 12 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Continuar num projeto ruim só",
+             "en": "Staying in a bad project",
+             "es": "Seguir en un proyecto malo"
+            },
+            "sub": {
+             "pt": "porque já investiu nele é a falácia do custo afundado",
+             "en": "just because you already invested in it is the sunk cost fallacy",
+             "es": "solo porque ya invertiste en él es la falacia del costo hundido"
+            }
+           },
+           {
+            "label": {
+             "pt": "McKeown ensina a perguntar: “se",
+             "en": "McKeown teaches asking: “if I",
+             "es": "McKeown enseña a preguntar: “si"
+            },
+            "sub": {
+             "pt": "eu não estivesse nisso, entraria agora?” — e a tratar o…",
+             "en": "were not in this, would I get in now?” — and treating uncommitting…",
+             "es": "no estuviera en esto, ¿entraría ahora?”, y a tratar el descompromiso…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Descomprometer-se: corte as perdas",
+             "en": "Uncommit: Win Big by Cutting Your Losses",
+             "es": "Descomprometerse: corta las pérdidas"
+            },
+            "sub": {
+             "pt": "O tempo já gasto não volta; o que você protege é o tempo que ainda…",
+             "en": "Time already spent does not come back; what you protect is the time…",
+             "es": "El tiempo ya gastado no vuelve; lo que proteges es el tiempo que aún…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 12 · Greg McKeown",
+           "en": "Essentialism · Chapter 12 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 12 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "O tempo já gasto não volta; o que você protege é o tempo que ainda tem.",
+             "en": "Time already spent does not come back; what you protect is the time you still have.",
+             "es": "El tiempo ya gastado no vuelve; lo que proteges es el tiempo que aún tienes."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 12 · Greg McKeown",
+           "en": "Essentialism · Chapter 12 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 12 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Revise um compromisso antigo com a pergunta: “se fosse hoje, eu começaria?”. Se não, planeje a saída.",
+             "en": "Review an old commitment with the question: “if it were today, would I start?”. If not, plan the exit.",
+             "es": "Revisa un compromiso antiguo con la pregunta: “si fuera hoy, ¿empezaría?”. Si no, planea la salida."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 12 · Greg McKeown",
+           "en": "Essentialism · Chapter 12 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 12 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "O que você mantém só porque já investiu demais para largar?",
+             "en": "What do you keep only because you invested too much to let go?",
+             "es": "¿Qué mantienes solo porque ya invertiste demasiado para soltarlo?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Editar: a arte invisível",
+             "en": "Edit: The Invisible Art",
+             "es": "Editar: el arte invisible"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 12 · Greg McKeown",
+           "en": "Essentialism · Chapter 12 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 12 · Greg McKeown"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 12 de Essencialismo, de Greg McKeown: Descomprometer-se: corte as perdas. Eu sou a Rose."
+          },
+          {
+           "t": 7.08,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 14.81,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Continuar num projeto ruim só porque já investiu nele é a falácia do custo afundado."
+          },
+          {
+           "t": 21.04,
+           "scene": 1,
+           "who": "Peter",
+           "text": "McKeown ensina a perguntar: se eu não estivesse nisso, entraria agora?, e a tratar o descompromisso como vitória, não como fracasso."
+          },
+          {
+           "t": 30.39,
+           "scene": 2,
+           "who": "Rose",
+           "text": "O tempo já gasto não volta; o que você protege é o tempo que ainda tem."
+          },
+          {
+           "t": 35.78,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Revise um compromisso antigo com a pergunta: se fosse hoje, eu começaria?."
+          },
+          {
+           "t": 41.37,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Se não, planeje a saída."
+          },
+          {
+           "t": 43.7,
+           "scene": 4,
+           "who": "Peter",
+           "text": "O que você mantém só porque já investiu demais para largar?"
+          },
+          {
+           "t": 48.31,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, editar: a arte invisível. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 12 of Essentialism, by Greg McKeown: Uncommit: Win Big by Cutting Your Losses. I'm Rose."
+          },
+          {
+           "t": 6.47,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 14.5,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Staying in a bad project just because you already invested in it is the sunk cost fallacy."
+          },
+          {
+           "t": 20.62,
+           "scene": 1,
+           "who": "Peter",
+           "text": "McKeown teaches asking: if I were not in this, would I get in now?, and treating uncommitting as victory, not failure."
+          },
+          {
+           "t": 28.41,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Time already spent does not come back; what you protect is the time you still have."
+          },
+          {
+           "t": 34.1,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Review an old commitment with the question: if it were today, would I start?."
+          },
+          {
+           "t": 39.43,
+           "scene": 3,
+           "who": "Rose",
+           "text": "If not, plan the exit."
+          },
+          {
+           "t": 41.47,
+           "scene": 4,
+           "who": "Peter",
+           "text": "What do you keep only because you invested too much to let go?"
+          },
+          {
+           "t": 45.9,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Edit: The Invisible Art. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 12 de Esencialismo, de Greg McKeown: Descomprometerse: corta las pérdidas. Soy Rose."
+          },
+          {
+           "t": 6.82,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 14.35,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Seguir en un proyecto malo solo porque ya invertiste en él es la falacia del costo hundido."
+          },
+          {
+           "t": 21.04,
+           "scene": 1,
+           "who": "Peter",
+           "text": "McKeown enseña a preguntar: si no estuviera en esto, ¿entraría ahora?, y a tratar el descompromiso como victoria, no como fracaso."
+          },
+          {
+           "t": 30.26,
+           "scene": 2,
+           "who": "Rose",
+           "text": "El tiempo ya gastado no vuelve; lo que proteges es el tiempo que aún tienes."
+          },
+          {
+           "t": 35.98,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Revisa un compromiso antiguo con la pregunta: si fuera hoy, ¿empezaría?."
+          },
+          {
+           "t": 41.44,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Si no, planea la salida."
+          },
+          {
+           "t": 43.77,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Qué mantienes solo porque ya invertiste demasiado para soltarlo?"
+          },
+          {
+           "t": 48.77,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, editar: el arte invisible. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "essencialismo-cap-13",
+        "book": 42,
+        "chapter": 13,
+        "title": {
+         "pt": "Editar: a arte invisível",
+         "en": "Edit: The Invisible Art",
+         "es": "Editar: el arte invisible"
+        },
+        "duration": {
+         "pt": "0:53",
+         "en": "0:48",
+         "es": "0:53"
+        },
+        "durationSecs": {
+         "pt": 53.48,
+         "en": 48.32,
+         "es": 53.24
+        },
+        "src": {
+         "pt": "assets/videocast/essencialismo-cap-13-pt.mp3",
+         "en": "assets/videocast/essencialismo-cap-13-en.mp3",
+         "es": "assets/videocast/essencialismo-cap-13-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            },
+            "sub": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 13",
+             "en": "Chapter 13",
+             "es": "Capítulo 13"
+            },
+            "sub": {
+             "pt": "Editar: a arte invisível",
+             "en": "Edit: The Invisible Art",
+             "es": "Editar: el arte invisible"
+            }
+           },
+           {
+            "label": {
+             "pt": "Greg McKeown",
+             "en": "Greg McKeown",
+             "es": "Greg McKeown"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 13 · Greg McKeown",
+           "en": "Essentialism · Chapter 13 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 13 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Editores de cinema e de",
+             "en": "Film and text editors know:",
+             "es": "Los editores de cine y"
+            },
+            "sub": {
+             "pt": "texto sabem: cortar o bom para revelar o ótimo",
+             "en": "cut the good to reveal the great",
+             "es": "de texto lo saben: cortar lo bueno para revelar lo excelente"
+            }
+           },
+           {
+            "label": {
+             "pt": "Aplicado à vida, editar é",
+             "en": "Applied to life, editing is",
+             "es": "Aplicado a la vida, editar"
+            },
+            "sub": {
+             "pt": "remover atividades, palavras e compromissos que não servem ao…",
+             "en": "removing activities, words and commitments that do not serve the…",
+             "es": "es remover actividades, palabras y compromisos que no sirven a lo…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Editar: a arte invisível",
+             "en": "Edit: The Invisible Art",
+             "es": "Editar: el arte invisible"
+            },
+            "sub": {
+             "pt": "Editar não é perder: é revelar o que estava escondido no excesso.",
+             "en": "Editing is not losing: it is revealing what was hidden in the excess.",
+             "es": "Editar no es perder: es revelar lo que estaba escondido en el exceso."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 13 · Greg McKeown",
+           "en": "Essentialism · Chapter 13 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 13 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Editar não é perder: é revelar o que estava escondido no excesso.",
+             "en": "Editing is not losing: it is revealing what was hidden in the excess.",
+             "es": "Editar no es perder: es revelar lo que estaba escondido en el exceso."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 13 · Greg McKeown",
+           "en": "Essentialism · Chapter 13 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 13 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Corte uma reunião recorrente, uma assinatura e um compromisso desta semana.",
+             "en": "Cut one recurring meeting, one subscription and one commitment this week.",
+             "es": "Corta una reunión recurrente, una suscripción y un compromiso de esta semana."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 13 · Greg McKeown",
+           "en": "Essentialism · Chapter 13 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 13 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Se a sua agenda fosse um texto, quais parágrafos um editor cortaria?",
+             "en": "If your agenda were a text, which paragraphs would an editor cut?",
+             "es": "Si tu agenda fuera un texto, ¿qué párrafos cortaría un editor?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Limitar: a liberdade de pôr limites",
+             "en": "Limit: The Freedom of Setting Boundaries",
+             "es": "Limitar: la libertad de poner límites"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 13 · Greg McKeown",
+           "en": "Essentialism · Chapter 13 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 13 · Greg McKeown"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 13 de Essencialismo, de Greg McKeown: Editar: a arte invisível. Eu sou a Rose."
+          },
+          {
+           "t": 6.52,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 14.36,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Editores de cinema e de texto sabem: cortar o bom para revelar o ótimo."
+          },
+          {
+           "t": 19.82,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Aplicado à vida, editar é remover atividades, palavras e compromissos que não servem ao essencial, e resistir à tentação de preencher o espaço liberado com mais ruído."
+          },
+          {
+           "t": 31.61,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Editar não é perder: é revelar o que estava escondido no excesso."
+          },
+          {
+           "t": 36.69,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Corte uma reunião recorrente."
+          },
+          {
+           "t": 39.39,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Uma assinatura e um compromisso desta semana."
+          },
+          {
+           "t": 43.14,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Se a sua agenda fosse um texto, quais parágrafos um editor cortaria?"
+          },
+          {
+           "t": 48.41,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, limitar: a liberdade de pôr limites. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 13 of Essentialism, by Greg McKeown: Edit: The Invisible Art. I'm Rose."
+          },
+          {
+           "t": 5.37,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 13.27,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Film and text editors know: cut the good to reveal the great."
+          },
+          {
+           "t": 17.58,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Applied to life, editing is removing activities, words and commitments that do not serve the essential, and resisting the temptation to fill the freed space with more noise."
+          },
+          {
+           "t": 28.5,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Editing is not losing: it is revealing what was hidden in the excess."
+          },
+          {
+           "t": 33.28,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Cut one recurring meeting."
+          },
+          {
+           "t": 35.52,
+           "scene": 3,
+           "who": "Rose",
+           "text": "One subscription and one commitment this week."
+          },
+          {
+           "t": 38.94,
+           "scene": 4,
+           "who": "Peter",
+           "text": "If your agenda were a text, which paragraphs would an editor cut?"
+          },
+          {
+           "t": 43.48,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Limit: The Freedom of Setting Boundaries. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 13 de Esencialismo, de Greg McKeown: Editar: el arte invisible. Soy Rose."
+          },
+          {
+           "t": 6.0,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 13.41,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Los editores de cine y de texto lo saben: cortar lo bueno para revelar lo excelente."
+          },
+          {
+           "t": 19.53,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Aplicado a la vida, editar es remover actividades, palabras y compromisos que no sirven a lo esencial, y resistir la tentación de llenar el espacio liberado con más ruido."
+          },
+          {
+           "t": 31.22,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Editar no es perder: es revelar lo que estaba escondido en el exceso."
+          },
+          {
+           "t": 36.39,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Corta una reunión recurrente."
+          },
+          {
+           "t": 39.0,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Una suscripción y un compromiso de esta semana."
+          },
+          {
+           "t": 42.77,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Si tu agenda fuera un texto, ¿qué párrafos cortaría un editor?"
+          },
+          {
+           "t": 47.49,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, limitar: la libertad de poner límites. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "essencialismo-cap-14",
+        "book": 42,
+        "chapter": 14,
+        "title": {
+         "pt": "Limitar: a liberdade de pôr limites",
+         "en": "Limit: The Freedom of Setting Boundaries",
+         "es": "Limitar: la libertad de poner límites"
+        },
+        "duration": {
+         "pt": "0:57",
+         "en": "0:52",
+         "es": "0:56"
+        },
+        "durationSecs": {
+         "pt": 57.32,
+         "en": 52.2,
+         "es": 55.52
+        },
+        "src": {
+         "pt": "assets/videocast/essencialismo-cap-14-pt.mp3",
+         "en": "assets/videocast/essencialismo-cap-14-en.mp3",
+         "es": "assets/videocast/essencialismo-cap-14-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            },
+            "sub": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 14",
+             "en": "Chapter 14",
+             "es": "Capítulo 14"
+            },
+            "sub": {
+             "pt": "Limitar: a liberdade de pôr limites",
+             "en": "Limit: The Freedom of Setting Boundaries",
+             "es": "Limitar: la libertad de poner límites"
+            }
+           },
+           {
+            "label": {
+             "pt": "Greg McKeown",
+             "en": "Greg McKeown",
+             "es": "Greg McKeown"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 14 · Greg McKeown",
+           "en": "Essentialism · Chapter 14 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 14 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Limites não aprisionam: libertam",
+             "en": "Limits do not imprison: they",
+             "es": "Los límites no aprisionan: liberan"
+            },
+            "sub": {
+             "pt": "Limitar: a liberdade de pôr limites",
+             "en": "free",
+             "es": "Limitar: la libertad de poner límites"
+            }
+           },
+           {
+            "label": {
+             "pt": "Quem não define os próprios",
+             "en": "Whoever does not define their",
+             "es": "Quien no define sus propios"
+            },
+            "sub": {
+             "pt": "limites vira o limite dos outros — disponível para tudo, dono de nada",
+             "en": "own limits becomes other people's limit — available for everything,…",
+             "es": "límites se vuelve el límite de los demás, disponible para todo,…"
+            }
+           },
+           {
+            "label": {
+             "pt": "McKeown mostra que estabelecer…",
+             "en": "McKeown shows that setting clear",
+             "es": "McKeown muestra que establecer fronteras"
+            },
+            "sub": {
+             "pt": "claras, e comunicá-las, protege o essencial sem precisar negociar…",
+             "en": "boundaries, and communicating them, protects the essential without…",
+             "es": "claras, y comunicarlas, protege lo esencial sin negociar cada pedido"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 14 · Greg McKeown",
+           "en": "Essentialism · Chapter 14 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 14 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Limite claro é liberdade; limite nenhum é servidão às demandas alheias.",
+             "en": "A clear limit is freedom; no limit is servitude to other people's demands.",
+             "es": "Límite claro es libertad; ningún límite es servidumbre a las demandas ajenas."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 14 · Greg McKeown",
+           "en": "Essentialism · Chapter 14 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 14 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Defina e comunique um limite simples: horário de responder mensagens, por exemplo.",
+             "en": "Define and communicate one simple limit: message-replying hours, for example.",
+             "es": "Define y comunica un límite simple: el horario para responder mensajes, por ejemplo."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 14 · Greg McKeown",
+           "en": "Essentialism · Chapter 14 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 14 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Qual limite, se existisse, devolveria suas noites ou fins de semana?",
+             "en": "Which limit, if it existed, would give back your nights or weekends?",
+             "es": "¿Qué límite, si existiera, devolvería tus noches o fines de semana?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Margem: a vantagem injusta",
+             "en": "Buffer: The Unfair Advantage",
+             "es": "Margen: la ventaja injusta"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 14 · Greg McKeown",
+           "en": "Essentialism · Chapter 14 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 14 · Greg McKeown"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 14 de Essencialismo, de Greg McKeown: Limitar: a liberdade de pôr limites. Eu sou a Rose."
+          },
+          {
+           "t": 7.51,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 15.63,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Limites não aprisionam: libertam."
+          },
+          {
+           "t": 18.7,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Quem não define os próprios limites vira o limite dos outros, disponível para tudo, dono de nada. McKeown mostra que estabelecer fronteiras claras, e comunicá-las, protege o essencial sem precisar negociar cada pedido."
+          },
+          {
+           "t": 34.39,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Limite claro é liberdade; limite nenhum é servidão às demandas alheias."
+          },
+          {
+           "t": 40.06,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Defina e comunique um limite simples."
+          },
+          {
+           "t": 43.4,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Horário de responder mensagens, por exemplo."
+          },
+          {
+           "t": 47.22,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Qual limite, se existisse, devolveria suas noites ou fins de semana?"
+          },
+          {
+           "t": 52.68,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, margem: a vantagem injusta. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 14 of Essentialism, by Greg McKeown: Limit: The Freedom of Setting Boundaries. I'm Rose."
+          },
+          {
+           "t": 6.43,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 14.4,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Limits do not imprison: they free."
+          },
+          {
+           "t": 17.14,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Whoever does not define their own limits becomes other people's limit, available for everything, owner of nothing. McKeown shows that setting clear boundaries, and communicating them, protects the essential without negotiating every request."
+          },
+          {
+           "t": 32.2,
+           "scene": 2,
+           "who": "Rose",
+           "text": "A clear limit is freedom; no limit is servitude to other people's demands."
+          },
+          {
+           "t": 37.32,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Define and communicate one simple limit."
+          },
+          {
+           "t": 40.41,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Message-replying hours, for example."
+          },
+          {
+           "t": 43.27,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Which limit, if it existed, would give back your nights or weekends?"
+          },
+          {
+           "t": 48.03,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Buffer: The Unfair Advantage. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 14 de Esencialismo, de Greg McKeown: Limitar: la libertad de poner límites. Soy Rose."
+          },
+          {
+           "t": 6.91,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 14.47,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Los límites no aprisionan: liberan."
+          },
+          {
+           "t": 17.53,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Quien no define sus propios límites se vuelve el límite de los demás, disponible para todo, dueño de nada. McKeown muestra que establecer fronteras claras, y comunicarlas, protege lo esencial sin negociar cada pedido."
+          },
+          {
+           "t": 32.45,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Límite claro es libertad; ningún límite es servidumbre a las demandas ajenas."
+          },
+          {
+           "t": 38.25,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Define y comunica un límite simple."
+          },
+          {
+           "t": 41.31,
+           "scene": 3,
+           "who": "Rose",
+           "text": "El horario para responder mensajes, por ejemplo."
+          },
+          {
+           "t": 45.22,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Qué límite, si existiera, devolvería tus noches o fines de semana?"
+          },
+          {
+           "t": 50.37,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, margen: la ventaja injusta. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "essencialismo-cap-15",
+        "book": 42,
+        "chapter": 15,
+        "title": {
+         "pt": "Margem: a vantagem injusta",
+         "en": "Buffer: The Unfair Advantage",
+         "es": "Margen: la ventaja injusta"
+        },
+        "duration": {
+         "pt": "0:50",
+         "en": "0:49",
+         "es": "0:53"
+        },
+        "durationSecs": {
+         "pt": 50.4,
+         "en": 48.52,
+         "es": 52.84
+        },
+        "src": {
+         "pt": "assets/videocast/essencialismo-cap-15-pt.mp3",
+         "en": "assets/videocast/essencialismo-cap-15-en.mp3",
+         "es": "assets/videocast/essencialismo-cap-15-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            },
+            "sub": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 15",
+             "en": "Chapter 15",
+             "es": "Capítulo 15"
+            },
+            "sub": {
+             "pt": "Margem: a vantagem injusta",
+             "en": "Buffer: The Unfair Advantage",
+             "es": "Margen: la ventaja injusta"
+            }
+           },
+           {
+            "label": {
+             "pt": "Greg McKeown",
+             "en": "Greg McKeown",
+             "es": "Greg McKeown"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 15 · Greg McKeown",
+           "en": "Essentialism · Chapter 15 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 15 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Imprevistos não são exceção: são",
+             "en": "The unexpected is not the",
+             "es": "Los imprevistos no son la"
+            },
+            "sub": {
+             "pt": "a regra",
+             "en": "exception: it is the rule",
+             "es": "excepción: son la regla"
+            }
+           },
+           {
+            "label": {
+             "pt": "O essencialista cria margem —",
+             "en": "The essentialist builds buffer —",
+             "es": "El esencialista crea margen, de"
+            },
+            "sub": {
+             "pt": "de tempo, de dinheiro, de energia — antes de precisar dela,…",
+             "en": "of time, money, energy — before needing it, planning for the worst…",
+             "es": "tiempo, de dinero, de energía, antes de necesitarlo, planeando para…"
+            }
+           },
+           {
+            "label": {
+             "pt": "É a vantagem de quem",
+             "en": "It is the advantage of",
+             "es": "Es la ventaja de quien"
+            },
+            "sub": {
+             "pt": "nunca é pego de surpresa",
+             "en": "whoever is never caught by surprise",
+             "es": "nunca es tomado por sorpresa"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 15 · Greg McKeown",
+           "en": "Essentialism · Chapter 15 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 15 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Quem planeja sem margem planeja para dar errado.",
+             "en": "Whoever plans without buffer plans to go wrong.",
+             "es": "Quien planea sin margen planea para que salga mal."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 15 · Greg McKeown",
+           "en": "Essentialism · Chapter 15 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 15 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Some 50% à sua estimativa de tempo da próxima tarefa importante.",
+             "en": "Add 50% to your time estimate for the next important task.",
+             "es": "Suma 50% a tu estimación de tiempo de la próxima tarea importante."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 15 · Greg McKeown",
+           "en": "Essentialism · Chapter 15 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 15 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Onde a falta de margem tem transformado imprevisto pequeno em crise?",
+             "en": "Where has lack of buffer turned a small surprise into a crisis?",
+             "es": "¿Dónde la falta de margen ha convertido un imprevisto pequeño en crisis?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Subtrair: remover obstáculos em vez de empurrar mais",
+             "en": "Subtract: Bring Forth More by Removing Obstacles",
+             "es": "Sustraer: remover obstáculos en vez de empujar más"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 15 · Greg McKeown",
+           "en": "Essentialism · Chapter 15 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 15 · Greg McKeown"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 15 de Essencialismo, de Greg McKeown: Margem: a vantagem injusta. Eu sou a Rose."
+          },
+          {
+           "t": 6.47,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 14.09,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Imprevistos não são exceção: são a regra."
+          },
+          {
+           "t": 17.48,
+           "scene": 1,
+           "who": "Peter",
+           "text": "O essencialista cria margem, de tempo, de dinheiro, de energia, antes de precisar dela, planejando para o pior caso em vez de torcer pelo melhor. É a vantagem de quem nunca é pego de surpresa."
+          },
+          {
+           "t": 30.55,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Quem planeja sem margem planeja para dar errado."
+          },
+          {
+           "t": 34.39,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Some 50% à sua estimativa de tempo da próxima tarefa importante."
+          },
+          {
+           "t": 39.26,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Onde a falta de margem tem transformado imprevisto pequeno em crise?"
+          },
+          {
+           "t": 44.38,
+           "scene": 4,
+           "who": "Peter",
+           "text": "No próximo capítulo, subtrair: remover obstáculos em vez de empurrar mais. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 15 of Essentialism, by Greg McKeown: Buffer: The Unfair Advantage. I'm Rose."
+          },
+          {
+           "t": 5.87,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 14.05,
+           "scene": 1,
+           "who": "Rose",
+           "text": "The unexpected is not the exception: it is the rule."
+          },
+          {
+           "t": 17.97,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The essentialist builds buffer, of time, money, energy, before needing it, planning for the worst case instead of hoping for the best. It is the advantage of whoever is never caught by surprise."
+          },
+          {
+           "t": 30.55,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Whoever plans without buffer plans to go wrong."
+          },
+          {
+           "t": 34.16,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Add 50% to your time estimate for the next important task."
+          },
+          {
+           "t": 38.44,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Where has lack of buffer turned a small surprise into a crisis?"
+          },
+          {
+           "t": 43.02,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Next chapter: Subtract: Bring Forth More by Removing Obstacles. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 15 de Esencialismo, de Greg McKeown: Margen: la ventaja injusta. Soy Rose."
+          },
+          {
+           "t": 6.24,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 13.85,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Los imprevistos no son la excepción: son la regla."
+          },
+          {
+           "t": 17.92,
+           "scene": 1,
+           "who": "Peter",
+           "text": "El esencialista crea margen, de tiempo, de dinero, de energía, antes de necesitarlo, planeando para el peor caso en vez de esperar el mejor. Es la ventaja de quien nunca es tomado por sorpresa."
+          },
+          {
+           "t": 31.38,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Quien planea sin margen planea para que salga mal."
+          },
+          {
+           "t": 35.45,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Suma 50% a tu estimación de tiempo de la próxima tarea importante."
+          },
+          {
+           "t": 40.57,
+           "scene": 3,
+           "who": "Rose",
+           "text": "¿Dónde la falta de margen ha convertido un imprevisto pequeño en crisis?"
+          },
+          {
+           "t": 46.08,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En el próximo capítulo, sustraer: remover obstáculos en vez de empujar más. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "essencialismo-cap-16",
+        "book": 42,
+        "chapter": 16,
+        "title": {
+         "pt": "Subtrair: remover obstáculos em vez de empurrar mais",
+         "en": "Subtract: Bring Forth More by Removing Obstacles",
+         "es": "Sustraer: remover obstáculos en vez de empujar más"
+        },
+        "duration": {
+         "pt": "0:55",
+         "en": "0:50",
+         "es": "0:55"
+        },
+        "durationSecs": {
+         "pt": 55.2,
+         "en": 50.12,
+         "es": 54.6
+        },
+        "src": {
+         "pt": "assets/videocast/essencialismo-cap-16-pt.mp3",
+         "en": "assets/videocast/essencialismo-cap-16-en.mp3",
+         "es": "assets/videocast/essencialismo-cap-16-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            },
+            "sub": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 16",
+             "en": "Chapter 16",
+             "es": "Capítulo 16"
+            },
+            "sub": {
+             "pt": "Subtrair: remover obstáculos em vez de empurrar mais",
+             "en": "Subtract: Bring Forth More by Removing Obstacles",
+             "es": "Sustraer: remover obstáculos en vez de empujar más"
+            }
+           },
+           {
+            "label": {
+             "pt": "Greg McKeown",
+             "en": "Greg McKeown",
+             "es": "Greg McKeown"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 16 · Greg McKeown",
+           "en": "Essentialism · Chapter 16 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 16 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Em vez de forçar mais",
+             "en": "Instead of forcing more effort,",
+             "es": "En vez de forzar más"
+            },
+            "sub": {
+             "pt": "esforço, o essencialista procura o obstáculo que trava o essencial e…",
+             "en": "the essentialist looks for the obstacle blocking the essential and…",
+             "es": "esfuerzo, el esencialista busca el obstáculo que traba lo esencial y…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Uma única barreira retirada pode",
+             "en": "One barrier removed can unlock",
+             "es": "Una única barrera retirada puede"
+            },
+            "sub": {
+             "pt": "destravar mais progresso que semanas de empurrão — é a lógica de…",
+             "en": "more progress than weeks of pushing — it is the logic of fixing the…",
+             "es": "destrabar más progreso que semanas de empuje: es la lógica de…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Subtrair: remover obstáculos em vez de…",
+             "en": "Subtract: Bring Forth More by Removing…",
+             "es": "Sustraer: remover obstáculos en vez de…"
+            },
+            "sub": {
+             "pt": "Antes de empurrar mais forte, tire a pedra do caminho.",
+             "en": "Before pushing harder, take the stone out of the path.",
+             "es": "Antes de empujar más fuerte, quita la piedra del camino."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 16 · Greg McKeown",
+           "en": "Essentialism · Chapter 16 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 16 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Antes de empurrar mais forte, tire a pedra do caminho.",
+             "en": "Before pushing harder, take the stone out of the path.",
+             "es": "Antes de empujar más fuerte, quita la piedra del camino."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 16 · Greg McKeown",
+           "en": "Essentialism · Chapter 16 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 16 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Pergunte: “o que, se removido, tornaria o essencial fácil?” — e remova isso primeiro.",
+             "en": "Ask: “what, if removed, would make the essential easy?” — and remove that first.",
+             "es": "Pregunta: “¿qué, si se removiera, volvería fácil lo esencial?”, y remueve eso primero."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 16 · Greg McKeown",
+           "en": "Essentialism · Chapter 16 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 16 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Qual obstáculo pequeno está travando seu projeto mais importante?",
+             "en": "Which small obstacle is blocking your most important project?",
+             "es": "¿Qué obstáculo pequeño está trabando tu proyecto más importante?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Progresso: o poder das pequenas vitórias",
+             "en": "Progress: The Power of Small Wins",
+             "es": "Progreso: el poder de las pequeñas victorias"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 16 · Greg McKeown",
+           "en": "Essentialism · Chapter 16 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 16 · Greg McKeown"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 16 de Essencialismo, de Greg McKeown: Subtrair: remover obstáculos em vez de empurrar mais. Eu sou a Rose."
+          },
+          {
+           "t": 8.29,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 16.05,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Em vez de forçar mais esforço, o essencialista procura o obstáculo que trava o essencial e o remove."
+          },
+          {
+           "t": 23.36,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Uma única barreira retirada pode destravar mais progresso que semanas de empurrão, é a lógica de consertar o gargalo, não de gritar com o sistema."
+          },
+          {
+           "t": 33.67,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Antes de empurrar mais forte, tire a pedra do caminho."
+          },
+          {
+           "t": 37.97,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Pergunte: o que, se removido, tornaria o essencial fácil?."
+          },
+          {
+           "t": 42.54,
+           "scene": 3,
+           "who": "Rose",
+           "text": "E remova isso primeiro."
+          },
+          {
+           "t": 44.83,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Qual obstáculo pequeno está travando seu projeto mais importante?"
+          },
+          {
+           "t": 49.85,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, progresso: o poder das pequenas vitórias. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 16 of Essentialism, by Greg McKeown: Subtract: Bring Forth More by Removing Obstacles. I'm Rose."
+          },
+          {
+           "t": 6.96,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 15.01,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Instead of forcing more effort, the essentialist looks for the obstacle blocking the essential and removes it."
+          },
+          {
+           "t": 22.33,
+           "scene": 1,
+           "who": "Peter",
+           "text": "One barrier removed can unlock more progress than weeks of pushing, it is the logic of fixing the bottleneck, not shouting at the system."
+          },
+          {
+           "t": 31.27,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Before pushing harder, take the stone out of the path."
+          },
+          {
+           "t": 35.23,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Ask: what, if removed, would make the essential easy?."
+          },
+          {
+           "t": 39.2,
+           "scene": 3,
+           "who": "Rose",
+           "text": "And remove that first."
+          },
+          {
+           "t": 41.24,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Which small obstacle is blocking your most important project?"
+          },
+          {
+           "t": 45.62,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Progress: The Power of Small Wins. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 16 de Esencialismo, de Greg McKeown: Sustraer: remover obstáculos en vez de empujar más. Soy Rose."
+          },
+          {
+           "t": 7.56,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 14.92,
+           "scene": 1,
+           "who": "Rose",
+           "text": "En vez de forzar más esfuerzo, el esencialista busca el obstáculo que traba lo esencial y lo remueve."
+          },
+          {
+           "t": 22.09,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Una única barrera retirada puede destrabar más progreso que semanas de empuje: es la lógica de arreglar el cuello de botella, no de gritarle al sistema."
+          },
+          {
+           "t": 32.51,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Antes de empujar más fuerte, quita la piedra del camino."
+          },
+          {
+           "t": 36.82,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Pregunta: ¿qué, si se removiera."
+          },
+          {
+           "t": 39.62,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Volvería fácil lo esencial?, y remueve eso primero."
+          },
+          {
+           "t": 43.62,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Qué obstáculo pequeño está trabando tu proyecto más importante?"
+          },
+          {
+           "t": 48.44,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, progreso: el poder de las pequeñas victorias. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "essencialismo-cap-17",
+        "book": 42,
+        "chapter": 17,
+        "title": {
+         "pt": "Progresso: o poder das pequenas vitórias",
+         "en": "Progress: The Power of Small Wins",
+         "es": "Progreso: el poder de las pequeñas victorias"
+        },
+        "duration": {
+         "pt": "0:52",
+         "en": "0:48",
+         "es": "0:53"
+        },
+        "durationSecs": {
+         "pt": 51.72,
+         "en": 48.04,
+         "es": 53.36
+        },
+        "src": {
+         "pt": "assets/videocast/essencialismo-cap-17-pt.mp3",
+         "en": "assets/videocast/essencialismo-cap-17-en.mp3",
+         "es": "assets/videocast/essencialismo-cap-17-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            },
+            "sub": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 17",
+             "en": "Chapter 17",
+             "es": "Capítulo 17"
+            },
+            "sub": {
+             "pt": "Progresso: o poder das pequenas vitórias",
+             "en": "Progress: The Power of Small Wins",
+             "es": "Progreso: el poder de las pequeñas victorias"
+            }
+           },
+           {
+            "label": {
+             "pt": "Greg McKeown",
+             "en": "Greg McKeown",
+             "es": "Greg McKeown"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 17 · Greg McKeown",
+           "en": "Essentialism · Chapter 17 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 17 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Pequenas vitórias visíveis motivam mais",
+             "en": "Small visible wins motivate more",
+             "es": "Las pequeñas victorias visibles motivan"
+            },
+            "sub": {
+             "pt": "que grandes metas distantes",
+             "en": "than big distant goals",
+             "es": "más que las grandes metas distantes"
+            }
+           },
+           {
+            "label": {
+             "pt": "McKeown defende começar ridiculamente…",
+             "en": "McKeown defends starting ridiculously…",
+             "es": "McKeown defiende empezar ridículamente…"
+            },
+            "sub": {
+             "pt": "registrar o progresso e deixar o impulso trabalhar a seu favor — o…",
+             "en": "recording progress and letting momentum work for you — the essential…",
+             "es": "registrar el progreso y dejar que el impulso trabaje a tu favor: lo…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Progresso: o poder das pequenas vitórias",
+             "en": "Progress: The Power of Small Wins",
+             "es": "Progreso: el poder de las pequeñas…"
+            },
+            "sub": {
+             "pt": "Progresso pequeno e constante vence esforço heroico e raro.",
+             "en": "Small, constant progress beats heroic, rare effort.",
+             "es": "El progreso pequeño y constante vence al esfuerzo heroico y raro."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 17 · Greg McKeown",
+           "en": "Essentialism · Chapter 17 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 17 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Progresso pequeno e constante vence esforço heroico e raro.",
+             "en": "Small, constant progress beats heroic, rare effort.",
+             "es": "El progreso pequeño y constante vence al esfuerzo heroico y raro."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 17 · Greg McKeown",
+           "en": "Essentialism · Chapter 17 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 17 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Quebre a meta essencial no menor passo possível e faça só ele hoje.",
+             "en": "Break the essential goal into the smallest possible step and do only that today.",
+             "es": "Rompe la meta esencial en el paso más pequeño posible y haz solo ese hoy."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 17 · Greg McKeown",
+           "en": "Essentialism · Chapter 17 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 17 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Qual passo tão pequeno que seria vergonha não dar você pode dar agora?",
+             "en": "Which step so small it would be shameful not to take can you take now?",
+             "es": "¿Qué paso tan pequeño que sería vergüenza no darlo puedes dar ahora?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Fluxo: o gênio da rotina",
+             "en": "Flow: The Genius of Routine",
+             "es": "Flujo: el genio de la rutina"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 17 · Greg McKeown",
+           "en": "Essentialism · Chapter 17 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 17 · Greg McKeown"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 17 de Essencialismo, de Greg McKeown: Progresso: o poder das pequenas vitórias. Eu sou a Rose."
+          },
+          {
+           "t": 7.53,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 15.32,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Pequenas vitórias visíveis motivam mais que grandes metas distantes."
+          },
+          {
+           "t": 20.56,
+           "scene": 1,
+           "who": "Peter",
+           "text": "McKeown defende começar ridiculamente pequeno, registrar o progresso e deixar o impulso trabalhar a seu favor, o essencial avança um passo de cada vez, todos os dias."
+          },
+          {
+           "t": 32.21,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Progresso pequeno e constante vence esforço heroico e raro."
+          },
+          {
+           "t": 36.86,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Quebre a meta essencial no menor passo possível e faça só ele hoje."
+          },
+          {
+           "t": 42.03,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Qual passo tão pequeno que seria vergonha não dar você pode dar agora?"
+          },
+          {
+           "t": 47.4,
+           "scene": 4,
+           "who": "Peter",
+           "text": "No próximo capítulo, fluxo: o gênio da rotina. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 17 of Essentialism, by Greg McKeown: Progress: The Power of Small Wins. I'm Rose."
+          },
+          {
+           "t": 6.28,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 14.6,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Small visible wins motivate more than big distant goals."
+          },
+          {
+           "t": 18.83,
+           "scene": 1,
+           "who": "Peter",
+           "text": "McKeown defends starting ridiculously small, recording progress and letting momentum work for you, the essential advances one step at a time, every day."
+          },
+          {
+           "t": 29.02,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Small, constant progress beats heroic, rare effort."
+          },
+          {
+           "t": 32.94,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Break the essential goal into the smallest possible step and do only that today."
+          },
+          {
+           "t": 38.66,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Which step so small it would be shameful not to take can you take now?"
+          },
+          {
+           "t": 43.75,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Next chapter: Flow: The Genius of Routine. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 17 de Esencialismo, de Greg McKeown: Progreso: el poder de las pequeñas victorias. Soy Rose."
+          },
+          {
+           "t": 7.39,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 14.97,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Las pequeñas victorias visibles motivan más que las grandes metas distantes."
+          },
+          {
+           "t": 20.73,
+           "scene": 1,
+           "who": "Peter",
+           "text": "McKeown defiende empezar ridículamente pequeño, registrar el progreso y dejar que el impulso trabaje a tu favor: lo esencial avanza un paso por vez, todos los días."
+          },
+          {
+           "t": 32.24,
+           "scene": 2,
+           "who": "Rose",
+           "text": "El progreso pequeño y constante vence al esfuerzo heroico y raro."
+          },
+          {
+           "t": 37.27,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Rompe la meta esencial en el paso más pequeño posible y haz solo ese hoy."
+          },
+          {
+           "t": 42.83,
+           "scene": 3,
+           "who": "Rose",
+           "text": "¿Qué paso tan pequeño que sería vergüenza no darlo puedes dar ahora?"
+          },
+          {
+           "t": 48.06,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En el próximo capítulo, flujo: el genio de la rutina. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "essencialismo-cap-18",
+        "book": 42,
+        "chapter": 18,
+        "title": {
+         "pt": "Fluxo: o gênio da rotina",
+         "en": "Flow: The Genius of Routine",
+         "es": "Flujo: el genio de la rutina"
+        },
+        "duration": {
+         "pt": "0:52",
+         "en": "0:46",
+         "es": "0:55"
+        },
+        "durationSecs": {
+         "pt": 51.52,
+         "en": 46.36,
+         "es": 54.92
+        },
+        "src": {
+         "pt": "assets/videocast/essencialismo-cap-18-pt.mp3",
+         "en": "assets/videocast/essencialismo-cap-18-en.mp3",
+         "es": "assets/videocast/essencialismo-cap-18-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            },
+            "sub": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 18",
+             "en": "Chapter 18",
+             "es": "Capítulo 18"
+            },
+            "sub": {
+             "pt": "Fluxo: o gênio da rotina",
+             "en": "Flow: The Genius of Routine",
+             "es": "Flujo: el genio de la rutina"
+            }
+           },
+           {
+            "label": {
+             "pt": "Greg McKeown",
+             "en": "Greg McKeown",
+             "es": "Greg McKeown"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 18 · Greg McKeown",
+           "en": "Essentialism · Chapter 18 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 18 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Rotina bem desenhada torna o",
+             "en": "Well-designed routine makes the…",
+             "es": "Una rutina bien diseñada vuelve"
+            },
+            "sub": {
+             "pt": "essencial automático: quando o comportamento certo vira padrão, você…",
+             "en": "automatic: when the right behavior becomes the default, you spend…",
+             "es": "automático lo esencial: cuando el comportamiento correcto se vuelve…"
+            }
+           },
+           {
+            "label": {
+             "pt": "McKeown mostra como desenhar rotinas",
+             "en": "McKeown shows how to design",
+             "es": "McKeown muestra cómo diseñar rutinas"
+            },
+            "sub": {
+             "pt": "que carregam o essencial sem depender de força de vontade",
+             "en": "routines that carry the essential without depending on willpower",
+             "es": "que carguen lo esencial sin depender de la fuerza de voluntad"
+            }
+           },
+           {
+            "label": {
+             "pt": "Fluxo: o gênio da rotina",
+             "en": "Flow: The Genius of Routine",
+             "es": "Flujo: el genio de la rutina"
+            },
+            "sub": {
+             "pt": "Força de vontade falha; rotina bem desenhada, não.",
+             "en": "Willpower fails; well-designed routine does not.",
+             "es": "La fuerza de voluntad falla; la rutina bien diseñada, no."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 18 · Greg McKeown",
+           "en": "Essentialism · Chapter 18 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 18 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Força de vontade falha; rotina bem desenhada, não.",
+             "en": "Willpower fails; well-designed routine does not.",
+             "es": "La fuerza de voluntad falla; la rutina bien diseñada, no."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 18 · Greg McKeown",
+           "en": "Essentialism · Chapter 18 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 18 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Ancore o hábito essencial num gatilho que já existe: depois do café, antes do banho, ao fechar o notebook.",
+             "en": "Anchor the essential habit to an existing trigger: after coffee, before the shower, when closing the laptop.",
+             "es": "Ancla el hábito esencial en un gatillo que ya existe: después del café, antes de la ducha, al cerrar la…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 18 · Greg McKeown",
+           "en": "Essentialism · Chapter 18 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 18 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Qual rotina atual trabalha contra o que você diz que importa?",
+             "en": "Which current routine works against what you say matters?",
+             "es": "¿Qué rutina actual trabaja contra lo que dices que importa?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Foco: o que é importante agora?",
+             "en": "Focus: What's Important Now?",
+             "es": "Foco: ¿qué es importante ahora?"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 18 · Greg McKeown",
+           "en": "Essentialism · Chapter 18 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 18 · Greg McKeown"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 18 de Essencialismo, de Greg McKeown: Fluxo: o gênio da rotina. Eu sou a Rose."
+          },
+          {
+           "t": 6.28,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 13.83,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Rotina bem desenhada torna o essencial automático: quando o comportamento certo vira padrão, você gasta energia executando, não decidindo."
+          },
+          {
+           "t": 23.35,
+           "scene": 1,
+           "who": "Peter",
+           "text": "McKeown mostra como desenhar rotinas que carregam o essencial sem depender de força de vontade."
+          },
+          {
+           "t": 30.14,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Força de vontade falha; rotina bem desenhada, não."
+          },
+          {
+           "t": 34.07,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Ancore o hábito essencial num gatilho que já existe."
+          },
+          {
+           "t": 38.13,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Depois do café, antes do banho, ao fechar o notebook."
+          },
+          {
+           "t": 42.26,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Qual rotina atual trabalha contra o que você diz que importa?"
+          },
+          {
+           "t": 46.89,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, foco: o que é importante agora?. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 18 of Essentialism, by Greg McKeown: Flow: The Genius of Routine. I'm Rose."
+          },
+          {
+           "t": 5.4,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 13.03,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Well-designed routine makes the essential automatic: when the right behavior becomes the default, you spend energy executing, not deciding."
+          },
+          {
+           "t": 21.62,
+           "scene": 1,
+           "who": "Peter",
+           "text": "McKeown shows how to design routines that carry the essential without depending on willpower."
+          },
+          {
+           "t": 27.59,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Willpower fails; well-designed routine does not."
+          },
+          {
+           "t": 31.0,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Anchor the essential habit to an existing trigger."
+          },
+          {
+           "t": 34.53,
+           "scene": 3,
+           "who": "Rose",
+           "text": "After coffee, before the shower, when closing the laptop."
+          },
+          {
+           "t": 38.45,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Which current routine works against what you say matters?"
+          },
+          {
+           "t": 42.38,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Focus: What's Important Now?. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 18 de Esencialismo, de Greg McKeown: Flujo: el genio de la rutina. Soy Rose."
+          },
+          {
+           "t": 6.28,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 13.79,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Una rutina bien diseñada vuelve automático lo esencial: cuando el comportamiento correcto se vuelve el estándar, gastas energía ejecutando, no decidiendo."
+          },
+          {
+           "t": 24.55,
+           "scene": 1,
+           "who": "Peter",
+           "text": "McKeown muestra cómo diseñar rutinas que carguen lo esencial sin depender de la fuerza de voluntad."
+          },
+          {
+           "t": 31.73,
+           "scene": 2,
+           "who": "Rose",
+           "text": "La fuerza de voluntad falla; la rutina bien diseñada, no."
+          },
+          {
+           "t": 36.2,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Ancla el hábito esencial en un gatillo que ya existe."
+          },
+          {
+           "t": 40.41,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Después del café, antes de la ducha, al cerrar la laptop."
+          },
+          {
+           "t": 44.88,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Qué rutina actual trabaja contra lo que dices que importa?"
+          },
+          {
+           "t": 49.48,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, foco: ¿qué es importante ahora?. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "essencialismo-cap-19",
+        "book": 42,
+        "chapter": 19,
+        "title": {
+         "pt": "Foco: o que é importante agora?",
+         "en": "Focus: What's Important Now?",
+         "es": "Foco: ¿qué es importante ahora?"
+        },
+        "duration": {
+         "pt": "0:54",
+         "en": "0:49",
+         "es": "0:55"
+        },
+        "durationSecs": {
+         "pt": 53.84,
+         "en": 49.36,
+         "es": 54.52
+        },
+        "src": {
+         "pt": "assets/videocast/essencialismo-cap-19-pt.mp3",
+         "en": "assets/videocast/essencialismo-cap-19-en.mp3",
+         "es": "assets/videocast/essencialismo-cap-19-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            },
+            "sub": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 19",
+             "en": "Chapter 19",
+             "es": "Capítulo 19"
+            },
+            "sub": {
+             "pt": "Foco: o que é importante agora?",
+             "en": "Focus: What's Important Now?",
+             "es": "Foco: ¿qué es importante ahora?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Greg McKeown",
+             "en": "Greg McKeown",
+             "es": "Greg McKeown"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 19 · Greg McKeown",
+           "en": "Essentialism · Chapter 19 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 19 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "O passado já foi e",
+             "en": "The past is gone and",
+             "es": "El pasado ya fue y"
+            },
+            "sub": {
+             "pt": "o futuro ainda não chegou: o único lugar onde o essencial acontece é…",
+             "en": "the future has not arrived: the only place the essential happens is…",
+             "es": "el futuro aún no llegó: el único lugar donde sucede lo esencial es…"
+            }
+           },
+           {
+            "label": {
+             "pt": "O capítulo ensina a voltar",
+             "en": "The chapter teaches returning to",
+             "es": "El capítulo enseña a volver"
+            },
+            "sub": {
+             "pt": "ao presente com uma pergunta simples — o que é importante agora",
+             "en": "the present with a simple question — what is important now",
+             "es": "al presente con una pregunta simple, ¿qué es importante ahora?, y a…"
+            }
+           },
+           {
+            "label": {
+             "pt": "— e a proteger esse",
+             "en": "— and protecting that moment",
+             "es": "Foco: ¿qué es importante ahora?"
+            },
+            "sub": {
+             "pt": "momento das distrações que o fragmentam",
+             "en": "from the distractions that fragment it",
+             "es": "Foco es responder, en cada momento: ¿qué es importante ahora?"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 19 · Greg McKeown",
+           "en": "Essentialism · Chapter 19 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 19 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Foco é responder, a cada momento: o que é importante agora?",
+             "en": "Focus is answering, at each moment: what is important now?",
+             "es": "Foco es responder, en cada momento: ¿qué es importante ahora?"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 19 · Greg McKeown",
+           "en": "Essentialism · Chapter 19 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 19 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Quando se pegar disperso, pare e responda por escrito à pergunta do capítulo antes de continuar.",
+             "en": "When you catch yourself scattered, stop and answer the chapter's question in writing before continuing.",
+             "es": "Cuando te descubras disperso, para y responde por escrito la pregunta del capítulo antes de continuar."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 19 · Greg McKeown",
+           "en": "Essentialism · Chapter 19 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 19 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Neste exato momento, o que é importante — e o que você está fazendo em vez disso?",
+             "en": "At this exact moment, what is important — and what are you doing instead?",
+             "es": "En este exacto momento, ¿qué es importante, y qué estás haciendo en vez de eso?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Ser: a vida essencialista",
+             "en": "Be: The Essentialist Life",
+             "es": "Ser: la vida esencialista"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 19 · Greg McKeown",
+           "en": "Essentialism · Chapter 19 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 19 · Greg McKeown"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 19 de Essencialismo, de Greg McKeown: Foco: o que é importante agora?. Eu sou a Rose."
+          },
+          {
+           "t": 6.85,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 14.54,
+           "scene": 1,
+           "who": "Rose",
+           "text": "O passado já foi e o futuro ainda não chegou: o único lugar onde o essencial acontece é o agora."
+          },
+          {
+           "t": 21.52,
+           "scene": 1,
+           "who": "Peter",
+           "text": "O capítulo ensina a voltar ao presente com uma pergunta simples, o que é importante agora?, e a proteger esse momento das distrações que o fragmentam."
+          },
+          {
+           "t": 31.99,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Foco é responder, a cada momento: o que é importante agora?"
+          },
+          {
+           "t": 36.58,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Quando se pegar disperso, pare e responda por escrito à pergunta do capítulo antes de continuar."
+          },
+          {
+           "t": 43.56,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Neste exato momento, o que é importante, e o que você está fazendo em vez disso?"
+          },
+          {
+           "t": 49.51,
+           "scene": 4,
+           "who": "Peter",
+           "text": "No próximo capítulo, ser: a vida essencialista. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 19 of Essentialism, by Greg McKeown: Focus: What's Important Now?. I'm Rose."
+          },
+          {
+           "t": 5.63,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 13.48,
+           "scene": 1,
+           "who": "Rose",
+           "text": "The past is gone and the future has not arrived: the only place the essential happens is now."
+          },
+          {
+           "t": 19.64,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The chapter teaches returning to the present with a simple question, what is important now?, and protecting that moment from the distractions that fragment it."
+          },
+          {
+           "t": 29.66,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Focus is answering, at each moment: what is important now?"
+          },
+          {
+           "t": 33.77,
+           "scene": 3,
+           "who": "Peter",
+           "text": "When you catch yourself scattered, stop and answer the chapter's question in writing before continuing."
+          },
+          {
+           "t": 40.51,
+           "scene": 3,
+           "who": "Rose",
+           "text": "At this exact moment, what is important, and what are you doing instead?"
+          },
+          {
+           "t": 45.43,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Next chapter: Be: The Essentialist Life. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 19 de Esencialismo, de Greg McKeown: Foco: ¿qué es importante ahora?. Soy Rose."
+          },
+          {
+           "t": 6.44,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 13.9,
+           "scene": 1,
+           "who": "Rose",
+           "text": "El pasado ya fue y el futuro aún no llegó: el único lugar donde sucede lo esencial es el ahora."
+          },
+          {
+           "t": 20.79,
+           "scene": 1,
+           "who": "Peter",
+           "text": "El capítulo enseña a volver al presente con una pregunta simple, ¿qué es importante ahora?, y a proteger ese momento de las distracciones que lo fragmentan."
+          },
+          {
+           "t": 31.6,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Foco es responder, en cada momento: ¿qué es importante ahora?"
+          },
+          {
+           "t": 36.3,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Cuando te descubras disperso, para y responde por escrito la pregunta del capítulo antes de continuar."
+          },
+          {
+           "t": 43.64,
+           "scene": 3,
+           "who": "Rose",
+           "text": "En este exacto momento, ¿qué es importante, y qué estás haciendo en vez de eso?"
+          },
+          {
+           "t": 49.5,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En el próximo capítulo, ser: la vida esencialista. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "essencialismo-cap-20",
+        "book": 42,
+        "chapter": 20,
+        "title": {
+         "pt": "Ser: a vida essencialista",
+         "en": "Be: The Essentialist Life",
+         "es": "Ser: la vida esencialista"
+        },
+        "duration": {
+         "pt": "0:54",
+         "en": "0:47",
+         "es": "0:55"
+        },
+        "durationSecs": {
+         "pt": 53.72,
+         "en": 47.48,
+         "es": 55.24
+        },
+        "src": {
+         "pt": "assets/videocast/essencialismo-cap-20-pt.mp3",
+         "en": "assets/videocast/essencialismo-cap-20-en.mp3",
+         "es": "assets/videocast/essencialismo-cap-20-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            },
+            "sub": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 20",
+             "en": "Chapter 20",
+             "es": "Capítulo 20"
+            },
+            "sub": {
+             "pt": "Ser: a vida essencialista",
+             "en": "Be: The Essentialist Life",
+             "es": "Ser: la vida esencialista"
+            }
+           },
+           {
+            "label": {
+             "pt": "Greg McKeown",
+             "en": "Greg McKeown",
+             "es": "Greg McKeown"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 20 · Greg McKeown",
+           "en": "Essentialism · Chapter 20 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 20 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "O fecho do livro troca",
+             "en": "The book's closing trades doing",
+             "es": "El cierre del libro cambia"
+            },
+            "sub": {
+             "pt": "o fazer pelo ser: essencialismo não é uma técnica que se aplica de…",
+             "en": "for being: essentialism is not a technique applied now and then, it…",
+             "es": "el hacer por el ser: el esencialismo no es una técnica que se aplica…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Quando viver com menos, porém",
+             "en": "When living with less but",
+             "es": "Cuando vivir con menos, pero"
+            },
+            "sub": {
+             "pt": "melhor, vira quem você é, as decisões difíceis ficam simples — e a…",
+             "en": "better becomes who you are, hard decisions get simple — and life,…",
+             "es": "mejor, se vuelve quién eres, las decisiones difíciles se vuelven…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Ser: a vida essencialista",
+             "en": "Be: The Essentialist Life",
+             "es": "Ser: la vida esencialista"
+            },
+            "sub": {
+             "pt": "Essencialismo não é o que você faz; é quem você se torna.",
+             "en": "Essentialism is not what you do; it is who you become.",
+             "es": "El esencialismo no es lo que haces; es en quién te conviertes."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 20 · Greg McKeown",
+           "en": "Essentialism · Chapter 20 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 20 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Essencialismo não é o que você faz; é quem você se torna.",
+             "en": "Essentialism is not what you do; it is who you become.",
+             "es": "El esencialismo no es lo que haces; es en quién te conviertes."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 20 · Greg McKeown",
+           "en": "Essentialism · Chapter 20 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 20 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Escolha uma área da vida e aplique o ciclo completo — explorar, eliminar, executar — por 30 dias.",
+             "en": "Choose one area of life and apply the full cycle — explore, eliminate, execute — for 30 days.",
+             "es": "Elige un área de la vida y aplica el ciclo completo, explorar, eliminar, ejecutar, por 30 días."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 20 · Greg McKeown",
+           "en": "Essentialism · Chapter 20 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 20 · Greg McKeown"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Se sua vida fosse só o essencial, o que sobraria nela?",
+             "en": "If your life were only the essential, what would remain in it?",
+             "es": "Si tu vida fuera solo lo esencial, ¿qué quedaría en ella?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Fim do livro",
+             "en": "End of the book",
+             "es": "Fin del libro"
+            },
+            "sub": {
+             "pt": "Essencialismo",
+             "en": "Essentialism",
+             "es": "Esencialismo"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Essencialismo · Capítulo 20 · Greg McKeown",
+           "en": "Essentialism · Chapter 20 · Greg McKeown",
+           "es": "Esencialismo · Capítulo 20 · Greg McKeown"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 20 de Essencialismo, de Greg McKeown: Ser: a vida essencialista. Eu sou a Rose."
+          },
+          {
+           "t": 6.59,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 14.44,
+           "scene": 1,
+           "who": "Rose",
+           "text": "O fecho do livro troca o fazer pelo ser: essencialismo não é uma técnica que se aplica de vez em quando, é uma identidade."
+          },
+          {
+           "t": 23.27,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Quando viver com menos, porém melhor, vira quem você é, as decisões difíceis ficam simples, e a vida, mais leve e mais significativa."
+          },
+          {
+           "t": 32.83,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Essencialismo não é o que você faz; é quem você se torna."
+          },
+          {
+           "t": 37.37,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Escolha uma área da vida e aplique o ciclo completo."
+          },
+          {
+           "t": 41.59,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Explorar, eliminar, executar, por 30 dias."
+          },
+          {
+           "t": 45.15,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Se sua vida fosse só o essencial, o que sobraria nela?"
+          },
+          {
+           "t": 49.5,
+           "scene": 4,
+           "who": "Rose",
+           "text": "E assim fecha o livro. Até o próximo livro do clube."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 20 of Essentialism, by Greg McKeown: Be: The Essentialist Life. I'm Rose."
+          },
+          {
+           "t": 5.47,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 13.36,
+           "scene": 1,
+           "who": "Rose",
+           "text": "The book's closing trades doing for being: essentialism is not a technique applied now and then, it is an identity."
+          },
+          {
+           "t": 20.83,
+           "scene": 1,
+           "who": "Peter",
+           "text": "When living with less but better becomes who you are, hard decisions get simple, and life, lighter and more meaningful."
+          },
+          {
+           "t": 28.54,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Essentialism is not what you do; it is who you become."
+          },
+          {
+           "t": 32.42,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Choose one area of life and apply the full cycle."
+          },
+          {
+           "t": 36.01,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Explore, eliminate, execute, for 30 days."
+          },
+          {
+           "t": 39.13,
+           "scene": 4,
+           "who": "Peter",
+           "text": "If your life were only the essential, what would remain in it?"
+          },
+          {
+           "t": 43.48,
+           "scene": 4,
+           "who": "Rose",
+           "text": "And that closes the book. See you at the next club book."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 20 de Esencialismo, de Greg McKeown: Ser: la vida esencialista. Soy Rose."
+          },
+          {
+           "t": 6.19,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 13.83,
+           "scene": 1,
+           "who": "Rose",
+           "text": "El cierre del libro cambia el hacer por el ser: el esencialismo no es una técnica que se aplica de vez en cuando, es una identidad."
+          },
+          {
+           "t": 23.24,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Cuando vivir con menos, pero mejor, se vuelve quién eres, las decisiones difíciles se vuelven simples, y la vida, más leve y más significativa."
+          },
+          {
+           "t": 33.45,
+           "scene": 2,
+           "who": "Rose",
+           "text": "El esencialismo no es lo que haces; es en quién te conviertes."
+          },
+          {
+           "t": 38.32,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Elige un área de la vida y aplica el ciclo completo."
+          },
+          {
+           "t": 42.53,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Explorar, eliminar, ejecutar, por 30 días."
+          },
+          {
+           "t": 46.09,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Si tu vida fuera solo lo esencial, ¿qué quedaría en ella?"
+          },
+          {
+           "t": 50.63,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Y así se cierra el libro. Hasta el próximo libro del club."
+          }
+         ]
+        }
+       },
+       {
         "id": "partes-dificeis-cap-01",
         "book": 72,
         "chapter": 1,
@@ -7363,6 +21973,5298 @@
         }
        },
        {
+        "id": "partes-dificeis-cap-02",
+        "book": 72,
+        "chapter": 2,
+        "title": {
+         "pt": "Discernindo o acoplamento na arquitetura de software",
+         "en": "Discerning Coupling in Software Architecture",
+         "es": "Discerniendo el acoplamiento en la arquitectura de software"
+        },
+        "duration": {
+         "pt": "1:12",
+         "en": "1:04",
+         "es": "1:13"
+        },
+        "durationSecs": {
+         "pt": 71.68,
+         "en": 63.52,
+         "es": 73.24
+        },
+        "src": {
+         "pt": "assets/videocast/partes-dificeis-cap-02-pt.mp3",
+         "en": "assets/videocast/partes-dificeis-cap-02-en.mp3",
+         "es": "assets/videocast/partes-dificeis-cap-02-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Arquitetura de Software",
+             "en": "Software Architecture",
+             "es": "Arquitectura de software"
+            },
+            "sub": {
+             "pt": "Arquitetura de Software: As Partes Difíceis",
+             "en": "Software Architecture: The Hard Parts",
+             "es": "Arquitectura de software: las partes difíciles"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 2",
+             "en": "Chapter 2",
+             "es": "Capítulo 2"
+            },
+            "sub": {
+             "pt": "Discernindo o acoplamento na arquitetura de software",
+             "en": "Discerning Coupling in Software Architecture",
+             "es": "Discerniendo el acoplamiento en la arquitectura de software"
+            }
+           },
+           {
+            "label": {
+             "pt": "Neal Ford, Mark Richards, Pramod…",
+             "en": "Neal Ford, Mark Richards, Pramod…",
+             "es": "Neal Ford, Mark Richards, Pramod…"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 2 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 2 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 2 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Acoplamento vira conceito mensurável em",
+             "en": "Coupling becomes a concept measurable",
+             "es": "El acoplamiento se vuelve un"
+            },
+            "sub": {
+             "pt": "dimensões: acoplamento estático, o que precisa existir para o…",
+             "en": "in dimensions: static coupling, what must exist for the system to…",
+             "es": "concepto medible en dimensiones: acoplamiento estático, lo que debe…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Os autores mostram que desacoplar",
+             "en": "The authors show that decoupling",
+             "es": "Los autores muestran que desacoplar"
+            },
+            "sub": {
+             "pt": "numa dimensão costuma acoplar noutra — trocar chamada síncrona por…",
+             "en": "in one dimension usually couples in another — swapping a synchronous…",
+             "es": "en una dimensión suele acoplar en otra: cambiar una llamada síncrona…"
+            }
+           },
+           {
+            "label": {
+             "pt": "É o vocabulário que o",
+             "en": "It is the vocabulary the",
+             "es": "Es el vocabulario que usa"
+            },
+            "sub": {
+             "pt": "livro inteiro usa",
+             "en": "whole book uses",
+             "es": "todo el libro"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 2 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 2 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 2 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Desacoplar num lugar costuma acoplar em outro: a pergunta é onde o acoplamento dói menos.",
+             "en": "Decoupling in one place usually couples in another: the question is where coupling hurts least.",
+             "es": "Desacoplar en un lugar suele acoplar en otro: la pregunta es dónde el acoplamiento duele menos."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 2 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 2 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 2 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Mapeie um acoplamento do seu sistema: ele é estático, dinâmico, ou os dois?",
+             "en": "Map one coupling in your system: is it static, dynamic, or both?",
+             "es": "Mapea un acoplamiento de tu sistema: ¿es estático, dinámico, o ambos?"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 2 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 2 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 2 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Onde o seu sistema está acoplado sem você ter escolhido?",
+             "en": "Where is your system coupled without you having chosen it?",
+             "es": "¿Dónde está acoplado tu sistema sin que lo hayas elegido?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Modularidade arquitetural",
+             "en": "Architectural Modularity",
+             "es": "Modularidad arquitectónica"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 2 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 2 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 2 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 2 de Arquitetura de Software: As Partes Difíceis, de Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani: Discernindo o acoplamento na arquitetura de software. Eu sou a Rose."
+          },
+          {
+           "t": 13.46,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 21.35,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Acoplamento vira conceito mensurável em dimensões: acoplamento estático, o que precisa existir para o sistema funcionar, e dinâmico, o que acontece em tempo de execução quando uma parte chama a outra."
+          },
+          {
+           "t": 35.41,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Os autores mostram que desacoplar numa dimensão costuma acoplar noutra, trocar chamada síncrona por fila desacopla no tempo, mas acopla no contrato da mensagem. É o vocabulário que o livro inteiro usa."
+          },
+          {
+           "t": 49.53,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Desacoplar num lugar costuma acoplar em outro: a pergunta é onde o acoplamento dói menos."
+          },
+          {
+           "t": 56.23,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Mapeie um acoplamento do seu sistema."
+          },
+          {
+           "t": 59.48,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Ele é estático, dinâmico, ou os dois?"
+          },
+          {
+           "t": 62.73,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Onde o seu sistema está acoplado sem você ter escolhido?"
+          },
+          {
+           "t": 67.24,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, modularidade arquitetural. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 2 of Software Architecture: The Hard Parts, by Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani: Discerning Coupling in Software Architecture. I'm Rose."
+          },
+          {
+           "t": 10.97,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 18.92,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Coupling becomes a concept measurable in dimensions: static coupling, what must exist for the system to work, and dynamic coupling, what happens at runtime when one part calls another."
+          },
+          {
+           "t": 30.54,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The authors show that decoupling in one dimension usually couples in another, swapping a synchronous call for a queue decouples in time but couples in the message contract. It is the vocabulary the whole book uses."
+          },
+          {
+           "t": 43.95,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Decoupling in one place usually couples in another: the question is where coupling hurts least."
+          },
+          {
+           "t": 50.29,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Map one coupling in your system."
+          },
+          {
+           "t": 52.9,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Is it static, dynamic, or both?"
+          },
+          {
+           "t": 55.45,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Where is your system coupled without you having chosen it?"
+          },
+          {
+           "t": 59.61,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Architectural Modularity. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 2 de Arquitectura de software: las partes difíciles, de Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani: Discerniendo el acoplamiento en la arquitectura de software. Soy Rose."
+          },
+          {
+           "t": 13.49,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 21.02,
+           "scene": 1,
+           "who": "Rose",
+           "text": "El acoplamiento se vuelve un concepto medible en dimensiones: acoplamiento estático, lo que debe existir para que el sistema funcione, y dinámico, lo que pasa en tiempo de ejecución cuando una parte llama a otra."
+          },
+          {
+           "t": 35.55,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Los autores muestran que desacoplar en una dimensión suele acoplar en otra: cambiar una llamada síncrona por una cola desacopla en el tiempo, pero acopla en el contrato del mensaje. Es el vocabulario que usa todo el libro."
+          },
+          {
+           "t": 50.73,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Desacoplar en un lugar suele acoplar en otro: la pregunta es dónde el acoplamiento duele menos."
+          },
+          {
+           "t": 57.67,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Mapea un acoplamiento de tu sistema."
+          },
+          {
+           "t": 60.78,
+           "scene": 3,
+           "who": "Rose",
+           "text": "¿es estático, dinámico, o ambos?"
+          },
+          {
+           "t": 63.64,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Dónde está acoplado tu sistema sin que lo hayas elegido?"
+          },
+          {
+           "t": 68.12,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, modularidad arquitectónica. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "partes-dificeis-cap-03",
+        "book": 72,
+        "chapter": 3,
+        "title": {
+         "pt": "Modularidade arquitetural",
+         "en": "Architectural Modularity",
+         "es": "Modularidad arquitectónica"
+        },
+        "duration": {
+         "pt": "1:10",
+         "en": "1:05",
+         "es": "1:13"
+        },
+        "durationSecs": {
+         "pt": 70.2,
+         "en": 65.48,
+         "es": 72.64
+        },
+        "src": {
+         "pt": "assets/videocast/partes-dificeis-cap-03-pt.mp3",
+         "en": "assets/videocast/partes-dificeis-cap-03-en.mp3",
+         "es": "assets/videocast/partes-dificeis-cap-03-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Arquitetura de Software",
+             "en": "Software Architecture",
+             "es": "Arquitectura de software"
+            },
+            "sub": {
+             "pt": "Arquitetura de Software: As Partes Difíceis",
+             "en": "Software Architecture: The Hard Parts",
+             "es": "Arquitectura de software: las partes difíciles"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 3",
+             "en": "Chapter 3",
+             "es": "Capítulo 3"
+            },
+            "sub": {
+             "pt": "Modularidade arquitetural",
+             "en": "Architectural Modularity",
+             "es": "Modularidad arquitectónica"
+            }
+           },
+           {
+            "label": {
+             "pt": "Neal Ford, Mark Richards, Pramod…",
+             "en": "Neal Ford, Mark Richards, Pramod…",
+             "es": "Neal Ford, Mark Richards, Pramod…"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 3 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 3 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 3 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Antes de quebrar em serviços,",
+             "en": "Before breaking into services, the",
+             "es": "Antes de romper en servicios,"
+            },
+            "sub": {
+             "pt": "o capítulo pergunta pela modularidade dentro do monolito:…",
+             "en": "chapter asks about modularity inside the monolith: components,…",
+             "es": "el capítulo pregunta por la modularidad dentro del monolito:…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Um monolito modular bem feito",
+             "en": "A well-made modular monolith can",
+             "es": "Un monolito modular bien hecho"
+            },
+            "sub": {
+             "pt": "pode ser o destino certo, não só a sala de espera dos microsserviços…",
+             "en": "be the right destination, not just the waiting room for…",
+             "es": "puede ser el destino correcto, no solo la sala de espera de los…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Modularidade arquitetural",
+             "en": "Architectural Modularity",
+             "es": "Modularidad arquitectónica"
+            },
+            "sub": {
+             "pt": "Modularidade é fronteira respeitada, não pasta organizada: sem ela,…",
+             "en": "Modularity is a respected boundary, not an organized folder: without…",
+             "es": "La modularidad es una frontera respetada, no una carpeta organizada:…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 3 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 3 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 3 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Modularidade é fronteira respeitada, não pasta organizada: sem ela, distribuir só espalha a bagunça.",
+             "en": "Modularity is a respected boundary, not an organized folder: without it, distributing only spreads the mess.",
+             "es": "La modularidad es una frontera respetada, no una carpeta organizada: sin ella, distribuir solo esparce el…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 3 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 3 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 3 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Escolha um módulo do seu sistema e liste quem pode chamá-lo — e quem chama sem poder.",
+             "en": "Pick one module in your system and list who may call it — and who calls it without permission.",
+             "es": "Elige un módulo de tu sistema y lista quién puede llamarlo, y quién lo llama sin poder."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 3 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 3 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 3 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Seu monolito é modular ou só grande? E seus serviços, são modulares ou só muitos?",
+             "en": "Is your monolith modular or just big? And your services, modular or just many?",
+             "es": "¿Tu monolito es modular o solo grande? ¿Y tus servicios, modulares o solo muchos?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Decomposição arquitetural",
+             "en": "Architectural Decomposition",
+             "es": "Descomposición arquitectónica"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 3 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 3 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 3 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 3 de Arquitetura de Software: As Partes Difíceis, de Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani: Modularidade arquitetural. Eu sou a Rose."
+          },
+          {
+           "t": 11.74,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 19.69,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Antes de quebrar em serviços, o capítulo pergunta pela modularidade dentro do monolito: componentes, fronteiras e a diferença entre módulo de verdade e pasta com nome bonito."
+          },
+          {
+           "t": 32.1,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Um monolito modular bem feito pode ser o destino certo, não só a sala de espera dos microsserviços, e um sistema distribuído sem modularidade é só um monolito com latência de rede."
+          },
+          {
+           "t": 44.91,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Modularidade é fronteira respeitada, não pasta organizada: sem ela, distribuir só espalha a bagunça."
+          },
+          {
+           "t": 52.38,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Escolha um módulo do seu sistema e liste quem pode chamá-lo."
+          },
+          {
+           "t": 57.19,
+           "scene": 3,
+           "who": "Rose",
+           "text": "E quem chama sem poder."
+          },
+          {
+           "t": 59.52,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Seu monolito é modular ou só grande? E seus serviços, são modulares ou só muitos?"
+          },
+          {
+           "t": 65.73,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, decomposição arquitetural. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 3 of Software Architecture: The Hard Parts, by Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani: Architectural Modularity. I'm Rose."
+          },
+          {
+           "t": 9.93,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 17.99,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Before breaking into services, the chapter asks about modularity inside the monolith: components, boundaries and the difference between a real module and a folder with a pretty name."
+          },
+          {
+           "t": 29.67,
+           "scene": 1,
+           "who": "Peter",
+           "text": "A well-made modular monolith can be the right destination, not just the waiting room for microservices, and a distributed system without modularity is just a monolith with network latency."
+          },
+          {
+           "t": 41.71,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Modularity is a respected boundary, not an organized folder: without it, distributing only spreads the mess."
+          },
+          {
+           "t": 48.93,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Pick one module in your system and list who may call it."
+          },
+          {
+           "t": 53.02,
+           "scene": 3,
+           "who": "Rose",
+           "text": "And who calls it without permission."
+          },
+          {
+           "t": 55.91,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Is your monolith modular or just big? And your services, modular or just many?"
+          },
+          {
+           "t": 61.33,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Architectural Decomposition. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 3 de Arquitectura de software: las partes difíciles, de Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani: Modularidad arquitectónica. Soy Rose."
+          },
+          {
+           "t": 11.48,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 19.1,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Antes de romper en servicios, el capítulo pregunta por la modularidad dentro del monolito: componentes, fronteras y la diferencia entre un módulo de verdad y una carpeta con nombre bonito."
+          },
+          {
+           "t": 32.22,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Un monolito modular bien hecho puede ser el destino correcto, no solo la sala de espera de los microservicios, y un sistema distribuido sin modularidad es solo un monolito con latencia de red."
+          },
+          {
+           "t": 45.61,
+           "scene": 2,
+           "who": "Rose",
+           "text": "La modularidad es una frontera respetada, no una carpeta organizada: sin ella, distribuir solo esparce el desorden."
+          },
+          {
+           "t": 53.94,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Elige un módulo de tu sistema y lista quién puede llamarlo."
+          },
+          {
+           "t": 58.6,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Y quién lo llama sin poder."
+          },
+          {
+           "t": 61.16,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Tu monolito es modular o solo grande? ¿Y tus servicios, modulares o solo muchos?"
+          },
+          {
+           "t": 67.26,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, descomposición arquitectónica. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "partes-dificeis-cap-04",
+        "book": 72,
+        "chapter": 4,
+        "title": {
+         "pt": "Decomposição arquitetural",
+         "en": "Architectural Decomposition",
+         "es": "Descomposición arquitectónica"
+        },
+        "duration": {
+         "pt": "1:13",
+         "en": "1:05",
+         "es": "1:11"
+        },
+        "durationSecs": {
+         "pt": 73.24,
+         "en": 64.64,
+         "es": 71.0
+        },
+        "src": {
+         "pt": "assets/videocast/partes-dificeis-cap-04-pt.mp3",
+         "en": "assets/videocast/partes-dificeis-cap-04-en.mp3",
+         "es": "assets/videocast/partes-dificeis-cap-04-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Arquitetura de Software",
+             "en": "Software Architecture",
+             "es": "Arquitectura de software"
+            },
+            "sub": {
+             "pt": "Arquitetura de Software: As Partes Difíceis",
+             "en": "Software Architecture: The Hard Parts",
+             "es": "Arquitectura de software: las partes difíciles"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 4",
+             "en": "Chapter 4",
+             "es": "Capítulo 4"
+            },
+            "sub": {
+             "pt": "Decomposição arquitetural",
+             "en": "Architectural Decomposition",
+             "es": "Descomposición arquitectónica"
+            }
+           },
+           {
+            "label": {
+             "pt": "Neal Ford, Mark Richards, Pramod…",
+             "en": "Neal Ford, Mark Richards, Pramod…",
+             "es": "Neal Ford, Mark Richards, Pramod…"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 4 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 4 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 4 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Decompor é decidir onde cortar,",
+             "en": "Decomposing is deciding where to",
+             "es": "Descomponer es decidir dónde cortar,"
+            },
+            "sub": {
+             "pt": "e o capítulo dá critérios: por capacidade de negócio, por…",
+             "en": "cut, and the chapter gives criteria: by business capability, by…",
+             "es": "y el capítulo da criterios: por capacidad de negocio, por…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Os autores alertam contra cortar",
+             "en": "The authors warn against cutting",
+             "es": "Los autores advierten contra cortar"
+            },
+            "sub": {
+             "pt": "por camada técnica, que espalha cada funcionalidade por todos os…",
+             "en": "by technical layer, which spreads every feature across all services,…",
+             "es": "por capa técnica, que esparce cada funcionalidad por todos los…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Cortar bem é metade da",
+             "en": "Cutting well is half the",
+             "es": "Cortar bien es media arquitectura"
+            },
+            "sub": {
+             "pt": "arquitetura",
+             "en": "architecture",
+             "es": "Descomposición arquitectónica"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 4 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 4 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 4 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Corte onde o negócio muda, não onde a tecnologia se organiza: camada técnica espalhada vira transação…",
+             "en": "Cut where the business changes, not where technology organizes itself: spread technical layers become…",
+             "es": "Corta donde cambia el negocio, no donde se organiza la tecnología: la capa técnica esparcida se vuelve…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 4 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 4 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 4 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Desenhe os cortes do seu sistema e marque quais seguem o negócio e quais seguem a camada técnica.",
+             "en": "Draw your system's cuts and mark which follow the business and which follow the technical layer.",
+             "es": "Dibuja los cortes de tu sistema y marca cuáles siguen el negocio y cuáles la capa técnica."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 4 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 4 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 4 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Se uma regra de negócio mudar amanhã, quantos serviços você precisa tocar?",
+             "en": "If a business rule changes tomorrow, how many services must you touch?",
+             "es": "Si una regla de negocio cambia mañana, ¿cuántos servicios debes tocar?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Padrões de decomposição baseados em componentes",
+             "en": "Component-Based Decomposition Patterns",
+             "es": "Patrones de descomposición basados en componentes"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 4 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 4 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 4 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 4 de Arquitetura de Software: As Partes Difíceis, de Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani: Decomposição arquitetural. Eu sou a Rose."
+          },
+          {
+           "t": 11.56,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 19.38,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Decompor é decidir onde cortar, e o capítulo dá critérios: por capacidade de negócio, por subdomínio, por volatilidade, o que muda junto fica junto."
+          },
+          {
+           "t": 29.89,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Os autores alertam contra cortar por camada técnica, que espalha cada funcionalidade por todos os serviços, e mostram como a decomposição errada cobra em transações distribuídas nos capítulos seguintes. Cortar bem é metade da arquitetura."
+          },
+          {
+           "t": 46.31,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Corte onde o negócio muda, não onde a tecnologia se organiza: camada técnica espalhada vira transação distribuída."
+          },
+          {
+           "t": 54.59,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Desenhe os cortes do seu sistema e marque quais seguem o negócio e quais seguem a camada técnica."
+          },
+          {
+           "t": 61.74,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Se uma regra de negócio mudar amanhã, quantos serviços você precisa tocar?"
+          },
+          {
+           "t": 67.39,
+           "scene": 4,
+           "who": "Peter",
+           "text": "No próximo capítulo, padrões de decomposição baseados em componentes. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 4 of Software Architecture: The Hard Parts, by Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani: Architectural Decomposition. I'm Rose."
+          },
+          {
+           "t": 9.67,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 17.38,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Decomposing is deciding where to cut, and the chapter gives criteria: by business capability, by subdomain, by volatility, what changes together stays together."
+          },
+          {
+           "t": 27.28,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The authors warn against cutting by technical layer, which spreads every feature across all services, and show how wrong decomposition charges in distributed transactions in later chapters. Cutting well is half the architecture."
+          },
+          {
+           "t": 41.1,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Cut where the business changes, not where technology organizes itself: spread technical layers become distributed transactions."
+          },
+          {
+           "t": 49.1,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Draw your system's cuts and mark which follow the business and which follow the technical layer."
+          },
+          {
+           "t": 55.32,
+           "scene": 3,
+           "who": "Rose",
+           "text": "If a business rule changes tomorrow, how many services must you touch?"
+          },
+          {
+           "t": 60.04,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Next chapter: Component-Based Decomposition Patterns. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 4 de Arquitectura de software: las partes difíciles, de Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani: Descomposición arquitectónica. Soy Rose."
+          },
+          {
+           "t": 11.0,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 18.17,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Descomponer es decidir dónde cortar, y el capítulo da criterios: por capacidad de negocio, por subdominio, por volatilidad: lo que cambia junto queda junto."
+          },
+          {
+           "t": 28.55,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Los autores advierten contra cortar por capa técnica, que esparce cada funcionalidad por todos los servicios, y muestran cómo la descomposición errada cobra en transacciones distribuidas en los capítulos siguientes. Cortar bien es media arquitectura."
+          },
+          {
+           "t": 44.74,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Corta donde cambia el negocio, no donde se organiza la tecnología: la capa técnica esparcida se vuelve transacción distribuida."
+          },
+          {
+           "t": 53.33,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Dibuja los cortes de tu sistema y marca cuáles siguen el negocio y cuáles la capa técnica."
+          },
+          {
+           "t": 59.63,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Si una regla de negocio cambia mañana, ¿cuántos servicios debes tocar?"
+          },
+          {
+           "t": 64.7,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En el próximo capítulo, patrones de descomposición basados en componentes. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "partes-dificeis-cap-05",
+        "book": 72,
+        "chapter": 5,
+        "title": {
+         "pt": "Padrões de decomposição baseados em componentes",
+         "en": "Component-Based Decomposition Patterns",
+         "es": "Patrones de descomposición basados en componentes"
+        },
+        "duration": {
+         "pt": "1:09",
+         "en": "1:03",
+         "es": "1:10"
+        },
+        "durationSecs": {
+         "pt": 68.68,
+         "en": 62.84,
+         "es": 70.4
+        },
+        "src": {
+         "pt": "assets/videocast/partes-dificeis-cap-05-pt.mp3",
+         "en": "assets/videocast/partes-dificeis-cap-05-en.mp3",
+         "es": "assets/videocast/partes-dificeis-cap-05-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Arquitetura de Software",
+             "en": "Software Architecture",
+             "es": "Arquitectura de software"
+            },
+            "sub": {
+             "pt": "Arquitetura de Software: As Partes Difíceis",
+             "en": "Software Architecture: The Hard Parts",
+             "es": "Arquitectura de software: las partes difíciles"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 5",
+             "en": "Chapter 5",
+             "es": "Capítulo 5"
+            },
+            "sub": {
+             "pt": "Padrões de decomposição baseados em componentes",
+             "en": "Component-Based Decomposition Patterns",
+             "es": "Patrones de descomposición basados en componentes"
+            }
+           },
+           {
+            "label": {
+             "pt": "Neal Ford, Mark Richards, Pramod…",
+             "en": "Neal Ford, Mark Richards, Pramod…",
+             "es": "Neal Ford, Mark Richards, Pramod…"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 5 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 5 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 5 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "O capítulo transforma a decomposição",
+             "en": "The chapter turns decomposition into",
+             "es": "El capítulo convierte la descomposición"
+            },
+            "sub": {
+             "pt": "em padrões práticos para o monolito: identificar componentes,…",
+             "en": "practical patterns for the monolith: identifying components,…",
+             "es": "en patrones prácticos para el monolito: identificar componentes,…"
+            }
+           },
+           {
+            "label": {
+             "pt": "É o trabalho de bastidor",
+             "en": "It is the backstage work",
+             "es": "Es el trabajo de bastidores"
+            },
+            "sub": {
+             "pt": "que quase ninguém conta: a migração bem-sucedida começa meses antes,…",
+             "en": "almost nobody tells: a successful migration starts months earlier,…",
+             "es": "que casi nadie cuenta: la migración exitosa empieza meses antes,…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Padrões de decomposição baseados em…",
+             "en": "Component-Based Decomposition Patterns",
+             "es": "Patrones de descomposición basados en…"
+            },
+            "sub": {
+             "pt": "A migração para serviços começa dentro do monolito: fronteira…",
+             "en": "The migration to services starts inside the monolith: boundaries…",
+             "es": "La migración a servicios empieza dentro del monolito: frontera…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 5 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 5 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 5 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "A migração para serviços começa dentro do monolito: fronteira arrumada antes, corte pequeno depois.",
+             "en": "The migration to services starts inside the monolith: boundaries tidied first, small cut later.",
+             "es": "La migración a servicios empieza dentro del monolito: frontera ordenada antes, corte pequeño después."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 5 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 5 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 5 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Liste o código compartilhado que impediria separar um componente do seu monolito hoje.",
+             "en": "List the shared code that would prevent separating one component of your monolith today.",
+             "es": "Lista el código compartido que impediría separar un componente de tu monolito hoy."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 5 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 5 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 5 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Qual componente do seu sistema sairia primeiro — e o que o prende?",
+             "en": "Which component of your system would leave first — and what holds it back?",
+             "es": "¿Qué componente de tu sistema saldría primero, y qué lo retiene?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Desmontando os dados operacionais",
+             "en": "Pulling Apart Operational Data",
+             "es": "Desmontando los datos operacionales"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 5 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 5 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 5 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 5 de Arquitetura de Software: As Partes Difíceis, de Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani: Padrões de decomposição baseados em componentes. Eu sou a Rose."
+          },
+          {
+           "t": 12.57,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 20.12,
+           "scene": 1,
+           "who": "Rose",
+           "text": "O capítulo transforma a decomposição em padrões práticos para o monolito: identificar componentes, achatar hierarquias, separar código compartilhado e preparar as fronteiras antes de qualquer serviço nascer."
+          },
+          {
+           "t": 34.02,
+           "scene": 1,
+           "who": "Peter",
+           "text": "É o trabalho de bastidor que quase ninguém conta: a migração bem-sucedida começa meses antes, dentro do monolito, arrumando a casa para o corte ser pequeno quando acontecer."
+          },
+          {
+           "t": 45.77,
+           "scene": 2,
+           "who": "Rose",
+           "text": "A migração para serviços começa dentro do monolito: fronteira arrumada antes, corte pequeno depois."
+          },
+          {
+           "t": 52.81,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Liste o código compartilhado que impediria separar um componente do seu monolito hoje."
+          },
+          {
+           "t": 59.03,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Qual componente do seu sistema sairia primeiro, e o que o prende?"
+          },
+          {
+           "t": 63.92,
+           "scene": 4,
+           "who": "Peter",
+           "text": "No próximo capítulo, desmontando os dados operacionais. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 5 of Software Architecture: The Hard Parts, by Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani: Component-Based Decomposition Patterns. I'm Rose."
+          },
+          {
+           "t": 10.56,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 18.47,
+           "scene": 1,
+           "who": "Rose",
+           "text": "The chapter turns decomposition into practical patterns for the monolith: identifying components, flattening hierarchies, separating shared code and preparing boundaries before any service is born."
+          },
+          {
+           "t": 30.8,
+           "scene": 1,
+           "who": "Peter",
+           "text": "It is the backstage work almost nobody tells: a successful migration starts months earlier, inside the monolith, tidying the house so the cut is small when it happens."
+          },
+          {
+           "t": 41.36,
+           "scene": 2,
+           "who": "Rose",
+           "text": "The migration to services starts inside the monolith: boundaries tidied first, small cut later."
+          },
+          {
+           "t": 47.68,
+           "scene": 3,
+           "who": "Peter",
+           "text": "List the shared code that would prevent separating one component of your monolith today."
+          },
+          {
+           "t": 53.58,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Which component of your system would leave first, and what holds it back?"
+          },
+          {
+           "t": 58.59,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Next chapter: Pulling Apart Operational Data. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 5 de Arquitectura de software: las partes difíciles, de Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani: Patrones de descomposición basados en componentes. Soy Rose."
+          },
+          {
+           "t": 12.68,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 20.11,
+           "scene": 1,
+           "who": "Rose",
+           "text": "El capítulo convierte la descomposición en patrones prácticos para el monolito: identificar componentes, aplanar jerarquías, separar código compartido y preparar las fronteras antes de que nazca cualquier servicio."
+          },
+          {
+           "t": 34.59,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Es el trabajo de bastidores que casi nadie cuenta: la migración exitosa empieza meses antes, dentro del monolito, ordenando la casa para que el corte sea pequeño cuando ocurra."
+          },
+          {
+           "t": 46.63,
+           "scene": 2,
+           "who": "Rose",
+           "text": "La migración a servicios empieza dentro del monolito: frontera ordenada antes, corte pequeño después."
+          },
+          {
+           "t": 53.87,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Lista el código compartido que impediría separar un componente de tu monolito hoy."
+          },
+          {
+           "t": 59.89,
+           "scene": 3,
+           "who": "Rose",
+           "text": "¿Qué componente de tu sistema saldría primero, y qué lo retiene?"
+          },
+          {
+           "t": 64.76,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En el próximo capítulo, desmontando los datos operacionales. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "partes-dificeis-cap-06",
+        "book": 72,
+        "chapter": 6,
+        "title": {
+         "pt": "Desmontando os dados operacionais",
+         "en": "Pulling Apart Operational Data",
+         "es": "Desmontando los datos operacionales"
+        },
+        "duration": {
+         "pt": "1:09",
+         "en": "1:04",
+         "es": "1:09"
+        },
+        "durationSecs": {
+         "pt": 69.16,
+         "en": 64.16,
+         "es": 69.44
+        },
+        "src": {
+         "pt": "assets/videocast/partes-dificeis-cap-06-pt.mp3",
+         "en": "assets/videocast/partes-dificeis-cap-06-en.mp3",
+         "es": "assets/videocast/partes-dificeis-cap-06-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Arquitetura de Software",
+             "en": "Software Architecture",
+             "es": "Arquitectura de software"
+            },
+            "sub": {
+             "pt": "Arquitetura de Software: As Partes Difíceis",
+             "en": "Software Architecture: The Hard Parts",
+             "es": "Arquitectura de software: las partes difíciles"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 6",
+             "en": "Chapter 6",
+             "es": "Capítulo 6"
+            },
+            "sub": {
+             "pt": "Desmontando os dados operacionais",
+             "en": "Pulling Apart Operational Data",
+             "es": "Desmontando los datos operacionales"
+            }
+           },
+           {
+            "label": {
+             "pt": "Neal Ford, Mark Richards, Pramod…",
+             "en": "Neal Ford, Mark Richards, Pramod…",
+             "es": "Neal Ford, Mark Richards, Pramod…"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 6 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 6 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 6 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Aqui começa a parte que",
+             "en": "Here begins the part that",
+             "es": "Aquí empieza la parte que"
+            },
+            "sub": {
+             "pt": "dói: os dados",
+             "en": "hurts: the data",
+             "es": "duele: los datos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Separar serviços é fácil perto",
+             "en": "Separating services is easy next",
+             "es": "Separar servicios es fácil junto"
+            },
+            "sub": {
+             "pt": "de separar o banco compartilhado, onde tabelas se abraçam com chaves…",
+             "en": "to separating the shared database, where tables embrace through…",
+             "es": "a separar la base compartida, donde las tablas se abrazan con claves…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Os autores apresentam o desmonte",
+             "en": "The authors present gradual dismantling",
+             "es": "Los autores presentan el desmonte"
+            },
+            "sub": {
+             "pt": "gradual — quebrar tabelas, duplicar com sincronização, migrar por…",
+             "en": "— splitting tables, duplicating with synchronization, migrating in…",
+             "es": "gradual — partir tablas, duplicar con sincronización, migrar por…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 6 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 6 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 6 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Serviço se separa num deploy; dado se separa numa negociação longa com o passado.",
+             "en": "A service separates in a deploy; data separates in a long negotiation with the past.",
+             "es": "Un servicio se separa en un despliegue; el dato se separa en una negociación larga con el pasado."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 6 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 6 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 6 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Escolha uma tabela compartilhada e desenhe o que quebraria se ela mudasse de dono.",
+             "en": "Pick a shared table and draw what would break if it changed owner.",
+             "es": "Elige una tabla compartida y dibuja qué se rompería si cambiara de dueño."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 6 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 6 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 6 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Qual dado do seu sistema todo mundo usa e ninguém é dono?",
+             "en": "Which data in your system does everyone use and nobody own?",
+             "es": "¿Qué dato de tu sistema usa todo el mundo y nadie es dueño?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Motores da decomposição de dados",
+             "en": "Data Decomposition Drivers",
+             "es": "Motores de la descomposición de datos"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 6 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 6 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 6 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 6 de Arquitetura de Software: As Partes Difíceis, de Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani: Desmontando os dados operacionais. Eu sou a Rose."
+          },
+          {
+           "t": 12.27,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 20.21,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Aqui começa a parte que dói: os dados."
+          },
+          {
+           "t": 23.54,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Separar serviços é fácil perto de separar o banco compartilhado, onde tabelas se abraçam com chaves estrangeiras e consultas cruzam domínios. Os autores apresentam o desmonte gradual, quebrar tabelas, duplicar com sincronização, migrar por etapas, e o aviso central do livro: quem ignora os dados na decomposição descobre o preço na produção."
+          },
+          {
+           "t": 47.15,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Serviço se separa num deploy; dado se separa numa negociação longa com o passado."
+          },
+          {
+           "t": 53.35,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Escolha uma tabela compartilhada e desenhe o que quebraria se ela mudasse de dono."
+          },
+          {
+           "t": 59.62,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Qual dado do seu sistema todo mundo usa e ninguém é dono?"
+          },
+          {
+           "t": 64.22,
+           "scene": 4,
+           "who": "Peter",
+           "text": "No próximo capítulo, motores da decomposição de dados. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 6 of Software Architecture: The Hard Parts, by Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani: Pulling Apart Operational Data. I'm Rose."
+          },
+          {
+           "t": 10.56,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 18.83,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Here begins the part that hurts: the data."
+          },
+          {
+           "t": 22.17,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Separating services is easy next to separating the shared database, where tables embrace through foreign keys and queries cross domains. The authors present gradual dismantling, splitting tables, duplicating with synchronization, migrating in stages, and the book's central warning: whoever ignores data in decomposition discovers the price in production."
+          },
+          {
+           "t": 44.83,
+           "scene": 2,
+           "who": "Rose",
+           "text": "A service separates in a deploy; data separates in a long negotiation with the past."
+          },
+          {
+           "t": 50.76,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Pick a shared table and draw what would break if it changed owner."
+          },
+          {
+           "t": 55.58,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Which data in your system does everyone use and nobody own?"
+          },
+          {
+           "t": 59.96,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Next chapter: Data Decomposition Drivers. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 6 de Arquitectura de software: las partes difíciles, de Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani: Desmontando los datos operacionales. Soy Rose."
+          },
+          {
+           "t": 11.78,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 19.2,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Aquí empieza la parte que duele: los datos."
+          },
+          {
+           "t": 22.72,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Separar servicios es fácil junto a separar la base compartida, donde las tablas se abrazan con claves foráneas y las consultas cruzan dominios. Los autores presentan el desmonte gradual, partir tablas, duplicar con sincronización, migrar por etapas, y la advertencia central del libro: quien ignora los datos en la descomposición descubre el precio en producción."
+          },
+          {
+           "t": 46.72,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Un servicio se separa en un despliegue; el dato se separa en una negociación larga con el pasado."
+          },
+          {
+           "t": 53.7,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Elige una tabla compartida y dibuja qué se rompería si cambiara de dueño."
+          },
+          {
+           "t": 59.14,
+           "scene": 3,
+           "who": "Rose",
+           "text": "¿Qué dato de tu sistema usa todo el mundo y nadie es dueño?"
+          },
+          {
+           "t": 63.68,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En el próximo capítulo, motores de la descomposición de datos. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "partes-dificeis-cap-07",
+        "book": 72,
+        "chapter": 7,
+        "title": {
+         "pt": "Motores da decomposição de dados",
+         "en": "Data Decomposition Drivers",
+         "es": "Motores de la descomposición de datos"
+        },
+        "duration": {
+         "pt": "1:10",
+         "en": "1:05",
+         "es": "1:10"
+        },
+        "durationSecs": {
+         "pt": 69.68,
+         "en": 64.52,
+         "es": 69.52
+        },
+        "src": {
+         "pt": "assets/videocast/partes-dificeis-cap-07-pt.mp3",
+         "en": "assets/videocast/partes-dificeis-cap-07-en.mp3",
+         "es": "assets/videocast/partes-dificeis-cap-07-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Arquitetura de Software",
+             "en": "Software Architecture",
+             "es": "Arquitectura de software"
+            },
+            "sub": {
+             "pt": "Arquitetura de Software: As Partes Difíceis",
+             "en": "Software Architecture: The Hard Parts",
+             "es": "Arquitectura de software: las partes difíciles"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 7",
+             "en": "Chapter 7",
+             "es": "Capítulo 7"
+            },
+            "sub": {
+             "pt": "Motores da decomposição de dados",
+             "en": "Data Decomposition Drivers",
+             "es": "Motores de la descomposición de datos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Neal Ford, Mark Richards, Pramod…",
+             "en": "Neal Ford, Mark Richards, Pramod…",
+             "es": "Neal Ford, Mark Richards, Pramod…"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 7 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 7 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 7 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Nem todo dado precisa ser",
+             "en": "Not all data needs separating,",
+             "es": "No todo dato necesita separarse,"
+            },
+            "sub": {
+             "pt": "separado, e o capítulo lista os motores que justificam o esforço:…",
+             "en": "and the chapter lists the drivers that justify the effort: scale,…",
+             "es": "y el capítulo lista los motores que justifican el esfuerzo: escala,…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Separar dado sem motor é",
+             "en": "Separating data without a driver",
+             "es": "Separar datos sin motor es"
+            },
+            "sub": {
+             "pt": "pagar o custo da distribuição — consistência eventual,…",
+             "en": "means paying distribution's cost — eventual consistency,…",
+             "es": "pagar el costo de la distribución — consistencia eventual,…"
+            }
+           },
+           {
+            "label": {
+             "pt": "A pergunta certa não é",
+             "en": "The right question is not",
+             "es": "La pregunta correcta no es"
+            },
+            "sub": {
+             "pt": "“podemos separar?”, é “o que ganhamos separando?”",
+             "en": "“can we separate?” but “what do we gain by separating?”",
+             "es": "“¿podemos separar?”, es “¿qué ganamos separando?”"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 7 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 7 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 7 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Separar dado sem motor é pagar o custo da distribuição sem comprar benefício.",
+             "en": "Separating data without a driver pays distribution's cost without buying any benefit.",
+             "es": "Separar datos sin motor es pagar el costo de la distribución sin comprar beneficio."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 7 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 7 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 7 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Para um dado que você quer separar, nomeie o motor: escala, segurança, disponibilidade ou desempenho?",
+             "en": "For data you want to separate, name the driver: scale, security, availability or performance?",
+             "es": "Para un dato que quieres separar, nombra el motor: ¿escala, seguridad, disponibilidad o rendimiento?"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 7 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 7 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 7 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Você separa dados por necessidade ou por estética de diagrama?",
+             "en": "Do you separate data out of need or out of diagram aesthetics?",
+             "es": "¿Separás datos por necesidad o por estética de diagrama?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Padrões de reutilização",
+             "en": "Reuse Patterns",
+             "es": "Patrones de reutilización"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 7 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 7 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 7 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 7 de Arquitetura de Software: As Partes Difíceis, de Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani: Motores da decomposição de dados. Eu sou a Rose."
+          },
+          {
+           "t": 12.21,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 20.16,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Nem todo dado precisa ser separado, e o capítulo lista os motores que justificam o esforço: escala, segurança, disponibilidade, desempenho, quem escreve e quem lê."
+          },
+          {
+           "t": 31.84,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Separar dado sem motor é pagar o custo da distribuição, consistência eventual, sincronização, operação, sem comprar benefício nenhum. A pergunta certa não é podemos separar?, é o que ganhamos separando?."
+          },
+          {
+           "t": 46.19,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Separar dado sem motor é pagar o custo da distribuição sem comprar benefício."
+          },
+          {
+           "t": 52.13,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Para um dado que você quer separar, nomeie o motor."
+          },
+          {
+           "t": 56.33,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Escala, segurança, disponibilidade ou desempenho?"
+          },
+          {
+           "t": 60.4,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Você separa dados por necessidade ou por estética de diagrama?"
+          },
+          {
+           "t": 65.34,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, padrões de reutilização. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 7 of Software Architecture: The Hard Parts, by Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani: Data Decomposition Drivers. I'm Rose."
+          },
+          {
+           "t": 10.25,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 18.48,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Not all data needs separating, and the chapter lists the drivers that justify the effort: scale, security, availability, performance, who writes and who reads."
+          },
+          {
+           "t": 28.98,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Separating data without a driver means paying distribution's cost, eventual consistency, synchronization, operations, without buying any benefit. The right question is not can we separate? but what do we gain by separating?."
+          },
+          {
+           "t": 43.46,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Separating data without a driver pays distribution's cost without buying any benefit."
+          },
+          {
+           "t": 49.42,
+           "scene": 3,
+           "who": "Peter",
+           "text": "For data you want to separate, name the driver."
+          },
+          {
+           "t": 53.04,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Scale, security, availability or performance?"
+          },
+          {
+           "t": 56.54,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Do you separate data out of need or out of diagram aesthetics?"
+          },
+          {
+           "t": 61.08,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Reuse Patterns. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 7 de Arquitectura de software: las partes difíciles, de Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani: Motores de la descomposición de datos. Soy Rose."
+          },
+          {
+           "t": 12.06,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 19.58,
+           "scene": 1,
+           "who": "Rose",
+           "text": "No todo dato necesita separarse, y el capítulo lista los motores que justifican el esfuerzo: escala, seguridad, disponibilidad, rendimiento, quién escribe y quién lee."
+          },
+          {
+           "t": 31.19,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Separar datos sin motor es pagar el costo de la distribución, consistencia eventual, sincronización, operación, sin comprar ningún beneficio. La pregunta correcta no es ¿podemos separar?, es ¿qué ganamos separando?."
+          },
+          {
+           "t": 45.91,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Separar datos sin motor es pagar el costo de la distribución sin comprar beneficio."
+          },
+          {
+           "t": 52.08,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Para un dato que quieres separar, nombra el motor."
+          },
+          {
+           "t": 56.1,
+           "scene": 3,
+           "who": "Rose",
+           "text": "¿escala, seguridad, disponibilidad o rendimiento?"
+          },
+          {
+           "t": 60.05,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Separás datos por necesidad o por estética de diagrama?"
+          },
+          {
+           "t": 64.46,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, patrones de reutilización. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "partes-dificeis-cap-08",
+        "book": 72,
+        "chapter": 8,
+        "title": {
+         "pt": "Padrões de reutilização",
+         "en": "Reuse Patterns",
+         "es": "Patrones de reutilización"
+        },
+        "duration": {
+         "pt": "1:10",
+         "en": "1:02",
+         "es": "1:08"
+        },
+        "durationSecs": {
+         "pt": 70.12,
+         "en": 62.08,
+         "es": 67.52
+        },
+        "src": {
+         "pt": "assets/videocast/partes-dificeis-cap-08-pt.mp3",
+         "en": "assets/videocast/partes-dificeis-cap-08-en.mp3",
+         "es": "assets/videocast/partes-dificeis-cap-08-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Arquitetura de Software",
+             "en": "Software Architecture",
+             "es": "Arquitectura de software"
+            },
+            "sub": {
+             "pt": "Arquitetura de Software: As Partes Difíceis",
+             "en": "Software Architecture: The Hard Parts",
+             "es": "Arquitectura de software: las partes difíciles"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 8",
+             "en": "Chapter 8",
+             "es": "Capítulo 8"
+            },
+            "sub": {
+             "pt": "Padrões de reutilização",
+             "en": "Reuse Patterns",
+             "es": "Patrones de reutilización"
+            }
+           },
+           {
+            "label": {
+             "pt": "Neal Ford, Mark Richards, Pramod…",
+             "en": "Neal Ford, Mark Richards, Pramod…",
+             "es": "Neal Ford, Mark Richards, Pramod…"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 8 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 8 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 8 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Reutilizar é virtude no monolito",
+             "en": "Reuse is a virtue in",
+             "es": "Reutilizar es virtud en el"
+            },
+            "sub": {
+             "pt": "e armadilha entre serviços: a biblioteca compartilhada que muda…",
+             "en": "the monolith and a trap between services: the shared library that…",
+             "es": "monolito y trampa entre servicios: la biblioteca compartida que…"
+            }
+           },
+           {
+            "label": {
+             "pt": "O capítulo compara reutilizar por",
+             "en": "The chapter compares reuse by",
+             "es": "El capítulo compara reutilizar por"
+            },
+            "sub": {
+             "pt": "biblioteca, por serviço e por duplicação deliberada — às vezes…",
+             "en": "library, by service and by deliberate duplication — sometimes…",
+             "es": "biblioteca, por servicio y por duplicación deliberada: a veces…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Padrões de reutilização",
+             "en": "Reuse Patterns",
+             "es": "Patrones de reutilización"
+            },
+            "sub": {
+             "pt": "Reutilizar acopla o ritmo de mudança: às vezes duplicar é a decisão…",
+             "en": "Reuse couples the pace of change: sometimes duplicating is the…",
+             "es": "Reutilizar acopla el ritmo de cambio: a veces duplicar es la…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 8 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 8 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 8 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Reutilizar acopla o ritmo de mudança: às vezes duplicar é a decisão que liberta.",
+             "en": "Reuse couples the pace of change: sometimes duplicating is the decision that sets you free.",
+             "es": "Reutilizar acopla el ritmo de cambio: a veces duplicar es la decisión que libera."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 8 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 8 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 8 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Liste uma biblioteca compartilhada entre serviços e conte quantos deploys a última mudança dela exigiu.",
+             "en": "List a library shared across services and count how many deploys its last change required.",
+             "es": "Lista una biblioteca compartida entre servicios y cuenta cuántos despliegues exigió su último cambio."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 8 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 8 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 8 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "O que você reutiliza por economia e paga em coordenação?",
+             "en": "What do you reuse to save and pay for in coordination?",
+             "es": "¿Qué reutilizas por economía y pagas en coordinación?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Propriedade dos dados e transações distribuídas",
+             "en": "Data Ownership and Distributed Transactions",
+             "es": "Propiedad de los datos y transacciones distribuidas"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 8 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 8 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 8 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 8 de Arquitetura de Software: As Partes Difíceis, de Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani: Padrões de reutilização. Eu sou a Rose."
+          },
+          {
+           "t": 11.59,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 19.51,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Reutilizar é virtude no monolito e armadilha entre serviços: a biblioteca compartilhada que muda obriga todos a mudarem juntos, e o serviço compartilhado vira gargalo e ponto único de falha."
+          },
+          {
+           "t": 32.96,
+           "scene": 1,
+           "who": "Peter",
+           "text": "O capítulo compara reutilizar por biblioteca, por serviço e por duplicação deliberada, às vezes copiar o código é a decisão arquitetural correta, porque desacopla o ritmo de mudança."
+          },
+          {
+           "t": 45.88,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Reutilizar acopla o ritmo de mudança: às vezes duplicar é a decisão que liberta."
+          },
+          {
+           "t": 52.01,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Liste uma biblioteca compartilhada entre serviços e conte quantos deploys a última mudança dela exigiu."
+          },
+          {
+           "t": 59.67,
+           "scene": 3,
+           "who": "Rose",
+           "text": "O que você reutiliza por economia e paga em coordenação?"
+          },
+          {
+           "t": 64.19,
+           "scene": 4,
+           "who": "Peter",
+           "text": "No próximo capítulo, propriedade dos dados e transações distribuídas. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 8 of Software Architecture: The Hard Parts, by Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani: Reuse Patterns. I'm Rose."
+          },
+          {
+           "t": 9.09,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 16.94,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Reuse is a virtue in the monolith and a trap between services: the shared library that changes forces everyone to change together, and the shared service becomes a bottleneck and single point of failure."
+          },
+          {
+           "t": 29.55,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The chapter compares reuse by library, by service and by deliberate duplication, sometimes copying the code is the correct architectural decision, because it decouples the pace of change."
+          },
+          {
+           "t": 41.21,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Reuse couples the pace of change: sometimes duplicating is the decision that sets you free."
+          },
+          {
+           "t": 47.25,
+           "scene": 3,
+           "who": "Peter",
+           "text": "List a library shared across services and count how many deploys its last change required."
+          },
+          {
+           "t": 53.23,
+           "scene": 3,
+           "who": "Rose",
+           "text": "What do you reuse to save and pay for in coordination?"
+          },
+          {
+           "t": 57.1,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Next chapter: Data Ownership and Distributed Transactions. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 8 de Arquitectura de software: las partes difíciles, de Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani: Patrones de reutilización. Soy Rose."
+          },
+          {
+           "t": 10.81,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 18.01,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Reutilizar es virtud en el monolito y trampa entre servicios: la biblioteca compartida que cambia obliga a todos a cambiar juntos, y el servicio compartido se vuelve cuello de botella y punto único de falla."
+          },
+          {
+           "t": 31.62,
+           "scene": 1,
+           "who": "Peter",
+           "text": "El capítulo compara reutilizar por biblioteca, por servicio y por duplicación deliberada: a veces copiar el código es la decisión arquitectónica correcta, porque desacopla el ritmo de cambio."
+          },
+          {
+           "t": 44.23,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Reutilizar acopla el ritmo de cambio: a veces duplicar es la decisión que libera."
+          },
+          {
+           "t": 50.0,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Lista una biblioteca compartida entre servicios y cuenta cuántos despliegues exigió su último cambio."
+          },
+          {
+           "t": 57.02,
+           "scene": 3,
+           "who": "Rose",
+           "text": "¿Qué reutilizas por economía y pagas en coordinación?"
+          },
+          {
+           "t": 61.06,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En el próximo capítulo, propiedad de los datos y transacciones distribuidas. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "partes-dificeis-cap-09",
+        "book": 72,
+        "chapter": 9,
+        "title": {
+         "pt": "Propriedade dos dados e transações distribuídas",
+         "en": "Data Ownership and Distributed Transactions",
+         "es": "Propiedad de los datos y transacciones distribuidas"
+        },
+        "duration": {
+         "pt": "1:07",
+         "en": "1:01",
+         "es": "1:08"
+        },
+        "durationSecs": {
+         "pt": 66.8,
+         "en": 61.4,
+         "es": 68.0
+        },
+        "src": {
+         "pt": "assets/videocast/partes-dificeis-cap-09-pt.mp3",
+         "en": "assets/videocast/partes-dificeis-cap-09-en.mp3",
+         "es": "assets/videocast/partes-dificeis-cap-09-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Arquitetura de Software",
+             "en": "Software Architecture",
+             "es": "Arquitectura de software"
+            },
+            "sub": {
+             "pt": "Arquitetura de Software: As Partes Difíceis",
+             "en": "Software Architecture: The Hard Parts",
+             "es": "Arquitectura de software: las partes difíciles"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 9",
+             "en": "Chapter 9",
+             "es": "Capítulo 9"
+            },
+            "sub": {
+             "pt": "Propriedade dos dados e transações distribuídas",
+             "en": "Data Ownership and Distributed Transactions",
+             "es": "Propiedad de los datos y transacciones distribuidas"
+            }
+           },
+           {
+            "label": {
+             "pt": "Neal Ford, Mark Richards, Pramod…",
+             "en": "Neal Ford, Mark Richards, Pramod…",
+             "es": "Neal Ford, Mark Richards, Pramod…"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 9 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 9 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 9 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Quem é dono de cada",
+             "en": "Who owns each piece of",
+             "es": "Quién es dueño de cada"
+            },
+            "sub": {
+             "pt": "dado decide quem pode escrever, quem precisa pedir e onde a…",
+             "en": "data decides who may write, who must ask and where the transaction…",
+             "es": "dato decide quién puede escribir, quién debe pedir y dónde la…"
+            }
+           },
+           {
+            "label": {
+             "pt": "O capítulo mostra os tipos",
+             "en": "The chapter shows ownership types",
+             "es": "El capítulo muestra los tipos"
+            },
+            "sub": {
+             "pt": "de propriedade — dono único, comum, compartilhado — e por que a…",
+             "en": "— single owner, common, shared — and why the classic distributed…",
+             "es": "de propiedad — dueño único, común, compartido — y por qué la…"
+            }
+           },
+           {
+            "label": {
+             "pt": "A saída começa por desenhar",
+             "en": "The way out starts with",
+             "es": "La salida empieza por dibujar"
+            },
+            "sub": {
+             "pt": "donos claros",
+             "en": "drawing clear owners",
+             "es": "dueños claros"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 9 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 9 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 9 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Dono claro de cada dado vale mais que transação distribuída esperta.",
+             "en": "A clear owner for each piece of data is worth more than a clever distributed transaction.",
+             "es": "Un dueño claro para cada dato vale más que una transacción distribuida ingeniosa."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 9 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 9 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 9 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Para três tabelas centrais, escreva quem é o dono e quem só pode ler.",
+             "en": "For three central tables, write who owns them and who may only read.",
+             "es": "Para tres tablas centrales, escribe quién es el dueño y quién solo puede leer."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 9 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 9 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 9 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Onde o seu sistema tem dois donos para o mesmo dado — e quem vence a briga?",
+             "en": "Where does your system have two owners for the same data — and who wins the fight?",
+             "es": "¿Dónde tiene tu sistema dos dueños para el mismo dato, y quién gana la pelea?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Acesso distribuído aos dados",
+             "en": "Distributed Data Access",
+             "es": "Acceso distribuido a los datos"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 9 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 9 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 9 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 9 de Arquitetura de Software: As Partes Difíceis, de Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani: Propriedade dos dados e transações distribuídas. Eu sou a Rose."
+          },
+          {
+           "t": 12.62,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 20.21,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Quem é dono de cada dado decide quem pode escrever, quem precisa pedir e onde a transação atravessa a rede."
+          },
+          {
+           "t": 27.79,
+           "scene": 1,
+           "who": "Peter",
+           "text": "O capítulo mostra os tipos de propriedade, dono único, comum, compartilhado, e por que a transação distribuída clássica, com commit em duas fases, costuma custar mais em disponibilidade e desempenho do que entrega em consistência. A saída começa por desenhar donos claros."
+          },
+          {
+           "t": 45.89,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Dono claro de cada dado vale mais que transação distribuída esperta."
+          },
+          {
+           "t": 50.99,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Para três tabelas centrais."
+          },
+          {
+           "t": 53.48,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Escreva quem é o dono e quem só pode ler."
+          },
+          {
+           "t": 56.86,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Onde o seu sistema tem dois donos para o mesmo dado, e quem vence a briga?"
+          },
+          {
+           "t": 62.34,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, acesso distribuído aos dados. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 9 of Software Architecture: The Hard Parts, by Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani: Data Ownership and Distributed Transactions. I'm Rose."
+          },
+          {
+           "t": 10.62,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 18.35,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Who owns each piece of data decides who may write, who must ask and where the transaction crosses the network."
+          },
+          {
+           "t": 25.39,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The chapter shows ownership types, single owner, common, shared, and why the classic distributed transaction, with two-phase commit, usually costs more in availability and performance than it delivers in consistency. The way out starts with drawing clear owners."
+          },
+          {
+           "t": 41.2,
+           "scene": 2,
+           "who": "Rose",
+           "text": "A clear owner for each piece of data is worth more than a clever distributed transaction."
+          },
+          {
+           "t": 47.03,
+           "scene": 3,
+           "who": "Peter",
+           "text": "For three central tables."
+          },
+          {
+           "t": 49.17,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Write who owns them and who may only read."
+          },
+          {
+           "t": 52.28,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Where does your system have two owners for the same data, and who wins the fight?"
+          },
+          {
+           "t": 57.65,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Distributed Data Access. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 9 de Arquitectura de software: las partes difíciles, de Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani: Propiedad de los datos y transacciones distribuidas. Soy Rose."
+          },
+          {
+           "t": 12.47,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 19.7,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Quién es dueño de cada dato decide quién puede escribir, quién debe pedir y dónde la transacción cruza la red."
+          },
+          {
+           "t": 27.3,
+           "scene": 1,
+           "who": "Peter",
+           "text": "El capítulo muestra los tipos de propiedad, dueño único, común, compartido, y por qué la transacción distribuida clásica, con commit en dos fases, suele costar más en disponibilidad y rendimiento de lo que entrega en consistencia. La salida empieza por dibujar dueños claros."
+          },
+          {
+           "t": 45.19,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Un dueño claro para cada dato vale más que una transacción distribuida ingeniosa."
+          },
+          {
+           "t": 50.98,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Para tres tablas centrales."
+          },
+          {
+           "t": 53.42,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Escribe quién es el dueño y quién solo puede leer."
+          },
+          {
+           "t": 57.28,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Dónde tiene tu sistema dos dueños para el mismo dato, y quién gana la pelea?"
+          },
+          {
+           "t": 62.83,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, acceso distribuido a los datos. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "partes-dificeis-cap-10",
+        "book": 72,
+        "chapter": 10,
+        "title": {
+         "pt": "Acesso distribuído aos dados",
+         "en": "Distributed Data Access",
+         "es": "Acceso distribuido a los datos"
+        },
+        "duration": {
+         "pt": "1:06",
+         "en": "1:03",
+         "es": "1:08"
+        },
+        "durationSecs": {
+         "pt": 65.8,
+         "en": 63.24,
+         "es": 67.8
+        },
+        "src": {
+         "pt": "assets/videocast/partes-dificeis-cap-10-pt.mp3",
+         "en": "assets/videocast/partes-dificeis-cap-10-en.mp3",
+         "es": "assets/videocast/partes-dificeis-cap-10-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Arquitetura de Software",
+             "en": "Software Architecture",
+             "es": "Arquitectura de software"
+            },
+            "sub": {
+             "pt": "Arquitetura de Software: As Partes Difíceis",
+             "en": "Software Architecture: The Hard Parts",
+             "es": "Arquitectura de software: las partes difíciles"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 10",
+             "en": "Chapter 10",
+             "es": "Capítulo 10"
+            },
+            "sub": {
+             "pt": "Acesso distribuído aos dados",
+             "en": "Distributed Data Access",
+             "es": "Acceso distribuido a los datos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Neal Ford, Mark Richards, Pramod…",
+             "en": "Neal Ford, Mark Richards, Pramod…",
+             "es": "Neal Ford, Mark Richards, Pramod…"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 10 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 10 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 10 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Separados os dados, como um",
+             "en": "Once data is separated, how",
+             "es": "Separados los datos, ¿cómo lee"
+            },
+            "sub": {
+             "pt": "serviço lê o que é do outro",
+             "en": "does one service read what belongs to another",
+             "es": "un servicio lo que es del otro"
+            }
+           },
+           {
+            "label": {
+             "pt": "O capítulo compara chamar o",
+             "en": "The chapter compares calling the",
+             "es": "El capítulo compara llamar al"
+            },
+            "sub": {
+             "pt": "serviço dono, replicar o dado para perto de quem lê e manter caches…",
+             "en": "owning service, replicating data near the reader and keeping caches…",
+             "es": "servicio dueño, replicar el dato cerca de quien lee y mantener…"
+            }
+           },
+           {
+            "label": {
+             "pt": "A pergunta de fundo é",
+             "en": "The underlying question is consistency:",
+             "es": "La pregunta de fondo es"
+            },
+            "sub": {
+             "pt": "de consistência: quanto atraso o negócio tolera antes que o dado…",
+             "en": "how much delay does the business tolerate before stale data becomes…",
+             "es": "de consistencia: ¿cuánto atraso tolera el negocio antes de que el…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 10 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 10 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 10 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Ler o dado do outro é escolher entre frescor, acoplamento e desempenho — nunca os três de graça.",
+             "en": "Reading another's data means choosing between freshness, coupling and performance — never all three for free.",
+             "es": "Leer el dato del otro es elegir entre frescura, acoplamiento y rendimiento, nunca los tres gratis."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 10 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 10 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 10 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Para uma leitura entre serviços, anote quanto atraso o negócio tolera de verdade.",
+             "en": "For one cross-service read, note how much delay the business truly tolerates.",
+             "es": "Para una lectura entre servicios, anota cuánto atraso tolera de verdad el negocio."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 10 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 10 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 10 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Onde você exige consistência imediata por hábito, sem o negócio pedir?",
+             "en": "Where do you demand immediate consistency out of habit, without the business asking?",
+             "es": "¿Dónde exiges consistencia inmediata por hábito, sin que el negocio lo pida?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Gerenciando fluxos de trabalho distribuídos",
+             "en": "Managing Distributed Workflows",
+             "es": "Gestionando flujos de trabajo distribuidos"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 10 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 10 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 10 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 10 de Arquitetura de Software: As Partes Difíceis, de Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani: Acesso distribuído aos dados. Eu sou a Rose."
+          },
+          {
+           "t": 11.57,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 19.21,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Separados os dados, como um serviço lê o que é do outro?"
+          },
+          {
+           "t": 23.58,
+           "scene": 1,
+           "who": "Peter",
+           "text": "O capítulo compara chamar o serviço dono, replicar o dado para perto de quem lê e manter caches, cada caminho trocando frescor, acoplamento e desempenho. A pergunta de fundo é de consistência: quanto atraso o negócio tolera antes que o dado velho vire decisão errada?"
+          },
+          {
+           "t": 41.51,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Ler o dado do outro é escolher entre frescor, acoplamento e desempenho, nunca os três de graça."
+          },
+          {
+           "t": 48.39,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Para uma leitura entre serviços."
+          },
+          {
+           "t": 51.21,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Anote quanto atraso o negócio tolera de verdade."
+          },
+          {
+           "t": 55.07,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Onde você exige consistência imediata por hábito, sem o negócio pedir?"
+          },
+          {
+           "t": 60.34,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, gerenciando fluxos de trabalho distribuídos. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 10 of Software Architecture: The Hard Parts, by Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani: Distributed Data Access. I'm Rose."
+          },
+          {
+           "t": 9.78,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 17.72,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Once data is separated, how does one service read what belongs to another?"
+          },
+          {
+           "t": 22.82,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The chapter compares calling the owning service, replicating data near the reader and keeping caches, each path trading freshness, coupling and performance. The underlying question is consistency: how much delay does the business tolerate before stale data becomes a wrong decision?"
+          },
+          {
+           "t": 40.24,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Reading another's data means choosing between freshness, coupling and performance, never all three for free."
+          },
+          {
+           "t": 47.36,
+           "scene": 3,
+           "who": "Peter",
+           "text": "For one cross-service read."
+          },
+          {
+           "t": 49.67,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Note how much delay the business truly tolerates."
+          },
+          {
+           "t": 53.28,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Where do you demand immediate consistency out of habit, without the business asking?"
+          },
+          {
+           "t": 58.97,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Managing Distributed Workflows. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 10 de Arquitectura de software: las partes difíciles, de Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani: Acceso distribuido a los datos. Soy Rose."
+          },
+          {
+           "t": 11.46,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 18.84,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Separados los datos, ¿cómo lee un servicio lo que es del otro?"
+          },
+          {
+           "t": 23.55,
+           "scene": 1,
+           "who": "Peter",
+           "text": "El capítulo compara llamar al servicio dueño, replicar el dato cerca de quien lee y mantener cachés: cada camino cambia frescura, acoplamiento y rendimiento. La pregunta de fondo es de consistencia: ¿cuánto atraso tolera el negocio antes de que el dato viejo se vuelva decisión errada?"
+          },
+          {
+           "t": 42.46,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Leer el dato del otro es elegir entre frescura, acoplamiento y rendimiento, nunca los tres gratis."
+          },
+          {
+           "t": 49.47,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Para una lectura entre servicios."
+          },
+          {
+           "t": 52.33,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Anota cuánto atraso tolera de verdad el negocio."
+          },
+          {
+           "t": 56.15,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Dónde exiges consistencia inmediata por hábito, sin que el negocio lo pida?"
+          },
+          {
+           "t": 61.75,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, gestionando flujos de trabajo distribuidos. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "partes-dificeis-cap-11",
+        "book": 72,
+        "chapter": 11,
+        "title": {
+         "pt": "Gerenciando fluxos de trabalho distribuídos",
+         "en": "Managing Distributed Workflows",
+         "es": "Gestionando flujos de trabajo distribuidos"
+        },
+        "duration": {
+         "pt": "1:11",
+         "en": "1:04",
+         "es": "1:08"
+        },
+        "durationSecs": {
+         "pt": 70.56,
+         "en": 63.76,
+         "es": 68.44
+        },
+        "src": {
+         "pt": "assets/videocast/partes-dificeis-cap-11-pt.mp3",
+         "en": "assets/videocast/partes-dificeis-cap-11-en.mp3",
+         "es": "assets/videocast/partes-dificeis-cap-11-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Arquitetura de Software",
+             "en": "Software Architecture",
+             "es": "Arquitectura de software"
+            },
+            "sub": {
+             "pt": "Arquitetura de Software: As Partes Difíceis",
+             "en": "Software Architecture: The Hard Parts",
+             "es": "Arquitectura de software: las partes difíciles"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 11",
+             "en": "Chapter 11",
+             "es": "Capítulo 11"
+            },
+            "sub": {
+             "pt": "Gerenciando fluxos de trabalho distribuídos",
+             "en": "Managing Distributed Workflows",
+             "es": "Gestionando flujos de trabajo distribuidos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Neal Ford, Mark Richards, Pramod…",
+             "en": "Neal Ford, Mark Richards, Pramod…",
+             "es": "Neal Ford, Mark Richards, Pramod…"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 11 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 11 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 11 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Um processo de negócio que",
+             "en": "A business process crossing services",
+             "es": "Un proceso de negocio que"
+            },
+            "sub": {
+             "pt": "atravessa serviços — pedido, pagamento, estoque, entrega — precisa…",
+             "en": "— order, payment, stock, delivery — needs someone conducting or…",
+             "es": "cruza servicios — pedido, pago, stock, entrega — necesita alguien…"
+            }
+           },
+           {
+            "label": {
+             "pt": "O capítulo compara orquestração, com",
+             "en": "The chapter compares orchestration, with",
+             "es": "El capítulo compara orquestación, con"
+            },
+            "sub": {
+             "pt": "um coordenador central que enxerga o todo, e coreografia, com…",
+             "en": "a central coordinator that sees the whole, and choreography, with…",
+             "es": "un coordinador central que ve el todo, y coreografía, con servicios…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Orquestrar acopla no coordenador;…",
+             "en": "Orchestrating couples in the…",
+             "es": "Orquestar acopla en el coordinador;"
+            },
+            "sub": {
+             "pt": "espalha a lógica até ninguém enxergar o fluxo inteiro",
+             "en": "choreographing spreads logic until nobody sees the whole flow",
+             "es": "coreografiar esparce la lógica hasta que nadie ve el flujo entero"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 11 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 11 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 11 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Orquestração enxerga o todo e acopla no maestro; coreografia desacopla e esconde o fluxo.",
+             "en": "Orchestration sees the whole and couples in the maestro; choreography decouples and hides the flow.",
+             "es": "La orquestación ve el todo y acopla en el maestro; la coreografía desacopla y esconde el flujo."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 11 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 11 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 11 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Desenhe um fluxo entre serviços e marque onde mora a lógica de coordenação.",
+             "en": "Draw a flow across services and mark where the coordination logic lives.",
+             "es": "Dibuja un flujo entre servicios y marca dónde vive la lógica de coordinación."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 11 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 11 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 11 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Se um passo do seu fluxo falhar hoje, quem percebe — e quem conserta?",
+             "en": "If one step of your flow fails today, who notices — and who fixes it?",
+             "es": "Si un paso de tu flujo falla hoy, ¿quién lo nota, y quién lo arregla?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Sagas transacionais",
+             "en": "Transactional Sagas",
+             "es": "Sagas transaccionales"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 11 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 11 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 11 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 11 de Arquitetura de Software: As Partes Difíceis, de Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani: Gerenciando fluxos de trabalho distribuídos. Eu sou a Rose."
+          },
+          {
+           "t": 13.08,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 21.06,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Um processo de negócio que atravessa serviços, pedido, pagamento, estoque, entrega, precisa de alguém regendo ou de regras que se regem sozinhas."
+          },
+          {
+           "t": 31.59,
+           "scene": 1,
+           "who": "Peter",
+           "text": "O capítulo compara orquestração, com um coordenador central que enxerga o todo, e coreografia, com serviços reagindo a eventos sem maestro. Orquestrar acopla no coordenador; coreografar espalha a lógica até ninguém enxergar o fluxo inteiro."
+          },
+          {
+           "t": 48.49,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Orquestração enxerga o todo e acopla no maestro; coreografia desacopla e esconde o fluxo."
+          },
+          {
+           "t": 55.27,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Desenhe um fluxo entre serviços e marque onde mora a lógica de coordenação."
+          },
+          {
+           "t": 61.1,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Se um passo do seu fluxo falhar hoje, quem percebe, e quem conserta?"
+          },
+          {
+           "t": 66.47,
+           "scene": 4,
+           "who": "Peter",
+           "text": "No próximo capítulo, sagas transacionais. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 11 of Software Architecture: The Hard Parts, by Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani: Managing Distributed Workflows. I'm Rose."
+          },
+          {
+           "t": 10.41,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 18.53,
+           "scene": 1,
+           "who": "Rose",
+           "text": "A business process crossing services, order, payment, stock, delivery, needs someone conducting or rules that conduct themselves."
+          },
+          {
+           "t": 27.07,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The chapter compares orchestration, with a central coordinator that sees the whole, and choreography, with services reacting to events without a maestro. Orchestrating couples in the coordinator; choreographing spreads logic until nobody sees the whole flow."
+          },
+          {
+           "t": 43.41,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Orchestration sees the whole and couples in the maestro; choreography decouples and hides the flow."
+          },
+          {
+           "t": 50.14,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Draw a flow across services and mark where the coordination logic lives."
+          },
+          {
+           "t": 55.22,
+           "scene": 3,
+           "who": "Rose",
+           "text": "If one step of your flow fails today, who notices, and who fixes it?"
+          },
+          {
+           "t": 60.07,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Next chapter: Transactional Sagas. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 11 de Arquitectura de software: las partes difíciles, de Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani: Gestionando flujos de trabajo distribuidos. Soy Rose."
+          },
+          {
+           "t": 12.42,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 19.92,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Un proceso de negocio que cruza servicios, pedido, pago, stock, entrega, necesita alguien dirigiendo o reglas que se dirigen solas."
+          },
+          {
+           "t": 29.17,
+           "scene": 1,
+           "who": "Peter",
+           "text": "El capítulo compara orquestación, con un coordinador central que ve el todo, y coreografía, con servicios reaccionando a eventos sin maestro. Orquestar acopla en el coordinador; coreografiar esparce la lógica hasta que nadie ve el flujo entero."
+          },
+          {
+           "t": 45.73,
+           "scene": 2,
+           "who": "Rose",
+           "text": "La orquestación ve el todo y acopla en el maestro; la coreografía desacopla y esconde el flujo."
+          },
+          {
+           "t": 52.66,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Dibuja un flujo entre servicios y marca dónde vive la lógica de coordinación."
+          },
+          {
+           "t": 58.41,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Si un paso de tu flujo falla hoy, ¿quién lo nota, y quién lo arregla?"
+          },
+          {
+           "t": 63.65,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En el próximo capítulo, sagas transaccionales. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "partes-dificeis-cap-12",
+        "book": 72,
+        "chapter": 12,
+        "title": {
+         "pt": "Sagas transacionais",
+         "en": "Transactional Sagas",
+         "es": "Sagas transaccionales"
+        },
+        "duration": {
+         "pt": "1:09",
+         "en": "1:03",
+         "es": "1:08"
+        },
+        "durationSecs": {
+         "pt": 68.8,
+         "en": 62.8,
+         "es": 67.72
+        },
+        "src": {
+         "pt": "assets/videocast/partes-dificeis-cap-12-pt.mp3",
+         "en": "assets/videocast/partes-dificeis-cap-12-en.mp3",
+         "es": "assets/videocast/partes-dificeis-cap-12-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Arquitetura de Software",
+             "en": "Software Architecture",
+             "es": "Arquitectura de software"
+            },
+            "sub": {
+             "pt": "Arquitetura de Software: As Partes Difíceis",
+             "en": "Software Architecture: The Hard Parts",
+             "es": "Arquitectura de software: las partes difíciles"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 12",
+             "en": "Chapter 12",
+             "es": "Capítulo 12"
+            },
+            "sub": {
+             "pt": "Sagas transacionais",
+             "en": "Transactional Sagas",
+             "es": "Sagas transaccionales"
+            }
+           },
+           {
+            "label": {
+             "pt": "Neal Ford, Mark Richards, Pramod…",
+             "en": "Neal Ford, Mark Richards, Pramod…",
+             "es": "Neal Ford, Mark Richards, Pramod…"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 12 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 12 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 12 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A saga é a resposta",
+             "en": "The saga is the practical",
+             "es": "La saga es la respuesta"
+            },
+            "sub": {
+             "pt": "prática à transação distribuída: uma sequência de transações locais,…",
+             "en": "answer to the distributed transaction: a sequence of local…",
+             "es": "práctica a la transacción distribuida: una secuencia de…"
+            }
+           },
+           {
+            "label": {
+             "pt": "O capítulo classifica sagas por",
+             "en": "The chapter classifies sagas by",
+             "es": "El capítulo clasifica las sagas"
+            },
+            "sub": {
+             "pt": "coordenação e consistência e mostra o preço honesto — estados…",
+             "en": "coordination and consistency and shows the honest price — visible…",
+             "es": "por coordinación y consistencia y muestra el precio honesto: estados…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Sagas transacionais",
+             "en": "Transactional Sagas",
+             "es": "Sagas transaccionales"
+            },
+            "sub": {
+             "pt": "Saga troca consistência imediata por compensações explícitas: o…",
+             "en": "A saga trades immediate consistency for explicit compensations:…",
+             "es": "La saga cambia consistencia inmediata por compensaciones explícitas:…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 12 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 12 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 12 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Saga troca consistência imediata por compensações explícitas: o caminho de volta se desenha antes do de ida.",
+             "en": "A saga trades immediate consistency for explicit compensations: design the way back before the way there.",
+             "es": "La saga cambia consistencia inmediata por compensaciones explícitas: el camino de vuelta se diseña antes que…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 12 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 12 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 12 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Para um fluxo seu, escreva a compensação de cada passo — o que desfaz o quê.",
+             "en": "For one of your flows, write each step's compensation — what undoes what.",
+             "es": "Para un flujo tuyo, escribe la compensación de cada paso: qué deshace qué."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 12 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 12 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 12 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Qual passo do seu sistema não tem volta — e deveria ter?",
+             "en": "Which step of your system has no way back — and should?",
+             "es": "¿Qué paso de tu sistema no tiene vuelta, y debería tenerla?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Contratos",
+             "en": "Contracts",
+             "es": "Contratos"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 12 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 12 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 12 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 12 de Arquitetura de Software: As Partes Difíceis, de Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani: Sagas transacionais. Eu sou a Rose."
+          },
+          {
+           "t": 11.25,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 19.07,
+           "scene": 1,
+           "who": "Rose",
+           "text": "A saga é a resposta prática à transação distribuída: uma sequência de transações locais, cada uma com sua compensação para desfazer o caminho se algo falhar no meio."
+          },
+          {
+           "t": 30.72,
+           "scene": 1,
+           "who": "Peter",
+           "text": "O capítulo classifica sagas por coordenação e consistência e mostra o preço honesto, estados intermediários visíveis, compensações que são lógica de negócio de verdade e a necessidade de desenhar o caminho de volta antes do de ida."
+          },
+          {
+           "t": 46.7,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Saga troca consistência imediata por compensações explícitas: o caminho de volta se desenha antes do de ida."
+          },
+          {
+           "t": 54.59,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Para um fluxo seu, escreva a compensação de cada passo."
+          },
+          {
+           "t": 59.0,
+           "scene": 3,
+           "who": "Rose",
+           "text": "O que desfaz o quê."
+          },
+          {
+           "t": 61.04,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Qual passo do seu sistema não tem volta, e deveria ter?"
+          },
+          {
+           "t": 65.45,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, contratos. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 12 of Software Architecture: The Hard Parts, by Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani: Transactional Sagas. I'm Rose."
+          },
+          {
+           "t": 9.77,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 17.9,
+           "scene": 1,
+           "who": "Rose",
+           "text": "The saga is the practical answer to the distributed transaction: a sequence of local transactions, each with its compensation to undo the path if something fails midway."
+          },
+          {
+           "t": 28.88,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The chapter classifies sagas by coordination and consistency and shows the honest price, visible intermediate states, compensations that are real business logic and the need to design the way back before the way there."
+          },
+          {
+           "t": 42.84,
+           "scene": 2,
+           "who": "Rose",
+           "text": "A saga trades immediate consistency for explicit compensations: design the way back before the way there."
+          },
+          {
+           "t": 49.94,
+           "scene": 3,
+           "who": "Peter",
+           "text": "For one of your flows, write each step's compensation."
+          },
+          {
+           "t": 53.94,
+           "scene": 3,
+           "who": "Rose",
+           "text": "What undoes what."
+          },
+          {
+           "t": 55.7,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Which step of your system has no way back, and should?"
+          },
+          {
+           "t": 59.71,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Contracts. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 12 de Arquitectura de software: las partes difíciles, de Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani: Sagas transaccionales. Soy Rose."
+          },
+          {
+           "t": 10.59,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 17.77,
+           "scene": 1,
+           "who": "Rose",
+           "text": "La saga es la respuesta práctica a la transacción distribuida: una secuencia de transacciones locales, cada una con su compensación para deshacer el camino si algo falla en el medio."
+          },
+          {
+           "t": 29.77,
+           "scene": 1,
+           "who": "Peter",
+           "text": "El capítulo clasifica las sagas por coordinación y consistencia y muestra el precio honesto: estados intermedios visibles, compensaciones que son lógica de negocio de verdad y la necesidad de diseñar el camino de vuelta antes que el de ida."
+          },
+          {
+           "t": 45.37,
+           "scene": 2,
+           "who": "Rose",
+           "text": "La saga cambia consistencia inmediata por compensaciones explícitas: el camino de vuelta se diseña antes que el de ida."
+          },
+          {
+           "t": 53.48,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Para un flujo tuyo, escribe la compensación de cada paso."
+          },
+          {
+           "t": 57.75,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Qué deshace qué."
+          },
+          {
+           "t": 59.49,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Qué paso de tu sistema no tiene vuelta, y debería tenerla?"
+          },
+          {
+           "t": 63.88,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, contratos. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "partes-dificeis-cap-13",
+        "book": 72,
+        "chapter": 13,
+        "title": {
+         "pt": "Contratos",
+         "en": "Contracts",
+         "es": "Contratos"
+        },
+        "duration": {
+         "pt": "1:08",
+         "en": "1:02",
+         "es": "1:10"
+        },
+        "durationSecs": {
+         "pt": 68.28,
+         "en": 62.16,
+         "es": 69.76
+        },
+        "src": {
+         "pt": "assets/videocast/partes-dificeis-cap-13-pt.mp3",
+         "en": "assets/videocast/partes-dificeis-cap-13-en.mp3",
+         "es": "assets/videocast/partes-dificeis-cap-13-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Arquitetura de Software",
+             "en": "Software Architecture",
+             "es": "Arquitectura de software"
+            },
+            "sub": {
+             "pt": "Arquitetura de Software: As Partes Difíceis",
+             "en": "Software Architecture: The Hard Parts",
+             "es": "Arquitectura de software: las partes difíciles"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 13",
+             "en": "Chapter 13",
+             "es": "Capítulo 13"
+            },
+            "sub": {
+             "pt": "Contratos",
+             "en": "Contracts",
+             "es": "Contratos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Neal Ford, Mark Richards, Pramod…",
+             "en": "Neal Ford, Mark Richards, Pramod…",
+             "es": "Neal Ford, Mark Richards, Pramod…"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 13 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 13 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 13 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Contrato é a promessa que",
+             "en": "A contract is the promise",
+             "es": "El contrato es la promesa"
+            },
+            "sub": {
+             "pt": "um serviço faz aos outros — formato, significado e comportamento — e…",
+             "en": "a service makes to others — format, meaning and behavior — and the…",
+             "es": "que un servicio hace a los otros — formato, significado y…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Versionar, testar contra o contrato",
+             "en": "Versioning, contract testing and…",
+             "es": "Versionar, probar contra el contrato"
+            },
+            "sub": {
+             "pt": "e tolerar campos novos deixam de ser detalhe de API e viram decisão…",
+             "en": "new fields stop being API detail and become architectural decisions",
+             "es": "y tolerar campos nuevos dejan de ser detalle de API y se vuelven…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Contratos",
+             "en": "Contracts",
+             "es": "Contratos"
+            },
+            "sub": {
+             "pt": "Contrato tolerante deixa cada serviço evoluir no seu ritmo; contrato…",
+             "en": "A tolerant contract lets each service evolve at its own pace; a…",
+             "es": "El contrato tolerante deja que cada servicio evolucione a su ritmo;…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 13 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 13 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 13 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Contrato tolerante deixa cada serviço evoluir no seu ritmo; contrato rígido sincroniza todo mundo na marra.",
+             "en": "A tolerant contract lets each service evolve at its own pace; a strict one synchronizes everyone by force.",
+             "es": "El contrato tolerante deja que cada servicio evolucione a su ritmo; el rígido sincroniza a todos a la fuerza."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 13 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 13 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 13 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Pegue um contrato entre serviços e liste o que quebraria se um campo novo aparecesse.",
+             "en": "Take one contract between services and list what would break if a new field appeared.",
+             "es": "Toma un contrato entre servicios y lista qué se rompería si apareciera un campo nuevo."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 13 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 13 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 13 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Quem quebra quando você muda uma API — e você descobre antes ou depois do deploy?",
+             "en": "Who breaks when you change an API — and do you find out before or after the deploy?",
+             "es": "¿Quién se rompe cuando cambias una API, y lo descubres antes o después del despliegue?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Gerenciando dados analíticos",
+             "en": "Managing Analytical Data",
+             "es": "Gestionando datos analíticos"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 13 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 13 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 13 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 13 de Arquitetura de Software: As Partes Difíceis, de Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani: Contratos. Eu sou a Rose."
+          },
+          {
+           "t": 10.47,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 18.21,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Contrato é a promessa que um serviço faz aos outros, formato, significado e comportamento, e o capítulo trata dos tipos: contratos rígidos, que quebram quem consome a cada mudança, e contratos tolerantes, que permitem evoluir sem coordenar todo mundo."
+          },
+          {
+           "t": 35.31,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Versionar, testar contra o contrato e tolerar campos novos deixam de ser detalhe de API e viram decisão arquitetural."
+          },
+          {
+           "t": 43.7,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Contrato tolerante deixa cada serviço evoluir no seu ritmo; contrato rígido sincroniza todo mundo na marra."
+          },
+          {
+           "t": 51.44,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Pegue um contrato entre serviços e liste o que quebraria se um campo novo aparecesse."
+          },
+          {
+           "t": 57.75,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Quem quebra quando você muda uma API, e você descobre antes ou depois do deploy?"
+          },
+          {
+           "t": 63.73,
+           "scene": 4,
+           "who": "Peter",
+           "text": "No próximo capítulo, gerenciando dados analíticos. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 13 of Software Architecture: The Hard Parts, by Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani: Contracts. I'm Rose."
+          },
+          {
+           "t": 8.98,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 16.95,
+           "scene": 1,
+           "who": "Rose",
+           "text": "A contract is the promise a service makes to others, format, meaning and behavior, and the chapter covers the types: strict contracts, which break consumers at every change, and tolerant contracts, which allow evolving without coordinating everyone."
+          },
+          {
+           "t": 32.48,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Versioning, contract testing and tolerating new fields stop being API detail and become architectural decisions."
+          },
+          {
+           "t": 39.85,
+           "scene": 2,
+           "who": "Rose",
+           "text": "A tolerant contract lets each service evolve at its own pace; a strict one synchronizes everyone by force."
+          },
+          {
+           "t": 46.87,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Take one contract between services and list what would break if a new field appeared."
+          },
+          {
+           "t": 52.64,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Who breaks when you change an API, and do you find out before or after the deploy?"
+          },
+          {
+           "t": 58.23,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Next chapter: Managing Analytical Data. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 13 de Arquitectura de software: las partes difíciles, de Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani: Contratos. Soy Rose."
+          },
+          {
+           "t": 10.14,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 17.54,
+           "scene": 1,
+           "who": "Rose",
+           "text": "El contrato es la promesa que un servicio hace a los otros, formato, significado y comportamiento, y el capítulo trata los tipos: contratos rígidos, que rompen a quien consume en cada cambio, y contratos tolerantes, que permiten evolucionar sin coordinar a todo el mundo."
+          },
+          {
+           "t": 35.58,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Versionar, probar contra el contrato y tolerar campos nuevos dejan de ser detalle de API y se vuelven decisión arquitectónica."
+          },
+          {
+           "t": 44.38,
+           "scene": 2,
+           "who": "Rose",
+           "text": "El contrato tolerante deja que cada servicio evolucione a su ritmo; el rígido sincroniza a todos a la fuerza."
+          },
+          {
+           "t": 52.1,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Toma un contrato entre servicios y lista qué se rompería si apareciera un campo nuevo."
+          },
+          {
+           "t": 58.35,
+           "scene": 3,
+           "who": "Rose",
+           "text": "¿Quién se rompe cuando cambias una API, y lo descubres antes o después del despliegue?"
+          },
+          {
+           "t": 64.59,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En el próximo capítulo, gestionando datos analíticos. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "partes-dificeis-cap-14",
+        "book": 72,
+        "chapter": 14,
+        "title": {
+         "pt": "Gerenciando dados analíticos",
+         "en": "Managing Analytical Data",
+         "es": "Gestionando datos analíticos"
+        },
+        "duration": {
+         "pt": "1:12",
+         "en": "1:03",
+         "es": "1:07"
+        },
+        "durationSecs": {
+         "pt": 71.56,
+         "en": 62.84,
+         "es": 67.36
+        },
+        "src": {
+         "pt": "assets/videocast/partes-dificeis-cap-14-pt.mp3",
+         "en": "assets/videocast/partes-dificeis-cap-14-en.mp3",
+         "es": "assets/videocast/partes-dificeis-cap-14-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Arquitetura de Software",
+             "en": "Software Architecture",
+             "es": "Arquitectura de software"
+            },
+            "sub": {
+             "pt": "Arquitetura de Software: As Partes Difíceis",
+             "en": "Software Architecture: The Hard Parts",
+             "es": "Arquitectura de software: las partes difíciles"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 14",
+             "en": "Chapter 14",
+             "es": "Capítulo 14"
+            },
+            "sub": {
+             "pt": "Gerenciando dados analíticos",
+             "en": "Managing Analytical Data",
+             "es": "Gestionando datos analíticos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Neal Ford, Mark Richards, Pramod…",
+             "en": "Neal Ford, Mark Richards, Pramod…",
+             "es": "Neal Ford, Mark Richards, Pramod…"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 14 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 14 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 14 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "O dado que opera o",
+             "en": "The data that runs the",
+             "es": "El dato que opera el"
+            },
+            "sub": {
+             "pt": "negócio não é o dado que explica o negócio",
+             "en": "business is not the data that explains it",
+             "es": "negocio no es el dato que lo explica"
+            }
+           },
+           {
+            "label": {
+             "pt": "O capítulo separa o mundo",
+             "en": "The chapter separates the operational",
+             "es": "El capítulo separa el mundo"
+            },
+            "sub": {
+             "pt": "operacional do analítico e mostra como alimentar relatórios,…",
+             "en": "world from the analytical and shows how to feed reports, metrics and…",
+             "es": "operacional del analítico y muestra cómo alimentar informes,…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Gerenciando dados analíticos",
+             "en": "Managing Analytical Data",
+             "es": "Gestionando datos analíticos"
+            },
+            "sub": {
+             "pt": "Dado operacional serve para operar; dado analítico, para entender —…",
+             "en": "Operational data is for operating; analytical data, for…",
+             "es": "El dato operacional sirve para operar; el analítico, para entender:…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 14 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 14 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 14 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Dado operacional serve para operar; dado analítico, para entender — misturar os dois sufoca os dois.",
+             "en": "Operational data is for operating; analytical data, for understanding — mixing them suffocates both.",
+             "es": "El dato operacional sirve para operar; el analítico, para entender: mezclarlos sofoca a ambos."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 14 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 14 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 14 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Liste quem consulta seu banco de produção para relatório e o que isso custa em horário de pico.",
+             "en": "List who queries your production database for reports and what that costs at peak time.",
+             "es": "Lista quién consulta tu base de producción para informes y qué cuesta eso en hora pico."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 14 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 14 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 14 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Suas métricas nascem de um desenho ou de consultas improvisadas no banco vivo?",
+             "en": "Are your metrics born from a design or from improvised queries on the live database?",
+             "es": "¿Tus métricas nacen de un diseño o de consultas improvisadas en la base viva?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Construa sua própria análise de trade-offs",
+             "en": "Build Your Own Trade-Off Analysis",
+             "es": "Construye tu propio análisis de trade-offs"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 14 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 14 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 14 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 14 de Arquitetura de Software: As Partes Difíceis, de Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani: Gerenciando dados analíticos. Eu sou a Rose."
+          },
+          {
+           "t": 12.05,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 20.02,
+           "scene": 1,
+           "who": "Rose",
+           "text": "O dado que opera o negócio não é o dado que explica o negócio."
+          },
+          {
+           "t": 24.97,
+           "scene": 1,
+           "who": "Peter",
+           "text": "O capítulo separa o mundo operacional do analítico e mostra como alimentar relatórios, métricas e modelos sem sufocar os serviços: replicação para um lago ou armazém de dados, contratos de dados analíticos e o cuidado de não transformar o banco de produção em fonte de consulta de todo mundo."
+          },
+          {
+           "t": 45.32,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Dado operacional serve para operar; dado analítico, para entender, misturar os dois sufoca os dois."
+          },
+          {
+           "t": 52.75,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Liste quem consulta seu banco de produção para relatório e o que isso custa em horário de pico."
+          },
+          {
+           "t": 59.91,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Suas métricas nascem de um desenho ou de consultas improvisadas no banco vivo?"
+          },
+          {
+           "t": 65.94,
+           "scene": 4,
+           "who": "Peter",
+           "text": "No próximo capítulo, construa sua própria análise de trade-offs. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 14 of Software Architecture: The Hard Parts, by Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani: Managing Analytical Data. I'm Rose."
+          },
+          {
+           "t": 9.87,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 17.84,
+           "scene": 1,
+           "who": "Rose",
+           "text": "The data that runs the business is not the data that explains it."
+          },
+          {
+           "t": 22.41,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The chapter separates the operational world from the analytical and shows how to feed reports, metrics and models without suffocating services: replication into a data lake or warehouse, analytical data contracts and care not to turn the production database into everyone's query source."
+          },
+          {
+           "t": 40.19,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Operational data is for operating; analytical data, for understanding, mixing them suffocates both."
+          },
+          {
+           "t": 46.79,
+           "scene": 3,
+           "who": "Peter",
+           "text": "List who queries your production database for reports and what that costs at peak time."
+          },
+          {
+           "t": 52.67,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Are your metrics born from a design or from improvised queries on the live database?"
+          },
+          {
+           "t": 58.38,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Next chapter: Build Your Own Trade-Off Analysis. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 14 de Arquitectura de software: las partes difíciles, de Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani: Gestionando datos analíticos. Soy Rose."
+          },
+          {
+           "t": 11.29,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 18.65,
+           "scene": 1,
+           "who": "Rose",
+           "text": "El dato que opera el negocio no es el dato que lo explica."
+          },
+          {
+           "t": 23.09,
+           "scene": 1,
+           "who": "Peter",
+           "text": "El capítulo separa el mundo operacional del analítico y muestra cómo alimentar informes, métricas y modelos sin sofocar los servicios: replicación a un lago o almacén de datos, contratos de datos analíticos y el cuidado de no convertir la base de producción en fuente de consulta de todo el mundo."
+          },
+          {
+           "t": 42.69,
+           "scene": 2,
+           "who": "Rose",
+           "text": "El dato operacional sirve para operar; el analítico, para entender: mezclarlos sofoca a ambos."
+          },
+          {
+           "t": 49.41,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Lista quién consulta tu base de producción para informes y qué cuesta eso en hora pico."
+          },
+          {
+           "t": 55.69,
+           "scene": 3,
+           "who": "Rose",
+           "text": "¿Tus métricas nacen de un diseño o de consultas improvisadas en la base viva?"
+          },
+          {
+           "t": 61.33,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En el próximo capítulo, construye tu propio análisis de trade-offs. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "partes-dificeis-cap-15",
+        "book": 72,
+        "chapter": 15,
+        "title": {
+         "pt": "Construa sua própria análise de trade-offs",
+         "en": "Build Your Own Trade-Off Analysis",
+         "es": "Construye tu propio análisis de trade-offs"
+        },
+        "duration": {
+         "pt": "1:08",
+         "en": "1:01",
+         "es": "1:09"
+        },
+        "durationSecs": {
+         "pt": 67.68,
+         "en": 60.92,
+         "es": 68.84
+        },
+        "src": {
+         "pt": "assets/videocast/partes-dificeis-cap-15-pt.mp3",
+         "en": "assets/videocast/partes-dificeis-cap-15-en.mp3",
+         "es": "assets/videocast/partes-dificeis-cap-15-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Arquitetura de Software",
+             "en": "Software Architecture",
+             "es": "Arquitectura de software"
+            },
+            "sub": {
+             "pt": "Arquitetura de Software: As Partes Difíceis",
+             "en": "Software Architecture: The Hard Parts",
+             "es": "Arquitectura de software: las partes difíciles"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 15",
+             "en": "Chapter 15",
+             "es": "Capítulo 15"
+            },
+            "sub": {
+             "pt": "Construa sua própria análise de trade-offs",
+             "en": "Build Your Own Trade-Off Analysis",
+             "es": "Construye tu propio análisis de trade-offs"
+            }
+           },
+           {
+            "label": {
+             "pt": "Neal Ford, Mark Richards, Pramod…",
+             "en": "Neal Ford, Mark Richards, Pramod…",
+             "es": "Neal Ford, Mark Richards, Pramod…"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 15 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 15 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 15 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "O fecho entrega o método:",
+             "en": "The closing delivers the method:",
+             "es": "El cierre entrega el método:"
+            },
+            "sub": {
+             "pt": "como montar uma análise de trade-offs que convença — definir o…",
+             "en": "how to build a trade-off analysis that convinces — define the…",
+             "es": "cómo montar un análisis de trade-offs que convenza: definir el…"
+            }
+           },
+           {
+            "label": {
+             "pt": "É o capítulo que transforma",
+             "en": "It is the chapter that",
+             "es": "Es el capítulo que convierte"
+            },
+            "sub": {
+             "pt": "o livro inteiro em ferramenta de trabalho, pronta para a próxima…",
+             "en": "turns the whole book into a work tool, ready for the next meeting…",
+             "es": "todo el libro en herramienta de trabajo, lista para la próxima…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Construa sua própria análise de…",
+             "en": "Build Your Own Trade-Off Analysis",
+             "es": "Construye tu propio análisis de…"
+            },
+            "sub": {
+             "pt": "Trade-off bem analisado se escreve: problema, alternativas, custos e…",
+             "en": "A well-analyzed trade-off gets written down: problem, alternatives,…",
+             "es": "El trade-off bien analizado se escribe: problema, alternativas,…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 15 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 15 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 15 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Trade-off bem analisado se escreve: problema, alternativas, custos e o que faria mudar de ideia.",
+             "en": "A well-analyzed trade-off gets written down: problem, alternatives, costs and what would change your mind.",
+             "es": "El trade-off bien analizado se escribe: problema, alternativas, costos y qué te haría cambiar de idea."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 15 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 15 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 15 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Pegue uma decisão aberta e monte a tabela: alternativas nas linhas, dimensões que importam nas colunas.",
+             "en": "Take an open decision and build the table: alternatives in rows, dimensions that matter in columns.",
+             "es": "Toma una decisión abierta y monta la tabla: alternativas en filas, dimensiones que importan en columnas."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 15 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 15 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 15 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Qual decisão sua está esperando uma análise — e não mais uma opinião?",
+             "en": "Which of your decisions is waiting for an analysis — not another opinion?",
+             "es": "¿Qué decisión tuya está esperando un análisis, y no otra opinión?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Fim do livro",
+             "en": "End of the book",
+             "es": "Fin del libro"
+            },
+            "sub": {
+             "pt": "Arquitetura de Software: As Partes Difíceis",
+             "en": "Software Architecture: The Hard Parts",
+             "es": "Arquitectura de software: las partes difíciles"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Arquitetura de Software · Capítulo 15 · Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani",
+           "en": "Software Architecture · Chapter 15 · Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani",
+           "es": "Arquitectura de software · Capítulo 15 · Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 15 de Arquitetura de Software: As Partes Difíceis, de Neal Ford, Mark Richards, Pramod Sadalage e Zhamak Dehghani: Construa sua própria análise de trade-offs. Eu sou a Rose."
+          },
+          {
+           "t": 12.12,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 19.56,
+           "scene": 1,
+           "who": "Rose",
+           "text": "O fecho entrega o método: como montar uma análise de trade-offs que convença, definir o problema, listar alternativas de verdade, avaliar cada uma nas dimensões que importam e registrar a decisão com o que faria mudá-la."
+          },
+          {
+           "t": 34.06,
+           "scene": 1,
+           "who": "Peter",
+           "text": "É o capítulo que transforma o livro inteiro em ferramenta de trabalho, pronta para a próxima reunião em que alguém disser é só fazer do jeito certo."
+          },
+          {
+           "t": 44.06,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Trade-off bem analisado se escreve: problema, alternativas, custos e o que faria mudar de ideia."
+          },
+          {
+           "t": 50.81,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Pegue uma decisão aberta e monte a tabela."
+          },
+          {
+           "t": 54.18,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Alternativas nas linhas, dimensões que importam nas colunas."
+          },
+          {
+           "t": 58.68,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Qual decisão sua está esperando uma análise, e não mais uma opinião?"
+          },
+          {
+           "t": 63.68,
+           "scene": 4,
+           "who": "Rose",
+           "text": "E assim fecha o livro. Até o próximo livro do clube."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 15 of Software Architecture: The Hard Parts, by Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani: Build Your Own Trade-Off Analysis. I'm Rose."
+          },
+          {
+           "t": 9.88,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 17.45,
+           "scene": 1,
+           "who": "Rose",
+           "text": "The closing delivers the method: how to build a trade-off analysis that convinces, define the problem, list real alternatives, evaluate each on the dimensions that matter and record the decision with what would change it."
+          },
+          {
+           "t": 30.6,
+           "scene": 1,
+           "who": "Peter",
+           "text": "It is the chapter that turns the whole book into a work tool, ready for the next meeting where someone says just do it the right way."
+          },
+          {
+           "t": 38.79,
+           "scene": 2,
+           "who": "Rose",
+           "text": "A well-analyzed trade-off gets written down: problem, alternatives, costs and what would change your mind."
+          },
+          {
+           "t": 45.45,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Take an open decision and build the table."
+          },
+          {
+           "t": 48.5,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Alternatives in rows, dimensions that matter in columns."
+          },
+          {
+           "t": 52.34,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Which of your decisions is waiting for an analysis, not another opinion?"
+          },
+          {
+           "t": 57.08,
+           "scene": 4,
+           "who": "Rose",
+           "text": "And that closes the book. See you at the next club book."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 15 de Arquitectura de software: las partes difíciles, de Neal Ford, Mark Richards, Pramod Sadalage y Zhamak Dehghani: Construye tu propio análisis de trade-offs. Soy Rose."
+          },
+          {
+           "t": 11.89,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 19.07,
+           "scene": 1,
+           "who": "Rose",
+           "text": "El cierre entrega el método: cómo montar un análisis de trade-offs que convenza: definir el problema, listar alternativas de verdad, evaluar cada una en las dimensiones que importan y registrar la decisión con lo que la haría cambiar."
+          },
+          {
+           "t": 34.3,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Es el capítulo que convierte todo el libro en herramienta de trabajo, lista para la próxima reunión en que alguien diga es solo hacerlo de la manera correcta."
+          },
+          {
+           "t": 44.82,
+           "scene": 2,
+           "who": "Rose",
+           "text": "El trade-off bien analizado se escribe: problema, alternativas, costos y qué te haría cambiar de idea."
+          },
+          {
+           "t": 51.88,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Toma una decisión abierta y monta la tabla."
+          },
+          {
+           "t": 55.28,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Alternativas en filas, dimensiones que importan en columnas."
+          },
+          {
+           "t": 59.74,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Qué decisión tuya está esperando un análisis, y no otra opinión?"
+          },
+          {
+           "t": 64.51,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Y así se cierra el libro. Hasta el próximo libro del club."
+          }
+         ]
+        }
+       },
+       {
         "id": "sistemas-distribuidos-cap-01",
         "book": 73,
         "chapter": 1,
@@ -8369,6 +28271,4506 @@
            "t": 311.84,
            "who": "Peter",
            "text": "Soy Peter, ella es Rose, y este fue el capítulo uno de Diseñando sistemas distribuidos. Hasta el próximo episodio del club."
+          }
+         ]
+        }
+       },
+       {
+        "id": "sistemas-distribuidos-cap-02",
+        "book": 73,
+        "chapter": 2,
+        "title": {
+         "pt": "O padrão sidecar",
+         "en": "The Sidecar Pattern",
+         "es": "El patrón sidecar"
+        },
+        "duration": {
+         "pt": "1:06",
+         "en": "1:00",
+         "es": "1:06"
+        },
+        "durationSecs": {
+         "pt": 65.88,
+         "en": 59.84,
+         "es": 66.36
+        },
+        "src": {
+         "pt": "assets/videocast/sistemas-distribuidos-cap-02-pt.mp3",
+         "en": "assets/videocast/sistemas-distribuidos-cap-02-en.mp3",
+         "es": "assets/videocast/sistemas-distribuidos-cap-02-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            },
+            "sub": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 2",
+             "en": "Chapter 2",
+             "es": "Capítulo 2"
+            },
+            "sub": {
+             "pt": "O padrão sidecar",
+             "en": "The Sidecar Pattern",
+             "es": "El patrón sidecar"
+            }
+           },
+           {
+            "label": {
+             "pt": "Brendan Burns",
+             "en": "Brendan Burns",
+             "es": "Brendan Burns"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 2 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 2 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 2 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "O sidecar é o contêiner",
+             "en": "The sidecar is the helper",
+             "es": "El sidecar es el contenedor"
+            },
+            "sub": {
+             "pt": "ajudante que mora ao lado da aplicação no mesmo pod: cuida de log,…",
+             "en": "container living beside the application in the same pod: handling…",
+             "es": "ayudante que vive junto a la aplicación en el mismo pod: se encarga…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Burns mostra variações — sidecar",
+             "en": "Burns shows variations — sidecars",
+             "es": "Burns muestra variaciones — sidecar"
+            },
+            "sub": {
+             "pt": "que estende a aplicação e sidecar que a adapta — e o ganho central:…",
+             "en": "that extend the application and sidecars that adapt it — and the…",
+             "es": "que extiende la aplicación y sidecar que la adapta — y la ganancia…"
+            }
+           },
+           {
+            "label": {
+             "pt": "O padrão sidecar",
+             "en": "The Sidecar Pattern",
+             "es": "El patrón sidecar"
+            },
+            "sub": {
+             "pt": "Sidecar é ajuda ao lado, não dentro: o transversal sai da aplicação…",
+             "en": "A sidecar is help beside, not inside: the cross-cutting leaves the…",
+             "es": "El sidecar es ayuda al lado, no dentro: lo transversal sale de la…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 2 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 2 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 2 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Sidecar é ajuda ao lado, não dentro: o transversal sai da aplicação e vira peça reutilizável.",
+             "en": "A sidecar is help beside, not inside: the cross-cutting leaves the application and becomes reusable.",
+             "es": "El sidecar es ayuda al lado, no dentro: lo transversal sale de la aplicación y se vuelve pieza reutilizable."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 2 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 2 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 2 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Escolha uma preocupação transversal — log, métrica, proxy — e desenhe ela como sidecar.",
+             "en": "Pick a cross-cutting concern — logging, metrics, proxy — and draw it as a sidecar.",
+             "es": "Elige una preocupación transversal — log, métrica, proxy — y dibújala como sidecar."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 2 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 2 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 2 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "O que sua aplicação faz hoje que um ajudante ao lado faria melhor?",
+             "en": "What does your application do today that a helper beside it would do better?",
+             "es": "¿Qué hace hoy tu aplicación que un ayudante al lado haría mejor?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "O padrão ambassador",
+             "en": "The Ambassador Pattern",
+             "es": "El patrón ambassador"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 2 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 2 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 2 · Brendan Burns"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 2 de Projetando Sistemas Distribuídos, de Brendan Burns: O padrão sidecar. Eu sou a Rose."
+          },
+          {
+           "t": 7.39,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 15.39,
+           "scene": 1,
+           "who": "Rose",
+           "text": "O sidecar é o contêiner ajudante que mora ao lado da aplicação no mesmo pod: cuida de log, proxy, sincronização de arquivos e tudo que a aplicação não deveria saber fazer."
+          },
+          {
+           "t": 27.7,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Burns mostra variações, sidecar que estende a aplicação e sidecar que a adapta, e o ganho central: a funcionalidade transversal vira peça reutilizável, na linguagem que for, sem tocar no código principal."
+          },
+          {
+           "t": 42.22,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Sidecar é ajuda ao lado, não dentro: o transversal sai da aplicação e vira peça reutilizável."
+          },
+          {
+           "t": 49.28,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Escolha uma preocupação transversal."
+          },
+          {
+           "t": 52.5,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Log, métrica, proxy, e desenhe ela como sidecar."
+          },
+          {
+           "t": 56.54,
+           "scene": 4,
+           "who": "Peter",
+           "text": "O que sua aplicação faz hoje que um ajudante ao lado faria melhor?"
+          },
+          {
+           "t": 61.78,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, o padrão ambassador. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 2 of Designing Distributed Systems, by Brendan Burns: The Sidecar Pattern. I'm Rose."
+          },
+          {
+           "t": 6.11,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 13.99,
+           "scene": 1,
+           "who": "Rose",
+           "text": "The sidecar is the helper container living beside the application in the same pod: handling logging, proxying, file sync and everything the application should not need to know."
+          },
+          {
+           "t": 25.04,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Burns shows variations, sidecars that extend the application and sidecars that adapt it, and the central gain: cross-cutting functionality becomes a reusable piece, in any language, without touching the main code."
+          },
+          {
+           "t": 38.27,
+           "scene": 2,
+           "who": "Rose",
+           "text": "A sidecar is help beside, not inside: the cross-cutting leaves the application and becomes reusable."
+          },
+          {
+           "t": 44.85,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Pick a cross-cutting concern."
+          },
+          {
+           "t": 47.26,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Logging, metrics, proxy, and draw it as a sidecar."
+          },
+          {
+           "t": 50.91,
+           "scene": 4,
+           "who": "Peter",
+           "text": "What does your application do today that a helper beside it would do better?"
+          },
+          {
+           "t": 56.08,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: The Ambassador Pattern. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 2 de Diseñando sistemas distribuidos, de Brendan Burns: El patrón sidecar. Soy Rose."
+          },
+          {
+           "t": 6.76,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 14.24,
+           "scene": 1,
+           "who": "Rose",
+           "text": "El sidecar es el contenedor ayudante que vive junto a la aplicación en el mismo pod: se encarga de log, proxy, sincronización de archivos y todo lo que la aplicación no debería saber hacer."
+          },
+          {
+           "t": 27.19,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Burns muestra variaciones, sidecar que extiende la aplicación y sidecar que la adapta, y la ganancia central: la funcionalidad transversal se vuelve pieza reutilizable, en el lenguaje que sea, sin tocar el código principal."
+          },
+          {
+           "t": 42.33,
+           "scene": 2,
+           "who": "Rose",
+           "text": "El sidecar es ayuda al lado, no dentro: lo transversal sale de la aplicación y se vuelve pieza reutilizable."
+          },
+          {
+           "t": 50.06,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Elige una preocupación transversal."
+          },
+          {
+           "t": 53.09,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Log, métrica, proxy, y dibújala como sidecar."
+          },
+          {
+           "t": 56.76,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Qué hace hoy tu aplicación que un ayudante al lado haría mejor?"
+          },
+          {
+           "t": 61.66,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, el patrón ambassador. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "sistemas-distribuidos-cap-03",
+        "book": 73,
+        "chapter": 3,
+        "title": {
+         "pt": "O padrão ambassador",
+         "en": "The Ambassador Pattern",
+         "es": "El patrón ambassador"
+        },
+        "duration": {
+         "pt": "0:59",
+         "en": "0:53",
+         "es": "1:02"
+        },
+        "durationSecs": {
+         "pt": 59.0,
+         "en": 53.32,
+         "es": 62.04
+        },
+        "src": {
+         "pt": "assets/videocast/sistemas-distribuidos-cap-03-pt.mp3",
+         "en": "assets/videocast/sistemas-distribuidos-cap-03-en.mp3",
+         "es": "assets/videocast/sistemas-distribuidos-cap-03-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            },
+            "sub": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 3",
+             "en": "Chapter 3",
+             "es": "Capítulo 3"
+            },
+            "sub": {
+             "pt": "O padrão ambassador",
+             "en": "The Ambassador Pattern",
+             "es": "El patrón ambassador"
+            }
+           },
+           {
+            "label": {
+             "pt": "Brendan Burns",
+             "en": "Brendan Burns",
+             "es": "Brendan Burns"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 3 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 3 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 3 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "O ambassador é o sidecar",
+             "en": "The ambassador is the diplomat",
+             "es": "El ambassador es el sidecar"
+            },
+            "sub": {
+             "pt": "diplomata: ele representa a aplicação diante do mundo lá fora,…",
+             "en": "sidecar: it represents the application to the outside world, hiding…",
+             "es": "diplomático: representa a la aplicación ante el mundo exterior,…"
+            }
+           },
+           {
+            "label": {
+             "pt": "A aplicação fala com um",
+             "en": "The application talks to a",
+             "es": "La aplicación habla con una"
+            },
+            "sub": {
+             "pt": "endereço local simples e o ambassador resolve a bagunça da rede — o…",
+             "en": "simple local address and the ambassador resolves the network mess —…",
+             "es": "dirección local simple y el ambassador resuelve el desorden de la…"
+            }
+           },
+           {
+            "label": {
+             "pt": "O padrão ambassador",
+             "en": "The Ambassador Pattern",
+             "es": "El patrón ambassador"
+            },
+            "sub": {
+             "pt": "Ambassador esconde a rede atrás de um endereço local: a aplicação…",
+             "en": "The ambassador hides the network behind a local address: the…",
+             "es": "El ambassador esconde la red tras una dirección local: la aplicación…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 3 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 3 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 3 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Ambassador esconde a rede atrás de um endereço local: a aplicação pede, o diplomata resolve.",
+             "en": "The ambassador hides the network behind a local address: the application asks, the diplomat resolves.",
+             "es": "El ambassador esconde la red tras una dirección local: la aplicación pide, el diplomático resuelve."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 3 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 3 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 3 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Desenhe o que sua aplicação sabe hoje sobre onde os outros serviços moram.",
+             "en": "Draw what your application knows today about where other services live.",
+             "es": "Dibuja lo que tu aplicación sabe hoy sobre dónde viven los otros servicios."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 3 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 3 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 3 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Se um serviço mudar de endereço amanhã, quantas aplicações precisam saber?",
+             "en": "If a service changes address tomorrow, how many applications need to know?",
+             "es": "Si un servicio cambia de dirección mañana, ¿cuántas aplicaciones necesitan saberlo?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "O padrão adapter",
+             "en": "The Adapter Pattern",
+             "es": "El patrón adapter"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 3 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 3 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 3 · Brendan Burns"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 3 de Projetando Sistemas Distribuídos, de Brendan Burns: O padrão ambassador. Eu sou a Rose."
+          },
+          {
+           "t": 7.13,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 14.64,
+           "scene": 1,
+           "who": "Rose",
+           "text": "O ambassador é o sidecar diplomata: ele representa a aplicação diante do mundo lá fora, escondendo onde os serviços moram, fazendo descoberta, balanceamento e tradução de protocolos."
+          },
+          {
+           "t": 26.88,
+           "scene": 1,
+           "who": "Peter",
+           "text": "A aplicação fala com um endereço local simples e o ambassador resolve a bagunça da rede, o ancestral direto dos proxies de service mesh que hoje moram em todo pod."
+          },
+          {
+           "t": 37.92,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Ambassador esconde a rede atrás de um endereço local: a aplicação pede, o diplomata resolve."
+          },
+          {
+           "t": 44.49,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Desenhe o que sua aplicação sabe hoje sobre onde os outros serviços moram."
+          },
+          {
+           "t": 49.91,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Se um serviço mudar de endereço amanhã, quantas aplicações precisam saber?"
+          },
+          {
+           "t": 55.34,
+           "scene": 4,
+           "who": "Peter",
+           "text": "No próximo capítulo, o padrão adapter. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 3 of Designing Distributed Systems, by Brendan Burns: The Ambassador Pattern. I'm Rose."
+          },
+          {
+           "t": 5.99,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 13.48,
+           "scene": 1,
+           "who": "Rose",
+           "text": "The ambassador is the diplomat sidecar: it represents the application to the outside world, hiding where services live, doing discovery, load balancing and protocol translation."
+          },
+          {
+           "t": 24.06,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The application talks to a simple local address and the ambassador resolves the network mess, the direct ancestor of the service-mesh proxies living in every pod today."
+          },
+          {
+           "t": 34.13,
+           "scene": 2,
+           "who": "Rose",
+           "text": "The ambassador hides the network behind a local address: the application asks, the diplomat resolves."
+          },
+          {
+           "t": 40.45,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Draw what your application knows today about where other services live."
+          },
+          {
+           "t": 45.1,
+           "scene": 3,
+           "who": "Rose",
+           "text": "If a service changes address tomorrow, how many applications need to know?"
+          },
+          {
+           "t": 49.91,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Next chapter: The Adapter Pattern. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 3 de Diseñando sistemas distribuidos, de Brendan Burns: El patrón ambassador. Soy Rose."
+          },
+          {
+           "t": 6.84,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 14.2,
+           "scene": 1,
+           "who": "Rose",
+           "text": "El ambassador es el sidecar diplomático: representa a la aplicación ante el mundo exterior, escondiendo dónde viven los servicios, haciendo descubrimiento, balanceo y traducción de protocolos."
+          },
+          {
+           "t": 27.12,
+           "scene": 1,
+           "who": "Peter",
+           "text": "La aplicación habla con una dirección local simple y el ambassador resuelve el desorden de la red: el ancestro directo de los proxies de service mesh que hoy viven en cada pod."
+          },
+          {
+           "t": 39.04,
+           "scene": 2,
+           "who": "Rose",
+           "text": "El ambassador esconde la red tras una dirección local: la aplicación pide, el diplomático resuelve."
+          },
+          {
+           "t": 46.07,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Dibuja lo que tu aplicación sabe hoy sobre dónde viven los otros servicios."
+          },
+          {
+           "t": 51.58,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Si un servicio cambia de dirección mañana, ¿cuántas aplicaciones necesitan saberlo?"
+          },
+          {
+           "t": 57.6,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En el próximo capítulo, el patrón adapter. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "sistemas-distribuidos-cap-04",
+        "book": 73,
+        "chapter": 4,
+        "title": {
+         "pt": "O padrão adapter",
+         "en": "The Adapter Pattern",
+         "es": "El patrón adapter"
+        },
+        "duration": {
+         "pt": "1:00",
+         "en": "0:56",
+         "es": "1:04"
+        },
+        "durationSecs": {
+         "pt": 60.12,
+         "en": 55.92,
+         "es": 63.68
+        },
+        "src": {
+         "pt": "assets/videocast/sistemas-distribuidos-cap-04-pt.mp3",
+         "en": "assets/videocast/sistemas-distribuidos-cap-04-en.mp3",
+         "es": "assets/videocast/sistemas-distribuidos-cap-04-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            },
+            "sub": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 4",
+             "en": "Chapter 4",
+             "es": "Capítulo 4"
+            },
+            "sub": {
+             "pt": "O padrão adapter",
+             "en": "The Adapter Pattern",
+             "es": "El patrón adapter"
+            }
+           },
+           {
+            "label": {
+             "pt": "Brendan Burns",
+             "en": "Brendan Burns",
+             "es": "Brendan Burns"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 4 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 4 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 4 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Se o ambassador fala com",
+             "en": "If the ambassador talks to",
+             "es": "Si el ambassador habla con"
+            },
+            "sub": {
+             "pt": "o mundo lá fora, o adapter traduz o que a aplicação produz para o…",
+             "en": "the outside world, the adapter translates what the application…",
+             "es": "el mundo exterior, el adapter traduce lo que la aplicación produce…"
+            }
+           },
+           {
+            "label": {
+             "pt": "É o padrão que padroniza",
+             "en": "It is the pattern that",
+             "es": "Es el patrón que estandariza"
+            },
+            "sub": {
+             "pt": "a saída sem reescrever a aplicação — cada sistema legado ganha uma…",
+             "en": "standardizes output without rewriting the application — every legacy…",
+             "es": "la salida sin reescribir la aplicación: cada sistema legado gana una…"
+            }
+           },
+           {
+            "label": {
+             "pt": "O padrão adapter",
+             "en": "The Adapter Pattern",
+             "es": "El patrón adapter"
+            },
+            "sub": {
+             "pt": "Adapter padroniza a saída sem reescrever a aplicação: fachada nova,…",
+             "en": "The adapter standardizes output without rewriting the application:…",
+             "es": "El adapter estandariza la salida sin reescribir la aplicación:…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 4 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 4 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 4 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Adapter padroniza a saída sem reescrever a aplicação: fachada nova, interior intacto.",
+             "en": "The adapter standardizes output without rewriting the application: new façade, untouched interior.",
+             "es": "El adapter estandariza la salida sin reescribir la aplicación: fachada nueva, interior intacto."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 4 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 4 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 4 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Liste os formatos que seu sistema emite e quem sofre para consumi-los.",
+             "en": "List the formats your system emits and who suffers consuming them.",
+             "es": "Lista los formatos que emite tu sistema y quién sufre para consumirlos."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 4 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 4 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 4 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Onde você reescreveu código só para agradar o formato de outra ferramenta?",
+             "en": "Where did you rewrite code just to please another tool's format?",
+             "es": "¿Dónde reescribiste código solo para agradar el formato de otra herramienta?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Serviços replicados com balanceamento de carga",
+             "en": "Replicated Load-Balanced Services",
+             "es": "Servicios replicados con balanceo de carga"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 4 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 4 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 4 · Brendan Burns"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 4 de Projetando Sistemas Distribuídos, de Brendan Burns: O padrão adapter. Eu sou a Rose."
+          },
+          {
+           "t": 7.0,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 14.57,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Se o ambassador fala com o mundo lá fora, o adapter traduz o que a aplicação produz para o formato que o mundo espera: métricas no formato do monitoramento, logs no formato do coletor, saúde no formato da sonda."
+          },
+          {
+           "t": 28.76,
+           "scene": 1,
+           "who": "Peter",
+           "text": "É o padrão que padroniza a saída sem reescrever a aplicação, cada sistema legado ganha uma fachada moderna sem cirurgia interna."
+          },
+          {
+           "t": 37.66,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Adapter padroniza a saída sem reescrever a aplicação: fachada nova, interior intacto."
+          },
+          {
+           "t": 43.83,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Liste os formatos que seu sistema emite e quem sofre para consumi-los."
+          },
+          {
+           "t": 49.05,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Onde você reescreveu código só para agradar o formato de outra ferramenta?"
+          },
+          {
+           "t": 54.52,
+           "scene": 4,
+           "who": "Peter",
+           "text": "No próximo capítulo, serviços replicados com balanceamento de carga. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 4 of Designing Distributed Systems, by Brendan Burns: The Adapter Pattern. I'm Rose."
+          },
+          {
+           "t": 5.96,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 13.65,
+           "scene": 1,
+           "who": "Rose",
+           "text": "If the ambassador talks to the outside world, the adapter translates what the application produces into the format the world expects: metrics in the monitoring format, logs in the collector's format, health in the probe's format."
+          },
+          {
+           "t": 27.47,
+           "scene": 1,
+           "who": "Peter",
+           "text": "It is the pattern that standardizes output without rewriting the application, every legacy system gains a modern façade without internal surgery."
+          },
+          {
+           "t": 36.48,
+           "scene": 2,
+           "who": "Rose",
+           "text": "The adapter standardizes output without rewriting the application: new façade, untouched interior."
+          },
+          {
+           "t": 42.79,
+           "scene": 3,
+           "who": "Peter",
+           "text": "List the formats your system emits and who suffers consuming them."
+          },
+          {
+           "t": 47.26,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Where did you rewrite code just to please another tool's format?"
+          },
+          {
+           "t": 51.62,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Next chapter: Replicated Load-Balanced Services. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 4 de Diseñando sistemas distribuidos, de Brendan Burns: El patrón adapter. Soy Rose."
+          },
+          {
+           "t": 6.82,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 14.35,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Si el ambassador habla con el mundo exterior, el adapter traduce lo que la aplicación produce al formato que el mundo espera: métricas en el formato del monitoreo, logs en el formato del colector, salud en el formato de la sonda."
+          },
+          {
+           "t": 29.99,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Es el patrón que estandariza la salida sin reescribir la aplicación: cada sistema legado gana una fachada moderna sin cirugía interna."
+          },
+          {
+           "t": 39.47,
+           "scene": 2,
+           "who": "Rose",
+           "text": "El adapter estandariza la salida sin reescribir la aplicación: fachada nueva, interior intacto."
+          },
+          {
+           "t": 46.41,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Lista los formatos que emite tu sistema y quién sufre para consumirlos."
+          },
+          {
+           "t": 51.8,
+           "scene": 3,
+           "who": "Rose",
+           "text": "¿Dónde reescribiste código solo para agradar el formato de otra herramienta?"
+          },
+          {
+           "t": 57.51,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En el próximo capítulo, servicios replicados con balanceo de carga. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "sistemas-distribuidos-cap-05",
+        "book": 73,
+        "chapter": 5,
+        "title": {
+         "pt": "Serviços replicados com balanceamento de carga",
+         "en": "Replicated Load-Balanced Services",
+         "es": "Servicios replicados con balanceo de carga"
+        },
+        "duration": {
+         "pt": "1:06",
+         "en": "0:57",
+         "es": "1:04"
+        },
+        "durationSecs": {
+         "pt": 66.48,
+         "en": 56.72,
+         "es": 63.96
+        },
+        "src": {
+         "pt": "assets/videocast/sistemas-distribuidos-cap-05-pt.mp3",
+         "en": "assets/videocast/sistemas-distribuidos-cap-05-en.mp3",
+         "es": "assets/videocast/sistemas-distribuidos-cap-05-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            },
+            "sub": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 5",
+             "en": "Chapter 5",
+             "es": "Capítulo 5"
+            },
+            "sub": {
+             "pt": "Serviços replicados com balanceamento de carga",
+             "en": "Replicated Load-Balanced Services",
+             "es": "Servicios replicados con balanceo de carga"
+            }
+           },
+           {
+            "label": {
+             "pt": "Brendan Burns",
+             "en": "Brendan Burns",
+             "es": "Brendan Burns"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 5 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 5 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 5 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "O padrão de serviço mais",
+             "en": "The most basic serving pattern:",
+             "es": "El patrón de servicio más"
+            },
+            "sub": {
+             "pt": "básico: várias cópias idênticas atrás de um balanceador, para…",
+             "en": "several identical copies behind a load balancer, to scale reads and…",
+             "es": "básico: varias copias idénticas tras un balanceador, para escalar la…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Burns detalha como o balanceamento",
+             "en": "Burns details how balancing can",
+             "es": "Burns detalla cómo el balanceo"
+            },
+            "sub": {
+             "pt": "pode morar no cliente, no servidor ou num proxy, e o requisito…",
+             "en": "live in the client, the server or a proxy, and the hidden…",
+             "es": "puede vivir en el cliente, en el servidor o en un proxy, y el…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Serviços replicados com balanceamento…",
+             "en": "Replicated Load-Balanced Services",
+             "es": "Servicios replicados con balanceo de…"
+            },
+            "sub": {
+             "pt": "Replicar escala e protege, mas exige serviço sem estado: réplica com…",
+             "en": "Replication scales and protects, but demands a stateless service: a…",
+             "es": "Replicar escala y protege, pero exige servicio sin estado: la…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 5 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 5 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 5 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Replicar escala e protege, mas exige serviço sem estado: réplica com memória própria conta história própria.",
+             "en": "Replication scales and protects, but demands a stateless service: a replica with its own memory tells its…",
+             "es": "Replicar escala y protege, pero exige servicio sin estado: la réplica con memoria propia cuenta historia…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 5 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 5 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 5 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Verifique onde mora o estado do seu serviço mais replicado.",
+             "en": "Check where the state of your most replicated service lives.",
+             "es": "Verifica dónde vive el estado de tu servicio más replicado."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 5 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 5 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 5 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Se uma réplica cair agora, o usuário percebe? E se ela voltar com dado velho?",
+             "en": "If a replica falls now, does the user notice? And if it returns with stale data?",
+             "es": "Si una réplica cae ahora, ¿el usuario lo nota? ¿Y si vuelve con dato viejo?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Serviços fragmentados (sharded)",
+             "en": "Sharded Services",
+             "es": "Servicios fragmentados (sharded)"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 5 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 5 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 5 · Brendan Burns"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 5 de Projetando Sistemas Distribuídos, de Brendan Burns: Serviços replicados com balanceamento de carga. Eu sou a Rose."
+          },
+          {
+           "t": 9.31,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 17.22,
+           "scene": 1,
+           "who": "Rose",
+           "text": "O padrão de serviço mais básico: várias cópias idênticas atrás de um balanceador, para escalar leitura e sobreviver à queda de uma réplica."
+          },
+          {
+           "t": 27.26,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Burns detalha como o balanceamento pode morar no cliente, no servidor ou num proxy, e o requisito escondido, serviço replicável precisa ser sem estado ou guardar o estado fora, senão cada réplica conta uma história diferente."
+          },
+          {
+           "t": 43.01,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Replicar escala e protege, mas exige serviço sem estado: réplica com memória própria conta história própria."
+          },
+          {
+           "t": 50.99,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Verifique onde mora o estado do seu serviço mais replicado."
+          },
+          {
+           "t": 55.71,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Se uma réplica cair agora, o usuário percebe? E se ela voltar com dado velho?"
+          },
+          {
+           "t": 61.63,
+           "scene": 4,
+           "who": "Peter",
+           "text": "No próximo capítulo, serviços fragmentados (sharded). Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 5 of Designing Distributed Systems, by Brendan Burns: Replicated Load-Balanced Services. I'm Rose."
+          },
+          {
+           "t": 6.95,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 14.84,
+           "scene": 1,
+           "who": "Rose",
+           "text": "The most basic serving pattern: several identical copies behind a load balancer, to scale reads and survive a replica's fall."
+          },
+          {
+           "t": 22.91,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Burns details how balancing can live in the client, the server or a proxy, and the hidden requirement, a replicable service must be stateless or keep state outside, otherwise each replica tells a different story."
+          },
+          {
+           "t": 36.11,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Replication scales and protects, but demands a stateless service: a replica with its own memory tells its own story."
+          },
+          {
+           "t": 43.64,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Check where the state of your most replicated service lives."
+          },
+          {
+           "t": 47.89,
+           "scene": 3,
+           "who": "Rose",
+           "text": "If a replica falls now, does the user notice? And if it returns with stale data?"
+          },
+          {
+           "t": 53.3,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Next chapter: Sharded Services. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 5 de Diseñando sistemas distribuidos, de Brendan Burns: Servicios replicados con balanceo de carga. Soy Rose."
+          },
+          {
+           "t": 8.22,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 15.56,
+           "scene": 1,
+           "who": "Rose",
+           "text": "El patrón de servicio más básico: varias copias idénticas tras un balanceador, para escalar la lectura y sobrevivir a la caída de una réplica."
+          },
+          {
+           "t": 25.31,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Burns detalla cómo el balanceo puede vivir en el cliente, en el servidor o en un proxy, y el requisito escondido: el servicio replicable debe ser sin estado o guardar el estado fuera, si no cada réplica cuenta una historia distinta."
+          },
+          {
+           "t": 40.74,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Replicar escala y protege, pero exige servicio sin estado: la réplica con memoria propia cuenta historia propia."
+          },
+          {
+           "t": 48.59,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Verifica dónde vive el estado de tu servicio más replicado."
+          },
+          {
+           "t": 53.08,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Si una réplica cae ahora, ¿el usuario lo nota? ¿Y si vuelve con dato viejo?"
+          },
+          {
+           "t": 58.58,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En el próximo capítulo, servicios fragmentados (sharded). Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "sistemas-distribuidos-cap-06",
+        "book": 73,
+        "chapter": 6,
+        "title": {
+         "pt": "Serviços fragmentados (sharded)",
+         "en": "Sharded Services",
+         "es": "Servicios fragmentados (sharded)"
+        },
+        "duration": {
+         "pt": "1:09",
+         "en": "0:59",
+         "es": "1:09"
+        },
+        "durationSecs": {
+         "pt": 69.36,
+         "en": 58.88,
+         "es": 69.32
+        },
+        "src": {
+         "pt": "assets/videocast/sistemas-distribuidos-cap-06-pt.mp3",
+         "en": "assets/videocast/sistemas-distribuidos-cap-06-en.mp3",
+         "es": "assets/videocast/sistemas-distribuidos-cap-06-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            },
+            "sub": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 6",
+             "en": "Chapter 6",
+             "es": "Capítulo 6"
+            },
+            "sub": {
+             "pt": "Serviços fragmentados (sharded)",
+             "en": "Sharded Services",
+             "es": "Servicios fragmentados (sharded)"
+            }
+           },
+           {
+            "label": {
+             "pt": "Brendan Burns",
+             "en": "Brendan Burns",
+             "es": "Brendan Burns"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 6 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 6 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 6 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Quando replicar não basta —",
+             "en": "When replication is not enough",
+             "es": "Cuando replicar no basta —"
+            },
+            "sub": {
+             "pt": "o dado não cabe ou a escrita não escala —, fragmenta-se: cada…",
+             "en": "— data does not fit or writes do not scale — you shard: each shard…",
+             "es": "el dato no cabe o la escritura no escala —, se fragmenta: cada…"
+            }
+           },
+           {
+            "label": {
+             "pt": "O capítulo trata da escolha",
+             "en": "The chapter covers choosing the",
+             "es": "El capítulo trata la elección"
+            },
+            "sub": {
+             "pt": "da chave, do roteamento para o fragmento certo e do fantasma do…",
+             "en": "key, routing to the right shard and the ghost of the hot shard, the…",
+             "es": "de la clave, el enrutamiento al fragmento correcto y el fantasma del…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Fragmentar é decisão quase irreversível:",
+             "en": "Sharding is a nearly irreversible",
+             "es": "Fragmentar es una decisión casi"
+            },
+            "sub": {
+             "pt": "merece o capítulo inteiro",
+             "en": "decision: it deserves the whole chapter",
+             "es": "irreversible: merece el capítulo entero"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 6 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 6 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 6 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Fragmentar resolve tamanho e escrita, mas a chave errada cria o fragmento quente que derrete sozinho.",
+             "en": "Sharding solves size and writes, but the wrong key creates the hot shard that melts alone.",
+             "es": "Fragmentar resuelve tamaño y escritura, pero la clave errada crea el fragmento caliente que se derrite solo."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 6 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 6 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 6 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Se fosse fragmentar seu maior dado, qual seria a chave — e onde ela esquentaria?",
+             "en": "If you were to shard your biggest data, what would the key be — and where would it heat up?",
+             "es": "Si fragmentaras tu dato mayor, ¿cuál sería la clave, y dónde se calentaría?"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 6 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 6 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 6 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Seu problema é de leitura, de escrita ou de tamanho? Cada um pede um padrão diferente.",
+             "en": "Is your problem reads, writes or size? Each asks for a different pattern.",
+             "es": "¿Tu problema es de lectura, de escritura o de tamaño? Cada uno pide un patrón distinto."
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Scatter/gather (espalhar e juntar)",
+             "en": "Scatter/Gather",
+             "es": "Scatter/gather (dispersar y reunir)"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 6 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 6 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 6 · Brendan Burns"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 6 de Projetando Sistemas Distribuídos, de Brendan Burns: Serviços fragmentados (sharded). Eu sou a Rose."
+          },
+          {
+           "t": 8.25,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 16.1,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Quando replicar não basta, o dado não cabe ou a escrita não escala —, fragmenta-se: cada fragmento guarda um pedaço dos dados, dividido por uma chave."
+          },
+          {
+           "t": 26.79,
+           "scene": 1,
+           "who": "Peter",
+           "text": "O capítulo trata da escolha da chave, do roteamento para o fragmento certo e do fantasma do fragmento quente, aquele que recebe todo o tráfego porque a chave foi mal escolhida. Fragmentar é decisão quase irreversível: merece o capítulo inteiro."
+          },
+          {
+           "t": 43.69,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Fragmentar resolve tamanho e escrita, mas a chave errada cria o fragmento quente que derrete sozinho."
+          },
+          {
+           "t": 51.15,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Se fosse fragmentar seu maior dado, qual seria a chave."
+          },
+          {
+           "t": 55.57,
+           "scene": 3,
+           "who": "Rose",
+           "text": "E onde ela esquentaria?"
+          },
+          {
+           "t": 57.88,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Seu problema é de leitura, de escrita ou de tamanho? Cada um pede um padrão diferente."
+          },
+          {
+           "t": 64.34,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, scatter/gather (espalhar e juntar). Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 6 of Designing Distributed Systems, by Brendan Burns: Sharded Services. I'm Rose."
+          },
+          {
+           "t": 6.02,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 14.0,
+           "scene": 1,
+           "who": "Rose",
+           "text": "When replication is not enough, data does not fit or writes do not scale, you shard: each shard holds a slice of the data, split by a key."
+          },
+          {
+           "t": 22.94,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The chapter covers choosing the key, routing to the right shard and the ghost of the hot shard, the one receiving all traffic because the key was poorly chosen. Sharding is a nearly irreversible decision: it deserves the whole chapter."
+          },
+          {
+           "t": 37.66,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Sharding solves size and writes, but the wrong key creates the hot shard that melts alone."
+          },
+          {
+           "t": 43.74,
+           "scene": 3,
+           "who": "Peter",
+           "text": "If you were to shard your biggest data, what would the key be."
+          },
+          {
+           "t": 48.15,
+           "scene": 3,
+           "who": "Rose",
+           "text": "And where would it heat up?"
+          },
+          {
+           "t": 50.48,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Is your problem reads, writes or size? Each asks for a different pattern."
+          },
+          {
+           "t": 55.54,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Scatter/Gather. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 6 de Diseñando sistemas distribuidos, de Brendan Burns: Servicios fragmentados (sharded). Soy Rose."
+          },
+          {
+           "t": 7.76,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 15.26,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Cuando replicar no basta, el dato no cabe o la escritura no escala —, se fragmenta: cada fragmento guarda un pedazo de los datos, dividido por una clave."
+          },
+          {
+           "t": 25.93,
+           "scene": 1,
+           "who": "Peter",
+           "text": "El capítulo trata la elección de la clave, el enrutamiento al fragmento correcto y el fantasma del fragmento caliente, el que recibe todo el tráfico porque la clave fue mal elegida. Fragmentar es una decisión casi irreversible: merece el capítulo entero."
+          },
+          {
+           "t": 43.13,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Fragmentar resuelve tamaño y escritura, pero la clave errada crea el fragmento caliente que se derrite solo."
+          },
+          {
+           "t": 50.89,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Si fragmentaras tu dato mayor."
+          },
+          {
+           "t": 53.61,
+           "scene": 3,
+           "who": "Rose",
+           "text": "¿cuál sería la clave, y dónde se calentaría?"
+          },
+          {
+           "t": 57.23,
+           "scene": 4,
+           "who": "Peter",
+           "text": "¿Tu problema es de lectura, de escritura o de tamaño? Cada uno pide un patrón distinto."
+          },
+          {
+           "t": 63.63,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, scatter/gather (dispersar y reunir). Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "sistemas-distribuidos-cap-07",
+        "book": 73,
+        "chapter": 7,
+        "title": {
+         "pt": "Scatter/gather (espalhar e juntar)",
+         "en": "Scatter/Gather",
+         "es": "Scatter/gather (dispersar y reunir)"
+        },
+        "duration": {
+         "pt": "1:08",
+         "en": "1:04",
+         "es": "1:11"
+        },
+        "durationSecs": {
+         "pt": 68.0,
+         "en": 63.6,
+         "es": 70.64
+        },
+        "src": {
+         "pt": "assets/videocast/sistemas-distribuidos-cap-07-pt.mp3",
+         "en": "assets/videocast/sistemas-distribuidos-cap-07-en.mp3",
+         "es": "assets/videocast/sistemas-distribuidos-cap-07-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            },
+            "sub": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 7",
+             "en": "Chapter 7",
+             "es": "Capítulo 7"
+            },
+            "sub": {
+             "pt": "Scatter/gather (espalhar e juntar)",
+             "en": "Scatter/Gather",
+             "es": "Scatter/gather (dispersar y reunir)"
+            }
+           },
+           {
+            "label": {
+             "pt": "Brendan Burns",
+             "en": "Brendan Burns",
+             "es": "Brendan Burns"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 7 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 7 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 7 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Scatter/gather espalha a pergunta para",
+             "en": "Scatter/gather spreads the question to",
+             "es": "Scatter/gather dispersa la pregunta a"
+            },
+            "sub": {
+             "pt": "muitos nós e junta as respostas numa só: é como a busca na web…",
+             "en": "many nodes and joins the answers into one: it is how web search…",
+             "es": "muchos nodos y reúne las respuestas en una: así la búsqueda web…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Burns mostra o preço —",
+             "en": "Burns shows the price —",
+             "es": "Burns muestra el precio —"
+            },
+            "sub": {
+             "pt": "a latência final é a do nó mais lento, o rabo que morde — e as…",
+             "en": "final latency is the slowest node's, the tail that bites — and the…",
+             "es": "la latencia final es la del nodo más lento, la cola que muerde — y…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Paralelizar sem pensar no rabo",
+             "en": "Parallelizing without thinking about the",
+             "es": "Paralelizar sin pensar en la"
+            },
+            "sub": {
+             "pt": "é trocar média boa por pior caso péssimo",
+             "en": "tail trades a good average for a terrible worst case",
+             "es": "cola es cambiar un buen promedio por un peor caso pésimo"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 7 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 7 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 7 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Quem espalha a pergunta espera a resposta mais lenta: paralelizar sem cuidar do rabo piora o pior caso.",
+             "en": "Whoever spreads the question waits for the slowest answer: parallelizing without minding the tail worsens…",
+             "es": "Quien dispersa la pregunta espera la respuesta más lenta: paralelizar sin cuidar la cola empeora el peor caso."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 7 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 7 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 7 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Meça o percentil 99 de uma consulta que espalha para muitos nós.",
+             "en": "Measure the 99th percentile of a query that spreads to many nodes.",
+             "es": "Mide el percentil 99 de una consulta que se dispersa a muchos nodos."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 7 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 7 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 7 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Sua latência é julgada pela média ou pelo rabo que o usuário realmente sente?",
+             "en": "Is your latency judged by the average or by the tail the user actually feels?",
+             "es": "¿Tu latencia se juzga por el promedio o por la cola que el usuario realmente siente?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Funções e processamento orientado a eventos",
+             "en": "Functions and Event-Driven Processing",
+             "es": "Funciones y procesamiento orientado a eventos"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 7 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 7 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 7 · Brendan Burns"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 7 de Projetando Sistemas Distribuídos, de Brendan Burns: Scatter/gather (espalhar e juntar). Eu sou a Rose."
+          },
+          {
+           "t": 8.58,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 16.55,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Scatter/gather espalha a pergunta para muitos nós e junta as respostas numa só: é como a busca na web consulta bilhões de documentos em milissegundos."
+          },
+          {
+           "t": 27.4,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Burns mostra o preço, a latência final é a do nó mais lento, o rabo que morde, e as defesas: prazos, respostas parciais e réplicas para fugir do nó azarado. Paralelizar sem pensar no rabo é trocar média boa por pior caso péssimo."
+          },
+          {
+           "t": 43.55,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Quem espalha a pergunta espera a resposta mais lenta: paralelizar sem cuidar do rabo piora o pior caso."
+          },
+          {
+           "t": 51.25,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Meça o percentil 99 de uma consulta que espalha para muitos nós."
+          },
+          {
+           "t": 56.34,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Sua latência é julgada pela média ou pelo rabo que o usuário realmente sente?"
+          },
+          {
+           "t": 62.31,
+           "scene": 4,
+           "who": "Peter",
+           "text": "No próximo capítulo, funções e processamento orientado a eventos. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 7 of Designing Distributed Systems, by Brendan Burns: Scatter/Gather. I'm Rose."
+          },
+          {
+           "t": 6.02,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 14.17,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Scatter/gather spreads the question to many nodes and joins the answers into one: it is how web search queries billions of documents in milliseconds."
+          },
+          {
+           "t": 23.96,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Burns shows the price, final latency is the slowest node's, the tail that bites, and the defenses: deadlines, partial answers and replicas to escape the unlucky node. Parallelizing without thinking about the tail trades a good average for a terrible worst case."
+          },
+          {
+           "t": 40.56,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Whoever spreads the question waits for the slowest answer: parallelizing without minding the tail worsens the worst case."
+          },
+          {
+           "t": 48.64,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Measure the 99th percentile of a query that spreads to many nodes."
+          },
+          {
+           "t": 53.39,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Is your latency judged by the average or by the tail the user actually feels?"
+          },
+          {
+           "t": 58.8,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Next chapter: Functions and Event-Driven Processing. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 7 de Diseñando sistemas distribuidos, de Brendan Burns: Scatter/gather (dispersar y reunir). Soy Rose."
+          },
+          {
+           "t": 8.02,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 15.59,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Scatter/gather dispersa la pregunta a muchos nodos y reúne las respuestas en una: así la búsqueda web consulta miles de millones de documentos en milisegundos."
+          },
+          {
+           "t": 26.74,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Burns muestra el precio, la latencia final es la del nodo más lento, la cola que muerde, y las defensas: plazos, respuestas parciales y réplicas para huir del nodo desafortunado. Paralelizar sin pensar en la cola es cambiar un buen promedio por un peor caso pésimo."
+          },
+          {
+           "t": 44.81,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Quien dispersa la pregunta espera la respuesta más lenta: paralelizar sin cuidar la cola empeora el peor caso."
+          },
+          {
+           "t": 52.77,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Mide el percentil 99 de una consulta que se dispersa a muchos nodos."
+          },
+          {
+           "t": 57.99,
+           "scene": 3,
+           "who": "Rose",
+           "text": "¿Tu latencia se juzga por el promedio o por la cola que el usuario realmente siente?"
+          },
+          {
+           "t": 64.25,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En el próximo capítulo, funciones y procesamiento orientado a eventos. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "sistemas-distribuidos-cap-08",
+        "book": 73,
+        "chapter": 8,
+        "title": {
+         "pt": "Funções e processamento orientado a eventos",
+         "en": "Functions and Event-Driven Processing",
+         "es": "Funciones y procesamiento orientado a eventos"
+        },
+        "duration": {
+         "pt": "1:07",
+         "en": "0:59",
+         "es": "1:07"
+        },
+        "durationSecs": {
+         "pt": 66.64,
+         "en": 59.08,
+         "es": 66.88
+        },
+        "src": {
+         "pt": "assets/videocast/sistemas-distribuidos-cap-08-pt.mp3",
+         "en": "assets/videocast/sistemas-distribuidos-cap-08-en.mp3",
+         "es": "assets/videocast/sistemas-distribuidos-cap-08-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            },
+            "sub": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 8",
+             "en": "Chapter 8",
+             "es": "Capítulo 8"
+            },
+            "sub": {
+             "pt": "Funções e processamento orientado a eventos",
+             "en": "Functions and Event-Driven Processing",
+             "es": "Funciones y procesamiento orientado a eventos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Brendan Burns",
+             "en": "Brendan Burns",
+             "es": "Brendan Burns"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 8 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 8 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 8 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "O capítulo trata do processamento",
+             "en": "The chapter covers processing that",
+             "es": "El capítulo trata del procesamiento"
+            },
+            "sub": {
+             "pt": "que acorda com o evento: funções pequenas, disparadas por mensagens,…",
+             "en": "wakes with the event: small functions, triggered by messages, files…",
+             "es": "que despierta con el evento: funciones pequeñas, disparadas por…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Burns situa o padrão —",
+             "en": "Burns places the pattern —",
+             "es": "Burns sitúa el patrón —"
+            },
+            "sub": {
+             "pt": "inclusive o serverless que viria a dominar — entre os outros: evento…",
+             "en": "including the serverless that would come to dominate — among the…",
+             "es": "incluido el serverless que vendría a dominar — entre los otros: el…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Funções e processamento orientado a…",
+             "en": "Functions and Event-Driven Processing",
+             "es": "Funciones y procesamiento orientado a…"
+            },
+            "sub": {
+             "pt": "Evento desacopla produtor e consumidor, mas cobra em ordem,…",
+             "en": "Events decouple producer and consumer, but charge in ordering,…",
+             "es": "El evento desacopla productor y consumidor, pero cobra en orden,…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 8 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 8 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 8 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Evento desacopla produtor e consumidor, mas cobra em ordem, duplicação e depuração.",
+             "en": "Events decouple producer and consumer, but charge in ordering, duplication and debugging.",
+             "es": "El evento desacopla productor y consumidor, pero cobra en orden, duplicación y depuración."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 8 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 8 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 8 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Pegue um processamento seu e pergunte: ele precisa de servidor esperando ou pode acordar com o evento?",
+             "en": "Take one of your processes and ask: does it need a waiting server or can it wake with the event?",
+             "es": "Toma un procesamiento tuyo y pregunta: ¿necesita servidor esperando o puede despertar con el evento?"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 8 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 8 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 8 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Se o mesmo evento chegar duas vezes, seu sistema percebe?",
+             "en": "If the same event arrives twice, does your system notice?",
+             "es": "Si el mismo evento llega dos veces, ¿tu sistema lo nota?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Eleição de dono (ownership election)",
+             "en": "Ownership Election",
+             "es": "Elección de dueño (ownership election)"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 8 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 8 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 8 · Brendan Burns"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 8 de Projetando Sistemas Distribuídos, de Brendan Burns: Funções e processamento orientado a eventos. Eu sou a Rose."
+          },
+          {
+           "t": 8.83,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 16.5,
+           "scene": 1,
+           "who": "Rose",
+           "text": "O capítulo trata do processamento que acorda com o evento: funções pequenas, disparadas por mensagens, arquivos ou mudanças de estado, escalando de zero ao pico sem servidor esperando."
+          },
+          {
+           "t": 29.13,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Burns situa o padrão, inclusive o serverless que viria a dominar, entre os outros: evento desacopla quem produz de quem consome, mas cobra em ordem, duplicação e depuração de um fluxo sem começo visível."
+          },
+          {
+           "t": 42.99,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Evento desacopla produtor e consumidor, mas cobra em ordem, duplicação e depuração."
+          },
+          {
+           "t": 49.11,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Pegue um processamento seu e pergunte."
+          },
+          {
+           "t": 52.33,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Ele precisa de servidor esperando ou pode acordar com o evento?"
+          },
+          {
+           "t": 57.17,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Se o mesmo evento chegar duas vezes, seu sistema percebe?"
+          },
+          {
+           "t": 61.61,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, eleição de dono (ownership election). Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 8 of Designing Distributed Systems, by Brendan Burns: Functions and Event-Driven Processing. I'm Rose."
+          },
+          {
+           "t": 7.09,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 14.89,
+           "scene": 1,
+           "who": "Rose",
+           "text": "The chapter covers processing that wakes with the event: small functions, triggered by messages, files or state changes, scaling from zero to peak with no server waiting."
+          },
+          {
+           "t": 25.47,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Burns places the pattern, including the serverless that would come to dominate, among the others: events decouple producer from consumer, but charge in ordering, duplication and debugging a flow with no visible start."
+          },
+          {
+           "t": 38.79,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Events decouple producer and consumer, but charge in ordering, duplication and debugging."
+          },
+          {
+           "t": 44.66,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Take one of your processes and ask."
+          },
+          {
+           "t": 47.39,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Does it need a waiting server or can it wake with the event?"
+          },
+          {
+           "t": 51.58,
+           "scene": 4,
+           "who": "Peter",
+           "text": "If the same event arrives twice, does your system notice?"
+          },
+          {
+           "t": 55.59,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Ownership Election. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 8 de Diseñando sistemas distribuidos, de Brendan Burns: Funciones y procesamiento orientado a eventos. Soy Rose."
+          },
+          {
+           "t": 8.35,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 15.64,
+           "scene": 1,
+           "who": "Rose",
+           "text": "El capítulo trata del procesamiento que despierta con el evento: funciones pequeñas, disparadas por mensajes, archivos o cambios de estado, escalando de cero al pico sin servidor esperando."
+          },
+          {
+           "t": 28.26,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Burns sitúa el patrón, incluido el serverless que vendría a dominar, entre los otros: el evento desacopla a quien produce de quien consume, pero cobra en orden, duplicación y depuración de un flujo sin comienzo visible."
+          },
+          {
+           "t": 42.77,
+           "scene": 2,
+           "who": "Rose",
+           "text": "El evento desacopla productor y consumidor, pero cobra en orden, duplicación y depuración."
+          },
+          {
+           "t": 49.17,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Toma un procesamiento tuyo y pregunta."
+          },
+          {
+           "t": 52.31,
+           "scene": 3,
+           "who": "Rose",
+           "text": "¿necesita servidor esperando o puede despertar con el evento?"
+          },
+          {
+           "t": 56.9,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Si el mismo evento llega dos veces, ¿tu sistema lo nota?"
+          },
+          {
+           "t": 61.17,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, elección de dueño (ownership election). Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "sistemas-distribuidos-cap-09",
+        "book": 73,
+        "chapter": 9,
+        "title": {
+         "pt": "Eleição de dono (ownership election)",
+         "en": "Ownership Election",
+         "es": "Elección de dueño (ownership election)"
+        },
+        "duration": {
+         "pt": "1:02",
+         "en": "0:57",
+         "es": "1:04"
+        },
+        "durationSecs": {
+         "pt": 62.44,
+         "en": 57.16,
+         "es": 63.52
+        },
+        "src": {
+         "pt": "assets/videocast/sistemas-distribuidos-cap-09-pt.mp3",
+         "en": "assets/videocast/sistemas-distribuidos-cap-09-en.mp3",
+         "es": "assets/videocast/sistemas-distribuidos-cap-09-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            },
+            "sub": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 9",
+             "en": "Chapter 9",
+             "es": "Capítulo 9"
+            },
+            "sub": {
+             "pt": "Eleição de dono (ownership election)",
+             "en": "Ownership Election",
+             "es": "Elección de dueño (ownership election)"
+            }
+           },
+           {
+            "label": {
+             "pt": "Brendan Burns",
+             "en": "Brendan Burns",
+             "es": "Brendan Burns"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 9 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 9 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 9 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Algumas tarefas só podem ter",
+             "en": "Some tasks can have only",
+             "es": "Algunas tareas solo pueden tener"
+            },
+            "sub": {
+             "pt": "um dono por vez: o nó que agenda, o que escreve no arquivo, o que…",
+             "en": "one owner at a time: the node that schedules, writes the file,…",
+             "es": "un dueño por vez: el nodo que agenda, el que escribe en el archivo,…"
+            }
+           },
+           {
+            "label": {
+             "pt": "O capítulo apresenta a eleição",
+             "en": "The chapter presents ownership election",
+             "es": "El capítulo presenta la elección"
+            },
+            "sub": {
+             "pt": "de dono com travas distribuídas e prazos de validade — o dono renova…",
+             "en": "with distributed locks and leases — the owner renews its mandate,…",
+             "es": "de dueño con bloqueos distribuidos y plazos de validez: el dueño…"
+            }
+           },
+           {
+            "label": {
+             "pt": "É o padrão que evita",
+             "en": "It is the pattern that",
+             "es": "Es el patrón que evita"
+            },
+            "sub": {
+             "pt": "o desastre clássico de dois chefes mandando ao mesmo tempo sem saber…",
+             "en": "prevents the classic disaster of two bosses commanding at once,…",
+             "es": "el desastre clásico de dos jefes mandando a la vez sin saber uno del…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 9 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 9 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 9 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Um dono por vez, com mandato renovável: eleição evita dois chefes mandando sem saber um do outro.",
+             "en": "One owner at a time, with a renewable mandate: election prevents two bosses commanding unaware of each other.",
+             "es": "Un dueño por vez, con mandato renovable: la elección evita dos jefes mandando sin saber uno del otro."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 9 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 9 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 9 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Liste as tarefas do seu sistema que só podem ter um dono — e como o dono é escolhido hoje.",
+             "en": "List your system's tasks that can have only one owner — and how the owner is chosen today.",
+             "es": "Lista las tareas de tu sistema que solo pueden tener un dueño, y cómo se elige hoy."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 9 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 9 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 9 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Se o nó coordenador cair agora, quem assume — e em quanto tempo?",
+             "en": "If the coordinating node falls now, who takes over — and how fast?",
+             "es": "Si el nodo coordinador cae ahora, ¿quién asume, y en cuánto tiempo?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Sistemas de fila de trabalho",
+             "en": "Work Queue Systems",
+             "es": "Sistemas de cola de trabajo"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 9 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 9 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 9 · Brendan Burns"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 9 de Projetando Sistemas Distribuídos, de Brendan Burns: Eleição de dono (ownership election). Eu sou a Rose."
+          },
+          {
+           "t": 8.2,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 15.7,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Algumas tarefas só podem ter um dono por vez: o nó que agenda, o que escreve no arquivo, o que coordena os outros."
+          },
+          {
+           "t": 23.65,
+           "scene": 1,
+           "who": "Peter",
+           "text": "O capítulo apresenta a eleição de dono com travas distribuídas e prazos de validade, o dono renova o mandato, e se cair, outro assume. É o padrão que evita o desastre clássico de dois chefes mandando ao mesmo tempo sem saber um do outro."
+          },
+          {
+           "t": 39.36,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Um dono por vez, com mandato renovável: eleição evita dois chefes mandando sem saber um do outro."
+          },
+          {
+           "t": 46.23,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Liste as tarefas do seu sistema que só podem ter um dono."
+          },
+          {
+           "t": 50.58,
+           "scene": 3,
+           "who": "Rose",
+           "text": "E como o dono é escolhido hoje."
+          },
+          {
+           "t": 53.29,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Se o nó coordenador cair agora, quem assume, e em quanto tempo?"
+          },
+          {
+           "t": 58.03,
+           "scene": 4,
+           "who": "Rose",
+           "text": "No próximo capítulo, sistemas de fila de trabalho. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 9 of Designing Distributed Systems, by Brendan Burns: Ownership Election. I'm Rose."
+          },
+          {
+           "t": 5.93,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 13.64,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Some tasks can have only one owner at a time: the node that schedules, writes the file, coordinates the others."
+          },
+          {
+           "t": 20.72,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The chapter presents ownership election with distributed locks and leases, the owner renews its mandate, and if it falls, another takes over. It is the pattern that prevents the classic disaster of two bosses commanding at once, unaware of each other."
+          },
+          {
+           "t": 35.86,
+           "scene": 2,
+           "who": "Rose",
+           "text": "One owner at a time, with a renewable mandate: election prevents two bosses commanding unaware of each other."
+          },
+          {
+           "t": 42.83,
+           "scene": 3,
+           "who": "Peter",
+           "text": "List your system's tasks that can have only one owner."
+          },
+          {
+           "t": 46.63,
+           "scene": 3,
+           "who": "Rose",
+           "text": "And how the owner is chosen today."
+          },
+          {
+           "t": 49.27,
+           "scene": 4,
+           "who": "Peter",
+           "text": "If the coordinating node falls now, who takes over, and how fast?"
+          },
+          {
+           "t": 53.71,
+           "scene": 4,
+           "who": "Rose",
+           "text": "Next chapter: Work Queue Systems. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 9 de Diseñando sistemas distribuidos, de Brendan Burns: Elección de dueño (ownership election). Soy Rose."
+          },
+          {
+           "t": 7.92,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 15.22,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Algunas tareas solo pueden tener un dueño por vez: el nodo que agenda, el que escribe en el archivo, el que coordina a los otros."
+          },
+          {
+           "t": 24.09,
+           "scene": 1,
+           "who": "Peter",
+           "text": "El capítulo presenta la elección de dueño con bloqueos distribuidos y plazos de validez: el dueño renueva el mandato, y si cae, otro asume. Es el patrón que evita el desastre clásico de dos jefes mandando a la vez sin saber uno del otro."
+          },
+          {
+           "t": 39.75,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Un dueño por vez, con mandato renovable: la elección evita dos jefes mandando sin saber uno del otro."
+          },
+          {
+           "t": 46.85,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Lista las tareas de tu sistema que solo pueden tener un dueño."
+          },
+          {
+           "t": 51.51,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Y cómo se elige hoy."
+          },
+          {
+           "t": 53.52,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Si el nodo coordinador cae ahora, ¿quién asume, y en cuánto tiempo?"
+          },
+          {
+           "t": 58.49,
+           "scene": 4,
+           "who": "Rose",
+           "text": "En el próximo capítulo, sistemas de cola de trabajo. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "sistemas-distribuidos-cap-10",
+        "book": 73,
+        "chapter": 10,
+        "title": {
+         "pt": "Sistemas de fila de trabalho",
+         "en": "Work Queue Systems",
+         "es": "Sistemas de cola de trabajo"
+        },
+        "duration": {
+         "pt": "1:02",
+         "en": "0:56",
+         "es": "1:03"
+        },
+        "durationSecs": {
+         "pt": 62.36,
+         "en": 55.6,
+         "es": 63.44
+        },
+        "src": {
+         "pt": "assets/videocast/sistemas-distribuidos-cap-10-pt.mp3",
+         "en": "assets/videocast/sistemas-distribuidos-cap-10-en.mp3",
+         "es": "assets/videocast/sistemas-distribuidos-cap-10-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            },
+            "sub": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 10",
+             "en": "Chapter 10",
+             "es": "Capítulo 10"
+            },
+            "sub": {
+             "pt": "Sistemas de fila de trabalho",
+             "en": "Work Queue Systems",
+             "es": "Sistemas de cola de trabajo"
+            }
+           },
+           {
+            "label": {
+             "pt": "Brendan Burns",
+             "en": "Brendan Burns",
+             "es": "Brendan Burns"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 10 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 10 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 10 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A fila de trabalho é",
+             "en": "The work queue is the",
+             "es": "La cola de trabajo es"
+            },
+            "sub": {
+             "pt": "o padrão do lote: tarefas entram numa fila, trabalhadores pegam uma…",
+             "en": "batch pattern: tasks enter a queue, workers take them one by one,…",
+             "es": "el patrón del lote: las tareas entran en una cola, los trabajadores…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Burns detalha as peças —",
+             "en": "Burns details the pieces —",
+             "es": "Burns detalla las piezas —"
+            },
+            "sub": {
+             "pt": "fila, trabalhadores, o problema da tarefa que falha e volta, a…",
+             "en": "queue, workers, the failing task that returns, the poison task that…",
+             "es": "cola, trabajadores, el problema de la tarea que falla y vuelve, la…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Sistemas de fila de trabalho",
+             "en": "Work Queue Systems",
+             "es": "Sistemas de cola de trabajo"
+            },
+            "sub": {
+             "pt": "Fila transforma pico em espera: quem pede não cai, quem faz escala…",
+             "en": "A queue turns spikes into waiting: requesters do not fall, workers…",
+             "es": "La cola convierte el pico en espera: quien pide no cae, quien hace…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 10 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 10 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 10 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Fila transforma pico em espera: quem pede não cai, quem faz escala no seu ritmo.",
+             "en": "A queue turns spikes into waiting: requesters do not fall, workers scale at their own pace.",
+             "es": "La cola convierte el pico en espera: quien pide no cae, quien hace escala a su ritmo."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 10 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 10 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 10 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Identifique um pico do seu sistema que hoje derruba e poderia virar fila.",
+             "en": "Identify a spike in your system that crashes today and could become a queue.",
+             "es": "Identifica un pico de tu sistema que hoy derriba y podría volverse cola."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 10 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 10 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 10 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "O que acontece com a tarefa que falha sempre — ela volta para a fila para sempre?",
+             "en": "What happens to the task that always fails — does it return to the queue forever?",
+             "es": "¿Qué pasa con la tarea que siempre falla: vuelve a la cola para siempre?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Processamento em lote orientado a eventos",
+             "en": "Event-Driven Batch Processing",
+             "es": "Procesamiento por lotes orientado a eventos"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 10 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 10 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 10 · Brendan Burns"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 10 de Projetando Sistemas Distribuídos, de Brendan Burns: Sistemas de fila de trabalho. Eu sou a Rose."
+          },
+          {
+           "t": 7.71,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 15.17,
+           "scene": 1,
+           "who": "Rose",
+           "text": "A fila de trabalho é o padrão do lote: tarefas entram numa fila, trabalhadores pegam uma a uma, e o sistema escala adicionando trabalhadores em vez de derrubar quem pede."
+          },
+          {
+           "t": 26.57,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Burns detalha as peças, fila, trabalhadores, o problema da tarefa que falha e volta, a tarefa venenosa que mata todo trabalhador que a pega, e por que fila transforma pico de demanda em espera administrável."
+          },
+          {
+           "t": 40.3,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Fila transforma pico em espera: quem pede não cai, quem faz escala no seu ritmo."
+          },
+          {
+           "t": 46.06,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Identifique um pico do seu sistema que hoje derruba e poderia virar fila."
+          },
+          {
+           "t": 51.39,
+           "scene": 3,
+           "who": "Rose",
+           "text": "O que acontece com a tarefa que falha sempre, ela volta para a fila para sempre?"
+          },
+          {
+           "t": 57.16,
+           "scene": 4,
+           "who": "Peter",
+           "text": "No próximo capítulo, processamento em lote orientado a eventos. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 10 of Designing Distributed Systems, by Brendan Burns: Work Queue Systems. I'm Rose."
+          },
+          {
+           "t": 6.01,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 13.76,
+           "scene": 1,
+           "who": "Rose",
+           "text": "The work queue is the batch pattern: tasks enter a queue, workers take them one by one, and the system scales by adding workers instead of dropping requesters."
+          },
+          {
+           "t": 23.64,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Burns details the pieces, queue, workers, the failing task that returns, the poison task that kills every worker who takes it, and why a queue turns demand spikes into manageable waiting."
+          },
+          {
+           "t": 35.14,
+           "scene": 2,
+           "who": "Rose",
+           "text": "A queue turns spikes into waiting: requesters do not fall, workers scale at their own pace."
+          },
+          {
+           "t": 41.09,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Identify a spike in your system that crashes today and could become a queue."
+          },
+          {
+           "t": 46.18,
+           "scene": 3,
+           "who": "Rose",
+           "text": "What happens to the task that always fails, does it return to the queue forever?"
+          },
+          {
+           "t": 51.5,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Next chapter: Event-Driven Batch Processing. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 10 de Diseñando sistemas distribuidos, de Brendan Burns: Sistemas de cola de trabajo. Soy Rose."
+          },
+          {
+           "t": 7.23,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 14.46,
+           "scene": 1,
+           "who": "Rose",
+           "text": "La cola de trabajo es el patrón del lote: las tareas entran en una cola, los trabajadores toman una a una, y el sistema escala agregando trabajadores en vez de derribar a quien pide."
+          },
+          {
+           "t": 26.55,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Burns detalla las piezas, cola, trabajadores, el problema de la tarea que falla y vuelve, la tarea venenosa que mata a todo trabajador que la toma, y por qué la cola convierte el pico de demanda en espera administrable."
+          },
+          {
+           "t": 40.94,
+           "scene": 2,
+           "who": "Rose",
+           "text": "La cola convierte el pico en espera: quien pide no cae, quien hace escala a su ritmo."
+          },
+          {
+           "t": 46.99,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Identifica un pico de tu sistema que hoy derriba y podría volverse cola."
+          },
+          {
+           "t": 52.22,
+           "scene": 3,
+           "who": "Rose",
+           "text": "¿Qué pasa con la tarea que siempre falla: vuelve a la cola para siempre?"
+          },
+          {
+           "t": 57.46,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En el próximo capítulo, procesamiento por lotes orientado a eventos. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "sistemas-distribuidos-cap-11",
+        "book": 73,
+        "chapter": 11,
+        "title": {
+         "pt": "Processamento em lote orientado a eventos",
+         "en": "Event-Driven Batch Processing",
+         "es": "Procesamiento por lotes orientado a eventos"
+        },
+        "duration": {
+         "pt": "1:02",
+         "en": "0:55",
+         "es": "1:04"
+        },
+        "durationSecs": {
+         "pt": 62.36,
+         "en": 54.92,
+         "es": 64.48
+        },
+        "src": {
+         "pt": "assets/videocast/sistemas-distribuidos-cap-11-pt.mp3",
+         "en": "assets/videocast/sistemas-distribuidos-cap-11-en.mp3",
+         "es": "assets/videocast/sistemas-distribuidos-cap-11-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            },
+            "sub": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 11",
+             "en": "Chapter 11",
+             "es": "Capítulo 11"
+            },
+            "sub": {
+             "pt": "Processamento em lote orientado a eventos",
+             "en": "Event-Driven Batch Processing",
+             "es": "Procesamiento por lotes orientado a eventos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Brendan Burns",
+             "en": "Brendan Burns",
+             "es": "Brendan Burns"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 11 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 11 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 11 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Nem todo lote espera o",
+             "en": "Not every batch waits for",
+             "es": "No todo lote espera el"
+            },
+            "sub": {
+             "pt": "relógio: o lote orientado a eventos processa quando o dado chega —…",
+             "en": "the clock: event-driven batch processes when data arrives — a new…",
+             "es": "reloj: el lote orientado a eventos procesa cuando llega el dato: un…"
+            }
+           },
+           {
+            "label": {
+             "pt": "O capítulo mostra como o",
+             "en": "The chapter shows how the",
+             "es": "El capítulo muestra cómo el"
+            },
+            "sub": {
+             "pt": "padrão junta a escala do lote com a reação do evento, e os cuidados…",
+             "en": "pattern joins batch scale with event reaction, and the care with…",
+             "es": "patrón junta la escala del lote con la reacción del evento, y los…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Processamento em lote orientado a…",
+             "en": "Event-Driven Batch Processing",
+             "es": "Procesamiento por lotes orientado a…"
+            },
+            "sub": {
+             "pt": "Lote que acorda com o evento junta escala e reação — desde que…",
+             "en": "A batch that wakes with the event joins scale and reaction — as long…",
+             "es": "El lote que despierta con el evento junta escala y reacción, siempre…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 11 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 11 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 11 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Lote que acorda com o evento junta escala e reação — desde que repetir o disparo não mude o resultado.",
+             "en": "A batch that wakes with the event joins scale and reaction — as long as firing twice does not change the…",
+             "es": "El lote que despierta con el evento junta escala y reacción, siempre que repetir el disparo no cambie el…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 11 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 11 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 11 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Escolha um lote agendado e pergunte o que o impede de acordar com o dado.",
+             "en": "Pick a scheduled batch and ask what prevents it from waking with the data.",
+             "es": "Elige un lote programado y pregunta qué le impide despertar con el dato."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 11 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 11 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 11 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Se o disparo acontecer duas vezes, o resultado dobra ou fica igual?",
+             "en": "If the trigger fires twice, does the result double or stay the same?",
+             "es": "Si el disparo ocurre dos veces, ¿el resultado se duplica o queda igual?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Processamento em lote coordenado",
+             "en": "Coordinated Batch Processing",
+             "es": "Procesamiento por lotes coordinado"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 11 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 11 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 11 · Brendan Burns"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 11 de Projetando Sistemas Distribuídos, de Brendan Burns: Processamento em lote orientado a eventos. Eu sou a Rose."
+          },
+          {
+           "t": 8.72,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 16.34,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Nem todo lote espera o relógio: o lote orientado a eventos processa quando o dado chega, um arquivo novo dispara a conversão, uma mensagem dispara o cálculo."
+          },
+          {
+           "t": 27.17,
+           "scene": 1,
+           "who": "Peter",
+           "text": "O capítulo mostra como o padrão junta a escala do lote com a reação do evento, e os cuidados com idempotência: o mesmo evento pode disparar duas vezes, e o resultado precisa ser o mesmo."
+          },
+          {
+           "t": 39.86,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Lote que acorda com o evento junta escala e reação, desde que repetir o disparo não mude o resultado."
+          },
+          {
+           "t": 47.11,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Escolha um lote agendado e pergunte o que o impede de acordar com o dado."
+          },
+          {
+           "t": 52.55,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Se o disparo acontecer duas vezes, o resultado dobra ou fica igual?"
+          },
+          {
+           "t": 57.62,
+           "scene": 4,
+           "who": "Peter",
+           "text": "No próximo capítulo, processamento em lote coordenado. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 11 of Designing Distributed Systems, by Brendan Burns: Event-Driven Batch Processing. I'm Rose."
+          },
+          {
+           "t": 6.67,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 14.44,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Not every batch waits for the clock: event-driven batch processes when data arrives, a new file triggers conversion, a message triggers calculation."
+          },
+          {
+           "t": 23.72,
+           "scene": 1,
+           "who": "Peter",
+           "text": "The chapter shows how the pattern joins batch scale with event reaction, and the care with idempotence: the same event may fire twice, and the result must be the same."
+          },
+          {
+           "t": 34.1,
+           "scene": 2,
+           "who": "Rose",
+           "text": "A batch that wakes with the event joins scale and reaction, as long as firing twice does not change the result."
+          },
+          {
+           "t": 41.23,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Pick a scheduled batch and ask what prevents it from waking with the data."
+          },
+          {
+           "t": 46.22,
+           "scene": 3,
+           "who": "Rose",
+           "text": "If the trigger fires twice, does the result double or stay the same?"
+          },
+          {
+           "t": 50.86,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Next chapter: Coordinated Batch Processing. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 11 de Diseñando sistemas distribuidos, de Brendan Burns: Procesamiento por lotes orientado a eventos. Soy Rose."
+          },
+          {
+           "t": 8.43,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 15.83,
+           "scene": 1,
+           "who": "Rose",
+           "text": "No todo lote espera el reloj: el lote orientado a eventos procesa cuando llega el dato: un archivo nuevo dispara la conversión, un mensaje dispara el cálculo."
+          },
+          {
+           "t": 26.69,
+           "scene": 1,
+           "who": "Peter",
+           "text": "El capítulo muestra cómo el patrón junta la escala del lote con la reacción del evento, y los cuidados con la idempotencia: el mismo evento puede disparar dos veces, y el resultado debe ser el mismo."
+          },
+          {
+           "t": 40.16,
+           "scene": 2,
+           "who": "Rose",
+           "text": "El lote que despierta con el evento junta escala y reacción, siempre que repetir el disparo no cambie el resultado."
+          },
+          {
+           "t": 48.26,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Elige un lote programado y pregunta qué le impide despertar con el dato."
+          },
+          {
+           "t": 53.63,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Si el disparo ocurre dos veces, ¿el resultado se duplica o queda igual?"
+          },
+          {
+           "t": 58.93,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En el próximo capítulo, procesamiento por lotes coordinado. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "sistemas-distribuidos-cap-12",
+        "book": 73,
+        "chapter": 12,
+        "title": {
+         "pt": "Processamento em lote coordenado",
+         "en": "Coordinated Batch Processing",
+         "es": "Procesamiento por lotes coordinado"
+        },
+        "duration": {
+         "pt": "1:03",
+         "en": "0:54",
+         "es": "1:03"
+        },
+        "durationSecs": {
+         "pt": 62.72,
+         "en": 53.84,
+         "es": 62.64
+        },
+        "src": {
+         "pt": "assets/videocast/sistemas-distribuidos-cap-12-pt.mp3",
+         "en": "assets/videocast/sistemas-distribuidos-cap-12-en.mp3",
+         "es": "assets/videocast/sistemas-distribuidos-cap-12-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            },
+            "sub": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 12",
+             "en": "Chapter 12",
+             "es": "Capítulo 12"
+            },
+            "sub": {
+             "pt": "Processamento em lote coordenado",
+             "en": "Coordinated Batch Processing",
+             "es": "Procesamiento por lotes coordinado"
+            }
+           },
+           {
+            "label": {
+             "pt": "Brendan Burns",
+             "en": "Brendan Burns",
+             "es": "Brendan Burns"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 12 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 12 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 12 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "O lote coordenado é o",
+             "en": "Coordinated batch is the pattern",
+             "es": "El lote coordinado es el"
+            },
+            "sub": {
+             "pt": "padrão de juntar o que foi espalhado: muitos trabalhadores processam…",
+             "en": "of joining what was spread: many workers process pieces and someone…",
+             "es": "patrón de reunir lo disperso: muchos trabajadores procesan pedazos y…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Burns trata da coordenação, das",
+             "en": "Burns covers coordination,…",
+             "es": "Burns trata la coordinación, las"
+            },
+            "sub": {
+             "pt": "barreiras de sincronização e do trabalhador lento que segura o lote…",
+             "en": "and the slow worker holding the whole batch, the same scatter/gather…",
+             "es": "barreras de sincronización y el trabajador lento que retiene el lote…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Processamento em lote coordenado",
+             "en": "Coordinated Batch Processing",
+             "es": "Procesamiento por lotes coordinado"
+            },
+            "sub": {
+             "pt": "Juntar o espalhado exige saber quem já terminou: o trabalhador mais…",
+             "en": "Joining the spread requires knowing who already finished: the…",
+             "es": "Reunir lo disperso exige saber quién ya terminó: el trabajador más…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 12 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 12 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 12 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Juntar o espalhado exige saber quem já terminou: o trabalhador mais lento segura o lote inteiro.",
+             "en": "Joining the spread requires knowing who already finished: the slowest worker holds the whole batch.",
+             "es": "Reunir lo disperso exige saber quién ya terminó: el trabajador más lento retiene el lote entero."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 12 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 12 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 12 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Desenhe um lote seu e marque onde está a barreira que espera todo mundo.",
+             "en": "Draw one of your batches and mark where the barrier waiting for everyone sits.",
+             "es": "Dibuja un lote tuyo y marca dónde está la barrera que espera a todo el mundo."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 12 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 12 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 12 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Quem segura seu lote: o trabalho ou o trabalhador mais lento?",
+             "en": "Who holds your batch: the work or the slowest worker?",
+             "es": "¿Quién retiene tu lote: el trabajo o el trabajador más lento?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Próximo capítulo",
+             "en": "Next chapter",
+             "es": "Próximo capítulo"
+            },
+            "sub": {
+             "pt": "Conclusão",
+             "en": "Conclusion",
+             "es": "Conclusión"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 12 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 12 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 12 · Brendan Burns"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 12 de Projetando Sistemas Distribuídos, de Brendan Burns: Processamento em lote coordenado. Eu sou a Rose."
+          },
+          {
+           "t": 8.15,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 15.79,
+           "scene": 1,
+           "who": "Rose",
+           "text": "O lote coordenado é o padrão de juntar o que foi espalhado: muitos trabalhadores processam pedaços e alguém precisa saber quando todos terminaram para montar o resultado final, o espírito do MapReduce em escala de Kubernetes."
+          },
+          {
+           "t": 31.01,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Burns trata da coordenação, das barreiras de sincronização e do trabalhador lento que segura o lote inteiro, o mesmo rabo do scatter/gather voltando em forma de lote."
+          },
+          {
+           "t": 42.43,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Juntar o espalhado exige saber quem já terminou: o trabalhador mais lento segura o lote inteiro."
+          },
+          {
+           "t": 49.37,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Desenhe um lote seu e marque onde está a barreira que espera todo mundo."
+          },
+          {
+           "t": 54.76,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Quem segura seu lote: o trabalho ou o trabalhador mais lento?"
+          },
+          {
+           "t": 59.45,
+           "scene": 4,
+           "who": "Peter",
+           "text": "No próximo capítulo, conclusão. Até lá."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 12 of Designing Distributed Systems, by Brendan Burns: Coordinated Batch Processing. I'm Rose."
+          },
+          {
+           "t": 6.49,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 14.13,
+           "scene": 1,
+           "who": "Rose",
+           "text": "Coordinated batch is the pattern of joining what was spread: many workers process pieces and someone must know when all have finished to assemble the final result, the MapReduce spirit at Kubernetes scale."
+          },
+          {
+           "t": 26.49,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Burns covers coordination, synchronization barriers and the slow worker holding the whole batch, the same scatter/gather tail returning in batch form."
+          },
+          {
+           "t": 35.72,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Joining the spread requires knowing who already finished: the slowest worker holds the whole batch."
+          },
+          {
+           "t": 42.05,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Draw one of your batches and mark where the barrier waiting for everyone sits."
+          },
+          {
+           "t": 47.17,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Who holds your batch: the work or the slowest worker?"
+          },
+          {
+           "t": 50.88,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Next chapter: Conclusion. See you there."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 12 de Diseñando sistemas distribuidos, de Brendan Burns: Procesamiento por lotes coordinado. Soy Rose."
+          },
+          {
+           "t": 7.84,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 15.23,
+           "scene": 1,
+           "who": "Rose",
+           "text": "El lote coordinado es el patrón de reunir lo disperso: muchos trabajadores procesan pedazos y alguien debe saber cuándo todos terminaron para montar el resultado final: el espíritu de MapReduce a escala de Kubernetes."
+          },
+          {
+           "t": 29.82,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Burns trata la coordinación, las barreras de sincronización y el trabajador lento que retiene el lote entero, la misma cola del scatter/gather volviendo en forma de lote."
+          },
+          {
+           "t": 41.42,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Reunir lo disperso exige saber quién ya terminó: el trabajador más lento retiene el lote entero."
+          },
+          {
+           "t": 48.3,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Dibuja un lote tuyo y marca dónde está la barrera que espera a todo el mundo."
+          },
+          {
+           "t": 53.97,
+           "scene": 3,
+           "who": "Rose",
+           "text": "¿Quién retiene tu lote: el trabajo o el trabajador más lento?"
+          },
+          {
+           "t": 58.63,
+           "scene": 4,
+           "who": "Peter",
+           "text": "En el próximo capítulo, conclusión. Hasta entonces."
+          }
+         ]
+        }
+       },
+       {
+        "id": "sistemas-distribuidos-cap-13",
+        "book": 73,
+        "chapter": 13,
+        "title": {
+         "pt": "Conclusão",
+         "en": "Conclusion",
+         "es": "Conclusión"
+        },
+        "duration": {
+         "pt": "1:03",
+         "en": "1:01",
+         "es": "1:05"
+        },
+        "durationSecs": {
+         "pt": 63.32,
+         "en": 61.48,
+         "es": 65.2
+        },
+        "src": {
+         "pt": "assets/videocast/sistemas-distribuidos-cap-13-pt.mp3",
+         "en": "assets/videocast/sistemas-distribuidos-cap-13-en.mp3",
+         "es": "assets/videocast/sistemas-distribuidos-cap-13-es.mp3"
+        },
+        "scenes": [
+         {
+          "title": {
+           "pt": "Abertura",
+           "en": "Opening",
+           "es": "Apertura"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            },
+            "sub": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            }
+           },
+           {
+            "label": {
+             "pt": "Capítulo 13",
+             "en": "Chapter 13",
+             "es": "Capítulo 13"
+            },
+            "sub": {
+             "pt": "Conclusão",
+             "en": "Conclusion",
+             "es": "Conclusión"
+            }
+           },
+           {
+            "label": {
+             "pt": "Brendan Burns",
+             "en": "Brendan Burns",
+             "es": "Brendan Burns"
+            },
+            "sub": {
+             "pt": "autor",
+             "en": "author",
+             "es": "autor"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 13 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 13 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 13 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "O capítulo",
+           "en": "The chapter",
+           "es": "El capítulo"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "O fecho amarra o catálogo:",
+             "en": "The closing ties the catalogue",
+             "es": "El cierre amarra el catálogo:"
+            },
+            "sub": {
+             "pt": "os padrões se combinam — um serviço fragmentado atrás de sidecars,…",
+             "en": "together: patterns combine — a sharded service behind sidecars, a…",
+             "es": "los patrones se combinan — un servicio fragmentado tras sidecars,…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Burns termina com o convite",
+             "en": "Burns ends with the invitation",
+             "es": "Burns termina con la invitación"
+            },
+            "sub": {
+             "pt": "que resume o livro: antes de inventar, procure o padrão; sistemas…",
+             "en": "that sums up the book: before inventing, look for the pattern;…",
+             "es": "que resume el libro: antes de inventar, busca el patrón; los…"
+            }
+           },
+           {
+            "label": {
+             "pt": "Conclusão",
+             "en": "Conclusion",
+             "es": "Conclusión"
+            },
+            "sub": {
+             "pt": "Antes de inventar, procure o padrão: confiabilidade nasce de peças…",
+             "en": "Before inventing, look for the pattern: reliability is born of known…",
+             "es": "Antes de inventar, busca el patrón: la confiabilidad nace de piezas…"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 13 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 13 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 13 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "A lição que fica",
+           "en": "The lesson that stays",
+           "es": "La lección que queda"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A lição",
+             "en": "The lesson",
+             "es": "La lección"
+            },
+            "sub": {
+             "pt": "Antes de inventar, procure o padrão: confiabilidade nasce de peças conhecidas bem arranjadas.",
+             "en": "Before inventing, look for the pattern: reliability is born of known pieces well arranged.",
+             "es": "Antes de inventar, busca el patrón: la confiabilidad nace de piezas conocidas bien ordenadas."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 13 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 13 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 13 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "Na prática",
+           "en": "In practice",
+           "es": "En la práctica"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "Na prática",
+             "en": "In practice",
+             "es": "En la práctica"
+            },
+            "sub": {
+             "pt": "Desenhe seu sistema só com os padrões do livro e veja o que sobra sem nome.",
+             "en": "Draw your system using only the book's patterns and see what remains unnamed.",
+             "es": "Dibuja tu sistema solo con los patrones del libro y mira qué queda sin nombre."
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 13 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 13 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 13 · Brendan Burns"
+          }
+         },
+         {
+          "title": {
+           "pt": "Para refletir",
+           "en": "To reflect on",
+           "es": "Para reflexionar"
+          },
+          "boxes": [
+           {
+            "label": {
+             "pt": "A pergunta",
+             "en": "The question",
+             "es": "La pregunta"
+            },
+            "sub": {
+             "pt": "Qual invenção do seu sistema era um padrão conhecido esperando nome?",
+             "en": "Which invention in your system was a known pattern waiting for a name?",
+             "es": "¿Qué invención de tu sistema era un patrón conocido esperando nombre?"
+            }
+           },
+           {
+            "label": {
+             "pt": "Fim do livro",
+             "en": "End of the book",
+             "es": "Fin del libro"
+            },
+            "sub": {
+             "pt": "Projetando Sistemas Distribuídos",
+             "en": "Designing Distributed Systems",
+             "es": "Diseñando sistemas distribuidos"
+            }
+           }
+          ],
+          "note": {
+           "pt": "Projetando Sistemas Distribuídos · Capítulo 13 · Brendan Burns",
+           "en": "Designing Distributed Systems · Chapter 13 · Brendan Burns",
+           "es": "Diseñando sistemas distribuidos · Capítulo 13 · Brendan Burns"
+          }
+         }
+        ],
+        "cues": {
+         "pt": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 13 de Projetando Sistemas Distribuídos, de Brendan Burns: Conclusão. Eu sou a Rose."
+          },
+          {
+           "t": 6.66,
+           "scene": 0,
+           "who": "Peter",
+           "text": "E eu sou o Peter. Direto ao capítulo: o que ele ensina, onde aparece na prática e a pergunta que ele deixa."
+          },
+          {
+           "t": 14.28,
+           "scene": 1,
+           "who": "Rose",
+           "text": "O fecho amarra o catálogo: os padrões se combinam, um serviço fragmentado atrás de sidecars, uma fila alimentando funções, eleição de dono coordenando o lote, e o desenho de caixas e setas vira linguagem comum do time."
+          },
+          {
+           "t": 29.0,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Burns termina com o convite que resume o livro: antes de inventar, procure o padrão; sistemas distribuídos confiáveis nascem de peças conhecidas bem arranjadas, não de genialidade isolada."
+          },
+          {
+           "t": 41.81,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Antes de inventar, procure o padrão: confiabilidade nasce de peças conhecidas bem arranjadas."
+          },
+          {
+           "t": 48.53,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Desenhe seu sistema só com os padrões do livro e veja o que sobra sem nome."
+          },
+          {
+           "t": 54.1,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Qual invenção do seu sistema era um padrão conhecido esperando nome?"
+          },
+          {
+           "t": 59.22,
+           "scene": 4,
+           "who": "Peter",
+           "text": "E assim fecha o livro. Até o próximo livro do clube."
+          }
+         ],
+         "en": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Chapter 13 of Designing Distributed Systems, by Brendan Burns: Conclusion. I'm Rose."
+          },
+          {
+           "t": 5.84,
+           "scene": 0,
+           "who": "Peter",
+           "text": "And I'm Peter. Straight to the chapter: what it teaches, where it shows up in practice, and the question it leaves behind."
+          },
+          {
+           "t": 14.0,
+           "scene": 1,
+           "who": "Rose",
+           "text": "The closing ties the catalogue together: patterns combine, a sharded service behind sidecars, a queue feeding functions, ownership election coordinating the batch, and the boxes-and-arrows drawing becomes the team's common language."
+          },
+          {
+           "t": 28.85,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Burns ends with the invitation that sums up the book: before inventing, look for the pattern; reliable distributed systems are born of known pieces well arranged, not isolated genius."
+          },
+          {
+           "t": 40.72,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Before inventing, look for the pattern: reliability is born of known pieces well arranged."
+          },
+          {
+           "t": 46.93,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Draw your system using only the book's patterns and see what remains unnamed."
+          },
+          {
+           "t": 52.35,
+           "scene": 3,
+           "who": "Rose",
+           "text": "Which invention in your system was a known pattern waiting for a name?"
+          },
+          {
+           "t": 57.34,
+           "scene": 4,
+           "who": "Peter",
+           "text": "And that closes the book. See you at the next club book."
+          }
+         ],
+         "es": [
+          {
+           "t": 0.0,
+           "scene": 0,
+           "who": "Rose",
+           "text": "Capítulo 13 de Diseñando sistemas distribuidos, de Brendan Burns: Conclusión. Soy Rose."
+          },
+          {
+           "t": 6.38,
+           "scene": 0,
+           "who": "Peter",
+           "text": "Y yo soy Peter. Directo al capítulo: lo que enseña, dónde aparece en la práctica y la pregunta que deja."
+          },
+          {
+           "t": 13.87,
+           "scene": 1,
+           "who": "Rose",
+           "text": "El cierre amarra el catálogo: los patrones se combinan, un servicio fragmentado tras sidecars, una cola alimentando funciones, elección de dueño coordinando el lote, y el dibujo de cajas y flechas se vuelve lenguaje común del equipo."
+          },
+          {
+           "t": 29.67,
+           "scene": 1,
+           "who": "Peter",
+           "text": "Burns termina con la invitación que resume el libro: antes de inventar, busca el patrón; los sistemas distribuidos confiables nacen de piezas conocidas bien ordenadas, no de genialidad aislada."
+          },
+          {
+           "t": 42.89,
+           "scene": 2,
+           "who": "Rose",
+           "text": "Antes de inventar, busca el patrón: la confiabilidad nace de piezas conocidas bien ordenadas."
+          },
+          {
+           "t": 49.66,
+           "scene": 3,
+           "who": "Peter",
+           "text": "Dibuja tu sistema solo con los patrones del libro y mira qué queda sin nombre."
+          },
+          {
+           "t": 55.46,
+           "scene": 3,
+           "who": "Rose",
+           "text": "¿Qué invención de tu sistema era un patrón conocido esperando nombre?"
+          },
+          {
+           "t": 60.69,
+           "scene": 4,
+           "who": "Peter",
+           "text": "Y así se cierra el libro. Hasta el próximo libro del club."
           }
          ]
         }
@@ -77520,6 +101922,61 @@
           (pct ? '<span class="vc-thumb-progress"><i style="width:' + pct + '%"></i></span>' : '') +
         '</span>';
       }
+      /* Lista completa de capítulos do livro dentro do videocast: clicar no
+         livro exibe todos os capítulos, um por um. Capítulo com episódio no
+         ar toca no play; capítulo ainda sem vídeo mostra "em produção" e o
+         toque abre o comentário dele dentro do livro. */
+      function vcChapterRowsHTML(idx){
+        var d = BOOK_DETAILS[idx];
+        if (!d) return "";
+        var di = detailI18n(idx);
+        var flat = 0;
+        var noVideoBook = idx === 45; /* Meditações: sem vídeo, decisão do clube */
+        return d.parts.map(function(part, pi){
+          var partName = di && di.parts[pi] ? di.parts[pi] : part.name;
+          var label = d.parts.length > 1
+            ? '<p class="vc-part-label">' + esc(partName) + '</p>' : "";
+          return label + part.chapters.map(function(ch){
+            var entry = di ? di.chapters[flat] : null;
+            flat++;
+            var title = entry
+              ? (entry[0] || (state.lang === "en" ? ch.t : ch.pt))
+              : ch.pt;
+            var ep = vcEpisodeForChapter(idx, ch.n);
+            if (ep) {
+              var p = vcProgressOf(ep.id);
+              var resume = vcResumePoint(ep.id);
+              var status = p && p.watched ? t("vcWatched")
+                : resume ? t("vcContinueAt", { time:vcFormatTime(resume) }) : "";
+              var sub = [vcUnitSingular(idx) + " " + ch.n,
+                         vcDurationLabel(ep), status].filter(Boolean).join(" \u00b7 ");
+              var pct = p && p.d ? Math.min(100, (p.t / p.d) * 100) : 0;
+              return '<button type="button" class="vc-row' +
+                (vcState.id === ep.id ? " active" : "") + '" data-vc-episode="' + esc(ep.id) + '">' +
+                '<span class="vc-ep-play" aria-hidden="true">' + VC_PLAY_ICON + '</span>' +
+                '<span class="vc-row-meta"><b>' + esc(title) + '</b>' +
+                '<span class="vc-row-sub">' + esc(sub) + '</span>' +
+                (pct && !p.watched
+                  ? '<span class="vc-ep-progress" aria-hidden="true"><i style="width:' + pct + '%"></i></span>'
+                  : '') +
+                '</span></button>';
+            }
+            return '<button type="button" class="vc-row vc-row-pending" ' +
+              'data-vc-pending-book="' + idx + '">' +
+              '<span class="vc-ch-num" aria-hidden="true">' + ch.n + '</span>' +
+              '<span class="vc-row-meta"><b>' + esc(title) + '</b>' +
+              '<span class="vc-row-sub">' + esc(vcUnitSingular(idx) + " " + ch.n +
+                " \u00b7 " + t(noVideoBook ? "vcNoVideoSub" : "vcPendingSub")) + '</span>' +
+              '</span>' +
+              '<span class="vc-pending-tag">' + esc(t(noVideoBook ? "vcNoVideo" : "vcPending")) + '</span>' +
+              '</button>';
+          }).join("");
+        }).join("");
+      }
+      function vcFillBookPanel(idx){
+        var panel = document.getElementById("vc-book-panel-" + idx);
+        if (panel && !panel.innerHTML) panel.innerHTML = vcChapterRowsHTML(idx);
+      }
       function renderVideocastList(){
         var section = document.getElementById("videocast");
         var q = norm(state.query.trim());
@@ -77534,99 +101991,38 @@
         document.getElementById("jumpVideocastCount").textContent =
           VIDEOCAST_EPISODES.length ? String(VIDEOCAST_EPISODES.length) : "";
         var playlist = document.getElementById("vcPlaylist");
-        if (VIDEOCAST_EPISODES.length) {
-          var eps = VIDEOCAST_EPISODES.filter(function(ep){
-            if (state.cat !== "Todos" && BOOKS[ep.book].cat !== state.cat) return false;
-            if (!q) return true;
-            return bookMatches(ep.book) || norm(vcEpisodeTitle(ep)).indexOf(q) !== -1;
-          }).slice().sort(function(a, b){
-            return FEATURED_ORDER.indexOf(a.book) - FEATURED_ORDER.indexOf(b.book) ||
-                   a.chapter - b.chapter;
-          });
-          if (!eps.length) {
-            /* Busca/filtro sem episódio correspondente não esconde o videocast:
-               a seção fica sempre visível, com os episódios no ar. */
-            eps = VIDEOCAST_EPISODES.slice().sort(function(a, b){
-              return FEATURED_ORDER.indexOf(a.book) - FEATURED_ORDER.indexOf(b.book) ||
-                     a.chapter - b.chapter;
-            });
-          }
-          section.style.display = "";
-          /* Agrupados por livro, na mesma seção: cada livro é um grupo com
-             chevron para expandir/recolher os capítulos. Dentro do grupo a
-             linha do episódio é enxuta — sem repetir o título do livro. */
-          var vcGroups = [], vcGroupByBook = {};
-          eps.forEach(function(ep){
-            if (!vcGroupByBook[ep.book]) {
-              vcGroupByBook[ep.book] = { book:ep.book, eps:[] };
-              vcGroups.push(vcGroupByBook[ep.book]);
-            }
-            vcGroupByBook[ep.book].eps.push(ep);
-          });
-          var vcTools = vcGroups.length > 1
-            ? '<div class="vc-playlist-tools">' +
-              '<button type="button" class="ghost-btn" data-vc-groups="open">' + t("expandAll") + '</button>' +
-              '<button type="button" class="ghost-btn" data-vc-groups="close">' + t("collapseAll") + '</button></div>'
-            : "";
-          playlist.innerHTML = vcTools + vcGroups.map(function(group){
-            var b = BOOKS[group.book];
-            var open = vcBookGroupOpen(group.book);
-            var chapters = group.eps.map(function(ep){ return ep.chapter; });
-            var contiguous = chapters.every(function(n, k){
-              return k === 0 || n === chapters[k - 1] + 1;
-            });
-            var range = chapters.length === 1
-              ? vcUnitSingular(group.book) + " " + chapters[0]
-              : t("vcChaptersRange", { range: contiguous
-                  ? chapters[0] + "\u2013" + chapters[chapters.length - 1]
-                  : chapters.join(", ") });
-            var count = t(group.eps.length === 1 ? "vcEpisodeOne" : "vcEpisodeMany",
-                          { n:group.eps.length });
-            var rows = group.eps.map(function(ep){
-              var p = vcProgressOf(ep.id);
-              var resume = vcResumePoint(ep.id);
-              var status = p && p.watched ? t("vcWatched")
-                : resume ? t("vcContinueAt", { time:vcFormatTime(resume) }) : "";
-              var sub = [vcUnitSingular(ep.book) + " " + ep.chapter,
-                         vcDurationLabel(ep), status].filter(Boolean).join(" \u00b7 ");
-              var pct = p && p.d ? Math.min(100, (p.t / p.d) * 100) : 0;
-              return '<button type="button" class="vc-row' +
-                (vcState.id === ep.id ? " active" : "") + '" data-vc-episode="' + esc(ep.id) + '">' +
-                '<span class="vc-ep-play" aria-hidden="true">' + VC_PLAY_ICON + '</span>' +
-                '<span class="vc-row-meta"><b>' + esc(vcEpisodeTitle(ep)) + '</b>' +
-                '<span class="vc-row-sub">' + esc(sub) + '</span>' +
-                (pct && !p.watched
-                  ? '<span class="vc-ep-progress" aria-hidden="true"><i style="width:' + pct + '%"></i></span>'
-                  : '') +
-                '</span></button>';
-            }).join("");
-            return '<section class="vc-book-group' + (open ? " open" : "") + '">' +
-              '<button type="button" class="vc-book-head" data-vc-book-toggle="' + group.book + '" ' +
-                'aria-expanded="' + open + '" aria-controls="vc-book-panel-' + group.book + '">' +
-                '<span class="vc-book-thumb" style="--c1:' + b.c1 + ';--c2:' + b.c2 + '" aria-hidden="true"></span>' +
-                '<span class="vc-book-titles"><b>' + esc(bookTitle(b, group.book)) + '</b>' +
-                '<span>' + esc(bookAuthor(b, group.book)) + ' \u00b7 ' + esc(count) +
-                ' \u00b7 ' + esc(range) + '</span></span>' +
-                CHEV_ICON +
-              '</button>' +
-              '<div class="vc-book-panel" id="vc-book-panel-' + group.book + '">' + rows + '</div>' +
-            '</section>';
-          }).join("");
-        } else {
-          var books = FEATURED_ORDER.filter(bookMatches);
-          section.style.display = "";
-          playlist.innerHTML = books.map(function(idx){
-            var b = BOOKS[idx], d = BOOK_DETAILS[idx];
-            return '<button type="button" class="vc-row" data-vc-book-row="' + idx + '" ' +
-              'aria-label="' + esc(t("detailsAria", { title:bookTitle(b, idx), author:bookAuthor(b, idx) })) + '">' +
-              vcThumbHTML(idx, null) +
-              '<span class="vc-row-meta"><b>' + esc(bookTitle(b, idx)) + '</b>' +
-              '<span>' + esc(bookAuthor(b, idx)) + '</span>' +
-              '<span class="vc-row-sub">' +
-                esc(t("vcBookMeta", { n:chapterCount(idx), unit:unitLabel(d) })) + '</span>' +
-              '</span></button>';
-          }).join("");
-        }
+        section.style.display = "";
+        /* Todos os livros da estante, agrupados: clicar no livro exibe a
+           lista de todos os capítulos dele, com play nos que já têm vídeo. */
+        var vcBooks = FEATURED_ORDER.filter(bookMatches);
+        if (!vcBooks.length) vcBooks = FEATURED_ORDER.slice();
+        var vcTools = vcBooks.length > 1
+          ? '<div class="vc-playlist-tools">' +
+            '<button type="button" class="ghost-btn" data-vc-groups="open">' + t("expandAll") + '</button>' +
+            '<button type="button" class="ghost-btn" data-vc-groups="close">' + t("collapseAll") + '</button></div>'
+          : "";
+        playlist.innerHTML = vcTools + vcBooks.map(function(idx){
+          var b = BOOKS[idx];
+          var open = vcBookGroupOpen(idx);
+          var total = chapterCount(idx);
+          var onAir = vcEpisodesForBook(idx).length;
+          var unit = unitLabel(BOOK_DETAILS[idx]);
+          var meta = onAir >= total && total > 0
+            ? t("vcAllVideo", { n:total, unit:unit })
+            : t("vcVideoOf", { x:onAir, n:total, unit:unit });
+          return '<section class="vc-book-group' + (open ? " open" : "") + '">' +
+            '<button type="button" class="vc-book-head" data-vc-book-toggle="' + idx + '" ' +
+              'aria-expanded="' + open + '" aria-controls="vc-book-panel-' + idx + '">' +
+              '<span class="vc-book-thumb" style="--c1:' + b.c1 + ';--c2:' + b.c2 + '" aria-hidden="true"></span>' +
+              '<span class="vc-book-titles"><b>' + esc(bookTitle(b, idx)) + '</b>' +
+              '<span>' + esc(bookAuthor(b, idx)) + ' \u00b7 ' + esc(meta) + '</span></span>' +
+              CHEV_ICON +
+            '</button>' +
+            '<div class="vc-book-panel" id="vc-book-panel-' + idx + '">' +
+              (open ? vcChapterRowsHTML(idx) : "") +
+            '</div>' +
+          '</section>';
+        }).join("");
         /* Continuar assistindo, como no YouTube: só o que ficou pela metade. */
         var cont = VIDEOCAST_EPISODES.filter(function(ep){
           return vcResumePoint(ep.id) > 0 && ep.id !== vcState.id;
@@ -77960,6 +102356,7 @@
               vcBookOverride[idx] = openAll;
               head.setAttribute("aria-expanded", openAll);
               head.parentElement.classList.toggle("open", openAll);
+              if (openAll) vcFillBookPanel(idx);
             });
             return;
           }
@@ -77971,8 +102368,13 @@
             vcBookOverride[bookIdx] = open;
             headBtn.setAttribute("aria-expanded", open);
             headBtn.parentElement.classList.toggle("open", open);
+            if (open) vcFillBookPanel(bookIdx);
             return;
           }
+          var pendingBtn = e.target.closest("[data-vc-pending-book]");
+          if (pendingBtn) { openBook(Number(pendingBtn.dataset.vcPendingBook), true); return; }
+          var allBtn = e.target.closest("[data-vc-all-chapters]");
+          if (allBtn) { openBook(Number(allBtn.dataset.vcAllChapters), true); return; }
           var epBtn = e.target.closest("[data-vc-episode]");
           if (epBtn) { vcSelectEpisode(epBtn.dataset.vcEpisode, true); return; }
           var bookBtn = e.target.closest("[data-vc-book-row]");
@@ -78507,7 +102909,7 @@
         document.getElementById("assocRemove").disabled = !stored;
       }
 
-      function openBook(idx){
+      function openBook(idx, goChapters){
         if (!BOOK_DETAILS[idx]) return; /* demais livros: em breve */
         currentBook = idx;
         var b = BOOKS[idx];
@@ -78525,7 +102927,7 @@
           var first = true;
           var flat = 0;
           chaptersHTML =
-            '<div class="section-head"><h3>' + (d.unit === "livros" ? t("booksTitle") : (d.unit === "temas" ? t("themesTitle") : t("chaptersTitle"))) + ' · ' + totalChapters + '</h3>' +
+            '<div class="section-head" id="bookChapters"><h3>' + (d.unit === "livros" ? t("booksTitle") : (d.unit === "temas" ? t("themesTitle") : t("chaptersTitle"))) + ' · ' + totalChapters + '</h3>' +
             '<button type="button" class="ghost-btn" id="toggleChapters">' + t("expandAll") + '</button></div>' +
             d.parts.map(function(part, pi){
               var partName = di && di.parts[pi] ? di.parts[pi] : part.name;
@@ -78585,11 +102987,14 @@
           '<div class="vc-book-cta"><div>' +
             '<h3>' + t("videocastTitle") + '</h3>' +
             '<p>' + esc(t("videocastText")) + '</p></div>' +
-            '<button type="button" class="vc-watch-btn" id="vcWatchBookBtn">' + VC_PLAY_ICON +
+            '<div class="vc-cta-btns"><button type="button" class="vc-watch-btn" id="vcWatchBookBtn">' + VC_PLAY_ICON +
               (vcResumeEp
                 ? esc(t("vcContinueAt", { time:vcFormatTime(vcResumePoint(vcResumeEp.id)) }))
                 : t("vcWatchBook")) +
-            '</button></div>';
+            '</button>' +
+            '<button type="button" class="chapters-jump-btn" id="chaptersJumpBtn">' +
+              esc(t("vcAllChapters", { n:totalChapters, unit:unitLabel(d) })) +
+            '</button></div></div>';
 
         var buyHTML =
           '<div class="buy-row">' +
@@ -78626,6 +103031,16 @@
 
         if (!dialog.open) dialog.showModal();
         modalContent.scrollTop = 0;
+        var chaptersEl = document.getElementById("bookChapters");
+        function scrollToChapters(){
+          if (!chaptersEl) return;
+          modalContent.scrollTo({ top: Math.max(0, chaptersEl.offsetTop - 14), behavior:"smooth" });
+        }
+        var jumpBtn = document.getElementById("chaptersJumpBtn");
+        if (jumpBtn) jumpBtn.addEventListener("click", scrollToChapters);
+        if (goChapters && chaptersEl) {
+          modalContent.scrollTop = Math.max(0, chaptersEl.offsetTop - 14);
+        }
         document.getElementById("modalClose").addEventListener("click", function(){ dialog.close(); });
         document.getElementById("vcWatchBookBtn").addEventListener("click", function(){
           dialog.close();
@@ -78638,7 +103053,7 @@
             vcSelectEpisode(btn.dataset.vcEpisode, true);
           });
         });
-        document.getElementById("modalClose").focus();
+        if (!goChapters) document.getElementById("modalClose").focus();
         modalContent.querySelectorAll("[data-goto-quote]").forEach(function(btn){
           btn.addEventListener("click", function(){
             dialog.close();
